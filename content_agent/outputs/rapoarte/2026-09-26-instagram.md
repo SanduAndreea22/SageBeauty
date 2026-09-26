@@ -13,3 +13,15 @@ Citire:
 - Waterproof B are cei mai multi spectatori IG (57) intr-o singura zi — **doar cu share simplu** in Story (setul
   complet nu a fost postat). Testul setului complet n-a rulat nici acum (a doua oara nefolosit).
 - 0 comentarii, 0 salvari si 0 urmaritori noi pe toate trei — pe IG nu se construieste inca nimic nou.
+
+## Actualizare 23:40 (observatia Andreei: "uita-te la vizualizari si de cand sunt postate")
+
+| Postare | Varsta | Vizualizari 15:44 | Vizualizari 23:40 | Ritm |
+|---|---|---|---|---|
+| Carusel fond de ten | 3 zile | 260 | 280 (+20) | ~93 / zi in medie |
+| Carusel waterproof B | 1 zi | 188 | 224 (+36) | ~224 / zi |
+
+- **Waterproof B a ajuns aproape la nivelul caruselului cu fondul de ten in o treime din timp** si inca creste mai
+  repede (+36 vs +20 in aceleasi 8 ore). Fiecare are 1 distribuire. Pe Instagram, varianta cu experienta ei
+  (MUP + analiza tenului) merge mai bine — aceeasi directie ca pe TikTok (B > A).
+- Numarul de like-uri nu se mai vede pe postari (ascuns?) — de verificat in setari.
