@@ -100,6 +100,14 @@ fire ca sa estompeze produsul si sa le aranjeze in sus (Tweezerman, Benefit, ABH
 poza seamana cu Brush 7B (dublu: pensula angulata + spoolie), dar modelul nu e confirmat. In continut: se descrie
 ca "cum se foloseste", nu ca "eu fac asa".
 
+## Poze de referinta — produse de sprancene (Andreea, 2026-09-27)
+
+In `knowledge/poze/`: `abh-brow-powder-duo-ash-brown-si-brow-wiz.jpg` (spatele Brow Powder Duo Ash Brown + creionul
+Brow Wiz Soft Brown), `abh-brow-powder-duo-deschis.jpg` (paleta deschisa: doua nuante de maro + oglinda),
+`abh-brow-freeze-deschis.jpg` (borcan transparent cu ceara + capac auriu-roze "Anastasia Beverly Hills"),
+`abh-brow-freeze-eticheta.jpg`. **Atentie la denumire:** pe eticheta, Brow Freeze e **"Brow Styling Wax"** —
+ceara de sprancene (8 g), nu gel. In texte: "ceara de sprancene" / "Brow Freeze".
+
 ## Experiente reale in afara tabelelor
 
 - **Niciun fond de ten nu i-a crapat pana acum** (Andreea, 2026-09-25). Problema ei reala e sebumul
