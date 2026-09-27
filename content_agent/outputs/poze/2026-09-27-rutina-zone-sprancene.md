@@ -1,4 +1,6 @@
 # Poza — Rutina mea pe zone · sprâncene: rutina corectă, pas cu pas (item #5a din plan) — runda 5
+>
+> **Runda 6 (2026-09-27):** caption TikTok — "primii doi sunt și în rutina mea zilnică" mutat la inceput (reformularea corectorului), ca sa nu para parte din pasul 3.
 
 > **Runda 5 (2026-09-27), doar corecturile cerute:**
 > - Verificator (RESPINS): caption-ul TikTok e redus la 2 propozitii (pasii + ordinea ei, apoi
@@ -50,7 +52,7 @@ Rutina corectă de sprâncene are 3 pași, iar pe al treilea îl folosesc doar u
 
 VARIANTA TIKTOK (aceeasi imagine, photo mode):
 Titlu: Rutina corectă de sprâncene are 3 pași, iar pe al treilea îl folosesc doar uneori.
-Caption: Pașii, după ghidul Anastasia Beverly Hills (ABH): 1. ceara Brow Freeze, cu firele periate în sus; 2. pudra Brow Powder Duo, nuanța deschisă la începutul sprâncenei, cea închisă de la arc spre coadă; 3. creionul Brow Wiz pentru detalii, doar dacă e nevoie, iar primii doi pași sunt și în rutina mea zilnică, în aceeași ordine. Tu folosești și creion la sprâncene, „da” sau „nu”? 👇
+Caption: Pașii, după ghidul Anastasia Beverly Hills (ABH), iar primii doi sunt și în rutina mea zilnică: 1. ceara Brow Freeze, cu firele periate în sus; 2. pudra Brow Powder Duo, nuanța deschisă la începutul sprâncenei, cea închisă de la arc spre coadă; 3. creionul Brow Wiz pentru detalii, doar dacă e nevoie. Tu folosești și creion la sprâncene, „da” sau „nu”? 👇
 Hashtag-uri: #sprancene #rutinasprancene #pudrasprancene #anastasiabeverlyhills #makeupromania
 Comentariu fixat (il scrii tu imediat dupa publicare si il fixezi):
 Notele mele pentru produsele din poză:
