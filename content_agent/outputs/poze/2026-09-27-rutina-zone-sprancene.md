@@ -12,8 +12,11 @@
 >    (`knowledge/poze/abh-brow-freeze-eticheta.jpg`, `produse_incercate.md`, "Poze de referinta").
 >    Brief-ul spunea "gelul", iar in texte am scris peste tot "ceara de sprâncene". Ordinea ei devine:
 >    **ceara → pudra**.
-> 3. Folosirea pensulelor apare doar ca **informatie generala, cu sursa** (Tweezerman, Benefit, ABH,
->    din `produse_incercate.md`, "Pensule de sprancene"). Nu apare niciodata ca "eu fac asa".
+> 3. Pensulele: **fapt nou de la Andreea** (`produse_incercate.md`, "Pensule de sprancene", confirmat
+>    2026-09-27). Cu pensula Notino ia **cu un capat ceara, cu celalalt pudra** (nu a spus care capat
+>    pentru ce, asa ca textele nu precizeaza). Cu pensula ABH isi perie sprancenele **fara produs**. Asta
+>    e experienta ei, deci apare la persoana I, cu sursa, si **inlocuieste** varianta "cum se foloseste
+>    in general" (Tweezerman, Benefit, ABH), care nu mai apare in texte.
 
 ## Pentru Andreea — ce poze incarci in ChatGPT si in ce ordine
 
@@ -29,7 +32,7 @@ Wiz nu trebuie sa apara in imagine. Nu incarca nici `abh-brow-freeze-eticheta.jp
 borcanului, nu se vede in cadru, iar textul mic l-ar putea tenta pe ChatGPT sa scrie coduri pe ambalaj.
 
 PROMPT DE POZA (gata de copy-paste in ChatGPT, cu cele 4 poze atasate in ordinea de mai sus):
-Nu schimba trăsăturile feței: fața este exact cea din poza 1 (ochi albaștri, păr blond, ten deschis-mediu), fără nicio modificare a formei ochilor, a sprâncenelor ca structură, a nasului sau a frunții. Produsele sunt reproduse fidel din pozele atașate: poza 2 este paleta ABH Brow Powder Duo Ash Brown, poza 3 este borcanul ABH Brow Freeze, iar din poza 4 folosește doar pensula argintie Notino (pensula neagră din poza 4 nu apare în imagine). Pe ambalaje nu apare niciun alt cod, număr sau text în afara celor scrise aici și nu se adaugă niciun alt produs sau obiect cosmetic. O singură imagine, nu colaj. Fotografie ultrarealistă, prim-plan strâns pe zona sprâncenei, format vertical 4:5: aceeași fată stă la o măsuță de machiaj, întoarsă trei sferturi spre stânga, spre o fereastră care nu se vede în cadru; cadrul prinde fruntea, o sprânceană și ochiul de sub ea, tâmpla și o parte din obraz, și taie fața puțin sub vârful nasului; fața ocupă cele două treimi din dreapta ale imaginii, iar în treimea din stânga și sus se vede doar un perete neted, crem-piersică, ușor estompat. Pielea are textura naturală a pielii reale: pori vizibili pe frunte și pe obraz, fire fine de puf pe tâmplă, mici imperfecțiuni și nuanțe naturale de culoare, o ușoară asimetrie a feței, fără finish plastic, netezit sau airbrushed. Părul blond e dat pe spate și prins lejer la ceafă, cu câteva fire subțiri libere lângă tâmplă, ca fruntea și sprânceana să rămână complet libere. Sprânceana e subiectul imaginii: firele sunt ordonate, periate în sus și fixate (efectul unei ceri de sprâncene transparente, cu fire individuale vizibile, nelipite într-o masă), iar golurile sunt umplute natural cu o pudră maro cenușie (ash brown), puțin mai deschisă la începutul sprâncenei și puțin mai definită spre coadă, fără contur desenat, fără margini dure și fără aspect de creion. Restul machiajului este discret și nu concurează cu sprânceana: ten uniform cu textura vizibilă, o urmă foarte fină de fard piersică-cald estompat pe pleoapa mobilă, fără eyeliner, gene doar ușor curbate, natural. Mâna ei dreaptă ține pensula argintie Notino din poza 4 (mâner metalic subțire și lucios, cu „NOTINO” scris cu litere albe de-a lungul mânerului, la un capăt o pensulă mică și plată cu fire scurte închise la culoare, la celălalt o periuță spirală neagră), cu capătul plat, încărcat ușor cu pudră, lângă sprânceană, într-un gest de umplere pe direcția firelor; unghii scurte, naturale, cu ojă nude transparentă. În colțul din stânga-jos, în prim-plan, pe marginea măsuței de lemn deschis, mai aproape de obiectiv și ușor neclare: paleta ABH Brow Powder Duo din poza 2, deschisă (compact rotund negru lucios, cu oglinda rotundă în capac ridicată în spate și cele două jumătăți de pudră mată vizibile, stânga maro-taupe mai deschis, dreapta maro-cenușiu mai închis) și, lângă ea, borcanul ABH Brow Freeze din poza 3, închis (borcan mic, rotund, transparent-mat, cu ceara transparentă vizibilă prin pereți și capac rotund auriu-roze lucios pe care scrie doar „ANASTASIA” și dedesubt „BEVERLY HILLS”, cu litere negre). Doar aceste trei obiecte: pensula, paleta și borcanul; nicio altă pensulă, niciun creion, nicio cană, nicio floare. Ca îmbrăcăminte se vede doar umărul și marginea gulerului unui pulover tricotat fin, culoare caramel-camel, cu guler rotund, cu textura ochiurilor vizibilă. Lumină naturală de dimineață dinspre fereastra din stânga, caldă și moale, care cade lateral pe sprânceană și scoate în evidență fiecare fir și textura pudrei, cu umbre moi spre dreapta; paletă caldă de crem, piersică, caramel și maro; aspect de viață reală, ca o poză făcută acasă, nu de reclamă. Text peste imagine, doar în zona liniștită a peretelui din stânga-sus, fără să atingă sprânceana, ochiul sau mâna: sus, un rând mic, subțire, cu litere sans-serif terracotta cald: „Rutina mea pe zone · sprâncene”; dedesubt, pe două rânduri, cu litere sans-serif îngroșate, maro-roșcat închis, destul de mari ca să se citească pe telefon: „Inițial nu mi-a plăcut deloc culoarea asta.” Scrie cu diacritice corecte, exact textul dat, fără alte cuvinte; textul ocupă cel mult o treime din imagine. Stil ultrarealist, foarte detaliat, rezoluție 4K, minimum de elemente în fundal, 4:5.
+Nu schimba trăsăturile feței: fața este exact cea din poza 1 (ochi albaștri, păr blond, ten deschis-mediu), fără nicio modificare a formei ochilor, a sprâncenelor ca structură, a nasului sau a frunții. Produsele sunt reproduse fidel din pozele atașate: poza 2 este paleta ABH Brow Powder Duo Ash Brown, poza 3 este borcanul ABH Brow Freeze, iar din poza 4 folosește doar pensula argintie Notino (pensula neagră din poza 4 nu apare în imagine). Pe ambalaje nu apare niciun alt cod, număr sau text în afara celor scrise aici și nu se adaugă niciun alt produs sau obiect cosmetic. O singură imagine, nu colaj. Fotografie ultrarealistă, prim-plan strâns pe zona sprâncenei, format vertical 4:5: aceeași fată stă la o măsuță de machiaj, întoarsă trei sferturi spre stânga, spre o fereastră care nu se vede în cadru; cadrul prinde fruntea, o sprânceană și ochiul de sub ea, tâmpla și o parte din obraz, și taie fața puțin sub vârful nasului; fața ocupă cele două treimi din dreapta ale imaginii, iar în treimea din stânga și sus se vede doar un perete neted, crem-piersică, ușor estompat. Pielea are textura naturală a pielii reale: pori vizibili pe frunte și pe obraz, fire fine de puf pe tâmplă, mici imperfecțiuni și nuanțe naturale de culoare, o ușoară asimetrie a feței, fără finish plastic, netezit sau airbrushed. Părul blond e dat pe spate și prins lejer la ceafă, cu câteva fire subțiri libere lângă tâmplă, ca fruntea și sprânceana să rămână complet libere. Sprânceana e subiectul imaginii: firele sunt ordonate, periate în sus și fixate (efectul unei ceri de sprâncene transparente, cu fire individuale vizibile, nelipite într-o masă), iar golurile sunt umplute natural cu o pudră maro cenușie (ash brown), puțin mai deschisă la începutul sprâncenei și puțin mai definită spre coadă, fără contur desenat, fără margini dure și fără aspect de creion. Restul machiajului este discret și nu concurează cu sprânceana: ten uniform cu textura vizibilă, o urmă foarte fină de fard piersică-cald estompat pe pleoapa mobilă, fără eyeliner, gene doar ușor curbate, natural. Mâna ei dreaptă ține pensula argintie Notino din poza 4 (mâner metalic subțire și lucios, cu „NOTINO” scris cu litere albe de-a lungul mânerului, la un capăt o pensulă mică și plată cu fire scurte închise la culoare, la celălalt o periuță spirală neagră), cu capătul plat lângă sprânceană, într-un gest ușor pe direcția firelor; unghii scurte, naturale, cu ojă nude transparentă. În colțul din stânga-jos, în prim-plan, pe marginea măsuței de lemn deschis, mai aproape de obiectiv și ușor neclare: paleta ABH Brow Powder Duo din poza 2, deschisă (compact rotund negru lucios, cu oglinda rotundă în capac ridicată în spate și cele două jumătăți de pudră mată vizibile, stânga maro-taupe mai deschis, dreapta maro-cenușiu mai închis) și, lângă ea, borcanul ABH Brow Freeze din poza 3, închis (borcan mic, rotund, transparent-mat, cu ceara transparentă vizibilă prin pereți și capac rotund auriu-roze lucios pe care scrie doar „ANASTASIA” și dedesubt „BEVERLY HILLS”, cu litere negre). Doar aceste trei obiecte: pensula, paleta și borcanul; nicio altă pensulă, niciun creion, nicio cană, nicio floare. Ca îmbrăcăminte se vede doar umărul și marginea gulerului unui pulover tricotat fin, culoare caramel-camel, cu guler rotund, cu textura ochiurilor vizibilă. Lumină naturală de dimineață dinspre fereastra din stânga, caldă și moale, care cade lateral pe sprânceană și scoate în evidență fiecare fir și textura pudrei, cu umbre moi spre dreapta; paletă caldă de crem, piersică, caramel și maro; aspect de viață reală, ca o poză făcută acasă, nu de reclamă. Text peste imagine, doar în zona liniștită a peretelui din stânga-sus, fără să atingă sprânceana, ochiul sau mâna: sus, un rând mic, subțire, cu litere sans-serif terracotta cald: „Rutina mea pe zone · sprâncene”; dedesubt, pe două rânduri, cu litere sans-serif îngroșate, maro-roșcat închis, destul de mari ca să se citească pe telefon: „Inițial nu mi-a plăcut deloc culoarea asta.” Scrie cu diacritice corecte, exact textul dat, fără alte cuvinte; textul ocupă cel mult o treime din imagine. Stil ultrarealist, foarte detaliat, rezoluție 4K, minimum de elemente în fundal, 4:5.
 
 TEXT SCURT PENTRU DESCRIERE (Instagram) — HOOK: curiozitate
 Inițial nu mi-a plăcut deloc culoarea asta. După prima aplicare însă... m-am îndrăgostit de ea: e pudra ABH Brow Powder Duo în Ash Brown, notată de mine cu 100/10, pe care o pun după ceara de sprâncene ABH Brow Freeze, tot 100/10. Tu ce folosești la sprâncene, creion sau pudră? 🤎
@@ -45,7 +48,7 @@ Notele mele:
 • ABH Brow Freeze, ceară de sprâncene — 100/10: „Cel mai bun produs pentru sprâncene pe care l-am încercat până acum.”
 • ABH Brow Powder Duo, Ash Brown — 100/10: „Se potrivește mult mai bine decât mă așteptam și îmi place enorm cum arată pe sprâncene.”
 • ABH Brow Wiz, Soft Brown, creion — 6/10: „Este un produs bun, cu o precizie foarte mare... Însă pentru mine nu este indispensabil, prefer alte produse pentru un efect mai natural și rapid.”
-Pensula dublă din poză, cum se folosește în general (după ghidurile Tweezerman, Benefit și ABH): capătul plat se încarcă cu pudră și umple sprâncenele cu tușe scurte, pe direcția firelor; periuța spirală se trece apoi prin fire, ca să estompeze pudra și să le aranjeze în sus.
+Pensulele mele: cu pensula dublă Notino din poză iau cu un capăt ceara și cu celălalt pudra. Cu pensula mea ABH (nu apare în poză) îmi periez sprâncenele, fără produs.
 Sunet: instrumental calm, acustic, de dimineata, volum mic, fara voce peste text
 Test de cautare (optional): caption-ul contine "sprâncene" si "pudra"; hashtag-urile acopera "sprancene naturale" si "pudra sprancene". La ~48h verifica in statistici daca apar vizualizari din cautare.
 
@@ -72,12 +75,11 @@ Daca ChatGPT deformeaza produsele dupa 2-3 incercari, nu schimbam compozitia sin
 
 ## Formulari personale propuse (optionale) — nu apar in textele gata de postat
 
-- **Gestul din imagine** (mana ta umple spranceana cu capatul plat al pensulei Notino) e ales de brief.
-  Sugereaza ca asa o folosesti tu, dar felul in care folosesti pensulele e **neconfirmat** in
-  `produse_incercate.md`. Textele nu spun nicaieri "eu fac asa". **[DE APROBAT]**: daca nu o folosesti
-  asa, spune-mi si schimb gestul (de exemplu mana doar tine pensula, fara sa atinga spranceana).
-- „Pensula argintie din poză e cea cu care îmi fac sprâncenele.” — **[DE APROBAT]**. Stim doar ca ai
-  pensula, nu si ca o folosesti zilnic. Loc posibil: finalul comentariului fixat de pe TikTok.
+- **Gestul din imagine:** mana ta tine pensula Notino cu **capatul plat** langa spranceana. Ca folosesti
+  Notino pentru ceara si pudra e confirmat. Nu ai spus insa care capat e pentru care produs, asa ca
+  promptul nu pune produs vizibil pe pensula. **[DE APROBAT]**: daca la tine capatul plat nu ajunge
+  langa spranceana (de exemplu il folosesti la ceara si pudra o pui cu spirala), spune-mi si schimb
+  capatul din imagine.
 
 ## Verificare
 
@@ -93,14 +95,15 @@ Fraze la persoana I / despre Andreea, cu sursa:
 | „Rutina mea pe zone · sprâncene” | imagine | seria aprobata in `plan_continut.md` (5a-5e); fara numerotare, la decizia directorului | ok |
 | Citatele Brow Freeze, Powder Duo si Brow Wiz din comentariul fixat | TikTok | `produse_incercate.md`, citate exacte (Brow Wiz: fraza 1 prescurtata cu "...", fara cuvinte schimbate). 6/10 = "pentru mine nu este indispensabil", nu critica | ok |
 | „Pudra asta am notat-o cu 100/10.” | share in Story | `produse_incercate.md` | ok |
-| Cum se foloseste pensula dubla | TikTok (comentariu fixat) | informatie generala, nu experienta ei: Tweezerman, Benefit, ABH (`produse_incercate.md`, "Pensule de sprancene") | ok, scrisa ca "cum se folosește în general" |
-| Gestul cu pensula Notino in imagine | imagine | cerut de brief; folosirea ei efectiva e neconfirmata | [DE APROBAT] |
-| „Pensula argintie din poză e cea cu care îmi fac sprâncenele.” | doar propunere optionala | neconfirmat | [DE APROBAT] |
+| „cu pensula dublă Notino din poză iau cu un capăt ceara și cu celălalt pudra” | TikTok (comentariu fixat) | `produse_incercate.md`, "Pensule de sprancene" (Andreea, 2026-09-27, confirmat). Nu spune care capat pentru ce, pentru ca ea nu a precizat | ok |
+| „Cu pensula mea ABH (nu apare în poză) îmi periez sprâncenele, fără produs.” | TikTok (comentariu fixat) | aceeasi sursa | ok |
+| Capatul plat al pensulei Notino langa spranceana, in imagine | imagine | folosirea Notino e confirmata, dar nu si care capat e pentru ce; nu apare produs pe pensula | [DE APROBAT] |
 
 Puncte verificate:
 - **Adevar (§1):** fara experiente inventate. Citatele nu sunt rescrise. Brow Wiz apare doar ca termen
   de comparatie, cu citatul ei ("pentru mine nu este indispensabil"), nu ca produs "prost". Ordinea e
-  "a mea", nu "corecta". Pensulele apar doar ca informatie generala, cu sursa. Brow Freeze e numit
+  "a mea", nu "corecta". Pensulele apar ca experienta ei confirmata (Notino: un capat ceara, celalalt
+  pudra; ABH: periaj fara produs), fara detalii inventate despre capete. Brow Freeze e numit
   peste tot "ceară de sprâncene".
 - **Hook (§2):** de tip curiozitate, o singura propozitie, diferit de ultimele doua din log (detaliu
   concret, adresare directa). E livrat in text ("m-am îndrăgostit de ea", 100/10) si Powder Duo se vede
@@ -127,8 +130,8 @@ fixare sprancene") si "Rutina de machiaj de zi cu zi" ("gel sprancene", "ABH Bro
 spun "gel". Eticheta spune ceara. Merita corectat in `knowledge/`, ca urmatoarele episoade sa nu
 repete eroarea.
 
-Verificare: ✅ toate punctele. Doua elemente sunt [DE APROBAT]: gestul cu pensula din imagine si fraza
-optionala despre pensula.
+Verificare: ✅ toate punctele. Un singur element e [DE APROBAT]: care capat al pensulei Notino apare
+langa spranceana in imagine.
 
-**Pasul urmator:** generezi imaginea in ChatGPT cu cele 4 poze, in ordinea de mai sus, si imi trimiti
-rezultatul, ca sa-l verificam cu lista "Verificare rapida" inainte de publicare.
+**Pasul urmator:** trimite-mi pozele care ti-au mai ramas (produse sau pensule de sprancene). Le adaug in
+prompt si in lista de incarcare din ChatGPT, apoi generezi imaginea, cu pozele in ordinea de mai sus.
