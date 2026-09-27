@@ -117,3 +117,49 @@ direct.
 
 **Pasul urmator pentru executant:** livrarea se incheie cu o singura propunere, de exemplu: "Imi trimiti
 pozele cu Brow Freeze si Brow Powder Duo ca sa generam imaginea in ChatGPT?"
+
+---
+
+## Aviz final (director, 2026-09-27) — `outputs/poze/2026-09-27-rutina-zone-sprancene.md`, runda 3
+
+**Verdict: APROBAT DE DIRECTOR.** Textele de postat raman cum sunt. Cele doua abateri sunt acceptate,
+cu motivele de mai jos.
+
+**Abaterea 1: in comentariul fixat, experienta ei cu pensulele inlocuieste informatia generala.
+Acceptata; e mai buna decat ce cerea brief-ul.**
+- Brief-ul cerea informatia generala doar pentru ca atunci nu stiam cum le foloseste ea. Intre timp
+  Andreea a confirmat (Notino: un capat ceara, celalalt pudra; ABH: periaj fara produs), iar sursa e
+  `produse_incercate.md`, "Pensule de sprancene".
+- Datele sustin varianta asta: continutul cu experienta ei bate sfatul general pe toate platformele
+  (like pe TikTok 9,3% / 3,6% fata de 0,8-2,6% in `content_strategy.md`; B > A in
+  `rapoarte/2026-09-25-waterproof-B.md` si `rapoarte/2026-09-26-instagram.md`). Un rand "cum se
+  foloseste" in plus ar lungi comentariul fara sa aduca like-uri.
+- Limita e respectata: nu se spune care capat e pentru ce produs. Capatul din imagine ramane
+  `[DE APROBAT]` pentru Andreea, cum e deja notat.
+
+**Abaterea 2: caption-ul TikTok adapteaza citatul (fara "însă..."). Acceptata.**
+- Regula din brief ("citat exact, fara parafrazare") protejeaza parerea ei ca sa nu fie rescrisa sau
+  "imbunatatita". Adaptarea nu adauga nimic si nu schimba sensul: scoate doar "însă...", pentru ca
+  titlul spune deja jumatatea "Inițial nu mi-a plăcut", iar caption-ul trebuie sa raspunda titlului.
+- Fraza nu e intre ghilimele, deci nu e prezentata drept citat. Citatul exact apare intre ghilimele in
+  comentariul fixat, iar formularea completa apare pe IG si Threads.
+- Conditie pentru serie: adaptarile sunt permise doar fara ghilimele si fara cuvinte evaluative noi.
+  Tot ce apare intre ghilimele ramane citat exact.
+
+**Alte doua abateri, notate pentru evidenta:**
+- **"Ceara", nu "gel":** brief-ul gresea. Eticheta spune "Brow Styling Wax"
+  (`knowledge/poze/abh-brow-freeze-eticheta.jpg`). Corectura executantului e buna. Mesajul principal
+  corect este: ceara → pudra.
+- **Eticheta fara "1/5":** in fisiere nu exista o decizie scrisa a directorului in acest sens. Brief-ul
+  cerea "1/5". O aprob acum: 5b asteapta produsele de la Andreea, deci ordinea episoadelor se poate
+  schimba, iar "Rutina mea pe zone · [zona]" leaga seria si fara numar. Aceeasi eticheta se foloseste
+  la 5b-5e.
+
+**Ce serveste obiectivul:** produsele ei reale, doua note de 100/10, citatul ei ca hook de curiozitate
+livrat in text si intrebarea «creion»/«pudra» cu un cuvant. E formula cu cea mai mare rata de like
+din date. Compozitia (prim-plan pe spranceana cu mana in actiune, nu flat lay) difera de item 5, cum
+cere decizia ei. Story-ul e doar share cu o fraza, conform standardului.
+
+**Asteptari (raport la ~48h pe TikTok):** reusita inseamna o rata de like de cel putin 3,6%. Sub 2,6%
+inseamna ca s-a comportat ca un carusel-sfat. Peste 5% confirma formula pentru 5b-5e. De cerut:
+vizualizari, like, comentarii, salvari si sursa "Cautare".
