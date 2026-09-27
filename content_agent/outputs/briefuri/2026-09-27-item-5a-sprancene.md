@@ -136,5 +136,35 @@ singura propunere: generarea imaginii in ChatGPT cu cele 5 poze de referinta.
 
 ## Aviz final
 
-*(resetat 2026-09-27: continutul se rescrie dupa runda 2 a brief-ului; avizul se da dupa verificator
-si corector-logica. Avizul anterior, dat pe runda 3 a continutului vechi, nu mai e valabil.)*
+### Aviz final (director, 2026-09-27) — `outputs/poze/2026-09-27-rutina-zone-sprancene.md`, runda 6
+
+**Verdict: APROBAT DE DIRECTOR.** Textele de postat raman cum sunt.
+
+**(1) Hook-ul „Rutina corectă de sprâncene are 3 pași, iar pe al treilea îl folosesc doar uneori.”
+Aprobat; e corect sa inlocuiasca directia din brief.** Varianta mea („Eu pe al treilea îl sar”) era
+falsa: Andreea a spus despre Brow Wiz „uneori folosesc, alteori nu” (`produse_incercate.md`,
+2026-09-27). Hook-ul nou e adevarat si ramane de tip curiozitate: de ce doar uneori? Postarea raspunde
+cu pasul optional din ghid, nota 6/10 si citatul ei. E si mai bun strategic: pastreaza o bucata
+personala in titlu, iar datele arata ca asta sustine rata de like (formatele personale 3,6-9,3%,
+sfatul general 0,8-2,6%, `content_strategy.md`). Lectia pentru brief-urile urmatoare: o directie de hook
+care parafrazeaza obiceiul ei se verifica in `knowledge/` inainte sa fie data.
+
+**(2) Un singur emoji pe IG. Aprobat.** `tone_of_voice.md` fixeaza 2-3 ca **maximum**, nu ca minim.
+Brief-ul meu („2-3 emoji”) era formulat imprecis. Un emoji discret se potriveste cu vocea ei
+(`preferinte.md` 2026-09-22: „un singur emoji simplu e ok”).
+
+**(3) Story cu 3 propozitii scurte in loc de „o fraza”. Aprobat, fara blocare.** Standardul din
+2026-09-26 protejeaza efortul minim al Andreei: doar share, fara sondaj/quiz, fara poze noi. Asta e
+respectat. Textul are un singur rand, iar cele trei propozitii fac un singur lucru: pun intrebarea,
+spun unde se raspunde si trimit la pasi. Scurtarea e optionala si o decide ea: se poate scoate
+„Pașii sunt în postare.”, pentru ca postarea distribuita se vede oricum.
+
+**Ce serveste obiectivul:** directia ceruta de Andreea (rutina corecta dupa ghidul ABH, cu Brow Wiz)
+e livrata cu sursa, iar experienta ei ramane vizibila la fiecare pas (100/10, 100/10, 6/10 „îl
+folosesc doar uneori”, ordinea ei = ordinea brandului, pensulele ei). Intrebarea da/nu se raspunde
+dintr-un cuvant si e legata de pasul optional. Compozitia pe doua zone difera de flat lay-ul de la
+item 5. Singurul punct deschis pentru Andreea e capatul pensulei Notino din imagine (`[DE APROBAT]`).
+
+**Asteptari (raport la ~48h pe TikTok):** reusita inseamna o rata de like de cel putin 3,6%. Sub 2,6%,
+seria revine la „rutina mea” pentru 5b-5e. Peste 5%, formula „corect + notele ei” se pastreaza. Semnal
+secundar: salvarile (reper 3). De cerut: vizualizari, like, comentarii, salvari, sursa „Cautare”.
