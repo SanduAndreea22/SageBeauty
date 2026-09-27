@@ -93,7 +93,12 @@ luciu, setting spray — se intreaba inainte de a le pune in imagine.
 Poza: `knowledge/poze/pensule-sprancene-notino-abh.jpg`.
 - **Notino** — pensula dubla, argintie: la un capat o pensula mica, plata, la celalalt o periuta spirala (spoolie).
 - **Anastasia Beverly Hills** — pensula neagra cu periuta spirala (spoolie) la un capat.
-Modelul exact si la ce pas foloseste fiecare capat: neconfirmate inca (de intrebat, nu de ghicit).
+Modelul exact si felul in care le foloseste EA: neconfirmate (Andreea nu vrea sa fie intrebata de detalii pe care
+agentul le poate cauta — 2026-09-27). **Folosire generala (surse publice, nu experienta ei):** capatul plat/angulat se
+incarca cu pudra sau pomada si umple sprancenele cu tuse scurte, pe directia firelor; periuta spirala se trece apoi prin
+fire ca sa estompeze produsul si sa le aranjeze in sus (Tweezerman, Benefit, ABH — pagina Brush 7B). Pensula ABH din
+poza seamana cu Brush 7B (dublu: pensula angulata + spoolie), dar modelul nu e confirmat. In continut: se descrie
+ca "cum se foloseste", nu ca "eu fac asa".
 
 ## Experiente reale in afara tabelelor
 
