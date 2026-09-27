@@ -67,7 +67,7 @@ Sunet: instrumental calm, acustic, de dimineata, volum mic, fara voce peste text
 Test de cautare (optional): caption-ul contine "sprâncene" si "pudra"; hashtag-urile acopera "sprancene naturale" si "pudra sprancene". La ~48h verifica in statistici daca apar vizualizari din cautare.
 
 VARIANTA THREADS:
-Text: Pentru sprâncene am două produse de la ABH notate cu 100/10: ceara Brow Freeze și pudra Brow Powder Duo în Ash Brown. La pudră, inițial nu mi-a plăcut deloc culoarea. După prima aplicare însă... m-am îndrăgostit de ea. Voi cu ce vă faceți sprâncenele, creion sau pudră?
+Text: Pentru sprâncene am două produse de la ABH notate cu 100/10: ceara Brow Freeze și pudra Brow Powder Duo în Ash Brown. La pudră, inițial nu mi-a plăcut deloc culoarea; după prima aplicare însă... m-am îndrăgostit de ea. Voi cu ce vă faceți sprâncenele, creion sau pudră?
 Imagine: aceeasi poza (optional). Fara hashtag-uri.
 
 SHARE IN STORY (Instagram, obligatoriu):
@@ -105,7 +105,7 @@ Fraze la persoana I / despre Andreea, cu sursa:
 | „După prima aplicare însă... m-am îndrăgostit de ea” | IG, Threads | `produse_incercate.md`, Brow Powder Duo, citat exact (pe IG, fraza e urmata de „;” in loc de punct, fara cuvinte schimbate) | ok |
 | „e Ash Brown, de la pudra ABH Brow Powder Duo (100/10), și o pun după ceara de sprâncene ABH Brow Freeze (tot 100/10)” | IG | `produse_incercate.md`: nuanta, notele, ordinea (Rutina de machiaj de zi cu zi) | ok |
 | „Culoarea e Ash Brown, de la pudra ABH Brow Powder Duo, și după prima aplicare m-am îndrăgostit de ea.” | TikTok (caption) | `produse_incercate.md`, Brow Powder Duo: citatul ei, fara „însă...”, pentru ca raspunde titlului | ok |
-| „La pudră, inițial nu mi-a plăcut deloc culoarea.” | Threads | `produse_incercate.md`, Brow Powder Duo, citat exact, cu „La pudră,” in fata | ok |
+| „La pudră, inițial nu mi-a plăcut deloc culoarea; după prima aplicare însă... m-am îndrăgostit de ea.” (runda 3: legat cu „;” pentru limita de 1-2 propozitii §5c) | Threads | `produse_incercate.md`, Brow Powder Duo, citat exact, cu „La pudră,” in fata | ok |
 | „Și creionul pe care l-am încercat, pentru comparație:” | TikTok (comentariu fixat) | `produse_incercate.md`: Brow Wiz e un creion notat de ea. Randul nu adauga nicio parere | ok |
 | „notată de mine cu 100/10” / „amândouă notate de mine cu 100/10” / „am două produse notate cu 100/10” | IG, TikTok, Threads | `produse_incercate.md`, Makeup notat: Brow Freeze 100/10, Powder Duo 100/10 | ok |
 | „pe care o pun după ceara de sprâncene ABH Brow Freeze” / „întâi ceara..., apoi pudra” | IG, TikTok | `produse_incercate.md`, "Rutina de machiaj de zi cu zi" (pasii 4-5: "ceara de sprancene (Brow Freeze)"), plus eticheta "Brow Styling Wax" (`abh-brow-freeze-eticheta.jpg`). Prezentata ca ordinea ei, nu ca regula | ok |
