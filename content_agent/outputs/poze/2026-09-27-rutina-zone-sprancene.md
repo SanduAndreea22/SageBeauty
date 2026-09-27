@@ -1,6 +1,8 @@
 # Poza — Rutina mea pe zone · sprâncene: rutina corectă, pas cu pas (item #5a din plan) — runda 6
 >
 > **Runda 6 (2026-09-27):** caption TikTok — "primii doi sunt și în rutina mea zilnică" mutat la inceput (reformularea corectorului), ca sa nu para parte din pasul 3.
+>
+> **Imagine generata (2026-09-27), verificata de orchestrator:** `outputs/poze/imagini/2026-09-27-rutina-zone-sprancene.png` — text exact, eticheta seriei, cifre 1-2-3 pe produsele corecte (Brow Freeze, Brow Powder Duo, Brow Wiz), pensula ABH cu spoolie, pensula Notino cu capatul plat alb-gri la spranceana; niciun cod inventat. Minor acceptat: literele "NOTINO" usor deformate pe maner.
 
 > **Runda 5 (2026-09-27), doar corecturile cerute:**
 > - Verificator (RESPINS): caption-ul TikTok e redus la 2 propozitii (pasii + ordinea ei, apoi
