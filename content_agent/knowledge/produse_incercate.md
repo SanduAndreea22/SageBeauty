@@ -145,6 +145,14 @@ la fiecare pas **foloseste ce ii vine** dintre produsele ei (fara un produs fix 
 alege oricare produs de pe liste pentru un pas, fara sa fie prezentat ca "preferatul" ei; **pretul nu conteaza** —
 preturile nu se folosesc in continut si nu se verifica.
 
+## Poze de referinta — produsele cu note mici (Andreea, 2026-09-27)
+
+In `knowledge/poze/`: `kylie-highlighter-salted-caramel.jpg` (compact roz deschis cu oglinda, pudra aurie-piersica
+cu model gravat "KYLIE"), `kylie-lipstick-not-sorry.jpg` (tub roz pal cu "K" in relief, ruj nude-maroniu, capac roz),
+`abh-liquid-liner-burgundy.jpg` (tub auriu-roze "LIQUID LINER", capac cu "BURGUNDY", pensula fina burgundy),
+`rodial-blush-drops-apricot-sorbet.jpg` (sticluta mata corai-piersica "BLUSH DROPS" / "Rodial", pipeta neagra).
+Le are pe toate 4.
+
 ## Experiente reale in afara tabelelor
 
 - **Niciun fond de ten nu i-a crapat pana acum** (Andreea, 2026-09-25). Problema ei reala e sebumul
