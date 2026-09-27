@@ -120,6 +120,7 @@ Hills — "How to Use Brow Freeze", "How to use Brow Powder Duo", "Rediscover Yo
 3. **Brow Wiz (creion):** detalii si definire in zonele rare, la final ("add extra definition as desired").
 (Periuta spirala — la ea pensula ABH, fara produs — estompeaza/perie; informatie generala.)
 Concluzie: **ordinea ei (ceara → pudra) e exact cea recomandata de brand**; rutina corecta completa adauga Brow Wiz ca pas 3.
+**Brow Wiz la ea (Andreea, 2026-09-27):** "uneori folosesc, alteori nu" — creionul e pas ocazional, nu zilnic, dar nici sarit mereu.
 
 ## Experiente reale in afara tabelelor
 
