@@ -1,4 +1,4 @@
-# Poza — Rutina mea pe zone · sprâncene: rutina corectă, pas cu pas (item #5a din plan) — runda 5
+# Poza — Rutina mea pe zone · sprâncene: rutina corectă, pas cu pas (item #5a din plan) — runda 6
 >
 > **Runda 6 (2026-09-27):** caption TikTok — "primii doi sunt și în rutina mea zilnică" mutat la inceput (reformularea corectorului), ca sa nu para parte din pasul 3.
 
@@ -144,9 +144,9 @@ Puncte verificate:
 - **Plan (§6):** idee din `plan_continut.md` (#5a) + brief runda 2. Randul existent din log e actualizat
   (nu dublat), Status draft. Itemul nu e marcat "facut".
 
-Verificare (runda 5): ✅ punctele de mai sus, inclusiv punctul picat in runda 4: caption-ul TikTok
+Verificare (runda 6): ✅ punctele de mai sus, inclusiv punctul picat in runda 4: caption-ul TikTok
 avea 4 propozitii, iar acum are 2, conform §5b. Au trecut si cele 3 clarificari cerute de corector
 (inceputul sprancenei, ABH explicat, Story). Nu am rulat independent verificatorul si corectorul pe
-runda 5: ele confirma. Un singur element e [DE APROBAT]: capatul pensulei Notino din imagine.
+runda 6: verificator APROBAT, corector CLAR. Un singur element e [DE APROBAT]: capatul pensulei Notino din imagine.
 
 **Pasul urmator:** generezi imaginea in ChatGPT cu cele 5 poze de referinta, in ordinea din lista de sus.
