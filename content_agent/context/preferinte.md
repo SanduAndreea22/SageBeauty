@@ -24,6 +24,7 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-09-27] [toate] — Andreea: "de ce ma intrebi pe mine... nu poti cauta tu?". Ce se poate afla public (cum se foloseste un produs/o pensula, ce e un produs) agentul cauta singur pe web si scrie ca informatie generala, cu sursa. Pe Andreea o intreaba doar ce nu se poate afla altfel: parerea ei, nota, ce foloseste efectiv.
 - [2026-09-27] [toate] — Andreea: "nu mai fa pentru Threads" si "nu mai fa pentru Story Instagram"; confirmat apoi: **TikTok + Instagram feed**. Livrare: TikTok (titlu, caption, hashtag-uri, sunet, comentariu fixat) + caption Instagram. Fara Threads, fara Story (inlocuieste standardul "share in Story" din 2026-09-26). Aplicat in prompts/, agenti, verificare.md, CLAUDE.md, unelte.md.
 - [2026-09-27] [plan] — Andreea: ritm **4-5 postari pe saptamana** (ea posta aproape zilnic; "max 2/saptamana" a fost o presupunere gresita a directorului) si **planul se face pe o singura saptamana**, restul ideilor intr-o lista separata. Planul 28.09-04.10 aprobat.
+- [2026-09-28] [carusel] — La caruselul "Note mici ≠ produs prost", Andreea a ales formularea **"preferința mea"** in loc de "gustul meu" (slide 6).
 
 ## Format unei intrari
 
