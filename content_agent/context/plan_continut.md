@@ -19,7 +19,12 @@ activ abia dupa ce Andreea il aproba explicit (status trece din "draft" in "apro
 | 2 | carusel | Intrebare frecventa | "De ce se topeste fondul de ten pana la pranz?" — 5 motive + solutii rapide | facut | — |
 | 3 | postare | Sfat practic | Cum alegi nuanta corecta de fond de ten fara sa mergi la magazin | facut | content_agent/outputs/briefuri/2026-09-24-item-3.md |
 | 4 | carusel | Mit demontat | "Machiajul waterproof rezista mereu la transpiratie si lacrimi" — mit demontat | facut — ambele variante (A + B), decizia Andreei 2026-09-25 | content_agent/outputs/briefuri/2026-09-25-item-4.md (2 unghiuri: A clasic, B experienta Andreei) |
-| 5 | poza | Sfat practic | Layout vizual cu produsele + ordinea corecta de aplicare a machiajului | de facut (livrarea din 2026-09-25 respinsa de verificator — se reface dupa brief) | content_agent/outputs/briefuri/2026-09-25-item-5.md |
+| 5 | poza | Sfat practic | Layout vizual cu produsele + ordinea de aplicare — **impartit in seria "Rutina mea pe zone" (5a-5e)**, decizia Andreei + aviz director 2026-09-27 (12 produse intr-o poza = prea mult) | inlocuit de 5a-5e | content_agent/outputs/briefuri/2026-09-25-item-5.md |
+| 5a | poza | Review sincer / rutina | Seria "Rutina mea pe zone: sprancene" — ABH Brow Freeze 100/10 + Brow Powder Duo 100/10 (+ Brow Wiz 6/10 ca contrast), ordinea ei gel → pudra; produse reale + parerea/nota ei | de facut (prima din serie) | — |
+| 5b | poza | Review sincer / rutina | "Rutina mea pe zone: ochi" — prezentat cinstit ("cand ma machiez la ochi"): Natasha Denona 10/10, creion NL Beauty 8/10, + produsele noi pe care le trimite; de aflat: mascara, unde pune creionul | de facut (dupa ce trimite produsele) | — |
+| 5c | poza | Review sincer / rutina | "Rutina mea pe zone: ten" — primer MUP, fond MUP, concealer, pudra de fixare (hook "doar in doua locuri"); refoloseste textele aprobate in runda 6 | de facut | content_agent/outputs/briefuri/2026-09-25-item-5.md |
+| 5d | poza | Review sincer / rutina | "Rutina mea pe zone: obraji" — contur, blush, iluminator (pudre) | de facut | — |
+| 5e | poza | Review sincer / rutina | "Rutina mea pe zone: buze" — GOSH Lip Liner 9/10, ruj, luciu | de facut | — |
 
 ## Istoric planuri anterioare
 
