@@ -122,6 +122,27 @@ Hills — "How to Use Brow Freeze", "How to use Brow Powder Duo", "Rediscover Yo
 Concluzie: **ordinea ei (ceara → pudra) e exact cea recomandata de brand**; rutina corecta completa adauga Brow Wiz ca pas 3.
 **Brow Wiz la ea (Andreea, 2026-09-27):** "uneori folosesc, alteori nu" — creionul e pas ocazional, nu zilnic, dar nici sarit mereu.
 
+## Produse pe care le are, cu preturi (liste scrise de mana de Andreea, 2026-09-27 — "o parte din ce am")
+
+Poze: `knowledge/poze/lista-produse-preturi-1.jpg`, `knowledge/poze/lista-produse-preturi-machiaj-1.jpg`.
+Transcriere (scris de mana; valorile cu "?" sunt citite nesigur — de confirmat inainte sa apara intr-o postare).
+Doar produsele si preturile — **fara parere/nota** daca nu apar deja mai sus.
+
+**Lista "Machiaj 1":** Supergoop Glow Screen 220 lei · Charlotte Tilbury Hollywood Flawless Filter 119 lei ·
+Rare Beauty fond de ten 215 lei · Estée Lauder concealer 183 lei · Rare Beauty iluminator 96 lei · Rare Beauty blush
+101 lei · ABH Brow Freeze 173 lei · ABH Brow Powder Duo 188 lei · NYX primer "Shadow and Liner" 64 lei · Natasha Denona
+paleta 155 lei · Make Up For Ever blush 172 lei · Kylie iluminator 163 lei · NL Beauty creion de buze 59 lei · NL Beauty
+balsam de buze 72 lei · Kylie ruj 127 lei · Tarte pudra setting 199 lei · Tarte setting spray 287 lei (?) · Sephora mascara 78 lei.
+
+**A doua lista (fara titlu):** Supergoop Glow Screen 220 lei · Hollywood (Flawless) Filter 114 lei (?) · Rare Beauty fond
+de ten 215 lei · MUP concealer 120 lei · MUP contur 84 lei · MUP blush 84 lei · MUP iluminator 82 lei (?) · Alix Avien creion
+de buze 45 lei · Alix Avien ruj 49 lei · Alix Avien lip gloss 49 lei · Alix Avien mascara 55 lei · Alix Avien iluminator
+84 lei · Alix Avien pudra 103 lei · "Icon" setting spray 980 lei (? — probabil gresit citit) · NYX primer ochi 64 lei ·
+Natasha Denona paleta 155 lei · ABH Brow Freeze 173 lei · ABH Brow Powder Duo 188 lei · NL Beauty blush 111 lei.
+
+Neclar inca: daca listele sunt doua variante de trusa (ex: una mai scumpa, una mai accesibila) si ce produs foloseste
+EA zilnic la fiecare pas (concealer, pudra, contur, blush, iluminator, ruj, luciu, mascara).
+
 ## Experiente reale in afara tabelelor
 
 - **Niciun fond de ten nu i-a crapat pana acum** (Andreea, 2026-09-25). Problema ei reala e sebumul
