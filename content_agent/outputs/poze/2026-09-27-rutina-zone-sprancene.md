@@ -1,4 +1,6 @@
 # Poza — Rutina mea pe zone: sprâncene (item #5a din plan)
+>
+> **Runda 3 (2026-09-27):** Threads legat cu „;” (limita de 1-2 propozitii, §5c). Verificator: APROBAT (runda 3). Corector de logica: CLAR (runda 2).
 
 > Item #5a din `context/plan_continut.md`, scris dupa brief-ul
 > `outputs/briefuri/2026-09-27-item-5a-sprancene.md` (are prioritate) si dupa
@@ -151,7 +153,7 @@ Puncte verificate:
 - **Plan (§6):** ideea vine din `plan_continut.md` (#5a) + brief. Randul din log are Status draft.
   Itemul **nu** e marcat "facut": asteapta verificatorul, corectorul de logica si avizul directorului.
 
-Verificare (runda 2): ✅ toate punctele, inclusiv cele 3 puncte picate din review si cele 5 reformulari
+Verificare (runda 3): ✅ toate punctele, inclusiv cele 3 puncte picate din review si cele 5 reformulari
 ale corectorului. Un singur element e [DE APROBAT]: care capat al pensulei Notino apare langa spranceana
 in imagine. Abaterea de la brief (experienta ei in comentariul fixat, in locul informatiei generale)
 e notata sus, pentru avizul directorului.
