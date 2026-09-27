@@ -16,6 +16,8 @@
 | Publicare Threads | aplicatia Threads (legata de Instagram) | Andreea | text scurt + intrebare, poza optionala; agentul livreaza "Varianta Threads" (din 2026-09-25) |
 | Salvare si istoric | `outputs/`, `outputs/log.md`, git (push pe `main`) | agentul | |
 
+> **Din 2026-09-27 Andreea publica doar pe TikTok** — randurile despre Instagram/Threads raman ca istoric.
+
 ## Ce NU poate face agentul
 
 - Nu genereaza imagini singur si nu vede rezultatul pana nu i-l trimite Andreea.

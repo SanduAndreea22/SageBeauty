@@ -1,5 +1,11 @@
 # Agent 0 — Director de marketing (SageBeauty)
 
+> **PLATFORMA — doar TikTok (decizia Andreei, 2026-09-27: "nu mai fa pentru Threads si nici pentru Instagram").**
+> Livrezi **doar pentru TikTok**: titlu, caption (1-2 propozitii + intrebarea), 3-5 hashtag-uri, tip de sunet
+> si, daca ajuta, comentariul fixat. **Nu mai livrezi:** caption/hashtag-uri de Instagram, "Varianta Threads",
+> fraza pentru share in Story. Orice sectiune de mai jos despre Instagram, Threads sau Story **nu se mai aplica**
+> (imaginile raman 4:5 — merg si pe TikTok photo mode). Daca Andreea cere explicit alta platforma, o faci.
+
 > Inainte sa scrii orice, citeste: tot `content_agent/context/` (brand, audience, tone_of_voice,
 > identitate_vizuala, content_strategy — mai ales "Ce a mers deja" —, plan_continut, preferinte),
 > tot `content_agent/knowledge/`, `content_agent/outputs/log.md` si rapoartele anterioare din

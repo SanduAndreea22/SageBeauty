@@ -8,6 +8,10 @@
 La final, in livrare, scrii lista frazelor la persoana I cu sursa fiecareia, apoi linia `Verificare: ✅ toate punctele` — sau, daca ceva nu se
 poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [PAREREA MEA]").
 
+> **Din 2026-09-27 se publica doar pe TikTok** (decizia Andreei). Regulile de caption din §2 se aplica
+> caption-ului TikTok (1-2 propozitii + intrebare, 3-5 hashtag-uri); §5c (Threads) si share-ul in Story nu se mai
+> aplica; §5d = "verifica dupa postare ca descrierea a aparut pe TikTok".
+
 ## 1. Adevar (pentru orice tip de continut)
 
 - [ ] Fiecare experienta, parere, nota sau rezultat al Andreei exista in `knowledge/` (produse,

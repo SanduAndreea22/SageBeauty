@@ -1,5 +1,11 @@
 # Agent 2 — Generator de postare (Instagram)
 
+> **PLATFORMA — doar TikTok (decizia Andreei, 2026-09-27: "nu mai fa pentru Threads si nici pentru Instagram").**
+> Livrezi **doar pentru TikTok**: titlu, caption (1-2 propozitii + intrebarea), 3-5 hashtag-uri, tip de sunet
+> si, daca ajuta, comentariul fixat. **Nu mai livrezi:** caption/hashtag-uri de Instagram, "Varianta Threads",
+> fraza pentru share in Story. Orice sectiune de mai jos despre Instagram, Threads sau Story **nu se mai aplica**
+> (imaginile raman 4:5 — merg si pe TikTok photo mode). Daca Andreea cere explicit alta platforma, o faci.
+
 > Inainte sa scrii orice, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md`, `content_agent/context/content_strategy.md`,
 > `content_agent/context/preferinte.md`, `content_agent/knowledge/produse_incercate.md` si
