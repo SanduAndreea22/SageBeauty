@@ -140,8 +140,10 @@ de buze 45 lei · Alix Avien ruj 49 lei · Alix Avien lip gloss 49 lei · Alix A
 84 lei · Alix Avien pudra 103 lei · "Icon" setting spray 980 lei (? — probabil gresit citit) · NYX primer ochi 64 lei ·
 Natasha Denona paleta 155 lei · ABH Brow Freeze 173 lei · ABH Brow Powder Duo 188 lei · NL Beauty blush 111 lei.
 
-Neclar inca: daca listele sunt doua variante de trusa (ex: una mai scumpa, una mai accesibila) si ce produs foloseste
-EA zilnic la fiecare pas (concealer, pudra, contur, blush, iluminator, ruj, luciu, mascara).
+**Clarificat (Andreea, 2026-09-27):** listele NU sunt doua variante de trusa ("nu stiu de ce am scris asa");
+la fiecare pas **foloseste ce ii vine** dintre produsele ei (fara un produs fix zilnic) — deci in continut se poate
+alege oricare produs de pe liste pentru un pas, fara sa fie prezentat ca "preferatul" ei; **pretul nu conteaza** —
+preturile nu se folosesc in continut si nu se verifica.
 
 ## Experiente reale in afara tabelelor
 
