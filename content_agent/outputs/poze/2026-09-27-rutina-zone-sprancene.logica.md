@@ -1,38 +1,24 @@
-# Corector de logica — 2026-09-27-rutina-zone-sprancene.md (runda 2)
+# Corector de logica — 2026-09-27-rutina-zone-sprancene.md (runda 4, "rutina corecta, 3 pasi")
 
-**Verdict: CLAR.** Toate cele 5 probleme din runda 1 sunt rezolvate si nu a aparut nicio problema noua
-care sa blocheze. Mai jos sunt 2 observatii optionale.
+**Verdict: NECLAR** (doua probleme mici, se repara din cateva cuvinte; restul e clar si se leaga).
 
-Ordinea citirii: imagine → descriere IG → TikTok (titlu, caption, comentariu fixat) → Threads → Story.
+Am citit in ordinea in care le vede publicul: imagine → descriere IG → TikTok (titlu, caption, comentariu fixat) → Threads → Story.
 
-## Cele 5 probleme din runda 1
+## Ce functioneaza
+- **Imagine:** hook-ul „...pe al treilea îl folosesc doar uneori” se leaga vizual de cifra 3 de langa creion, deci un strain intelege din prima ca pasul 3 e creionul. Cifrele 1-2-3 corespund ordinii din caption (ceara → pudra → creion). Spranceana din imagine (fixata, umpluta, cateva fire definite) nu contrazice textul.
+- **Coperta promite ce livreaza:** "3 pasi" → chiar 3 pasi, diferiti (ceara / pudra / creion). Niciun punct nu se repeta.
+- **Fara contradictii:** „doar dacă e nevoie” (ghidul) si „îl folosesc doar uneori” (ea) spun acelasi lucru din doua unghiuri si apar consecvent pe IG, TikTok, comentariul fixat si Threads. „Primii doi pași sunt și în rutina mea zilnică” nu contrazice hook-ul.
+- **Intrebarea** („Tu folosești și creion la sprâncene?”) se leaga direct de pasul optional si se raspunde cu da/nu.
+- **Comentariul fixat:** notele stau langa produsul lor, randul cu pensulele e clar, sursa e numita complet (anastasiabeverlyhills.com).
 
-| # | Problema | Status | Ce e acum |
-|---|---|---|---|
-| 1 | TikTok: hook-ul din titlu nu primea raspuns in caption | **rezolvat** | Caption-ul incepe cu "Culoarea e Ash Brown, de la pudra ABH Brow Powder Duo, și după prima aplicare m-am îndrăgostit de ea." Raspunsul vine imediat dupa titlu, iar "apoi pudra asta" duce clar inapoi la aceeasi pudra. |
-| 2 | IG: fraza lunga, iar "ea" trecea de la culoare la produs | **rezolvat** | "...m-am îndrăgostit de ea; e Ash Brown, de la pudra..." Acum se citeste "culoarea e Ash Brown", nu "culoarea e pudra". Notele stau in paranteze, langa produsul lor, iar "tot 100/10" e clar pentru ceara. |
-| 3 | Threads: "despre care am scris" | **rezolvat** | Apare "ABH", iar "La pudră, inițial nu mi-a plăcut deloc culoarea." spune clar despre ce produs e vorba. |
-| 4 | Comentariul fixat: Brow Wiz aparea fara explicatie | **rezolvat** | "Și creionul pe care l-am încercat, pentru comparație:" il leaga de intrebarea "creion sau pudră?". Randul nu adauga nicio parere noua. |
-| 5 | Story: intrebarea nu spunea despre ce e | **rezolvat** | "Pudra asta de sprâncene am notat-o cu 100/10. Tu ce folosești, creion sau pudră?" Se intelege si fara postare. |
+## Probleme
 
-## Verificari noi (runda 2)
-
-- **Nu exista contradictii:** ordinea "ceara, apoi pudra" e aceeasi pe IG si pe TikTok. Threads
-  enumera produsele in aceeasi ordine. Comentariul fixat ("cu un capăt ceara și cu celălalt pudra") se
-  potriveste. Notele (100/10, 100/10, 6/10) sunt aceleasi peste tot.
-- **Referintele sunt clare:** "ea" = culoarea (IG, TikTok, Threads); "pudra asta" = Powder Duo
-  (TikTok, Story); "o pun" (IG) = pudra.
-- **Imaginea si textul spun acelasi lucru:** "Inițial nu mi-a plăcut deloc culoarea asta." apare
-  peste spranceana umpluta ash brown si peste paleta deschisa. Pensula Notino, paleta si borcanul se
-  potrivesc cu textele. Nu se vede nimic ce nu apare in text.
-- **Intrebarea** "creion sau pudră?" se raspunde dintr-un cuvant pe toate platformele.
-- **Romana e naturala**, iar diacriticele sunt corecte.
+| # | Text exact | Unde | De ce e neclar | Reformulare propusa |
+|---|---|---|---|---|
+| 1 | „nuanța deschisă **în față** și cea închisă de la arc spre coadă” | TikTok, caption, pasul 2 | "În față" se poate citi ca "pe față" sau "în partea din față a feței". Un strain nu stie sigur ca e vorba de inceputul sprancenei. Promptul de imagine spune deja clar „la începutul sprâncenei”. | „nuanța deschisă la începutul sprâncenei, cea închisă de la arc spre coadă” |
+| 2 | „După ghidul **ABH**” / „după ghidul **ABH**” | IG (fraza 2), TikTok (caption), Threads | Prescurtare neexplicata la prima aparitie. Pe IG exista doar hashtag-ul, pe Threads nu apare nicaieri numele complet. Cine nu stie brandul nu intelege al cui e ghidul, iar asta e tocmai ce face rutina "corecta". | IG si TikTok: „După ghidul Anastasia Beverly Hills (ABH): ...”; Threads: „Rutina corectă de sprâncene, după ghidul Anastasia Beverly Hills, are 3 pași: ...” |
 
 ## Observatii optionale (nu blocheaza)
-
-1. **IG, "(100/10)":** in runda 1 scria "notată de mine cu 100/10", iar acum apare doar nota in
-   paranteza. Pe un cont de beauty "100/10" se intelege ca "o ador", deci ramane clar. Daca vreti sa fie
-   explicit ca e nota ei: "...de la pudra ABH Brow Powder Duo (i-am dat 100/10)...".
-2. **IG, ";" in loc de punct:** fraza a doua a ramas lunga (~30 de cuvinte), dar se citeste din prima,
-   pentru ca parantezele o impart. Punctul ar fi putin mai usor de citit ("...m-am îndrăgostit de ea. E
-   Ash Brown..."). Punct si virgula e acceptabil daca formatul cere strict 3 propozitii.
+- **Story:** „Tu folosești și creion la sprâncene? Pașii sunt în postare.” Fara sticker, nu e clar unde se raspunde. Daca vreti raspunsuri: „Tu folosești și creion la sprâncene? Scrie-mi «da» sau «nu». Pașii sunt în postare.”
+- **Comentariul fixat, Brow Wiz:** din citatul „prefer alte produse pentru un efect mai natural și rapid” nu reiese care sunt "alte produse". Citatul e exact si ramane asa. Sa **nu** se adauge „(adică ceara și pudra)”, pentru ca in `knowledge/` nu e confirmat ca la asta se refera.
+- **Threads:** prima propozitie are ~35 de cuvinte. Se intelege, dar poate fi scurtata daca se doreste, fara fapte noi: „...are 3 pași: ceara, pudra și, doar dacă e nevoie, creionul; primii doi sunt și în rutina mea zilnică, creionul doar uneori.”

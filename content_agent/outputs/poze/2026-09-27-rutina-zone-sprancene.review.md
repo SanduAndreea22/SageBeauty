@@ -1,43 +1,51 @@
-# Review verificator — poza #5a "Rutina mea pe zone · sprâncene" (2026-09-27), runda 3
+# Review verificator — poza #5a "Rutina mea pe zone · sprâncene" (2026-09-27), runda 4
 
-Fisier verificat: `content_agent/outputs/poze/2026-09-27-rutina-zone-sprancene.md`
-Contra: `verificare.md` (§1, §2, §4, §5b, §5c, §5d, §6), brief `outputs/briefuri/2026-09-27-item-5a-sprancene.md`,
-`knowledge/produse_incercate.md`, `knowledge/poze/pensule-sprancene-notino-abh.jpg`, `context/tone_of_voice.md`.
-Neverificat aici (la cererea orchestratorului): punctul corector-logica. Abaterea din comentariul fixat (experienta ei in
-locul informatiei generale) si eticheta fara "1/5" le judeca directorul.
+Fisier verificat: `content_agent/outputs/poze/2026-09-27-rutina-zone-sprancene.md` (rescris complet: rutina corecta dupa ABH)
+Contra: `verificare.md` (§1, §2, §4, §5b, §5c, §5d, §6), brief `outputs/briefuri/2026-09-27-item-5a-sprancene.md` (runda 2),
+`knowledge/produse_incercate.md` (Makeup notat, Rutina zilnica, Pensule, Poze de referinta, "Rutina corecta... dupa ABH",
+"Brow Wiz la ea"), cele 5 poze din `knowledge/poze/`, `context/tone_of_voice.md`, `context/identitate_vizuala.md`, `outputs/log.md`.
+Neverificat aici (la cererea orchestratorului): punctul corector-logica.
 
-## Verdict: APROBAT
+## Verdict: RESPINS
 
-## Punctul picat in runda 2: rezolvat
+## Punct picat
 
-- **§5c Threads.** Textul are acum 2 propozitii si intrebarea: „Pentru sprâncene am două produse de la ABH notate cu 100/10:
-  ceara Brow Freeze și pudra Brow Powder Duo în Ash Brown. La pudră, inițial nu mi-a plăcut deloc culoarea; după prima
-  aplicare însă... m-am îndrăgostit de ea. Voi cu ce vă faceți sprâncenele, creion sau pudră?” Citatul are aceleasi cuvinte
-  ca in `produse_incercate.md`. S-au schimbat doar punctuatia si majuscula de la „după”. Nu are emoji si nu are hashtag-uri.
-  Randul din tabelul de surse e actualizat.
+1. **§5b — caption TikTok de 1-2 propozitii.** Caption-ul are 4 propozitii:
+   „Pașii, după ghidul ABH: 1. ceara Brow Freeze, cu firele periate în sus; 2. pudra Brow Powder Duo, nuanța deschisă în față
+   și cea închisă de la arc spre coadă; 3. creionul Brow Wiz pentru detalii, doar dacă e nevoie.” (1) / „Primii doi pași sunt
+   și în rutina mea zilnică, în aceeași ordine.” (2) / „Tu folosești și creion la sprâncene?” (3) / „Scrie „da” sau „nu” 👇” (4).
+   Regula: `verificare.md` §5b, „caption 1-2 propozitii”. Brief-ul cere continutul (pasi, ordinea ei, intrebarea), dar nu
+   suspenda limita. Se poate face in 2 propozitii, de exemplu pasii + ordinea ei intr-una si intrebarea cu da/nu in a doua.
+   In plus, sectiunea de verificare a fisierului declara „✅ toate punctele” si §5b ok, desi nu e adevarat.
 
-## Nimic stricat
+## Verificat si in regula
 
-Prompt-ul de imagine, textul IG, varianta TikTok (caption, hashtag-uri, comentariu fixat, sunet), Story-ul, amintirea §5d,
-elementul [DE APROBAT] si Pasul urmator sunt identice cu runda 2, pe care am verificat-o deja. Cele 3 puncte picate in
-runda 1 raman rezolvate.
+- **§1 Adevar:** hook-ul „...pe al treilea îl folosesc doar uneori” are acoperire in „Brow Wiz la ea”: „uneori folosesc,
+  alteori nu”. Varianta „îl sar” din brief e respinsa corect. Citatele sunt exacte (Brow Wiz prescurtat cu „...”, ca in brief).
+  Notele sunt 100/10, 100/10 si 6/10. Pensulele apar ca in sursa, confirmata, fara precizarea capatului. Pasii sunt formulati
+  ca ghid ABH, cu sursa numita. Peste tot apare „ceară”, nu „gel”.
+- **Greseli vechi:** nu revine niciuna. Eticheta e fara numar, Notino are fire alb-gri si spirala neagra, nu se cere nimic
+  in plus Andreei, iar la final e o singura propunere.
+- **§4 Imagine:** descrierile se potrivesc cu pozele de referinta (capacul Brow Freeze auriu-roze cu litere negre, compactul
+  negru cu oglinda si cele 2 nuante, Brow Wiz negru cu litere auriu-roze, ABH negru cu spirala, Notino argintiu cu „NOTINO”
+  alb). Formatul e 4:5, textura pielii e ceruta explicit, codurile sunt interzise, nu e flat lay si nu apare eyeliner.
+  Accentul terracotta si fontul sans-serif respecta `identitate_vizuala.md`.
+- **§2 / IG / Threads / Story / §5d / §6:** hook-ul e de tip curiozitate, diferit de ultimele 2 din log. IG are 3 propozitii,
+  1 emoji si 3 hashtag-uri. Threads are 2 propozitii, fara emoji si fara hashtag-uri. Story-ul are un singur rand. Amintirea
+  §5d e prezenta. Randul din log e actualizat, nu dublat, si are status draft.
 
-## Observatii (nu blocheaza, pentru director / orchestrator)
+## Observatie (nu blocheaza)
 
-- Caption TikTok: „după prima aplicare m-am îndrăgostit de ea” adapteaza citatul ei (fara „însă...”), desi brief-ul cere
-  citat exact. Sensul nu se schimba, iar adaptarea e declarata in tabel.
-- Cosmetic: linia de final spune tot „Verificare (runda 2)”, iar in antet lipseste nota pentru runda 3. Schimbarea e
-  mentionata doar in tabel. De actualizat la commit.
+- Brief-ul spune „2-3 emoji” pentru IG, iar textul are 1. `tone_of_voice.md` il trateaza ca maximum, deci nu il consider
+  picat. Decide directorul.
 
 ## Fraze la persoana I / despre Andreea — sursa
 
 | Fraza | Sursa | Status |
 |---|---|---|
-| „Inițial nu mi-a plăcut deloc culoarea asta.” / „La pudră, inițial nu mi-a plăcut deloc culoarea; după prima aplicare însă... m-am îndrăgostit de ea.” | `produse_incercate.md`, Brow Powder Duo | ok |
-| „După prima aplicare însă... m-am îndrăgostit de ea” (IG); varianta fara „însă...” (TikTok) | idem | ok (TikTok: adaptare, vezi observatia) |
-| „notată/notate de mine cu 100/10”, „am două produse de la ABH notate cu 100/10” | `produse_incercate.md`, Makeup notat | ok |
-| „o pun după ceara de sprâncene ABH Brow Freeze” / „întâi ceara..., apoi pudra” / „Pentru sprâncene folosesc două produse” | `produse_incercate.md`, Rutina de machiaj de zi cu zi | ok |
-| Citatele din comentariul fixat + „Și creionul pe care l-am încercat” | `produse_incercate.md`, Makeup notat | ok |
-| „Pudra asta de sprâncene am notat-o cu 100/10.” (Story) | `produse_incercate.md` | ok |
-| „cu pensula dublă Notino din poză iau cu un capăt ceara și cu celălalt pudra” / „Cu pensula mea ABH ... îmi periez sprâncenele, fără produs.” | `produse_incercate.md`, Pensule de sprancene (confirmat 2026-09-27) | ok |
-| Capatul plat al pensulei Notino langa spranceana (imagine) | care capat e pentru ce nu e confirmat | [DE APROBAT] (marcat corect) |
+| „...pe al treilea îl folosesc doar uneori” / „creionul îl folosesc doar uneori” / „6/10, îl folosesc doar uneori” | `produse_incercate.md`, "Brow Wiz la ea" + Makeup notat | ok |
+| „primii doi pași sunt și în rutina mea zilnică, în aceeași ordine” | `produse_incercate.md`, Rutina zilnica + concluzia ABH | ok |
+| „Notele mele...” + cele 3 citate | `produse_incercate.md`, Makeup notat (citate exacte) | ok |
+| „cu pensula dublă Notino iau cu un capăt ceara și cu celălalt pudra; cu pensula neagră ABH îmi periez sprâncenele, fără produs” | `produse_incercate.md`, Pensule de sprancene (confirmat 2026-09-27) | ok |
+| „Rutina mea pe zone · sprâncene” | serie aprobata, `plan_continut.md` | ok |
+| Capatul plat al pensulei Notino spre spranceana (imagine) | nu e confirmat care capat e pentru ce | [DE APROBAT] (marcat corect) |
