@@ -143,3 +143,46 @@ director. Nimic nu se publica direct.
 **Pasul urmator pentru executant:** dupa ce pozele de referinta ale celor 4 produse sunt in
 `knowledge/poze/`, scrie caruselul in `outputs/carusele/2026-09-28-note-mici.md`, adauga randul in `log.md`
 (draft) si incheie cu o singura propunere: generarea slide-urilor in ChatGPT.
+
+---
+
+## Aviz final
+
+### Aviz final (director, 2026-09-28): `outputs/carusele/2026-09-28-note-mici.md`, runda 3
+
+**Verdict: APROBAT DE DIRECTOR.** Textele de postat raman cum sunt. Verificatorul a dat APROBAT si
+corectorul de logica a dat CLAR, amandoi pe runda 3.
+
+**(1) Intrebarea alternativa ("Pe care dintre cele 4 produse l-ai incerca tu: liner, iluminator, blush sau
+ruj?") e aprobata.** Brief-ul o permitea explicit. Strategic e chiar mai buna decat "da/nu":
+- se raspunde tot dintr-un cuvant;
+- numeste exact produsele, deci respecta regula "Firul caruselului";
+- intoarce mesajul spre public ("nota mica e a mea, tie poate ti se potriveste");
+- raspunsurile ne arata ce produs intereseaza. Asta ajuta la urmatorul "dau note".
+
+Nu e un indemn la cumparare, e o intrebare de gust. Pe slide 2 e o varianta scurtata, dar e aceeasi
+intrebare, deci e ok.
+
+**(2) Slide 6, "Aici nota nu tine doar de preferinta mea, ci si de cat rezista.", e aprobat.** Formularea
+e aleasa de Andreea, iar sursa e citatul "nu rezista foarte bine pe buze". Asa rujul e prezentat cinstit,
+cum cerea brief-ul. Impreuna cu "mai ales" de pe slide 2, mesajul ramane adevarat: la ruj nota nu tine doar
+de potrivire, iar corectorul nu mai are ce prinde.
+
+**(3) Pozele celor 4 produse sunt in `knowledge/poze/`, iar `produse_incercate.md` confirma ca "Le are pe
+toate 4". Blocajul din brief e rezolvat** si nu mai e nevoie de rezerva R. Generarea nu mai asteapta nimic in
+afara de poza ei de referinta pentru fata.
+- Observatie minora, doar in sectiunea de verificare, nu in textele publice: fraza "nu e confirmat daca
+  mai are linerul si blush-ul" e depasita. Orchestratorul o poate actualiza, dar nu blocheaza.
+
+**Ce serveste obiectivul:**
+- Formatul cu cea mai mare rata de like (9,3%) e dus pe carusel.
+- Toate notele si citatele sunt exacte, din `produse_incercate.md`.
+- Slide-ul 2 e util si singur, iar swipe-ul e livrat pe slide 3.
+- Rezumatul e facut pentru salvare.
+
+**Asteptari (raport la ~48h, TikTok):**
+- Reusita = rata de like de cel putin 3,6%.
+- De la 5% in sus, "dau note" revine in fiecare plan. Sub 2,6%, urmatorul "dau note" se face video.
+- Semnal secundar: salvari peste reperul de 3.
+- De cerut Andreei: vizualizari, like, comentarii, salvari, % non-urmaritori si numarul mediu de slide-uri
+  vazute.
