@@ -72,3 +72,22 @@ Bio-ul nou e activ pe profil.
 - **B castiga pe toate ratiile**: like de 6x mai des, salvari de 2,5x, retentie mai mare. Varianta cu experienta ei reala (MUP, analiza tenului) bate mitul general.
 - Ambele raman sub caruselul cu fondul de ten (1.433) si mult sub formatele cu produsele ei reale ("Dau note" 9,3% like).
 - Concluzie de dus in planul nou: **mai mult din ea, mai putin sfat general** — confirma a treia oara aceeasi directie.
+
+## Inchiderea testului A/B — ~48h (screenshot-uri 2026-09-27, 17:26)
+
+| Indicator (TikTok) | A — mit, ~42h | B — experienta ei, ~47h |
+|---|---|---|
+| Vizualizari | 405 | **489** (+21%) |
+| Like-uri | 4 (1,0%) | **8 (1,6%)** |
+| Comentarii | **1** | 0 |
+| Salvari | 1 (0,25%) | **3 (0,6%)** |
+| Urmaritori noi | 0 | **1** |
+| Slide-uri vazute | 1.7 / 7 | **1.9 / 7** |
+| Timp total de redare | 36m26s | **44m32s** |
+
+B pe Instagram (~2,5 zile): 233 vizualizari, 61 spectatori, 6 like, 3 vizite in profil, 0 urmaritori.
+
+**Verdict: B castiga** pe aproape tot (vizualizari, like, salvari, retentie, urmaritori); A are singurul comentariu.
+Ambele fara al doilea val (grafic plat dupa ~5h, mic puseu la ~15-20h). Ambele raman sub caruselul cu fondul de ten
+(1.459) si mult sub formatele cu produsele ei reale ("Dau note" 9,3% like). Directia confirmata a treia oara:
+**experienta ei reala > sfatul general**; carusele-sfat AI raman la 1-2% like.
