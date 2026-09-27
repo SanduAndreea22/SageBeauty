@@ -24,36 +24,33 @@ activ abia dupa ce Andreea il aproba explicit (status trece din "draft" in "apro
 | 5d | poza | Review sincer / rutina | "Rutina mea pe zone: obraji" — contur, blush, iluminator (pudre) | de facut | — |
 | 5e | poza | Review sincer / rutina | "Rutina mea pe zone: buze" — GOSH Lip Liner 9/10, ruj, luciu | de facut | — |
 
-## Plan urmator — draft (director, 2026-09-27)
+## Plan urmator — draft (director, 2026-09-27; refacut la corecturile Andreei)
 
-**Ritm:** ~2 postari de beauty pe saptamana (decizia Andreei: cont personal, job de 8 ore, fara
-presiune) → planul acopera ~4 saptamani: cele 4 episoade ramase din serie + 4 itemi noi, alternate.
-**Platforme:** TikTok + Instagram feed (fara Threads, fara Story). Fara reels (nu se propun).
-**Directia din date:** *mai mult din ea, mai putin sfat general* — confirmata a treia oara (waterproof B >
-A; "Dau note" 9,3% like vs carusele-sfat AI 0,8-1,6%). Fiecare item nou contine produse/note/cifre reale ale ei.
+**Durata:** o saptamana (28 sep – 4 oct), **4-5 postari** (ritmul ales de Andreea). **Platforme:** TikTok +
+Instagram feed (fara Threads, fara Story). Fara reels (nu se propun). Fiecare carusel/poza are si varianta TikTok.
+**Directia din date:** *mai mult din ea, mai putin sfat general* — confirmata a treia oara (waterproof B > A;
+"Dau note" 9,3% like vs carusele-sfat AI 0,8-1,6%). Fiecare item contine produse/note/cifre reale ale ei.
+Postarile personale (calatorii, ganduri) sunt ale ei — nu se planifica, doar li se lasa loc.
 
-### Itemi noi
+| Zi | # | Tip | Categorie | Idee | De ce (date) | Ce trebuie de la Andreea | Status | Brief |
+|---|---|---|---|---|---|---|---|---|
+| Lu 28.09 | 6 | carusel (+ TikTok foto) | Review sincer — **"Dau note"** | "Note mici ≠ produs prost" — produsele notate de ea jos desi le lauda calitatea: ABH Liquid Liner 1/10 ("calitatea e foarte buna", dar nu e fana de eyeliner), Kylie Highlighter 2/10 (prea subtil pentru ea), Rodial Blush Drops 3/10 (culoare frumoasa, nu rezoneaza cu tenul ei), Kylie Not Sorry 5/10 | "Dau note" = cea mai mare rata de like (**9,3%**, 87 / 931); obligatoriu in planul urmator (aprobat 2026-09-23). Unghi nou fata de postarea BelleBox (nu repeta nota, ci explica de ce nota mica e personala) — pozitionarea "spun sincer ce merita si ce nu" (brand.md). | Nimic (note si pareri in `produse_incercate.md`) | draft | — |
+| Mi 30.09 | 5c | poza | Review sincer / rutina | Episodul din serie: "Rutina mea pe zone: ten" (itemul 5c de mai sus, nu se dubleaza) | Seria e in curs (5a publicat 27.09). **Punct de control:** 5a la ~48h (29.09) — daca rata de like ramane ≥3% (nivelul formatelor personale), 5c merge la fel; daca scade la ~1% (carusele-sfat), 5c pune notele ei in prim-plan. | Numele produselor ei de ten neconfirmate (ex: concealer, pudra de fixare — log 2026-09-25, "7 produse fara nume"). Daca nu raspunde, intra rezerva R. | de facut (item 5c) | content_agent/outputs/briefuri/2026-09-25-item-5.md |
+| Jo 01.10 | 7 | carusel (+ TikTok foto) | Mit demontat + experienta ei | "Ten gras, dar deshidratat — analiza tenului meu": mitul "tenul gras nu are nevoie de hidratare", demontat cu cifrele ei (sebum 432 vs 190 medie; hidratare 17 din 25 optim, obrazul stang doar 6; "make up does not stay on long"); coperta = portret cu ea | Waterproof B (cu analiza tenului) a batut A (mit general) la ~48h: like 1,6% vs 1,0%, salvari 3 vs 1, 1 urmaritor vs 0, **489 vs 405** vizualizari; pe IG, B ~224 vizualizari/zi vs ~93 la fondul de ten. Cifrele sunt aprobate pentru public (2026-09-25). | Nimic | draft | — |
+| Sa 03.10 | 8 | poza | Look / machiaj | Portret "wow" cu ea — look cald cu nuantele recomandate pentru ochii ei albastri (maro cald, bronz, piersica — Makeup DNA), fard ridicat spre exterior, fara eyeliner; text scurt ca preferinta a ei + **o intrebare** | Portretul = cel mai bun rezultat pe IG: no-makeup 70 spectatori, 14 aprecieri vs 48 / 4 la carusel; recomandarea raportului din 25.09: portret in fiecare saptamana + intrebare (poza fara intrebare = 0 comentarii). | Nimic | draft | — |
+| Du 04.10 | — | — | Postare personala | **Loc liber pentru o postare personala a ei**, daca vrea (calatorii, ganduri) — agentii nu o planifica | Cont personal (brand.md, 2026-09-25) | — | optional | — |
+| Rezerva | R | carusel (+ TikTok foto) | Intrebare frecventa (din comentarii) | "De ce se aduna fondul peste primer?" (+ "chiar ai nevoie de primer?"): ea pune primerul MUP pe toata fata, iar cu Rare Beauty fara primer "nu se strange si e ok"; Huda Easy Blur 7-8/10, tine ~jumatate de zi la caldura; cauzele tehnice cautate public, cu sursa | Singura intrebare reala din publicul tinta (ten mixt/gras, 24.09), pe caruselul cu cea mai mare distributie (**1.459** vizualizari). Intra in locul lui 5c daca lipsesc produsele — dar nu in aceeasi zi/langa 5c (ambele ating primerul). | Nimic | rezerva | — |
 
-| # | Tip | Categorie | Idee | De ce (date) | Ce trebuie de la Andreea | Status | Brief |
-|---|---|---|---|---|---|---|---|
-| 6 | carusel (+ TikTok foto) | Review sincer — **"Dau note"** | "Dau note skincare-ului meu" — 5 produse cu parere reala in `produse_incercate.md` (Summer Fridays Pink Dew, Tatcha Dewy Skin Cream, Glow Recipe Watermelon Toner, Supergoop Glowscreen, Terre de Mars Reddition); cate un slide per produs: nota mare + o fraza din parerea ei + "il recumpar?" | Formatul cu cea mai mare rata de like: "Dau note BelleBox" **9,3%** (87 / 931) vs carusele-sfat 0,8-1,6%; aprobat pentru planul urmator (2026-09-23). Skincare, nu makeup, ca sa nu se suprapuna cu seria (care acopera makeup-ul ei) si pentru ca brand.md pune accent pe skincare. | O singura intrebare: **nota 1-10** pentru fiecare din cele 5 (parerile exista deja). Varianta de rezerva fara intrebare: "Note mici ≠ produs prost" (ABH liner 1/10, Kylie highlighter 2/10, Rodial blush 3/10 — note deja date). | draft | — |
-| 7 | carusel (+ TikTok foto) | Intrebare frecventa (din comentarii) | "De ce se aduna fondul peste primer?" — raspunsul la comentariul real de pe TikTok; include si "chiar ai nevoie de primer?" (ideile se unesc, nu se dubleaza): ea pune primerul MUP pe toata fata, iar cu Rare Beauty fara primer "nu se strange si e ok"; Huda Easy Blur 7-8/10, tine ~jumatate de zi cand e cald | Singura intrebare reala venita din publicul tinta (ten mixt/gras, 2026-09-24) pe caruselul cu cea mai mare distributie (**1.459** vizualizari); comentariul ileanat25 ("Eu pun mult...") arata ca greselile concrete aduc comentarii. Unghi personal = ce a castigat testul A/B. Cauzele tehnice (baza incompatibila etc.) — cautate public de agent, cu sursa. | Nimic (faptele sunt in knowledge) | draft | — |
-| 8 | carusel (+ TikTok foto) | Mit demontat + experienta ei | "Ten gras, dar deshidratat — analiza tenului meu": mitul "tenul gras nu are nevoie de hidratare", demontat cu cifrele ei (sebum 432 vs 190 medie; hidratare 17 din 25 optim, obrazul stang doar 6; "make up does not stay on long"); coperta = portret cu ea | Waterproof B (cu analiza tenului) a batut A (mit general): like 1,6% vs 1,0%, salvari 3 vs 1, 1 urmaritor vs 0, **489 vs 405** vizualizari; pe IG, B a crescut de ~2x mai repede decat fondul de ten (~224 vs ~93 vizualizari/zi). Portretul cu ea = cel mai bun rezultat pe IG (no-makeup: 70 spectatori, 14 aprecieri vs 48 / 4). Cifrele aprobate public (2026-09-25). | Nimic | draft | — |
-| 9 | — | test (dupa serie) | **Parcat, nu programat:** "Trusa mea de zi cu zi" — se suprapune cu seria 5a-5e (acelasi continut). Se decide dupa 5e: fie recapitularea seriei intr-un singur carusel ("toata rutina, zona cu zona"), fie renuntam. | test — aflam daca un rezumat al seriei aduce salvari (reper: 5 la fondul de ten) | Nimic acum | parcat | — |
+### Idei pentru saptamanile urmatoare (fara ordine fixa)
 
-### Ordinea propusa (serie + itemi noi, alternat, ~2/saptamana)
-
-| Saptamana | Postarea 1 | Postarea 2 | Nota |
-|---|---|---|---|
-| 1 (28 sep – 4 oct) | **5c ten** (poza) | **#7 primer** (carusel) | 5c refoloseste textele din runda 6; de confirmat produsele ei de ten fara nume (ex: concealer, pudra de fixare — vezi log 2026-09-25, "7 produse fara nume"). #7 e gata de facut fara nimic de la ea. Atentie la nerepetare: amandoua ating primerul → 5c pastreaza hook-ul "pudra doar in doua locuri", #7 unghiul "fondul se aduna". |
-| 2 (5 – 11 oct) | **#6 Dau note skincare** (carusel) | **5d obraji** (poza) | #6 dupa ce trimite notele; daca nu, varianta de rezerva. 5d: de aflat produsele de contur/blush/iluminator. |
-| 3 (12 – 18 oct) | **5b ochi** (poza) | **#8 analiza tenului** (carusel) | 5b cand a trimis produsele; propunere de unghi pentru 5b: "machiaj pentru ochi cazuti, fara eyeliner" (Makeup DNA: ochi cazuti, fard in sus spre exterior; ea: eyeliner 1/10) — ideea in asteptare intra aici, nu separat. |
-| 4 (19 – 25 oct) | **5e buze** (poza) | (liber / #9 dupa decizie) | 5e: de aflat rujul si luciul. |
-
-Daca un episod din serie asteapta produse/raspuns, trece in fata urmatorul item gata de facut (#7 sau #8) —
-fara presiune pe Andreea. **Punct de control:** rezultatul lui 5a la ~48h (29 sep) — daca "rutina corecta +
-notele ei" ramane la rata de like a formatelor personale (≥3%), seria continua asa; daca scade la nivelul
-caruselelor-sfat (~1%), episoadele 5c-5e pun notele ei in prim-plan.
+- Seria: **5d obraji**, **5b ochi** (unghi propus: "machiaj pentru ochi cazuti, fara eyeliner" — ideea in asteptare intra aici, nu separat), **5e buze** — fiecare cere numele produselor ei.
+- "Dau note skincare-ului meu" (Summer Fridays, Tatcha, Glow Recipe, Supergoop, Terre de Mars — parerile exista; cere doar notele ei).
+- "Dau note / cele 3 fonduri ale mele comparate" (YSL LN1, Rare Beauty 2, MUP 2 NBW; unghi: textura si cat tin, nu nuanta — nuanta a fost deja postata) — cere parerea/nota la YSL si Rare Beauty.
+- Rutina mea de seara (apa micelara GOSH → toner Glow Recipe → Tatcha) + retinolul folosit de 3 ori pe saptamana desi se recomanda o data (fara rezultate inventate).
+- "Am lasat o aplicatie AI sa-mi analizeze fata" (Makeup DNA) — nu in aceeasi saptamana cu 5b.
+- Rutina de dimineata realista, 1-2 minute, cu job de 8 ore ("vreau o rutina, dar nu-mi iese") — cere SPF-ul folosit acum.
+- "Trusa mea de zi cu zi" — dupa serie, ca recapitulare, doar produsele cu nota 9+.
+- Rezerva R (primer), daca nu se foloseste saptamana asta.
 
 ## Istoric planuri anterioare
 
