@@ -18,7 +18,9 @@ Citire (provizorie, <24h):
 - Poza singulara: ~3,7 s de vizionare — oamenii vad imaginea si dau mai departe; valoarea (cei 3 pasi) e in caption/
   comentariul fixat, pe care cei mai multi nu le citesc. Pe imagine nu apare nicio intrebare.
 - Publicul testat e mai matur decat de obicei (35+ = 54%, fata de ~25% la caruselele anterioare) → potrivire mai slaba.
-- **Tipar pe toate postarile:** cele doua postari cu like-uri mari ("Dau note" 9,3%, haul 3,6%) sunt **video, filmate de
-  ea, cu produsele reale**; toate imaginile generate AI (carusele, poza) stau la 0,3-1,8%. Ipoteza de testat: aspectul
-  AI "prea perfect" scade increderea/atasamentul pe TikTok.
+- ~~Ipoteza "AI vs real"~~ — **infirmata de Andreea (2026-09-27):** postarea "Dau note" BelleBox (9,3% like) e
+  facuta tot cu AI. Deci aspectul AI nu explica diferenta. Ce o deosebeste: **formatul** (note 1-10 pe multe produse,
+  parere scurta si sincera la fiecare = judecata/clasament, usor de urmarit si de contrazis), prezentare video/slideshow
+  cu muzica, si **timpul** (postata 2026-09-04 — a strans like-uri timp de ~3 saptamani, fata de <48h la cele noi).
+  Comparatiile corecte se fac la aceeasi varsta a postarii.
 - Decizia la ~48h.
