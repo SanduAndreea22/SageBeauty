@@ -1,4 +1,12 @@
-# Poza — Rutina mea pe zone · sprâncene: rutina corectă, pas cu pas (item #5a din plan) — runda 4
+# Poza — Rutina mea pe zone · sprâncene: rutina corectă, pas cu pas (item #5a din plan) — runda 5
+
+> **Runda 5 (2026-09-27), doar corecturile cerute:**
+> - Verificator (RESPINS): caption-ul TikTok e redus la 2 propozitii (pasii + ordinea ei, apoi
+>   intrebarea da/nu); linia de verificare e corectata.
+> - Corector (NECLAR): "la începutul sprâncenei" in loc de "în față"; "Anastasia Beverly Hills (ABH)"
+>   la prima aparitie pe IG si TikTok, iar pe Threads "Anastasia Beverly Hills"; Story cu "Scrie-mi
+>   «da» sau «nu»". Nu am adaugat nimic la citatul Brow Wiz.
+> - Restul e neschimbat fata de runda 4.
 
 > Item #5a din `context/plan_continut.md`. Rescris complet dupa **runda 2 a brief-ului**
 > (`outputs/briefuri/2026-09-27-item-5a-sprancene.md`), in urma schimbarii de directie a Andreei ("o
@@ -36,13 +44,13 @@ PROMPT DE POZA (gata de copy-paste in ChatGPT, cu cele 5 poze atasate in ordinea
 Nu schimba trăsăturile feței: fața este exact cea din poza 1 (ochi albaștri, păr blond, ten deschis-mediu), fără nicio modificare a formei ochilor, a nasului, a frunții sau a structurii sprâncenelor. Din pozele atașate folosește doar obiectele numite aici, reproduse fidel (formă, culoare, material, logo), și ignoră orice altceva apare în ele: din poza 2 doar borcanul ABH Brow Freeze, din poza 3 doar paleta ABH Brow Powder Duo, din poza 4 doar creionul ABH Brow Wiz, din poza 5 ambele pensule. Pe ambalaje nu apare niciun alt cod, număr sau text în afara celor scrise aici și nu se adaugă niciun alt produs sau obiect. O singură imagine, nu colaj. Fotografie ultrarealistă, format vertical 4:5, împărțită în două zone clare. Sus, pe aproximativ două treimi din imagine: prim-plan strâns pe zona sprâncenei; aceeași tânără din poza 1 stă la o măsuță de machiaj, întoarsă trei sferturi spre stânga, spre o fereastră care nu se vede în cadru; cadrul prinde fruntea, o sprânceană și ochiul de sub ea, tâmpla și o parte din obraz; fața ocupă partea dreaptă, iar în stânga-sus se vede doar un perete neted, crem-piersică, ușor estompat. Pielea are textura naturală a pielii reale: pori vizibili pe frunte și pe obraz, fire fine de puf pe tâmplă, mici imperfecțiuni și nuanțe naturale de culoare, o ușoară asimetrie a feței, fără finish plastic, netezit sau airbrushed. Părul blond e dat pe spate și prins lejer la ceafă, cu câteva fire subțiri libere lângă tâmplă, ca fruntea și sprânceana să rămână libere. Sprânceana arată rezultatul complet: fire periate în sus și fixate (efectul unei ceri transparente, fire individuale vizibile, nelipite într-o masă), umplute natural cu pudră maro cenușie (ash brown), o nuanță mai deschisă la începutul sprâncenei și una puțin mai închisă de la arc spre coadă, estompat, cu câteva fire fine definite discret în zonele rare, fără contur desenat și fără margini dure. Restul machiajului e discret: ten uniform cu textura vizibilă, o urmă foarte fină de fard piersică-cald pe pleoapa mobilă, fără eyeliner, gene doar ușor curbate. Mâna ei dreaptă ține lângă sprânceană pensula dublă Notino din poza 5 (mâner metalic argintiu, subțire și lucios, cu „NOTINO” scris cu litere albe de-a lungul lui; la un capăt o pensulă mică și plată cu fire scurte deschise la culoare, alb-gri, la celălalt o periuță spirală neagră), cu capătul plat spre sprânceană, într-un gest ușor pe direcția firelor, fără produs vizibil pe pensulă; unghii scurte, naturale, cu ojă nude transparentă. Ca îmbrăcăminte se vede doar umărul și marginea gulerului unui pulover tricotat fin, caramel-camel, cu guler rotund și ochiuri vizibile. Jos, pe aproximativ o treime din imagine: marginea unei măsuțe din lemn deschis, în prim-plan, mai aproape de obiectiv și ușor neclară, cu exact trei produse așezate pe un singur rând, cu spații egale, de la stânga la dreapta: 1) borcanul ABH Brow Freeze din poza 2, închis — borcan mic, rotund, transparent-mat, cu ceara transparentă vizibilă prin pereți și capac rotund auriu-roze lucios pe care scrie doar „ANASTASIA” și dedesubt „BEVERLY HILLS”, cu litere negre; 2) paleta ABH Brow Powder Duo din poza 3, deschisă — compact rotund negru lucios, cu oglinda rotundă din capac ridicată în spate și cele două jumătăți de pudră mată vizibile, stânga maro-taupe mai deschis, dreapta maro-cenușiu mai închis; 3) creionul ABH Brow Wiz din poza 4 — creion subțire, negru, cu vârful fin retras, pe care scrie „BROW WIZ” cu litere auriu-roze și „ANASTASIA BEVERLY HILLS” cu litere auriu-roze, ca în poză. În fața celor trei produse, culcată orizontal, stă pensula neagră ABH din poza 5 — mâner negru, subțire și lucios, cu periuță spirală neagră la un capăt și cu „ANASTASIA BEVERLY HILLS” scris cu litere auriu-roze pe mâner. Lângă fiecare produs, puțin deasupra lui, stă o cifră mică într-un cerc crem cu contur fin terracotta și cifra scrisă în terracotta: 1 lângă borcan, 2 lângă paletă, 3 lângă creion; fără nume de pași și fără săgeți. Pe măsuță nu mai e nimic altceva: nicio cană, nicio floare, niciun alt produs. Lumină naturală de dimineață dinspre fereastra din stânga, caldă și moale, care cade lateral pe sprânceană și pe produse și scoate în evidență fiecare fir și textura pudrei, cu umbre moi spre dreapta; paletă caldă de crem, piersică, caramel și maro; aspect de viață reală, ca o poză făcută acasă, nu de reclamă. Text peste imagine, doar în zona liniștită a peretelui din stânga-sus, fără să atingă sprânceana, ochiul, mâna sau produsele: sus, un rând mic, subțire, cu litere sans-serif terracotta cald: „Rutina mea pe zone · sprâncene”; dedesubt, pe două rânduri, cu litere sans-serif îngroșate, maro-roșcat închis, destul de mari ca să se citească pe telefon: „Rutina corectă de sprâncene are 3 pași, iar pe al treilea îl folosesc doar uneori.” Scrie cu diacritice corecte, exact textul dat, fără alte cuvinte; textul ocupă cel mult o treime din imagine. Stil ultrarealist, foarte detaliat, rezoluție 4K, minimum de elemente în fundal, 4:5.
 
 TEXT SCURT PENTRU DESCRIERE (Instagram) — HOOK: curiozitate
-Rutina corectă de sprâncene are 3 pași, iar pe al treilea îl folosesc doar uneori. După ghidul ABH: ceara Brow Freeze, pudra Brow Powder Duo, apoi creionul Brow Wiz pentru detalii, doar dacă e nevoie; primii doi pași sunt și în rutina mea zilnică, în aceeași ordine. Tu folosești și creion la sprâncene? 🤎
+Rutina corectă de sprâncene are 3 pași, iar pe al treilea îl folosesc doar uneori. După ghidul Anastasia Beverly Hills (ABH): ceara Brow Freeze, pudra Brow Powder Duo, apoi creionul Brow Wiz pentru detalii, doar dacă e nevoie; primii doi pași sunt și în rutina mea zilnică, în aceeași ordine. Tu folosești și creion la sprâncene? 🤎
 
 #sprancene #rutinasprancene #anastasiabeverlyhills
 
 VARIANTA TIKTOK (aceeasi imagine, photo mode):
 Titlu: Rutina corectă de sprâncene are 3 pași, iar pe al treilea îl folosesc doar uneori.
-Caption: Pașii, după ghidul ABH: 1. ceara Brow Freeze, cu firele periate în sus; 2. pudra Brow Powder Duo, nuanța deschisă în față și cea închisă de la arc spre coadă; 3. creionul Brow Wiz pentru detalii, doar dacă e nevoie. Primii doi pași sunt și în rutina mea zilnică, în aceeași ordine. Tu folosești și creion la sprâncene? Scrie „da” sau „nu” 👇
+Caption: Pașii, după ghidul Anastasia Beverly Hills (ABH): 1. ceara Brow Freeze, cu firele periate în sus; 2. pudra Brow Powder Duo, nuanța deschisă la începutul sprâncenei, cea închisă de la arc spre coadă; 3. creionul Brow Wiz pentru detalii, doar dacă e nevoie, iar primii doi pași sunt și în rutina mea zilnică, în aceeași ordine. Tu folosești și creion la sprâncene, „da” sau „nu”? 👇
 Hashtag-uri: #sprancene #rutinasprancene #pudrasprancene #anastasiabeverlyhills #makeupromania
 Comentariu fixat (il scrii tu imediat dupa publicare si il fixezi):
 Notele mele pentru produsele din poză:
@@ -55,11 +63,11 @@ Sunet: instrumental calm, acustic, de dimineata, volum mic, fara voce peste text
 Test de cautare (optional): titlul si caption-ul contin "sprâncene", iar hashtag-urile acopera "rutina sprancene" si "pudra sprancene". La ~48h verifica in statistici daca apar vizualizari din "Cautare".
 
 VARIANTA THREADS:
-Text: Rutina corectă de sprâncene, după ghidul ABH, are 3 pași: ceara, pudra și, doar dacă e nevoie, creionul pentru detalii; primii doi sunt și în rutina mea zilnică, iar creionul îl folosesc doar uneori. Voi folosiți și creion la sprâncene?
+Text: Rutina corectă de sprâncene, după ghidul Anastasia Beverly Hills, are 3 pași: ceara, pudra și, doar dacă e nevoie, creionul pentru detalii; primii doi sunt și în rutina mea zilnică, iar creionul îl folosesc doar uneori. Voi folosiți și creion la sprâncene?
 Imagine: aceeasi poza (optional). Fara hashtag-uri.
 
 SHARE IN STORY (Instagram, obligatoriu):
-Dupa publicare, distribuie postarea in Story cu un singur rand de text: „Tu folosești și creion la sprâncene? Pașii sunt în postare.” (fara alte sticker-e).
+Dupa publicare, distribuie postarea in Story cu un singur rand de text: „Tu folosești și creion la sprâncene? Scrie-mi «da» sau «nu». Pașii sunt în postare.” (fara alte sticker-e).
 
 **Verifica dupa postare ca descrierea a aparut pe fiecare platforma** (Instagram, TikTok, Threads).
 
@@ -100,8 +108,8 @@ Fraze la persoana I / despre Andreea, cu sursa:
 | „Rutina mea pe zone · sprâncene” | imagine | seria aprobata in `plan_continut.md`; fara numar | ok |
 | „Notele mele...” + cele 3 citate (Brow Freeze, Powder Duo, Brow Wiz) | TikTok (comentariu fixat) | `produse_incercate.md`, Makeup notat, citate exacte (Brow Wiz prescurtat cu "..." ca in brief, fara cuvinte schimbate). 6/10 = "pentru mine nu este indispensabil", nu critica | ok |
 | „cu pensula dublă Notino iau cu un capăt ceara și cu celălalt pudra; cu pensula neagră ABH îmi periez sprâncenele, fără produs” | TikTok (comentariu fixat) | `produse_incercate.md`, "Pensule de sprancene" (confirmat 2026-09-27); nu spune care capat pentru ce | ok |
-| Pasii 1-2-3 (firele periate in sus; nuanta deschisa in fata, cea inchisa de la arc spre coada; creion pentru detalii, doar daca e nevoie) | IG, TikTok, Threads, imagine | ghidurile ABH (`produse_incercate.md`), scrise ca "pașii, după ghidul ABH", nu ca "eu fac asa" | ok |
-| „Tu folosești și creion la sprâncene? Pașii sunt în postare.” | Story | intrebare, nu afirmatie despre ea | ok |
+| Pasii 1-2-3 (firele periate in sus; nuanta deschisa la inceputul sprancenei, cea inchisa de la arc spre coada; creion pentru detalii, doar daca e nevoie) | IG, TikTok, Threads, imagine | ghidurile ABH (`produse_incercate.md`), scrise ca "după ghidul Anastasia Beverly Hills", nu ca "eu fac asa" | ok |
+| „Tu folosești și creion la sprâncene? Scrie-mi «da» sau «nu». Pașii sunt în postare.” | Story | intrebare, nu afirmatie despre ea | ok |
 | „Eu pe al treilea îl sar.” (din brief) | nicaieri | contrazice "uneori folosesc, alteori nu" | respins, nefolosit |
 | Capatul plat al pensulei Notino spre spranceana | imagine | care capat pentru ce nu e confirmat | [DE APROBAT] |
 
@@ -117,10 +125,14 @@ Puncte verificate:
 - **Un singur mesaj:** 3 pasi (ceara → pudra → creion optional), iar primii doi sunt si in rutina ei.
 - **Intrebare:** da/nu, raspuns dintr-un cuvant, legata de pasul optional si de nota 6/10. Apare pe
   TikTok, Threads, IG si in Story.
-- **IG:** 3 propozitii, 1 emoji, 3 hashtag-uri. **TikTok (§5b):** titlu = hook, caption cu pasii 1-2-3,
-  ordinea ei, intrebarea si indemnul, 1 emoji, 5 hashtag-uri, tip de sunet, comentariu fixat cu notele,
-  pensulele si sursa. **Threads (§5c):** 2 propozitii, fara emoji si fara hashtag-uri. **Story:** un
-  singur rand. **§5d:** amintirea despre descriere e prezenta.
+- **IG:** 3 propozitii, 1 emoji, 3 hashtag-uri; "Anastasia Beverly Hills (ABH)" e scris complet la
+  prima aparitie. **TikTok (§5b):** titlu = hook. Caption-ul are **2 propozitii** (runda 5): pasii 1-2-3
+  + ordinea ei, apoi intrebarea cu „da” sau „nu”. In plus: 1 emoji, 5 hashtag-uri, tip de sunet,
+  comentariu fixat cu notele, pensulele si sursa. "ABH" e explicat la prima aparitie, iar pasul 2 spune
+  "la începutul sprâncenei". Citatul Brow Wiz nu e completat cu nimic (fara "adică ceara și pudra").
+  **Threads (§5c):** 2 propozitii, cu "Anastasia Beverly Hills" scris complet, fara emoji si fara
+  hashtag-uri. **Story:** un rand care spune unde se raspunde ("Scrie-mi «da» sau «nu»").
+  **§5d:** amintirea despre descriere e prezenta.
 - **Imagine (§4):** 4:5, 4K, ultrarealist, o singura imagine pe doua zone, trasaturi neschimbate,
   textura reala a pielii, fara eyeliner, pulover caramel-camel (diferit de pozele recente, fara 5a).
   Apar doar cele 3 produse reale + 2 pensule, fiecare cu poza ei de referinta si descris dupa poza
@@ -130,6 +142,9 @@ Puncte verificate:
 - **Plan (§6):** idee din `plan_continut.md` (#5a) + brief runda 2. Randul existent din log e actualizat
   (nu dublat), Status draft. Itemul nu e marcat "facut".
 
-Verificare: ✅ toate punctele. Un singur element e [DE APROBAT]: capatul pensulei Notino din imagine.
+Verificare (runda 5): ✅ punctele de mai sus, inclusiv punctul picat in runda 4: caption-ul TikTok
+avea 4 propozitii, iar acum are 2, conform §5b. Au trecut si cele 3 clarificari cerute de corector
+(inceputul sprancenei, ABH explicat, Story). Nu am rulat independent verificatorul si corectorul pe
+runda 5: ele confirma. Un singur element e [DE APROBAT]: capatul pensulei Notino din imagine.
 
 **Pasul urmator:** generezi imaginea in ChatGPT cu cele 5 poze de referinta, in ordinea din lista de sus.
