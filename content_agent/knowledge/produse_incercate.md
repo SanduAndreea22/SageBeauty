@@ -44,7 +44,7 @@ parerea/experienta pe loc si se adauga in tabelul de mai jos.
 | Lip Butter Balsam, Baby Pink | NL Beauty | Balsam buze | ∞/10 | Acest lip butter este tot ce am nevoie. Hidrateaza extraordinar, lasa buzele moi si catifelate si are o nuanta delicata, exact cum imi place. Il folosesc zilnic si chiar se simte diferenta. |
 | Blush Drops, Apricot Sorbet | Rodial | Blush lichid | 3/10 | Culoarea Apricot Sorbet este foarte frumoasa si intensa, exact cum promite. Totusi, nu rezoneaza cu tenul meu, desi imi place efectul si textura produsului. Probabil se potriveste mai bine altor tonuri de ten. |
 | Brow Powder Duo, Ash Brown | Anastasia Beverly Hills | Pudra sprancene | 100/10 | Initial nu mi-a placut deloc culoarea. Dupa prima aplicare insa... m-am indragostit de ea. Se potriveste mult mai bine decat ma asteptam si imi place enorm cum arata pe sprancene. |
-| Brow Freeze | Anastasia Beverly Hills | Gel fixare sprancene | 100/10 | Cel mai bun produs pentru sprancene pe care l-am incercat pana acum. Fixeaza perfect firele, le mentine in forma toata ziua si ofera un aspect natural, ordonat si ingrijit. Face exact ce promite si chiar mai mult. Un produs pe care il voi cumpara din nou. |
+| Brow Freeze | Anastasia Beverly Hills | Ceara de sprancene (Brow Styling Wax) | 100/10 | Cel mai bun produs pentru sprancene pe care l-am incercat pana acum. Fixeaza perfect firele, le mentine in forma toata ziua si ofera un aspect natural, ordonat si ingrijit. Face exact ce promite si chiar mai mult. Un produs pe care il voi cumpara din nou. |
 | Lip Stain | GOSH | Lip stain | 8/10 | Un lip stain foarte bun, cu o culoare intensa si rezistenta buna pe buze. Ofera un efect natural si se aplica usor. Imi place rezultatul si il folosesc cu drag. |
 | Black Lash Conditioner (Soin Cils Noir Le Booster) | Huygens Paris | Tratament gene | 8.7/10 | Un produs foarte bun pentru ingrijirea genelor. Il folosesc constant si chiar se vede diferenta. Genele arata mai sanatoase, mai puternice si mai definite. Usor de aplicat si potrivit pentru utilizare zilnica. |
 | Lip Liner 2 in 1, Caramel Toffee | GOSH | Creion buze + ruj | 9/10 | Imi place foarte mult acest produs. Culoarea Caramel Toffee este perfecta pentru look-uri de zi cu zi, este usor de folosit si foarte practic fiind 2 in 1. Ofera un contur frumos si rezista bine pe buze. |
@@ -80,11 +80,11 @@ De retinut pentru continut: trei branduri, trei sisteme diferite de denumire a n
 
 ## Rutina de machiaj de zi cu zi (Andreea, 2026-09-25)
 
-Ordinea ei obisnuita: primer → fond de ten → concealer (adaugat 2026-09-25) → gel sprancene → pudra sprancene → contur → blush →
+Ordinea ei obisnuita: primer → fond de ten → concealer (adaugat 2026-09-25) → ceara de sprancene (Brow Freeze) → pudra sprancene → contur → blush →
 iluminator → pudra de fixare → creion de buze → ruj → luciu. **Uneori:** fard de ochi, setting spray.
 Ea nu stie sigur daca ordinea e buna — subiect real pentru itemul #5 ("ordinea corecta de aplicare").
 Produse confirmate pe pasi: primer MUP (sau Huda Easy Blur), fond MUP 2 NBW / Rare Beauty 2 / YSL LN1,
-ABH Brow Freeze (gel), ABH Brow Powder Duo Ash Brown, GOSH Lip Liner 2 in 1 Caramel Toffee, Natasha
+ABH Brow Freeze (ceara), ABH Brow Powder Duo Ash Brown, GOSH Lip Liner 2 in 1 Caramel Toffee, Natasha
 Denona Mini Palette (fard). **Pudra de fixare o pune doar pe frunte si pe partea de jos a obrazului** — nu peste zonele cu contur, blush sau iluminator (Andreea, 2026-09-26). Deci ordinea ei (pudra de fixare dupa contur/blush/iluminator) e corecta pentru tehnica ei, nu o greseala. Contur, blush si iluminator sunt **pudre** (2026-09-25; produsele exacte nu sunt numite). **Neconfirmate inca:** pudra de fixare, ruj,
 luciu, setting spray — se intreaba inainte de a le pune in imagine.
 
