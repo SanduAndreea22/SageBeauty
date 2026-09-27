@@ -25,7 +25,7 @@ Incarci **4 poze**, exact in ordinea asta, pentru ca promptul se refera la ele p
 1. **Poza ta de referinta** (fata ta, cea pe care o folosesti mereu), pentru trasaturi.
 2. `content_agent/knowledge/poze/abh-brow-powder-duo-deschis.jpg`: paleta deschisa, cu cele doua nuante si oglinda.
 3. `content_agent/knowledge/poze/abh-brow-freeze-deschis.jpg`: borcanul transparent cu ceara si capacul auriu-roze "Anastasia Beverly Hills".
-4. `content_agent/knowledge/poze/pensule-sprancene-notino-abh.jpg`: pensulele. Din poza asta se foloseste **doar pensula argintie Notino**. Daca vrei sa fii sigura, decupeaz-o inainte, ca pensula neagra ABH sa nu apara deloc.
+4. `content_agent/knowledge/poze/pensule-sprancene-notino-abh.jpg`: pensulele. Promptul ii spune lui ChatGPT sa foloseasca din ea **doar pensula argintie Notino**, iar pensula neagra ABH sa nu apara. Tu nu trebuie sa modifici nimic la poza.
 
 **Nu incarca** `abh-brow-powder-duo-ash-brown-si-brow-wiz.jpg`, pentru ca in ea e si Brow Wiz, iar Brow
 Wiz nu trebuie sa apara in imagine. Nu incarca nici `abh-brow-freeze-eticheta.jpg`: eticheta e pe fundul
