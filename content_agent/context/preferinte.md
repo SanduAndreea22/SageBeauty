@@ -22,7 +22,7 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-09-25] [toate imaginile] — Andreea: "vreau sa fie produsele reale". Produsele cosmetice din imagini sunt produsele ei reale (poza de referinta in ChatGPT), nu generice fara brand. Aplicat in `identitate_vizuala.md` si `verificare.md`. Coincide cu datele: postarile cu produsele ei reale au rata de like de 4-11 ori mai mare.
 - [2026-09-26] [stories] — Andreea a aprobat: standardul e doar share-ul postarii in Story, cu o fraza scurta peste; setul complet (sondaj/quiz, poze noi) doar la cererea ei. Setul a ramas nefolosit de doua ori; share-ul simplu a mers (57 spectatori IG la waterproof B). Aplicat in `prompts/instagram_stories_prompt.md`.
 - [2026-09-27] [toate] — Andreea: "de ce ma intrebi pe mine... nu poti cauta tu?". Ce se poate afla public (cum se foloseste un produs/o pensula, ce e un produs) agentul cauta singur pe web si scrie ca informatie generala, cu sursa. Pe Andreea o intreaba doar ce nu se poate afla altfel: parerea ei, nota, ce foloseste efectiv.
-- [2026-09-27] [toate] — Andreea: "nu mai fa pentru Threads si nici pentru Instagram". Livrarea e doar pentru TikTok (titlu, caption, hashtag-uri, sunet, comentariu fixat). Fara caption IG, Threads, share in Story. Aplicat in toate prompts/, agentii, verificare.md, CLAUDE.md, unelte.md.
+- [2026-09-27] [toate] — Andreea: "nu mai fa pentru Threads" si "nu mai fa pentru Story Instagram"; confirmat apoi: **TikTok + Instagram feed**. Livrare: TikTok (titlu, caption, hashtag-uri, sunet, comentariu fixat) + caption Instagram. Fara Threads, fara Story (inlocuieste standardul "share in Story" din 2026-09-26). Aplicat in prompts/, agenti, verificare.md, CLAUDE.md, unelte.md.
 
 ## Format unei intrari
 

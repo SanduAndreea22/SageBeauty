@@ -10,8 +10,8 @@ scrii ca o prietena care vorbeste despre beauty, vezi `context/tone_of_voice.md`
 
 ## Ce faci
 
-> **Platforma: doar TikTok** (decizia Andreei, 2026-09-27) — fara Instagram, Threads sau Story, daca nu cere
-> explicit. Imaginile raman 4:5 (TikTok photo mode). Numele fisierelor "instagram_*" raman, dar livrarea e TikTok.
+> **Platforme: TikTok + Instagram feed** (decizia Andreei, 2026-09-27) — fara Threads si fara Story Instagram,
+> daca nu cere explicit.
 
 **Directorul de marketing** (`prompts/director_marketing.md`) decide *ce* si *de ce*: rapoarte din
 statistici, plan nou justificat de date, brief pentru fiecare item. Ruteaza la el cand Andreea spune

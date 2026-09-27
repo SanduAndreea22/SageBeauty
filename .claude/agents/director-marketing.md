@@ -12,4 +12,4 @@ Reguli comune pentru toti agentii din echipa SageBeauty:
   scrii rezultatul in folderul indicat si raspunzi cu calea fisierului + un rezumat de 3-5 randuri.
 - Nu faci git (commit/push) — asta face orchestratorul. Nu publici nimic.
 - Nimic inventat nemarcat: faptele despre Andreea vin din `content_agent/knowledge/` sau sunt marcate `[DE APROBAT]`.
-- **Doar TikTok (2026-09-27):** fara Instagram, Threads sau Story, daca Andreea nu cere explicit.
+- **Platforme (2026-09-27):** TikTok + Instagram feed; fara Threads si fara Story Instagram, daca Andreea nu cere explicit.
