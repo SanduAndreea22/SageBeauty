@@ -111,6 +111,16 @@ Brow Wiz Soft Brown), `abh-brow-powder-duo-deschis.jpg` (paleta deschisa: doua n
 `abh-brow-freeze-eticheta.jpg`. **Atentie la denumire:** pe eticheta, Brow Freeze e **"Brow Styling Wax"** —
 ceara de sprancene (8 g), nu gel. In texte: "ceara de sprancene" / "Brow Freeze".
 
+## Rutina corecta de sprancene cu produsele ei — dupa ABH (cautat 2026-09-27)
+
+Andreea vrea "o rutina corecta, nu neaparat ce folosesc eu" (2026-09-27). Sursa: ghidurile oficiale Anastasia Beverly
+Hills — "How to Use Brow Freeze", "How to use Brow Powder Duo", "Rediscover Your Brow Routine" (anastasiabeverlyhills.com):
+1. **Brow Freeze (ceara) primul:** se perie firele in sus, cu miscari continue, apasand usor cat se fixeaza; foarte putin produs.
+2. **Brow Powder Duo:** umple zonele rare; nuanta mai deschisa in fata sprancenei, cea mai inchisa de la arc spre coada, estompat.
+3. **Brow Wiz (creion):** detalii si definire in zonele rare, la final ("add extra definition as desired").
+(Periuta spirala — la ea pensula ABH, fara produs — estompeaza/perie; informatie generala.)
+Concluzie: **ordinea ei (ceara → pudra) e exact cea recomandata de brand**; rutina corecta completa adauga Brow Wiz ca pas 3.
+
 ## Experiente reale in afara tabelelor
 
 - **Niciun fond de ten nu i-a crapat pana acum** (Andreea, 2026-09-25). Problema ei reala e sebumul
