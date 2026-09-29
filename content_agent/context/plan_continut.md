@@ -9,7 +9,7 @@ activ abia dupa ce Andreea il aproba explicit (status trece din "draft" in "apro
 
 ## Status plan
 
-- **PLAN ACTUALIZAT 2026-09-29 (director) — DRAFT, asteapta aprobarea Andreei.** Cerut de ea: „hai sa actualizam tot planul... ce a mai ramas de facut”, cu **3 postari** pentru restul saptamanii 30.09–04.10, dupa noile reguli. Pana aproba, ramane in vigoare planul aprobat din 2026-09-27 pentru itemii deja publicati; cei 3 itemi noi de mai jos NU se executa inainte de "aprob".
+- **PLAN ACTUALIZAT 2026-09-29 (director) — APROBAT de Andreea (2026-09-29: „Aprob planul de mai sus”) pentru cele 3 postari si zilele lor. Ramane DESCHIS (neraspuns inca): alegerea postarii personale de duminica (Kong / ChatGPT / pijamale) si „cald sau rece” la Makeup DNA.** Cerut de ea: „hai sa actualizam tot planul... ce a mai ramas de facut”, cu **3 postari** pentru restul saptamanii 30.09–04.10, dupa noile reguli. Pana aproba, ramane in vigoare planul aprobat din 2026-09-27 pentru itemii deja publicati; cei 3 itemi noi de mai jos NU se executa inainte de "aprob".
 - **Seria "Rutina mea pe zone" (5a-5e):** 5a publicat; 5b, 5c, 5d, 5e raman in "Idei" (vezi jos), nu in saptamana asta.
 - **Glow Diary (APROBAT de Andreea, 2026-09-29):** link in bio (actiune imediata) + postarea #11 la inceputul saptamanii urmatoare (05.10+).
 
@@ -25,7 +25,7 @@ activ abia dupa ce Andreea il aproba explicit (status trece din "draft" in "apro
 8. **Ritm:** 4-5 postari/saptamana ca tinta generala; **saptamana asta 3** (alegerea ei). Mix ~80% beauty / ~20% personal; niciodata doua personale la rand; beauty de preferinta cu ea in el.
 9. Nimic inventat: orice fraza personala noua = `[DE APROBAT]`. Ascult exact ce cere ea (banner `preferinte.md`): o intrebare scurta cand nu e clar, apoi execut.
 
-## Plan actualizat — DRAFT (saptamana 30.09-04.10, 3 postari)
+## Plan actualizat — APROBAT 2026-09-29 (saptamana 30.09-04.10, 3 postari)
 
 **Directia din date:** *mai mult din ea, mai putin sfat general* (waterproof B > A; „Dau note” 9,3% like vs carusele-sfat 0,8-1,6%). Ambele carusele beauty de mai jos sunt cu fata ei pe coperta, exact testul aprobat, dupa ce #6 a avut 1,5 / 8 slide-uri si ~2,7 s pe vizualizare (`rapoarte/2026-09-29-note-mici-17h.md`).
 
