@@ -37,6 +37,16 @@ https://glowdiary.pythonanywhere.com/ — **"glow diary by Deea"**, facut de And
 - Footer: "Real products. My honest take." + link Instagram.
 - Exemplu: Supergoop Glowscreen SPF 30 — 5 stele, îl recumpără, 61 lei, cumparat de la Sephora; textul
   "Parerea mea" e acelasi ca in `produse_incercate.md` (consecvent).
+**Povestea Glow Diary (confirmata de Andreea, 2026-09-29 — "Uite poveste glow Diary", textele de pe site):**
+- "Eu sunt Andreea. Makeup-ul a început ca o pasiune. Glow Diary este locul în care am început să o păstrez."
+- "Îmi place să descopăr produse noi, să le încerc, să văd cum se comportă în realitate și, mai ales, să îmi formez propria părere despre ele."
+- "Pentru că părerea mea începe după ce apăs „cumpără”."
+- "Nu aleg produsele dintr-un catalog ca să le descriu. Le aleg pentru că mă atrag, le cumpăr, le folosesc și apoi îți spun ce am descoperit."
+- "Nu încerc să spun că un produs este „cel mai bun”. Îți spun ce mi-a plăcut, ce nu mi-a plăcut și dacă eu l-aș mai cumpăra."
+- "Un review bun [...] înseamnă să știi cum s-a simțit produsul în viața reală."
+- "Glow Diary este, până la urmă, jurnalul meu de beauty." / "Produsele mele. Experiențele mele. Părerea mea. 💗"
+Se pot cita in postari (sunt cuvintele ei, publice pe site).
+
 - **Legatura cu contul:** aceeasi pozitionare ca SageBeauty ("spun sincer ce merita si ce nu", `brand.md`)
   si acelasi format ca "Dau note" (cel mai bun format al ei).
 - Andreea (2026-09-29): design-urile Figma **pot aparea** pe cont; daca sa apara si ca face site-uri

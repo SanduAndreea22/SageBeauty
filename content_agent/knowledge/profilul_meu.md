@@ -22,6 +22,8 @@
   cumpăr și le testez.
 - Fiecare produs are sigiliul „Tested by Deea”, nota mea, „Îl recumpăr?” și părerea mea. Cititoarele
   pot lăsa părerea lor fără cont.
+- **Povestea mea:** „Makeup-ul a început ca o pasiune. Glow Diary este locul în care am început să o păstrez.”
+  „Părerea mea începe după ce apăs «cumpără».” Textele complete, confirmate, sunt în `knowledge/despre_mine.md`.
 - Făcut de mine. → `knowledge/despre_mine.md`, capturi în `knowledge/poze/glowdiary/`
 
 ## Pielea și trăsăturile mele
@@ -100,7 +102,6 @@
 
 ## De completat (`[DE APROBAT]`)
 
-- De ce am făcut Glow Diary (povestea mea).
 - Poza de la „Despre” pe Glow Diary (AI sau reală, o schimb?).
 - Cu cine am fost la Kong, ce mi-a plăcut.
 - Ce e adevărat din „Cum mă vezi?” (Lana Del Rey, pastele cu sos alb etc.).
