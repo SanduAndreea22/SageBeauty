@@ -166,3 +166,6 @@ se publica direct.
 **Pasul urmator pentru executant:** scrie caruselul in `outputs/carusele/2026-09-30-skincare-fara-diferenta.md` (5 slide-uri,
 prompturi complete, caption IG + varianta TikTok + IG-crestere + alt text), adauga randul in `log.md` (draft, hook Confesiv) si
 marcheaza itemul in plan. Incheie cu o singura propunere: aprobarea celor trei fraze `[DE APROBAT]`.
+
+
+> **Actualizare 2026-09-29 (Andreea): cele 5 produse au fost CUMPĂRATE de ea.** Sloganul „Nu iau bani ca să spun că-mi place.” de la slide 4 e OK și poate rămâne. Fraza „Mă așteptam să simt ceva.” (slide 3) rămâne `[DE APROBAT]`.
