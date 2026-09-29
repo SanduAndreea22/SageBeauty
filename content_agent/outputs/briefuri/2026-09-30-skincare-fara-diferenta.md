@@ -168,4 +168,4 @@ prompturi complete, caption IG + varianta TikTok + IG-crestere + alt text), adau
 marcheaza itemul in plan. Incheie cu o singura propunere: aprobarea celor trei fraze `[DE APROBAT]`.
 
 
-> **Actualizare 2026-09-29 (Andreea): cele 5 produse au fost CUMPĂRATE de ea.** Sloganul „Nu iau bani ca să spun că-mi place.” de la slide 4 e OK și poate rămâne. Fraza „Mă așteptam să simt ceva.” (slide 3) rămâne `[DE APROBAT]`.
+> **Actualizare 2026-09-29 (Andreea): cele 5 produse au venit din ABONAMENTUL BelleBox (NU cumpărate separat).** Nu se scrie „le-am cumpărat”; se poate scrie „din abonamentul meu BelleBox”. Sloganul „Nu iau bani ca să spun că-mi place.” de la slide 4 e adevărat pentru un abonament (nu e colaborare plătită) și poate rămâne; cutia (luna) = `[DE CONFIRMAT]`. Fraza „Mă așteptam să simt ceva.” (slide 3) rămâne `[DE APROBAT]`.
