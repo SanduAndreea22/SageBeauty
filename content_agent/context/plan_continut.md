@@ -72,6 +72,29 @@ Toate din material real (`knowledge/despre_mine.md`). **Nota director:** #9 din 
 - La aprobarea acestui plan, directorul scrie brief-ul pentru #7 (`outputs/briefuri/2026-10-01-item-7.md` sau data alegerii) si il da agentului de carusel; personala dupa alegerea ei.
 - Dupa #7, #9 si personala: raport la ~48h fiecare (fata pe coperta vs fara, slide-uri vazute, personala vs beauty).
 
+## Reguli noi per item NEPOSTAT (cerut de Andreea, 2026-09-29: „planul... actualizat dupa noile reguli cele NEPOSTATE”)
+
+Regulile 1-9 de mai sus se aplica la **toti** itemii nepostati, nu doar la cei 3 din saptamana asta. Coloana arata **ce se schimba concret** la fiecare (la executie, brief-ul directorului o preia). Abrevieri: **T** = test aprobat (coperta cu fata ei, hook ~8-10 cuvinte, slide 2 max. ~30 cuvinte, re-hook slide 4-5; doar la carusele); **IG** = plan crestere IG (cuvinte-cheie in prima fraza, alt text, fraza de trimitere, randul „Toate notele mele sunt pe IG” in comentariul fixat TikTok doar la „Dau note”); **P** = prompt ChatGPT COMPLET pentru fiecare imagine, fara Canva si fara prompturi de corectura; **F** = bloc fidelitate fete din `identitate_vizuala.md`; **1F** = o singura fata pe imagine cand se poate; **PR** = produse reale din poze. Peste tot: TikTok + IG feed, fara Story/Threads.
+
+| Item | Format | Ce se schimba (reguli noi) |
+|---|---|---|
+| #7 Ten gras, deshidratat | carusel | T (hook scurtat la ~9 cuvinte; coperta cu 1F, nu doua jumatati), IG (cuvinte-cheie „ten gras”, „fond de ten care se topeste”), P + F; re-hook „duce lipsa de apa”; fraza de trimitere |
+| #9 Makeup DNA / „Doua AI-uri” | carusel | T, IG, P + F, 1F pe coperta (cele doua analize = capturi reale ca referinta, nu doua fete); re-hook = contradictia; fraza de trimitere |
+| P1 personala 04.10 | postare/carusel | Alege ea; poze reale de la ea folosite direct unde exista (Kong, pijamale), 1F, fara handle-uri/fete straine; IG (cuvinte-cheie + alt text); P + F doar pentru imaginile generate; fraza de trimitere |
+| 5b Ochi | poza | P + F (1F, ea cu ochii machiati), PR (Natasha Denona, NL Beauty, produsele noi), IG (cuvinte-cheie „ochi cazuti”, „fara eyeliner”), fraza de trimitere; nu e carusel → T doar daca devine carusel (hook scurt, fata pe coperta) |
+| 5c Ten (idee) | poza | P + F, PR (primer/fond MUP, concealer, pudra), IG; nu in aceeasi saptamana cu #7 |
+| 5d Obraji | poza | P + F, 1F, PR (contur, blush, iluminator — pudre), IG; hook ~8-10 cuvinte |
+| 5e Buze | poza | P + F (buzele ei ca subiect, variatie la restul), PR (GOSH Lip Liner, ruj, luciu), IG; nu in aceeasi saptamana cu balsamurile (#2) |
+| R Primer („De ce se aduna fondul?”) | carusel | T (coperta cu fata ei), IG (cuvinte-cheie „ten mixt”, „primer”), P + F, PR (primer MUP, Huda Easy Blur), re-hook, sursa publica pentru cauze; nu langa un item despre ten |
+| #10 Rutina de seara | postare | P + F, PR — **cere pozele celor 3 produse** (fara ele nu se poate), IG (cuvinte-cheie „rutina de seara”), fraza de trimitere, 1F sau doar produse |
+| #8 Portret „wow” | poza | P + F, 1F (deja portret), IG (alt text descriptiv, cuvinte-cheie), intrebare + fraza de trimitere; nu in aceeasi saptamana cu #9 |
+| #11 Glow Diary | carusel/postare | T daca e carusel (coperta cu ea, hook ~8-10 cuvinte), IG (cuvinte-cheie „jurnal de beauty”, „fara sponsorizari”), captura reala a site-ului = referinta P, P + F, 1F, PR (Supergoop), re-hook |
+| GoodieBox „Dau note” | carusel („Dau note”) | T (coperta cu ea), IG + **randul „Toate notele mele sunt pe IG” in comentariul fixat TikTok**, PR (produsele din cutie, cu poze), P + F; note doar de la ea |
+| „5 produse skincare fara diferenta” | carusel | T (hook specific: „O luna, 5 produse de skincare. Diferenta: zero.”), IG, PR (`skincare-yenges-skincyclopedia-skinsorbet.jpg` ca referinta), P + F, re-hook; fara note; fara randul „Toate notele” (nu e „Dau note”) |
+| „Acelasi concealer, doua fonduri” | carusel/poza | T (hook curiozitate, coperta cu ea), IG, PR (Estee Lauder, MUP, Rare Beauty), P + F, 1F, re-hook |
+| Collab-uri viitoare | carusel Collab | Doua persoane pe coperta = exceptie de la 1F (structura aprobata la C1: coperta cu amandoua), P complet + F pentru ambele fete (referinta separata pentru prietena), IG „Invita un colaborator”, TikTok @prietena in caption; T (hook scurt, slide 2 scurt, re-hook); acord + poza de referinta de la prietena; randul „Toate notele mele sunt pe IG” |
+| Balsamuri buze (#2), „Recumpar” (#1), „Dimineata 8 ore” (#4), Retinol, SPF, „3 fonduri”, „Trusa”, „Dau note skincare” | carusel/poza | La executie: T (carusel), IG, P + F, 1F, PR; randul „Toate notele mele sunt pe IG” doar la cele „Dau note” (#1, #2, „Dau note skincare”); faptele care lipsesc raman `[DE APROBAT]` |
+
 ## Facut / publicat (istoric recent)
 
 | Data | # | Ce | Rezultat / urmatorul pas |
