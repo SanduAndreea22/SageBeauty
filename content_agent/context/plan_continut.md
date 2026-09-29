@@ -9,7 +9,7 @@ activ abia dupa ce Andreea il aproba explicit (status trece din "draft" in "apro
 
 ## Status plan
 
-- **PLAN ACTUALIZAT 2026-09-29 (director) — APROBAT de Andreea (2026-09-29: „Aprob planul de mai sus”) pentru cele 3 postari si zilele lor. Ramane DESCHIS (neraspuns inca): alegerea postarii personale de duminica (Kong / ChatGPT / pijamale) si „cald sau rece” la Makeup DNA.** Cerut de ea: „hai sa actualizam tot planul... ce a mai ramas de facut”, cu **3 postari** pentru restul saptamanii 30.09–04.10, dupa noile reguli. Pana aproba, ramane in vigoare planul aprobat din 2026-09-27 pentru itemii deja publicati; cei 3 itemi noi de mai jos NU se executa inainte de "aprob".
+- **PLAN ACTUALIZAT 2026-09-29 (director) — APROBAT de Andreea (2026-09-29: „Aprob planul de mai sus”) pentru cele 3 postari si zilele lor. **Postarea personala de duminica 04.10: ALEASA de Andreea (2026-09-29) = KONG.** Ramane DESCHIS: „cald sau rece” la Makeup DNA.** Cerut de ea: „hai sa actualizam tot planul... ce a mai ramas de facut”, cu **3 postari** pentru restul saptamanii 30.09–04.10, dupa noile reguli. Pana aproba, ramane in vigoare planul aprobat din 2026-09-27 pentru itemii deja publicati; cei 3 itemi noi de mai jos NU se executa inainte de "aprob".
 - **Seria "Rutina mea pe zone" (5a-5e):** 5a publicat; 5b, 5c, 5d, 5e raman in "Idei" (vezi jos), nu in saptamana asta.
 - **Glow Diary (APROBAT de Andreea, 2026-09-29):** link in bio (actiune imediata) + postarea #11 la inceputul saptamanii urmatoare (05.10+).
 

@@ -53,6 +53,7 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-09-29] [instagram/collab] — Andreea a aprobat EXPLICIT (raspuns direct): fraza de final din caption-ul IG „Trimite postarea prietenei cu care nu ești niciodată de acord la machiaj.” (carusel Collab YSL). Nota: un „da” dat la o intrebare dubla nu se socoteste aprobare — se cere explicit.
 - [2026-09-29] [imagini] — Andreea (ferm, repetat): "fara Canva!!! doar ChatGPT cu prompt!!" Nicio instructiune de Canva/decupare in livrari; toate imaginile (inclusiv produsul real, textul de pe imagine) se fac in ChatGPT cu prompt (poza reala se incarca doar ca referinta). Daca textul iese prost: regenerare fara text + prompt de editare pentru text, tot in ChatGPT. Aplicat la Collab YSL.
 - [2026-09-29] [plan] — Andreea: "Aprob planul de mai sus": 3 postari (Jo 01.10 #7 Ten gras dar deshidratat; Sa 03.10 #9 Makeup DNA; Du 04.10 postare personala) + regulile noi per item nepostat. NU a raspuns inca la: alegerea postarii personale si cald/rece la Makeup DNA — se cer separat, cand ajunge la ele.
+- [2026-09-29] [plan/personal] — Andreea: "Postarea de duminică vreau despre Kong". Du 04.10 = postare personala despre Kong (atmosfera, cu prietenii, terasa-club; poze reale in knowledge/poze/personal/kong-*). Directorul o intreaba ce vrea sa spuna si scrie brief-ul DOAR cand zice ea.
 
 ## Format unei intrari
 
