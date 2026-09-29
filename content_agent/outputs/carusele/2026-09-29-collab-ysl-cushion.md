@@ -86,7 +86,7 @@ Titlu: Același fond de ten YSL: eu îi dau 9, ea 7 🤍
 Caption: Același fond de ten cushion YSL Skin Affair, două note sincere, cu @amelia.stanciu. Cu cine ești de acord: 9 sau 7?
 Hashtag-uri: #daunote #ysl #fonddeten #makeupreview #makeupromania
 Sunet: calm, în trend în zona beauty/makeup, volum mic (să nu acopere lectura slide-urilor); nu un titlu anume
-Comentariu fixat (~120 de caractere, ținut scurt ca să încapă sigur în limita de comentariu): Eu, 9/10: finish luminos. Ea, 7/10: preferă mai multă acoperire. Toate notele mele sunt pe IG, fixate sus: andreea.sandu22
+Comentariu fixat (~140 de caractere, ținut scurt ca să încapă sigur în limita de comentariu): Eu, 9/10: finish luminos, dar nu pare gras. Ea, 7/10: preferă mai multă acoperire. Toate notele mele sunt pe IG, fixate sus: andreea.sandu22
 
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29):
 Prima frază din caption: „Același fond de ten cushion, YSL Skin Affair Soft Glow în nuanța LN1, două note: eu i-am dat 9/10, @_.amelias._28 i-a dat 7/10.” (cuvinte-cheie: fond de ten cushion, YSL Skin Affair Soft Glow, LN1). „Ten gras” l-am lăsat deliberat pe dinafară: lângă „nu pare gras” ar fi sugerat că fondul controlează sebumul, ceea ce nu avem de la tine.

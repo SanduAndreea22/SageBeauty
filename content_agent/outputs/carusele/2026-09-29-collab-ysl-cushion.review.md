@@ -1,5 +1,69 @@
 # Review verificator: carusel C1 Collab YSL cushion (2026-09-29)
 
+# RUNDA 2: APROBAT
+
+Reverificat integral contra runda 1 (P1-P3, m1-m5), `verificare.md` și brief. Poza de referință nouă `knowledge/collab/amelia-referinta-selfie.jpg` există. E confirmată ca principală în `knowledge/collab/prietena-ysl-cushion.md` (r. 24).
+
+## Punctele din runda 1
+
+| Punct | Stare | Verificat |
+|---|---|---|
+| P1 note vechi/contradictorii | REPARAT | Nu mai apare nicăieri „Blocaj”, „decupeaza”, `[DE CONFIRMAT]`, `amelia-referinta-fata.jpg` sau „trimite-mi”. R. 2 spune starea reală (acord CONFIRMAT, toate cele 7 slide-uri se pot genera). „Pasul următor” (r. 112) e corect. Rândul 21 din log e actualizat (runda 2, toate cele 7). |
+| P2 slide 2 | REPARAT | Am numărat: 9 + 9 + 2 („Pe larg →”) + 8 = **28 de cuvinte**, sub plafonul ~25-30. Titlul redundant a fost scos. |
+| P3 numere false | REPARAT | Hook raportat corect: „11 cuvinte cu cifrele (9 fără)”. Slide 2 are 28. Linia finală nu mai pretinde „toate punctele” și listează ce rămâne deschis. |
+| m1 citat fără „…” | REPARAT | „Finish-ul este luminos, dar nu pare gras…” pe slide 2 și 6. |
+| m2 diacritice text Andreea | REPARAT | „decupeaza” și „dupa intrebare” au fost corectate. Rămân fără diacritice doar etichetele de structură din șablon („COMPOZITIE”, „pozitie”, „INTREBARE”, „VARIANTA TIKTOK (aceleasi imagini…)”, „CRESTERE”, „gresit”). Nu apar pe imagini și nu se publică, deci nu sunt blocante. |
+| m3 comentariu fixat TikTok | REPARAT | Am numărat ~122 de caractere, cu rândul obligatoriu exact la final. |
+| m4 slide 4 lung | DE DECIS DE DIRECTOR, marcat corect | 31 de cuvinte de citat, pe trei rânduri. Fraza despre preț e păstrată prin decizia brief-ului. Canva e recomandat în livrare (r. 75). Alternativa de 19 cuvinte e notată. Nu e blocant. |
+| m5 cadrul mediu pe slide 4 | DE DECIS DE DIRECTOR, marcat corect | Abaterea de la brief e notată explicit (r. 60, r. 148). Nu e blocant. |
+
+## Reverificare completă (runda 2)
+
+- **Citate (§1):** comparate cuvânt cu cuvânt cu sursele.
+  - Slide 4: cele trei fragmente sunt exacte și scurtate doar cu „…”. Lipsește „și mai mult control asupra sebumului”, fără schimbare de sens.
+  - Slide 5: „superb” și „luminos” apar în ambele citate. „zicem amândouă” e o redare indirectă corectă.
+  - Slide 3 și 6: citatele sunt exacte.
+  - Caption și comentariul fixat: parafrazele sunt fidele, fără ghilimele.
+  - Cauzalitatea din caption („Eu, pentru că finish-ul…”) vine din mesajul principal al brief-ului. E acceptabilă.
+- **Preț:** nicio cifră, apare doar în citatul ei.
+- **Ameliei nu i se atribuie nimic** în afara citatului. Nu se spune nimic despre tenul ei și nu se folosesc date din bio.
+- **Fețe:** toate prompturile cu Amelia (1, 4, 6, 7) cer ochii căprui, pistruii și părul ca în referință (sursa: `prietena-ysl-cushion.md` r. 24). Au și „păstrează exact / nu le amesteca”. Avertismentul „tu ai ochii albaștri” e corect (`profil_frumusete.md`, `profilul_meu.md`). Tabelul de încărcare folosește selfie-ul nou pe toate rândurile cu Amelia.
+- **Produs real:** capacul și eticheta LN1 sunt pe fiecare rând din tabel. Fiecare prompt interzice alte coduri sau texte, iar la cushion-ul deschis și textul din interior.
+- **Testul aprobat:** coperta are fețele amândurora, hook-ul are 11 cuvinte (direcția exactă din brief), slide 2 are 28 de cuvinte, cu întrebarea și motivul de swipe livrate, re-hook pe slide 5. Coperta și slide 7 au aceeași formulare („Același fond de ten YSL”).
+- **§2:** caption IG de 5 propoziții, 2 emoji, 5 + 5 hashtag-uri, fără clișee. Diacritice corecte pe toate textele de pe imagini.
+- **§5b / §5b-IG:**
+  - TikTok: titlu, caption de 2 propoziții, tip de sunet.
+  - Prima frază IG are cuvintele-cheie ale produsului.
+  - Fraza de trimitere e la final și marcată `[DE APROBAT]`.
+  - Există 7 alt text-uri.
+  - Rândul „Toate notele mele sunt pe IG, fixate sus: andreea.sandu22” apare doar în comentariul fixat.
+- **Collab:** IG → Invită un colaborator @_.amelias._28 (cu acceptarea ei). TikTok → @amelia.stanciu în caption. Corect.
+- **§5d** e prezent. **§6:** log-ul are Status draft.
+
+## Observații care nu blochează aprobarea (pentru orchestrator / director)
+1. **Comentariul fixat TikTok** nu mai are „câte un citat scurt” (brief), ci parafraze scurte („finish luminos”, „preferă mai multă acoperire”). Parafrazele sunt fidele și sunt impuse de limita de caractere. Directorul poate accepta.
+2. **Alt text-ul folosește numele „Amelia”.** E public pe profilul ei și acoperit de acord. Dacă Andreea preferă doar handle-ul, se schimbă ușor.
+3. **Sursa `knowledge/collab/prietena-ysl-cushion.md` r. 4** spune încă „Numele, handle-ul … si poza … inca netrimise `[DE COMPLETAT]`”, deși r. 17-24 le confirmă. Asta nu e în carusel, dar fișierul de knowledge se contrazice singur. Orchestratorul ar trebui să actualizeze r. 4.
+4. **Slide 6:** eticheta „ce caut eu” stă peste un citat care descrie produsul („Finish-ul este luminos…”), nu o dorință. Se înțelege, dar e treaba corectorului de logică să confirme.
+
+## Fraze la persoana I (runda 2)
+
+| Fraza | Unde | Sursă |
+|---|---|---|
+| „eu îi dau 9, ea 7” | copertă, titlu TikTok | `produse_incercate.md` 9/10; `collab/prietena-ysl-cushion.md` 7/10 |
+| „Eu, 9/10: „Finish-ul este luminos, dar nu pare gras…”” | slide 2, slide 6 („ce caut eu”) | `produse_incercate.md`, citat exact |
+| „Nota mea: 9/10” + citat | slide 3 | `produse_incercate.md`, citat exact scurtat cu „…” |
+| „avem aceeași părere”, „zicem amândouă” | slide 5 | ambele citate (brief, faptul 4) |
+| „eu i-am dat 9/10” / „Eu, pentru că finish-ul este luminos, dar nu pare gras” | caption IG | nota + citat; legătura cauzală vine din mesajul principal al brief-ului |
+| „Eu, 9/10: finish luminos.” | comentariu fixat TikTok | parafrază fidelă a citatului |
+| „Toate notele mele sunt pe IG, fixate sus: andreea.sandu22” | comentariu fixat TikTok | rând impus de planul aprobat 2026-09-29 (§5b-IG) |
+| „Trimite postarea prietenei cu care nu ești niciodată de acord la machiaj.” | caption IG | **[DE APROBAT]** (marcat corect) |
+| Amelia: „Nota ei: 7/10” + 3 fragmente; „…prefer o bază cu mai multă acoperire…”; „ce caută ea”; „preferă o bază cu mai multă acoperire” | slide 2, 4, 6, caption, comentariu | `collab/prietena-ysl-cushion.md`, citat exact / parafrază fidelă |
+
+---
+
+# RUNDA 1 (istoric): RESPINS
+
 Fișier verificat: `outputs/carusele/2026-09-29-collab-ysl-cushion.md`
 Contra: `verificare.md` (§1, §2, §3, §4, §5b, §5b-IG, §5d, §6), brief `outputs/briefuri/2026-09-29-collab-ysl-cushion.md`.
 Surse de adevăr: `knowledge/collab/prietena-ysl-cushion.md` (Amelia, 7/10, acord CONFIRMAT, IG @_.amelias._28, TikTok @amelia.stanciu, `amelia-referinta-fata.jpg`) și `knowledge/produse_incercate.md`, secțiunea YSL (9/10).

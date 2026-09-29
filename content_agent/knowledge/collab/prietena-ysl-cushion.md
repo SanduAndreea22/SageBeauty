@@ -1,7 +1,7 @@
 # Collab „Același produs, două note” — prietena Andreei (2026-09-29)
 
 Sursa: textul trimis de Andreea pe 2026-09-29. Prietena e specialist in marketing; contul ei are momentan poze cu ea.
-Numele, handle-ul de Instagram/TikTok si poza ei de referinta: **inca netrimise** `[DE COMPLETAT]`.
+Numele, handle-urile si poza de referinta: **completate 2026-09-29** (vezi „Actualizare” mai jos).
 
 Produs: **YSL Skin Affair Soft Glow Cushion Foundation, LN1** (produsul Andreei; poze in `knowledge/poze/ysl-skin-affair-*`).
 
