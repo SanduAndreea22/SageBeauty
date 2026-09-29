@@ -31,6 +31,7 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-09-29] [plan/bio] — Andreea: "Da, pune-l în plan cu link în bio". Glow Diary (site-ul ei de review-uri) = **link in bio** + postarea-poveste #11 la inceputul saptamanii urmatoare. Aplicat in `plan_continut.md`, `brand.md`, `despre_mine.md`.
 - [2026-09-29] [carusel] — Andreea: "Da, aprob testul". La #9 (Makeup DNA) si #7 (analiza tenului): **coperta cu fata ei, hook ~8-10 cuvinte, slide 2 max. ~25-30 cuvinte**. Se masoara slide-uri vazute (>2/8) si secunde/vizualizare (>~4 s); daca merge, devine regula pentru carusele.
 - [2026-09-29] [carusel] — Andreea: "Da, adaugă și re-hook-ul la test" (din cursul ei: hook → valoare → re-hook → incheiere). La #9 si #7 se adauga un **slide de re-hook la mijloc** (4-5) care redeschide curiozitatea, cu fapte reale. Aplicat in `plan_continut.md`; sursa in `knowledge/curs/notite.md`.
+- [2026-09-29] [toate] — Andreea: "Normal că poți să i le dai. De asta ți le trimit." Slide-urile din cursul ei (`knowledge/curs/notite.md`) sunt material de lucru pentru director si agenti (hook-uri, structura, unde se pierde urmaritorul). Aplicat in `director_marketing.md` (brief: tip de hook) si in prompturile de carusel/postare/poza.
 
 ## Format unei intrari
 

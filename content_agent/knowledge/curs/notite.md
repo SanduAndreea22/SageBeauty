@@ -52,3 +52,17 @@ Poze: `2026-09-29-hook-*.jpg`.
 
 Observatie din date: „O notă mică nu înseamnă un produs prost” e deja un hook contraintuitiv, dar a mers slab
 (1,5/8 slide-uri) — deci conteaza si coperta/vizualul (pattern interrupt + fata ei), nu doar tipul de text.
+
+## 2026-09-29 — Formula hook-ului
+
+Poza: `2026-09-29-formula-hook.jpg`
+
+**[Întreruperea tiparului] + [Insight emoțional] + [Promisiune concretă]**
+- Întreruperea tiparului: scoate omul din scroll-ul pe pilot automat (contrast, formulare, contradicție).
+- Insight-ul emoțional: face mesajul personal — „datele nu devin virale, emoțiile da”; te conectezi cu ce simte
+  publicul, dar n-a spus încă.
+- Promisiunea concretă: închide bucla; rezultat specific și realizabil → încredere.
+
+Pentru Andreea: cifrele ei (sebum 432, note, o lună de folosit) sunt „promisiunea concretă”/credibilitatea; lipsește
+de obicei **insight-ul emoțional** (ce simte fata cu ten gras când i se topește fondul la prânz). Emoția se scrie
+doar din ce a spus/trăit ea sau ca întrebare către public — nu se inventează trăiri.
