@@ -8,7 +8,7 @@
 
 ## TikTok (photo mode, 2 cadre)
 Titlu: Am cerut baby pink. Am primit roșu. ❤️
-Caption: Când BbyGPT și iubitul tău sunt de acord o singură dată… și e împotriva ta 😭 Tu ce ai fi ales: baby pink sau roșu?
+Caption: Singura dată când BbyGPT și iubitul tău sunt de acord… e împotriva ta 😭 Tu ce ai fi ales: baby pink sau roșu?
 Hashtag-uri: #rujrosu #machiaj #cuplu #makeuptok #romania
 Sunet: amuzant, în trend (tip „plot twist” / reveal), volum mediu — schimbarea de cadru pe beat
 Comentariu fixat (opțional, al tău): Echipa „roșu” sau echipa „baby pink”? 👀
@@ -16,7 +16,7 @@ Comentariu fixat (opțional, al tău): Echipa „roșu” sau echipa „baby pin
 ## Instagram (feed, carusel 2 cadre)
 Caption:
 Am cerut baby pink. Am primit roșu. ❤️
-Când BbyGPT și iubitul tău sunt de acord o singură dată, sigur e împotriva ta 😭
+Singura dată când BbyGPT și iubitul tău sunt de acord… e împotriva ta 😭
 Recunosc, roșul nu stă rău deloc.
 Tu ce ai fi ales: baby pink sau roșu?
 
@@ -33,5 +33,7 @@ Puncte: hook o propozitie (tip detaliu concret/umor), intrebare de un cuvant (�
 max 2-3 emoji pe IG, TikTok 1-2 propozitii + intrebare. Imaginile nu sunt generate de echipa (sunt ale ei).
 **De confirmat cu Andreea:** in cadrul 2, fata din mijloc arata diferit de poza ei de referinta (par inchis, alte
 trasaturi) — intentionat (reveal „eu in realitate”) sau schimbata de generator?
+
+Runda 2: fraza cu BbyGPT unificata pe TikTok si IG (corector: „o singură dată” + „sigur” se contraziceau). De confirmat: se intelege „BbyGPT” pentru un strain?
 
 Pasul urmator: raspunsul ei la intrebarea despre cadrul 2, apoi postare.
