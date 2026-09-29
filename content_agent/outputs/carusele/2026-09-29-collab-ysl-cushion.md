@@ -14,7 +14,7 @@
 > **Abatere de la brief, de consemnat:** `…-deschis-sus.jpg` e exclusă, deși brief-ul v2 o numește la copertă. În oglinda ei se vede reflexia ta cu telefonul. **Nu o folosi.**
 >
 > **Runda 5 (2026-09-29)**, după verificator (RESPINS, o singură reparație) și corector (CLAR, cu ajustări):
-> - Fraza de trimitere e din nou `[DE APROBAT]`. Andreea a răspuns doar „da..as vrea acum sa postez”, deci aprobarea nu e explicită.
+> - Fraza de trimitere: aprobarea din runda 4 nu avea sursă, dar Andreea a aprobat-o explicit (2026-09-29, „da aprob fraza”). E marcată APROBATĂ, cu sursa.
 > - Comentariul fixat TikTok are acum „dar nu pare gras” (~142 de caractere), nu e „neschimbat”. Directorul trebuie să vadă versiunea nouă.
 > - Slide 2: „Prietena mea i-a dat 7 →” (înainte „Ea i-a dat 7 →”, care se putea citi ca femeia din poză). Are 30 de cuvinte.
 > - Slide 4: „Ambalajul e superb. Finish-ul e luminos.” și puntea „Dar nota tot o dăm diferit.” înainte de întrebare. Are 30 de cuvinte.
@@ -113,7 +113,7 @@ Comentariu fixat (versiune nouă din runda 3: are „dar nu pare gras”, ~142 d
 
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29):
 Prima frază din caption: „Același fond de ten cushion, YSL Skin Affair Soft Glow în nuanța LN1, două note: eu i-am dat 9/10, @_.amelias._28 i-a dat 7/10.” Cuvintele-cheie sunt: fond de ten cushion, YSL Skin Affair Soft Glow, LN1. „Ten gras” l-am lăsat intenționat pe dinafară: lângă „nu pare gras” ar sugera că fondul controlează sebumul.
-Fraza de trimitere (la final, după întrebare): „Trimite postarea prietenei cu care nu ești niciodată de acord la machiaj.” `[DE APROBAT]` (propunere a echipei, din corectorul de logică; Andreea nu a aprobat-o explicit)
+Fraza de trimitere (la final, după întrebare): „Trimite postarea prietenei cu care nu ești niciodată de acord la machiaj.” — APROBATĂ de Andreea (2026-09-29, aprobare explicită: „da aprob fraza”)
 Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine):
 1. Andreea și prietena ei, Amelia, una lângă alta; Andreea ține fondul de ten cushion YSL Skin Affair deschis, cu nota 9/10 lângă ea și 7/10 lângă Amelia.
 2. Andreea, în prim-plan, ține fondul de ten cushion YSL deschis lângă bărbie, cu nota ei, 9/10.
@@ -145,14 +145,15 @@ Fraze la persoana I (și afirmații despre Andreea sau Amelia), cu sursa:
   - Citatul „Finish-ul este luminos, dar nu pare gras… Tenul pare mai uniform, dar încă natural.” e cuvânt cu cuvânt. Lipsesc „iar aspectul este foarte fin și elegant” și propoziția despre ambalaj, iar tăietura e marcată cu „…”. Sensul nu se schimbă (decizia din brief v2).
   - „Prietena mea i-a dat 7 →” e nota ei (`prietena-ysl-cushion.md`); „prietena mea” e Amelia, așa cum a spus Andreea.
 - **Slide 3:** „Nota ei: 7/10” + două fragmente exacte din citatul Ameliei, scurtate cu „…”. Unul dintre ele e prețul, fără cifre, așa cum a decis brief-ul. Nu se spune ce ten are ea.
-- **Slide 4:** „superb” apare în ambele citate („arată superb” / „absolut superb”), la fel „luminos” („Finish-ul este luminos” / „plăcut și luminos”). „Totuși, la două lucruri avem aceeași părere:” reia faptul 4 din brief.
+- **Slide 4:** „superb” apare în ambele citate („arată superb” / „absolut superb”), la fel „luminos” („Finish-ul este luminos” / „plăcut și luminos”); pe imagine sunt redate fără ghilimele, ca „Ambalajul e superb. Finish-ul e luminos.” „Totuși, la două lucruri avem aceeași părere:” reia faptul 4 din brief. „Dar nota tot o dăm diferit.” reia coperta (9 și 7), fără fapt nou.
 - **Caption IG:**
   - „eu i-am dat 9/10” e nota ei.
   - „pentru că finish-ul este luminos, dar nu pare gras” vine din citatul Andreei.
   - „preferă o bază cu mai multă acoperire” e citatul Ameliei, redat indirect.
   - „Pe scurt, nota arată ce caută fiecare.” e mesajul din brief.
   - Prețul nu mai e în caption, pentru că e deja pe slide 3. Așa nu se dublează.
-- **Comentariul fixat TikTok și fraza de trimitere:** neschimbate. Comentariul e acceptat de director, fraza de trimitere e aprobată de Andreea.
+- **Comentariul fixat TikTok:** „finish luminos, dar nu pare gras” și „preferă mai multă acoperire” sunt redate indirect din citate. Versiunea are „dar nu pare gras” (~142 de caractere), față de runda 2, deci directorul trebuie să o vadă.
+- **Fraza de trimitere** „Trimite postarea prietenei cu care nu ești niciodată de acord la machiaj.”: **APROBATĂ de Andreea** (2026-09-29, aprobare explicită, răspuns direct la întrebare: „da aprob fraza”). Nu mai e `[DE APROBAT]`.
 - **Ce nu apare nicăieri:**
   - nicio frază nouă pusă în gura Ameliei;
   - niciun „scump”, „ieftin” sau „merită banii” în afara citatului ei;
@@ -164,8 +165,8 @@ Puncte verificate:
 - **Fețe:** pe slide 2 promptul cere „nu schimba trăsăturile” + ochi albaștri + fără eyeliner. Pe slide 3 cere „nu schimba trăsăturile” + ochi căprui + pistrui vizibili, neacoperiți. Hainele sunt aceleași ca pe copertă.
 - **Text:**
   - Hook-ul are o propoziție de 11 cuvinte cu cifrele.
-  - Slide 2 are 29 de cuvinte cu cifrele. Brief-ul spunea ~28, pentru că număra întrebarea de 7 cuvinte, dar ea are 8. Tot sub plafonul de ~30.
-  - Slide 3 are 23 de cuvinte, slide 4 are 22.
+  - Slide 2 are 30 de cuvinte cu cifrele (3 + 14 + 5 + 8), la plafonul de ~30. Brief-ul spunea ~28, pentru că număra întrebarea de 7 cuvinte, dar ea are 8, iar „Prietena mea i-a dat 7 →” are 5.
+  - Slide 3 are 23 de cuvinte, slide 4 are 30 (7 + 6 + 6 + 8 + 3).
   - Caption-ul IG are 5 propoziții, cu 2 emoji.
   - Sunt 5 hashtag-uri pe IG și 5 pe TikTok.
   - Diacriticele sunt corecte peste tot.
