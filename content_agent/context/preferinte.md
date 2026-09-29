@@ -67,3 +67,4 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [data] [tip continut: poza/postare/reel] — [ce a spus Andreea] — [cum se aplica pe viitor]
 ```
 - [2026-09-30] [plan] — Andreea: „doar sâmbăta e liber”. Singura zi liberă = SÂMBĂTĂ. Joia 01.10 NU e liberă (era o decizie a echipei, nu a ei, din „cum vreți voi”) → Joi 01.10 are nevoie de postare. Nu mai spune „joi liber”. Postarea de joi = de ales (opțiuni din „Idei” cu fapte deja date de ea), doar cu acordul ei; fără brief până nu cere.
+- [2026-09-30] [plan] — Andreea: când echipa spune „în data X facem postarea”, ea trimite ATUNCI pozele produselor. Deci lipsa pozelor NU e motiv să scoți o postare din plan (cum s-a întâmplat cu #10, 5b–5e). Regula: fiecare postare cu zi fixă → ceri pozele produselor în momentul programării, nu o muți în „Idei”.
