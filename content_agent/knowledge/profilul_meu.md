@@ -14,7 +14,7 @@
 - **Bio:** „Machiaj, drumuri și gânduri 💄 Viața mea, fără filtru”.
 - **Contul e personal**, nu o afacere, și nu vinde nimic. Beauty + drumuri + gânduri. → `context/brand.md`
 - **Ce mă diferențiază:** nu am colaborări plătite. Produsele vin din cutii de abonament (BelleBox,
-  GoodieBox) și din cumpărăturile mele (Sephora etc.). → `context/brand.md`
+  GoodieBox) și din cumpărăturile mele. **Din octombrie:** fără BelleBox; GoodieBox: Welcome primită, încă 2 cutii și calendarul GoodieBox (Sephora etc.). → `context/brand.md`
 
 ## Glow Diary — site-ul meu
 

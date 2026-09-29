@@ -102,3 +102,9 @@ textul **"Fam night ✨"** (seara in familie) si locatia KONG Herastrau.
 - **Ce design-uri fac în Figma** (inclusiv LuxeGloss, un magazin de rujuri) — cealalta parte a ei.
 - **Săgetător** — "ce spune zodia despre machiajul meu" (usor, amuzant) `[DE APROBAT]` daca vrea astrologie pe cont.
 - **Gând** in stilul imaginii cu invitatia la masa — doar daca povestea e a ei.
+
+
+## Cutii de abonament (Andreea, 2026-09-29)
+
+- **BelleBox: a renuntat la cutia din octombrie** (nu o mai primeste).
+- **GoodieBox:** a primit cutia **Welcome**, **urmeaza inca 2 cutii** si **calendarul GoodieBox**. Datele exacte si produsele = `[DE APROBAT]`.
