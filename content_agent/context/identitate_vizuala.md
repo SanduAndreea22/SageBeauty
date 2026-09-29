@@ -65,3 +65,9 @@ suprapus**, pastrate la fel pe toate slide-urile ca postarea sa se recunoasca in
   anume), il **intrebi** ce foloseste — nu il inventezi si nu pui unul generic. Accesoriile simple
   (discuri de bumbac, hartie matifianta, servetele, prosop) pot ramane fara brand.
 - Exceptie: continutul deja publicat ramane cum e.
+
+## Bloc obligatoriu de fidelitate a fetelor (textul Andreei, 2026-09-29)
+
+Pus in TOATE prompturile cu fete reale (una sau mai multe), adaptat la numarul de poze de referinta:
+
+> Păstrează exact trăsăturile fiecărei femei din propria fotografie de referință. Fața femeii din stânga trebuie să fie identică cu fața din poza 1, iar fața femeii din dreapta trebuie să fie identică cu fața din poza 2. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Nu amesteca trăsăturile celor două femei și nu le face să semene între ele. Fiecare femeie trebuie să rămână recognoscibilă imediat ca persoana din propria fotografie de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”.
