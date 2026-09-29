@@ -1,5 +1,9 @@
 # Poza nouă pentru „Despre Glow Diary” (site, nu postare)
 
+> **Actualizare 2026-09-29: opțional.** Poza de acum de pe site seamănă cu Andreea (ea a trimis poza ei:
+> `knowledge/poze/andreea-referinta-fata.jpg`). Agentul greșise când a spus că nu seamănă. Promptul rămâne
+> aici doar dacă vrea o poză nouă.
+
 > Cerut de Andreea pe 2026-09-29 (a ales varianta 2): în locul pozei AI cu o fată blondă care nu seamănă
 > cu ea, pune o imagine AI **făcută după poza ei**, cu trăsăturile ei neschimbate. E pentru site, nu
 > pentru TikTok/Instagram, deci nu trece prin fluxul de postare. Respectă regula din

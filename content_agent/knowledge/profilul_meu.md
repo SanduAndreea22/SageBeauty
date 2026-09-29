@@ -30,6 +30,7 @@
 
 - **Ten gras, dar deshidratat.** Analiza cu aparatul Focuskin (sept. 2025) a măsurat sebum 432 față de o
   medie de 190 și hidratare 17 față de un optim de 25. Machiajul nu ține mult. → `knowledge/analiza_ten.md`
+- **Poza mea de referință pentru față:** `knowledge/poze/andreea-referinta-fata.jpg` (păr blond, lung, ondulat; ochi albaștri).
 - **Ochi albaștri, ochi căzuți, fața rotundă, buze pline.** → `knowledge/profil_frumusete.md` (Makeup DNA, AI)
 - **Culori:** două AI-uri, două păreri. Makeup DNA recomandă nuanțe calde (piersică, bronz), iar analiza
   de culori spune Vară Soft (nuanțe reci, pudrate). Ambele au fost făcute de AI după poza mea. Ce îmi
@@ -102,7 +103,6 @@
 
 ## De completat (`[DE APROBAT]`)
 
-- Poza de la „Despre” pe Glow Diary: o înlocuiesc cu o imagine AI după poza mea (prompt gata). Anunț când e pe site.
 - Cu cine am fost la Kong, ce mi-a plăcut.
 - Ce e adevărat din „Cum mă vezi?” (Lana Del Rey, pastele cu sos alb etc.).
 - Părerea mea despre skincare-ul nou.
