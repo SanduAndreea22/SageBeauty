@@ -1,0 +1,108 @@
+# Profilul meu — Andreea (Deea)
+
+> O singură pagină cu tot ce știe echipa despre mine. E un **rezumat**: detaliile sunt în fișierele-sursă
+> din dreptul fiecărei secțiuni și, dacă ceva diferă, sursa are dreptate. Fișierul conține doar fapte
+> spuse sau arătate de mine. Ce nu e confirmat e marcat `[DE APROBAT]`. Creat pe 2026-09-29.
+
+## Cine sunt
+
+- **Andreea**, „**Deea**” pe Glow Diary.
+- **Conturi:**
+  - TikTok **@_.andreea._22**
+  - Instagram **s_andreea_22**
+  - Glow Diary: https://glowdiary.pythonanywhere.com/ (link în bio)
+- **Bio:** „Machiaj, drumuri și gânduri 💄 Viața mea, fără filtru”.
+- **Contul e personal**, nu o afacere, și nu vinde nimic. Beauty + drumuri + gânduri. → `context/brand.md`
+- **Ce mă diferențiază:** nu am colaborări plătite. Produsele vin din cutii de abonament (BelleBox,
+  GoodieBox) și din cumpărăturile mele (Sephora etc.). → `context/brand.md`
+
+## Glow Diary — site-ul meu
+
+- „**Nu iau bani ca să spun că-mi place.**” Un jurnal de beauty în care am notat produsele pe care le
+  cumpăr și le testez.
+- Fiecare produs are sigiliul „Tested by Deea”, nota mea, „Îl recumpăr?” și părerea mea. Cititoarele
+  pot lăsa părerea lor fără cont.
+- Făcut de mine. → `knowledge/despre_mine.md`, capturi în `knowledge/poze/glowdiary/`
+
+## Pielea și trăsăturile mele
+
+- **Ten gras, dar deshidratat.** Analiza cu aparatul Focuskin (sept. 2025) a măsurat sebum 432 față de o
+  medie de 190 și hidratare 17 față de un optim de 25. Machiajul nu ține mult. → `knowledge/analiza_ten.md`
+- **Ochi albaștri, ochi căzuți, fața rotundă, buze pline.** → `knowledge/profil_frumusete.md` (Makeup DNA, AI)
+- **Culori:** două AI-uri, două păreri. Makeup DNA recomandă nuanțe calde (piersică, bronz), iar analiza
+  de culori spune Vară Soft (nuanțe reci, pudrate). Ambele au fost făcute de AI după poza mea. Ce îmi
+  place mie = `[DE APROBAT]`.
+- **Hărțile porilor** (nas 61%, frunte 41%, obraji 52%) sunt estimări AI, nu măsurători. Nu se prezintă
+  ca date reale. → `knowledge/despre_mine.md`
+
+## Machiajul meu
+
+- **Rutina zilnică (~20 min cu îmbrăcatul):**
+  1. primer
+  2. fond de ten
+  3. concealer
+  4. ceară de sprâncene (Brow Freeze)
+  5. pudră de sprâncene
+  6. contur
+  7. blush
+  8. iluminator
+  9. pudră de fixare (doar pe frunte și pe partea de jos a obrazului)
+  10. creion de buze
+  11. ruj
+  12. luciu
+
+  Uneori adaug fard și setting spray. Contur, blush și iluminator sunt pudre. → `knowledge/produse_incercate.md`
+- **Preferatele mele:**
+  - ABH Brow Freeze 100/10
+  - ABH Brow Powder Duo (Ash Brown) 100/10
+  - Natasha Denona Mini Palette 10/10
+  - Dr. PAWPAW Tinted Peach Pink Balm 10/10
+  - GOSH Lip Liner Caramel Toffee 9/10
+- **Nu sunt fană de eyeliner.** ABH Liquid Liner a primit 1/10, deși calitatea e foarte bună.
+- **Folosesc ce îmi vine**, nu seturi fixe. Prețurile nu se folosesc în postări.
+
+## Skincare
+
+- **SPF:** acum Beauty of Joseon. Supergoop Glowscreen s-a terminat (5 stele, îl recumpăr).
+- **Produse de îngrijire pe care le am:**
+  - Yenges Barrier Bodyguard și Age Freeze Drops
+  - Skincyclopedia Milky Toner
+  - Skin Sorbet Cherry on Top și Oh-My-Glow Dew Drops
+
+  Părerea mea despre ele = `[DE APROBAT]`. → `knowledge/produse_incercate.md`
+
+## Viața mea (pentru postările personale)
+
+- **Ador matcha**, am și un tricou cu matcha.
+- **Merg la Kong Herăstrău**: am poze de la „Fam night ✨”, cu sushi, saxofonistă live și proiecții
+  cu junglă.
+- **Sunt Săgetător.**
+- **Fac design în Figma:** Glow Diary, LuxeGloss (magazin de rujuri), The Deea's Perfum și altele. Pot
+  apărea pe cont. Dacă apare și că fac site-uri pentru alții = nedecis.
+- **Postări personale vechi:** Istanbul, motivație.
+- Poze în `knowledge/poze/personal/`. Detalii în `knowledge/despre_mine.md`.
+
+## Cum vreau să arate conținutul meu
+
+- **Platforme:** doar TikTok și feed-ul de Instagram. Fără Threads, fără Story Instagram.
+- **Ritm:** 4–5 postări pe săptămână, cu planul făcut o săptămână odată.
+- **Mix:** ~80% beauty, ~20% personal (1 postare personală pe săptămână, niciodată două la rând).
+  Beauty-ul, de preferință, cu mine în el.
+- **Postările personale** le face echipa. Directorul vine cu 2–3 idei și decidem împreună.
+- **Imagini:** doar prompturi pentru ChatGPT (eu nu fac poze). Produsele din imagini sunt produsele mele
+  reale. Trăsăturile feței nu se schimbă niciodată.
+- **Reels:** doar când le cer eu.
+- **Ce merge cel mai bine** (datele mele):
+  - „Dau note”: 9,3% like-uri
+  - conținutul cu produsele și cifrele mele reale bate sfaturile generale
+- **Nimic inventat:** tot ce nu vine de la mine e `[DE APROBAT]`, și eu decid.
+- Toate preferințele, cu data fiecăreia, sunt în `context/preferinte.md`.
+
+## De completat (`[DE APROBAT]`)
+
+- De ce am făcut Glow Diary (povestea mea).
+- Poza de la „Despre” pe Glow Diary (AI sau reală, o schimb?).
+- Cu cine am fost la Kong, ce mi-a plăcut.
+- Ce e adevărat din „Cum mă vezi?” (Lana Del Rey, pastele cu sos alb etc.).
+- Părerea mea despre skincare-ul nou.
+- Ochi (seria 5b): mascara, unde pun creionul NL Beauty.

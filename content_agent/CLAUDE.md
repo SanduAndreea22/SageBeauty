@@ -116,6 +116,7 @@ content_agent/
 │   ├── analiza_ten.md     ← analiza profesionala a tenului ei (ten gras, deshidratat)
 │   ├── profil_frumusete.md ← trasaturi + nuante recomandate (Makeup DNA)
 │   ├── despre_mine.md     ← material pentru postarile personale (matcha, Kong, poze) — 2026-09-29
+│   ├── profilul_meu.md    ← rezumatul pe o pagina: cine e Andreea (citeste-l primul) — 2026-09-29
 │   └── examples/
 │       ├── good_posts.md   ← exemple de calitate, se completeaza in timp
 │       └── bad_posts.md    ← ce se evita, se completeaza in timp
