@@ -30,4 +30,4 @@ Poza: `2026-09-29-structura-postare-atentie.jpg`
 
 Cum se leaga de caruselele ei: 1 = coperta (testul aprobat: fata ei + hook scurt); 2 = slide-urile cu continut;
 3 = un slide la mijloc care da motiv de swipe mai departe (ex: "dar cea mai mare surpriză a fost..."); la noi
-lipseste de obicei — **propunere, neaprobata**; 4 = intrebarea de final / salveaza / Glow Diary.
+lipseste de obicei — **aprobat de Andreea 2026-09-29 ca parte din testul de la #9 si #7**; 4 = intrebarea de final / salveaza / Glow Diary.
