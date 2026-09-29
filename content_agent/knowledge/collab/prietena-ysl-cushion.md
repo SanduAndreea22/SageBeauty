@@ -18,5 +18,5 @@ Andreea (2026-09-29): **toate imaginile, inclusiv poza cu amandoua, se fac din p
   „#MarketingDarCuGlitter”. Captura: `knowledge/collab/amelia-profil-instagram.jpg`.
 - Andreea: „S-a făcut din nou blondă” → in imagini Amelia apare **blondă** (aspectul actual), nu ca in pozele vechi din grid.
 - **Poza de referinta a Ameliei:** `knowledge/collab/amelia-referinta-fata.jpg` (poza de profil marita, trimisa de Andreea 2026-09-29): fata clara, din trei sferturi, par lung blond-balayage, lumina buna. La incarcare in ChatGPT se decupeaza doar cercul (fara butoanele aplicatiei).
-- TikTok-ul Ameliei: `[DE COMPLETAT]`. **Acordul ei pentru imagine AI + citat: CONFIRMAT de Andreea (2026-09-29): „Da, e de acord”.**
+- TikTok-ul Ameliei: **@amelia.stanciu** (captura 2026-09-29; 110 urmaritori). **Acordul ei pentru imagine AI + citat: CONFIRMAT de Andreea (2026-09-29): „Da, e de acord”.**
 - Date personale din bio-ul ei (ex. data nasterii) **nu se folosesc** in continut.
