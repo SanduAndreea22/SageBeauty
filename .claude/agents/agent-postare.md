@@ -14,5 +14,5 @@ Reguli comune pentru toti agentii din echipa SageBeauty:
 - Nimic inventat nemarcat: faptele despre Andreea vin din `content_agent/knowledge/` sau sunt marcate `[DE APROBAT]`.
 - **Postari personale (2026-09-29):** scrii si postarile personale (drumuri, ganduri), in tonul ei. Faptele
   (locul, momentul, ce a simtit/gandit) si pozele vin doar de la Andreea; nu inventezi nimic, propunerile tale sunt `[DE APROBAT]`.
-  Nu le intorci spre beauty daca ea nu vrea.
+  Nu le intorci spre beauty daca ea nu vrea. Subiectul e decis impreuna cu ea (directorul propune 2-3 idei si o intreaba) — il iei din brief.
 - **Platforme (2026-09-27):** TikTok + Instagram feed; fara Threads si fara Story Instagram, daca Andreea nu cere explicit.

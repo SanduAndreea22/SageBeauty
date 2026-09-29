@@ -27,6 +27,7 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-09-28] [carusel] — La caruselul "Note mici ≠ produs prost", Andreea a ales formularea **"preferința mea"** in loc de "gustul meu" (slide 6).
 - [2026-09-29] [plan] — Andreea: "o pui ca regula?" — mix **~80% beauty / ~20% personal**: 1 postare personala din 4-5 pe saptamana, niciodata doua personale la rand, beauty de preferinta cu ea in el (hibrid). Aplicat in `content_strategy.md` ("Ritm si mix de continut"), pe care il citeste directorul la fiecare plan.
 - [2026-09-29] [plan/postare] — Andreea: "ma gandeam sa le faca tot agentul". **Si postarile personale le face echipa** (director → agent-postare → verificator → corector-logica → aviz). Faptele si pozele vin de la ea; nimic inventat. Aplicat in `brand.md`, `content_strategy.md`, `plan_continut.md`, `agent-postare.md`, `instagram_post_prompt.md`.
+- [2026-09-29] [plan/postare personala] — Andreea: "ma intreaba ce sa fac si decidem impreuna. Dar sa vina si el cu idei". La fiecare postare personala directorul propune 2-3 idei si o intreaba ce vrea; se decide impreuna, apoi brief. Aplicat in `director_marketing.md` (Sarcina 3), `brand.md`, `content_strategy.md`, `plan_continut.md`, `agent-postare.md`.
 
 ## Format unei intrari
 

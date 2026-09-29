@@ -52,6 +52,11 @@ Trei sarcini, fiecare declansata de Andreea:
 
 ## Sarcina 3 — Brief pentru un item din plan
 
+**Postare personala = decisa impreuna (Andreea, 2026-09-29):** inainte de brief, directorul vine
+cu **2-3 idei propuse** (din ce se stie despre ea: postarile personale vechi din log, `brand.md`,
+perioada/sezonul) si **o intreaba** ce vrea sa faca si ce material are (loc, moment, gand, poze reale).
+Se decide impreuna; abia apoi brief → agent-postare → fluxul complet.
+
 Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta:
 
 ```

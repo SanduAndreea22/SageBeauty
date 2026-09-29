@@ -34,7 +34,8 @@ formatele de baza pe termen nedeterminat.
   din 4-5 postari pe saptamana, **una e personala** (drumuri, ganduri). Motiv (date TikTok): beauty
   900-1.500 vizualizari/postare, personale 200-550. Si postarile personale le face echipa (actualizat
   2026-09-29, la cererea ei): directorul le pune in plan, agentul de postare le scrie, pe baza
-  materialului ei (locul, momentul, gandul, pozele reale) — nimic inventat; **nu doua personale la rand**. Beauty-ul se face de preferinta **cu ea in el**
+  materialului ei (locul, momentul, gandul, pozele reale) — nimic inventat. **Se decide impreuna:**
+  directorul vine cu 2-3 idei si o intreaba ce vrea sa faca; **nu doua personale la rand**. Beauty-ul se face de preferinta **cu ea in el**
   (format hibrid, ex. "baby pink vs rosu" 2026-09-29). Punct de control: se compara postarea
   personala cu cele beauty la aceeasi varsta (~48h); daca merge bine, se poate creste la 2/saptamana.
 - **Mix de formate:** accent pe **carusele educationale** si **poze "wow"** (impact vizual puternic) —

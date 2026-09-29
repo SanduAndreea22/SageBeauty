@@ -21,6 +21,7 @@
   etc.). **Actualizat 2026-09-29 (Andreea: "ma gandeam sa le faca tot agentul"):** si postarile
   personale le face echipa — directorul le pune in plan (1 pe saptamana, vezi `content_strategy.md`),
   agentul de postare le scrie, trec prin verificator + corector-logica + aviz director, ca orice postare.
+  **Se decide impreuna:** directorul vine cu 2-3 idei si o intreaba ce vrea; alege ea (sau vine cu a ei).
   **Faptele vin doar de la ea:** unde a fost, ce a simtit/gandit, pozele ei reale (referinta pentru
   ChatGPT). Agentul nu inventeaza calatorii, momente sau ganduri; ce propune el e marcat `[DE APROBAT]`.
   Postarile personale nu se "corecteaza" spre beauty si nu sunt tratate ca abateri de la strategie.
