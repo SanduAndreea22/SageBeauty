@@ -72,7 +72,7 @@
   - Skincyclopedia Milky Toner
   - Skin Sorbet Cherry on Top și Oh-My-Glow Dew Drops
 
-  Părerea mea: „nu e ceva, nu simt vreo diferență” (pentru toate). → `knowledge/produse_incercate.md`
+  Părerea mea: „nu e ceva, nu simt vreo diferență” (pentru toate), după cam o lună întreagă de folosit. Fără notă. → `knowledge/produse_incercate.md`
 
 ## Viața mea (pentru postările personale)
 

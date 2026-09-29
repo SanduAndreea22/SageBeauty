@@ -185,8 +185,8 @@ Le are pe toate 4.
 ## Skincare pe care il are (poza trimisa 2026-09-29)
 
 Poza: `knowledge/poze/skincare-yenges-skincyclopedia-skinsorbet.jpg`.
-**Parerea ei (Andreea, 2026-09-29), pentru toate cinci:** "nu e ceva, nu simt vreo diferență." Nota pe fiecare
-produs, cat timp le-a folosit si cat de des = `[DE APROBAT]` (nu le-a spus).
+**Parerea ei (Andreea, 2026-09-29), pentru toate cinci:** "nu e ceva, nu simt vreo diferență." **Le-a folosit cam o luna
+intreaga** (Andreea, 2026-09-29). **Fara nota** — ea nu vrea sa le noteze; in continut nu se pun note la ele.
 
 - Yenges — Barrier Bodyguard (lapte de pregatire, ceramide + niacinamida, 100 ml)
 - Yenges — Age Freeze Drops (ser: peptide, zinc, ciuperca de zapada, niacinamida, 30 ml)

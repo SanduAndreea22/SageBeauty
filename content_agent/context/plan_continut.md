@@ -57,6 +57,8 @@ Se decide separat daca in "Dau note" apare "nota completa e pe Glow Diary" (prop
 
 ### Idei pentru saptamanile urmatoare (fara ordine fixa)
 
+- **"5 produse de skincare după care n-am simțit nicio diferență"** (propusa 2026-09-29): Yenges Barrier Bodyguard + Age Freeze Drops, Skincyclopedia Milky Toner, Skin Sorbet Cherry on Top + Dew Drops; parerea ei: "nu e ceva, nu simt vreo diferență", dupa cam o luna; **fara note** (asa vrea ea). Poza reala: `knowledge/poze/skincare-yenges-skincyclopedia-skinsorbet.jpg`. Pozitionare: "Nu iau bani ca să spun că-mi place".
+
 **Aprobate de Andreea 2026-09-27** (rutina de seara si Makeup DNA sunt deja in saptamana asta: Vi 02.10 si Ma 29.09):
 - (#1) "Pe care le-as recumpara fara sa stau pe ganduri" — Glow Recipe toner, Pink Dew, Supergoop, fond MUP, Brow Freeze (toate cu "da / l-ar recumpara" in `produse_incercate.md`). Nimic de la ea.
 - (#2) "Dau note balsamurilor mele de buze" — NL Beauty Lip Butter ∞/10, Dr. PAWPAW 10/10. Nimic de la ea; nu in aceeasi saptamana cu 5e buze.
