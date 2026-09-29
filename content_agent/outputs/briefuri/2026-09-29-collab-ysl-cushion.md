@@ -289,3 +289,40 @@ Motivele:
 - Randul din log.
 
 Apoi verificator → corector-logica, pe o runda scurta.
+
+---
+
+## Aviz final (runda 5)
+
+### Aviz final (director, 2026-09-29): `outputs/carusele/2026-09-29-collab-ysl-cushion.md`, varianta pe 4 slide-uri, runda 5
+
+**Verdict: APROBAT DE DIRECTOR, fara modificari.** Verificatorul a dat APROBAT (runda 5) si corectorul de logica CLAR
+(runda 4, cu ajustarile aplicate in runda 5). Fraza de trimitere e aprobata explicit de Andreea, deci nu mai e
+`[DE APROBAT]`.
+
+1. **Textele de pe slide-uri: raman.** Slide 2 are 30 de cuvinte (test: max. ~25-30), la plafon, dar da raspunsul complet
+   (nota ei, motivul, „Prietena mea i-a dat 7 →” si intrebarea). Slide 4 are tot 30, dar plafonul de 25-30 e
+   pentru slide 2, iar pe slide 4 fiecare rand spune ceva (re-hook, „Dar nota tot o dăm diferit.”, intrebarea).
+   Nu scurtez: orice taietura ar scoate intrebarea sau motivul de swipe.
+2. **Comentariul fixat TikTok (~142 de caractere): ok.** „dar nu pare gras” vine din citatul Andreei. Randul „Toate
+   notele mele sunt pe IG, fixate sus: andreea.sandu22” e exact si ramane la final. Limita e ~150, deci nu se mai
+   adauga nimic.
+3. **Abaterea consemnata:** `ysl-skin-affair-cushion-deschis-sus.jpg` **nu se foloseste ca referinta** (se vede
+   reflexia Andreei cu telefonul, care ar duce in imagine o persoana si un obiect care nu sunt in scena). Referinta
+   pentru produsul deschis e doar `ysl-skin-affair-cushion-deschis.jpg`.
+4. **Punctul 4 al corectorului: ramane.** Intrebarea „Cu cine ești de acord: 9 sau 7?” apare pe slide 2 (vot rapid, dupa
+   regula din 2026-09-24) si se reia pe slide 4, la final, dupa re-hook. Nu e repetitie goala: pe slide 2 cere
+   alegerea, iar pe slide 4 o cere dupa ce au fost citite ambele pareri si ce au in comun.
+5. **Slide 3: pretul ramane in citatul Ameliei**, fara cifre, ca al doilea motiv al notei 7 (decizia din brief).
+   Nu se adauga niciun „scump / ieftin / merita banii” din partea noastra.
+
+**Ce serveste obiectivul:** coperta cu fetele lor + Collab pe IG = public nou (acum 0% non-urmaritori); fiecare nota are
+fata si motivul ei; votul dintr-o cifra invita la comentarii; pe TikTok, „Dau note” cu puntea spre IG in comentariul
+fixat.
+
+**Asteptari (~48h):** IG: spectatori fata de reperul 76, % non-urmaritori (acum 0%), urmariri din postare (acum 0),
+vizite de profil, distribuiri. TikTok: rata de like fata de 3,6%, comentarii, slide-uri vazute (reperul din test a
+fost pe 8 slide-uri; cu 4 se compara proportional) si >~4 s pe vizualizare.
+
+**Ramane pentru Andreea:** generarea celor 3 imagini (coperta cu produsul refacut + slide 2, 3, 4), verificarea fetelor
+(Andreea ochi albastri, Amelia ochi caprui + pistrui), data publicarii, si acceptul Ameliei la invitatia de Collab pe IG.
