@@ -20,7 +20,7 @@ de hook, apoi aleg 1-2 care respecta regulile noastre (nimic inventat, tonul ei,
 > • să se încheie cu un rezultat sau beneficiu clar.
 > Oferă rezultatul sub forma unei liste numerotate cu 10 hook-uri.
 
-## Varianta completata pentru Andreea (propunere; datele din `audience.md`, rapoartele din 2026-09-29, `brand.md`)
+## Varianta completata pentru Andreea — APROBATA de ea (2026-09-29: „4. Da”); datele din `audience.md`, rapoartele din 2026-09-29, `brand.md`
 
 > Ești un strateg de Social Media instruit în Viral Hook Framework.
 > Folosește formula: [Întreruperea tiparului] + [Insight emoțional] + [Promisiune concretă] pentru a scrie
