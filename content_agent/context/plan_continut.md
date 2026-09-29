@@ -27,6 +27,8 @@ activ abia dupa ce Andreea il aproba explicit (status trece din "draft" in "apro
 
 ## Plan actualizat — APROBAT 2026-09-29 (saptamana 30.09-04.10, 3 postari)
 
+- **SCHIMBARE (Andreea, 2026-09-29): Joi 01.10 = „5 produse de skincare după care n-am simțit nicio diferență”** (hook „O lună, 5 produse de skincare. Diferența: zero.”, fără note, poza reală `knowledge/poze/skincare-yenges-skincyclopedia-skinsorbet.jpg`, părerea ei din `produse_incercate.md`). **#7 „Ten gras, dar deshidratat” iese din săptămâna asta** (verdict director: se repetă parțial cu 23.09 și 25.09); hidratarea 17/25 + obrazul stâng 6/25 se păstrează pentru o postare separată peste 1-2 săptămâni, cu unghi nou. Brief-ul #7 rămâne în `outputs/briefuri/2026-10-01-item-7-ten-gras-deshidratat.md` ca material. Brief nou pentru skincare: DOAR când cere Andreea.
+
 **Directia din date:** *mai mult din ea, mai putin sfat general* (waterproof B > A; „Dau note” 9,3% like vs carusele-sfat 0,8-1,6%). Ambele carusele beauty de mai jos sunt cu fata ei pe coperta, exact testul aprobat, dupa ce #6 a avut 1,5 / 8 slide-uri si ~2,7 s pe vizualizare (`rapoarte/2026-09-29-note-mici-17h.md`).
 
 | Zi (propusa) | # | Tip | Categorie | Idee | De ce (date) | Ce trebuie de la Andreea | Status | Brief |
