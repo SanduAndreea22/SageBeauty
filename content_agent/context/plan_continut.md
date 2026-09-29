@@ -71,6 +71,7 @@ Se decide separat daca in "Dau note" apare "nota completa e pe Glow Diary" (prop
 - (#9) "SPF-ul meu s-a terminat — ce folosesc acum" — **cere parerea ei** despre Beauty of Joseon / BB cream "Nuo".
 
 **Propuse de director (neaprobate inca):**
+- **PROPUSA (director, 2026-09-29, raport `outputs/rapoarte/2026-09-29-tiktok-28zile.md`) — "Dau note BelleBox octombrie 2026"**: cand ajunge cutia de octombrie, clasament cu toate produsele din ea + nota si verdictul ei; "BelleBox octombrie 2026" in titlu, pe coperta si in caption, `#bellebox`; fara "sneak peek". De ce: 4 din primele 5 cautari TikTok pe 28 de zile sunt "bellebox" (inclusiv "bellebox octombrie 2026 romania"); "Dau note BelleBox" = 87 din 170 like-uri ale lunii (~51%, calcul). Formatul (slideshow video sau carusel) se decide dupa verificarea "Note mici" la 48h. **De la Andreea:** daca primeste cutia de octombrie si cand `[DE CONFIRMAT]`, poze cu produsele, notele si parerea ei.
 - Seria: **5d obraji**, **5e buze** (+ 5b cu unghiul de mai sus) — listele ei de produse acopera acum majoritatea pasilor.
 - "Dau note skincare-ului meu" — cere doar notele ei (se suprapune partial cu #1; de ales una).
 - "Cele 3 fonduri ale mele comparate" (textura si cat tin, nu nuanta) — cere parerea la YSL si Rare Beauty.
