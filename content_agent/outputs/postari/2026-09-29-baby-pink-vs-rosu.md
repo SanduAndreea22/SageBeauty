@@ -1,4 +1,6 @@
 # Postare — „Am cerut baby pink. Am primit roșu.” (2 cadre, umor)
+
+> **Publicat 2026-09-29 doar pe TikTok. Andreea: "lăsăm doar pe TikTok"** — caption-ul Instagram nu se foloseste.
 >
 > **Imagini finale (2026-09-29), verificate de orchestrator:** `outputs/postari/imagini/2026-09-29-baby-pink-cadru1.png` si `-cadru2.png` — texte exacte, avatare Arm + BbyGPT corecte (Arm realist, nu deformat), aceeasi camera roz pe ambele, reveal cu ruj rosu. Minor: in cadrul 2 ochii par putin mai verzui decat albastrul din cadrul 1; ruje din fundal generice, cu text mic ilizibil (decor). Gata de postat.
 
