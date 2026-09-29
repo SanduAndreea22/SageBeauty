@@ -8,7 +8,7 @@
 
 ## TikTok (photo mode, 2 cadre)
 Titlu: Am cerut baby pink și am primit roșu. ❤️
-Caption: Singura dată când BbyGPT și iubitul tău sunt de acord… e împotriva ta 😭 Tu ce ai fi ales: baby pink sau roșu?
+Caption: Doi contra unu: BbyGPT și iubitul meu au ales roșu 😭 Tu ce ai fi ales: baby pink sau roșu?
 Hashtag-uri: #rujrosu #machiaj #cuplu #makeuptok #lipstick
 Sunet: amuzant, în trend (tip „plot twist” / reveal), volum mediu — schimbarea de cadru pe beat
 Comentariu fixat (opțional, al tău): Echipa „roșu” sau echipa „baby pink”? 👀
@@ -16,7 +16,7 @@ Comentariu fixat (opțional, al tău): Echipa „roșu” sau echipa „baby pin
 ## Instagram (feed, carusel 2 cadre)
 Caption:
 Am cerut baby pink și am primit roșu. ❤️
-Singura dată când BbyGPT și iubitul tău sunt de acord… e împotriva ta 😭
+Doi contra unu: BbyGPT și iubitul meu au ales roșu 😭
 Recunosc, roșul nu stă rău deloc.
 Tu ce ai fi ales: baby pink sau roșu?
 
@@ -29,7 +29,7 @@ Fraze la persoana I / despre ea:
 - „Am cerut baby pink. Am primit roșu.” → scris de Andreea pe cadrul 2 (ideea ei).
 - „iubitul tău” / Arm → cadrul 1, numele scris de ea.
 - „Recunosc, roșul nu stă rău deloc.” → **[DE APROBAT]** — propunere de ton; „E ok fraza” (2026-09-29) nu e clar la ce fraza se refera, deci o intrebam separat.
-- „Singura dată când BbyGPT și iubitul tău sunt de acord… e împotriva ta” → gluma ei din cadre („Voi doi gândiți la fel?!”), **aprobata de Andreea 2026-09-29** („E ok fraza”).
+- „Doi contra unu: BbyGPT și iubitul meu au ales roșu” → descrie exact cadrele (ea vrea baby pink; Arm „Nu. Roșu.”; BbyGPT „am analizat situația”; reveal cu rosu). Runda 5: Andreea a zis ca varianta „Singura dată când… e împotriva ta” nu are logica.
 - Textul de pe imagini („Am cerut baby pink. Am primit roșu.”) ramane cum l-a scris ea; in titlul TikTok si primul rand IG e intr-o singura propozitie (runda 3, verificator).
 Puncte: hook o propozitie, tip **identificare** (situatia de cuplu pe care o recunosc fetele), intrebare de un cuvant („baby pink sau roșu?”), 5 hashtag-uri,
 max 2-3 emoji pe IG, TikTok 1-2 propozitii + intrebare. Imaginile nu sunt generate de echipa (sunt ale ei).
