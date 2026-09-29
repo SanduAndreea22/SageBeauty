@@ -36,6 +36,7 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-09-29] [strategie] — Andreea: "Aș vrea să cresc și pe Instagram." **Respinge** recomandarea din raportul IG 30 zile ("Instagram = vitrina, nu-l judecam dupa crestere"). Obiectiv: crestere si pe Instagram, nu doar pe TikTok. Constrangerile raman: fara Story, reels doar daca le cere ea (nu se propun, `content_strategy.md`).
 - [2026-09-29] [hook-uri] — Andreea: "4. Da". Aproba audienta / frustrarea / promisiunea din promptul de hook-uri (`knowledge/curs/prompt_hookuri.md`): femei 18-34 din Romania, multe cu ten gras/mixt; frustrarea: bani pe produse laudate care pe ele nu merg; promisiunea: testeaza cu banii ei, fara sponsorizari, spune ce merita.
 - [2026-09-29] [instagram] — Andreea: "Aprob planul" (crestere IG, `outputs/rapoarte/2026-09-29-plan-crestere-instagram.md`): 3 postari fixate; rand "Toate notele mele sunt pe IG" in comentariul fixat TikTok la "Dau note"; cuvinte-cheie in prima fraza + alt text + fraza de trimitere in caption-ul IG; coperta cu fata ei; optional comentarii la conturi beauty RO. Aplicat in prompturile de postare/carusel si `verificare.md` (5b-IG). Masurare la ~29.10.
+- [2026-09-29] [instagram/collab] — Andreea a aprobat EXPLICIT (raspuns direct): fraza de final din caption-ul IG „Trimite postarea prietenei cu care nu ești niciodată de acord la machiaj.” (carusel Collab YSL). Nota: un „da” dat la o intrebare dubla nu se socoteste aprobare — se cere explicit.
 
 ## Format unei intrari
 

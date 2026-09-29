@@ -1,7 +1,7 @@
 > Item **C1** din `context/plan_continut.md` („Cerute de Andreea în afara planului”), după brief-ul `outputs/briefuri/2026-09-29-collab-ysl-cushion.md`, secțiunea **„Varianta 4 slide-uri v2 (structura Andreei)”**, aprobată de director.
 > **Prietena = Amelia**: IG **@_.amelias._28**, TikTok **@amelia.stanciu**. Acordul ei pentru imagine AI și citat e **CONFIRMAT** (`knowledge/collab/prietena-ysl-cushion.md`).
 > **Platforme: TikTok (photo mode) + Instagram feed, ca postare Collab.** Fără Threads, fără Story (nici share).
-> **Status: draft, runda 4.** Fapte doar din `knowledge/produse_incercate.md` (YSL, „părerea completă” + descrierea cushion-ului deschis) și `knowledge/collab/prietena-ysl-cushion.md`. Citatele sunt cuvânt cu cuvânt, scurtate doar cu „…”. Fără cifre de preț.
+> **Status: draft, runda 5.** Fapte doar din `knowledge/produse_incercate.md` (YSL, „părerea completă” + descrierea cushion-ului deschis) și `knowledge/collab/prietena-ysl-cushion.md`. Citatele sunt cuvânt cu cuvânt, scurtate doar cu „…”. Fără cifre de preț.
 >
 > **Runda 4 (2026-09-29): structura aleasă de Andreea.**
 > - **Slide 1:** coperta existentă, căreia i se editează doar produsul.
@@ -10,7 +10,16 @@
 > - **Slide 4:** ce au în comun + întrebarea, pe o imagine cu două mâini, fără fețe.
 >
 > Prețul nu mai apare în caption-ul IG, pentru că e deja pe slide 3. Varianta anterioară e în git.
-> **Produsul deschis** se face după poza reală `knowledge/poze/ysl-skin-affair-cushion-deschis.jpg` (din lateral, oglinda curată). **Nu folosi `…-deschis-sus.jpg`:** în oglinda ei se vede reflexia ta cu telefonul. Brief-ul o mai menționa la copertă, dar coordonatorul a exclus-o.
+> **Produsul deschis** se face după poza reală `knowledge/poze/ysl-skin-affair-cushion-deschis.jpg` (din lateral, oglinda curată).
+> **Abatere de la brief, de consemnat:** `…-deschis-sus.jpg` e exclusă, deși brief-ul v2 o numește la copertă. În oglinda ei se vede reflexia ta cu telefonul. **Nu o folosi.**
+>
+> **Runda 5 (2026-09-29)**, după verificator (RESPINS, o singură reparație) și corector (CLAR, cu ajustări):
+> - Fraza de trimitere e din nou `[DE APROBAT]`. Andreea a răspuns doar „da..as vrea acum sa postez”, deci aprobarea nu e explicită.
+> - Comentariul fixat TikTok are acum „dar nu pare gras” (~142 de caractere), nu e „neschimbat”. Directorul trebuie să vadă versiunea nouă.
+> - Slide 2: „Prietena mea i-a dat 7 →” (înainte „Ea i-a dat 7 →”, care se putea citi ca femeia din poză). Are 30 de cuvinte.
+> - Slide 4: „Ambalajul e superb. Finish-ul e luminos.” și puntea „Dar nota tot o dăm diferit.” înainte de întrebare. Are 30 de cuvinte.
+> - Slide 3: promptul spune că pufulețul și cushion-ul deschis sunt părți ale aceluiași produs, iar mâna cu pufulețul ține doar acest pufuleț.
+> - Diacritice și în etichetele de structură.
 
 CARUSEL: Collab YSL cushion, „Același produs, două note” (4 slide-uri) — MESAJ PRINCIPAL: Același fond de ten, două note sincere: 9/10 de la mine pentru că finish-ul e luminos, dar nu pare gras, 7/10 de la Amelia pentru că preferă mai multă acoperire. Nota arată ce caută fiecare.
 
@@ -34,7 +43,7 @@ Haine, aceleași ca pe copertă: **Andreea** poartă un pulover fin, subțire, b
 
 ---
 
-SLIDE 1 (coperta) — HOOK: Specific (cifre exacte) + contrast — COMPOZITIE: portret cu două persoane, cadru mediu-apropiat
+SLIDE 1 (coperta) — HOOK: Specific (cifre exacte) + contrast — COMPOZIȚIE: portret cu două persoane, cadru mediu-apropiat
 **Coperta e deja generată și aprobată** (fețele, textul, etichetele). Nu o regenerezi, doar îi corectezi produsul.
 
 **Prompt de EDITARE** (încarci coperta + `ysl-skin-affair-cushion-deschis.jpg` + `ysl-skin-affair-cushion-capac.jpg`):
@@ -44,9 +53,9 @@ Editează imaginea încărcată (coperta). Păstrează absolut tot exact cum est
 - Interiorul e negru lucios, cu margine aurie, nu roz. Are un capac interior negru, tot cu balama, în care stă pufulețul negru, cu bandă de satin neagră și logo YSL auriu.
 - Buretele cu fond de ten e bej-auriu, într-un inel negru.
 Toate acestea sunt părți ale aceluiași obiect. Nu există al doilea compact, al doilea capac exterior sau vreo piesă separată. Oglinda reflectă doar lumină caldă și perete, fără nicio persoană, telefon sau alt obiect. Pe ambalaj și în interior nu apare niciun alt cod, număr sau text în afară de logo-ul YSL și ce se vede în pozele de referință. Nu schimba nimic altceva. O singură imagine, nu un colaj.
-Text pe imagine (neschimbat): Același fond de ten YSL: eu îi dau 9, ea 7. / Două note, două motive → — pozitie: treimea de sus, peste perete; + etichete mici „9/10” (stânga, la Andreea) și „7/10” (dreapta, la Amelia) — pozitie: la nivelul umerilor
+Text pe imagine (neschimbat): Același fond de ten YSL: eu îi dau 9, ea 7. / Două note, două motive → — poziție: treimea de sus, peste perete; + etichete mici „9/10” (stânga, la Andreea) și „7/10” (dreapta, la Amelia) — poziție: la nivelul umerilor
 
-SLIDE 2 — ANDREEA, 9/10 + MOTIV DE SWIPE + INTREBARE — COMPOZITIE: prim-plan față, cu cushion-ul deschis în mână
+SLIDE 2 — ANDREEA, 9/10 + MOTIV DE SWIPE + ÎNTREBARE — COMPOZIȚIE: prim-plan față, cu cushion-ul deschis în mână
 Imagine: Nu schimba trăsăturile feței din poza de referință: păstrează fața, ochii albaștri și forma sprâncenelor exact ca în poza încărcată. O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. Prim-plan de la umeri în sus cu aceeași femeie ca în poza de referință, la o măsuță de machiaj lângă o fereastră, cu fața ușor întoarsă spre lumină, privire calmă spre obiectiv, un zâmbet mic. Ține în mână, la nivelul bărbiei, UN SINGUR cushion YSL Skin Affair Soft Glow Cushion Foundation (nuanța LN1), deschis, exact ca în poza de referință cu cushion-ul deschis. Cum arată:
 - Pe dinafară, capacul e roz matlasat, cu logo YSL auriu, ca în poza cu capacul.
 - Pe dinăuntru, capacul e auriu, cu o oglindă rotundă, prins cu balama de baza aurie și ridicat.
@@ -54,24 +63,24 @@ Imagine: Nu schimba trăsăturile feței din poza de referință: păstrează fa
 - Buretele cu fond de ten e bej-auriu, într-un inel negru.
 Un singur obiect, fără al doilea compact sau piese separate. Oglinda reflectă doar lumină caldă și perete, fără persoane, telefon sau alte obiecte. Pe ambalaj și în interior nu apare niciun alt cod, număr sau text în afară de logo-ul YSL și ce se vede în pozele de referință.
 Ten luminos și uniform, dar natural: strălucire discretă pe pomeți, fără aspect gras. Piele reală: pori vizibili pe nas și pe obraji, mici imperfecțiuni și nuanțe naturale, ușoară asimetrie a feței, fără aspect airbrushed sau plastic. Machiaj discret: fard bronz cald estompat pe pleoapă, ridicat spre coada sprâncenei, fără eyeliner, gene curbate, blush piersică sus pe pomeți, buze nude-rozalii satinate. Poartă un pulover fin, subțire, bordo-vișiniu, cu textura tricotului vizibilă. Părul blond liber, prins după o ureche, cu fire individuale vizibile. Ea ocupă jumătatea de jos și partea din dreapta a cadrului; treimea de sus e perete crem-nude estompat, liniștit. Lumină naturală caldă de fereastră, din dreapta, umbre moi. Tonuri calde: nude, crem, piersică, accente terracotta; aspect de viață reală, nu de reclamă.
-În treimea de sus, peste peretele estompat, scrie cu font sans-serif îngroșat, maro-roșcat închis: "Nota mea: 9/10". Dedesubt, mai subțire: "„Finish-ul este luminos, dar nu pare gras… Tenul pare mai uniform, dar încă natural.”". Sub el, mic, cu terracotta: "Ea i-a dat 7 →". Jos, într-o bandă îngustă semitransparentă crem, cu text mic maro-roșcat închis: "Cu cine ești de acord: 9 sau 7?". Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
-Text pe imagine: Nota mea: 9/10 / „Finish-ul este luminos, dar nu pare gras… Tenul pare mai uniform, dar încă natural.” / Ea i-a dat 7 → — pozitie: treimea de sus; + Cu cine ești de acord: 9 sau 7? — pozitie: bandă îngustă jos
-*(29 de cuvinte, numărate cu cifrele: 3 + 14 + 4 + 8. Swipe-ul e adevărat și livrat: nota 7 e pe slide 3.)*
+În treimea de sus, peste peretele estompat, scrie cu font sans-serif îngroșat, maro-roșcat închis: "Nota mea: 9/10". Dedesubt, mai subțire: "„Finish-ul este luminos, dar nu pare gras… Tenul pare mai uniform, dar încă natural.”". Sub el, mic, cu terracotta: "Prietena mea i-a dat 7 →". Jos, într-o bandă îngustă semitransparentă crem, cu text mic maro-roșcat închis: "Cu cine ești de acord: 9 sau 7?". Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text pe imagine: Nota mea: 9/10 / „Finish-ul este luminos, dar nu pare gras… Tenul pare mai uniform, dar încă natural.” / Prietena mea i-a dat 7 → — poziție: treimea de sus; + Cu cine ești de acord: 9 sau 7? — poziție: bandă îngustă jos
+*(30 de cuvinte, numărate cu cifrele: 3 + 14 + 5 + 8. Swipe-ul e adevărat și livrat: nota 7 e pe slide 3.)*
 
-SLIDE 3 — AMELIA, 7/10 — COMPOZITIE: cadru mediu, profil 3/4, mână în acțiune (tapotează cu pufulețul)
-Imagine: Nu schimba trăsăturile feței din poza de referință: păstrează fața, ochii căprui, pistruii de pe nas și de pe pomeți, sprâncenele groase și părul exact ca în poza încărcată. Pistruii rămân vizibili, nu sunt acoperiți de machiaj. O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. Cadru mediu, femeia văzută din profil 3/4, așezată în fața unei oglinzi mici, într-o baie reală, dimineața. Cu o mână tapotează ușor pe pomete pufulețul negru al cushion-ului. În cealaltă mână ține UN SINGUR cushion YSL Skin Affair Soft Glow Cushion Foundation (nuanța LN1), deschis, exact ca în poza de referință cu cushion-ul deschis. Cum arată:
+SLIDE 3 — AMELIA, 7/10 — COMPOZIȚIE: cadru mediu, profil 3/4, mână în acțiune (tapotează cu pufulețul)
+Imagine: Nu schimba trăsăturile feței din poza de referință: păstrează fața, ochii căprui, pistruii de pe nas și de pe pomeți, sprâncenele groase și părul exact ca în poza încărcată. Pistruii rămân vizibili, nu sunt acoperiți de machiaj. O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. Cadru mediu, femeia văzută din profil 3/4, așezată în fața unei oglinzi mici, într-o baie reală, dimineața. În cealaltă mână, la nivelul pieptului, ține UN SINGUR cushion YSL Skin Affair Soft Glow Cushion Foundation (nuanța LN1), deschis, exact ca în poza de referință cu cushion-ul deschis. Cu prima mână tapotează ușor pe pomete pufulețul lui negru. Pufulețul din mână și cel din cushion sunt același pufuleț: nu există un al doilea pufuleț, un al doilea burete sau un al doilea produs în cadru. Dacă e mai simplu de generat, pufulețul stă în mână, iar cushion-ul deschis, fără pufuleț în el, stă în cealaltă mână. Cum arată:
 - Pe dinafară, capacul e roz matlasat, cu logo YSL auriu, ca în poza cu capacul.
 - Pe dinăuntru, capacul e auriu, cu o oglindă rotundă, prins cu balama de baza aurie și ridicat.
 - Interiorul e negru lucios, cu margine aurie, nu roz. Are un capac interior negru cu balama.
 - Buretele cu fond de ten e bej-auriu, într-un inel negru.
-- Pufulețul din mâna ei e negru, cu bandă de satin neagră și logo YSL auriu.
-Un singur cushion, fără al doilea compact sau piese separate. Oglinda cushion-ului reflectă doar lumină caldă, fără persoane, telefon sau alte obiecte. Pe ambalaj și în interior nu apare niciun alt cod, număr sau text în afară de logo-ul YSL și ce se vede în pozele de referință.
+- Pufulețul din mâna ei e negru, cu bandă de satin neagră și logo YSL auriu. E pufulețul aceluiași produs, nu un obiect în plus.
+Pufulețul tapotat și cushion-ul deschis sunt AMBELE părți ale aceluiași produs, fără un al doilea obiect. Un singur cushion, fără al doilea compact sau piese separate. Oglinda cushion-ului reflectă doar lumină caldă, fără persoane, telefon sau alte obiecte. Pe ambalaj și în interior nu apare niciun alt cod, număr sau text în afară de logo-ul YSL și ce se vede în pozele de referință.
 Poartă o cămașă din in bej-nisip, cu gulerul desfăcut, cu textura inului vizibilă. Machiaj natural, discret, buze nude. Piele reală: pori, mici imperfecțiuni, nuanțe naturale, ușoară asimetrie, fără aspect airbrushed; nu arăta niciun rezultat special al fondului pe piele. Ea ocupă jumătatea de jos a cadrului; treimea de sus e faianță crem estompată. Lumină naturală caldă de fereastră, laterală, umbre moi. Tonuri calde: nude, crem, piersică, accente terracotta; aspect de viață reală, nu de reclamă.
 În treimea de sus, peste faianța estompată, scrie cu font sans-serif îngroșat, maro-roșcat închis: "Nota ei: 7/10". Dedesubt, mai subțire, pe două rânduri separate: "„…eu prefer o bază cu mai multă acoperire…”" și "„…pentru mine prețul este destul de mare raportat la ceea ce oferă.”". Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
-Text pe imagine: Nota ei: 7/10 / „…eu prefer o bază cu mai multă acoperire…” / „…pentru mine prețul este destul de mare raportat la ceea ce oferă.” — pozitie: treimea de sus, peste faianță, două rânduri separate
-*(23 de cuvinte: 3 + 8 + 12. Cu pufulețul negru din poza reală, în locul unui burete inventat.)*
+Text pe imagine: Nota ei: 7/10 / „…eu prefer o bază cu mai multă acoperire…” / „…pentru mine prețul este destul de mare raportat la ceea ce oferă.” — poziție: treimea de sus, peste faianță, două rânduri separate
+*(23 de cuvinte: 3 + 8 + 12. Cu pufulețul negru din poza reală, în locul unui burete inventat. La generare verifică să nu apară două obiecte.)*
 
-SLIDE 4 — FINAL: RE-HOOK + INTREBARE — COMPOZITIE: două mâini pe cushion-ul deschis, de sus, fără fețe
+SLIDE 4 — FINAL: RE-HOOK + ÎNTREBARE — COMPOZIȚIE: două mâini pe cushion-ul deschis, de sus, fără fețe
 Imagine: O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, format vertical 4:5, cadru apropiat, de sus, la ușor unghi. Pe o măsuță de machiaj din lemn deschis stă UN SINGUR cushion YSL Skin Affair Soft Glow Cushion Foundation (nuanța LN1), deschis, exact ca în poza de referință cu cushion-ul deschis. Cum arată:
 - Pe dinafară, capacul e roz matlasat, cu logo YSL auriu, ca în poza cu capacul.
 - Pe dinăuntru, capacul e auriu, cu o oglindă rotundă, prins cu balama de baza aurie și ridicat.
@@ -79,9 +88,9 @@ Imagine: O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografi
 - Buretele cu fond de ten e bej-auriu, într-un inel negru.
 Un singur obiect, fără al doilea compact sau piese separate. Oglinda reflectă doar lumină caldă, fără persoane, telefon sau alte obiecte. Pe ambalaj și în interior nu apare niciun alt cod, număr sau text în afară de logo-ul YSL și ce se vede în pozele de referință.
 Două mâini de femeie, venind din părți opuse ale cadrului (una din stânga, una din dreapta), ating în același timp cushion-ul: una are unghii scurte cu lac nude, cealaltă unghii scurte cu lac terracotta. Fără fețe, fără brațe întregi, fără alt produs. Pielea mâinilor e reală, cu linii fine, pori și mici nuanțe; nu se vede niciun fond de ten aplicat pe piele. Lumină naturală caldă de fereastră, laterală, umbre moi. Tonuri calde: nude, crem, piersică, roz pudrat, accente terracotta; aspect de viață reală, nu de reclamă. Cushion-ul și mâinile stau în jumătatea de sus și la mijloc; treimea de jos e blat de lemn estompat, liniștit.
-În treimea de jos, peste o bandă semitransparentă crem, scrie cu font sans-serif îngroșat, maro-roșcat închis: "Totuși, la două lucruri avem aceeași părere:". Dedesubt, mai subțire: "Ambalajul: „superb”. Finish-ul: „luminos”.". Apoi, îngroșat și mai mare: "Cu cine ești de acord: 9 sau 7?". La final, mic, cu terracotta: "Scrie doar cifra 👇". Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
-Text pe imagine: Totuși, la două lucruri avem aceeași părere: / Ambalajul: „superb”. Finish-ul: „luminos”. / Cu cine ești de acord: 9 sau 7? / Scrie doar cifra 👇 — pozitie: treimea de jos, pe bandă crem
-*(22 de cuvinte: 7 + 4 + 8 + 3. Mâinile nu sunt atribuite nimănui. Simbolizează „două note, același produs”.)*
+În treimea de jos, peste o bandă semitransparentă crem, scrie cu font sans-serif îngroșat, maro-roșcat închis: "Totuși, la două lucruri avem aceeași părere:". Dedesubt, mai subțire: "Ambalajul e superb. Finish-ul e luminos.". Apoi, mai subțire, cu terracotta: "Dar nota tot o dăm diferit.". Apoi, îngroșat și mai mare: "Cu cine ești de acord: 9 sau 7?". La final, mic, cu terracotta: "Scrie doar cifra 👇". Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text pe imagine: Totuși, la două lucruri avem aceeași părere: / Ambalajul e superb. Finish-ul e luminos. / Dar nota tot o dăm diferit. / Cu cine ești de acord: 9 sau 7? / Scrie doar cifra 👇 — poziție: treimea de jos, pe bandă crem
+*(30 de cuvinte: 7 + 6 + 6 + 8 + 3. „superb” și „luminos” sunt cuvinte din ambele citate, redate fără ghilimele; „Dar nota tot o dăm diferit” reia ce spune coperta, „9 vs 7”, fără fapt nou. Mâinile nu sunt atribuite nimănui. Simbolizează „două note, același produs”.)*
 
 **Important pentru generare:** fiecare slide într-o cerere separată în ChatGPT: încarci pozele din tabelul de sus, dai un prompt, primești o imagine și abia apoi treci la următorul. Dacă textul iese greșit, generezi imaginea fără text (zona liberă e descrisă) și îl pui în Canva. Pe fiecare imagine verifică:
 - să fie **un singur** cushion, cu interiorul negru, nu roz;
@@ -100,11 +109,11 @@ Titlu: Același fond de ten YSL: eu îi dau 9, ea 7 🤍
 Caption: Același fond de ten cushion YSL Skin Affair, două note sincere, cu @amelia.stanciu. Cu cine ești de acord: 9 sau 7?
 Hashtag-uri: #daunote #ysl #fonddeten #makeupreview #makeupromania
 Sunet: calm, în trend în zona beauty/makeup, volum mic (să nu acopere lectura slide-urilor); nu un titlu anume
-Comentariu fixat (neschimbat, ~140 de caractere): Eu, 9/10: finish luminos, dar nu pare gras. Ea, 7/10: preferă mai multă acoperire. Toate notele mele sunt pe IG, fixate sus: andreea.sandu22
+Comentariu fixat (versiune nouă din runda 3: are „dar nu pare gras”, ~142 de caractere; de arătat directorului): Eu, 9/10: finish luminos, dar nu pare gras. Ea, 7/10: preferă mai multă acoperire. Toate notele mele sunt pe IG, fixate sus: andreea.sandu22
 
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29):
 Prima frază din caption: „Același fond de ten cushion, YSL Skin Affair Soft Glow în nuanța LN1, două note: eu i-am dat 9/10, @_.amelias._28 i-a dat 7/10.” Cuvintele-cheie sunt: fond de ten cushion, YSL Skin Affair Soft Glow, LN1. „Ten gras” l-am lăsat intenționat pe dinafară: lângă „nu pare gras” ar sugera că fondul controlează sebumul.
-Fraza de trimitere (la final, după întrebare): „Trimite postarea prietenei cu care nu ești niciodată de acord la machiaj.” — APROBATĂ de Andreea (2026-09-29)
+Fraza de trimitere (la final, după întrebare): „Trimite postarea prietenei cu care nu ești niciodată de acord la machiaj.” `[DE APROBAT]` (propunere a echipei, din corectorul de logică; Andreea nu a aprobat-o explicit)
 Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine):
 1. Andreea și prietena ei, Amelia, una lângă alta; Andreea ține fondul de ten cushion YSL Skin Affair deschis, cu nota 9/10 lângă ea și 7/10 lângă Amelia.
 2. Andreea, în prim-plan, ține fondul de ten cushion YSL deschis lângă bărbie, cu nota ei, 9/10.
@@ -134,7 +143,7 @@ Fraze la persoana I (și afirmații despre Andreea sau Amelia), cu sursa:
 - **Slide 2:**
   - „Nota mea: 9/10” e nota din `produse_incercate.md`.
   - Citatul „Finish-ul este luminos, dar nu pare gras… Tenul pare mai uniform, dar încă natural.” e cuvânt cu cuvânt. Lipsesc „iar aspectul este foarte fin și elegant” și propoziția despre ambalaj, iar tăietura e marcată cu „…”. Sensul nu se schimbă (decizia din brief v2).
-  - „Ea i-a dat 7 →” e nota ei.
+  - „Prietena mea i-a dat 7 →” e nota ei (`prietena-ysl-cushion.md`); „prietena mea” e Amelia, așa cum a spus Andreea.
 - **Slide 3:** „Nota ei: 7/10” + două fragmente exacte din citatul Ameliei, scurtate cu „…”. Unul dintre ele e prețul, fără cifre, așa cum a decis brief-ul. Nu se spune ce ten are ea.
 - **Slide 4:** „superb” apare în ambele citate („arată superb” / „absolut superb”), la fel „luminos” („Finish-ul este luminos” / „plăcut și luminos”). „Totuși, la două lucruri avem aceeași părere:” reia faptul 4 din brief.
 - **Caption IG:**
