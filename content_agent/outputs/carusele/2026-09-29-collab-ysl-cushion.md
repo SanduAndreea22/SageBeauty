@@ -5,9 +5,10 @@
 >
 > **Runda 6 (Andreea: „vreau deschis, doar cum e în poză”; poza curată confirmată: „exact așa!!”):**
 > - Cushion-ul e **DESCHIS**, exact ca în poza reală, pe **coperta, slide 2 și slide 3**. Interior negru cu auriu, fără nimic roz. Capacul cu oglindă e ridicat în spate.
-> - **Referința principală:** `knowledge/poze/ysl-skin-affair-cushion-deschis-curat.webp` (aceeași poză reală, oglinda fără reflexia telefonului). În fundalul din dreapta e un disc alb cu proba de fond: **se ignoră / se decupează**. `…-deschis.jpg` rămâne doar de rezervă. `…-deschis-sus.jpg` **nu se folosește** (reflexia ta cu telefonul în oglindă).
-> - Ca ChatGPT să nu inventeze produsul, imaginile 1-3 se fac **în 2 pași**: (1) generezi imaginea cu un obiect rotund neutru în mână, ca loc rezervat; (2) în aceeași conversație îl înlocuiești cu produsul real din poză. Rezerva sigură e Canva.
-> - **Slide 4 (doar produsul):** rămâne poza reală, în Canva, cu text. Nu se generează cu AI.
+> - **Referința principală:** `knowledge/poze/ysl-skin-affair-cushion-deschis-curat.webp` (aceeași poză reală, oglinda fără reflexia telefonului). În fundalul din dreapta sus e un disc alb cu proba de fond: **se ignoră** (e cerut explicit în prompturi). `…-deschis.jpg` rămâne doar de rezervă. `…-deschis-sus.jpg` **nu se folosește** (reflexia ta cu telefonul în oglindă).
+> - **Regula Andreei, fermă: FĂRĂ CANVA.** Toate imaginile, inclusiv slide 4, se fac doar în ChatGPT, cu prompt (`context/preferinte.md`: „toate imaginile = prompt ChatGPT”).
+> - Ca ChatGPT să nu inventeze produsul, imaginile 1-3 se fac **în 2 pași**: (1) generezi imaginea cu un obiect rotund neutru în mână, ca loc rezervat; (2) în aceeași conversație îl înlocuiești cu produsul real din poză. Dacă pasul 2 nu iese, îl reiei cu „mai fidel, copiază exact produsul din poză”.
+> - **Slide 4 (doar produsul):** prompt ChatGPT complet, cu poza curată ca referință („reproduce EXACT produsul”). Dacă textul iese prost, rezerva e un al doilea prompt de editare pentru text, nu Canva.
 > - Coperta rămâne cu Amelia după `amelia-referinta-2-vara.jpg`. Textele, caption-urile, comentariul fixat și fraza de trimitere (APROBATĂ de Andreea, 2026-09-29, „da aprob fraza”) sunt neschimbate.
 > - Comentariul fixat TikTok are „dar nu pare gras” (~142 de caractere), de arătat directorului.
 > - Prețul Ameliei e doar pe slide 3, nu și în caption. Variantele mai vechi sunt în git.
@@ -21,14 +22,14 @@ Cuvântul-fir al setului: **„notă / note”** (copertă, slide 2, slide 3).
 
 ## Ce încarci în ChatGPT la fiecare slide
 
-Notă: `…-deschis-curat.webp` e format WebP. Dacă ChatGPT sau Canva nu îl acceptă, îl salvezi ca JPG sau PNG, fără alte modificări.
+Notă: `…-deschis-curat.webp` e format WebP. Dacă ChatGPT nu îl acceptă, îl salvezi ca JPG sau PNG, fără alte modificări.
 
 | Slide | PASUL 1 (imaginea cu loc rezervat) | PASUL 2 (înlocuirea produsului) |
 |---|---|---|
 | 1 (copertă, cushion **DESCHIS**) | coperta deja generată + `knowledge/collab/amelia-referinta-2-vara.jpg` (doar fața; ignori ochelarii, fundalul și cerceii) | imaginea din pasul 1 + `knowledge/poze/ysl-skin-affair-cushion-deschis-curat.webp` |
 | 2 (Andreea, 9/10, cushion **DESCHIS**) | `knowledge/poze/andreea-referinta-fata.jpg` | imaginea din pasul 1 + `ysl-skin-affair-cushion-deschis-curat.webp` |
 | 3 (Amelia, 7/10, cushion **DESCHIS**) | `knowledge/collab/amelia-referinta-2-vara.jpg` (doar fața; ignori ochelarii, fundalul și cerceii) | imaginea din pasul 1 + `ysl-skin-affair-cushion-deschis-curat.webp` |
-| 4 (doar produsul) | **fără ChatGPT.** Se face în Canva din poza reală `ysl-skin-affair-cushion-deschis-curat.webp` (vezi slide 4) | — |
+| 4 (doar produsul, cushion **DESCHIS**) | `ysl-skin-affair-cushion-deschis-curat.webp` (un singur pas, prompt complet la slide 4) | — |
 
 **Nu încărca** `ysl-skin-affair-cushion-capac.jpg` la pasul 2: capacul roz din poză ar putea aduce roz în imagine. Nu folosi `…-deschis-sus.jpg`.
 Sunteți amândouă blonde. Verifică pe fiecare imagine că fețele nu s-au amestecat: tu ai ochii albaștri, Amelia are ochii căprui, sprâncene foarte definite și gene lungi.
@@ -39,14 +40,12 @@ Haine, aceleași pe tot setul: **Andreea** poartă un pulover fin, subțire, bor
 **PASUL 2, editare în aceeași conversație** (încarci imaginea din pasul 1 + `ysl-skin-affair-cushion-deschis-curat.webp`):
 Editează prima imagine. Înlocuiește DOAR obiectul rotund negru din mână cu produsul exact din a doua poză (ysl-skin-affair-cushion-deschis-curat.webp), reprodus fidel: cushion-ul YSL Skin Affair Soft Glow Cushion Foundation, nuanța LN1, în poziție deschisă, ca în a doua poză. Interiorul e negru cu auriu, fără nicio parte roz vizibilă. Capacul cu oglindă e ridicat în spate; se vede doar oglinda rotundă, nu suprafața exterioară a capacului. Înăuntru se vede capacul interior negru cu balama, cu pufulețul negru cu bandă de satin neagră și logo YSL auriu, iar buretele bej-auriu stă într-un inel negru. Un singur obiect, fără alt capac, disc sau piesă separată. Oglinda reflectă doar lumină caldă și perete, fără persoane sau telefon. Ignoră discul alb cu proba de fond de ten din dreapta sus a pozei de referință și nu îl include în imagine. Pe produs nu apare niciun alt cod, număr sau text în afară de logo-ul YSL. Păstrează restul imaginii identic: fața, părul, hainele, mâna, lumina, fundalul, formatul 4:5 și tot textul.
 
-### Rezerva sigură: Canva (dacă ChatGPT tot inventează produsul sau desenează roz)
+### Rezerve, tot în ChatGPT (fără Canva)
 
-1. Deschide în Canva imaginea din pasul 1 (cu obiectul rotund neutru în mână).
-2. Încarcă `ysl-skin-affair-cushion-deschis-curat.webp`. Decupează doar cushion-ul (fără discul alb din dreapta sus), apoi apasă „Elimină fundalul” (Background Remover, Canva Pro). Fără Pro, decupează manual marginea produsului.
-3. Trage produsul peste obiectul rotund, la aceeași mărime, și acoperă-l complet. Rotește-l puțin ca să se potrivească unghiului mâinii.
-4. Dacă degetele trebuie să treacă peste produs, dublează imaginea de bază, ține doar degetele și pune stratul deasupra produsului.
-5. Ajustează cu Editare foto: luminozitate, contrast și temperatură caldă, ca produsul să aibă aceeași lumină ca imaginea. Adaugă o umbră fină sub el.
-6. Nu retușa produsul și nu adăuga nimic în interior. Descarcă la 1080 × 1350 px.
+**Dacă pasul 2 nu iese** (produs inventat, roz în interior, al doilea capac): reiei pasul 2 în aceeași conversație, cu aceeași imagine și cu `ysl-skin-affair-cushion-deschis-curat.webp`, și scrii înaintea textului de la pasul 2: „Mai fidel: copiază exact produsul din a doua poză, fără nicio modificare, fără nicio parte roz, cu interiorul negru și auriu. Ignoră discul alb cu proba de fond de ten din dreapta sus a pozei de referință și nu îl include în imagine.” Apoi repeți textul de la pasul 2.
+
+**Dacă textul din imagine iese prost** (litere greșite, fără diacritice, prea mult text): regenerezi imaginea FĂRĂ text (adaugi în prompt: „nu scrie niciun text în imagine; lasă liberă zona descrisă”). Apoi, în aceeași conversație, dai promptul de editare pentru text:
+„Editează imaginea. Adaugă DOAR textul de mai jos, exact așa, cu diacritice, în zona indicată, fără să schimbi nimic altceva (fața, produsul, mâna, lumina, fundalul rămân identice). Font sans-serif, titlul îngroșat maro-roșcat închis, rândurile de explicație mai subțiri, cifrele și săgețile cu terracotta, maximum o treime din imagine, cu contrast bun. Textul: [aici lipești „Text pe imagine” al slide-ului respectiv]. Poziție: [poziția din „Text pe imagine”].”
 
 ---
 
@@ -78,31 +77,21 @@ Poartă o cămașă din in bej-nisip, cu gulerul desfăcut, cu textura inului vi
 Text pe imagine: Nota ei: 7/10 / „…eu prefer o bază cu mai multă acoperire…” / „…pentru mine prețul este destul de mare raportat la ceea ce oferă.” — poziție: treimea de sus, peste faianță, două rânduri separate
 *(23 de cuvinte: 3 + 8 + 12.)*
 
-SLIDE 4 — FINAL: RE-HOOK + ÎNTREBARE — COMPOZIȚIE: poza reală a cushion-ului deschis, în Canva (fără AI)
-**Produsul e REAL, fotografiat de Andreea. Fără AI.** Imaginea se face în Canva din `knowledge/poze/ysl-skin-affair-cushion-deschis-curat.webp` (aceeași poză reală, oglinda fără reflexia telefonului). `…-deschis.jpg` rămâne doar de rezervă. Nu folosi `…-deschis-sus.jpg`.
-
-**Canva, pas cu pas:**
-1. **Design nou, dimensiune personalizată:** 1080 × 1350 px (4:5).
-2. **Fundal:** culoare crem / nude deschis (de exemplu #F3E7DC). Aceeași paletă ca pe celelalte slide-uri.
-3. **Poza:** încarcă `ysl-skin-affair-cushion-deschis-curat.webp`. **Decupează doar cushion-ul (fără discul alb din dreapta sus).** Dacă ai Canva Pro, apasă „Elimină fundalul” (Background Remover). Fără Pro, decupează poza la marginile cushion-ului și rotunjește colțurile. Nu retușa produsul și nu adăuga nimic în interior.
-4. **Poziție:** poza mare, centrată în treimea de jos (cushion-ul ocupă ~60% din lățime). Lasă spațiu liber deasupra.
-5. **Text sus** (font sans-serif, ex. Montserrat sau Poppins), culoare maro-roșcat închis (~#5A2E24):
-   - „Totuși, la două lucruri avem aceeași părere:”, îngroșat, mărime medie;
-   - „Ambalajul e superb. Finish-ul e luminos.”, subțire;
-   - „Dar nota tot o dăm diferit.”, subțire, terracotta (~#C2654A);
-   - „Cu cine ești de acord: 9 sau 7?”, îngroșat, mai mare.
-6. **Jos, mic, terracotta:** „Scrie doar cifra 👇”.
-7. Textul ocupă maximum o treime din imagine, cu contrast bun pe fundalul crem. Descarcă PNG sau JPG, 1080 × 1350.
-Text pe imagine: Totuși, la două lucruri avem aceeași părere: / Ambalajul e superb. Finish-ul e luminos. / Dar nota tot o dăm diferit. / Cu cine ești de acord: 9 sau 7? / Scrie doar cifra 👇 — poziție: sus, pe fundal crem (poza cu produsul în treimea de jos)
+SLIDE 4 — FINAL: RE-HOOK + ÎNTREBARE — COMPOZIȚIE: produsul deschis, fără fețe, un singur pas în ChatGPT
+Produsul e cel real, din poza Andreei. Încarci `knowledge/poze/ysl-skin-affair-cushion-deschis-curat.webp` (`…-deschis.jpg` doar de rezervă; nu folosi `…-deschis-sus.jpg`).
+Imagine: O singură imagine, nu un colaj sau grid cu mai multe casete. Reproduce EXACT produsul din poza de referință încărcată, fără nicio modificare: cushion-ul YSL Skin Affair Soft Glow Cushion Foundation (nuanța LN1), în poziție deschisă, ca în poză, văzut din lateral, la ușor unghi. Nicio parte roz în imagine. Interiorul e negru cu auriu: capacul cu oglindă e ridicat în spate, se vede doar oglinda rotundă, nu suprafața exterioară a capacului. Înăuntru se vede capacul interior negru cu balama, cu pufulețul negru cu bandă de satin neagră și logo YSL auriu, iar buretele bej-auriu stă într-un inel negru. Un singur obiect, fără alt capac, disc sau piesă separată. Oglinda reflectă doar lumină caldă și perete, fără persoane sau telefon. Ignoră discul alb cu proba de fond de ten din dreapta sus a pozei de referință și nu îl include în imagine. Pe produs nu apare niciun alt cod, număr sau text în afară de logo-ul YSL. Fotografie ultrarealistă, format vertical 4:5. Produsul stă pe un blat crem-nude, mare, în treimea de jos a cadrului, ocupând ~60% din lățime. Fără fețe, fără mâini, fără alte produse. Lumină naturală caldă de fereastră, laterală, umbre moi, aspect de viață reală, nu de reclamă. Tonuri calde: nude, crem, piersică, accente terracotta. Treimea de sus și mijlocul sunt fundal crem-nude estompat, liniștit, spațiu liber pentru text.
+În partea de sus, peste fundalul crem, scrie cu font sans-serif îngroșat, maro-roșcat închis: "Totuși, la două lucruri avem aceeași părere:". Dedesubt, mai subțire: "Ambalajul e superb. Finish-ul e luminos.". Apoi, mai subțire, cu terracotta: "Dar nota tot o dăm diferit.". Apoi, îngroșat și mai mare: "Cu cine ești de acord: 9 sau 7?". La final, mic, cu terracotta: "Scrie doar cifra 👇". Tot textul ocupă maximum o treime din imagine și nu acoperă produsul. Rezoluție 4K.
+Text pe imagine: Totuși, la două lucruri avem aceeași părere: / Ambalajul e superb. Finish-ul e luminos. / Dar nota tot o dăm diferit. / Cu cine ești de acord: 9 sau 7? / Scrie doar cifra 👇 — poziție: sus, pe fundal crem (produsul în treimea de jos)
 *(30 de cuvinte: 7 + 6 + 6 + 8 + 3. „superb” și „luminos” sunt cuvinte din ambele citate, redate fără ghilimele; „Dar nota tot o dăm diferit” reia ce spune coperta, „9 vs 7”, fără fapt nou.)*
 
-**Prompt de rezervă (doar dacă vrei totuși AI la slide 4):** încarci `ysl-skin-affair-cushion-deschis-curat.webp` și scrii: „Reproduce EXACT poza încărcată, cu cushion-ul deschis, pe fundal crem-nude, format vertical 4:5, cu produsul mare în treimea de jos și spațiu liber deasupra. Nicio parte roz în imagine; interiorul e negru cu auriu, cu capacul interior negru, pufulețul negru cu bandă de satin și logo YSL auriu, buretele bej-auriu în inel negru. Capacul cu oglindă e ridicat în spate, cu oglinda rotundă spre cameră. Un singur obiect. Ignoră discul alb cu proba de fond de ten din dreapta sus a pozei de referință și nu îl include în imagine. Nu adăuga nicio piesă, niciun cod, număr sau text în afară de logo-ul YSL. O singură imagine, nu un colaj.” Apoi adaugi textul în Canva. Dacă apare orice roz în interior, renunți la AI și folosești varianta Canva cu poza reală.
+*(30 de cuvinte: 7 + 6 + 6 + 8 + 3. „superb” și „luminos” sunt cuvinte din ambele citate, redate fără ghilimele; „Dar nota tot o dăm diferit” reia ce spune coperta, „9 vs 7”, fără fapt nou.)*
+**Rezerve la slide 4** (tot în ChatGPT): dacă produsul iese cu ceva roz sau cu piese în plus, reiei promptul cu „mai fidel, copiază exact produsul din poza încărcată, fără nicio parte roz”. Dacă textul iese prost, regenerezi imaginea fără text și dai promptul de editare pentru text de mai sus („Rezerve, tot în ChatGPT”).
 
-**Important pentru generare:** imaginile 1-3 se fac în ChatGPT în 2 pași, fiecare într-o cerere separată. Dai promptul din pasul 1, primești imaginea și abia apoi, în aceeași conversație, dai pasul 2. Dacă textul iese greșit, generezi imaginea fără text (zona liberă e descrisă) și îl pui în Canva. Pe fiecare imagine verifică:
+**Important pentru generare:** toate imaginile se fac doar în ChatGPT, fiecare într-o cerere separată. Imaginile 1-3 în 2 pași: dai promptul din pasul 1, primești imaginea și abia apoi, în aceeași conversație, dai pasul 2. Slide 4 într-un singur pas. Dacă pasul 2 sau textul nu ies, folosești rezervele din „Rezerve, tot în ChatGPT”. Pe fiecare imagine verifică:
 - să fie **un singur** cushion, DESCHIS, exact ca în poza reală: interior negru cu auriu, **fără nimic roz vizibil**, oglinda ridicată în spate, capacul interior negru cu pufuleț, burete bej-auriu în inel negru;
 - să nu apară coduri sau texte care nu sunt pe produsul tău și nici discul alb din fundalul pozei de referință;
 - fețele să fie ale voastre: tu cu ochii albaștri, Amelia cu ochii căprui, sprâncene definite și gene lungi;
-- dacă produsul iese greșit, treci pe rezerva Canva (mai sus), nu regenera la infinit;
+- dacă produsul iese greșit, reiei pasul 2 cu „mai fidel, copiază exact produsul din poză” (mai sus), nu regenera la infinit;
 - după generare, arată-i Ameliei imaginea ei (coperta și slide 3) și **nu posta până nu confirmă ea că se recunoaște**. Prima poză generată după selfie nu i s-a părut ea.
 
 ---
@@ -139,7 +128,7 @@ Comentariu fixat TikTok: e postare cu note, deci rândul „Toate notele mele su
 - IG: spectatori, % non-urmăritori, urmăriri din postare, vizite de profil, distribuiri;
 - TikTok: rata de like, comentarii, slide-uri văzute și secunde pe vizualizare.
 
-**Pasul următor:** după runda scurtă (verificator, apoi corector-logica), faci coperta, slide-ul 2 și slide-ul 3 în 2 pași în ChatGPT (cu rezerva Canva) și slide-ul 4 în Canva, din poza reală.
+**Pasul următor:** după runda scurtă (verificator, apoi corector-logica), faci coperta, slide-ul 2 și slide-ul 3 în 2 pași în ChatGPT și slide-ul 4 într-un singur pas, tot în ChatGPT, cu poza reală ca referință.
 
 ---
 
@@ -170,10 +159,10 @@ Fraze la persoana I (și afirmații despre Andreea sau Amelia), cu sursa:
 Puncte verificate:
 - **Adevăr:** citatele sunt cuvânt cu cuvânt, scurtate doar cu „…”. Părerile sunt formulate ca ale fiecăreia și nu reiese că una ar avea dreptate. Pe slide-urile 3 și 4 nu se vede niciun rezultat pe piele.
 - **Produs real:**
-  - **Coperta, slide 2 și slide 3** au cushion-ul DESCHIS, cerut de Andreea („doar cum e în poză”). Se face în 2 pași: (1) imaginea cu un obiect rotund neutru, negru mat, ca loc rezervat; (2) înlocuirea lui cu produsul real din `ysl-skin-affair-cushion-deschis-curat.webp`. Rezerva sigură e Canva, cu produsul decupat din poza reală.
+  - **Coperta, slide 2 și slide 3** au cushion-ul DESCHIS, cerut de Andreea („doar cum e în poză”). Se face în 2 pași: (1) imaginea cu un obiect rotund neutru, negru mat, ca loc rezervat; (2) înlocuirea lui cu produsul real din `ysl-skin-affair-cushion-deschis-curat.webp`. Dacă pasul 2 nu iese, se reia cu „mai fidel, copiază exact produsul din poză”.
   - Descrierea din `produse_incercate.md`: interior negru cu auriu, fără nimic roz; capac cu oglindă ridicat în spate; capac interior negru cu balama; pufuleț negru cu bandă de satin neagră și logo YSL auriu; burete bej-auriu în inel negru. Pasul 2 cere „un singur obiect” și „fără nicio parte roz vizibilă”, iar oglinda reflectă doar lumină și perete.
   - Capacul roz (`…-capac.jpg`) nu se încarcă la pasul 2, ca să nu aducă roz în imagine. Discul alb din fundalul pozei curate e ignorat / decupat. Nu apar alte coduri sau texte (§4).
-  - **Slide 4** e produsul REAL, din poza curată, făcut în Canva, fără AI. Are prompt de rezervă AI cu „nicio parte roz” și „reproduce exact poza”.
+  - **Slide 4** e prompt ChatGPT complet, într-un singur pas, cu poza curată ca referință: „reproduce EXACT produsul”, deschis, interior negru cu auriu, „nicio parte roz”, un singur obiect, discul alb ignorat. Rezerve tot în ChatGPT: reluare „mai fidel” și prompt de editare pentru text.
   - `…-deschis.jpg` e doar de rezervă. `…-deschis-sus.jpg` e exclusă (reflexia Andreei cu telefonul).
 - **Fețe:** pe slide 2 promptul cere „nu schimba trăsăturile” + ochi albaștri + fără eyeliner. Pe slide 3 și pe copertă, cere „folosește doar fața din poză” (ignoră ochelarii, fundalul și cerceii) + „nu schimba trăsăturile” + ochi căprui, sprâncene definite, gene lungi, după `amelia-referinta-2-vara.jpg`. Nu mai cere pistrui. Hainele sunt aceleași pe tot setul. Slide 4 nu are fețe.
 - **Text:**
@@ -190,13 +179,12 @@ Puncte verificate:
   - Coperta și slide 4 se înțeleg împreună.
 - **Vizual:**
   - Compozițiile nu se repetă la rând: portret cu două persoane → prim-plan față → cadru mediu cu profil 3/4 → produsul real pe fundal crem.
-  - Slide-urile 1-3 sunt prompturi ChatGPT complete, în 2 pași (o singură imagine, 4:5, lumină caldă, paleta setului, realism, text în maximum 1/3). Slide 4 e din poză reală, cu instrucțiuni Canva, fără AI.
-- **Abateri acceptate de director la cererea Andreei:** 4 slide-uri în loc de 6-10, niciun split („greșit vs corect”), niciun slide separat de rezumat. Rezumatul („Pe scurt…”) e în caption. Slide 4 nu e generat cu AI, ci din poza reală a produsului (decizia Andreei, runda 6).
-- **Platforme:**
+  - Slide-urile 1-3 sunt prompturi ChatGPT complete, în 2 pași (o singură imagine, 4:5, lumină caldă, paleta setului, realism, text în maximum 1/3). Slide 4 e un prompt ChatGPT complet, cu poza reală ca referință. Nu se propune Canva nicăieri (regula Andreei).
+- **Abateri acceptate de director la cererea Andreei:** 4 slide-uri în loc de 6-10, niciun split („greșit vs corect”), niciun slide separat de rezumat. Rezumatul („Pe scurt…”) e în caption.- **Platforme:**
   - TikTok + Instagram feed, fără Threads și fără Story.
   - Există varianta TikTok și blocul de creștere IG, cu alt text pentru 4 slide-uri (cushion deschis, ca în poză).
   - Collab: IG → @_.amelias._28; TikTok → @amelia.stanciu.
   - Am inclus amintirea §5d.
 - **Plan și evidență:** rândul din `outputs/log.md` e actualizat (draft). C1 rămâne „de făcut” în plan. Urmează verificatorul, apoi corector-logica.
 
-Verificare (runda 6): cushion-ul e deschis pe copertă, slide 2 și slide 3, prin metoda în 2 pași, cu rezerva Canva, după poza curată. Slide 4 e poza reală în Canva. Textele, numărătorile de cuvinte, caption-urile, comentariul fixat și fraza de trimitere aprobată sunt neschimbate. Nu rămâne nimic blocant. De verificat la generare, nu se poate confirma din text: produsul să iasă fără nimic roz și cu un singur obiect, iar Amelia să se recunoască.
+Verificare (runda 6): cushion-ul e deschis pe copertă, slide 2 și slide 3, prin metoda în 2 pași în ChatGPT, după poza curată, cu rezerva „mai fidel”. Slide 4 e prompt ChatGPT cu poza reală ca referință. Nicio instrucțiune Canva (regula Andreei: toate imaginile = prompt ChatGPT). Dacă textul iese prost, rezerva e un prompt de editare pentru text. Textele, numărătorile de cuvinte, caption-urile, comentariul fixat și fraza de trimitere aprobată sunt neschimbate. Nu rămâne nimic blocant. De verificat la generare, nu se poate confirma din text: produsul să iasă fără nimic roz și cu un singur obiect, iar Amelia să se recunoască.
