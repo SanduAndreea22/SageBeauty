@@ -28,7 +28,7 @@ Tu ce ai fi ales: baby pink sau roșu?
 Fraze la persoana I / despre ea:
 - „Am cerut baby pink. Am primit roșu.” → scris de Andreea pe cadrul 2 (ideea ei).
 - „iubitul meu” / Arm → cadrul 1, numele scris de ea.
-- „Recunosc, roșul nu stă rău deloc.” → **[DE APROBAT]** — propunere de ton; „E ok fraza” (2026-09-29) nu e clar la ce fraza se refera, deci o intrebam separat.
+- „Recunosc, roșul nu stă rău deloc.” → propunere de ton, **aprobata explicit de Andreea (2026-09-29: „Da, păstreaz-o”)**.
 - „Doi contra unu: BbyGPT și iubitul meu au ales roșu” → descrie exact cadrele (ea vrea baby pink; Arm „Nu. Roșu.”; BbyGPT „am analizat situația”; reveal cu rosu). Runda 5: Andreea a zis ca varianta „Singura dată când… e împotriva ta” nu are logica.
 - Textul de pe imagini („Am cerut baby pink. Am primit roșu.”) ramane cum l-a scris ea; in titlul TikTok si primul rand IG e intr-o singura propozitie (runda 3, verificator).
 Puncte: hook o propozitie, tip **identificare** (situatia de cuplu pe care o recunosc fetele), intrebare de un cuvant („baby pink sau roșu?”), 5 hashtag-uri,
@@ -38,7 +38,7 @@ trasaturi) — intentionat (reveal „eu in realitate”) sau schimbata de gener
 
 Runda 2: fraza cu BbyGPT unificata pe TikTok si IG (corector: „o singură dată” + „sigur” se contraziceau). De confirmat: se intelege „BbyGPT” pentru un strain?
 
-Pasul urmator: Andreea confirma fraza „Recunosc, roșul nu stă rău deloc.” si reface cadrul 2 cu promptul de mai jos, apoi posteaza.
+Pasul urmator: Andreea reface cadrul 2 cu promptul de mai jos, apoi posteaza (TikTok primul, apoi Instagram).
 
 **Dupa postare:** verifica ca descrierea a aparut pe TikTok si pe Instagram.
 
