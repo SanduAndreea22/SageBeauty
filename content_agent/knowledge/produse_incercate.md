@@ -61,7 +61,7 @@ sprancenele naturale si fixate sunt o prioritate (doua note de 100/10).
 
 | Produs | Nuanta | Parere |
 |---|---|---|
-| YSL Skin Affair Soft Glow Cushion Foundation | LN1 | — (nedata inca; intreaba daca e nevoie) |
+| YSL Skin Affair Soft Glow Cushion Foundation | LN1 | **9/10** (Andreea, 2026-09-29) — vezi „YSL Skin Affair — parerea completa” mai jos |
 | Rare Beauty — fond de ten (numele exact al gamei nu apare in poza) | 2 | Textura mai groasa decat MUP (Andreea, 2026-09-23). Parere generala nedata inca. |
 | MUP Liquid Waterproof Foundation, Professional Series | 2 NBW | Textura mai subtire decat Rare Beauty (2026-09-23). **Parerea ei (2026-09-25):** cand e cald, dupa ~jumatate de zi apare sebumul; cand e frig ii rezista. **L-ar recumpara.** Il poarta doar cand are nevoie de ceva mai lejer. |
 
@@ -218,3 +218,15 @@ Terre de Mars (review deja scris mai sus si pe Glow Diary).
 - **Balance Me — Super Firming Body Oil** (30 ml).
 - **Un ser/ulei in sticla inchisa la culoare cu pipeta, scris „CANOPY”** — marca nu se vede clar `[DE CONFIRMAT]`.
 - Inca un produs in dreapta, partial vizibil (tub cu „…RSE”) `[DE CONFIRMAT]`.
+
+## YSL Skin Affair Soft Glow Cushion Foundation, LN1 — parerea completa (Andreea, 2026-09-29)
+
+Poze: `knowledge/poze/ysl-skin-affair-cushion-capac.jpg` (capacul roz matlasat cu logo auriu),
+`knowledge/poze/ysl-skin-affair-cushion-eticheta-ln1.jpg` (eticheta: „YSL Skin Affair Soft Glow Cushion Foundation LN1”).
+
+**Nota ei: 9/10.** Cuvintele ei: „Îmi place mult cum arată pe piele. Finish-ul este luminos, dar nu pare gras, iar aspectul
+este foarte fin și elegant. Îmi place și ambalajul, care arată superb și se simte luxos. Tenul pare mai uniform, dar încă
+natural. Pentru mine, este genul de produs pe care l-aș folosi când vreau ca machiajul să arate mai sofisticat, fără să
+pară încărcat.”
+
+Folosit si in postarea Collab „Același produs, două note” (vezi `outputs/carusele/`), cu parerea prietenei ei (7/10).
