@@ -110,4 +110,4 @@
 
 - **Subton (Andreea, 2026-09-29): NEUTRU.** Îi plac nuanțele reci, dar subtonul e neutru — deci și Makeup DNA (calde), și Vară Soft (rece) au putut avea dreptate parțial. Nu se afirmă „subton rece” în continut.
 
-- **Experiență cu subtonul (Andreea, 2026-09-29):** a avut un fond de ten „warm” (subton cald) și **pe fața ei devenea portocaliu**, „nu avea nicio legătură cu tenul meu”. **Produsul: Clinique Even Better Refresh, nuanța CN 74 Beige** (Andreea, 2026-09-29). Concluzie a ei: nu are subton cald; fondurile calde nu i se potrivesc.
+- **Experiență cu subtonul (Andreea, 2026-09-29):** a avut un fond de ten pe care l-a numit „warm” (verificat: Clinique CN 74 Beige e descris „cool-neutral”, adâncime medie — vezi `produse_incercate.md`) și **pe fața ei devenea portocaliu**, „nu avea nicio legătură cu tenul meu”. **Produsul: Clinique Even Better Refresh, nuanța CN 74 Beige** (Andreea, 2026-09-29). Concluzie a ei: nu are subton cald. Atenție: la acest fond portocaliul poate veni din adâncimea nuanței, nu neapărat din subton.
