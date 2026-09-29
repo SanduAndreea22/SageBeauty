@@ -20,6 +20,7 @@
 > - Slide 4: „Ambalajul e superb. Finish-ul e luminos.” și puntea „Dar nota tot o dăm diferit.” înainte de întrebare. Are 30 de cuvinte.
 > - Slide 3: promptul spune că pufulețul și cushion-ul deschis sunt părți ale aceluiași produs, iar mâna cu pufulețul ține doar acest pufuleț.
 > - Diacritice și în etichetele de structură.
+> - **Poza Ameliei:** `amelia-referinta-2-vara.jpg` înlocuiește selfie-ul (Amelia nu s-a recunoscut în coperta generată). Prompturile cer doar fața, ignoră ochelarii, fundalul și cerceii, și nu mai cer pistrui. Nu posta până nu confirmă Amelia că se recunoaște.
 > - **Corectură de produs (după coperta generată de Andreea):** ChatGPT a făcut două capace, un disc roz în față și un capac auriu cu oglindă în spate. În realitate capacul roz matlasat și capacul cu oglindă sunt același capac: roz pe față, oglinda pe dos. Coperta arată acum cushion-ul ÎNCHIS, în palmă, cu capacul roz spre cameră (prompt de editare + variantă scurtă). La slide 2, 3 și 4, unde cushion-ul e deschis, prompturile cer să se vadă DOAR interiorul, ca în poza reală, fără nicio piesă roz.
 
 CARUSEL: Collab YSL cushion, „Același produs, două note” (4 slide-uri) — MESAJ PRINCIPAL: Același fond de ten, două note sincere: 9/10 de la mine pentru că finish-ul e luminos, dar nu pare gras, 7/10 de la Amelia pentru că preferă mai multă acoperire. Nota arată ce caută fiecare.
