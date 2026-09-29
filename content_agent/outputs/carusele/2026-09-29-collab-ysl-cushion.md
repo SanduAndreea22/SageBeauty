@@ -104,14 +104,14 @@ Același fond de ten cushion, YSL Skin Affair Soft Glow în nuanța LN1, două n
 
 HASHTAG-URI: #yslbeauty #cushionfoundation #fonddeten #daunote #reviewsincer
 
-VARIANTA TIKTOK (aceleasi imagini, photo mode):
+VARIANTA TIKTOK (aceleași imagini, photo mode):
 Titlu: Același fond de ten YSL: eu îi dau 9, ea 7 🤍
 Caption: Același fond de ten cushion YSL Skin Affair, două note sincere, cu @amelia.stanciu. Cu cine ești de acord: 9 sau 7?
 Hashtag-uri: #daunote #ysl #fonddeten #makeupreview #makeupromania
 Sunet: calm, în trend în zona beauty/makeup, volum mic (să nu acopere lectura slide-urilor); nu un titlu anume
 Comentariu fixat (versiune nouă din runda 3: are „dar nu pare gras”, ~142 de caractere; de arătat directorului): Eu, 9/10: finish luminos, dar nu pare gras. Ea, 7/10: preferă mai multă acoperire. Toate notele mele sunt pe IG, fixate sus: andreea.sandu22
 
-INSTAGRAM — CRESTERE (plan aprobat 2026-09-29):
+INSTAGRAM — CREȘTERE (plan aprobat 2026-09-29):
 Prima frază din caption: „Același fond de ten cushion, YSL Skin Affair Soft Glow în nuanța LN1, două note: eu i-am dat 9/10, @_.amelias._28 i-a dat 7/10.” Cuvintele-cheie sunt: fond de ten cushion, YSL Skin Affair Soft Glow, LN1. „Ten gras” l-am lăsat intenționat pe dinafară: lângă „nu pare gras” ar sugera că fondul controlează sebumul.
 Fraza de trimitere (la final, după întrebare): „Trimite postarea prietenei cu care nu ești niciodată de acord la machiaj.” — APROBATĂ de Andreea (2026-09-29, aprobare explicită: „da aprob fraza”)
 Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine):
@@ -186,4 +186,4 @@ Puncte verificate:
   - Am inclus amintirea §5d.
 - **Plan și evidență:** rândul din `outputs/log.md` e actualizat (draft). C1 rămâne „de făcut” în plan. Urmează verificatorul, apoi corector-logica.
 
-Verificare (runda 4): punctele de mai sus sunt respectate. Nu rămâne nimic blocant: toate pozele de referință sunt în repo. Singura diferență de număr față de brief e la slide 2: 29 de cuvinte, nu ~28.
+Verificare (runda 5): reparațiile din review (fraza de trimitere cu sursă, comentariul fixat notat corect, abaterea `-deschis-sus.jpg` consemnată, diacritice în etichete) și ajustările corectorului (slide 2 și 4, „Dar nota tot o dăm diferit.”) sunt aplicate. Slide 3 spune explicit că pufulețul și cushion-ul sunt același produs. Nu rămâne nimic blocant. Diferența de număr față de brief: slide 2 are 30 de cuvinte, nu ~28. De verificat la generare (nu se poate confirma din text): să nu apară al doilea obiect pe slide 3.
