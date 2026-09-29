@@ -230,3 +230,9 @@ natural. Pentru mine, este genul de produs pe care l-aș folosi când vreau ca m
 pară încărcat.”
 
 Folosit si in postarea Collab „Același produs, două note” (vezi `outputs/carusele/`), cu parerea prietenei ei (7/10).
+
+YSL Skin Affair cushion — **deschis** (poze Andreea 2026-09-29): `knowledge/poze/ysl-skin-affair-cushion-deschis.jpg` (principala,
+din lateral, oglinda curata) si `...-deschis-sus.jpg` (de sus; in oglinda se vede reflexia Andreei cu telefonul). Cum arata:
+capacul exterior (roz matlasat, cu logo auriu, pe dinauntru auriu cu **oglinda rotunda**) e prins cu balama de baza aurie;
+inauntru, un **capac interior negru cu balama**, in care sta **pufuletul negru cu banda de satin neagra si logo YSL auriu**;
+buretele cu fond de ten e bej-auriu, in inel negru.
