@@ -85,3 +85,12 @@ bio „Machiaj, drumuri și gânduri 💄 Viața mea, fără filtru”.
 - De ce să te urmăresc: neclar. Pe grila „unde se pierde urmăritorul”, asta e etapa „intră pe profil, dar nu
   urmărește — promisiunea e neclară” (65 de vizualizări de profil / 3,4K spectatori în 28 de zile).
 - Propuneri de bio → vezi răspunsul din conversație / decizia ei în `preferinte.md` (neaprobate încă).
+
+## 2026-09-29 — Formula unui bio clar + Reperele (Profil)
+
+Poze: `2026-09-29-formula-bio-clar.jpg`, `2026-09-29-repere-profil.jpg`.
+
+**Bio clar = ce oferi · ce rezultat urmărești · dovada socială · ce trebuie să facă persoana mai departe.**
+**Repere (highlights) care răspund întrebărilor:** servicii · rezultate · recenzii · despre mine · programări · întrebări.
+Adaptat pentru ea (cont personal, nu vinde): ce primesc de la ea · de ce să-i creadă (fără sponsorizări, cu banii ei)
+· unde găsesc notele complete (Glow Diary) · repere: Note/recenzii · Despre mine · Cutii (GoodieBox) · Glow Diary.

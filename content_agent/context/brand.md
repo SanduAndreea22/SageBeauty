@@ -44,6 +44,14 @@
 
 Nespecificat — nu e relevant pentru continut deocamdata.
 
+## Profil Instagram (captura Andreei, 2026-09-29)
+
+- Utilizator: **andreea.sandu22** · nume afisat: **„Andreea | beauty fără filtru”** · categorie: Creator digital.
+- Bio IG actual: „pasionata de machiaj, mereu in cautare de ce merita cu adevarat / 🤍 makeup, fara filtru” + link
+  glowdiary.pythonanywhere.com + Facebook „Andreea Sandu”. 19 postari, 850 urmaritori, 106 urmariri.
+- Repere (highlights): 🎁 · „Repere” · 🎉 · 📅 (coperta arata Platform Tickets).
+- TikTok: **_.andreea._22**, nume „Andreea”, bio „Machiaj, drumuri și gânduri 💄 Viața mea, fără filtru”.
+
 ## Biografie (aleasa de Andreea, 2026-09-25)
 
 TikTok: "Machiaj, drumuri și gânduri 💄 Viața mea, fără filtru" — descrie tot contul personal

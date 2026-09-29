@@ -64,7 +64,7 @@ Singura acțiune nouă: pune Instagramul în profilul de TikTok, ca fetele care 
   separat pentru IG și nu schimbi nimic la formate. **Nu se propun reels** (regula din `content_strategy.md`), nici Story sau
   Threads (decizia din 27.09).
 - **Acțiunea (o dată, ~1 minut):** TikTok → Editează profilul → secțiunea de rețele sociale → adaugi contul de Instagram
-  (s_andreea_22). Apare ca iconiță separată și nu înlocuiește link-ul Glow Diary. Dacă nu găsești opțiunea în aplicația ta,
+  (andreea.sandu22). Apare ca iconiță separată și nu înlocuiește link-ul Glow Diary. Dacă nu găsești opțiunea în aplicația ta,
   îmi spui și căutăm altă cale. *Ipoteză:* e singura cale realistă prin care publicul tău (femei, din TikTok) ajunge pe IG.
   Postările singure nu schimbă baza, după cum arată observația 2.
 - **Când alegi ce pui și pe IG:** dacă n-ai timp de ambele, pune pe IG mai ales postările **cu fața ta** (observația 3). Asta e
