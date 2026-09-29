@@ -1,4 +1,6 @@
 # Postare — „Am cerut baby pink. Am primit roșu.” (2 cadre, umor)
+>
+> **Imagini finale (2026-09-29), verificate de orchestrator:** `outputs/postari/imagini/2026-09-29-baby-pink-cadru1.png` si `-cadru2.png` — texte exacte, avatare Arm + BbyGPT corecte (Arm realist, nu deformat), aceeasi camera roz pe ambele, reveal cu ruj rosu. Minor: in cadrul 2 ochii par putin mai verzui decat albastrul din cadrul 1; ruje din fundal generice, cu text mic ilizibil (decor). Gata de postat.
 
 > Ideea si imaginile: Andreea (2026-09-29), 2 cadre 9:16 gata facute. Cadrul 1: ea + Arm (iubitul ei) + BbyGPT,
 > dialogul „Eu vreau baby pink 💗” → „Nu. Roșu.” → „Stai, că am analizat situația. 👀”. Cadrul 2 (reveal): machiata cu
