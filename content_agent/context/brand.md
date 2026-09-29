@@ -52,7 +52,19 @@ Nespecificat — nu e relevant pentru continut deocamdata.
 - Repere (highlights): 🎁 · „Repere” · 🎉 · 📅 (coperta arata Platform Tickets).
 - TikTok: **_.andreea._22**, nume „Andreea”, bio „Machiaj, drumuri și gânduri 💄 Viața mea, fără filtru”.
 
-## Biografie (aleasa de Andreea, 2026-09-25)
+## Bio nou — APROBAT de Andreea (2026-09-29, dupa cursul „formula unui bio clar”)
+
+- **Instagram (andreea.sandu22)** — nume „Andreea | beauty fără filtru” (pus deja de ea); bio:
+  > Testez machiaj și skincare cu banii mei și îți spun sincer ce merită 💄
+  > Fără sponsorizări, doar păreri reale
+  > 👇 Notele complete pe Glow Diary
+  + link glowdiary.pythonanywhere.com
+- **TikTok (_.andreea._22)** — bio (link-urile nu sunt inca disponibile pe TikTok):
+  > Machiaj testat pe bune, fără sponsorizări 💄 Drumuri și gânduri
+  > IG: andreea.sandu22
+- **Repere Instagram:** Note (recenziile ei) · Despre mine · Cutii (GoodieBox) · Glow Diary.
+
+## Biografie (aleasa de Andreea, 2026-09-25) — inlocuita de bio-ul de mai sus
 
 TikTok: "Machiaj, drumuri și gânduri 💄 Viața mea, fără filtru" — descrie tot contul personal
 (beauty + calatorii + ganduri), nu o singura tema. Poate fi folosita si pe Instagram/Threads.
