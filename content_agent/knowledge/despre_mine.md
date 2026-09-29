@@ -63,6 +63,10 @@ interior din bambus/lemn cu plante si cupola, lumini mov-roz, proiectii cu jungl
 saxofonista live pe scena, platou mare de sushi, un cocktail pe masa. Unul din story-urile ei avea
 textul **"Fam night ✨"** (seara in familie) si locatia KONG Herastrau.
 
+- **Andreea (2026-09-29):** "La Kong merg cu prietenii... e terasă club... îmi place atmosfera." Kong =
+  terasa-club; ce-i place ei e **atmosfera**. (Un story mai vechi avea si "Fam night" — deci merge si cu familia.)
+- Poza noua `kong-meniu-mana-terasa.jpg`: meniul Kong ("Prime Mediterr./Asian Cuisine"), mana ei cu pulover alb,
+  terasa cu plante si lumini calde; pe story avea melodia **"Siempre me quedará" – Bebe**.
 - **Nu se publica handle-ul persoanei etichetate** in story (e al altcuiva) si nici fetele altor oameni.
 - Cu cine a fost exact, ce a comandat, ce cocktail e, cat de des merge = `[DE APROBAT]`.
 - Pozele sunt reale → pot fi folosite direct in postare (TikTok foto/carusel), nu doar ca referinta ChatGPT.

@@ -77,7 +77,7 @@
 ## Viața mea (pentru postările personale)
 
 - **Ador matcha**, am și un tricou cu matcha.
-- **Merg la Kong Herăstrău**: am poze de la „Fam night ✨”, cu sushi, saxofonistă live și proiecții
+- **Merg la Kong Herăstrău cu prietenii** (e o terasă-club, îmi place atmosfera): am poze de la „Fam night ✨”, cu sushi, saxofonistă live și proiecții
   cu junglă.
 - **Sunt Săgetător.**
 - **Fac design în Figma:** Glow Diary, LuxeGloss (magazin de rujuri), The Deea's Perfum și altele. Pot
@@ -103,7 +103,6 @@
 
 ## De completat (`[DE APROBAT]`)
 
-- Cu cine am fost la Kong, ce mi-a plăcut.
 - Ce e adevărat din „Cum mă vezi?” (Lana Del Rey, pastele cu sos alb etc.).
 - Părerea mea despre skincare-ul nou.
 - Ochi (seria 5b): mascara, unde pun creionul NL Beauty.
