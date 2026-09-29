@@ -41,13 +41,14 @@ textul **"Fam night ✨"** (seara in familie) si locatia KONG Herastrau.
   Drops**. Parerea ei / cat le foloseste = `[DE APROBAT]`. Trecute si in `produse_incercate.md`.
 - `poze/harta-fetei-machiaj-canicula-ai.png` — harta AI "unde pui SPF / primer / fond / pudra" (Supergoop,
   MUP Invisible Pores, Rare Beauty) + "harta porilor": nas 61%, frunte 41%, obraji 52%; oily 100%,
-  sensitive 19%. **Sursa cifrelor nu e cunoscuta** (alta decat analiza Focuskin din `analiza_ten.md`) —
-  nu se publica pana nu confirma ea de unde sunt. Atentie: Supergoop s-a terminat (acum Beauty of Joseon).
+  sensitive 19%. **Sursa (confirmat de Andreea, 2026-09-29): generate de AI dupa poza ei** — sunt
+  estimari, nu masuratori. Nu se prezinta niciodata ca date masurate; masuratorile reale raman cele
+  Focuskin din `analiza_ten.md`. Pot aparea doar ca "AI-ul a estimat din poza mea...". Atentie: Supergoop s-a terminat (acum Beauty of Joseon).
 - `poze/harta-fetei-skincare-4-saptamani-ai.png` — plan AI de skincare pe 4 saptamani (Skincyclopedia,
   Clinique Anti-Blemish, Avant Glycolic, Skin Sorbet pe zona T, Yenges pe obraji). E o recomandare AI,
   nu rutina ei confirmata; daca o urmeaza = `[DE APROBAT]`. Se potriveste cu analiza reala (zona T
   grasa, obraji deshidratati).
-- `poze/analiza-culori-vara-soft-ai.png` — analiza de culori: **Vară Soft** (paleta rece-pudrata: roz,
+- `poze/analiza-culori-vara-soft-ai.png` — analiza de culori **facuta de AI dupa poza ei** (ca si hartile): **Vară Soft** (paleta rece-pudrata: roz,
   mauve, lila, gri-albastru; ochi albastri). **Contrazice Makeup DNA** (`profil_frumusete.md`), care ii
   recomanda nuante calde (piersica, bronz). Produsele din imagine sunt sugestii generice, nu ale ei.
 
