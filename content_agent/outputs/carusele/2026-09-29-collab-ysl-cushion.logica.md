@@ -4,6 +4,47 @@ Fișier citit: `outputs/carusele/2026-09-29-collab-ysl-cushion.md`
 Citit ca o fată de 25 de ani care dă scroll și nu o cunoaște pe Andreea, în ordinea: copertă → slide 2-6 → slide 7 → caption IG → TikTok (titlu, caption, comentariu fixat) → fraza de trimitere.
 Surse verificate pentru reformulări: `knowledge/produse_incercate.md` („YSL Skin Affair — părerea completă”) și `knowledge/collab/prietena-ysl-cushion.md`.
 
+## Runda 4 (2026-09-29, varianta finală pe 4 slide-uri): **CLAR**
+
+Recitit ca o străină, în ordinea publicului: copertă → slide 2 (Andreea, 9/10) → slide 3 (Amelia, 7/10) → slide 4 (ce au în comun + întrebarea) → caption IG → TikTok (titlu, caption, comentariu fixat) → fraza de trimitere. Am verificat și cifrele de cuvinte din notele executantului (29 / 23 / 22): se potrivesc.
+
+### Se înțelege firul?
+Da. Coperta pune întrebarea („eu 9, ea 7”) și promite „Două note, două motive →”. Slide 2 dă motivul notei 9 și trimite spre 7 („Ea i-a dat 7 →”). Slide 3 dă nota 7 cu motivele ei. Slide 4 spune ce au în comun și pune întrebarea. Nu există contradicții între slide-uri, caption și TikTok.
+
+### Fiecare slide spune ceva nou?
+Da.
+- **Slide 2:** nota 9 și de ce.
+- **Slide 3:** nota 7 și de ce (acoperire, preț).
+- **Slide 4:** ambalajul și finish-ul, unde sunt de acord. Nu repetă nimic din slide 2-3.
+
+Reluarea „Finish-ul este luminos, dar nu pare gras” de pe slide 2 în caption e intenționată și corectă (caption = rezumat).
+
+### Legătura copertă ↔ slide-uri ↔ întrebare
+- „Două note, două motive” se livrează pe slide 2 și 3.
+- Săgeata „Ea i-a dat 7 →” duce exact la nota 7.
+- Întrebarea „9 sau 7?” are ambele răspunsuri explicate până la slide 4.
+- Coperta și slide 4 se înțeleg și separat.
+
+### Cauză → efect, pronume, imagine ↔ text
+- Nu apare nicio concluzie fără bază. „Totuși” de pe slide 4 vine logic după nota 7. „Pe scurt, nota arată ce caută fiecare” din caption e susținut de slide 2 și 3.
+- Imaginile nu contrazic textele:
+  - Pe slide 2, tenul luminos, fără aspect gras, se potrivește cu citatul.
+  - Pe slide 3 nu se arată niciun rezultat pe piele.
+  - Pe slide 4, două mâini pe același produs, fără fețe, se potrivesc cu „aceeași părere”.
+- Cele 4 alt text-uri descriu ce e în imagini.
+- Româna sună natural, iar diacriticele sunt corecte.
+
+### Observații mici (nu blochează, în ordinea importanței)
+1. **Slide 4: întrebarea vine imediat după „aceeași părere”.** Cine citește fraza „avem aceeași părere” și apoi „Cu cine ești de acord: 9 sau 7?” are un mic salt: tocmai i s-a spus că sunt de acord, iar acum trebuie să aleagă. Cu o jumătate de propoziție în plus se leagă: „Dar nota tot o dăm diferit. Cu cine ești de acord: 9 sau 7?” (fapt deja spus pe copertă, fără nimic nou). Dacă nu încape pe slide, poate rămâne cum e.
+2. **Slide 2: „Ea i-a dat 7 →”.** În imaginea de pe slide 2 se vede Andreea, deci „ea” ar putea fi citit ca „femeia din poză”. „Nota mea” de deasupra ajută, iar copertă + sensul frazei lămuresc, dar „Prietena mea i-a dat 7 →” elimină orice dubiu (nu e fapt nou: Amelia e prietena ei). Numele „Amelia” nu se pune pe imagine, conform deciziei din brief.
+3. **Slide 4: „Ambalajul: „superb”. Finish-ul: „luminos”.”** Ghilimelele nu spun cine a zis cuvintele. „avem aceeași părere” din rândul de sus acoperă asta, așa că e acceptabil. Variantă mai clară, fără fapte noi: „Ambalajul e superb. Finish-ul e luminos.” Citatele pot rămâne în ghilimele doar dacă directorul cere cuvinte exacte.
+4. **Întrebarea apare și pe slide 2, înainte să fi citit motivele lui 7.** Ca vot rapid pentru cine nu dă swipe merge, deoarece „9” și „7” sunt deja spuse pe slide 2. E o decizie de retenție (a directorului), nu o eroare de logică.
+5. **Prețul de pe slide 3 nu e „ce caută” ea într-un fond de ten.** Rezumatul „nota arată ce caută fiecare” acoperă acoperirea, nu prețul. Prețul e spus ca părere personală („pentru mine…”), deci nu e o contradicție. Deja acceptat în runda 2 și păstrat din brief.
+
+Notele interne din fișier sunt consecvente (blocajele vechi nu mai apar, „Varianta anterioară e în git”, fraza de trimitere e marcată aprobată). Nu am găsit nimic de curățat.
+
+---
+
 ## Runda 2 (2026-09-29): **CLAR**
 
 Am recitit tot setul ca o străină, în ordine: copertă → slide 2-6 → slide 7 → caption IG → TikTok (titlu, caption, comentariu fixat) → fraza de trimitere. Firul se înțelege din prima: „eu 9, ea 7” → motivul fiecăreia → pe larg → unde sunt de acord → rezumat → întrebare. Nicio contradicție între slide-uri, caption și TikTok.
