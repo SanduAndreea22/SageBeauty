@@ -77,7 +77,7 @@ textul **"Fam night ✨"** (seara in familie) si locatia KONG Herastrau.
   **Yenges Barrier Bodyguard** (lapte de pregatire, ceramide + niacinamida), **Skincyclopedia (biotics)
   Barrier Boost Milky Toner**, **Skin Sorbet Cherry on Top Barrier Replenishing Cream** (3% niacinamida,
   1% pantenol), **Yenges Age Freeze Drops** (ser cu peptide), **Skin Sorbet Raspberry Oh-My-Glow Dew
-  Drops**. Parerea ei / cat le foloseste = `[DE APROBAT]`. Trecute si in `produse_incercate.md`.
+  Drops**. Parerea ei (2026-09-29): "nu e ceva, nu simt vreo diferență"; cat le-a folosit = `[DE APROBAT]`. Trecute si in `produse_incercate.md`.
 - `poze/harta-fetei-machiaj-canicula-ai.png` — harta AI "unde pui SPF / primer / fond / pudra" (Supergoop,
   MUP Invisible Pores, Rare Beauty) + "harta porilor": nas 61%, frunte 41%, obraji 52%; oily 100%,
   sensitive 19%. **Sursa (confirmat de Andreea, 2026-09-29): generate de AI dupa poza ei** — sunt

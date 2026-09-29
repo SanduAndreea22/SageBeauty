@@ -72,7 +72,7 @@
   - Skincyclopedia Milky Toner
   - Skin Sorbet Cherry on Top și Oh-My-Glow Dew Drops
 
-  Părerea mea despre ele = `[DE APROBAT]`. → `knowledge/produse_incercate.md`
+  Părerea mea: „nu e ceva, nu simt vreo diferență” (pentru toate). → `knowledge/produse_incercate.md`
 
 ## Viața mea (pentru postările personale)
 
@@ -107,5 +107,4 @@
 
 ## De completat (`[DE APROBAT]`)
 
-- Părerea mea despre skincare-ul nou.
 - Ochi (seria 5b): mascara, unde pun creionul NL Beauty.
