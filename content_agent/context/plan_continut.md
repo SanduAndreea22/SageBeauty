@@ -141,6 +141,8 @@ Se decide separat daca in "Dau note" apare "nota completa e pe Glow Diary" (prop
 
 ### Idei pentru saptamanile urmatoare (fara ordine fixa)
 
+- **"Fondul „warm” care mi-a ieșit portocaliu"** (experiența ei reală, 2026-09-29; produsul exact de aflat de la ea): fond cu subton cald care se făcea portocaliu pe pielea ei → legătură cu subtonul neutru și cu „Două AI-uri, două păreri” (#9). Propusă, neaprobată.
+
 - **Collab-uri IG** (ex. „Dăm note aceluiași produs”): prima facuta ca C1 (YSL cushion, Amelia, 29.09); alte Collab-uri = de stabilit cu Andreea, fara sponsorizari.
 - **"Același concealer, două fonduri de ten: unul se estompează imediat, altul nu"** (descoperirea ei, 2026-09-29): concealer Estée Lauder peste fond MUP = greu de estompat; peste Rare Beauty = se estompeaza imediat (`produse_incercate.md`). Hook de tip curiozitate/descoperire: „Dacă concealer-ul nu se estompează, verifică mai întâi fondul.”
 - **"5 produse de skincare după care n-am simțit nicio diferență"**: Yenges Barrier Bodyguard + Age Freeze Drops, Skincyclopedia Milky Toner, Skin Sorbet Cherry on Top + Dew Drops; parerea ei: "nu e ceva, nu simt vreo diferență", dupa cam o luna; **fara note**. Poza reala: `knowledge/poze/skincare-yenges-skincyclopedia-skinsorbet.jpg`. Hook specific: „O lună, 5 produse de skincare. Diferența: zero.”

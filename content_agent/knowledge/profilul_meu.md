@@ -109,3 +109,5 @@
 - Ochi (seria 5b): mascara, unde pun creionul NL Beauty.
 
 - **Subton (Andreea, 2026-09-29): NEUTRU.** Îi plac nuanțele reci, dar subtonul e neutru — deci și Makeup DNA (calde), și Vară Soft (rece) au putut avea dreptate parțial. Nu se afirmă „subton rece” în continut.
+
+- **Experiență cu subtonul (Andreea, 2026-09-29):** a avut un fond de ten „warm” (subton cald) și **pe fața ei devenea portocaliu**, „nu avea nicio legătură cu tenul meu”. Produsul exact nu e numit `[DE COMPLETAT]`. Concluzie a ei: nu are subton cald; fondurile calde nu i se potrivesc.
