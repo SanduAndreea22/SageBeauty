@@ -20,6 +20,7 @@
 > - Slide 4: „Ambalajul e superb. Finish-ul e luminos.” și puntea „Dar nota tot o dăm diferit.” înainte de întrebare. Are 30 de cuvinte.
 > - Slide 3: promptul spune că pufulețul și cushion-ul deschis sunt părți ale aceluiași produs, iar mâna cu pufulețul ține doar acest pufuleț.
 > - Diacritice și în etichetele de structură.
+> - **Corectură de produs (după coperta generată de Andreea):** ChatGPT a făcut două capace, un disc roz în față și un capac auriu cu oglindă în spate. În realitate capacul roz matlasat și capacul cu oglindă sunt același capac: roz pe față, oglinda pe dos. Coperta arată acum cushion-ul ÎNCHIS, în palmă, cu capacul roz spre cameră (prompt de editare + variantă scurtă). La slide 2, 3 și 4, unde cushion-ul e deschis, prompturile cer să se vadă DOAR interiorul, ca în poza reală, fără nicio piesă roz.
 
 CARUSEL: Collab YSL cushion, „Același produs, două note” (4 slide-uri) — MESAJ PRINCIPAL: Același fond de ten, două note sincere: 9/10 de la mine pentru că finish-ul e luminos, dar nu pare gras, 7/10 de la Amelia pentru că preferă mai multă acoperire. Nota arată ce caută fiecare.
 
@@ -32,7 +33,7 @@ Cuvântul-fir al setului: **„notă / note”** (copertă, slide 2, slide 3).
 
 | Slide | Ce încarci |
 |---|---|
-| 1 (copertă, **editare**) | coperta deja generată + `knowledge/poze/ysl-skin-affair-cushion-deschis.jpg` + `knowledge/poze/ysl-skin-affair-cushion-capac.jpg` |
+| 1 (copertă, **editare**, cushion ÎNCHIS) | coperta deja generată + `knowledge/poze/ysl-skin-affair-cushion-capac.jpg` + `knowledge/poze/ysl-skin-affair-cushion-eticheta-ln1.jpg` |
 | 2 (Andreea, 9/10) | `knowledge/poze/andreea-referinta-fata.jpg` + `ysl-skin-affair-cushion-deschis.jpg` + `ysl-skin-affair-cushion-capac.jpg` + `ysl-skin-affair-cushion-eticheta-ln1.jpg` |
 | 3 (Amelia, 7/10) | `knowledge/collab/amelia-referinta-selfie.jpg` + `ysl-skin-affair-cushion-deschis.jpg` + `ysl-skin-affair-cushion-capac.jpg` + `ysl-skin-affair-cushion-eticheta-ln1.jpg` |
 | 4 (două mâini + cushion deschis) | `ysl-skin-affair-cushion-deschis.jpg` + `ysl-skin-affair-cushion-capac.jpg` + `ysl-skin-affair-cushion-eticheta-ln1.jpg` |
@@ -46,21 +47,20 @@ Haine, aceleași ca pe copertă: **Andreea** poartă un pulover fin, subțire, b
 SLIDE 1 (coperta) — HOOK: Specific (cifre exacte) + contrast — COMPOZIȚIE: portret cu două persoane, cadru mediu-apropiat
 **Coperta e deja generată și aprobată** (fețele, textul, etichetele). Nu o regenerezi, doar îi corectezi produsul.
 
-**Prompt de EDITARE** (încarci coperta + `ysl-skin-affair-cushion-deschis.jpg` + `ysl-skin-affair-cushion-capac.jpg`):
-Editează imaginea încărcată (coperta). Păstrează absolut tot exact cum este: cele două fețe și trăsăturile lor, părul, hainele, machiajul, pozițiile, lumina, fundalul, încadrarea, formatul 4:5, textul "Același fond de ten YSL: eu îi dau 9, ea 7." și "Două note, două motive →" și etichetele "9/10" și "7/10". Schimbă DOAR produsul din mâna femeii din stânga. Să fie UN SINGUR cushion YSL Skin Affair Soft Glow Cushion Foundation, deschis, exact ca în poza de referință cu cushion-ul deschis. Cum arată:
-- Pe dinafară, capacul e roz matlasat, cu logo YSL auriu, ca în poza cu capacul.
-- Pe dinăuntru, capacul e auriu, cu o oglindă rotundă. E prins cu balama de baza aurie și stă ridicat, nu desprins.
-- Interiorul e negru lucios, cu margine aurie, nu roz. Are un capac interior negru, tot cu balama, în care stă pufulețul negru, cu bandă de satin neagră și logo YSL auriu.
-- Buretele cu fond de ten e bej-auriu, într-un inel negru.
-Toate acestea sunt părți ale aceluiași obiect. Nu există al doilea compact, al doilea capac exterior sau vreo piesă separată. Oglinda reflectă doar lumină caldă și perete, fără nicio persoană, telefon sau alt obiect. Pe ambalaj și în interior nu apare niciun alt cod, număr sau text în afară de logo-ul YSL și ce se vede în pozele de referință. Nu schimba nimic altceva. O singură imagine, nu un colaj.
+**De ce cushion ÎNCHIS pe copertă:** prima generare a arătat două capace, un disc roz matlasat în față și, în spate, un capac auriu cu oglindă. În realitate e un singur capac: pe față roz matlasat, cu logo YSL auriu, iar pe dosul lui, aurie, oglinda rotundă. Nu există un capac roz separat. Pe copertă, cushion-ul stă deci **închis**, în palmă, cu capacul roz matlasat spre cameră. Nu se mai face varianta deschisă pe copertă.
+
+**Prompt de EDITARE** (încarci coperta + `ysl-skin-affair-cushion-capac.jpg` + `ysl-skin-affair-cushion-eticheta-ln1.jpg`):
+Editează imaginea încărcată (coperta). Păstrează absolut tot exact cum este: cele două fețe și trăsăturile lor, părul, hainele, machiajul, pozițiile, lumina, fundalul, încadrarea, formatul 4:5, textul "Același fond de ten YSL: eu îi dau 9, ea 7." și "Două note, două motive →" și etichetele "9/10" și "7/10". Schimbă DOAR produsul din mâna femeii din stânga: înlocuiește-l cu UN SINGUR cushion YSL Skin Affair Soft Glow Cushion Foundation (nuanța LN1), ÎNCHIS, ținut în palmă, cu capacul roz matlasat, cu logo YSL auriu, spre cameră, exact ca în poza ysl-skin-affair-cushion-capac.jpg. Este un singur capac: roz matlasat pe față. Nu se vede oglinda, nu se vede interiorul, nu există un al doilea capac sau disc, nici auriu, nici roz, și nicio piesă separată. Pe ambalaj nu apare niciun alt cod, număr sau text în afară de logo-ul YSL și ce se vede în pozele de referință. Nu schimba nimic altceva. O singură imagine, nu un colaj.
+
+**Variantă scurtă de editare:** „Înlocuiește produsul din mâna femeii din stânga cu un cushion ÎNCHIS, cu capacul roz matlasat cu logo YSL auriu spre cameră, după poza ysl-skin-affair-cushion-capac.jpg. Un singur obiect, fără al doilea capac. Nu schimba nimic altceva.”
 Text pe imagine (neschimbat): Același fond de ten YSL: eu îi dau 9, ea 7. / Două note, două motive → — poziție: treimea de sus, peste perete; + etichete mici „9/10” (stânga, la Andreea) și „7/10” (dreapta, la Amelia) — poziție: la nivelul umerilor
 
 SLIDE 2 — ANDREEA, 9/10 + MOTIV DE SWIPE + ÎNTREBARE — COMPOZIȚIE: prim-plan față, cu cushion-ul deschis în mână
 Imagine: Nu schimba trăsăturile feței din poza de referință: păstrează fața, ochii albaștri și forma sprâncenelor exact ca în poza încărcată. O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. Prim-plan de la umeri în sus cu aceeași femeie ca în poza de referință, la o măsuță de machiaj lângă o fereastră, cu fața ușor întoarsă spre lumină, privire calmă spre obiectiv, un zâmbet mic. Ține în mână, la nivelul bărbiei, UN SINGUR cushion YSL Skin Affair Soft Glow Cushion Foundation (nuanța LN1), deschis, exact ca în poza de referință cu cushion-ul deschis. Cum arată:
-- Pe dinafară, capacul e roz matlasat, cu logo YSL auriu, ca în poza cu capacul.
-- Pe dinăuntru, capacul e auriu, cu o oglindă rotundă, prins cu balama de baza aurie și ridicat.
-- Interiorul e negru lucios, cu margine aurie, nu roz. Are un capac interior negru cu balama, cu pufulețul negru cu bandă de satin neagră și logo YSL auriu.
+- Se vede DOAR interiorul, ca în poza reală ysl-skin-affair-cushion-deschis.jpg. Capacul cu oglindă e ridicat în spate, prins cu balama de baza aurie. Din el se vede doar partea cu oglinda rotundă. Suprafața roz matlasată NU se vede: e pe dosul capacului, spre spate.
+- Interiorul e negru lucios, cu margine aurie. Are un capac interior negru cu balama, cu pufulețul negru cu bandă de satin neagră și logo YSL auriu.
 - Buretele cu fond de ten e bej-auriu, într-un inel negru.
+- Nicio a doua piesă roz, niciun capac roz separat, niciun disc roz în față.
 Un singur obiect, fără al doilea compact sau piese separate. Oglinda reflectă doar lumină caldă și perete, fără persoane, telefon sau alte obiecte. Pe ambalaj și în interior nu apare niciun alt cod, număr sau text în afară de logo-ul YSL și ce se vede în pozele de referință.
 Ten luminos și uniform, dar natural: strălucire discretă pe pomeți, fără aspect gras. Piele reală: pori vizibili pe nas și pe obraji, mici imperfecțiuni și nuanțe naturale, ușoară asimetrie a feței, fără aspect airbrushed sau plastic. Machiaj discret: fard bronz cald estompat pe pleoapă, ridicat spre coada sprâncenei, fără eyeliner, gene curbate, blush piersică sus pe pomeți, buze nude-rozalii satinate. Poartă un pulover fin, subțire, bordo-vișiniu, cu textura tricotului vizibilă. Părul blond liber, prins după o ureche, cu fire individuale vizibile. Ea ocupă jumătatea de jos și partea din dreapta a cadrului; treimea de sus e perete crem-nude estompat, liniștit. Lumină naturală caldă de fereastră, din dreapta, umbre moi. Tonuri calde: nude, crem, piersică, accente terracotta; aspect de viață reală, nu de reclamă.
 În treimea de sus, peste peretele estompat, scrie cu font sans-serif îngroșat, maro-roșcat închis: "Nota mea: 9/10". Dedesubt, mai subțire: "„Finish-ul este luminos, dar nu pare gras… Tenul pare mai uniform, dar încă natural.”". Sub el, mic, cu terracotta: "Prietena mea i-a dat 7 →". Jos, într-o bandă îngustă semitransparentă crem, cu text mic maro-roșcat închis: "Cu cine ești de acord: 9 sau 7?". Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
@@ -69,10 +69,10 @@ Text pe imagine: Nota mea: 9/10 / „Finish-ul este luminos, dar nu pare gras…
 
 SLIDE 3 — AMELIA, 7/10 — COMPOZIȚIE: cadru mediu, profil 3/4, mână în acțiune (tapotează cu pufulețul)
 Imagine: Nu schimba trăsăturile feței din poza de referință: păstrează fața, ochii căprui, pistruii de pe nas și de pe pomeți, sprâncenele groase și părul exact ca în poza încărcată. Pistruii rămân vizibili, nu sunt acoperiți de machiaj. O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. Cadru mediu, femeia văzută din profil 3/4, așezată în fața unei oglinzi mici, într-o baie reală, dimineața. În cealaltă mână, la nivelul pieptului, ține UN SINGUR cushion YSL Skin Affair Soft Glow Cushion Foundation (nuanța LN1), deschis, exact ca în poza de referință cu cushion-ul deschis. Cu prima mână tapotează ușor pe pomete pufulețul lui negru. Pufulețul din mână și cel din cushion sunt același pufuleț: nu există un al doilea pufuleț, un al doilea burete sau un al doilea produs în cadru. Dacă e mai simplu de generat, pufulețul stă în mână, iar cushion-ul deschis, fără pufuleț în el, stă în cealaltă mână. Cum arată:
-- Pe dinafară, capacul e roz matlasat, cu logo YSL auriu, ca în poza cu capacul.
-- Pe dinăuntru, capacul e auriu, cu o oglindă rotundă, prins cu balama de baza aurie și ridicat.
-- Interiorul e negru lucios, cu margine aurie, nu roz. Are un capac interior negru cu balama.
+- Se vede DOAR interiorul, ca în poza reală ysl-skin-affair-cushion-deschis.jpg. Capacul cu oglindă e ridicat în spate, prins cu balama de baza aurie. Din el se vede doar partea cu oglinda rotundă. Suprafața roz matlasată NU se vede: e pe dosul capacului, spre spate.
+- Interiorul e negru lucios, cu margine aurie. Are un capac interior negru cu balama.
 - Buretele cu fond de ten e bej-auriu, într-un inel negru.
+- Nicio a doua piesă roz, niciun capac roz separat, niciun disc roz în față.
 - Pufulețul din mâna ei e negru, cu bandă de satin neagră și logo YSL auriu. E pufulețul aceluiași produs, nu un obiect în plus.
 Pufulețul tapotat și cushion-ul deschis sunt AMBELE părți ale aceluiași produs, fără un al doilea obiect. Un singur cushion, fără al doilea compact sau piese separate. Oglinda cushion-ului reflectă doar lumină caldă, fără persoane, telefon sau alte obiecte. Pe ambalaj și în interior nu apare niciun alt cod, număr sau text în afară de logo-ul YSL și ce se vede în pozele de referință.
 Poartă o cămașă din in bej-nisip, cu gulerul desfăcut, cu textura inului vizibilă. Machiaj natural, discret, buze nude. Piele reală: pori, mici imperfecțiuni, nuanțe naturale, ușoară asimetrie, fără aspect airbrushed; nu arăta niciun rezultat special al fondului pe piele. Ea ocupă jumătatea de jos a cadrului; treimea de sus e faianță crem estompată. Lumină naturală caldă de fereastră, laterală, umbre moi. Tonuri calde: nude, crem, piersică, accente terracotta; aspect de viață reală, nu de reclamă.
@@ -82,10 +82,10 @@ Text pe imagine: Nota ei: 7/10 / „…eu prefer o bază cu mai multă acoperire
 
 SLIDE 4 — FINAL: RE-HOOK + ÎNTREBARE — COMPOZIȚIE: două mâini pe cushion-ul deschis, de sus, fără fețe
 Imagine: O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, format vertical 4:5, cadru apropiat, de sus, la ușor unghi. Pe o măsuță de machiaj din lemn deschis stă UN SINGUR cushion YSL Skin Affair Soft Glow Cushion Foundation (nuanța LN1), deschis, exact ca în poza de referință cu cushion-ul deschis. Cum arată:
-- Pe dinafară, capacul e roz matlasat, cu logo YSL auriu, ca în poza cu capacul.
-- Pe dinăuntru, capacul e auriu, cu o oglindă rotundă, prins cu balama de baza aurie și ridicat.
-- Interiorul e negru lucios, cu margine aurie, nu roz. Are un capac interior negru cu balama, cu pufulețul negru cu bandă de satin neagră și logo YSL auriu.
+- Se vede DOAR interiorul, ca în poza reală ysl-skin-affair-cushion-deschis.jpg. Capacul cu oglindă e ridicat în spate, prins cu balama de baza aurie. Din el se vede doar partea cu oglinda rotundă. Suprafața roz matlasată NU se vede: e pe dosul capacului, spre spate.
+- Interiorul e negru lucios, cu margine aurie. Are un capac interior negru cu balama, cu pufulețul negru cu bandă de satin neagră și logo YSL auriu.
 - Buretele cu fond de ten e bej-auriu, într-un inel negru.
+- Nicio a doua piesă roz, niciun capac roz separat, niciun disc roz în față.
 Un singur obiect, fără al doilea compact sau piese separate. Oglinda reflectă doar lumină caldă, fără persoane, telefon sau alte obiecte. Pe ambalaj și în interior nu apare niciun alt cod, număr sau text în afară de logo-ul YSL și ce se vede în pozele de referință.
 Două mâini de femeie, venind din părți opuse ale cadrului (una din stânga, una din dreapta), ating în același timp cushion-ul: una are unghii scurte cu lac nude, cealaltă unghii scurte cu lac terracotta. Fără fețe, fără brațe întregi, fără alt produs. Pielea mâinilor e reală, cu linii fine, pori și mici nuanțe; nu se vede niciun fond de ten aplicat pe piele. Lumină naturală caldă de fereastră, laterală, umbre moi. Tonuri calde: nude, crem, piersică, roz pudrat, accente terracotta; aspect de viață reală, nu de reclamă. Cushion-ul și mâinile stau în jumătatea de sus și la mijloc; treimea de jos e blat de lemn estompat, liniștit.
 În treimea de jos, peste o bandă semitransparentă crem, scrie cu font sans-serif îngroșat, maro-roșcat închis: "Totuși, la două lucruri avem aceeași părere:". Dedesubt, mai subțire: "Ambalajul e superb. Finish-ul e luminos.". Apoi, mai subțire, cu terracotta: "Dar nota tot o dăm diferit.". Apoi, îngroșat și mai mare: "Cu cine ești de acord: 9 sau 7?". La final, mic, cu terracotta: "Scrie doar cifra 👇". Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
@@ -115,7 +115,7 @@ INSTAGRAM — CREȘTERE (plan aprobat 2026-09-29):
 Prima frază din caption: „Același fond de ten cushion, YSL Skin Affair Soft Glow în nuanța LN1, două note: eu i-am dat 9/10, @_.amelias._28 i-a dat 7/10.” Cuvintele-cheie sunt: fond de ten cushion, YSL Skin Affair Soft Glow, LN1. „Ten gras” l-am lăsat intenționat pe dinafară: lângă „nu pare gras” ar sugera că fondul controlează sebumul.
 Fraza de trimitere (la final, după întrebare): „Trimite postarea prietenei cu care nu ești niciodată de acord la machiaj.” — APROBATĂ de Andreea (2026-09-29, aprobare explicită: „da aprob fraza”)
 Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine):
-1. Andreea și prietena ei, Amelia, una lângă alta; Andreea ține fondul de ten cushion YSL Skin Affair deschis, cu nota 9/10 lângă ea și 7/10 lângă Amelia.
+1. Andreea și prietena ei, Amelia, una lângă alta; Andreea ține în palmă fondul de ten cushion YSL Skin Affair închis, cu capacul roz matlasat, iar lângă ele sunt notele 9/10 și 7/10.
 2. Andreea, în prim-plan, ține fondul de ten cushion YSL deschis lângă bărbie, cu nota ei, 9/10.
 3. Amelia își tapotează pufulețul pe pomete, cu fondul de ten cushion YSL deschis în mână și nota ei, 7/10.
 4. Două mâini ating în același timp fondul de ten cushion YSL deschis, sub întrebarea „Cu cine ești de acord: 9 sau 7?”.
@@ -161,7 +161,10 @@ Fraze la persoana I (și afirmații despre Andreea sau Amelia), cu sursa:
 
 Puncte verificate:
 - **Adevăr:** citatele sunt cuvânt cu cuvânt, scurtate doar cu „…”. Părerile sunt formulate ca ale fiecăreia și nu reiese că una ar avea dreptate. Pe slide-urile 3 și 4 nu se vede niciun rezultat pe piele.
-- **Produs real:** fiecare prompt cu cushion deschis (coperta-editare, 2, 3, 4) folosește `ysl-skin-affair-cushion-deschis.jpg` și descrierea din `produse_incercate.md`: capac roz matlasat pe dinafară; auriu pe dinăuntru, cu oglindă rotundă și balama la baza aurie; interior negru cu margine aurie, nu roz; capac interior negru; pufuleț negru cu bandă de satin și logo YSL auriu; burete bej-auriu în inel negru. Fiecare prompt cere „un singur obiect” și o oglindă fără reflexii. Poza `-deschis-sus.jpg` e exclusă. Nu apar alte coduri sau texte (§4).
+- **Produs real:**
+  - **Coperta** are cushion-ul ÎNCHIS (capacul roz matlasat spre cameră, după `ysl-skin-affair-cushion-capac.jpg`), un singur capac, fără oglindă și fără interior. Motivul: capacul roz și capacul cu oglindă sunt același capac, iar prima generare arătase două.
+  - **Slide 2, 3, 4** (cushion deschis) folosesc `ysl-skin-affair-cushion-deschis.jpg` și descrierea din `produse_incercate.md`. Se vede DOAR interiorul: capac cu oglindă ridicat în spate, prins cu balama de baza aurie, fără suprafața roz (e pe dosul lui). Interior negru lucios cu margine aurie, capac interior negru, pufuleț negru cu bandă de satin și logo YSL auriu, burete bej-auriu în inel negru. Nicio a doua piesă roz.
+  - Fiecare prompt cere „un singur obiect” și o oglindă fără reflexii. Poza `-deschis-sus.jpg` e exclusă. Nu apar alte coduri sau texte (§4).
 - **Fețe:** pe slide 2 promptul cere „nu schimba trăsăturile” + ochi albaștri + fără eyeliner. Pe slide 3 cere „nu schimba trăsăturile” + ochi căprui + pistrui vizibili, neacoperiți. Hainele sunt aceleași ca pe copertă.
 - **Text:**
   - Hook-ul are o propoziție de 11 cuvinte cu cifrele.
