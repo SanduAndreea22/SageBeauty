@@ -8,7 +8,7 @@
 
 - **Andreea**, „**Deea**” pe Glow Diary.
 - **Conturi:**
-  - TikTok **@_.andreea._22**
+  - TikTok **@andreea.sandu22** (din 2026-09-29; inainte @_.andreea._22)
   - Instagram **andreea.sandu22** (corectat 2026-09-29 din captura profilului; nume afisat „Andreea | beauty fără filtru”, cont de Creator digital, link Glow Diary in bio)
   - Glow Diary: https://glowdiary.pythonanywhere.com/ (link în bio)
 - **Bio:** „Machiaj, drumuri și gânduri 💄 Viața mea, fără filtru”.

@@ -50,7 +50,8 @@ Nespecificat — nu e relevant pentru continut deocamdata.
 - Bio IG actual: „pasionata de machiaj, mereu in cautare de ce merita cu adevarat / 🤍 makeup, fara filtru” + link
   glowdiary.pythonanywhere.com + Facebook „Andreea Sandu”. 19 postari, 850 urmaritori, 106 urmariri.
 - Repere (highlights): 🎁 · „Repere” · 🎉 · 📅 (coperta arata Platform Tickets).
-- TikTok: **_.andreea._22**, nume „Andreea”, bio „Machiaj, drumuri și gânduri 💄 Viața mea, fără filtru”.
+- TikTok: **@andreea.sandu22** (schimbat de Andreea pe 2026-09-29, inainte `_.andreea._22`), nume „Andreea | beauty fără filtru”;
+  la 29.09: 914 urmaritori, 1.566 aprecieri. Acelasi handle ca pe Instagram. Captura: `knowledge/poze/profil-tiktok-2026-09-29.jpg`.
 
 ## Bio nou — APROBAT de Andreea (2026-09-29, dupa cursul „formula unui bio clar”)
 
@@ -59,7 +60,7 @@ Nespecificat — nu e relevant pentru continut deocamdata.
   > Fără sponsorizări, doar păreri reale
   > 👇 Notele complete pe Glow Diary
   + link glowdiary.pythonanywhere.com
-- **TikTok (_.andreea._22)** — bio (link-urile nu sunt inca disponibile pe TikTok):
+- **TikTok (@andreea.sandu22)** — bio (link-urile nu sunt inca disponibile pe TikTok):
   > Machiaj testat pe bune, fără sponsorizări 💄 Drumuri și gânduri
   > IG: andreea.sandu22
 - **Repere Instagram:** Note (recenziile ei) · Despre mine · Cutii (GoodieBox) · Glow Diary.
