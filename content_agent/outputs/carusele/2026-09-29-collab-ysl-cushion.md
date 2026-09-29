@@ -1,19 +1,15 @@
 > Item **C1** din `context/plan_continut.md` („Cerute de Andreea în afara planului”), după brief-ul `outputs/briefuri/2026-09-29-collab-ysl-cushion.md`, secțiunea **„Varianta 4 slide-uri v2 (structura Andreei)”**, aprobată de director.
 > **Prietena = Amelia**: IG **@_.amelias._28**, TikTok **@amelia.stanciu**. Acordul ei pentru imagine AI și citat e **CONFIRMAT** (`knowledge/collab/prietena-ysl-cushion.md`).
 > **Platforme: TikTok (photo mode) + Instagram feed, ca postare Collab.** Fără Threads, fără Story (nici share).
-> **Status: draft, runda 6.** Fapte doar din `knowledge/produse_incercate.md` (YSL, „părerea completă”) și `knowledge/collab/prietena-ysl-cushion.md`. Citatele sunt cuvânt cu cuvânt, scurtate doar cu „…”. Fără cifre de preț.
+> **Status: draft, runda 6.** Fapte doar din `knowledge/produse_incercate.md` (YSL, „părerea completă” + descrierea cushion-ului deschis) și `knowledge/collab/prietena-ysl-cushion.md`. Citatele sunt cuvânt cu cuvânt, scurtate doar cu „…”. Fără cifre de preț.
 >
-> **Cum e făcut fiecare slide (runda 6, aprobată de Andreea):**
-> - **Slide 1, coperta:** cushion ÎNCHIS, cu fața Ameliei după poza nouă (`amelia-referinta-2-vara.jpg`). Editare în ChatGPT.
-> - **Slide 2 (Andreea) și slide 3 (Amelia):** imagini AI cu cushion-ul ÎNCHIS în mână, capacul roz matlasat spre cameră. Fără interior, fără oglindă.
-> - **Slide 4 (doar produsul):** **NU se generează cu AI.** Se face în Canva din poza REALĂ `knowledge/poze/ysl-skin-affair-cushion-deschis.jpg`. Motivul: ChatGPT desena roz în interiorul cushion-ului deschis, deși interiorul e negru cu auriu.
->
-> **Ce s-a schimbat de-a lungul rundelor:**
-> - Coperta cu două capace: în realitate capacul roz matlasat și capacul cu oglindă sunt același capac (roz pe față, oglinda pe dos). De aceea cushion-ul e închis pe copertă și pe slide-urile 2 și 3.
-> - Poza Ameliei: selfie-ul a fost înlocuit cu `amelia-referinta-2-vara.jpg`, pentru că Amelia nu s-a recunoscut în coperta generată.
-> - Fraza de trimitere e APROBATĂ de Andreea (2026-09-29, „da aprob fraza”).
+> **Runda 6 (Andreea: „vreau deschis, doar cum e în poză”; poza curată confirmată: „exact așa!!”):**
+> - Cushion-ul e **DESCHIS**, exact ca în poza reală, pe **coperta, slide 2 și slide 3**. Interior negru cu auriu, fără nimic roz. Capacul cu oglindă e ridicat în spate.
+> - **Referința principală:** `knowledge/poze/ysl-skin-affair-cushion-deschis-curat.webp` (aceeași poză reală, oglinda fără reflexia telefonului). În fundalul din dreapta e un disc alb cu proba de fond: **se ignoră / se decupează**. `…-deschis.jpg` rămâne doar de rezervă. `…-deschis-sus.jpg` **nu se folosește** (reflexia ta cu telefonul în oglindă).
+> - Ca ChatGPT să nu inventeze produsul, imaginile 1-3 se fac **în 2 pași**: (1) generezi imaginea cu un obiect rotund neutru în mână, ca loc rezervat; (2) în aceeași conversație îl înlocuiești cu produsul real din poză. Rezerva sigură e Canva.
+> - **Slide 4 (doar produsul):** rămâne poza reală, în Canva, cu text. Nu se generează cu AI.
+> - Coperta rămâne cu Amelia după `amelia-referinta-2-vara.jpg`. Textele, caption-urile, comentariul fixat și fraza de trimitere (APROBATĂ de Andreea, 2026-09-29, „da aprob fraza”) sunt neschimbate.
 > - Comentariul fixat TikTok are „dar nu pare gras” (~142 de caractere), de arătat directorului.
-> - Abatere de la brief, de consemnat: `…-deschis-sus.jpg` e exclusă (în oglinda ei se vede reflexia Andreei cu telefonul). **Nu o folosi.**
 > - Prețul Ameliei e doar pe slide 3, nu și în caption. Variantele mai vechi sunt în git.
 
 CARUSEL: Collab YSL cushion, „Același produs, două note” (4 slide-uri) — MESAJ PRINCIPAL: Același fond de ten, două note sincere: 9/10 de la mine pentru că finish-ul e luminos, dar nu pare gras, 7/10 de la Amelia pentru că preferă mai multă acoperire. Nota arată ce caută fiecare.
@@ -25,53 +21,70 @@ Cuvântul-fir al setului: **„notă / note”** (copertă, slide 2, slide 3).
 
 ## Ce încarci în ChatGPT la fiecare slide
 
-| Slide | Ce încarci |
-|---|---|
-| 1 (copertă, **editare**, cushion ÎNCHIS + fața Ameliei) | coperta deja generată + `knowledge/collab/amelia-referinta-2-vara.jpg` (doar fața; ignori ochelarii, fundalul și cerceii) + `knowledge/poze/ysl-skin-affair-cushion-capac.jpg` + `knowledge/poze/ysl-skin-affair-cushion-eticheta-ln1.jpg` |
-| 2 (Andreea, 9/10, cushion ÎNCHIS) | `knowledge/poze/andreea-referinta-fata.jpg` + `ysl-skin-affair-cushion-capac.jpg` + `ysl-skin-affair-cushion-eticheta-ln1.jpg` |
-| 3 (Amelia, 7/10, cushion ÎNCHIS) | `knowledge/collab/amelia-referinta-2-vara.jpg` (doar fața; ignori ochelarii, fundalul și cerceii) + `ysl-skin-affair-cushion-capac.jpg` + `ysl-skin-affair-cushion-eticheta-ln1.jpg` |
-| 4 (doar produsul) | **fără ChatGPT.** Se face în Canva din poza reală `knowledge/poze/ysl-skin-affair-cushion-deschis.jpg` (vezi slide 4) |
+Notă: `…-deschis-curat.webp` e format WebP. Dacă ChatGPT sau Canva nu îl acceptă, îl salvezi ca JPG sau PNG, fără alte modificări.
 
-Nu folosi `ysl-skin-affair-cushion-deschis-sus.jpg` nicăieri. Slide-urile 1-3 se generează în ChatGPT, slide-ul 4 în Canva. Toate pozele necesare sunt în repo.
+| Slide | PASUL 1 (imaginea cu loc rezervat) | PASUL 2 (înlocuirea produsului) |
+|---|---|---|
+| 1 (copertă, cushion **DESCHIS**) | coperta deja generată + `knowledge/collab/amelia-referinta-2-vara.jpg` (doar fața; ignori ochelarii, fundalul și cerceii) | imaginea din pasul 1 + `knowledge/poze/ysl-skin-affair-cushion-deschis-curat.webp` |
+| 2 (Andreea, 9/10, cushion **DESCHIS**) | `knowledge/poze/andreea-referinta-fata.jpg` | imaginea din pasul 1 + `ysl-skin-affair-cushion-deschis-curat.webp` |
+| 3 (Amelia, 7/10, cushion **DESCHIS**) | `knowledge/collab/amelia-referinta-2-vara.jpg` (doar fața; ignori ochelarii, fundalul și cerceii) | imaginea din pasul 1 + `ysl-skin-affair-cushion-deschis-curat.webp` |
+| 4 (doar produsul) | **fără ChatGPT.** Se face în Canva din poza reală `ysl-skin-affair-cushion-deschis-curat.webp` (vezi slide 4) | — |
+
+**Nu încărca** `ysl-skin-affair-cushion-capac.jpg` la pasul 2: capacul roz din poză ar putea aduce roz în imagine. Nu folosi `…-deschis-sus.jpg`.
 Sunteți amândouă blonde. Verifică pe fiecare imagine că fețele nu s-au amestecat: tu ai ochii albaștri, Amelia are ochii căprui, sprâncene foarte definite și gene lungi.
-Haine, aceleași ca pe copertă: **Andreea** poartă un pulover fin, subțire, bordo-vișiniu; **Amelia** poartă o cămașă din in bej-nisip, cu gulerul desfăcut.
+Haine, aceleași pe tot setul: **Andreea** poartă un pulover fin, subțire, bordo-vișiniu; **Amelia** poartă o cămașă din in bej-nisip, cu gulerul desfăcut.
+
+### Pasul 2 (același text la copertă, slide 2 și slide 3)
+
+**PASUL 2, editare în aceeași conversație** (încarci imaginea din pasul 1 + `ysl-skin-affair-cushion-deschis-curat.webp`):
+Editează prima imagine. Înlocuiește DOAR obiectul rotund negru din mână cu produsul exact din a doua poză (ysl-skin-affair-cushion-deschis-curat.webp), reprodus fidel: cushion-ul YSL Skin Affair Soft Glow Cushion Foundation, nuanța LN1, în poziție deschisă, ca în a doua poză. Interiorul e negru cu auriu, fără nicio parte roz vizibilă. Capacul cu oglindă e ridicat în spate; se vede doar oglinda rotundă, nu suprafața exterioară a capacului. Înăuntru se vede capacul interior negru cu balama, cu pufulețul negru cu bandă de satin neagră și logo YSL auriu, iar buretele bej-auriu stă într-un inel negru. Un singur obiect, fără alt capac, disc sau piesă separată. Oglinda reflectă doar lumină caldă și perete, fără persoane sau telefon. Ignoră discul alb cu proba de fond de ten din dreapta sus a pozei de referință și nu îl include în imagine. Pe produs nu apare niciun alt cod, număr sau text în afară de logo-ul YSL. Păstrează restul imaginii identic: fața, părul, hainele, mâna, lumina, fundalul, formatul 4:5 și tot textul.
+
+### Rezerva sigură: Canva (dacă ChatGPT tot inventează produsul sau desenează roz)
+
+1. Deschide în Canva imaginea din pasul 1 (cu obiectul rotund neutru în mână).
+2. Încarcă `ysl-skin-affair-cushion-deschis-curat.webp`. Decupează doar cushion-ul (fără discul alb din dreapta sus), apoi apasă „Elimină fundalul” (Background Remover, Canva Pro). Fără Pro, decupează manual marginea produsului.
+3. Trage produsul peste obiectul rotund, la aceeași mărime, și acoperă-l complet. Rotește-l puțin ca să se potrivească unghiului mâinii.
+4. Dacă degetele trebuie să treacă peste produs, dublează imaginea de bază, ține doar degetele și pune stratul deasupra produsului.
+5. Ajustează cu Editare foto: luminozitate, contrast și temperatură caldă, ca produsul să aibă aceeași lumină ca imaginea. Adaugă o umbră fină sub el.
+6. Nu retușa produsul și nu adăuga nimic în interior. Descarcă la 1080 × 1350 px.
 
 ---
 
 SLIDE 1 (coperta) — HOOK: Specific (cifre exacte) + contrast — COMPOZIȚIE: portret cu două persoane, cadru mediu-apropiat
-**Coperta e deja generată și aprobată** (textul, etichetele, Andreea). Rămâne cu cushion-ul ÎNCHIS. Se refolosește prin editare, cu fața nouă a Ameliei.
+**Coperta e deja generată** (textul, etichetele, Andreea). Se refolosește prin editare: fața nouă a Ameliei și cushion-ul deschis, ca în poza reală. Prima generare arătase două capace (un disc roz în față și un capac auriu cu oglindă în spate). În realitate e un singur capac: roz matlasat pe față, oglinda rotundă pe dos. De aceea produsul se pune prin metoda în 2 pași.
 
-**De ce cushion ÎNCHIS:** prima generare a arătat două capace, un disc roz matlasat în față și, în spate, un capac auriu cu oglindă. În realitate e un singur capac: pe față roz matlasat, cu logo YSL auriu, iar pe dosul lui, aurie, oglinda rotundă. Nu există un capac roz separat.
+**Amelia pe copertă:** Amelia nu s-a recunoscut în coperta generată cu `amelia-referinta-selfie.jpg`. Andreea a trimis `knowledge/collab/amelia-referinta-2-vara.jpg` (ten bronzat, sprâncene foarte definite, gene lungi, machiaj de ochi cald-bronz, păr lung cu balayage caramel). Dacă editarea nu iese bine, coperta se regenerează de la zero, tot cu poza nouă.
 
-**Amelia pe copertă:** Amelia nu s-a recunoscut în coperta generată cu `amelia-referinta-selfie.jpg`. Andreea a trimis altă poză, `knowledge/collab/amelia-referinta-2-vara.jpg` (ten bronzat, sprâncene foarte definite, gene lungi, machiaj de ochi cald-bronz, păr lung cu balayage caramel). De aceea promptul de editare schimbă și fața femeii din dreapta, nu doar produsul. Dacă editarea nu iese bine, coperta se regenerează de la zero, tot cu poza nouă.
-
-**Prompt de EDITARE** (încarci coperta + `amelia-referinta-2-vara.jpg` + `ysl-skin-affair-cushion-capac.jpg` + `ysl-skin-affair-cushion-eticheta-ln1.jpg`):
-Editează imaginea încărcată (coperta). Femeia din dreapta trebuie să fie cea din poza amelia-referinta-2-vara.jpg. Folosește doar fața din acea poză; ignoră ochelarii de soare de pe cap, fundalul din poză și cerceii. Aceeași față, aceleași trăsături: ochii căprui, sprâncene definite, gene lungi, ton natural luminos al pielii, păr lung cu balayage caramel exact ca în poză. Nu schimba trăsăturile feței. Păstrează hainele ei (cămașa de in bej-nisip), poziția și încadrarea. Femeia din stânga (Andreea) rămâne exact la fel. Păstrează absolut tot restul exact cum este: părul Andreei, hainele, machiajul, pozițiile, lumina, fundalul, încadrarea, formatul 4:5, textul "Același fond de ten YSL: eu îi dau 9, ea 7." și "Două note, două motive →" și etichetele "9/10" și "7/10". Produsul din mâna femeii din stânga rămâne UN SINGUR cushion YSL Skin Affair Soft Glow Cushion Foundation (nuanța LN1), ÎNCHIS, ținut în palmă, cu capacul roz matlasat, cu logo YSL auriu, spre cameră, exact ca în poza ysl-skin-affair-cushion-capac.jpg. Este un singur capac: roz matlasat pe față. Nu se vede oglinda, nu se vede interiorul, nu există un al doilea capac sau disc, nici auriu, nici roz, și nicio piesă separată. Pe ambalaj nu apare niciun alt cod, număr sau text în afară de logo-ul YSL și ce se vede în pozele de referință. Nu schimba nimic altceva. O singură imagine, nu un colaj.
-
-**Variantă scurtă de editare (doar produsul, dacă fața Ameliei e deja refăcută):** „Înlocuiește produsul din mâna femeii din stânga cu un cushion ÎNCHIS, cu capacul roz matlasat cu logo YSL auriu spre cameră, după poza ysl-skin-affair-cushion-capac.jpg. Un singur obiect, fără al doilea capac. Nu schimba nimic altceva.”
+**PASUL 1, editare** (încarci coperta + `amelia-referinta-2-vara.jpg`):
+Editează imaginea încărcată (coperta). Femeia din dreapta trebuie să fie cea din poza amelia-referinta-2-vara.jpg. Folosește doar fața din acea poză; ignoră ochelarii de soare de pe cap, fundalul din poză și cerceii. Aceeași față, aceleași trăsături: ochii căprui, sprâncene definite, gene lungi, ton natural luminos al pielii, păr lung cu balayage caramel exact ca în poză. Nu schimba trăsăturile feței. Păstrează hainele ei (cămașa de in bej-nisip), poziția și încadrarea. Femeia din stânga (Andreea) rămâne exact la fel. Produsul din mâna femeii din stânga se înlocuiește cu un obiect rotund NEUTRU, negru mat, simplu, fără logo, fără oglindă, fără nimic roz, ca loc rezervat (nu-l face să semene cu un produs anume). Păstrează absolut tot restul exact cum este: părul Andreei, hainele, machiajul, pozițiile, lumina, fundalul, încadrarea, formatul 4:5, textul "Același fond de ten YSL: eu îi dau 9, ea 7." și "Două note, două motive →" și etichetele "9/10" și "7/10". O singură imagine, nu un colaj.
+**Apoi PASUL 2** (textul de mai sus, „Pasul 2”).
 Text pe imagine (neschimbat): Același fond de ten YSL: eu îi dau 9, ea 7. / Două note, două motive → — poziție: treimea de sus, peste perete; + etichete mici „9/10” (stânga, la Andreea) și „7/10” (dreapta, la Amelia) — poziție: la nivelul umerilor
 
-SLIDE 2 — ANDREEA, 9/10 + MOTIV DE SWIPE + ÎNTREBARE — COMPOZIȚIE: prim-plan față, cu cushion-ul ÎNCHIS în mână
-Imagine: Nu schimba trăsăturile feței din poza de referință: păstrează fața, ochii albaștri și forma sprâncenelor exact ca în poza încărcată. O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. Prim-plan de la umeri în sus cu aceeași femeie ca în poza de referință, la o măsuță de machiaj lângă o fereastră, cu fața ușor întoarsă spre lumină, privire calmă spre obiectiv, un zâmbet mic. Ține în palmă, la nivelul bărbiei, UN SINGUR cushion YSL Skin Affair Soft Glow Cushion Foundation (nuanța LN1), ÎNCHIS, cu capacul roz matlasat, cu logo YSL auriu, spre cameră, exact ca în poza ysl-skin-affair-cushion-capac.jpg. Este un singur obiect, cu un singur capac: roz matlasat pe față. Nu se vede oglinda, nu se vede interiorul, nu există un al doilea capac sau disc și nicio piesă separată. Pe ambalaj nu apare niciun alt cod, număr sau text în afară de logo-ul YSL și ce se vede în pozele de referință.
+SLIDE 2 — ANDREEA, 9/10 + MOTIV DE SWIPE + ÎNTREBARE — COMPOZIȚIE: prim-plan față, cu cushion-ul DESCHIS în mână
+**PASUL 1** (încarci `andreea-referinta-fata.jpg`):
+Imagine: Nu schimba trăsăturile feței din poza de referință: păstrează fața, ochii albaștri și forma sprâncenelor exact ca în poza încărcată. O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. Prim-plan de la umeri în sus cu aceeași femeie ca în poza de referință, la o măsuță de machiaj lângă o fereastră, cu fața ușor întoarsă spre lumină, privire calmă spre obiectiv, un zâmbet mic. Ține în palmă, la nivelul bărbiei, un obiect rotund NEUTRU, negru mat, simplu, fără logo, fără oglindă, fără nimic roz, ca loc rezervat, cu palma întinsă și degetele ușor curbate, de parcă ar ține un compact deschis. Nu-l face să semene cu un produs anume.
 Ten luminos și uniform, dar natural: strălucire discretă pe pomeți, fără aspect gras. Piele reală: pori vizibili pe nas și pe obraji, mici imperfecțiuni și nuanțe naturale, ușoară asimetrie a feței, fără aspect airbrushed sau plastic. Machiaj discret: fard bronz cald estompat pe pleoapă, ridicat spre coada sprâncenei, fără eyeliner, gene curbate, blush piersică sus pe pomeți, buze nude-rozalii satinate. Poartă un pulover fin, subțire, bordo-vișiniu, cu textura tricotului vizibilă. Părul blond liber, prins după o ureche, cu fire individuale vizibile. Ea ocupă jumătatea de jos și partea din dreapta a cadrului; treimea de sus e perete crem-nude estompat, liniștit. Lumină naturală caldă de fereastră, din dreapta, umbre moi. Tonuri calde: nude, crem, piersică, accente terracotta; aspect de viață reală, nu de reclamă.
 În treimea de sus, peste peretele estompat, scrie cu font sans-serif îngroșat, maro-roșcat închis: "Nota mea: 9/10". Dedesubt, mai subțire: "„Finish-ul este luminos, dar nu pare gras… Tenul pare mai uniform, dar încă natural.”". Sub el, mic, cu terracotta: "Prietena mea i-a dat 7 →". Jos, într-o bandă îngustă semitransparentă crem, cu text mic maro-roșcat închis: "Cu cine ești de acord: 9 sau 7?". Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+**Apoi PASUL 2** (textul de mai sus, „Pasul 2”).
 Text pe imagine: Nota mea: 9/10 / „Finish-ul este luminos, dar nu pare gras… Tenul pare mai uniform, dar încă natural.” / Prietena mea i-a dat 7 → — poziție: treimea de sus; + Cu cine ești de acord: 9 sau 7? — poziție: bandă îngustă jos
 *(30 de cuvinte, numărate cu cifrele: 3 + 14 + 5 + 8. Swipe-ul e adevărat și livrat: nota 7 e pe slide 3.)*
 
-SLIDE 3 — AMELIA, 7/10 — COMPOZIȚIE: cadru mediu, profil 3/4, cu cushion-ul ÎNCHIS în mână
-Imagine: Folosește doar fața din poza de referință; ignoră ochelarii de soare de pe cap, fundalul din poză și cerceii. Aceeași față, aceleași trăsături: ochii căprui, sprâncene definite, gene lungi, ton natural luminos al pielii, părul lung cu balayage caramel exact ca în poză. Nu schimba trăsăturile feței. O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. Cadru mediu, femeia văzută din profil 3/4, așezată în fața unei oglinzi mici, într-o baie reală, dimineața, cu privirea spre obiectiv. Ține în palmă, la nivelul pieptului, UN SINGUR cushion YSL Skin Affair Soft Glow Cushion Foundation (nuanța LN1), ÎNCHIS, cu capacul roz matlasat, cu logo YSL auriu, spre cameră, exact ca în poza ysl-skin-affair-cushion-capac.jpg. Este un singur obiect, cu un singur capac: roz matlasat pe față. Nu se vede oglinda cushion-ului, nu se vede interiorul, nu există un al doilea capac sau disc și nicio piesă separată. Cealaltă mână stă relaxat pe blat. Nu apare niciun pufuleț, burete sau alt produs. Pe ambalaj nu apare niciun alt cod, număr sau text în afară de logo-ul YSL și ce se vede în pozele de referință.
+SLIDE 3 — AMELIA, 7/10 — COMPOZIȚIE: cadru mediu, profil 3/4, cu cushion-ul DESCHIS în mână
+**PASUL 1** (încarci `amelia-referinta-2-vara.jpg`):
+Imagine: Folosește doar fața din poza de referință; ignoră ochelarii de soare de pe cap, fundalul din poză și cerceii. Aceeași față, aceleași trăsături: ochii căprui, sprâncene definite, gene lungi, ton natural luminos al pielii, părul lung cu balayage caramel exact ca în poză. Nu schimba trăsăturile feței. O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. Cadru mediu, femeia văzută din profil 3/4, așezată în fața unei oglinzi mici, într-o baie reală, dimineața, cu privirea spre obiectiv. Ține în palmă, la nivelul pieptului, un obiect rotund NEUTRU, negru mat, simplu, fără logo, fără oglindă, fără nimic roz, ca loc rezervat, cu palma întinsă și degetele ușor curbate, de parcă ar ține un compact deschis. Nu-l face să semene cu un produs anume. Cealaltă mână stă relaxat pe blat. Nu apare niciun pufuleț, burete sau alt produs.
 Poartă o cămașă din in bej-nisip, cu gulerul desfăcut, cu textura inului vizibilă. Machiaj natural, discret, buze nude. Piele reală: pori, mici imperfecțiuni, nuanțe naturale, ușoară asimetrie, fără aspect airbrushed; nu arăta niciun rezultat special al fondului pe piele. Ea ocupă jumătatea de jos a cadrului; treimea de sus e faianță crem estompată. Lumină naturală caldă de fereastră, laterală, umbre moi. Tonuri calde: nude, crem, piersică, accente terracotta; aspect de viață reală, nu de reclamă.
 În treimea de sus, peste faianța estompată, scrie cu font sans-serif îngroșat, maro-roșcat închis: "Nota ei: 7/10". Dedesubt, mai subțire, pe două rânduri separate: "„…eu prefer o bază cu mai multă acoperire…”" și "„…pentru mine prețul este destul de mare raportat la ceea ce oferă.”". Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+**Apoi PASUL 2** (textul de mai sus, „Pasul 2”).
 Text pe imagine: Nota ei: 7/10 / „…eu prefer o bază cu mai multă acoperire…” / „…pentru mine prețul este destul de mare raportat la ceea ce oferă.” — poziție: treimea de sus, peste faianță, două rânduri separate
 *(23 de cuvinte: 3 + 8 + 12.)*
 
 SLIDE 4 — FINAL: RE-HOOK + ÎNTREBARE — COMPOZIȚIE: poza reală a cushion-ului deschis, în Canva (fără AI)
-**Produsul e REAL, fotografiat de Andreea. Fără AI.** Imaginea se face în Canva din `knowledge/poze/ysl-skin-affair-cushion-deschis.jpg` (din lateral, oglinda curată). Nu folosi `…-deschis-sus.jpg`.
+**Produsul e REAL, fotografiat de Andreea. Fără AI.** Imaginea se face în Canva din `knowledge/poze/ysl-skin-affair-cushion-deschis-curat.webp` (aceeași poză reală, oglinda fără reflexia telefonului). `…-deschis.jpg` rămâne doar de rezervă. Nu folosi `…-deschis-sus.jpg`.
 
 **Canva, pas cu pas:**
 1. **Design nou, dimensiune personalizată:** 1080 × 1350 px (4:5).
 2. **Fundal:** culoare crem / nude deschis (de exemplu #F3E7DC). Aceeași paletă ca pe celelalte slide-uri.
-3. **Poza:** încarcă `ysl-skin-affair-cushion-deschis.jpg`. Dacă ai Canva Pro, apasă „Elimină fundalul” (Background Remover). Fără Pro, decupează poza la marginile cushion-ului și rotunjește colțurile. Nu retușa produsul și nu adăuga nimic în interior.
+3. **Poza:** încarcă `ysl-skin-affair-cushion-deschis-curat.webp`. **Decupează doar cushion-ul (fără discul alb din dreapta sus).** Dacă ai Canva Pro, apasă „Elimină fundalul” (Background Remover). Fără Pro, decupează poza la marginile cushion-ului și rotunjește colțurile. Nu retușa produsul și nu adăuga nimic în interior.
 4. **Poziție:** poza mare, centrată în treimea de jos (cushion-ul ocupă ~60% din lățime). Lasă spațiu liber deasupra.
 5. **Text sus** (font sans-serif, ex. Montserrat sau Poppins), culoare maro-roșcat închis (~#5A2E24):
    - „Totuși, la două lucruri avem aceeași părere:”, îngroșat, mărime medie;
@@ -83,12 +96,13 @@ SLIDE 4 — FINAL: RE-HOOK + ÎNTREBARE — COMPOZIȚIE: poza reală a cushion-u
 Text pe imagine: Totuși, la două lucruri avem aceeași părere: / Ambalajul e superb. Finish-ul e luminos. / Dar nota tot o dăm diferit. / Cu cine ești de acord: 9 sau 7? / Scrie doar cifra 👇 — poziție: sus, pe fundal crem (poza cu produsul în treimea de jos)
 *(30 de cuvinte: 7 + 6 + 6 + 8 + 3. „superb” și „luminos” sunt cuvinte din ambele citate, redate fără ghilimele; „Dar nota tot o dăm diferit” reia ce spune coperta, „9 vs 7”, fără fapt nou.)*
 
-**Prompt de rezervă (doar dacă vrei totuși AI la slide 4):** încarci `ysl-skin-affair-cushion-deschis.jpg` și scrii: „Reproduce EXACT poza încărcată, cu cushion-ul deschis, pe fundal crem-nude, format vertical 4:5, cu produsul mare în treimea de jos și spațiu liber deasupra. Nicio parte roz în imagine; interiorul e negru cu auriu, cu capacul interior negru, pufulețul negru cu bandă de satin și logo YSL auriu, buretele bej-auriu în inel negru. Capacul cu oglindă e ridicat în spate, cu oglinda rotundă spre cameră. Un singur obiect. Nu adăuga nicio piesă, niciun cod, număr sau text în afară de logo-ul YSL. O singură imagine, nu un colaj.” Apoi adaugi textul în Canva. Verifică riguros: dacă apare orice roz în interior, renunți la AI și folosești varianta Canva cu poza reală.
+**Prompt de rezervă (doar dacă vrei totuși AI la slide 4):** încarci `ysl-skin-affair-cushion-deschis-curat.webp` și scrii: „Reproduce EXACT poza încărcată, cu cushion-ul deschis, pe fundal crem-nude, format vertical 4:5, cu produsul mare în treimea de jos și spațiu liber deasupra. Nicio parte roz în imagine; interiorul e negru cu auriu, cu capacul interior negru, pufulețul negru cu bandă de satin și logo YSL auriu, buretele bej-auriu în inel negru. Capacul cu oglindă e ridicat în spate, cu oglinda rotundă spre cameră. Un singur obiect. Ignoră discul alb cu proba de fond de ten din dreapta sus a pozei de referință și nu îl include în imagine. Nu adăuga nicio piesă, niciun cod, număr sau text în afară de logo-ul YSL. O singură imagine, nu un colaj.” Apoi adaugi textul în Canva. Dacă apare orice roz în interior, renunți la AI și folosești varianta Canva cu poza reală.
 
-**Important pentru generare:** slide-urile 1-3 se generează în ChatGPT, fiecare într-o cerere separată: încarci pozele din tabelul de sus, dai un prompt, primești o imagine și abia apoi treci la următorul. Dacă textul iese greșit, generezi imaginea fără text (zona liberă e descrisă) și îl pui în Canva. Pe fiecare imagine verifică:
-- să fie **un singur** cushion, ÎNCHIS, cu un singur capac roz matlasat, fără oglindă, interior sau al doilea capac;
-- să nu apară coduri sau texte care nu sunt pe produsul tău;
+**Important pentru generare:** imaginile 1-3 se fac în ChatGPT în 2 pași, fiecare într-o cerere separată. Dai promptul din pasul 1, primești imaginea și abia apoi, în aceeași conversație, dai pasul 2. Dacă textul iese greșit, generezi imaginea fără text (zona liberă e descrisă) și îl pui în Canva. Pe fiecare imagine verifică:
+- să fie **un singur** cushion, DESCHIS, exact ca în poza reală: interior negru cu auriu, **fără nimic roz vizibil**, oglinda ridicată în spate, capacul interior negru cu pufuleț, burete bej-auriu în inel negru;
+- să nu apară coduri sau texte care nu sunt pe produsul tău și nici discul alb din fundalul pozei de referință;
 - fețele să fie ale voastre: tu cu ochii albaștri, Amelia cu ochii căprui, sprâncene definite și gene lungi;
+- dacă produsul iese greșit, treci pe rezerva Canva (mai sus), nu regenera la infinit;
 - după generare, arată-i Ameliei imaginea ei (coperta și slide 3) și **nu posta până nu confirmă ea că se recunoaște**. Prima poză generată după selfie nu i s-a părut ea.
 
 ---
@@ -109,9 +123,9 @@ INSTAGRAM — CREȘTERE (plan aprobat 2026-09-29):
 Prima frază din caption: „Același fond de ten cushion, YSL Skin Affair Soft Glow în nuanța LN1, două note: eu i-am dat 9/10, @_.amelias._28 i-a dat 7/10.” Cuvintele-cheie sunt: fond de ten cushion, YSL Skin Affair Soft Glow, LN1. „Ten gras” l-am lăsat intenționat pe dinafară: lângă „nu pare gras” ar sugera că fondul controlează sebumul.
 Fraza de trimitere (la final, după întrebare): „Trimite postarea prietenei cu care nu ești niciodată de acord la machiaj.” — APROBATĂ de Andreea (2026-09-29, aprobare explicită: „da aprob fraza”)
 Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine):
-1. Andreea și prietena ei, Amelia, una lângă alta; Andreea ține în palmă fondul de ten cushion YSL Skin Affair închis, cu capacul roz matlasat, iar lângă ele sunt notele 9/10 și 7/10.
-2. Andreea, în prim-plan, ține fondul de ten cushion YSL închis lângă bărbie, cu nota ei, 9/10.
-3. Amelia, din profil, ține fondul de ten cushion YSL închis în palmă, cu nota ei, 7/10.
+1. Andreea și prietena ei, Amelia, una lângă alta; Andreea ține fondul de ten cushion YSL Skin Affair deschis, cu interior negru și auriu, iar lângă ele sunt notele 9/10 și 7/10.
+2. Andreea, în prim-plan, ține fondul de ten cushion YSL deschis lângă bărbie, cu nota ei, 9/10.
+3. Amelia, din profil, ține fondul de ten cushion YSL deschis în palmă, cu nota ei, 7/10.
 4. Fondul de ten cushion YSL Skin Affair deschis, fotografiat de aproape: capac cu oglindă ridicat, interior negru cu margine aurie, pufuleț negru și burete auriu, sub întrebarea „Cu cine ești de acord: 9 sau 7?”.
 Comentariu fixat TikTok: e postare cu note, deci rândul „Toate notele mele sunt pe IG, fixate sus: andreea.sandu22” e la finalul comentariului fixat de mai sus. Nu apare pe copertă și nici în caption.
 
@@ -125,7 +139,7 @@ Comentariu fixat TikTok: e postare cu note, deci rândul „Toate notele mele su
 - IG: spectatori, % non-urmăritori, urmăriri din postare, vizite de profil, distribuiri;
 - TikTok: rata de like, comentarii, slide-uri văzute și secunde pe vizualizare.
 
-**Pasul următor:** după runda scurtă (verificator, apoi corector-logica), editezi coperta cu promptul de editare, generezi slide-urile 2 și 3 în ChatGPT și faci slide-ul 4 în Canva, din poza reală.
+**Pasul următor:** după runda scurtă (verificator, apoi corector-logica), faci coperta, slide-ul 2 și slide-ul 3 în 2 pași în ChatGPT (cu rezerva Canva) și slide-ul 4 în Canva, din poza reală.
 
 ---
 
@@ -156,10 +170,12 @@ Fraze la persoana I (și afirmații despre Andreea sau Amelia), cu sursa:
 Puncte verificate:
 - **Adevăr:** citatele sunt cuvânt cu cuvânt, scurtate doar cu „…”. Părerile sunt formulate ca ale fiecăreia și nu reiese că una ar avea dreptate. Pe slide-urile 3 și 4 nu se vede niciun rezultat pe piele.
 - **Produs real:**
-  - **Coperta, slide 2 și slide 3** au cushion-ul ÎNCHIS, cu capacul roz matlasat spre cameră, după `ysl-skin-affair-cushion-capac.jpg` și eticheta LN1. Fiecare prompt cere un singur obiect, un singur capac, fără oglindă, interior sau al doilea capac. Motivul: capacul roz și capacul cu oglindă sunt același capac, iar ChatGPT desenase roz și în interior.
-  - **Slide 4** e produsul REAL, din poza Andreei `ysl-skin-affair-cushion-deschis.jpg`, făcut în Canva, fără AI. Interiorul e negru cu auriu, cu capac interior negru, pufuleț negru cu bandă de satin și logo YSL auriu, burete bej-auriu în inel negru (`produse_incercate.md`). Promptul de rezervă AI cere „nicio parte roz” și „reproduce exact poza”.
-  - Poza `-deschis-sus.jpg` e exclusă. Nu apar alte coduri sau texte (§4).
-- **Fețe:** pe slide 2 promptul cere „nu schimba trăsăturile” + ochi albaștri + fără eyeliner. Pe slide 3 cere „folosește doar fața din poză” (ignoră ochelarii, fundalul și cerceii) + „nu schimba trăsăturile” + ochi căprui, sprâncene definite, gene lungi. Nu mai cere pistrui (nu apar în poza `amelia-referinta-2-vara.jpg`). Hainele sunt aceleași ca pe copertă. Slide 4 nu are fețe.
+  - **Coperta, slide 2 și slide 3** au cushion-ul DESCHIS, cerut de Andreea („doar cum e în poză”). Se face în 2 pași: (1) imaginea cu un obiect rotund neutru, negru mat, ca loc rezervat; (2) înlocuirea lui cu produsul real din `ysl-skin-affair-cushion-deschis-curat.webp`. Rezerva sigură e Canva, cu produsul decupat din poza reală.
+  - Descrierea din `produse_incercate.md`: interior negru cu auriu, fără nimic roz; capac cu oglindă ridicat în spate; capac interior negru cu balama; pufuleț negru cu bandă de satin neagră și logo YSL auriu; burete bej-auriu în inel negru. Pasul 2 cere „un singur obiect” și „fără nicio parte roz vizibilă”, iar oglinda reflectă doar lumină și perete.
+  - Capacul roz (`…-capac.jpg`) nu se încarcă la pasul 2, ca să nu aducă roz în imagine. Discul alb din fundalul pozei curate e ignorat / decupat. Nu apar alte coduri sau texte (§4).
+  - **Slide 4** e produsul REAL, din poza curată, făcut în Canva, fără AI. Are prompt de rezervă AI cu „nicio parte roz” și „reproduce exact poza”.
+  - `…-deschis.jpg` e doar de rezervă. `…-deschis-sus.jpg` e exclusă (reflexia Andreei cu telefonul).
+- **Fețe:** pe slide 2 promptul cere „nu schimba trăsăturile” + ochi albaștri + fără eyeliner. Pe slide 3 și pe copertă, cere „folosește doar fața din poză” (ignoră ochelarii, fundalul și cerceii) + „nu schimba trăsăturile” + ochi căprui, sprâncene definite, gene lungi, după `amelia-referinta-2-vara.jpg`. Nu mai cere pistrui. Hainele sunt aceleași pe tot setul. Slide 4 nu are fețe.
 - **Text:**
   - Hook-ul are o propoziție de 11 cuvinte cu cifrele.
   - Slide 2 are 30 de cuvinte cu cifrele (3 + 14 + 5 + 8), la plafonul de ~30.
@@ -173,14 +189,14 @@ Puncte verificate:
   - Slide 4 e re-hook + încheiere.
   - Coperta și slide 4 se înțeleg împreună.
 - **Vizual:**
-  - Compozițiile nu se repetă la rând: portret cu două persoane → prim-plan față → cadru mediu cu profil 3/4 → produsul real, deschis, pe fundal crem.
-  - Slide-urile 1-3 sunt prompturi ChatGPT complete (o singură imagine, 4:5, lumină caldă, paleta setului, realism, text în maximum 1/3). Slide 4 e din poză reală, cu instrucțiuni Canva, fără AI.
+  - Compozițiile nu se repetă la rând: portret cu două persoane → prim-plan față → cadru mediu cu profil 3/4 → produsul real pe fundal crem.
+  - Slide-urile 1-3 sunt prompturi ChatGPT complete, în 2 pași (o singură imagine, 4:5, lumină caldă, paleta setului, realism, text în maximum 1/3). Slide 4 e din poză reală, cu instrucțiuni Canva, fără AI.
 - **Abateri acceptate de director la cererea Andreei:** 4 slide-uri în loc de 6-10, niciun split („greșit vs corect”), niciun slide separat de rezumat. Rezumatul („Pe scurt…”) e în caption. Slide 4 nu e generat cu AI, ci din poza reală a produsului (decizia Andreei, runda 6).
 - **Platforme:**
   - TikTok + Instagram feed, fără Threads și fără Story.
-  - Există varianta TikTok și blocul de creștere IG, cu alt text pentru 4 slide-uri (slide 4 descrie produsul real, deschis).
+  - Există varianta TikTok și blocul de creștere IG, cu alt text pentru 4 slide-uri (cushion deschis, ca în poză).
   - Collab: IG → @_.amelias._28; TikTok → @amelia.stanciu.
   - Am inclus amintirea §5d.
 - **Plan și evidență:** rândul din `outputs/log.md` e actualizat (draft). C1 rămâne „de făcut” în plan. Urmează verificatorul, apoi corector-logica.
 
-Verificare (runda 6): produsul e închis pe copertă și pe slide 2 și 3, iar slide 4 e poza reală în Canva. Textele, numărătorile de cuvinte, caption-urile, comentariul fixat și fraza de trimitere aprobată sunt neschimbate. Nu rămâne nimic blocant. De verificat la generare, nu se poate confirma din text: un singur cushion închis, cu un singur capac, pe copertă, slide 2 și slide 3, iar Amelia să se recunoască.
+Verificare (runda 6): cushion-ul e deschis pe copertă, slide 2 și slide 3, prin metoda în 2 pași, cu rezerva Canva, după poza curată. Slide 4 e poza reală în Canva. Textele, numărătorile de cuvinte, caption-urile, comentariul fixat și fraza de trimitere aprobată sunt neschimbate. Nu rămâne nimic blocant. De verificat la generare, nu se poate confirma din text: produsul să iasă fără nimic roz și cu un singur obiect, iar Amelia să se recunoască.
