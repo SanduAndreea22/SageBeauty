@@ -169,3 +169,6 @@ marcheaza itemul in plan. Incheie cu o singura propunere: aprobarea celor trei f
 
 
 > **Actualizare 2026-09-29 (Andreea): cele 5 produse au venit din ABONAMENTUL BelleBox (NU cumpărate separat).** Nu se scrie „le-am cumpărat”; se poate scrie „din abonamentul meu BelleBox”. Sloganul „Nu iau bani ca să spun că-mi place.” de la slide 4 e adevărat pentru un abonament (nu e colaborare plătită) și poate rămâne; cutia (luna) = `[DE CONFIRMAT]`. Fraza „Mă așteptam să simt ceva.” (slide 3) rămâne `[DE APROBAT]`.
+
+
+> **Actualizare 2026-09-29 (Andreea): „Mă așteptam să simt ceva.” — CONFIRMATĂ** („chiar mă așteptam să îmi facă ceva”). Poate intra pe slide 3. Obiectivul ei: „să scap de porfirine și de sebum” — dacă apare în postare, doar ca dorință a ei, fără sfat de tratament și fără afirmații medicale.
