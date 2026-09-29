@@ -27,6 +27,8 @@ activ abia dupa ce Andreea il aproba explicit (status trece din "draft" in "apro
 
 ## Plan actualizat — APROBAT 2026-09-29 (saptamana 30.09-04.10, 3 postari)
 
+- **SCHIMBARE (Andreea, 2026-09-29, „cum vreți voi”): Miercuri 30.09 = „5 produse de skincare după care n-am simțit nicio diferență”** (mutat de pe 01.10). **Joi 01.10 = liber.** Sâmbătă 03.10 = liber. Duminică 04.10 = Kong. Makeup DNA (#9) rămâne amânat (fără dată), cere întâi răspunsul ei „cald sau rece”.
+
 - **SCHIMBARE (Andreea, 2026-09-29): Sâmbătă 03.10 rămâne LIBER.** #9 Makeup DNA „Două AI-uri, două păreri” **nu mai e pe 03.10**; se mută în „Idei” / săptămâna următoare (fără dată fixă). Săptămâna 30.09-04.10 = doar Joi 01.10 (skincare fără nicio diferență) + Duminică 04.10 (Kong). Fără brief pentru #9 până nu cere ea.
 
 - **SCHIMBARE (Andreea, 2026-09-29): Joi 01.10 = „5 produse de skincare după care n-am simțit nicio diferență”** (hook „O lună, 5 produse de skincare. Diferența: zero.”, fără note, poza reală `knowledge/poze/skincare-yenges-skincyclopedia-skinsorbet.jpg`, părerea ei din `produse_incercate.md`). **#7 „Ten gras, dar deshidratat” iese din săptămâna asta** (verdict director: se repetă parțial cu 23.09 și 25.09); hidratarea 17/25 + obrazul stâng 6/25 se păstrează pentru o postare separată peste 1-2 săptămâni, cu unghi nou. Brief-ul #7 rămâne în `outputs/briefuri/2026-10-01-item-7-ten-gras-deshidratat.md` ca material. Brief nou pentru skincare: DOAR când cere Andreea.
