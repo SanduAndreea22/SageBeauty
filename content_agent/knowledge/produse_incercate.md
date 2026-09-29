@@ -193,3 +193,13 @@ intreaga** (Andreea, 2026-09-29). **Fara nota** — ea nu vrea sa le noteze; in 
 - Skincyclopedia (biotics) — Barrier Boost Milky Toner (acid hialuronic, orez, ectoina)
 - Skin Sorbet — Cherry on Top Barrier Replenishing Cream (3% niacinamida, 1% pantenol, 50 ml)
 - Skin Sorbet — Raspberry Oh-My-Glow Dew Drops (1% probiotice, extract de alge)
+
+## Combinatii fond de ten + concealer (descoperire a Andreei, 2026-09-29)
+
+- **Fond MUP + concealer Estée Lauder:** "nu prea rezonează... la textură" — concealer-ul s-a estompat **mai greu**
+  peste fondul MUP.
+- **Fond Rare Beauty + concealer Estée Lauder:** "se estompa imediat".
+- E observatia ei din folosire, nu un test controlat. Motivul tehnic (ex: baza diferita a formulelor) nu e
+  confirmat — daca se foloseste in continut, se cauta public si se da ca informatie generala, cu sursa.
+- Legatura: episodul 5c ("Rutina mea pe zone: ten") foloseste fond + concealer — de stabilit cu ea ce combinatie
+  arata acolo.

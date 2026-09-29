@@ -57,6 +57,8 @@ Se decide separat daca in "Dau note" apare "nota completa e pe Glow Diary" (prop
 
 ### Idei pentru saptamanile urmatoare (fara ordine fixa)
 
+- **"Același concealer, două fonduri de ten: unul se estompează imediat, altul nu"** (descoperirea ei, 2026-09-29): concealer Estée Lauder peste fond MUP = greu de estompat; peste Rare Beauty = se estompeaza imediat (`produse_incercate.md`). Hook de tip descoperire, cu produsele ei reale.
+
 - **"5 produse de skincare după care n-am simțit nicio diferență"** (propusa 2026-09-29): Yenges Barrier Bodyguard + Age Freeze Drops, Skincyclopedia Milky Toner, Skin Sorbet Cherry on Top + Dew Drops; parerea ei: "nu e ceva, nu simt vreo diferență", dupa cam o luna; **fara note** (asa vrea ea). Poza reala: `knowledge/poze/skincare-yenges-skincyclopedia-skinsorbet.jpg`. Pozitionare: "Nu iau bani ca să spun că-mi place".
 
 **Aprobate de Andreea 2026-09-27** (rutina de seara si Makeup DNA sunt deja in saptamana asta: Vi 02.10 si Ma 29.09):
