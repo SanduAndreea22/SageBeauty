@@ -203,3 +203,18 @@ intreaga** (Andreea, 2026-09-29). **Fara nota** — ea nu vrea sa le noteze; in 
   confirmat — daca se foloseste in continut, se cauta public si se da ca informatie generala, cu sursa.
 - Legatura: episodul 5c ("Rutina mea pe zone: ten") foloseste fond + concealer — de stabilit cu ea ce combinatie
   arata acolo.
+
+## GoodieBox — cutia Welcome „Ticket to Selfcare” (poze trimise 2026-09-29)
+
+Poze: `knowledge/poze/goodiebox-welcome-ticket-to-selfcare.jpg`, `knowledge/poze/skon-eyeshadow-palette-deschisa.jpg`.
+Numele sunt citite de pe ambalaje; ce nu se vede complet e marcat. Parerea si nota = `[DE APROBAT]`, cu exceptia
+Terre de Mars (review deja scris mai sus si pe Glow Diary).
+
+- **S:KON Makeup — Eyeshadow Palette** („…bound Beauty / 01”, numele complet acoperit in poza): vegana, 16 nuante
+  neutre — alb, argintiu, auriu, piersica, maro cald, bronz, gri-taupe, negru; mate si sidefate.
+- **S:KON — Day Creme Repair Microbiome** (fara parfum, 30 ml).
+- **S:KON — Peach Perfect Luminous L…** (vegan; tipul exact de produs nu se vede complet).
+- **Terre de Mars — 008 Reddition Body Cleanser** (gel de dus, 150 ml) — deja testat.
+- **Balance Me — Super Firming Body Oil** (30 ml).
+- **Un ser/ulei in sticla inchisa la culoare cu pipeta, scris „CANOPY”** — marca nu se vede clar `[DE CONFIRMAT]`.
+- Inca un produs in dreapta, partial vizibil (tub cu „…RSE”) `[DE CONFIRMAT]`.
