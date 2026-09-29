@@ -4,7 +4,36 @@ Fișier citit: `outputs/carusele/2026-09-29-collab-ysl-cushion.md`
 Citit ca o fată de 25 de ani care dă scroll și nu o cunoaște pe Andreea, în ordinea: copertă → slide 2-6 → slide 7 → caption IG → TikTok (titlu, caption, comentariu fixat) → fraza de trimitere.
 Surse verificate pentru reformulări: `knowledge/produse_incercate.md` („YSL Skin Affair — părerea completă”) și `knowledge/collab/prietena-ysl-cushion.md`.
 
-## Verdict: **NECLAR**
+## Runda 2 (2026-09-29): **CLAR**
+
+Am recitit tot setul ca o străină, în ordine: copertă → slide 2-6 → slide 7 → caption IG → TikTok (titlu, caption, comentariu fixat) → fraza de trimitere. Firul se înțelege din prima: „eu 9, ea 7” → motivul fiecăreia → pe larg → unde sunt de acord → rezumat → întrebare. Nicio contradicție între slide-uri, caption și TikTok.
+
+### Problemele blocante din runda 1: rezolvate
+| # | Runda 1 | Runda 2 | Stare |
+|---|---|---|---|
+| 1 | Slide 6: „Nota, pe scurt: spune ce caută fiecare.” (se citea ca imperativ) | „Pe scurt: nota arată ce caută fiecare.” (la fel și în caption: „Pe scurt, nota arată ce caută fiecare.”) | ✅ |
+| 2 | Slide 6: motivul notei 9 era „machiaj sofisticat”, care nu apărea nicăieri | „„Finish-ul este luminos, dar nu pare gras…””, același motiv ca pe slide 2, slide 3 și în caption | ✅ |
+| 3 | Slide 2: „Părerile complete →”, deși citatele erau scurtate | „Pe larg →” | ✅ |
+
+### Îmbunătățirile din runda 1
+- **4. Lungimea citatelor pe 3-4:** slide 4 e pe trei rânduri separate, fiecare cu o singură idee, și se citește mult mai ușor. Are 31 de cuvinte, încă peste 2-3 secunde. Asta e o decizie de brief (prețul), nu o problemă de logică: decide directorul. Slide 3 începe tot cu propoziția de pe slide 2, dar acum slide 2 se termină în „…” și anunță „Pe larg →”, așa că reluarea se citește ca o continuare, nu ca o repetiție. Acceptat.
+- **5. Trei motive pe slide 4, unul în rezumat:** nu mai apare sebumul; au rămas acoperirea și prețul. Rezumatul („ce caută fiecare”) acoperă acoperirea, iar prețul e formulat „pentru mine… raportat la ceea ce oferă”, deci tot o preferință personală. Nu e o contradicție. Acceptat.
+- **6. Slide 5:** „Ambalajul: „superb”, zicem amândouă.” / „Finish-ul: „luminos”, zicem amândouă.” se citește dintr-o privire și sună natural. ✅
+- **7. Rândul de salvare:** „…uită-te la motiv, nu doar la notă.” leagă salvarea de lecție. ✅ (Rândul e lung pe un slide deja plin, dar se citește ultimul și nu încurcă.)
+- **8. „fond de ten” / „cushion”:** copertă, slide 7, caption IG și caption TikTok spun acum „fond de ten (cushion)”. „cushion” mai apare doar în citatul Ameliei („Este un cushion foarte frumos”), după ce produsul a fost numit deja. ✅
+- **9. Întrebarea (opțional):** a rămas „Cu cine ești de acord: 9 sau 7?”. Se răspunde dintr-o cifră și e clar ce scrii („Scrie doar cifra 👇”). Acceptat.
+- **10. Comentariul fixat TikTok:** „Eu, 9/10: finish luminos. Ea, 7/10: preferă mai multă acoperire. Toate notele mele sunt pe IG, fixate sus: andreea.sandu22” e scurt și clar. ✅
+- **11. Caption:** „Eu, pentru că finish-ul este luminos, dar nu pare gras; ea, pentru că preferă o bază cu mai multă acoperire” spune clar cauza fiecărei note. „Trimite postarea prietenei…” nu mai are pronume neclar. ✅
+- **12. Imagine ↔ text:** pe copertă, cushion-ul îl ține Andreea (cea cu 9/10), iar pe slide 7 stă între ele. Nimic din imagini nu contrazice textul. ✅
+- **Notele interne contradictorii** (blocaj / poză lipsă / acord nedat): au fost curățate. Antetul, „Pasul următor” și verificarea spun acum același lucru. ✅
+
+### Mici observații opționale (nu schimbă verdictul)
+- **Comentariul fixat TikTok:** „Eu, 9/10: finish luminos.” Pe slide 5 scrie că amândouă găsesc finish-ul luminos, deci „finish luminos” singur nu explică diferența de notă. Dacă încape, se poate scrie: „Eu, 9/10: finish luminos, dar nu pare gras.” (aceleași cuvinte ca pe slide-uri, fără fapte noi).
+- **Slide 6, eticheta „ce caut eu”** e urmată de o descriere a produsului („Finish-ul este luminos…”), nu de o dorință. Se înțelege totuși ca „caut un finish luminos care nu pare gras”, așa că nu trebuie schimbat.
+
+---
+
+## Runda 1: **NECLAR** (păstrată pentru istoric)
 
 Mesajul se prinde repede: copertă (eu 9, ea 7) → motivele → părerile pe larg → în ce sunt de acord → rezumat → întrebare. „Eu” și „ea” se înțeleg din etichetele 9/10 / 7/10 de pe copertă. Totuși, două probleme de logică trebuie reparate înainte de publicare (1 și 2), iar 3 e aproape la fel de importantă. Restul sunt îmbunătățiri.
 
