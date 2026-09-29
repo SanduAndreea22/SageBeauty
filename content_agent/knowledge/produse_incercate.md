@@ -247,3 +247,5 @@ buretele cu fond de ten e bej-auriu, in inel negru.
 
 
 **Rare Beauty True to Myself, 2 Fair Warm (Andreea, 2026-09-29):** e fondul pe care l-a luat dupa Clinique CN 74 Beige. Numele complet din captura: „True to Myself - Fond de ten mat natural rezistent”, nuanța „2 Fair Warm”. **Atentie:** nuanta se cheama „Warm”, iar Andreea spune ca subtonul ei e neutru si ca un fond „warm” anterior i-a iesit portocaliu — dar acest fond (2 Fair Warm) ea il foloseste si „se estompeaza imediat” cu concealer-ul Estée Lauder; parerea completa despre el = `[DE APROBAT]`. Nu se scrie „subton rece”/„cald” despre pielea ei; se poate spune ce s-a intamplat concret.
+
+**Clarificare (Andreea, 2026-09-29):** Clinique CN 74 Beige este corect. Ea se referea la **saltul de la Clinique CN 74 Beige la Rare Beauty 2 Fair Warm** (de la o nuanță medie la una „Fair”). Ipoteza (nu certitudine): portocaliul de la Clinique a putut veni din adâncimea prea mare a nuanței 74 pentru pielea ei, nu dintr-un subton „cald” al fondului — se leagă de faptul că a trecut la o nuanță mult mai deschisă și acum îi merge.
