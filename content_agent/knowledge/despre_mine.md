@@ -21,6 +21,17 @@
 | `citat-invitatie-la-masa-ai.png` | Imagine AI: "Întotdeauna am primit ce mi-am dorit... dar n-am crezut nicio secundă că pot ajunge atât de sus. P.S.: Totul a început cu o invitație la masă din partea lui." | Stil "gânduri" (romantic, elegant, intunecat). **Pe imagine scrie "cà" in loc de "că"** — daca se refoloseste, trebuie corectat. Daca e povestea ei = `[DE APROBAT]`. |
 | `pijama-*.jpg` (4 poze) | Selfie-uri in oglinda cu 3 seturi de pijamale cu dungi: roz-alb cu tricou cu **matcha**, albastru, roz-alb | Material real pentru o postare lejera (ex: "pijamalele mele"). Fata e acoperita de telefon — asa a ales ea. |
 
+## Kong Herăstrău (poze trimise 2026-09-29)
+
+`poze/personal/kong-*` (7 poze): restaurant cu meniu japonez ("KONG — Japanese Tradition", sushi),
+interior din bambus/lemn cu plante si cupola, lumini mov-roz, proiectii cu jungla si o pantera,
+saxofonista live pe scena, platou mare de sushi, un cocktail pe masa. Unul din story-urile ei avea
+textul **"Fam night ✨"** (seara in familie) si locatia KONG Herastrau.
+
+- **Nu se publica handle-ul persoanei etichetate** in story (e al altcuiva) si nici fetele altor oameni.
+- Cu cine a fost exact, ce a comandat, ce cocktail e, cat de des merge = `[DE APROBAT]`.
+- Pozele sunt reale → pot fi folosite direct in postare (TikTok foto/carusel), nu doar ca referinta ChatGPT.
+
 ## Skincare + analize trimise tot pe 2026-09-29 (partea beauty)
 
 - `poze/skincare-yenges-skincyclopedia-skinsorbet.jpg` — produse de ingrijire pe care le are:
@@ -45,7 +56,8 @@
 - **"Am întrebat ChatGPT cum mă vede"** — trend, cu reactia ei: cu ce e de acord, ce a nimerit gresit.
 - **"Două AI-uri, două răspunsuri"** — Makeup DNA zice nuante calde, analiza de culori zice Vară Soft rece.
   Ce ii sta ei de fapt (hibrid beauty + personal).
-- **O zi în Herăstrău / la Kong, cu matcha** — personal, cu pozele ei reale.
+- **Fam night la Kong** — carusel/TikTok foto cu pozele ei reale (interior, saxofonista, pantera, sushi). Cel mai gata material: are deja 7 poze.
+- **Matcha** — unde o bea, cum o preferă `[DE APROBAT]`; se leaga de tricoul cu matcha.
 - **Pijamalele mele** (3 seturi, unul cu matcha) — lejer, "fără filtru".
 - **Ce design-uri fac în Figma** (inclusiv LuxeGloss, un magazin de rujuri) — cealalta parte a ei.
 - **Săgetător** — "ce spune zodia despre machiajul meu" (usor, amuzant) `[DE APROBAT]` daca vrea astrologie pe cont.
