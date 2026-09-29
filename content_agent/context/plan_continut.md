@@ -78,7 +78,7 @@ Regulile 1-9 de mai sus se aplica la **toti** itemii nepostati, nu doar la cei 3
 
 | Item | Format | Ce se schimba (reguli noi) |
 |---|---|---|
-| #7 Ten gras, deshidratat | carusel | T (hook scurtat la ~9 cuvinte; coperta cu 1F, nu doua jumatati), IG (cuvinte-cheie „ten gras”, „fond de ten care se topeste”), P + F; re-hook „duce lipsa de apa”; fraza de trimitere |
+| #7 Ten gras, deshidratat | carusel | T (**hook nou, 2026-09-29, ca sa nu repete 23.09 / waterproof B: „Ten gras, dar hidratare 17 din 25. Cum se poate?”**, vezi brief; coperta cu 1F, nu doua jumatati, fara „la pranz”), IG (cuvinte-cheie „ten gras”, „hidratare”), P + F; re-hook „duce lipsa de apa”; fraza de trimitere |
 | #9 Makeup DNA / „Doua AI-uri” | carusel | T, IG, P + F, 1F pe coperta (cele doua analize = capturi reale ca referinta, nu doua fete); re-hook = contradictia; fraza de trimitere |
 | P1 personala 04.10 | postare/carusel | Alege ea; poze reale de la ea folosite direct unde exista (Kong, pijamale), 1F, fara handle-uri/fete straine; IG (cuvinte-cheie + alt text); P + F doar pentru imaginile generate; fraza de trimitere |
 | 5b Ochi | poza | P + F (1F, ea cu ochii machiati), PR (Natasha Denona, NL Beauty, produsele noi), IG (cuvinte-cheie „ochi cazuti”, „fara eyeliner”), fraza de trimitere; nu e carusel → T doar daca devine carusel (hook scurt, fata pe coperta) |
