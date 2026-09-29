@@ -41,3 +41,7 @@ puternica, ferm; predispus la acnee; fara cearcane inchise).
 
 - "Mi-am facut o analiza profesionala a tenului — uite ce a iesit" (carusel, categoria rutina/culise)
 - Mit demontat: "Tenul gras nu are nevoie de hidratare" — cu cifrele ei ca dovada
+
+## Captura trimisa din nou (2026-09-30, dimineata)
+
+`knowledge/poze/analiza-ten-focuskin-captura-2026-09-30.jpg` — aceeasi analiza Focuskin (14 sept. 2025): „Oily skin / Lack of Moisture” (tip O, gras + lipsa de hidratare); pori: „pore age” 24, 30 vs medie 31. Produsele recomandate in raport (Acne Control Cleanser, Acne Face Cream, Concentrate Niacinamide Serum, Botox Peptide Serum, Depigmenting Face Oil, marca Chanand) sunt ale clinicii — **nu se promoveaza si nu se prezinta ca sfat**. Captura contine numele complet si varsta ei: nu se publica.
