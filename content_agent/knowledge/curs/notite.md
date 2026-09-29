@@ -31,3 +31,24 @@ Poza: `2026-09-29-structura-postare-atentie.jpg`
 Cum se leaga de caruselele ei: 1 = coperta (testul aprobat: fata ei + hook scurt); 2 = slide-urile cu continut;
 3 = un slide la mijloc care da motiv de swipe mai departe (ex: "dar cea mai mare surpriză a fost..."); la noi
 lipseste de obicei — **aprobat de Andreea 2026-09-29 ca parte din testul de la #9 si #7**; 4 = intrebarea de final / salveaza / Glow Diary.
+
+## 2026-09-29 — Tipuri de hook (Conținut)
+
+Poze: `2026-09-29-hook-*.jpg`.
+
+**Ce au în comun hook-urile care performează** (viralitatea „ține de psihologia limbajului”, nu de noroc):
+1. Întrerup un tipar → creierul devine atent.
+2. Creează curiozitate sau emoție → omul continuă să citească.
+3. Oferă un beneficiu concret → omul simte că a meritat să rămână.
+
+| Tip | Ce face | Formula din curs | Aplicat pe fapte REALE ale Andreei (propuneri, neaprobate) |
+|---|---|---|---|
+| **Contraintuitiv** | Contrazice o idee răspândită; omul se oprește să verifice | „NU [soluția evidentă] te ajută să obții [rezultat], ci [adevărul neașteptat]” | „Tenul gras nu duce lipsă de sebum. Duce lipsă de apă.” (sebum 432 vs. medie 190, hidratare 17 vs. optim 25 — `analiza_ten.md`) · „Pudra de fixare nu se pune peste tot.” (tehnica ei) |
+| **Curiozitate** | Deschide o buclă pe care creierul vrea s-o închidă | „Dacă [problema], verifică mai întâi acest lucru.” | „Dacă concealer-ul nu se estompează, verifică mai întâi fondul de ten.” (Estée Lauder peste MUP vs. Rare Beauty — descoperirea ei) |
+| **Transformare** | Contrast înainte/după; credibil doar cu context („de unde ai pornit, ce ai schimbat”) | „De la [situația inițială] la [rezultat] în [perioadă].” | Doar cu un înainte/după real — **nu avem încă**; nu se inventează. |
+| **Specific** | Cifre, perioade, detalii exacte → credibil | „Cum am obținut [rezultat exact] în [perioadă], fără [obiecție].” | „O lună, 5 produse de skincare. Diferența: zero.” · „Sebumul meu: 432. Media: 190.” |
+| **Pattern interrupt** | Început neașteptat vizual; greșeala: acțiune ciudată fără legătură cu mesajul | Acțiune neașteptată + afirmație relevantă; obiect simbolic + explicație | Pentru copertă: un cadru diferit de „produse pe masă” (ex: fața ei + un obiect simbolic legat de subiect). |
+| **Confesiv** | Recunoaștere sinceră/greșeală; trebuie să ducă la o lecție | „Mult timp am crezut că [vechea convingere]” | Doar ce a trăit ea `[DE APROBAT]` — ex: „Am pus concealer peste fondul greșit și am dat vina pe concealer.” (dacă asta a simțit). |
+
+Observatie din date: „O notă mică nu înseamnă un produs prost” e deja un hook contraintuitiv, dar a mers slab
+(1,5/8 slide-uri) — deci conteaza si coperta/vizualul (pattern interrupt + fata ei), nu doar tipul de text.
