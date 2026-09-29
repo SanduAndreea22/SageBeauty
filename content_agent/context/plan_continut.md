@@ -27,6 +27,8 @@ activ abia dupa ce Andreea il aproba explicit (status trece din "draft" in "apro
 
 ## Plan actualizat — APROBAT 2026-09-29 (saptamana 30.09-04.10, 3 postari)
 
+- **Makeup DNA (#9): răspuns de la Andreea, 2026-09-29 — „reci”.** Nuanțele RECI (Vară Soft) îi plac/i se potrivesc, nu cele calde din Makeup DNA. Unghi: „Două AI-uri, două păreri — și am câștigat eu/cel rece”. Dată încă nefixată.
+
 - **SCHIMBARE (Andreea, 2026-09-29, „cum vreți voi”): Miercuri 30.09 = „5 produse de skincare după care n-am simțit nicio diferență”** (mutat de pe 01.10). **Brief scris 2026-09-29 (hook Confesiv: „Am folosit 5 produse o lună. N-am simțit nicio diferență.”, carusel 5 slide-uri): `content_agent/outputs/briefuri/2026-09-30-skincare-fara-diferenta.md`.** **Joi 01.10 = liber.** Sâmbătă 03.10 = liber. Duminică 04.10 = Kong. Makeup DNA (#9) rămâne amânat (fără dată), cere întâi răspunsul ei „cald sau rece”.
 
 - **SCHIMBARE (Andreea, 2026-09-29): Sâmbătă 03.10 rămâne LIBER.** #9 Makeup DNA „Două AI-uri, două păreri” **nu mai e pe 03.10**; se mută în „Idei” / săptămâna următoare (fără dată fixă). Săptămâna 30.09-04.10 = doar Joi 01.10 (skincare fără nicio diferență) + Duminică 04.10 (Kong). Fără brief pentru #9 până nu cere ea.

@@ -33,8 +33,7 @@
 - **Poza mea de referință pentru față:** `knowledge/poze/andreea-referinta-fata.jpg` (păr blond, lung, ondulat; ochi albaștri).
 - **Ochi albaștri, ochi căzuți, fața rotundă, buze pline.** → `knowledge/profil_frumusete.md` (Makeup DNA, AI)
 - **Culori:** două AI-uri, două păreri. Makeup DNA recomandă nuanțe calde (piersică, bronz), iar analiza
-  de culori spune Vară Soft (nuanțe reci, pudrate). Ambele au fost făcute de AI după poza mea. Ce îmi
-  place mie = `[DE APROBAT]`.
+  de culori spune Vară Soft (nuanțe reci, pudrate). Ambele au fost făcute de AI după poza mea. **Ce îmi place mie (2026-09-29): nuanțele RECI** — Vară Soft (roz, mauve, lila, gri-albăstrui) mi se potrivește, nu cele calde din Makeup DNA.
 - **Hărțile porilor** (nas 61%, frunte 41%, obraji 52%) sunt estimări AI, nu măsurători. Nu se prezintă
   ca date reale. → `knowledge/despre_mine.md`
 
