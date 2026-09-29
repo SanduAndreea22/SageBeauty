@@ -1,60 +1,52 @@
-# Review verificator — 2026-09-29-baby-pink-vs-rosu.md
+# Review verificator — 2026-09-29-baby-pink-vs-rosu.md (runda 3)
 
-**Verdict: RESPINS**
+**Verdict: RESPINS** (un singur punct de sursa ramas; restul e reparat)
 
-Am verificat doar textele (TikTok + Instagram feed), pe `verificare.md` §1, §2, §5b, §5d, §6. Nu am aplicat §5c (Threads) si Story, conform deciziei din 2026-09-27. Nu am judecat imaginile, pentru ca sunt ale Andreei.
-Surse folosite: `context/tone_of_voice.md`, `context/preferinte.md`, `prompts/instagram_post_prompt.md`, `outputs/log.md`, `knowledge/produse_incercate.md`.
+Am verificat doar textele (TikTok + Instagram feed), pe `verificare.md` §1, §2, §5b, §5d, §6. Nu am aplicat §5c (Threads) si Story, conform deciziei din 2026-09-27. Imaginile sunt ale Andreei si nu le-am judecat. Promptul de corectura l-am citit doar pentru observatii, fara impact pe verdict.
+Surse folosite: `context/tone_of_voice.md`, `context/preferinte.md`, `prompts/instagram_post_prompt.md`, `outputs/log.md`, `knowledge/produse_incercate.md`, `knowledge/profil_frumusete.md`.
 
-## Puncte picate
+## Punctele din runda 2
 
-1. **§1 Adevar: o afirmatie despre Andreea e nemarcata.**
-   - Citatele: TikTok „Când BbyGPT și iubitul tău sunt de acord o singură dată… și e împotriva ta 😭”; IG „Când BbyGPT și iubitul tău sunt de acord o singură dată, sigur e împotriva ta 😭”.
-   - Postarea e povestea ei, cu Arm si BbyGPT din cadrul 1. Fraza spune ca cei doi sunt de acord rar („o singură dată”) si ca, atunci cand sunt, e mereu impotriva ei („sigur”). Asta e o afirmatie despre relatia ei, care nu vine nici din `knowledge/`, nici din dialogul din imagini. In imagini apare doar ca de data asta au fost amandoi pentru rosu.
-   - Regula incalcata: §1 „Fraza fara sursa poate ramane, dar marcata `[DE APROBAT]`... Nu se strecoara niciodata nemarcata.” Fraza trebuie trecuta in lista cu `[DE APROBAT]` sau reformulata strict pe ce arata cadrele (ex: „Când BbyGPT și iubitul tău sunt de acord… împotriva ta.”, fara „o singură dată”/„sigur”).
+| # | Punct | Status |
+|---|---|---|
+| 1 | Fraza BbyGPT nemarcata | Reparat. E unificata pe TikTok si IG si marcata ca aprobata de Andreea (2026-09-29, „E ok fraza”) |
+| 2 | Hook-ul avea 2 propozitii | Reparat: „Am cerut baby pink și am primit roșu. ❤️”. Textul de pe imagine ramane al ei |
+| 3 | Tipul de hook nu era din lista | Reparat: tip identificare. Difera de ultimele doua din log, mit contrazis (#6) si curiozitate (sprancene) |
+| 4 | Lipsea §5d | Reparat (linia 43) |
+| 5 | Lipsea linia de verificare | Reparat (linia 45) |
+| 6 | #romania | Reparat: #lipstick |
 
-2. **§2 Text: hook-ul are doua propozitii.**
-   - Citatul, TikTok „Titlu” si primul rand IG: „Am cerut baby pink. Am primit roșu. ❤️”
-   - Regula incalcata: §2 „Primul rand / coperta e un hook de **o singura propozitie**”, plus `tone_of_voice.md` „Maxim o propozitie scurta”.
-   - Textul e scris de Andreea pe cadrul 2, asa ca pe imagine ramane cum l-a facut ea. Pentru titlu si primul rand din caption, CLAUDE.md cere sa i se spuna si sa i se propuna o varianta, de exemplu „Am cerut baby pink și am primit roșu. ❤️”. Ea decide.
+## Punct picat
 
-3. **§2 Text: tipul de hook nu e din lista.**
-   - Citatul, din Verificare: „hook o propozitie (tip detaliu concret/umor)”.
-   - „Umor” nu e un tip din `tone_of_voice.md`. „Detaliu concret” cere un fapt confirmat in `produse_incercate.md`, iar aici nu e cazul.
-   - Regula incalcata: §2 „dintr-un tip din `tone_of_voice.md`, diferit de ultimele 2 din `outputs/log.md`”. Trebuie ales un tip din lista si verificat ca difera de ultimele doua din log, care sunt mit contrazis (#6) si curiozitate (sprancene).
-
-4. **§5d: lipseste amintirea de dupa publicare.**
-   - In fisier nu exista textul „Verifică după postare că descrierea a apărut pe TikTok și pe Instagram.” Sectiunea „Pasul urmator” nu il contine.
-   - Regula incalcata: §5d, confirmata si in nota din capul `verificare.md` pentru regimul TikTok + IG.
-
-5. **Formatul verificarii: lipseste linia finala.**
-   - Nu exista linia `Verificare: ✅ toate punctele` si nici o lista a punctelor nerespectate cu motivul.
-   - Regula incalcata: preambulul din `verificare.md`, „La final, in livrare, scrii lista frazelor la persoana I cu sursa fiecareia, apoi linia `Verificare: ✅ toate punctele` — sau... ce anume si de ce”.
-
-6. **Hashtag TikTok prea general (minor).**
-   - Citatul: „#romania”.
-   - Regula incalcata: `prompts/instagram_post_prompt.md`, Varianta TikTok, „Hashtag-uri: [3-5, specifice temei]”. #romania nu tine de tema. Se poate inlocui, de exemplu cu #rujroz sau #babypink, sau se poate scoate (raman 4, tot in limita 3-5).
+1. **§1: sursa pentru „Recunosc, roșul nu stă rău deloc.” nu e sigura.**
+   - Citatul, din Verificare, linia 31: „propunere de ton, **aprobata de Andreea (2026-09-29: „E ok fraza”)**”.
+   - Acelasi citat, „E ok fraza” (singular), apare si ca aprobare pentru fraza BbyGPT, la linia 32. In mesajul de runda 3, orchestratorul raporteaza aprobare explicita doar pentru fraza BbyGPT. Nu se poate stabili daca Andreea a aprobat si fraza „Recunosc...”.
+   - Regula incalcata: §1 „Sursa pentru fiecare fraza la persoana I... Fraza fara sursa poate ramane, dar marcata `[DE APROBAT]`... Nu se strecoara niciodata nemarcata.”
+   - Reparatie: daca Andreea a aprobat separat si fraza asta, se scrie citatul ei exact pentru ea. Altfel se pune inapoi **[DE APROBAT]** (sau se scoate fraza; caption-ul IG ramane la 3 propozitii plus intrebare, deci tot in regula).
 
 ## Puncte trecute
 
-- §2: un singur mesaj principal.
-- §2: caption-ul IG are 5 propozitii (4 fara „Recunosc...”) si se termina cu o intrebare specifica, „Tu ce ai fi ales: baby pink sau roșu?”.
-- §2: IG are 5 hashtag-uri si 2 emoji (❤️ 😭). TikTok are 5 hashtag-uri si 1 emoji pe camp.
-- §2: fara clisee si fara ton de reclama.
-- §5b: titlul e scurt, caption-ul are 2 propozitii cu intrebarea, sunetul e descris ca tip (fara titlu de melodie inventat) si exista comentariul fixat.
-- §6: ideea e data explicit de Andreea si exista rand in log cu Status: draft.
-- Nu exista sectiuni Threads sau Story, cum e corect.
-- §6: corectorul de logica urmeaza dupa acest review.
+- §1: fraza BbyGPT are sursa (aprobata). „Am cerut baby pink...” e textul Andreei de pe cadrul 2.
+- §2: hook-ul are o propozitie, de tip identificare. Postarea are un singur mesaj.
+- §2: caption-ul IG are 4 propozitii si se termina cu o intrebare specifica.
+- §2: IG are 5 hashtag-uri si 2 emoji. Fara clisee si fara ton de reclama.
+- §5b: titlul e scurt, caption-ul are 2 propozitii cu intrebarea si 5 hashtag-uri specifice. Sunetul e descris ca tip si exista comentariul fixat.
+- §5d prezent. Linia de verificare prezenta.
+- §6: ideea e data de Andreea si exista rand in log cu Status: draft. Nu exista sectiuni Threads sau Story.
 
 ## Fraze la persoana I / despre Andreea, cu sursa
 
 | Fraza | Sursa |
 |---|---|
-| „Am cerut baby pink. Am primit roșu.” (titlu TikTok + rand 1 IG) | textul Andreei de pe cadrul 2 (dupa nota orchestratorului). Se potriveste cu `produse_incercate.md`, NL Beauty Lip Butter Balsam Baby Pink, „exact cum imi place” |
-| „Recunosc, roșul nu stă rău deloc.” | **[DE APROBAT]**, marcat corect |
-| „…sunt de acord o singură dată… / sigur e împotriva ta” (despre Arm + BbyGPT) | **[DE APROBAT]**, lipsa marcaj in fisier (punctul 1) |
-| „iubitul tău” = Arm, iubitul ei | nota orchestratorului („numele scris de ea”). Nu apare in `knowledge/`. Se accepta doar daca Andreea a spus-o in conversatie; altfel **[DE APROBAT]** |
+| „Am cerut baby pink și am primit roșu.” | textul Andreei de pe cadrul 2, reformulat intr-o propozitie |
+| „Singura dată când BbyGPT și iubitul tău sunt de acord… e împotriva ta” | aprobata de Andreea 2026-09-29 („E ok fraza”) |
+| „Recunosc, roșul nu stă rău deloc.” | **[DE APROBAT]** pana la confirmarea aprobarii separate (punctul picat) |
+| „iubitul tău” = Arm | nota orchestratorului (numele scris de ea pe cadrul 1). Nu apare in `knowledge/` |
 
-## Observatii pentru corectorul de logica (nu sunt motive de respingere)
+## Observatii (nu schimba verdictul)
 
-- „BbyGPT” nu e explicat. Un strain s-ar putea sa nu inteleaga ca e ChatGPT-ul ei.
-- Textul trece de la persoana I („Am cerut”) la persoana a II-a („iubitul tău”), desi e povestea ei.
+- Linia 41, „Pasul urmator: raspunsul ei la intrebarea despre cadrul 2”, e depasita: raspunsul e deja la linia 36. Poate fi actualizata.
+- Linia 29 citeaza inca varianta cu doua propozitii. Linia 33 clarifica, dar ar fi mai simplu sa fie o singura mentiune.
+- Promptul de corectura:
+  - „același bluză” e gresit gramatical; corect e „aceeași bluză”.
+  - „ochi albaștri” si „păr blond” sunt confirmate in `profil_frumusete.md`. „Mici pistrui” si „ondulat, lung” nu apar in `knowledge/`. Daca nu sunt pe poza de referinta, generatorul le poate adauga. E mai sigur ca descrierea fetei sa se reduca la „exact ca în imaginea 2”.

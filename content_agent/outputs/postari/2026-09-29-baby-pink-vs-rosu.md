@@ -28,7 +28,7 @@ Tu ce ai fi ales: baby pink sau roșu?
 Fraze la persoana I / despre ea:
 - „Am cerut baby pink. Am primit roșu.” → scris de Andreea pe cadrul 2 (ideea ei).
 - „iubitul tău” / Arm → cadrul 1, numele scris de ea.
-- „Recunosc, roșul nu stă rău deloc.” → propunere de ton, **aprobata de Andreea (2026-09-29: „E ok fraza”)**.
+- „Recunosc, roșul nu stă rău deloc.” → **[DE APROBAT]** — propunere de ton; „E ok fraza” (2026-09-29) nu e clar la ce fraza se refera, deci o intrebam separat.
 - „Singura dată când BbyGPT și iubitul tău sunt de acord… e împotriva ta” → gluma ei din cadre („Voi doi gândiți la fel?!”), **aprobata de Andreea 2026-09-29** („E ok fraza”).
 - Textul de pe imagini („Am cerut baby pink. Am primit roșu.”) ramane cum l-a scris ea; in titlul TikTok si primul rand IG e intr-o singura propozitie (runda 3, verificator).
 Puncte: hook o propozitie, tip **identificare** (situatia de cuplu pe care o recunosc fetele), intrebare de un cuvant („baby pink sau roșu?”), 5 hashtag-uri,
@@ -38,7 +38,7 @@ trasaturi) — intentionat (reveal „eu in realitate”) sau schimbata de gener
 
 Runda 2: fraza cu BbyGPT unificata pe TikTok si IG (corector: „o singură dată” + „sigur” se contraziceau). De confirmat: se intelege „BbyGPT” pentru un strain?
 
-Pasul urmator: raspunsul ei la intrebarea despre cadrul 2, apoi postare.
+Pasul urmator: Andreea confirma fraza „Recunosc, roșul nu stă rău deloc.” si reface cadrul 2 cu promptul de mai jos, apoi posteaza.
 
 **Dupa postare:** verifica ca descrierea a aparut pe TikTok si pe Instagram.
 
@@ -46,4 +46,4 @@ Verificare (runda 3): ✅ — dupa review-ul verificatorului (6 puncte reparate)
 
 ## Prompt de corectura pentru cadrul 2 (ChatGPT, editare)
 Incarci: (1) cadrul 2 generat, (2) poza ta de referinta pentru fata.
-> Păstrează imaginea 1 absolut identică — aceeași compoziție, aceeași cameră, același fundal roz, aceeași oglindă, aceleași produse, aceleași texte, cercuri, săgeți și inimioara, același bluză roz și aceeași lumină. Schimbă DOAR persoana din mijloc, ca să fie exact aceeași fată din imaginea 2 (fața de referință): aceleași trăsături ale feței, aceiași ochi albaștri, același nas, aceeași formă a feței și aceeași piele reală cu pori și mici pistrui, păr blond ondulat, lung, ca în imaginea 2. Păstrează expresia din imaginea 1: privire amuzată, pusă pe glume, în lateral spre stânga, buze strânse, și rujul roșu lucios pe buze. Fără aspect airbrushed. Nu schimba niciun text. Format vertical 9:16, o singură imagine.
+> Păstrează imaginea 1 absolut identică — aceeași compoziție, aceeași cameră, același fundal roz, aceeași oglindă, aceleași produse, aceleași texte, cercuri, săgeți și inimioara, aceeași bluză roz și aceeași lumină. Schimbă DOAR persoana din mijloc, ca să fie exact aceeași fată din imaginea 2 (fața de referință): aceleași trăsături ale feței, aceiași ochi albaștri, același nas, aceeași formă a feței și aceeași piele reală cu pori, și părul exact ca în imaginea 2. Păstrează expresia din imaginea 1: privire amuzată, pusă pe glume, în lateral spre stânga, buze strânse, și rujul roșu lucios pe buze. Fără aspect airbrushed. Nu schimba niciun text. Format vertical 9:16, o singură imagine.
