@@ -20,3 +20,5 @@ Andreea (2026-09-29): **toate imaginile, inclusiv poza cu amandoua, se fac din p
 - **Poza de referinta a Ameliei:** `knowledge/collab/amelia-referinta-fata.jpg` (poza de profil marita, trimisa de Andreea 2026-09-29): fata clara, din trei sferturi, par lung blond-balayage, lumina buna. La incarcare in ChatGPT se decupeaza doar cercul (fara butoanele aplicatiei).
 - TikTok-ul Ameliei: **@amelia.stanciu** (captura 2026-09-29; 110 urmaritori). **Acordul ei pentru imagine AI + citat: CONFIRMAT de Andreea (2026-09-29): „Da, e de acord”.**
 - Date personale din bio-ul ei (ex. data nasterii) **nu se folosesc** in continut.
+
+- **Poza de referinta PRINCIPALA (2026-09-29): `knowledge/collab/amelia-referinta-selfie.jpg`** — selfie din fata, recent: ochi caprui, pistrui pe nas si pometi, sprancene groase, par lung drept, radacini inchise cu balayage blond. Se foloseste in locul pozei de profil (`amelia-referinta-fata.jpg`, ramane doar de rezerva). In prompturi: pistruii si ochii caprui se pastreaza.
