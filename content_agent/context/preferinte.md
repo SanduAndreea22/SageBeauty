@@ -8,6 +8,7 @@
 > 4. **Nu muta vina** pe generator sau pe cont când ea cere un lucru clar; dă promptul cerut, apoi, scurt, o limită reală dacă există.
 > 5. **Nu spune „e gata / e verificat” decât dacă a citit tot fluxul pe VERSIUNEA FINALĂ.**
 > 6. Când nu e clar ce vrea: o singură întrebare scurtă, apoi execută.
+> 8. **NU REPETA HOOK-URI.** Înainte de orice hook (copertă, titlu, prima frază), verifică-l în `outputs/log.md` și în postările publicate (TikTok + IG): nu refolosi același hook, aceeași formulare sau aceeași temă de deschidere. Alege alt tip de hook (curiozitate / contraintuitiv / specific / confesiv / transformare) și scrie în brief ce hook-uri a mai folosit deja. (Andreea, 2026-09-29: „te rog să nu mai repeți hook-uri”)
 > 7. **PROMPTUL SE DĂ COMPLET DE FIECARE DATĂ** (tot: fidelitatea fețelor + scena + produsul + textul + etichetele), gata de lipit într-o conversație NOUĂ. Fără prompturi de „corectură”, „editare” sau „păstrează imaginea”: ChatGPT nu ține minte și nu merg. (Andreea, 2026-09-29)
 >
 > **Fapt, 2026-09-29 (spus de Andreea, adevărat):** a petrecut ~4 ore la postarea Collab YSL și echipa NU a reușit să-i dea niciun prompt bun de imagine în acest interval.
