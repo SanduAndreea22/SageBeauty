@@ -29,7 +29,13 @@ formatele de baza pe termen nedeterminat.
 
 ## Ritm si mix de continut
 
-- **Ritm:** 4-5 postari pe saptamana, 3-4 Stories pe saptamana.
+- **Ritm:** 4-5 postari pe saptamana (fara Story Instagram, decizia Andreei 2026-09-27).
+- **Mix beauty / personal (regula aprobata de Andreea, 2026-09-29):** ~80% beauty, ~20% personal —
+  din 4-5 postari pe saptamana, **una e personala** (drumuri, ganduri). Motiv (date TikTok): beauty
+  900-1.500 vizualizari/postare, personale 200-550. Postarile personale nu se scriu de agenti, doar li
+  se lasa loc in plan; **nu doua personale la rand**. Beauty-ul se face de preferinta **cu ea in el**
+  (format hibrid, ex. "baby pink vs rosu" 2026-09-29). Punct de control: se compara postarea
+  personala cu cele beauty la aceeasi varsta (~48h); daca merge bine, se poate creste la 2/saptamana.
 - **Mix de formate:** accent pe **carusele educationale** si **poze "wow"** (impact vizual puternic) —
   acestea sunt formatele principale. **Reels-urile sunt rare** — nu presupune un reel la fiecare
   cerere de "postare completa"; cand Andreea cere pachet complet fara sa specifice reel explicit,

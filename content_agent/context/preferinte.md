@@ -25,6 +25,7 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-09-27] [toate] — Andreea: "nu mai fa pentru Threads" si "nu mai fa pentru Story Instagram"; confirmat apoi: **TikTok + Instagram feed**. Livrare: TikTok (titlu, caption, hashtag-uri, sunet, comentariu fixat) + caption Instagram. Fara Threads, fara Story (inlocuieste standardul "share in Story" din 2026-09-26). Aplicat in prompts/, agenti, verificare.md, CLAUDE.md, unelte.md.
 - [2026-09-27] [plan] — Andreea: ritm **4-5 postari pe saptamana** (ea posta aproape zilnic; "max 2/saptamana" a fost o presupunere gresita a directorului) si **planul se face pe o singura saptamana**, restul ideilor intr-o lista separata. Planul 28.09-04.10 aprobat.
 - [2026-09-28] [carusel] — La caruselul "Note mici ≠ produs prost", Andreea a ales formularea **"preferința mea"** in loc de "gustul meu" (slide 6).
+- [2026-09-29] [plan] — Andreea: "o pui ca regula?" — mix **~80% beauty / ~20% personal**: 1 postare personala din 4-5 pe saptamana, niciodata doua personale la rand, beauty de preferinta cu ea in el (hibrid). Aplicat in `content_strategy.md` ("Ritm si mix de continut"), pe care il citeste directorul la fiecare plan.
 
 ## Format unei intrari
 
