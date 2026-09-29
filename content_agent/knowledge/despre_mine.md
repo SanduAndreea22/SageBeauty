@@ -1,0 +1,52 @@
+# Despre Andreea — material pentru postarile personale
+
+> Sursa: ce a trimis Andreea pe 2026-09-29, cand s-a hotarat ca si postarile personale le face echipa
+> (director propune 2-3 idei → decid impreuna → agent-postare). **Aici sunt doar fapte spuse sau
+> aratate de ea.** Interpretarile agentilor sunt marcate `[DE APROBAT]`. Pozele sunt in
+> `knowledge/poze/personal/` (referinte pentru ChatGPT).
+
+## Ce a spus ea (2026-09-29)
+
+- **Adoră matcha.**
+- **Merge la Kong, în Herăstrău** (București).
+- **E Săgetător** (zodia).
+
+## Ce a aratat in poze
+
+| Poza | Ce se vede (fapt) | Nota |
+|---|---|---|
+| `chatgpt-cum-ma-vezi-12-intrebari.png` | Trend-ul "Cum mă vezi?" — 12 raspunsuri generate de AI despre ea: calmă, ambițioasă, creativă, observatoare; culoare lila/roz pudrat; "calm + ambiție"; primăvară răcoroasă; Lana Del Rey – Summertime Sadness; bujor roz; primăvara; paste cu sos alb; parfum floral-pudrat; pisică; citat "Nu tot ce este delicat este și fragil."; vibe: focusată pe viitor | **E ce a spus AI-ul, nu ce a spus ea.** Daca se foloseste, se prezinta ca "am intrebat ChatGPT cum ma vede". Cu ce e de acord ea (culoare, melodie, mancare etc.) = `[DE APROBAT]`. |
+| `figma-*.jpg` (5 poze) | Design-uri facute de ea in Figma: portofoliu "Salut ✌️ sunt Deea și creez website-uri cool", e-commerce "The Deea's Perfum", redesign vistavision.ro, e-commerce **LuxeGloss** (rujuri, luciuri — beauty!), FurDeco (mobila) | Partea ei de designer/web. Ce inseamna pentru ea, cand le-a facut, pentru ce (curs? proiect?) = `[DE APROBAT]`. |
+| `starbucks-bautura-roz-terasa.jpg` | Bautura roz Starbucks + apa, pe o masa la terasa, zi cu soare | Ce bautura e si unde = `[DE APROBAT]` (nu e matcha, nu se leaga automat de Kong). |
+| `citat-invitatie-la-masa-ai.png` | Imagine AI: "Întotdeauna am primit ce mi-am dorit... dar n-am crezut nicio secundă că pot ajunge atât de sus. P.S.: Totul a început cu o invitație la masă din partea lui." | Stil "gânduri" (romantic, elegant, intunecat). **Pe imagine scrie "cà" in loc de "că"** — daca se refoloseste, trebuie corectat. Daca e povestea ei = `[DE APROBAT]`. |
+| `pijama-*.jpg` (4 poze) | Selfie-uri in oglinda cu 3 seturi de pijamale cu dungi: roz-alb cu tricou cu **matcha**, albastru, roz-alb | Material real pentru o postare lejera (ex: "pijamalele mele"). Fata e acoperita de telefon — asa a ales ea. |
+
+## Skincare + analize trimise tot pe 2026-09-29 (partea beauty)
+
+- `poze/skincare-yenges-skincyclopedia-skinsorbet.jpg` — produse de ingrijire pe care le are:
+  **Yenges Barrier Bodyguard** (lapte de pregatire, ceramide + niacinamida), **Skincyclopedia (biotics)
+  Barrier Boost Milky Toner**, **Skin Sorbet Cherry on Top Barrier Replenishing Cream** (3% niacinamida,
+  1% pantenol), **Yenges Age Freeze Drops** (ser cu peptide), **Skin Sorbet Raspberry Oh-My-Glow Dew
+  Drops**. Parerea ei / cat le foloseste = `[DE APROBAT]`. Trecute si in `produse_incercate.md`.
+- `poze/harta-fetei-machiaj-canicula-ai.png` — harta AI "unde pui SPF / primer / fond / pudra" (Supergoop,
+  MUP Invisible Pores, Rare Beauty) + "harta porilor": nas 61%, frunte 41%, obraji 52%; oily 100%,
+  sensitive 19%. **Sursa cifrelor nu e cunoscuta** (alta decat analiza Focuskin din `analiza_ten.md`) —
+  nu se publica pana nu confirma ea de unde sunt. Atentie: Supergoop s-a terminat (acum Beauty of Joseon).
+- `poze/harta-fetei-skincare-4-saptamani-ai.png` — plan AI de skincare pe 4 saptamani (Skincyclopedia,
+  Clinique Anti-Blemish, Avant Glycolic, Skin Sorbet pe zona T, Yenges pe obraji). E o recomandare AI,
+  nu rutina ei confirmata; daca o urmeaza = `[DE APROBAT]`. Se potriveste cu analiza reala (zona T
+  grasa, obraji deshidratati).
+- `poze/analiza-culori-vara-soft-ai.png` — analiza de culori: **Vară Soft** (paleta rece-pudrata: roz,
+  mauve, lila, gri-albastru; ochi albastri). **Contrazice Makeup DNA** (`profil_frumusete.md`), care ii
+  recomanda nuante calde (piersica, bronz). Produsele din imagine sunt sugestii generice, nu ale ei.
+
+## Idei care ies din material (pentru director — se propun, nu se decid)
+
+- **"Am întrebat ChatGPT cum mă vede"** — trend, cu reactia ei: cu ce e de acord, ce a nimerit gresit.
+- **"Două AI-uri, două răspunsuri"** — Makeup DNA zice nuante calde, analiza de culori zice Vară Soft rece.
+  Ce ii sta ei de fapt (hibrid beauty + personal).
+- **O zi în Herăstrău / la Kong, cu matcha** — personal, cu pozele ei reale.
+- **Pijamalele mele** (3 seturi, unul cu matcha) — lejer, "fără filtru".
+- **Ce design-uri fac în Figma** (inclusiv LuxeGloss, un magazin de rujuri) — cealalta parte a ei.
+- **Săgetător** — "ce spune zodia despre machiajul meu" (usor, amuzant) `[DE APROBAT]` daca vrea astrologie pe cont.
+- **Gând** in stilul imaginii cu invitatia la masa — doar daca povestea e a ei.

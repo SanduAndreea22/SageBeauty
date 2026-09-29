@@ -181,3 +181,14 @@ Le are pe toate 4.
 
 > Confidentialitate: Andreea a spus (2026-09-23) ca nu o deranjeaza ca datele din repo (analiza
 > tenului, note, produse) sunt vizibile.
+
+## Skincare pe care il are (poza trimisa 2026-09-29)
+
+Poza: `knowledge/poze/skincare-yenges-skincyclopedia-skinsorbet.jpg`. Parerea ei, nota si cat de des
+le foloseste = `[DE APROBAT]` (inca nu le-a descris).
+
+- Yenges — Barrier Bodyguard (lapte de pregatire, ceramide + niacinamida, 100 ml)
+- Yenges — Age Freeze Drops (ser: peptide, zinc, ciuperca de zapada, niacinamida, 30 ml)
+- Skincyclopedia (biotics) — Barrier Boost Milky Toner (acid hialuronic, orez, ectoina)
+- Skin Sorbet — Cherry on Top Barrier Replenishing Cream (3% niacinamida, 1% pantenol, 50 ml)
+- Skin Sorbet — Raspberry Oh-My-Glow Dew Drops (1% probiotice, extract de alge)
