@@ -56,6 +56,7 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-09-29] [plan] — Andreea: "Aprob planul de mai sus": 3 postari (Jo 01.10 #7 Ten gras dar deshidratat; Sa 03.10 #9 Makeup DNA; Du 04.10 postare personala) + regulile noi per item nepostat. NU a raspuns inca la: alegerea postarii personale si cald/rece la Makeup DNA — se cer separat, cand ajunge la ele.
 - [2026-09-29] [plan/personal] — Andreea: "Postarea de duminică vreau despre Kong". Du 04.10 = postare personala despre Kong (atmosfera, cu prietenii, terasa-club; poze reale in knowledge/poze/personal/kong-*). Directorul o intreaba ce vrea sa spuna si scrie brief-ul DOAR cand zice ea.
 - [2026-09-29] [plan] — Andreea (dupa verdictul directorului ca #7 se repeta): "ok skincare fara nicio diferenta". Jo 01.10 = „5 produse de skincare după care n-am simțit nicio diferență”; #7 amanat. Brief nou doar la cererea ei.
+- [2026-09-29] [plan] — Andreea: "hai să lăsăm sâmbăta liberă". Sa 03.10 = liber; #9 Makeup DNA amânat (fără dată). Săptămâna asta: Jo 01.10 skincare + Du 04.10 Kong. Ritmul de 4-5/săpt. e țintă, nu obligație (brand.md).
 
 ## Format unei intrari
 
