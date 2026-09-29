@@ -78,7 +78,7 @@
 - **Ador matcha**, am și un tricou cu matcha.
 - **Merg la Kong Herăstrău cu prietenii** (e o terasă-club, îmi place atmosfera): am poze de la „Fam night ✨”, cu sushi, saxofonistă live și proiecții
   cu junglă.
-- **Sunt Săgetător.**
+- **Sunt Săgetător** (Soare); **Lună în Gemeni, Ascendent Capricorn** (harta astrală din capturile ei, 2026-09-29; aplicațiile se contrazic la case — se folosesc doar semnele).
 - **„Cum mă vezi?” (ChatGPT) — sunt de acord cu tot:** calmă, deșteaptă, ambițioasă, creativă, observatoare,
   serioasă dar cu suflet cald; culoarea lila / roz pudrat; „calm + ambiție”; primăvara răcoroasă; Lana Del Rey
   – Summertime Sadness; bujorul roz; primăvara; paste cu sos alb; parfum floral-pudrat (vanilie, mosc, flori albe);

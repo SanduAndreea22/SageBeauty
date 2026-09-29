@@ -108,3 +108,14 @@ textul **"Fam night ✨"** (seara in familie) si locatia KONG Herastrau.
 
 - **BelleBox: a renuntat la cutia din octombrie** (nu o mai primeste).
 - **GoodieBox:** a primit cutia **Welcome**, **urmeaza inca 2 cutii** si **calendarul GoodieBox**. Datele exacte si produsele = `[DE APROBAT]`.
+
+## Harta astrala (capturi trimise de Andreea, 2026-09-29, „Despre mine”)
+
+Poze: `knowledge/poze/personal/astro/harta-astrala-01..10.jpg` (prima = Horoscop Urania, restul = alta aplicatie).
+**Sunt rezultate ale unor aplicatii de astrologie, nu fapte verificabile** — in continut se prezinta ca „harta mea astrala”, la modul personal si jucaus, fara afirmatii despre viitor/sanatate/caracter ca adevaruri. `[DE APROBAT]` ce vrea sa afiseze.
+
+- **Soare: Sagetator · Luna: Gemeni · Ascendent: Capricorn** (ascendentul apare in a doua aplicatie) · **Mijlocul Cerului: Scorpion** · Nodul Nord: Leu · Nodul Sud: Varsator.
+- **Mercur: Sagetator · Venus: Scorpion · Marte: Varsator · Jupiter: Berbec · Saturn (retrograd): Taur · Uranus, Neptun: Varsator · Pluto: Sagetator · Lilith: Sagetator.**
+- Elemente/modalitati: „Mutabil (Gemeni, Fecioara, Sagetator, Pesti)” apare cu 4 planete.
+- **Cele doua aplicatii se contrazic la case**: Soare casa XII (Urania) vs 11 (a doua); Venus casa X vs 9; Pluto XI vs 10. Semnele coincid. Daca apare in continut, se folosesc doar semnele, nu casele.
+- Bio-ul ei pe TikTok/IG nu menționează zodia; „sunt Sagetator” era deja notat.
