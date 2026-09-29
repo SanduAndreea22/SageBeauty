@@ -29,6 +29,7 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-09-29] [plan/postare] — Andreea: "ma gandeam sa le faca tot agentul". **Si postarile personale le face echipa** (director → agent-postare → verificator → corector-logica → aviz). Faptele si pozele vin de la ea; nimic inventat. Aplicat in `brand.md`, `content_strategy.md`, `plan_continut.md`, `agent-postare.md`, `instagram_post_prompt.md`.
 - [2026-09-29] [plan/postare personala] — Andreea: "ma intreaba ce sa fac si decidem impreuna. Dar sa vina si el cu idei". La fiecare postare personala directorul propune 2-3 idei si o intreaba ce vrea; se decide impreuna, apoi brief. Aplicat in `director_marketing.md` (Sarcina 3), `brand.md`, `content_strategy.md`, `plan_continut.md`, `agent-postare.md`.
 - [2026-09-29] [plan/bio] — Andreea: "Da, pune-l în plan cu link în bio". Glow Diary (site-ul ei de review-uri) = **link in bio** + postarea-poveste #11 la inceputul saptamanii urmatoare. Aplicat in `plan_continut.md`, `brand.md`, `despre_mine.md`.
+- [2026-09-29] [carusel] — Andreea: "Da, aprob testul". La #9 (Makeup DNA) si #7 (analiza tenului): **coperta cu fata ei, hook ~8-10 cuvinte, slide 2 max. ~25-30 cuvinte**. Se masoara slide-uri vazute (>2/8) si secunde/vizualizare (>~4 s); daca merge, devine regula pentru carusele.
 
 ## Format unei intrari
 
