@@ -21,13 +21,26 @@
 | `citat-invitatie-la-masa-ai.png` | Imagine AI: "Întotdeauna am primit ce mi-am dorit... dar n-am crezut nicio secundă că pot ajunge atât de sus. P.S.: Totul a început cu o invitație la masă din partea lui." | Stil "gânduri" (romantic, elegant, intunecat). **Pe imagine scrie "cà" in loc de "că"** — daca se refoloseste, trebuie corectat. Daca e povestea ei = `[DE APROBAT]`. |
 | `pijama-*.jpg` (4 poze) | Selfie-uri in oglinda cu 3 seturi de pijamale cu dungi: roz-alb cu tricou cu **matcha**, albastru, roz-alb | Material real pentru o postare lejera (ex: "pijamalele mele"). Fata e acoperita de telefon — asa a ales ea. |
 
-## Glow Diary — site facut de ea (spus 2026-09-29)
+## Glow Diary — site facut de ea (capturi trimise 2026-09-29)
 
-- https://glowdiary.pythonanywhere.com/ — **facut de Andreea**. Numele e beauty ("Glow Diary"), deci
-  se leaga direct de cont. Ce face site-ul (functii, pentru cine) = `[DE APROBAT]` — agentii nu l-au
-  putut deschide din mediul lor (acces blocat la retea); se descrie doar din ce spune/arata ea.
-- Andreea (2026-09-29): design-urile Figma **pot aparea** pe cont; inca nu stie daca sa apara si ca
-  face site-uri. Nedecis — nu se trateaza ca regula.
+https://glowdiary.pythonanywhere.com/ — **"glow diary by Deea"**, facut de Andreea. Capturi in
+`knowledge/poze/glowdiary/` (agentii nu il pot deschide direct — retea blocata).
+
+- **Ce e:** "Jurnal de makeup, scris de mine". Hero: *"Nu iau bani ca să spun că-mi place."* — cumpara
+  produsele cu banii ei, le testeaza, scrie ce crede; fara sponsorizari, fara produse primite pentru recenzie.
+- **Colectii:** BelleBox, Goodie Bag May Sephora, GoodieBox – Welcome, Sephora Favorites Calendar Advent
+  (1-3 produse fiecare, la data capturii).
+- **Pagina de produs:** sigiliu "Tested by Deea", nota ei (stele), "Îl recumpăr?", pret, "recomandat
+  pentru", "Părerea mea", buton Salvează (fara cont), Trimite mai departe, **Descarcă pentru Story**
+  (PNG 1080×1920), si parerile cititoarelor (nota + text + poza, fara cont, apar imediat).
+- **Despre:** "Eu sunt Andreea. Makeup-ul a început ca o pasiune..." — "Produsele mele. Experiențele mele. Părerea mea."
+- Footer: "Real products. My honest take." + link Instagram.
+- Exemplu: Supergoop Glowscreen SPF 30 — 5 stele, îl recumpără, 61 lei, cumparat de la Sephora; textul
+  "Parerea mea" e acelasi ca in `produse_incercate.md` (consecvent).
+- **Legatura cu contul:** aceeasi pozitionare ca SageBeauty ("spun sincer ce merita si ce nu", `brand.md`)
+  si acelasi format ca "Dau note" (cel mai bun format al ei).
+- Andreea (2026-09-29): design-urile Figma **pot aparea** pe cont; daca sa apara si ca face site-uri
+  pentru altii — nedecis. Cum apare Glow Diary pe cont (link in bio, postare) — nedecis, nu e regula.
 
 ## Kong Herăstrău (poze trimise 2026-09-29)
 
