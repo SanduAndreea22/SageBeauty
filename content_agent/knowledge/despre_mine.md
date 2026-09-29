@@ -40,7 +40,7 @@ https://glowdiary.pythonanywhere.com/ — **"glow diary by Deea"**, facut de And
 - **Legatura cu contul:** aceeasi pozitionare ca SageBeauty ("spun sincer ce merita si ce nu", `brand.md`)
   si acelasi format ca "Dau note" (cel mai bun format al ei).
 - Andreea (2026-09-29): design-urile Figma **pot aparea** pe cont; daca sa apara si ca face site-uri
-  pentru altii — nedecis. Cum apare Glow Diary pe cont (link in bio, postare) — nedecis, nu e regula.
+  pentru altii — nedecis. **Aprobat 2026-09-29:** link in bio + postarea-poveste #11 (`plan_continut.md`). Mentiunea in "Dau note" — nedecisa.
 
 ## Kong Herăstrău (poze trimise 2026-09-29)
 

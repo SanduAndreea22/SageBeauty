@@ -11,8 +11,9 @@ activ abia dupa ce Andreea il aproba explicit (status trece din "draft" in "apro
 
 - **Seria "Rutina mea pe zone" (5a-5e): aprobata, in curs** — itemii de mai jos raman sursa implicita
   pana la aprobarea planului urmator.
-- **Plan urmator: APROBAT de Andreea (2026-09-27)** — saptamana 28.09-04.10, 4-5 postari/saptamana; (propus de director 2026-09-27, dupa inchiderea testului A/B waterproof) —
-  neaprobat; nu se foloseste ca sursa de idei pana nu spune Andreea.
+- **Plan urmator: APROBAT de Andreea (2026-09-27)** — saptamana 28.09-04.10, 4-5 postari/saptamana; (propus de director 2026-09-27, dupa inchiderea testului A/B waterproof).
+- **Glow Diary (APROBAT de Andreea, 2026-09-29):** link in bio (actiune imediata, nu postare) + postarea #11
+  la inceputul saptamanii urmatoare (vezi mai jos).
 
 ## Itemi — seria in curs (din planul aprobat 2026-09-22)
 
@@ -42,6 +43,17 @@ Postarile personale (calatorii, ganduri) le face si pe ele echipa (Andreea, 2026
 | Sa 03.10 | 8 | poza | Look / machiaj | Portret "wow" cu ea — look cald cu nuantele recomandate pentru ochii ei albastri (maro cald, bronz, piersica — Makeup DNA), fard ridicat spre exterior, fara eyeliner; text scurt ca preferinta a ei + **o intrebare** | Portretul = cel mai bun rezultat pe IG: no-makeup 70 spectatori, 14 aprecieri vs 48 / 4 la carusel; recomandarea raportului din 25.09: portret in fiecare saptamana + intrebare (poza fara intrebare = 0 comentarii). | Nimic | de facut | — |
 | Du 04.10 | P1 | postare (+ TikTok) | Postare personala | Postare personala (drumuri / ganduri) scrisa de agentul de postare, prin fluxul complet | Regula mix 80/20 (content_strategy, 2026-09-29) | **Pas 1:** directorul propune 2-3 idei si o intreaba; decid impreuna. **De la Andreea:** despre ce vrea sa fie (o calatorie, un moment, un gand) + pozele ei reale | de facut | — |
 | Rezerva | R | carusel (+ TikTok foto) | Intrebare frecventa (din comentarii) | "De ce se aduna fondul peste primer?" (+ "chiar ai nevoie de primer?"): ea pune primerul MUP pe toata fata, iar cu Rare Beauty fara primer "nu se strange si e ok"; Huda Easy Blur 7-8/10, tine ~jumatate de zi la caldura; cauzele tehnice cautate public, cu sursa | Singura intrebare reala din publicul tinta (ten mixt/gras, 24.09), pe caruselul cu cea mai mare distributie (**1.459** vizualizari). Intra in locul lui 5c daca lipsesc produsele — dar nu in aceeasi zi/langa 5c (ambele ating primerul). | Nimic | rezerva | — |
+
+### Aprobat pentru saptamana urmatoare (05.10 →) — Glow Diary (Andreea, 2026-09-29)
+
+| Cand | # | Tip | Categorie | Idee | De ce (date) | Ce trebuie de la Andreea | Status | Brief |
+|---|---|---|---|---|---|---|---|---|
+| Acum | — | actiune | — | **Link in bio** catre https://glowdiary.pythonanywhere.com/ pe Instagram si TikTok (bio-ul text ramane "Machiaj, drumuri și gânduri 💄 Viața mea, fără filtru") | Site-ul are aceeasi pozitionare ca contul ("Nu iau bani ca să spun că-mi place" = "Dau note", 9,3% like) | Sa-l puna ea in setarile profilului | de facut | — |
+| Lu 05.10 (sau primul loc liber) | 11 | carusel sau postare (+ TikTok foto) | Hibrid personal + beauty | **Postarea-poveste Glow Diary:** "Mi-am făcut propriul jurnal de beauty. Nu iau bani ca să spun că-mi place." — ce e site-ul, capturi reale (`knowledge/poze/glowdiary/`), un produs ca exemplu (Supergoop, 5 stele, il recumpara) | Formatul hibrid (ea + beauty) + pozitionarea care a mers cel mai bine | De ce l-a facut (povestea ei) = `[DE APROBAT]`; decizia despre poza din "Despre" (pare AI, nu seamana cu ea) inainte de capturi | de facut | — |
+
+Nota: nu e in saptamana 28.09-04.10 (plina, 6 postari aprobate + personala). Daca Andreea vrea mai devreme,
+#11 poate lua locul postarii personale de Du 04.10 (e partea "ea" a saptamanii) — doar daca spune ea.
+Se decide separat daca in "Dau note" apare "nota completa e pe Glow Diary" (propus, neaprobat).
 
 ### Idei pentru saptamanile urmatoare (fara ordine fixa)
 
