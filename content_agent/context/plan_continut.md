@@ -55,9 +55,15 @@ Nota: nu e in saptamana 28.09-04.10 (plina, 6 postari aprobate + personala). Dac
 #11 poate lua locul postarii personale de Du 04.10 (e partea "ea" a saptamanii) — doar daca spune ea.
 Se decide separat daca in "Dau note" apare "nota completa e pe Glow Diary" (propus, neaprobat).
 
+### Cerute de Andreea in afara planului
+
+| Cand | # | Tip | Categorie | Idee | De ce (date) | Ce trebuie de la Andreea | Status | Brief |
+|---|---|---|---|---|---|---|---|---|
+| [DE STABILIT cu Andreea] | C1 | carusel Collab (+ TikTok foto) | Review sincer — "Dau note" (Collab) | **C1 — Collab YSL cushion:** „Același produs, două note”: YSL Skin Affair Soft Glow Cushion LN1, Andreea 9/10 vs prietena ei 7/10 (citatele din `produse_incercate.md` si `knowledge/collab/prietena-ysl-cushion.md`); pe IG cu „Invită un colaborator”, pe TikTok @prietena in caption | Cerut explicit de Andreea (2026-09-29). Collab = public nou pe IG (acum 0 urmariri din 6 postari, 0% non-urmaritori); "Dau note" = 9,3% rata de like. Nu ia locul altui item. | Poza de referinta a prietenei, handle-ul ei (IG + TikTok), acordul ei, data publicarii | de facut | content_agent/outputs/briefuri/2026-09-29-collab-ysl-cushion.md |
+
 ### Idei pentru saptamanile urmatoare (fara ordine fixa)
 
-- **Collab pe Instagram cu o prietena a Andreei** (propusa 2026-09-29, din planul de crestere IG): prietena e specialist in marketing; contul ei are momentan poze cu ea (nu e cont de beauty). Idee: "Dăm note aceluiași produs" (ex. un produs din GoodieBox), fara sponsorizari. De stabilit cu Andreea: ce produs, cand, daca prietena vrea sa apara. Numele/contul prietenei nu se noteaza pana nu le da Andreea.
+- **Collab pe Instagram cu o prietena a Andreei** (propusa 2026-09-29, din planul de crestere IG): prietena e specialist in marketing; contul ei are momentan poze cu ea (nu e cont de beauty). Idee: "Dăm note aceluiași produs" (ex. un produs din GoodieBox), fara sponsorizari. De stabilit cu Andreea: ce produs, cand, daca prietena vrea sa apara. Numele/contul prietenei nu se noteaza pana nu le da Andreea. **→ Stabilit 2026-09-29: item C1 (YSL cushion), vezi „Cerute de Andreea in afara planului”.**
 
 - **"Același concealer, două fonduri de ten: unul se estompează imediat, altul nu"** (descoperirea ei, 2026-09-29): concealer Estée Lauder peste fond MUP = greu de estompat; peste Rare Beauty = se estompeaza imediat (`produse_incercate.md`). Hook de tip descoperire, cu produsele ei reale.
 
