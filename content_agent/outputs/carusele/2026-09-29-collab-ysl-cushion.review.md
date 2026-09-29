@@ -1,5 +1,63 @@
 # Review verificator: carusel C1 Collab YSL cushion (2026-09-29)
 
+# RUNDA 4 (varianta finală, 4 slide-uri v2): RESPINS (o singură reparație, de o linie)
+
+Verificat contra `verificare.md`, brief (secțiunea „Varianta 4 slide-uri v2”), `produse_incercate.md` (YSL, părerea completă + descrierea cushion-ului deschis), `knowledge/collab/prietena-ysl-cushion.md`, poza reală `ysl-skin-affair-cushion-deschis.jpg` (o am deschisă și am comparat) și `amelia-referinta-selfie.jpg` (există).
+
+## Punct picat (blocant)
+
+**R4-1. „APROBATĂ de Andreea (2026-09-29)” fără sursă (verificare.md §1: nimic nemarcat; „Nu se strecoară niciodată nemarcată”).**
+Citat, r. 107: „Fraza de trimitere (la final, după întrebare): „Trimite postarea prietenei cu care nu ești niciodată de acord la machiaj.” — APROBATĂ de Andreea (2026-09-29)”.
+Nu găsesc nicio urmă a acestei aprobări: brief-ul spune încă `[DE APROBAT]` (r. 196, 226, 267), iar `context/preferinte.md` r. 38 aprobă doar planul de creștere ca tip (frază de trimitere în general), nu această formulare. Fraza e o propunere a echipei (varianta ei „Trimite postarea…” vine din corectorul de logică). Fie e reintrodusă marcajul `[DE APROBAT]` (și la r. 146 „aprobată de Andreea”), fie se adaugă sursa (mesaj al Andreei, cu dată) în `preferinte.md` sau în brief. Dacă orchestratorul are aprobarea în conversație, o consemnează și punctul cade.
+
+## Puncte minore (de reparat în aceeași trecere, nu blocante singure)
+- **m-a.** Comentariul fixat TikTok e etichetat „neschimbat” (r. 103, r. 146), dar textul s-a schimbat față de runda 2: are acum „dar nu pare gras” (~142 de caractere, față de ~122). Fidelitatea e ok (redare indirectă din citat), dar eticheta „neschimbat / acceptat de director” nu mai e adevărată; directorul trebuie să vadă noua versiune. Nu depășește ~150 de caractere, deci e la limită: dacă limita TikTok e cea presupusă, e în regulă, dar fără marjă.
+- **m-b.** Brief-ul r. 252 mai numește `…-deschis-sus.jpg` la copertă; carusel-ul o exclude corect (reflexia Andreei cu telefonul, conform `produse_incercate.md`). Bine, dar e o abatere de la brief care trebuie consemnată de director (carusel-ul o spune în r. 13).
+- **m-c.** Slide 3: „pufulețul negru” tapotat pe obraz, iar în cealaltă mână cushion-ul deschis. În poza reală pufulețul stă în capacul interior. E plauzibil, dar ChatGPT poate genera un al doilea obiect; promptul spune deja „un singur cushion”. Verifică la generare (nu e regulă scrisă).
+- **m-d.** Etichetele de structură din șablon rămân fără diacritice („COMPOZITIE”, „pozitie”, „INTREBARE”, „CRESTERE”): nepublicabile, nu blochează.
+
+## Puncte trecute
+
+- **Nicio notă veche rămasă.** Nu mai apare nimic din split, slide 5-7, „blocaj”, „decupeaza”, `amelia-referinta-fata.jpg`, „Părerile complete”, „De ce 9 și de ce 7”. Alt text-ul are exact 4 puncte pentru 4 slide-uri. Rândul din `outputs/log.md` r. 21 e actualizat (runda 4, 4 slide-uri).
+- **Citate exacte, doar cu „…”.**
+  - Slide 2: „Finish-ul este luminos, dar nu pare gras… Tenul pare mai uniform, dar încă natural.” Corect: omite „iar aspectul este foarte fin și elegant. Îmi place și ambalajul, care arată superb și se simte luxos.”, tăietura e marcată, sensul nu se schimbă (decizia din brief).
+  - Slide 3: „…eu prefer o bază cu mai multă acoperire…” și „…pentru mine prețul este destul de mare raportat la ceea ce oferă.” Ambele exacte.
+  - Slide 4: „superb” (din „arată superb” / „absolut superb”) și „luminos” (din „Finish-ul este luminos” / „plăcut și luminos”) sunt cuvinte reale din ambele citate.
+  - Nicio frază nouă pusă în gura Ameliei; nimic despre tenul ei; nimic despre controlul sebumului, durată sau acoperire.
+- **Preț:** nicio cifră, nicio comparație, niciun „scump/ieftin/merită banii”. Apare doar în citatul ei (slide 3). Nu mai e în caption (corect, e deja pe slide 3).
+- **Slide 2:** am numărat 29 de cuvinte (3 + 14 + 4 + 8), ≤ ~30. Nota din fișier e corectă. Are răspuns complet (nota 9 + motivul), motiv de swipe („Ea i-a dat 7 →”, livrat pe slide 3) și întrebarea.
+- **Coperta:** hook de o propoziție, 11 cuvinte cu cifrele (9 fără), în direcția din brief (~8-10); tip Specific + contrast, diferit de ultimele 2 din log; „două note” anunțate. Promptul de editare păstrează tot (fețe, text, etichete) și schimbă doar produsul.
+- **Un singur cushion real, interior descris corect.** Comparat cu poza `…-deschis.jpg`: capac exterior roz matlasat cu logo auriu (din poza capacului); pe dinăuntru capac auriu cu oglindă rotundă, balama la baza aurie; interior negru lucios cu margine aurie (nu roz); capac interior negru cu balama, cu pufuleț negru cu bandă de satin neagră și logo YSL auriu; burete bej-auriu în inel negru. Toate coincid cu poza și cu `produse_incercate.md`. Fiecare prompt cu cushion deschis (copertă-editare, 2, 3, 4) cere „un singur obiect”, oglinda fără reflexii (nici persoană, nici telefon) și interzice orice alt cod, număr sau text în afară de YSL. `…-deschis-sus.jpg` nu e folosită nicăieri.
+- **Fețe neschimbate.** Slide 2: „nu schimba trăsăturile”, ochi albaștri, sprâncene, fără eyeliner. Slide 3: „nu schimba trăsăturile”, ochi căprui, pistrui pe nas și pomeți vizibili, sprâncene groase, neacoperiți de machiaj. Hainele sunt cele de pe copertă. Slide 4 fără fețe. Avertismentul „amândouă blonde, verifică fețele” e prezent.
+- **Toate imaginile sunt prompturi ChatGPT complete** (inclusiv editarea copertei, cu ce se încarcă). Fiecare: „o singură imagine”, 4:5, realism, textura pielii, text în maximum 1/3, poziția textului. Compoziții diferite la rând (două persoane → prim-plan → cadru mediu cu mână → două mâini de sus, fără fețe). Slide 4: nicio diferență de rezultat pe piele.
+- **§2 / §5b / §5b-IG.** Caption IG: 5 propoziții, se termină cu întrebarea + fraza de trimitere, 2 emoji, 5 hashtag-uri; prima frază are cuvintele-cheie reale (fond de ten cushion, YSL Skin Affair Soft Glow, LN1); „ten gras” omis deliberat, corect. TikTok: titlu = hook, caption de 2 propoziții, 5 hashtag-uri, tip de sunet (nu melodie). Rândul „Toate notele mele sunt pe IG, fixate sus: andreea.sandu22” apare doar în comentariul fixat, nu pe copertă și nu în caption. Alt text pentru fiecare imagine. Coperta cu fețele are prioritate pe IG.
+- **Collab.** IG: Invită un colaborator → @_.amelias._28, cu acceptare necesară; TikTok: @amelia.stanciu în caption. Corect pe fiecare platformă. §5d prezent. Platforme: fără Threads/Story.
+- **Abateri acceptate de director la cererea Andreei (nu blochează):** 4 slide-uri în loc de 6-10, fără split gresit/corect, fără slide de rezumat separat (rezumatul e în caption). Cadrul mediu pe slide 3 e acum chiar structura aprobată. Citatul de 31 de cuvinte de la runda 2 nu mai există (slide 3 are 23).
+
+## Fraze la persoana I (runda 4)
+
+| Fraza | Unde | Sursă |
+|---|---|---|
+| „eu îi dau 9, ea 7” | copertă, titlu TikTok | `produse_incercate.md` 9/10; `collab/prietena-ysl-cushion.md` 7/10 |
+| „Nota mea: 9/10” + „Finish-ul este luminos, dar nu pare gras… Tenul pare mai uniform, dar încă natural.” | slide 2 | `produse_incercate.md`, citat exact scurtat cu „…” |
+| „Ea i-a dat 7 →” | slide 2 | nota ei (`prietena-ysl-cushion.md`) |
+| „Nota ei: 7/10” + 2 fragmente | slide 3 | `prietena-ysl-cushion.md`, citat exact scurtat cu „…” |
+| „avem aceeași părere”: „superb”, „luminos” | slide 4 | ambele citate (brief, faptul 4) |
+| „eu i-am dat 9/10”; „Eu, pentru că finish-ul este luminos, dar nu pare gras” | caption IG | nota; citatul Andreei (legătura cauzală din mesajul brief-ului) |
+| „ea, pentru că preferă o bază cu mai multă acoperire” | caption IG | citatul Ameliei, redat indirect, același sens |
+| „Eu, 9/10: finish luminos, dar nu pare gras. Ea, 7/10: preferă mai multă acoperire.” | comentariu fixat TikTok | citatele, redate indirect |
+| „Toate notele mele sunt pe IG, fixate sus: andreea.sandu22” | comentariu fixat TikTok | rând impus de planul aprobat 2026-09-29 (§5b-IG) |
+| „Trimite postarea prietenei cu care nu ești niciodată de acord la machiaj.” | caption IG | **[DE APROBAT]** (aprobarea Andreei nu are sursă în fișiere, vezi R4-1) |
+
+## Ce trebuie reparat ca să treacă
+1. R4-1: fraza de trimitere înapoi la `[DE APROBAT]` (r. 107 și r. 146), sau consemnată aprobarea cu sursă.
+2. De preferat: eticheta „neschimbat” a comentariului fixat corectată (r. 103, 146) și arătat directorului.
+Restul e curat; după punctul 1 recomand APROBAT fără altă rundă completă.
+
+---
+
+# RUNDA 2 (istoric, superată de runda 4): APROBAT
+
 # RUNDA 2: APROBAT
 
 Reverificat integral contra runda 1 (P1-P3, m1-m5), `verificare.md` și brief. Poza de referință nouă `knowledge/collab/amelia-referinta-selfie.jpg` există. E confirmată ca principală în `knowledge/collab/prietena-ysl-cushion.md` (r. 24).
