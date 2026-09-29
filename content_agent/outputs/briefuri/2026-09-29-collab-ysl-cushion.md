@@ -234,3 +234,58 @@ nou.** Singurul text nou e „Și totuși… →”, care face doar trecerea spr
 - Randul din log.
 
 Apoi verificator → corector-logica, pe o runda scurta.
+
+---
+
+## Varianta 4 slide-uri v2 (structura Andreei)
+
+**Aviz (director, 2026-09-29): DA, structura Andreei e mai buna** decat varianta mea de mai sus, care **se inlocuieste**.
+Motivele:
+- Fiecare nota primeste fata si slide-ul ei, deci se intelege din prima cine a dat 9 si cine a dat 7.
+- Pe IG, postarile cu fata ei merg cel mai bine: primele 3 dupa spectatori au fata ei (76 / 64 / 56), cele doar cu
+  produse au 35 si 23 (`rapoarte/2026-09-29-plan-crestere-instagram.md`).
+- Slide-urile 2 si 3 au **o singura fata** fiecare, deci sunt mai usor de generat decat imaginile cu amandoua.
+  Singura imagine cu doua fete ramane coperta, deja facuta.
+
+| Slide | Text pe imagine | Cuvinte | Imagine |
+|---|---|---|---|
+| **1 — Coperta** | neschimbat: „Același fond de ten YSL: eu îi dau 9, ea 7.” / „Două note, două motive →” + „9/10” / „7/10” | — | poza deja generata; se reface **doar produsul**, dupa `knowledge/poze/ysl-skin-affair-cushion-deschis.jpg` (+ `...-deschis-sus.jpg`) |
+| **2 — Andreea, 9/10** | „Nota mea: 9/10” / „«Finish-ul este luminos, dar nu pare gras… Tenul pare mai uniform, dar încă natural.»” / „Ea i-a dat 7 →” / banda de jos: „Cu cine ești de acord: 9 sau 7?” | **~28** (3 + 14 + 4 + 7) | fostul slide 3: prim-plan cu Andreea, cushion-ul deschis in mana |
+| **3 — Amelia, 7/10** | „Nota ei: 7/10” / „«…eu prefer o bază cu mai multă acoperire…»” / „«…pentru mine prețul este destul de mare raportat la ceea ce oferă.»” | **~23** | fostul slide 4: cadru mediu cu Amelia, care tapoteaza cu buretele, cu cushion-ul deschis |
+| **4 — Final** | „Totuși, la două lucruri avem aceeași părere:” / „Ambalajul: «superb». Finish-ul: «luminos».” / „Cu cine ești de acord: 9 sau 7?” / mic: „Scrie doar cifra 👇” | ~22 | **fara fete**: cushion-ul real deschis pe blat, de aproape, cu doua maini (lac diferit) care il ating in acelasi timp. Nu arata niciun rezultat pe piele. |
+
+**Decizii pe text:**
+- **Slide 2 respecta testul** (max. ~25-30 de cuvinte): are ~28, cu tot cu intrebare.
+  - Ca sa incapa, citatul Andreei pierde „iar aspectul este foarte fin și elegant”. Taietura e marcata cu „…”, iar sensul nu se schimba.
+  - Slide-ul da un raspuns complet (nota ei si motivul) si are motiv de swipe: „Ea i-a dat 7 →”, livrat pe slide 3.
+  - Intrebarea ramane pe slide 2, dupa regula din 2026-09-24.
+- **Pretul ramane pe slide 3**, ca al doilea motiv al notei 7, fara cifre. „Este un cushion foarte frumos, dar nu m-a
+  dat pe spate.” nu incape. Partea buna din parerea ei apare pe slide 4 („superb”, „luminos”).
+- **Slide final = re-hook + intrebare**, pentru ca amandoua incap. „Ce avem in comun” inchide cald, fara ca una sa
+  „aiba dreptate”, apoi vine intrebarea. „Pe scurt: nota arată ce caută fiecare.” se muta in caption-ul IG, ca sa nu
+  incarcam slide-ul.
+- Caption IG si TikTok, comentariul fixat, hashtag-urile, Collab-ul si fraza de trimitere `[DE APROBAT]` raman ca in runda 2
+  (+ avizul final).
+
+**Imagini: obligatoriu in prompturi**
+- **Produsul real deschis**, reprodus dupa `ysl-skin-affair-cushion-deschis.jpg`:
+  - carcasa neagra lucioasa cu margine aurie si oglinda rotunda in capac;
+  - buretele negru cu banda neagra de satin si logo-ul YSL auriu;
+  - pernuta cu fond de ten bej-auriu.
+  - Pe dinafara, capacul e cel roz matlasat, din `...-capac.jpg`.
+  - **Interiorul nu se descrie roz.** Nu apare niciun cod, numar sau text in afara de logo-ul YSL.
+- **Fetele:**
+  - **Andreea:** `andreea-referinta-fata.jpg`, **ochi albastri**, fara eyeliner.
+  - **Amelia:** `knowledge/collab/amelia-referinta-selfie.jpg`, **ochi caprui si pistrui pe nas si pe pometi**, care nu se acopera cu machiaj.
+  - In fiecare prompt: „nu schimba trasaturile fetei”.
+  - Andreea verifica fiecare imagine: pentru ca sunt amandoua blonde, ochii si pistruii sunt semnul ca fetele nu s-au amestecat.
+- Hainele raman cele din runda 2 (pulover bordo-visiniu / camasa de in bej-nisip), ca sa se lege de coperta.
+
+**De actualizat de executant:**
+- Caruselul pe aceste 4 slide-uri.
+- Alt text pentru 4 slide-uri.
+- Caption-ul IG, cu „Pe scurt: nota arată ce caută fiecare.”, ramanand la 3-5 propozitii.
+- Verificarea: la 4 slide-uri nu mai e split. E abatere acceptata de director, la cererea Andreei.
+- Randul din log.
+
+Apoi verificator → corector-logica, pe o runda scurta.
