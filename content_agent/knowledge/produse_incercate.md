@@ -238,3 +238,8 @@ inauntru, un **capac interior negru cu balama**, in care sta **pufuletul negru c
 buretele cu fond de ten e bej-auriu, in inel negru.
 
 **Versiune curata a pozei cu cushion-ul deschis** (Andreea, 2026-09-29, „exact asa!!”): `knowledge/poze/ysl-skin-affair-cushion-deschis-curat.webp` — aceeasi poza reala, cu oglinda fara reflexia telefonului. Interior negru+auriu, nimic roz. **Referinta principala pentru cushion-ul deschis** (in loc de `-deschis-sus.jpg`). In fundal, in dreapta, apare un disc alb cu proba de fond (tester) — la nevoie se decupeaza sau se ignora.
+
+
+## Clinique Even Better Refresh, nuanța 74 (fond de ten) — Andreea, 2026-09-29
+
+- Fond cu subton **cald („warm”)**. **Pe pielea ei devenea portocaliu** — „nu avea nicio legătură cu tenul meu”. Nu se potrivește cu subtonul ei neutru. Nota, cât l-a folosit, dacă mai e folosit = `[DE APROBAT]` (nu le-a spus). Din câte știu, nuanța 74 e din gama „warm”; de verificat public înainte de a fi scrisă în postare.
