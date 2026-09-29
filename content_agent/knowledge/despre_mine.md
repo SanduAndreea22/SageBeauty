@@ -47,6 +47,9 @@ https://glowdiary.pythonanywhere.com/ — **"glow diary by Deea"**, facut de And
 - "Glow Diary este, până la urmă, jurnalul meu de beauty." / "Produsele mele. Experiențele mele. Părerea mea. 💗"
 Se pot cita in postari (sunt cuvintele ei, publice pe site).
 
+- **Poza din "Despre Glow Diary" (fata blonda) e generata de AI** (confirmat de Andreea, 2026-09-29) si nu
+  are trasaturile ei. **In continut nu se foloseste captura cu poza asta** si nu se prezinta ca fiind ea.
+  Daca o schimba (poza reala sau AI dupa poza ei) = decizia ei.
 - **Legatura cu contul:** aceeasi pozitionare ca SageBeauty ("spun sincer ce merita si ce nu", `brand.md`)
   si acelasi format ca "Dau note" (cel mai bun format al ei).
 - Andreea (2026-09-29): design-urile Figma **pot aparea** pe cont; daca sa apara si ca face site-uri

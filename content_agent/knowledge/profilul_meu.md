@@ -102,7 +102,7 @@
 
 ## De completat (`[DE APROBAT]`)
 
-- Poza de la „Despre” pe Glow Diary (AI sau reală, o schimb?).
+- Poza de la „Despre” pe Glow Diary: e generată de AI (confirmat). O schimb sau rămâne?
 - Cu cine am fost la Kong, ce mi-a plăcut.
 - Ce e adevărat din „Cum mă vezi?” (Lana Del Rey, pastele cu sos alb etc.).
 - Părerea mea despre skincare-ul nou.
