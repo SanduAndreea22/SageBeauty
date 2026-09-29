@@ -154,3 +154,48 @@ Nimic nu se publica direct.
 **Pasul urmator pentru executant:** scrie caruselul in `outputs/carusele/2026-09-29-collab-ysl-cushion.md`, cu
 placeholder-ele [POZA DE REFERINTA A PRIETENEI] si [@handle prietena] lasate vizibile. Adauga randul in `log.md`
 (draft) si incheie cu o singura propunere: trimiterea pozei si a handle-ului prietenei, ca sa se poata genera.
+
+---
+
+## Aviz final
+
+### Aviz final (director, 2026-09-29): `outputs/carusele/2026-09-29-collab-ysl-cushion.md`, runda 2
+
+**Verdict: APROBAT DE DIRECTOR, cu doua modificari mici**, aplicate direct in carusel, fara fapte noi.
+Verificatorul a dat APROBAT si corectorul de logica a dat CLAR, amandoi pe runda 2.
+
+**(1) Slide 4, pretul: fraza ramane.** Scot in schimb deschiderea, „Este un cushion foarte frumos, dar nu m-a dat
+pe spate.”. Raman doar cele doua motive ale notei 7: „…eu prefer o bază cu mai multă acoperire…” si „…pentru mine
+prețul este destul de mare raportat la ceea ce oferă.”. Sunt **20 de cuvinte**, deci in tinta de ~20-25.
+- Pretul e unul dintre motivele notei si l-am pastrat prin brief. Fara el, 7/10 pare explicat doar de acoperire.
+- Partea buna din parerea ei nu se pierde: „superb” si „luminos” sunt pe slide 5, la re-hook.
+- Sensul nu se schimba si nu se adauga nimic. Nu apare nicio cifra de pret.
+
+**(2) Slide 4, cadrul mediu cu mana (buretele): accept abaterea.** Asa nu vin doua prim-planuri de fata la rand,
+iar fata ei ramane vizibila. Slide-urile 1, 6 si 7 o arata oricum clar.
+
+**(3) Comentariul fixat TikTok cu parafraze: accept.** Sunt fara ghilimele, fidele si scurte, iar randul „Toate
+notele mele sunt pe IG, fixate sus: andreea.sandu22” e exact. Adaugarea orchestratorului, „dar nu pare gras” la
+nota 9, e aprobata: vine din citatul Andreei si e acelasi motiv ca pe slide-urile 2, 3 si 6.
+
+**(4) Slide 6, etichetele: reformulate.** „ce caut eu” peste „Finish-ul este luminos, dar nu pare gras…” nu se
+lega, pentru ca citatul descrie produsul, nu ce cauta ea. Etichetele sunt acum **„pentru mine · 9/10”** si
+**„pentru ea · 7/10”**. Citatele raman aceleasi, deci motivul notei 9 e acelasi pe 2, 3 si 6, cum a cerut
+corectorul. Titlul „Pe scurt: nota arată ce caută fiecare.” ramane. Am actualizat si alt text-ul slide-ului 6 si
+verificarea.
+
+**(5) Numele „Amelia” in alt text: ok.** Acordul ei e confirmat in `knowledge/collab/prietena-ysl-cushion.md`.
+Alt text-ul descrie cine apare in imagine, iar in textele publice apar handle-urile.
+
+**Ce serveste obiectivul:**
+- Coperta are fetele amandurora, iar Collab-ul pe IG duce postarea la urmaritorii Ameliei, adica public nou (acum 0%
+  non-urmaritori).
+- Intrebarea „9 sau 7?” se raspunde dintr-o cifra, deci invita la comentarii.
+- Pe TikTok e formatul „Dau note”, cu puntea spre IG in comentariul fixat.
+
+**Ramane pentru Andreea:** fraza de trimitere `[DE APROBAT]` si data publicarii. Amelia trebuie sa accepte invitatia
+de Collab pe IG.
+
+**Asteptari (~48h):**
+- IG: spectatori fata de reperul 76, % non-urmaritori (acum 0%), urmariri din postare (acum 0), vizite de profil.
+- TikTok: rata de like fata de 3,6%, comentarii, >2/8 slide-uri vazute si >~4 s pe vizualizare.
