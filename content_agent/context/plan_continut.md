@@ -198,3 +198,5 @@ Ritm 4-5 postari/saptamana; 6 postari + personala propuse initial. Facute: #6 (2
 | 5 | poza | Sfat practic | Layout vizual cu produsele + ordinea de aplicare — impartit in seria "Rutina mea pe zone" (5a-5e) | inlocuit de 5a-5e | content_agent/outputs/briefuri/2026-09-25-item-5.md |
 
 - **CORECTURĂ (Andreea, 2026-09-30): „doar sâmbăta e liber.”** Joi 01.10 NU e liber. Săptămâna 30.09–04.10: Mi 30.09 skincare fără nicio diferență · **Jo 01.10 = postare de ales (fără brief până nu cere ea)** · Sa 03.10 liber · Du 04.10 Kong. Opțiuni pentru joi, cu fapte deja date de ea: „Fondul care mi-a ieșit portocaliu” (Clinique CN 74), „Același concealer, două fonduri”, glow fără proceduri (var. 1 sau 2).
+
+- **ORDINE SERIE (Andreea, 2026-09-30): „Nu le luăm în ordine?”** → 5a (făcut) → **5b Ochi (propus pentru Jo 01.10)** → 5c Ten → 5d Obraji → 5e Buze. 5c revine în ordine (suprapunerea cu #7 nu mai contează: #7 e amânat). Pozele produselor se cer la programare.
