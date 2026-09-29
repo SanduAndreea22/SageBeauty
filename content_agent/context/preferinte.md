@@ -59,6 +59,7 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-09-29] [plan] — Andreea: "hai să lăsăm sâmbăta liberă". Sa 03.10 = liber; #9 Makeup DNA amânat (fără dată). Săptămâna asta: Jo 01.10 skincare + Du 04.10 Kong. Ritmul de 4-5/săpt. e țintă, nu obligație (brand.md).
 - [2026-09-29] [plan] — Andreea: "si maine postare" / "cum vreti voi" (a lasat alegerea echipei). Decizie echipa: Mi 30.09 = skincare fara nicio diferenta (gata de lucrat, nu depinde de raspunsuri); Jo 01.10 liber; Sa 03.10 liber; Du 04.10 Kong.
 - [2026-09-29] [culori/makeup dna] — Andreea: nuanțele „reci” (Vară Soft) — răspuns la „cald sau rece?”. Makeup DNA (calde: piersică, bronz) nu i se potrivește; se folosește în #9 ca „două AI-uri, două păreri”. Nu se mai propun tonuri calde ca „recomandate ei” în prompturi de machiaj personal.
+- [2026-09-29] [culori] — Andreea: subtonul ei e „neutru” (îi plac nuanțele reci). Nu se scrie „subton rece”; în prompturile de machiaj se folosesc tonuri neutre-moi, cu accent rece.
 
 ## Format unei intrari
 

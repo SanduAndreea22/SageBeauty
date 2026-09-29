@@ -107,3 +107,5 @@
 ## De completat (`[DE APROBAT]`)
 
 - Ochi (seria 5b): mascara, unde pun creionul NL Beauty.
+
+- **Subton (Andreea, 2026-09-29): NEUTRU.** Îi plac nuanțele reci, dar subtonul e neutru — deci și Makeup DNA (calde), și Vară Soft (rece) au putut avea dreptate parțial. Nu se afirmă „subton rece” în continut.
