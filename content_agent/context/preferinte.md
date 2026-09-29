@@ -57,7 +57,7 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-09-29] [plan/personal] — Andreea: "Postarea de duminică vreau despre Kong". Du 04.10 = postare personala despre Kong (atmosfera, cu prietenii, terasa-club; poze reale in knowledge/poze/personal/kong-*). Directorul o intreaba ce vrea sa spuna si scrie brief-ul DOAR cand zice ea.
 - [2026-09-29] [plan] — Andreea (dupa verdictul directorului ca #7 se repeta): "ok skincare fara nicio diferenta". Jo 01.10 = „5 produse de skincare după care n-am simțit nicio diferență”; #7 amanat. Brief nou doar la cererea ei.
 - [2026-09-29] [plan] — Andreea: "hai să lăsăm sâmbăta liberă". Sa 03.10 = liber; #9 Makeup DNA amânat (fără dată). Săptămâna asta: Jo 01.10 skincare + Du 04.10 Kong. Ritmul de 4-5/săpt. e țintă, nu obligație (brand.md).
-- [2026-09-29] [plan] — Andreea: "si maine postare" / "cum vreti voi" (a lasat alegerea echipei). Decizie echipa: Mi 30.09 = skincare fara nicio diferenta (gata de lucrat, nu depinde de raspunsuri); Jo 01.10 liber; Sa 03.10 liber; Du 04.10 Kong.
+- [2026-09-29] [plan] — Andreea: "si maine postare" / "cum vreti voi" (a lasat alegerea echipei). Decizie echipa: Mi 30.09 = skincare fara nicio diferenta (gata de lucrat, nu depinde de raspunsuri); Jo 01.10 = LIBER a fost decizia echipei, ANULATĂ de Andreea (30.09: „doar sâmbăta e liber”) → joi are nevoie de postare; Sa 03.10 liber; Du 04.10 Kong.
 - [2026-09-29] [culori/makeup dna] — Andreea: nuanțele „reci” (Vară Soft) — răspuns la „cald sau rece?”. Makeup DNA (calde: piersică, bronz) nu i se potrivește; se folosește în #9 ca „două AI-uri, două păreri”. Nu se mai propun tonuri calde ca „recomandate ei” în prompturi de machiaj personal.
 - [2026-09-29] [culori] — Andreea: subtonul ei e „neutru” (îi plac nuanțele reci). Nu se scrie „subton rece”; în prompturile de machiaj se folosesc tonuri neutre-moi, cu accent rece.
 
@@ -66,3 +66,4 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 ```
 - [data] [tip continut: poza/postare/reel] — [ce a spus Andreea] — [cum se aplica pe viitor]
 ```
+- [2026-09-30] [plan] — Andreea: „doar sâmbăta e liber”. Singura zi liberă = SÂMBĂTĂ. Joia 01.10 NU e liberă (era o decizie a echipei, nu a ei, din „cum vreți voi”) → Joi 01.10 are nevoie de postare. Nu mai spune „joi liber”. Postarea de joi = de ales (opțiuni din „Idei” cu fapte deja date de ea), doar cu acordul ei; fără brief până nu cere.
