@@ -29,5 +29,5 @@ Poza: `2026-09-29-structura-postare-atentie.jpg`
 4. **ÎNCHEIERE** → spune următorul pas.
 
 Cum se leaga de caruselele ei: 1 = coperta (testul aprobat: fata ei + hook scurt); 2 = slide-urile cu continut;
-3 = un slide la mijloc care da motiv de swipe mai departe (ex: "dar cel mai mare surprize a fost..."); la noi
+3 = un slide la mijloc care da motiv de swipe mai departe (ex: "dar cea mai mare surpriză a fost..."); la noi
 lipseste de obicei — **propunere, neaprobata**; 4 = intrebarea de final / salveaza / Glow Diary.
