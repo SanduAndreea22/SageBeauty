@@ -27,7 +27,7 @@ Tu ce ai fi ales: baby pink sau roșu?
 ## Verificare (orchestrator — inainte de verificator si corector)
 Fraze la persoana I / despre ea:
 - „Am cerut baby pink. Am primit roșu.” → scris de Andreea pe cadrul 2 (ideea ei).
-- „iubitul tău” / Arm → cadrul 1, numele scris de ea.
+- „iubitul meu” / Arm → cadrul 1, numele scris de ea.
 - „Recunosc, roșul nu stă rău deloc.” → **[DE APROBAT]** — propunere de ton; „E ok fraza” (2026-09-29) nu e clar la ce fraza se refera, deci o intrebam separat.
 - „Doi contra unu: BbyGPT și iubitul meu au ales roșu” → descrie exact cadrele (ea vrea baby pink; Arm „Nu. Roșu.”; BbyGPT „am analizat situația”; reveal cu rosu). Runda 5: Andreea a zis ca varianta „Singura dată când… e împotriva ta” nu are logica.
 - Textul de pe imagini („Am cerut baby pink. Am primit roșu.”) ramane cum l-a scris ea; in titlul TikTok si primul rand IG e intr-o singura propozitie (runda 3, verificator).
