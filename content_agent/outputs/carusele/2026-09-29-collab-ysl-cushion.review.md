@@ -1,5 +1,38 @@
 # Review verificator: carusel C1 Collab YSL cushion (2026-09-29)
 
+# RUNDA 5: APROBAT
+
+Reverificat doar ce s-a schimbat față de runda 4, plus numărătorile de cuvinte și contradicțiile noi.
+
+| Modificare | Stare | Verificat |
+|---|---|---|
+| R4-1 fraza de trimitere | REPARAT | r. 116, 156: „APROBATĂ de Andreea (2026-09-29, aprobare explicită: „da aprob fraza”)”. Sursa e mesajul coordonatorului (răspunsul direct al Andreei). În fișierele din repo formularea apare doar în carusel, nu în `preferinte.md`. Accept, dar recomand ca orchestratorul să o consemneze și în `context/preferinte.md`, ca aprobarea să aibă urmă în afara acestui draft. |
+| Comentariu fixat TikTok | REPARAT | r. 112: nu mai e „neschimbat”; e marcat „versiune nouă… de arătat directorului”. Am numărat ~140 de caractere (nu 142, diferență neglijabilă), cu rândul obligatoriu exact la final. Redarea „finish luminos, dar nu pare gras” e fidelă citatului. |
+| `-deschis-sus.jpg` exclusă | REPARAT | r. 14 consemnează abaterea de la brief, r. 40 interzice fișierul, nu apare în tabelul de încărcare. |
+| Slide 2 „Prietena mea i-a dat 7 →” | OK | Numărat: 3 + 14 + 5 + 8 = **30 de cuvinte**, la plafonul de ~30 (≤ 30). Formularea nu mai poate fi citită ca femeia din poză. „Prietena mea” = Amelia, cum spune Andreea; nota 7 vine din `prietena-ysl-cushion.md`. |
+| Slide 4 | OK | Numărat: 7 + 6 + 6 + 8 + 3 = **30 de cuvinte**, corect declarat. „Ambalajul e superb. Finish-ul e luminos.” fără ghilimele, redare fidelă: „superb” apare în „arată superb” și „absolut superb”, „luminos” în „Finish-ul este luminos” și „plăcut și luminos”. „Dar nota tot o dăm diferit.” reia 9 vs 7 de pe copertă, fără fapt nou, fără a arăta că una are dreptate. Nu atribuie nimic nimănui. |
+| Slide 3 fără al doilea obiect | OK | Promptul spune de trei ori că pufulețul și cushion-ul sunt același produs („nu există un al doilea pufuleț, un al doilea burete sau un al doilea produs”) și oferă o variantă de rezervă. Descrierea interiorului rămâne cea din poza reală. Cuvintele: 3 + 8 + 12 = 23, corect. Riscul de generare rămâne (notat în fișier). |
+| Diacritice în etichete | REPARAT | „COMPOZIȚIE”, „poziție”, „ÎNTREBARE”, „CREȘTERE” sunt corecte acum. |
+
+## Contradicții noi: niciuna blocantă
+- Textele de pe imagini, caption-ul, comentariul și alt text-urile spun același lucru (9 vs 7, aceleași motive, aceeași întrebare).
+- Nicio cifră de preț; prețul apare doar în citatul ei de pe slide 3.
+- Nicio frază nouă pusă în gura Ameliei; nimic despre tenul ei sau despre controlul sebumului.
+- Slide 2 la 30 de cuvinte respectă „~25-30”, dar nu mai are nicio marjă: orice cuvânt adăugat îl depășește.
+
+## Minore (nu blochează, de reparat oricând)
+- **m-e.** „balama de baza aurie” (r. 52, 61, 73, 86): lipsește diacritica, ar fi „bază”. E în promptul pentru ChatGPT, nu pe imagine.
+- **m-f.** r. 112: „versiune nouă din runda 3”. Eticheta rundei e învechită (versiunea e păstrată în runda 5). Cosmetic.
+- **m-g.** Slide 3 promptul introduce „în cealaltă mână” înainte de „prima mână” (r. 71). Se înțelege, dar e o ordine ciudată; ChatGPT o va citi corect.
+
+Fraze la persoana I: neschimbate față de runda 4, toate cu sursă; fraza de trimitere are acum aprobarea Andreei (nu mai e `[DE APROBAT]`); „Prietena mea i-a dat 7” are sursa `prietena-ysl-cushion.md`.
+
+Restul verificărilor din runda 4 (citate exacte, un singur cushion real cu interiorul corect, fețe neschimbate, Collab, IG-creștere, alt text pentru 4 slide-uri, log actualizat) rămân valabile.
+
+---
+
+# RUNDA 4 (istoric, superată de runda 5): RESPINS
+
 # RUNDA 4 (varianta finală, 4 slide-uri v2): RESPINS (o singură reparație, de o linie)
 
 Verificat contra `verificare.md`, brief (secțiunea „Varianta 4 slide-uri v2”), `produse_incercate.md` (YSL, părerea completă + descrierea cushion-ului deschis), `knowledge/collab/prietena-ysl-cushion.md`, poza reală `ysl-skin-affair-cushion-deschis.jpg` (o am deschisă și am comparat) și `amelia-referinta-selfie.jpg` (există).
