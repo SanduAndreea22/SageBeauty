@@ -7,6 +7,11 @@
 > relevanti pentru continutul nou). Nu recalibra profilul de mai jos dupa acele cifre — ele arata
 > cine urmareste deja contul, nu cine se cauta sa fie atras acum. Profilul ramane tinta pentru
 > continut, nu o reflectare a urmaritorilor actuali.
+>
+> **Confirmat la 2026-09-29 (Instagram, 30 de zile):** 850 urmaritori, **84,7% barbati** / 15,3% femei (vs 84,8%
+> inainte), 25-34 ani 73,5%, 18-24 ani 16,9%, Romania 67,1%. Baza nu s-a schimbat dupa o luna de postari beauty.
+> Publicul tinta vine de pe TikTok (86-91% femei in rapoartele din 24-25.09). Detalii in
+> `outputs/rapoarte/2026-09-29-instagram-30zile.md`.
 
 ## Public principal
 

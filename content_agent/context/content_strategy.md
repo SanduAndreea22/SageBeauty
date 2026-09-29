@@ -129,6 +129,13 @@ tine". Varful vine in primele ~3 ore, apoi se opreste — postarile pe TikTok tr
 ritmul constant conteaza mai mult decat o postare "perfecta". Vs Instagram la ~21h: 48 de persoane,
 0 urmaritori noi. TikTok = canalul de crestere confirmat.
 
+**Instagram pe 30 de zile (capturi 2026-09-29, 19:44 — raport `outputs/rapoarte/2026-09-29-instagram-30zile.md`):**
+850 urmaritori (−0,7% fata de 29 aug), **84,7% barbati** / 15,3% femei, 25-34 ani 73,5%, Romania 67,1%. Cele 6
+postari din serie: 23-76 spectatori fiecare (280 in total), 20 like, 0 comentarii, **0 urmariri**. Pe primul loc,
+portretul no-makeup (465 viz., 76 spectatori, 6 like). Concluzie: dupa o luna de beauty, baza IG e aceeasi
+(84,8% → 84,7% barbati) si postarile nu ies din cercul existent. **TikTok = crestere, Instagram = vitrina +
+cercul apropiat.** Recomandarea (link IG in profilul de TikTok) asteapta aprobarea Andreei.
+
 ## Idei venite din comentarii (pentru planul urmator)
 
 - 2026-09-24, TikTok, la caruselul cu fondul de ten (primul comentariu real): o urmaritoare cu ten
