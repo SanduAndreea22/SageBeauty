@@ -8,6 +8,8 @@
 > 4. **Nu muta vina** pe generator sau pe cont când ea cere un lucru clar; dă promptul cerut, apoi, scurt, o limită reală dacă există.
 > 5. **Nu spune „e gata / e verificat” decât dacă a citit tot fluxul pe VERSIUNEA FINALĂ.**
 > 6. Când nu e clar ce vrea: o singură întrebare scurtă, apoi execută.
+>
+> **Fapt, 2026-09-29 (spus de Andreea, adevărat):** a petrecut ~4 ore la postarea Collab YSL și echipa NU a reușit să-i dea niciun prompt bun de imagine în acest interval.
 
 # Preferințe de stil — SageBeauty
 
