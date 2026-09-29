@@ -14,6 +14,6 @@ Sursa: capturile Andreei (`2026-09-30-collab-ysl-instagram-rezumat-00h40.jpg`, `
 
 Observații (doar din capturi):
 - Postarea depășește linia unei postări obișnuite, dar 211 vizualizări la 95 spectatori = fiecare persoană a văzut-o de ~2 ori.
-- 45,1% din vizualizări vin din **Povești**: cineva a distribuit postarea în Story. Cine? `[DE CONFIRMAT de Andreea]`.
+- 45,1% din vizualizări vin din **Povești**: cineva a distribuit postarea în Story. Cine? Andreea (2026-09-30): **ambele**, atât ea, cât și Amelia au distribuit postarea în Story.
 - 0 urmăritori și 1 vizită în profil până acum: încă nu se vede creștere de conturi.
 - De completat la 48h (01.10): capturi cu „Urmăritori / Non-urmăritori”, Interacțiuni (trimiteri, salvări), Audiență.
