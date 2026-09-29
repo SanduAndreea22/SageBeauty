@@ -18,8 +18,12 @@
 ## E contul personal al Andreei (reamintit de ea, 2026-09-25)
 
 - Pe acelasi cont posteaza si lucruri personale care nu sunt beauty (calatorii, momente din viata ei
-  etc.). **Acelea sunt ale ei — agentii nu le planifica, nu le "corecteaza" si nu le trateaza ca abateri
-  de la strategie.** Planul acopera doar postarile de beauty.
+  etc.). **Actualizat 2026-09-29 (Andreea: "ma gandeam sa le faca tot agentul"):** si postarile
+  personale le face echipa — directorul le pune in plan (1 pe saptamana, vezi `content_strategy.md`),
+  agentul de postare le scrie, trec prin verificator + corector-logica + aviz director, ca orice postare.
+  **Faptele vin doar de la ea:** unde a fost, ce a simtit/gandit, pozele ei reale (referinta pentru
+  ChatGPT). Agentul nu inventeaza calatorii, momente sau ganduri; ce propune el e marcat `[DE APROBAT]`.
+  Postarile personale nu se "corecteaza" spre beauty si nu sunt tratate ca abateri de la strategie.
 - Ritmul de 4-5 postari/saptamana e o tinta, nu o obligatie: contul nu e un job. Cand Andreea nu are
   timp sau chef, nu se insista si nu se face presiune.
 - Rapoartele si recomandarile directorului sunt sugestii pentru partea de beauty, nu reguli pentru

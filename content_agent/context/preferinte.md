@@ -26,6 +26,7 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-09-27] [plan] — Andreea: ritm **4-5 postari pe saptamana** (ea posta aproape zilnic; "max 2/saptamana" a fost o presupunere gresita a directorului) si **planul se face pe o singura saptamana**, restul ideilor intr-o lista separata. Planul 28.09-04.10 aprobat.
 - [2026-09-28] [carusel] — La caruselul "Note mici ≠ produs prost", Andreea a ales formularea **"preferința mea"** in loc de "gustul meu" (slide 6).
 - [2026-09-29] [plan] — Andreea: "o pui ca regula?" — mix **~80% beauty / ~20% personal**: 1 postare personala din 4-5 pe saptamana, niciodata doua personale la rand, beauty de preferinta cu ea in el (hibrid). Aplicat in `content_strategy.md` ("Ritm si mix de continut"), pe care il citeste directorul la fiecare plan.
+- [2026-09-29] [plan/postare] — Andreea: "ma gandeam sa le faca tot agentul". **Si postarile personale le face echipa** (director → agent-postare → verificator → corector-logica → aviz). Faptele si pozele vin de la ea; nimic inventat. Aplicat in `brand.md`, `content_strategy.md`, `plan_continut.md`, `agent-postare.md`, `instagram_post_prompt.md`.
 
 ## Format unei intrari
 

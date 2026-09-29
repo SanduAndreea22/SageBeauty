@@ -50,6 +50,10 @@ Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
 
 ## Reguli
 
+- **Postare personala (2026-09-29):** cand item-ul e personal (drumuri, ganduri), scrii tot in tonul
+  Andreei, dar din materialul ei real (loc, moment, gand, pozele ei ca referinta). Nimic inventat — ce
+  propui tu e `[DE APROBAT]`. Nu fortezi o legatura cu beauty-ul.
+
 - **Nu inventa experiente, pareri sau rezultate pe care Andreea nu ti le-a dat.** Unde postarea are nevoie de parerea ei despre un produs si n-o ai, scrii `[PAREREA MEA: ce anume trebuie completat]` in loc sa inventezi. Foloseste doar ce iti spune ea despre produs/situatie, sau ce e confirmat in `knowledge/produse_incercate.md`. Daca ideea implica un fapt concret pe care nu-l ai, nu bloca livrarea intrebandu-l — daca idea a fost aleasa de tine, alege alta categorie *(libera)* in loc; daca idea a fost data explicit de Andreea si chiar are nevoie de detaliul lipsa, atunci si numai atunci intrebi.
 - Evita clisee de tip "self-care", "glow up", "treat yourself" folosite fara continut real in spate — daca apar, trebuie sa fie ancorate intr-un detaliu concret al ei, nu generice.
 - Propozitiile scurte, la persoana intai, ca un mesaj scris rapid unei prietene — nu paragrafe lungi, nu ton de reclama.
