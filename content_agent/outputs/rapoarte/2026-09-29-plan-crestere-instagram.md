@@ -2,7 +2,7 @@
 
 > **De ce există:** Andreea, 29.09: „Aș vrea să cresc și pe Instagram.” Recomandarea din
 > `2026-09-29-instagram-30zile.md` („Instagram = vitrina”) **nu se aplică**. Instagram e canal de creștere.
-> **Status: PROPUNERE, neaprobată.** Nimic de aici nu intră în `plan_continut.md` sau în reguli până nu spui tu.
+> **Status: APROBAT de Andreea (2026-09-29): „Aprob planul”.** Acțiunile 1-5 (5 = opțională). Colaborările rămân de discutat. Reperele (din Story-uri) → înlocuite de postările fixate, dacă ea nu decide altfel.
 
 **Ce rămâne neschimbat (deciziile tale):** carusele + poze, fără Story, 4-5 postări pe săptămână (același conținut
 pe TikTok și IG), nimic de vânzare, bio-ul nou de IG (`brand.md`) rămâne așa cum l-ai aprobat.
@@ -82,10 +82,10 @@ Acțiunile de mai jos atacă exact etapele astea.
 ### 3. Cuvinte-cheie în caption și în textul alternativ (alt text)
 - **Ce faci:** nimic în plus. Echipa scrie, iar tu faci copy-paste:
   - **Prima frază din caption-ul IG** conține cuvintele pe care le-ar căuta publicul tău, luate doar din faptele tale.
-    Exemple: „ten gras”, „fond de ten care se topește”, „Makeup Revolution / Rare Beauty / Anastasia Beverly Hills” (brandurile
+    Exemple: „ten gras”, „fond de ten care se topește”, „MUP / Rare Beauty / Anastasia Beverly Hills” (brandurile
     din `produse_incercate.md`), „rutină de seară”. Nu umplem textul cu liste de cuvinte. Fraza rămâne în vocea ta.
   - **Alt text** (Setări avansate → „Scrie textul alternativ”, la fiecare poză sau slide): o propoziție care descrie ce se vede.
-    Exemplu: „Andreea, ten gras, cu fond de ten Makeup Revolution, portret în lumină naturală.”
+    Exemplu: „Andreea, ten gras, cu fond de ten MUP, portret în lumină naturală.”
   - Hashtag-urile rămân max. 5 (regula ta).
 - **De ce:** [GENERAL] Instagram a spus public (Adam Mosseri, șeful Instagram, și Instagram Creators, 2023-2024) că
   **cuvintele-cheie din caption** ajută mai mult la căutare decât hashtag-urile. În 2025, Instagram a început să lase

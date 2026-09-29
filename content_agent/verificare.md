@@ -76,6 +76,14 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] Exista sectiunea "Varianta TikTok": titlu = hook scurt, caption 1-2 propozitii, 3-5 hashtag-uri,
       tip de sunet (nu un titlu de melodie inventat). Imaginile sunt aceleasi.
 
+## 5b-IG. Crestere pe Instagram (plan aprobat 2026-09-29)
+
+- [ ] Prima fraza din caption-ul IG are cuvinte-cheie reale (ten gras / produsele ei), in vocea ei, nu lista de cuvinte.
+- [ ] Exista fraza de trimitere la final (cere trimiterea, nu cumparare).
+- [ ] Exista alt text pentru fiecare imagine/slide.
+- [ ] La "Dau note": randul "Toate notele mele sunt pe IG, fixate sus: andreea.sandu22" in comentariul fixat TikTok (nu pe coperta, nu in caption).
+- [ ] Coperta cu fata ei are prioritate la ce se posteaza pe IG.
+
 ## 5c. Varianta Threads (carusel / postare) — din 2026-09-25
 
 - [ ] Exista "Varianta Threads": 1-2 propozitii conversationale + o intrebare directa, max 1 emoji,

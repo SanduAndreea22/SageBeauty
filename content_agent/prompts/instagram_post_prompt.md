@@ -79,6 +79,12 @@ Titlu: [hook-ul, max ~60 caractere, poate avea 1 emoji]
 Caption: [1-2 propozitii scurte + aceeasi intrebare de final]
 Hashtag-uri: [3-5, specifice temei]
 Sunet: [tipul de sunet de ales din biblioteca TikTok — ex: "calm, in trend, volum mic"; nu un titlu anume inventat]
+INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-plan-crestere-instagram.md`):
+Prima fraza din caption: [contine cuvintele pe care le-ar cauta publicul — doar din faptele ei: ex. "ten gras", numele produselor/brandurilor reale — in vocea ei, fara liste de cuvinte]
+Fraza de trimitere (la final, dupa intrebare): [cere o trimitere, nu like/cumparare — ex. "Trimite-i-o prietenei cu ten gras."]
+Alt text: [cate o propozitie per imagine/slide care descrie ce se vede — Andreea o lipeste la Setari avansate → Scrie textul alternativ]
+Comentariu fixat TikTok — rand in plus DOAR la postarile "Dau note"/cu notele ei: "Toate notele mele sunt pe IG, fixate sus: andreea.sandu22"
+
 
 VARIANTA THREADS (text, poza optionala):
 Text: [1-2 propozitii conversationale, ton de prietena, pornind de la mesajul postarii + o intrebare
