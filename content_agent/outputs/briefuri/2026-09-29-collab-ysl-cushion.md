@@ -199,3 +199,38 @@ de Collab pe IG.
 **Asteptari (~48h):**
 - IG: spectatori fata de reperul 76, % non-urmaritori (acum 0%), urmariri din postare (acum 0), vizite de profil.
 - TikTok: rata de like fata de 3,6%, comentarii, >2/8 slide-uri vazute si >~4 s pe vizualizare.
+
+---
+
+## Varianta 4 slide-uri (cerere Andreea)
+
+**Decizia (director, 2026-09-29):** Andreea vrea **maximum 4 slide-uri**. Coperta ramane cea deja generata, singura
+imagine cu amandoua fetele. Celelalte 3 slide-uri nu au fete si se genereaza usor, cu produsul real. Textele sunt
+doar din carusel (runda 2 + avizul final). **Nu se adauga nicio fraza despre Andreea sau Amelia si niciun fapt
+nou.** Singurul text nou e „Și totuși… →”, care face doar trecerea spre slide 3.
+
+| Slide | Ce ramane | Text pe imagine | Imagine |
+|---|---|---|---|
+| **1 — Coperta** | hook-ul | neschimbat: „Același fond de ten YSL: eu îi dau 9, ea 7.” / „Două note, două motive →” + etichetele „9/10” si „7/10” | poza deja generata (fetele si textul raman). **Se reface doar produsul**, cu poza reala a cushion-ului deschis. Poza se salveaza in `knowledge/poze/`, iar pe ambalaj nu apare niciun cod inventat. |
+| **2 — Cele doua note** (fostul slide 2, care inlocuieste si slide-urile 3 si 4) | ambele note, cu motivul fiecareia + intrebarea | „Eu, 9/10: «Finish-ul este luminos, dar nu pare gras…»” / „Ea, 7/10: «…prefer o bază cu mai multă acoperire…»” / „Și totuși… →” / banda de jos: „Cu cine ești de acord: 9 sau 7?” (**28 de cuvinte**, sub plafonul testului) | fostul slide 2: cushion-ul inchis pe blat, la 45°, cu produsul real, fara fete |
+| **3 — Re-hook** (fostul slide 5, neschimbat) | ce au in comun | „Totuși, la două lucruri avem aceeași părere:” / „Ambalajul: «superb», zicem amândouă.” / „Finish-ul: «luminos», zicem amândouă.” | fostul slide 5: macro pe capacul matlasat |
+| **4 — Final** (fostele slide-uri 6 si 7, contopite) | concluzia + intrebarea | „Pe scurt: nota arată ce caută fiecare.” / „Cu cine ești de acord: 9 sau 7?” / „Scrie doar cifra 👇” | **fara fete**, doua maini (una cu lac nude, cealalta cu alt lac) care ating in acelasi timp cushion-ul deschis, pe blat, cu produsul real. Simbolizeaza „două note, același produs”. Mainile nu se atribuie nimanui si nu se vede niciun rezultat pe piele. |
+
+**Ce se scoate:**
+- Slide 3 (prim-planul Andreei, cu citatul lung) si slide 4 (Amelia cu buretele).
+- Split-ul de pe slide 6 si randul de salvare.
+- Imaginea cu amandoua de pe slide 7. Pe slide 4 nu mai sunt fete, deci nu mai e nevoie de a doua imagine cu doua fete, cea mai scumpa la generare.
+- **Pretul**, ca al doilea motiv al notei 7, nu mai incape pe imagini. Trece in **caption-ul IG**, ca parerea ei, fara cifre,
+  de ex. „…ea, pentru că preferă o bază cu mai multă acoperire și i se pare prețul destul de mare raportat la ce
+  oferă”. Caption-ul ramane de 3-5 propozitii.
+- Comentariul fixat TikTok, hashtag-urile, instructiunile de Collab si fraza de trimitere `[DE APROBAT]` raman
+  neschimbate.
+
+**De actualizat de executant (nu de director):**
+- Caruselul pe 4 slide-uri: textele si prompturile de mai sus.
+- Alt text-ul, pentru 4 slide-uri.
+- Caption-ul IG, cu pretul fara cifre.
+- Verificarea: setul nu mai are split. Regula „minimum un slide greșit vs corect” nu se mai aplica la 4 slide-uri; e o abatere acceptata de director la cererea Andreei.
+- Randul din log.
+
+Apoi verificator → corector-logica, pe o runda scurta.
