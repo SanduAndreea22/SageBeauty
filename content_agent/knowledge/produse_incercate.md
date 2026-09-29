@@ -236,3 +236,5 @@ din lateral, oglinda curata) si `...-deschis-sus.jpg` (de sus; in oglinda se ved
 capacul exterior (roz matlasat, cu logo auriu, pe dinauntru auriu cu **oglinda rotunda**) e prins cu balama de baza aurie;
 inauntru, un **capac interior negru cu balama**, in care sta **pufuletul negru cu banda de satin neagra si logo YSL auriu**;
 buretele cu fond de ten e bej-auriu, in inel negru.
+
+**Versiune curata a pozei cu cushion-ul deschis** (Andreea, 2026-09-29, „exact asa!!”): `knowledge/poze/ysl-skin-affair-cushion-deschis-curat.webp` — aceeasi poza reala, cu oglinda fara reflexia telefonului. Interior negru+auriu, nimic roz. **Referinta principala pentru cushion-ul deschis** (in loc de `-deschis-sus.jpg`). In fundal, in dreapta, apare un disc alb cu proba de fond (tester) — la nevoie se decupeaza sau se ignora.
