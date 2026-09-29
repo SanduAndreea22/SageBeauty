@@ -21,6 +21,14 @@
 | `citat-invitatie-la-masa-ai.png` | Imagine AI: "Întotdeauna am primit ce mi-am dorit... dar n-am crezut nicio secundă că pot ajunge atât de sus. P.S.: Totul a început cu o invitație la masă din partea lui." | Stil "gânduri" (romantic, elegant, intunecat). **Pe imagine scrie "cà" in loc de "că"** — daca se refoloseste, trebuie corectat. Daca e povestea ei = `[DE APROBAT]`. |
 | `pijama-*.jpg` (4 poze) | Selfie-uri in oglinda cu 3 seturi de pijamale cu dungi: roz-alb cu tricou cu **matcha**, albastru, roz-alb | Material real pentru o postare lejera (ex: "pijamalele mele"). Fata e acoperita de telefon — asa a ales ea. |
 
+## Glow Diary — site facut de ea (spus 2026-09-29)
+
+- https://glowdiary.pythonanywhere.com/ — **facut de Andreea**. Numele e beauty ("Glow Diary"), deci
+  se leaga direct de cont. Ce face site-ul (functii, pentru cine) = `[DE APROBAT]` — agentii nu l-au
+  putut deschide din mediul lor (acces blocat la retea); se descrie doar din ce spune/arata ea.
+- Andreea (2026-09-29): design-urile Figma **pot aparea** pe cont; inca nu stie daca sa apara si ca
+  face site-uri. Nedecis — nu se trateaza ca regula.
+
 ## Kong Herăstrău (poze trimise 2026-09-29)
 
 `poze/personal/kong-*` (7 poze): restaurant cu meniu japonez ("KONG — Japanese Tradition", sushi),
