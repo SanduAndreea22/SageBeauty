@@ -200,3 +200,5 @@ Ritm 4-5 postari/saptamana; 6 postari + personala propuse initial. Facute: #6 (2
 - **CORECTURĂ (Andreea, 2026-09-30): „doar sâmbăta e liber.”** Joi 01.10 NU e liber. Săptămâna 30.09–04.10: Mi 30.09 skincare fără nicio diferență · **Jo 01.10 = postare de ales (fără brief până nu cere ea)** · Sa 03.10 liber · Du 04.10 Kong. Opțiuni pentru joi, cu fapte deja date de ea: „Fondul care mi-a ieșit portocaliu” (Clinique CN 74), „Același concealer, două fonduri”, glow fără proceduri (var. 1 sau 2).
 
 - **ORDINE SERIE (Andreea, 2026-09-30): „Nu le luăm în ordine?”** → 5a (făcut) → **5b Ochi (propus pentru Jo 01.10)** → 5c Ten → 5d Obraji → 5e Buze. 5c revine în ordine (suprapunerea cu #7 nu mai contează: #7 e amânat). Pozele produselor se cer la programare.
+
+- **CORECTURĂ ORDINE (Andreea, 2026-09-30): „după sprâncene ce urmează la make up”** → seria urmează rutina ei: 5a Sprâncene (făcut) → **5d Obraji (contur, blush, iluminator) — propus Jo 01.10** → pudră de fixare → 5e Buze. 5b Ochi = doar „uneori”, în afara ordinii. 5c Ten (primer, fond, concealer) e înaintea sprâncenelor în rutină: loc de decis cu ea. Anulează nota „5b urmează” de mai sus.
