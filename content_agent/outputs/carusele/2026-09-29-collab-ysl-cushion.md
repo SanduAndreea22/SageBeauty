@@ -90,7 +90,7 @@ Comentariu fixat (~140 de caractere, ținut scurt ca să încapă sigur în limi
 
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29):
 Prima frază din caption: „Același fond de ten cushion, YSL Skin Affair Soft Glow în nuanța LN1, două note: eu i-am dat 9/10, @_.amelias._28 i-a dat 7/10.” (cuvinte-cheie: fond de ten cushion, YSL Skin Affair Soft Glow, LN1). „Ten gras” l-am lăsat deliberat pe dinafară: lângă „nu pare gras” ar fi sugerat că fondul controlează sebumul, ceea ce nu avem de la tine.
-Fraza de trimitere (la final, după întrebare): „Trimite postarea prietenei cu care nu ești niciodată de acord la machiaj.” `[DE APROBAT]`
+Fraza de trimitere (la final, după întrebare): „Trimite postarea prietenei cu care nu ești niciodată de acord la machiaj.” — APROBATĂ de Andreea (2026-09-29)
 Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine):
 1. Andreea și prietena ei, Amelia, una lângă alta; Andreea ține fondul de ten cushion YSL Skin Affair deschis, cu nota 9/10 lângă ea și 7/10 lângă Amelia.
 2. Fondul de ten cushion YSL Skin Affair, închis, cu capacul roz matlasat, pe o măsuță de machiaj din lemn.
