@@ -7,15 +7,15 @@
 > Format nou pentru cont: **umor / poveste scurta cu ea**, nu sfat — de urmarit la ~48h fata de carusele-sfat (1-2% like).
 
 ## TikTok (photo mode, 2 cadre)
-Titlu: Am cerut baby pink. Am primit roșu. ❤️
+Titlu: Am cerut baby pink și am primit roșu. ❤️
 Caption: Singura dată când BbyGPT și iubitul tău sunt de acord… e împotriva ta 😭 Tu ce ai fi ales: baby pink sau roșu?
-Hashtag-uri: #rujrosu #machiaj #cuplu #makeuptok #romania
+Hashtag-uri: #rujrosu #machiaj #cuplu #makeuptok #lipstick
 Sunet: amuzant, în trend (tip „plot twist” / reveal), volum mediu — schimbarea de cadru pe beat
 Comentariu fixat (opțional, al tău): Echipa „roșu” sau echipa „baby pink”? 👀
 
 ## Instagram (feed, carusel 2 cadre)
 Caption:
-Am cerut baby pink. Am primit roșu. ❤️
+Am cerut baby pink și am primit roșu. ❤️
 Singura dată când BbyGPT și iubitul tău sunt de acord… e împotriva ta 😭
 Recunosc, roșul nu stă rău deloc.
 Tu ce ai fi ales: baby pink sau roșu?
@@ -29,7 +29,9 @@ Fraze la persoana I / despre ea:
 - „Am cerut baby pink. Am primit roșu.” → scris de Andreea pe cadrul 2 (ideea ei).
 - „iubitul tău” / Arm → cadrul 1, numele scris de ea.
 - „Recunosc, roșul nu stă rău deloc.” → propunere de ton, **aprobata de Andreea (2026-09-29: „E ok fraza”)**.
-Puncte: hook o propozitie (tip detaliu concret/umor), intrebare de un cuvant („baby pink sau roșu?”), 5 hashtag-uri,
+- „Singura dată când BbyGPT și iubitul tău sunt de acord… e împotriva ta” → gluma ei din cadre („Voi doi gândiți la fel?!”), **aprobata de Andreea 2026-09-29** („E ok fraza”).
+- Textul de pe imagini („Am cerut baby pink. Am primit roșu.”) ramane cum l-a scris ea; in titlul TikTok si primul rand IG e intr-o singura propozitie (runda 3, verificator).
+Puncte: hook o propozitie, tip **identificare** (situatia de cuplu pe care o recunosc fetele), intrebare de un cuvant („baby pink sau roșu?”), 5 hashtag-uri,
 max 2-3 emoji pe IG, TikTok 1-2 propozitii + intrebare. Imaginile nu sunt generate de echipa (sunt ale ei).
 **Confirmat de Andreea (2026-09-29): ChatGPT i-a schimbat fata in cadrul 2** — se reface cu promptul de corectura de mai jos. (Initial:) in cadrul 2, fata din mijloc arata diferit de poza ei de referinta (par inchis, alte
 trasaturi) — intentionat (reveal „eu in realitate”) sau schimbata de generator?
@@ -37,6 +39,10 @@ trasaturi) — intentionat (reveal „eu in realitate”) sau schimbata de gener
 Runda 2: fraza cu BbyGPT unificata pe TikTok si IG (corector: „o singură dată” + „sigur” se contraziceau). De confirmat: se intelege „BbyGPT” pentru un strain?
 
 Pasul urmator: raspunsul ei la intrebarea despre cadrul 2, apoi postare.
+
+**Dupa postare:** verifica ca descrierea a aparut pe TikTok si pe Instagram.
+
+Verificare (runda 3): ✅ — dupa review-ul verificatorului (6 puncte reparate) si corectorul (fraza BbyGPT unificata). Singurul pas deschis: refacerea fetei din cadrul 2.
 
 ## Prompt de corectura pentru cadrul 2 (ChatGPT, editare)
 Incarci: (1) cadrul 2 generat, (2) poza ta de referinta pentru fata.
