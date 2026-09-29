@@ -136,6 +136,14 @@ portretul no-makeup (465 viz., 76 spectatori, 6 like). Concluzie: dupa o luna de
 (84,8% → 84,7% barbati) si postarile nu ies din cercul existent. **TikTok = crestere, Instagram = vitrina +
 cercul apropiat.** Recomandarea (link IG in profilul de TikTok) asteapta aprobarea Andreei.
 
+**TikTok pe 28 de zile (1-28 sep, capturi 2026-09-29, 19:52 — raport `outputs/rapoarte/2026-09-29-tiktok-28zile.md`):**
+5,3K vizualizari (+407,6%), 3,4K spectatori (toti noi), 170 like, 9 comentarii, 4 distribuiri, 65 vizualizari de profil.
+Trafic: **Pentru tine 88,5%**, Profil 8,4%, Cautare 3,0%, Urmaresti 0,1%. Graficul: doua varfuri (~4-5 sep si ~24 sep),
+aproape 0 intre ~7 si ~22 sep, cand nu s-a postat. Concluzie: **vizualizarile vin doar din postari noi** (ritmul
+conteaza). ~51% din like-uri (87 / 170, calcul) vin dintr-o singura postare, "Dau note BelleBox". **4 din primele 5
+cautari sunt "bellebox"** (inclusiv "bellebox octombrie 2026 romania"). Idee propusa: "Dau note BelleBox octombrie 2026"
+(in `plan_continut.md`, neaprobata).
+
 ## Idei venite din comentarii (pentru planul urmator)
 
 - 2026-09-24, TikTok, la caruselul cu fondul de ten (primul comentariu real): o urmaritoare cu ten

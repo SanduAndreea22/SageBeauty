@@ -12,6 +12,11 @@
 > inainte), 25-34 ani 73,5%, 18-24 ani 16,9%, Romania 67,1%. Baza nu s-a schimbat dupa o luna de postari beauty.
 > Publicul tinta vine de pe TikTok (86-91% femei in rapoartele din 24-25.09). Detalii in
 > `outputs/rapoarte/2026-09-29-instagram-30zile.md`.
+>
+> **Confirmat la 2026-09-29 (TikTok, 28 de zile, 1-28 sep — spectatori, nu urmaritori):** 3,4K spectatori, toti noi;
+> **82% femei** / 17% barbati / 1% altele; 18-24: 24,7%, **25-34: 46,5%**, 35-44: 18,8%, 45-54: 7,5%, 55+: 2,5%
+> (18-34 = 71,2%); Romania 77,3%, Republica Moldova 13,4%, Germania 1,8%, UK 1,2%, Italia 0,7%. Numarul de
+> urmaritori TikTok nu e cunoscut (fila "Urmaritori" netrimisa). Detalii in `outputs/rapoarte/2026-09-29-tiktok-28zile.md`.
 
 ## Public principal
 
