@@ -80,6 +80,10 @@
 - **Merg la Kong Herăstrău cu prietenii** (e o terasă-club, îmi place atmosfera): am poze de la „Fam night ✨”, cu sushi, saxofonistă live și proiecții
   cu junglă.
 - **Sunt Săgetător.**
+- **„Cum mă vezi?” (ChatGPT) — sunt de acord cu tot:** calmă, deșteaptă, ambițioasă, creativă, observatoare,
+  serioasă dar cu suflet cald; culoarea lila / roz pudrat; „calm + ambiție”; primăvara răcoroasă; Lana Del Rey
+  – Summertime Sadness; bujorul roz; primăvara; paste cu sos alb; parfum floral-pudrat (vanilie, mosc, flori albe);
+  pisica; citatul „Nu tot ce este delicat este și fragil.”; vibe: focusată pe viitor, iubește frumosul.
 - **Fac design în Figma:** Glow Diary, LuxeGloss (magazin de rujuri), The Deea's Perfum și altele. Pot
   apărea pe cont. Dacă apare și că fac site-uri pentru alții = nedecis.
 - **Postări personale vechi:** Istanbul, motivație.
@@ -103,6 +107,5 @@
 
 ## De completat (`[DE APROBAT]`)
 
-- Ce e adevărat din „Cum mă vezi?” (Lana Del Rey, pastele cu sos alb etc.).
 - Părerea mea despre skincare-ul nou.
 - Ochi (seria 5b): mascara, unde pun creionul NL Beauty.
