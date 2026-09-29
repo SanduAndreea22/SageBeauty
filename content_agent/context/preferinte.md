@@ -33,6 +33,7 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-09-29] [carusel] — Andreea: "Da, adaugă și re-hook-ul la test" (din cursul ei: hook → valoare → re-hook → incheiere). La #9 si #7 se adauga un **slide de re-hook la mijloc** (4-5) care redeschide curiozitatea, cu fapte reale. Aplicat in `plan_continut.md`; sursa in `knowledge/curs/notite.md`.
 - [2026-09-29] [toate] — Andreea: "Normal că poți să i le dai. De asta ți le trimit." Slide-urile din cursul ei (`knowledge/curs/notite.md`) sunt material de lucru pentru director si agenti (hook-uri, structura, unde se pierde urmaritorul). Aplicat in `director_marketing.md` (brief: tip de hook) si in prompturile de carusel/postare/poza.
 - [2026-09-29] [profil] — Andreea: "Aprob." Bio nou pe Instagram si TikTok + repere IG (Note · Despre mine · Cutii · Glow Diary), din formula de bio clar a cursului. Textele exacte in `brand.md`. Handle-ul IG corect e **andreea.sandu22**.
+- [2026-09-29] [strategie] — Andreea: "Aș vrea să cresc și pe Instagram." **Respinge** recomandarea din raportul IG 30 zile ("Instagram = vitrina, nu-l judecam dupa crestere"). Obiectiv: crestere si pe Instagram, nu doar pe TikTok. Constrangerile raman: fara Story, reels doar daca le cere ea (nu se propun, `content_strategy.md`).
 
 ## Format unei intrari
 

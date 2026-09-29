@@ -81,3 +81,6 @@ Singura acțiune nouă: pune Instagramul în profilul de TikTok, ca fetele care 
 - `outputs/log.md`: sprâncenele #5a au fost publicate și pe Instagram.
 
 **Pasul următor:** vrei să adaugi Instagramul în profilul de TikTok, ca test până la raportul din ~29.10?
+
+
+> **Decizia Andreei (2026-09-29): recomandarea NU se aplica.** "Aș vrea să cresc și pe Instagram." Instagramul ramane canal de crestere; partea cu "IG in profilul TikTok" s-a facut prin bio ("IG: andreea.sandu22").
