@@ -1,3 +1,14 @@
+# ⚠️ ASCULTĂ EXACT CE CERE ANDREEA — NU REINTERPRETA (2026-09-29, cerut de ea)
+
+> Andreea: „Nu ascult ce vreau eu.” Orchestratorul și agenții au greșit de mai multe ori azi, și au făcut-o să piardă ore.
+> Reguli, fără excepții:
+> 1. **Fă exact ce a cerut, în forma cerută.** „Prompt de la zero” = prompt nou complet, NU editare a unuia vechi. „Un singur prompt” = UN prompt, nu doi pași, nu variante.
+> 2. **Nu propune Canva.** Toate imaginile = prompt ChatGPT (spusă de multe ori).
+> 3. **Nu decide în locul ei** ce e greșit: dacă ea spune „ambele fețe sunt deformate”, se lucrează pe AMBELE, nu se „recomandă” altă structură.
+> 4. **Nu muta vina** pe generator sau pe cont când ea cere un lucru clar; dă promptul cerut, apoi, scurt, o limită reală dacă există.
+> 5. **Nu spune „e gata / e verificat” decât dacă a citit tot fluxul pe VERSIUNEA FINALĂ.**
+> 6. Când nu e clar ce vrea: o singură întrebare scurtă, apoi execută.
+
 # Preferințe de stil — SageBeauty
 
 Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_of_voice.md` si `content_strategy.md`). Aici se adauga observatii concrete date de Andreea despre o poza/postare/reel anume, ca sa nu se repete aceeasi corectie de fiecare data.
