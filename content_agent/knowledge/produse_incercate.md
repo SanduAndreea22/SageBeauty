@@ -62,7 +62,7 @@ sprancenele naturale si fixate sunt o prioritate (doua note de 100/10).
 | Produs | Nuanta | Parere |
 |---|---|---|
 | YSL Skin Affair Soft Glow Cushion Foundation | LN1 | **9/10** (Andreea, 2026-09-29) — vezi „YSL Skin Affair — parerea completa” mai jos |
-| Rare Beauty — fond de ten (numele exact al gamei nu apare in poza) | 2 | Textura mai groasa decat MUP (Andreea, 2026-09-23). Parere generala nedata inca. |
+| **Rare Beauty — True to Myself, fond de ten mat natural rezistent** (30 ml; confirmat de Andreea 2026-09-29 dintr-o captura de pe site-ul magazinului) | **2 Fair Warm** | Textura mai groasa decat MUP (Andreea, 2026-09-23). Parere generala nedata inca. |
 | MUP Liquid Waterproof Foundation, Professional Series | 2 NBW | Textura mai subtire decat Rare Beauty (2026-09-23). **Parerea ei (2026-09-25):** cand e cald, dupa ~jumatate de zi apare sebumul; cand e frig ii rezista. **L-ar recumpara.** Il poarta doar cand are nevoie de ceva mai lejer. |
 
 De retinut pentru continut: trei branduri, trei sisteme diferite de denumire a nuantei (LN1 / 2 /
@@ -244,3 +244,6 @@ buretele cu fond de ten e bej-auriu, in inel negru.
 
 - Fond cu subton **cald („warm”)**. **Pe pielea ei devenea portocaliu** — „nu avea nicio legătură cu tenul meu”. Nu se potrivește cu subtonul ei neutru. Nota, cât l-a folosit, dacă mai e folosit = `[DE APROBAT]` (nu le-a spus). (Corectat după verificare 2026-09-29: vezi mai jos — 74 NU e din gama caldă.)
 - **Nuanța exactă (Andreea, 2026-09-29): CN 74 Beige.** Ea l-a descris ca „warm”. **Verificat public (2026-09-29, căutare web):** CN 74 Beige = **„medium, cool-neutral undertones”** (descriere listată pentru produs, ex. Walmart), deci **NU e nuanță caldă**, iar „medium” = adâncime medie (posibil prea închisă pentru pielea ei deschis-mediu). Prefixul CN = cool-neutral la Clinique. Produsul e listat ca **discontinuat** pe clinique.com și e făcut pentru ten „foarte uscat până la mixt”. Deci portocaliul poate veni din adâncime/oxidare, nu dintr-un subton cald al fondului. **Andreea l-a numit „warm”; în continut nu se scrie „fond cald”** — doar „mi-a ieșit portocaliu pe piele” și, dacă vrea, ce a aflat despre nuanță.
+
+
+**Rare Beauty True to Myself, 2 Fair Warm (Andreea, 2026-09-29):** e fondul pe care l-a luat dupa Clinique CN 74 Beige. Numele complet din captura: „True to Myself - Fond de ten mat natural rezistent”, nuanța „2 Fair Warm”. **Atentie:** nuanta se cheama „Warm”, iar Andreea spune ca subtonul ei e neutru si ca un fond „warm” anterior i-a iesit portocaliu — dar acest fond (2 Fair Warm) ea il foloseste si „se estompeaza imediat” cu concealer-ul Estée Lauder; parerea completa despre el = `[DE APROBAT]`. Nu se scrie „subton rece”/„cald” despre pielea ei; se poate spune ce s-a intamplat concret.
