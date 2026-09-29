@@ -66,3 +66,22 @@ Poza: `2026-09-29-formula-hook.jpg`
 Pentru Andreea: cifrele ei (sebum 432, note, o lună de folosit) sunt „promisiunea concretă”/credibilitatea; lipsește
 de obicei **insight-ul emoțional** (ce simte fata cu ten gras când i se topește fondul la prânz). Emoția se scrie
 doar din ce a spus/trăit ea sau ca întrebare către public — nu se inventează trăiri.
+
+## 2026-09-29 — Testul profilului în 5 secunde (Profil)
+
+Poza: `2026-09-29-testul-profilului-5-secunde.jpg`
+
+> „Se înțelege rapid ce oferi, cine ești, unde lucrezi și cum poate face o programare?”
+> Privește profilul ca o persoană care te vede pentru prima dată.
+
+Adaptat pentru un cont personal de beauty, care nu vinde nimic:
+**ce primesc de la tine · cine ești · unde găsesc mai mult (Glow Diary / IG) · de ce să te urmăresc.**
+
+Testul pe profilul TikTok de acum (captura Andreei, 2026-09-29): nume „Andreea”, utilizator `_.andreea._22`,
+bio „Machiaj, drumuri și gânduri 💄 Viața mea, fără filtru”.
+- Cine ești: da. Ce primesc: parțial („machiaj”), dar **nu se vede ce te diferențiază** (păreri sincere, fără
+  sponsorizări, ten gras testat pe pielea ta).
+- Unde găsesc mai mult: nu (TikTok nu i-a dat încă câmpurile de link/Instagram).
+- De ce să te urmăresc: neclar. Pe grila „unde se pierde urmăritorul”, asta e etapa „intră pe profil, dar nu
+  urmărește — promisiunea e neclară” (65 de vizualizări de profil / 3,4K spectatori în 28 de zile).
+- Propuneri de bio → vezi răspunsul din conversație / decizia ei în `preferinte.md` (neaprobate încă).
