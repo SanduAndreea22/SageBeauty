@@ -11,3 +11,12 @@ skin-like glow, probabil este foarte reușit, dar pentru mine prețul este destu
 Ambalajul este însă absolut superb.”
 
 Andreea (2026-09-29): **toate imaginile, inclusiv poza cu amandoua, se fac din prompturi ChatGPT.**
+
+## Actualizare 2026-09-29 (captura profilului trimisa de Andreea)
+
+- **Prietena: Amelia** · Instagram **@_.amelias._28** · categorie Copywriter · bio „Fată cu idei & postări care prind”,
+  „#MarketingDarCuGlitter”. Captura: `knowledge/collab/amelia-profil-instagram.jpg`.
+- Andreea: „S-a făcut din nou blondă” → in imagini Amelia apare **blondă** (aspectul actual), nu ca in pozele vechi din grid.
+- Poza de profil e prea mica pentru referinta de fata → **inca e nevoie de o poza clara, recenta, cu fata ei** `[DE COMPLETAT]`.
+- TikTok-ul Ameliei: `[DE COMPLETAT]`. Acordul ei pentru imagine AI + citat: `[DE CONFIRMAT]`.
+- Date personale din bio-ul ei (ex. data nasterii) **nu se folosesc** in continut.
