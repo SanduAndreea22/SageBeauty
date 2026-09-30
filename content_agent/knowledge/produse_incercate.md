@@ -264,3 +264,10 @@ buretele cu fond de ten e bej-auriu, in inel negru.
 
 - **GoodieBox calendar (Andreea, 2026-09-30): „vine calendarul de la GoodieBox”** — a anunțat că urmează să primească calendarul. Data exactă a sosirii și conținutul = `[DE CONFIRMAT]`; ea trimite poze când îl primește. Legat de ideea „Dau note GoodieBox” din plan (Welcome primită + încă 2 cutii + calendar).
 - **GoodieBox calendar — ridicare (Andreea, 2026-09-30):** îl ia mâine (01.10) de la un magazin numit „Froo” (cum l-a scris ea). Pozele și conținutul vin după ce îl ridică.
+
+## Produse de buze — poze primite 2026-09-30 (fără text de la Andreea; scop `[DE CONFIRMAT]`)
+Poze: `poze/buze/2026-09-30-buze-01..04-*.jpg`. Ce se citește pe ambalaje (ce nu se vede clar e marcat `?`):
+- **Creioane de buze:** un creion roz-zmeuriu marca **Douglas** (scris parțial); un creion maro cu „Molasses 15 / transfer-proof lip liner” (marca parțial vizibilă, „…HORA”: `?` Sephora); **NYX Professional Makeup Suede Matte Lip Liner** (nuanță caramel); **NL Beauty** lip liner (nude-roz, „Highly Pigmented & Vegan”); **Alix Avien** lip pencil (gri, nude); un creion nude-roz (marca `?`).
+- **Glossuri / uleiuri / tinturi:** **Gisou** Honey Infused Lip Oil; **GOSH** Lip Stain; **NL Beauty** gloss (maro-auriu); un „Encre à lèvres brillance bombée” cu capac roz (marca `?`); **Alix Avien** Matte Liquid Lipstick (roz); un gloss maro-auriu cu logo „…VO” (marca `?`); **Alix Avien Silky Care Lip Gloss**; **NL Beauty Lip Butter Balm** (tub roz); **Tarte** (gloss mic, „rose”).
+- **Rujuri:** ruj nude în carcasă aurie striată (marca `?`); ruj nude-roz în carcasă crem-aurie (marca `?`); un stick caramel în carcasă aurie striată (pare corector/contur, nu ruj: `?`); un stick maro-caramel **GOSH** (`?`).
+- Ce era deja notat: NL Beauty Lip Butter (∞/10), GOSH Lip Liner Caramel Toffee (9/10), Dr. PAWPAW balsam (10/10, nu apare în poze), lista cu Alix Avien creion/ruj/gloss și NL Beauty creion. Părerile ei despre restul = necunoscute.
