@@ -18,7 +18,7 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 01.10 | Glow (draft, așteaptă verificare) | top simplu negru mat (copertă); guler albastru-cer (slide 3, doar marginea); top tricotat fin lila-lavandă pudrat (slide 4) |
 | 02.10 | Combinații de buze (draft, așteaptă aprobare) | top tricotat fin kaki-măsliniu (doar coperta) |
 | 05.10 | Ce am găsit în calendar (draft, **așteaptă aprobare**) | pulover fin tricotat roșu-cărămiziu, guler scurt ridicat (doar coperta) |
-| 03.10 | Relax time (draft, **așteaptă verificare**) | nicio haină în cadru (cadă cu spumă, de la umeri în sus); prosop alb pur pe păr (doar slide 4) |
+| 03.10 | Relax time (draft, **așteaptă verificare**) | slide 1: nicio haină în cadru (cadă cu spumă, de la umeri în sus); slide 4: halat de baie alb pur (nu alb-crem) |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
 alb pur (nu crem), denim, verde smarald închis, gri-albăstrui. *(Luate pe 01.10: lila-lavandă pudrat, albastru-cer, negru simplu; luate în drafturile 02.10 / 05.10: kaki/măsliniu, roșu-cărămiziu.)* (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
