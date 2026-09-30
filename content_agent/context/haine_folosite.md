@@ -14,7 +14,7 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 29.09 | Baby pink vs roșu | pulover cu dungi alb-negru-roz; bluză roz deschis |
 | 29.09 | Glow Diary „despre” | pulover crem gros, mâneci largi |
 | 29.09 | Collab YSL | pulover bordo-vișiniu; cămașă din in bej-nisip |
-| 30.09 | Skincare fără diferență (draft, în lucru) | cardigan verde salvie + maiou alb-crem *(repetă 28.09 și 23.09)*; tricou alb-crem *(repetă crem/alb)*; pulover gri-mauve |
+| 30.09 | Skincare fără diferență (aprobat; Andreea a ales să LASE hainele așa, 30.09) | cardigan verde salvie + maiou alb-crem *(repetă 28.09 și 23.09)*; tricou alb-crem *(repetă crem/alb)*; pulover gri-mauve |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
 lila-lavandă pudrat, albastru-cer / gri-albăstrui, negru simplu, alb pur (nu crem), kaki/măsliniu, roșu-cărămiziu, denim, verde smarald închis. (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
