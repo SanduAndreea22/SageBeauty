@@ -48,7 +48,7 @@ alege un singur tip din lista de mai jos, potrivit ideii:
 | **Aud mereu că X, dar…** *(Hook Lab)* | numești frustrarea publicului, apoi o corectezi | „Aud mereu că iluminatorul se pune la final. La mine nu e așa." (doar dacă e adevărat) |
 | **Ce n-aș mai cumpăra / ce aș face diferit** *(Hook Lab)* | regret + lecție din cumpărături reale | doar cu produse din `produse_incercate.md` |
 | **Înainte să faci X, citește asta** *(Hook Lab)* | avertisment care dă criterii, nu frică | „Înainte să-ți iei un fond de ten, uită-te la asta." (cu experiența ei) |
-| **Toată lumea spune X, dar…** *(Hook Lab)* | întoarce o convingere comună; explici și când sfatul comun merge | „Toată lumea spune pudră peste tot. La mine merge doar pe frunte.” — Y doar dovedit de ea |
+| **Toată lumea spune X, dar…** *(Hook Lab)* | întoarce o convingere comună; explici și când sfatul comun merge | „Toată lumea pune pudra peste tot. Eu o pun doar pe frunte și jos pe obraz.” — Y doar dovedit de ea |
 | **Cele trei greșeli care…** *(Hook Lab)* | numește problema; greșelile = puncte de ajustare, nu acuzații, fiecare cu alternativa | doar greșeli pe care le-a făcut ea (ex. fondul „warm” portocaliu) |
 | **Dacă ar trebui să încep de la zero** *(Hook Lab)* | învățare din experiența ei; pași prioritizați, nu listă aleatorie | „Dacă mi-aș face trusa de la zero, cu asta aș începe.” — doar produse folosite de ea |
 | **Acesta e sistemul care a înlocuit X** *(Hook Lab)* | simplificare fără pierdere; arăți componentele, fără „soluție magică” | pentru rutina ei reală de dimineață/seară |
