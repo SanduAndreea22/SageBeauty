@@ -298,3 +298,11 @@ Fără păreri de la ea încă; nimic testat/notat. Ce se citește pe ambalaje:
 15. **Invisibobble** — clamă de păr Premium Collection (negru cu sclipici).
 16. **Rituals The Ritual of Yozakura** — Nourishing Body Lotion Mousse, 150 ml.
 Cum a fost primit (cumpărat / primit) și dacă e „calendarul GoodieBox” sau alt calendar Sephora = `[DE CONFIRMAT]`; nimic despre asta nu se scrie.
+
+**Calendar Sephora — partea 2 (Andreea, 2026-09-30; poze 17–21):** calendarul se numește **„Sephora Favorites”** (cutie; 38,4% materiale reciclate, după text). Încă produse:
+17. **Makeup By Mario — Master Mattes, The Neutrals** (paletă de farduri mate, 12 nuanțe).
+18. **Glow Recipe** — duo mini: Watermelon Glow **Niacinamide Dew Drops** (15 ml) + Watermelon Glow **PHA + BHA Pore-Tight Toner** (25 ml). *(Toner-ul îl folosește deja: „Da”, `produse_incercate.md`; nu se confundă cu mini-ul.)*
+19. **Merit — Flush Balm** (Cheek Color), 9 g — blush cremos în balsam (nuanța se vede prună/mauve în borcan; nume nuanță `[DE CONFIRMAT]`).
+20. **Color Wow — Dreaming** Advanced Repair and Resurfacing Treatment (păr), 50 ml.
+21. Poza cu cutia deschisă („Sephora Favorites”): se mai văd **Tatcha The Dewy Skin Cream** (15 ml; are deja cremă Tatcha, notată), **Phlur Vanilla Skin** (Eau de Parfum), un spray „waterproof … until dawn” (marca/produsul `[DE CONFIRMAT]`), plus produsele din pozele 1–16.
+Total aproximativ 22–23 de produse. Părerile ei despre cele noi = necunoscute (nu le-a încercat). Cele deja notate de ea (Tatcha Dewy Skin Cream, Glow Recipe toner, Pink Dew, Huda Easy Blur) au sursă în notițele existente.
