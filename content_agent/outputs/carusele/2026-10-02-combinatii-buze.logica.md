@@ -1,60 +1,69 @@
-# Verificare logică: 2026-10-02-combinatii-buze.md
+# Verificare logică (runda 2): 2026-10-02-combinatii-buze.md
 
-Citit ca o străină care dă scroll: coperta → slide 2-5 → caption IG → TikTok → varianta B (poze reale). Fără Threads/Story (nu există în fișier, corect).
+Citit din nou ca o străină care dă scroll: coperta, slide 2-5, caption IG, TikTok, varianta B (poze reale). Fără Threads/Story (nu există în fișier, corect).
 
-## Verdict: NECLAR
+## Verdict: CLAR
 
-Structura e bună: 4 combinații numerotate, chiar 4 (slide 2-5), diferite între ele, cu swipe „Încă 3 → / Încă 2 → / Încă 1 →" corect, iar întrebarea finală se răspunde cu un număr. Dar coperta promite altceva decât livrează slide 2, TikTok spune ceva fals despre slide-uri, iar varianta B are o ordine care se contrazice. Mai jos, de reparat.
-
----
-
-## Probleme care trebuie reparate
-
-### 1. Coperta promite „creion, ruj și gloss", dar Combinația 1 nu are ruj
-- **Unde:** copertă și titlu TikTok: „Ai creion, ruj și gloss în trusă: iată 4 combinații." vs. slide 2: „Creion: NYX Suede Matte Lip Liner / Lip oil: Gisou Honey Infused" (2 produse, fără ruj). Caption: „prima cu NYX și Gisou".
-- **De ce se înțelege greșit:** cititoarea vede „creion, ruj, gloss" pe copertă, apoi prima combinație e creion + ulei. Combinațiile 2, 3, 4 au câte 3 produse, prima are 2. Se simte ca o promisiune ruptă exact la primul swipe. În plus, „Lip oil" nu e explicat și nu e nici ruj, nici gloss (se poate citi ca gloss, dar textul nu spune asta).
-- **Reformulare hook (copertă + titlu TikTok + prima frază din caption + alt text 1):** „Creion, ruj, gloss sau ulei: iată 4 combinații de buze." (nu promite 3 produse la fiecare combinație).
-- **Slide 2:** „Lip oil: Gisou Honey Infused" → „Ulei de buze: Gisou Honey Infused" (traducere, nu fapt nou). Dacă Andreea vrea totuși 3 produse la fiecare, ar trebui un ruj pentru combinația 1: acel fapt nu e în `knowledge/`, deci nu-l inventez; întrebare pentru Andreea.
-
-### 2. TikTok caption: „câte una pe slide" nu e adevărat
-- **Unde:** „Patru idei de combinații de buze, câte una pe slide."
-- **De ce:** sunt 5 slide-uri și 4 idei; coperta nu are nicio combinație. Cine numără slide-urile vede 5 vs 4.
-- **Reformulare:** „Patru idei de combinații de buze, câte una pe slide, după copertă." sau „...câte una pe fiecare slide de după copertă."
-
-### 3. Varianta B, slide 4: ordinea se contrazice singură și contrazice varianta A
-- **Unde:** „Ordinea de la stânga la dreapta: creion → ruj → gloss (creionul în față, întins)."
-- **De ce:** creionul nu poate fi și „primul din stânga", și „în față, întins". În varianta A (prompt) rujul e în stânga, glossul în dreapta, creionul în față. Cine fotografiază produsele reale nu știe ce să pună unde. (Ordinea creion → ruj → gloss e ordinea din text, nu poziția din poză.)
-- **Reformulare:** „Rujul în stânga, glossul în dreapta, în picioare, etichetele spre cameră; creionul întins pe blat în față. În text, ordinea rămâne creion, ruj, gloss."
-
-### 4. Hook-ul și trimiterea din caption vorbesc unor persoane diferite
-- **Unde:** hook „Ai creion, ruj și gloss în trusă: iată 4 combinații." (vorbește celei care ARE produsele) vs. final caption „Trimite postarea prietenei care nu știe ce ruj să-și ia." (vorbește celei care NU are, și e despre cumpărat, deși nota din fișier spune „nu cumpărarea").
-- **Alt aspect:** „în trusă" sugerează combinații din produsele TALE, dar slide-urile arată produse anume (NYX, Gisou, Alix Avien...) pe care cititoarea nu le are neapărat.
-- **Reformulare trimitere:** „Trimite postarea prietenei care își face buzele mereu la fel." nu se poate (fapt nou). Variantă sigură: „Trimite postarea unei prietene care ar încerca combinații noi." Hook-ul de la #1 rezolvă și „în trusă".
+Toate cele 5 probleme urmărite din runda 1 sunt rezolvate. Au rămas 3 retușuri mici, care nu blochează avizul (nu schimbă sensul), și o condiție de publicare care nu ține de logică (Anastasia).
 
 ---
 
-## Probleme mici (recomandate)
+## Ce se verifică din runda 1
 
-5. **Slide 3, „Creion de buze"** (fără nume) lângă „Ruj: Matte Liquid Lipstick" și „Gloss: Silky Care Lip Gloss". Se citește ca tip de produs, nu ca produs, spre deosebire de slide 2 și 4 („Creion: NYX...", „Creion: Sephora..."). Reformulare: „Creion de buze Alix Avien" (marca e sigură; modelul nu îl inventez).
-6. **Slide 3, „Încă 2 →"** (2 ce?). La slide 2 scrie „Încă 3 combinații →". Reformulare: „Încă 2 combinații →" (la slide 4: „Încă 1 combinație →").
-7. **Slide 5: 30 de cuvinte, 7 rânduri, două întrebări** („Care combinație ai purta?" + „Scrie numărul în comentarii ↓"), plus „trio" și „set" pentru același lucru. În 2-3 secunde e mult. Reformulare: scoate „Un set," și păstrează „Toate trei de la NUO" (ca la slide 3, aceeași structură).
-8. **Slide 4, „Ruj: Anastasia Beverly Hills"**: în note scrie că poza seamănă cu un corector/contur în stick și pe carcasă nu se citește niciun nume. Imaginea poate contrazice eticheta „Ruj". Rămâne [DE CONFIRMAT] de la Andreea; până atunci nu se publică.
-9. **Slide 2 pune „Care combinație ai purta?" după o singură combinație**, când încă nu ai văzut celelalte 3, chiar lângă „Încă 3 combinații →". Întrebarea apare de 3 ori (copertă, slide 2, slide 5). Sugestie: scoate-o de pe slide 2 (rămâne pe copertă, scurtă, și pe slide 5, completă).
-10. **Caption IG, propoziția a 2-a** e lungă (~40 de cuvinte, 4 liste într-o frază: „Sunt idei de combinații de buze, în ordinea din slide-uri: prima cu NYX și Gisou, a doua toată de la Alix Avien, a treia cu Sephora, Anastasia Beverly Hills și NL Beauty, iar ultima e setul NUO"). „În ordinea din slide-uri" nu adaugă nimic și se poate confunda cu „ordinea de aplicare" (creion → ruj → gloss). Reformulare: „Sunt idei de combinații de buze: 1) NYX + Gisou, 2) toată de la Alix Avien, 3) Sephora + Anastasia Beverly Hills + NL Beauty, 4) setul NUO 🤍."
+| Problema din runda 1 | Stare | Cum arată acum |
+|---|---|---|
+| Hook „și” vs combinația 1 fără ruj | Rezolvat | „Ai creion, ruj sau gloss în trusă: iată 4 combinații.” E identic pe copertă, în titlul TikTok (53 de caractere, numărate), în alt text 1 și în prima frază din caption. „Sau” nu mai promite 3 produse la fiecare combinație. |
+| TikTok „câte una pe slide” | Rezolvat | „câte una pe fiecare slide de după copertă” (5 slide-uri, 4 idei: se potrivește). Vezi retușul 1 pentru două puncte. |
+| Varianta B, slide 4, ordinea | Rezolvat | Ruj în stânga, gloss în dreapta, creion întins în față, ca în A. Textul spune separat că în text ordinea rămâne creion, ruj, gloss. Cine fotografiază știe ce pune unde. |
+| „Încă N combinații →” | Rezolvat | Slide 2 „Încă 3 combinații →”, slide 3 „Încă 2 combinații →”, slide 4 „Încă 1 combinație →” (singular corect). Numerele se potrivesc cu ce urmează. Slide 5 nu are trimitere, corect. |
+| Finalul legat de hook | Rezolvat | Hook: „4 combinații”. Slide 5: „Care combinație ai purta? Scrie numărul în comentarii ↓”, care se răspunde dintr-un număr (1-4), iar titlurile spun „Combinația N”. Trimiterea din caption („o prietenă care are creion, ruj și gloss, dar nu știe cum să le combine”) vorbește aceleiași cititoare ca hook-ul. |
+
+Rezolvate și cele mici din runda 1: „Ulei de buze” în loc de „Lip oil”, „Creion de buze Alix Avien”, întrebarea scoasă de pe slide 2, un singur „trio” (fără „set”), o singură întrebare pe slide 5, caption IG cu lista 1)-4).
+
+---
+
+## Probleme rămase / apărute (mici, recomandate)
+
+### 1. TikTok caption: două puncte înaintea întrebării
+- **Unde:** „4 idei de combinații de buze, câte una pe fiecare slide de după copertă: care combinație ai purta? Scrie numărul în comentarii.”
+- **De ce:** după „:” cititoarea așteaptă o explicație (o listă, o precizare), nu o întrebare cu literă mică. Se citește ca „după copertă, adică: care combinație ai purta?”, ceea ce e confuz. Sunt două lucruri: informația despre slide-uri și întrebarea.
+- **Reformulare:** „4 idei de combinații de buze, câte una pe fiecare slide de după copertă. Care combinație ai purta? Scrie numărul în comentarii.” (același conținut, 3 propoziții în loc de 2; actualizează și nota „2 propoziții”.)
+
+### 2. Slide 3 și slide 5: aceeași marcă repetată, iar punctele se suprapun
+- **Slide 3:** „Combinația 2: Alix Avien” / „Toate trei de la Alix Avien” / „Creion de buze Alix Avien”. „Alix Avien” apare de 3 ori în 3 rânduri consecutive; primele două rânduri spun aproape același lucru (titlul a spus deja marca).
+- **Slide 5:** „Combinația 4: trio NUO” / „Toate trei de la NUO” / „Ruj NUO” / „Gloss NUO cu SPF”. „NUO” apare de 4 ori pe 4 rânduri. În plus, formatul e inconsecvent: „Creion: Longwear Matte Lip Definer” are două puncte, „Ruj NUO” și „Gloss NUO cu SPF” nu au.
+- **De ce contează:** 27 și 28 de cuvinte pe 6 rânduri, într-o treime de imagine, în 2-3 secunde. Rândurile care repetă marca sunt cele mai ușor de tăiat fără să se piardă nimic.
+- **Reformulare slide 3 (rândurile de sub titlu):** „Toate trei de la Alix Avien” / „Creion: de buze” nu merge (ar suna prost). Varianta sigură: păstrează „Toate trei de la Alix Avien” și scrie „Creion de buze”, „Ruj: Matte Liquid Lipstick”, „Gloss: Silky Care Lip Gloss” (marca nu mai e repetată la creion; „Toate trei de la Alix Avien” o acoperă).
+- **Reformulare slide 5:** „Ruj: NUO” și „Gloss: NUO cu SPF” sunt necesare doar dacă „Toate trei de la NUO” dispare. Varianta sigură: păstrează „Toate trei de la NUO” și scrie „Creion: Longwear Matte Lip Definer”, „Ruj”, „Gloss cu SPF”. Alternativ, dacă rămân cum sunt, măcar formatul cu două puncte, la fel pe toate rândurile: „Ruj: NUO”, „Gloss: NUO cu SPF”.
+- Nu cere fapte noi. Dacă directorul preferă textul actual, nu blochează.
+
+### 3. „în trusă” (hook), sunet ușor nenatural
+- **Unde:** hook, copertă, titlu TikTok, caption: „Ai creion, ruj sau gloss în trusă”.
+- **De ce:** „trusă” singur, fără „de machiaj”, sună mai puțin natural pentru o fată de 25 de ani (ar spune „în geanta de machiaj”, „în trusa de machiaj”). Nu se înțelege greșit. Contează doar la naturalețe.
+- **Reformulare (opțională):** „Ai creion, ruj sau gloss în trusa de machiaj: iată 4 combinații.” Numără 60 de caractere și nu mai e „53 de caractere”; dacă directorul ține la varianta scurtă, lasă cum e. Nu e nevoie de niciun fapt nou.
+
+---
+
+## Observații (nu de reparat)
+
+- **Combinația 1 nu are ruj, ulei de buze nu e în lista hook-ului.** „Sau” rezolvă contradicția (nu promite toate trei la fiecare). Cititoarea vede creion + ulei sub „creion, ruj sau gloss”: se acceptă, uleiul se citește ca „ceva pentru buze”. Dacă vrea zero ambiguitate: „Ai creion, ruj, gloss sau ulei de buze în trusă…” (mai lung; alege directorul).
+- **„sau” în hook, „și” în trimitere.** „o prietenă care are creion, ruj și gloss” (caption) vs „creion, ruj sau gloss” (hook). Cele două vorbesc totuși aceleiași persoane, deci nu se contrazic; nu e nevoie de schimbare.
+- **Slide 2, titlul „caramel”.** Creionul din imagine e negru (doar vârful e caramel), uleiul e portocaliu-chihlimbar. Titlul se înțelege ca „nuanța generală”. Alt text 2 spune corect „negru” și „portocaliu”. Nu contrazice, dar dacă ChatGPT randează vârful prea închis, nu se vede „caramelul”: verificat oricum la generare.
+- **Condiție de publicare (nu de logică):** slide 4 „Ruj: Anastasia Beverly Hills” rămâne `[DE CONFIRMAT]` la Andreea (poza seamănă cu un stick de corector/contur, pe carcasă nu se citește niciun nume). Imaginea ar putea contrazice eticheta „Ruj”. Nu se publică slide 4 înainte de confirmare; dacă nu e ruj, eticheta se schimbă (fapt care vine de la ea).
+- **Decizia „combinația 1 fără ruj sau cu ruj”** din runda 1 (punctul 8 de confirmat) e acum practic rezolvată prin „sau”; poate fi scoasă din lista de decizii pentru Andreea, sau lăsată ca info.
 
 ---
 
 ## Ce am verificat și e în regulă
 
-- **„4 combinații":** coperta anunță 4, slide 2-5 sunt exact Combinația 1-4, toate diferite (caramel, Alix Avien, maro, NUO). Nu se repetă nimic între slide-uri.
-- **Ordinea creion → ruj → gloss în text:** e aceeași pe slide 3, 4, 5 (și 2, unde nu e ruj). Nu e explicată nicăieri ca „ordine de aplicare", dar nici nu e nevoie: nu se face nicio afirmație despre ea. Nu o transforma în „mai întâi creionul, apoi..." fără sursă în `knowledge/`.
-- **„Idei":** apare doar în caption și TikTok, nu contrazice slide-urile („Combinația N"), se înțelege („idee de încercat", nu „recomandare testată"). Nicio frază despre ce poartă ea. OK.
-- **Cauză → efect:** nu există „de-asta/deci"; nu sunt concluzii nedecurse.
-- **Trimiteri:** „Încă 3 → / Încă 2 → / Încă 1 →" sunt corecte; „Scrie numărul ↓" duce la comentarii, întrebarea din caption e aceeași cu cea de pe slide 5.
-- **Întrebarea:** „Care combinație ai purta? Scrie numărul" se răspunde dintr-un cuvânt („3"). Clar. Pe copertă „Care ți-ar plăcea?" e scurtă și se înțelege din context.
-- **Imagine vs text:** coperta (fără produse, buze naturale) nu contrazice textul; slide 3 și 5: ordinea din prompt (creion, ruj, gloss) = ordinea din text. Alt textele 1-5 descriu ce scrie pe imagini (cu excepția problemelor 1 și 8).
-- **Limba:** naturală, diacritice corecte (ș, ț cu virguliță), fără calc. Doar „lip oil" e englezism (vezi #1).
-- **Varianta B:** aceleași texte ca A, cu excepția ordinii de la slide 4 (#3).
+- **„4 combinații”:** coperta anunță 4; slide 2-5 sunt exact Combinația 1-4 (caramel, Alix Avien, maro, NUO), diferite între ele; niciun punct nu se repetă între slide-uri.
+- **Fir:** „combinație/combinații” pe copertă, pe titlurile slide-urilor, în întrebare, în caption și în TikTok.
+- **Cauză → efect:** nu există „de-asta/deci”; nu sunt concluzii care nu decurg din ce s-a spus.
+- **Pronume și referințe:** „le combine” (caption) se referă la creion, ruj, gloss din aceeași frază; „numărul” = numărul combinației, clar din titluri; „Care ți-ar plăcea?” (copertă) se înțelege din „4 combinații” de deasupra.
+- **Imagine vs text:** coperta (fără produse, buze naturale) nu contrazice textul; ordinea din prompturile 3-5 (creion, ruj, gloss) = ordinea din text; alt textele 1-5 descriu ce scrie pe imagini. Varianta B are aceleași texte ca A și aceeași poziționare la slide 4.
+- **Numărători:** titlul TikTok 53 de caractere (verificat); 18 / 27 / 17 / 28 de cuvinte pe slide 2-5 (verificate, cifrele numărate, săgețile nu); caption IG 4 propoziții (verificat).
+- **Limba:** naturală, diacritice corecte (ș, ț cu virguliță), fără calc. Doar „în trusă” (retușul 3) și cele de mai sus.
+- **Persoana I:** nicio afirmație despre ce poartă sau folosește ea; „idei” peste tot.
 
 ## De reparat înainte de aviz
-Punctele 1-4 (obligatorii), 5-7 (rapide), 8-10 (opționale). Reformulările nu cer fapte noi; singura decizie pentru Andreea: rămâne combinația 1 fără ruj (atunci hook-ul de la #1) sau primește un ruj (fapt lipsă din `knowledge/`).
+Nimic obligatoriu. Recomandat: retușul 1 (două puncte din TikTok, 30 de secunde) și 2 (rânduri repetate, tăiate fără fapte noi). Retușul 3 doar dacă directorul vrea.
