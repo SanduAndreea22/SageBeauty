@@ -314,3 +314,30 @@ Doar note interne: r. 3, 9, 90, 152, 232, 245 și descrierea din r. 24 a log-ulu
 
 ## Fraze la persoana I (neschimbat)
 Nicio în textele publicabile; singura, hook B (nefolosit): „Am cumpărat calendarul Sephora Favorites de cum a apărut.” — sursa `produse_incercate.md` r. 309, [DE APROBAT].
+
+---
+
+# Runda 12 (recitire punctuală: r. 3, 9, 90, 152, 232, 243, 245 + `outputs/log.md` r. 24; sursa: `preferinte.md` r. 98 și 100, „Da da la ambele”)
+
+## VERDICT: RESPINS (reparat aproape complet; rămân 2 rămășițe „[DE APROBAT]”/„poate ieși” în documentul de lucru; niciun text publicabil nu se schimbă)
+
+## Confirmat curat
+- **r. 3:** prefixul „Categoria N:” = „păstrat, aprobat de Andreea 30.09”, aceeași linie cu întrebarea aprobată; nu se mai contrazice.
+- **r. 9:** „aprobat Andreea 30.09, pe slide 5”, „Decizia luată de Andreea 30.09: pe imagine și în caption”; varianta „doar în caption” a dispărut.
+- **r. 90 (tabel slide 5):** „aprobat de Andreea 30.09: pe imagine”. **r. 152:** „pe imagine și în caption, aprobat de Andreea 30.09”.
+- **r. 232 (pct. 3):** swipe + prefix aprobate („Da da la ambele”); `[DE APROBAT]` doar pe numele exacte ale titlurilor. Corect.
+- **r. 245:** „întrebarea pe slide 5 și prefixul sunt aprobate”; rămân doar pozele reale.
+- **log.md r. 24:** descrierea („prefix aprobat 30.09”, „întrebare … pe imagine, aprobat 30.09”) și statusul („prefix și întrebarea pe slide 5 APROBATE”) coincid cu fișierul și cu `preferinte.md` r. 100. Sincron.
+- Restul (24 = 6+6+7+5, cuvinte 6/9/5/13, hook A identic, caption IG 4 unități, 2 emoji, 5 hashtag-uri, TikTok 4 hashtag-uri, fără comentariu fixat/Threads/Story/Canva, Rare Beauty confirmat, fără persoana I în textele publicabile): neschimbat, nimic stricat.
+
+## Puncte picate
+1. **r. 243 („Ce s-a schimbat în runda 3”, pct. 5).** Citat: „prefixul „Categoria N:” = păstrat, `[DE APROBAT]` (varianta strictă descrisă)”. Rămâne fără „(ulterior aprobat 30.09)”, deci un cititor îl ia drept nedecis, contra `preferinte.md` r. 100. Regulă: §1 adevăr / fișierul nu se contrazice singur. Reparație: „…= păstrat (ulterior aprobat de Andreea 30.09, „Da da la ambele”)”; „varianta strictă” se scoate.
+2. **r. 223 (Verificare, „Cuvinte pe slide”), nelistat în cerere.** Citat: „slide 5 = 13 (cu întrebarea „tot calendarul”, care poate ieși de pe imagine)”. Întrebarea a fost aprobată pe imagine; „poate ieși” contrazice decizia. Reparație: „(cu întrebarea „tot calendarul”, aprobată pe imagine 30.09)”.
+
+Minor: r. 3 zice „runda 10”, log-ul „runda 7”; aliniază numărătoarea.
+
+## Fraze la persoana I (neschimbat)
+Nicio în textele publicabile; singura, hook B (nefolosit): „Am cumpărat calendarul Sephora Favorites de cum a apărut.” — sursa `produse_incercate.md` r. 309, [DE APROBAT].
+
+## După reparație
+Editare de două propoziții (r. 243, r. 223); apoi APROBAT fără altă rundă.
