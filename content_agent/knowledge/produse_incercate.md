@@ -316,3 +316,5 @@ Total aproximativ 22–23 de produse. Părerile ei despre cele noi = necunoscute
 - [2026-09-30] Rare Beauty din calendarul Sephora Favorites = **Brow Harmony Flexible Lifting Gel** (gel de sprâncene) — confirmat de Andreea.
 
 - [2026-09-30] Andreea: nu are produse „de buget mic”; cele mai accesibile din colecția ei sunt MUP și Alix Avien (fără prețuri; doar comparativ, spusă de ea). Nu se inventează alternative ieftine.
+
+- [2026-09-30] Poze de grup pentru caruselul glow (Joi 01.10): `knowledge/poze/glow/2026-09-30-glow-produse-01..04.jpg`. Cele 5 produse, de la stânga la dreapta în -01: fondul Rare Beauty (flacon cu pompă, alb-crem mat), blush-ul Rare Beauty (mini, capac argintiu, nuanță „Hope” după Andreea), corectorul **Banana Lowlighter** (pe ambalaj, cutie/tub cu capac argintiu; Andreea: „Rodial Banana”), iluminatorul Rare Beauty lichid (capac alb rotund, gold), serul **Canopy Borealis Light** (sticlă verde-aurie cu pipetă). Poza aleasă: **-01** (toate 5 întregi, în picioare, etichete Rare Beauty/Banana Lowlighter/CANOPY vizibile). Fundalul cu model verde-alb se înlocuiește de Andreea în ChatGPT (doar fundalul, produsele nu se ating).
