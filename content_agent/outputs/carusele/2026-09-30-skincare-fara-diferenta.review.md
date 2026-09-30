@@ -1,92 +1,78 @@
-# Review verificator — carusel „5 produse de skincare după care n-am simțit nicio diferență” (2026-09-30)
+# Review verificator — carusel „5 produse de skincare după care n-am simțit nicio diferență” (2026-09-30), RUNDA 2
 
-Fișier verificat: `content_agent/outputs/carusele/2026-09-30-skincare-fara-diferenta.md`
-Contra: `verificare.md` (§1-3, 5b, 5b-IG, 5d, 6), `context/preferinte.md` (bannerul „ASCULTĂ EXACT CE CERE ANDREEA”), brief `outputs/briefuri/2026-09-30-skincare-fara-diferenta.md`, `outputs/log.md`.
+Fișier verificat: `content_agent/outputs/carusele/2026-09-30-skincare-fara-diferenta.md` (versiunea reparată)
+Contra: `verificare.md` (§1-3, 5b, 5b-IG, 5d, 6), `context/preferinte.md` (banner + test aprobat 2026-09-29), brief `outputs/briefuri/2026-09-30-skincare-fara-diferenta.md`, `tone_of_voice.md`, `outputs/log.md`, `knowledge/`.
 
 ## VERDICT: RESPINS
 
-Motive: 2 puncte picate (hook cu două propoziții, caption IG cu 6 propoziții), plus 2 afirmații false în auto-verificarea fișierului și 2 avertismente. Restul trece. Reparațiile sunt mici.
+Rundele anterioare sunt rezolvate (vezi mai jos). Rămân 2 puncte picate, ambele mici de reparat, plus 2 remarci de curățenie și 1 avertisment de decis de Andreea.
 
 ## Puncte picate
 
-1. **Hook de o singură propoziție — PICAT.** Regula: `verificare.md` §2 („un hook de o singura propozitie”) și `tone_of_voice.md` („Maxim o propozitie scurta”).
-   - Citat: „Am folosit 5 produse o lună. N-am simțit nicio diferență.” (slide 1, titlul TikTok și alt text 1). Sunt două propoziții.
-   - Brief-ul l-a numit „propoziție dublă” și l-a ales el. Regula scrisă rămâne însă încălcată, iar fișierul declară „✅ toate punctele”.
-   - Fie se reformulează într-o propoziție (brief-ul oferă alternativa „Cinci produse de skincare, o lună. Nimic nu s-a schimbat pentru mine.”, tot două propoziții), fie Andreea aprobă explicit abaterea.
-   - Notă: tipul „Confesiv” apare în notițele cursului și în banner, dar nu în tabelul din `tone_of_voice.md`. E acceptabil, dar ar trebui trecut acolo.
+1. **Hook peste testul aprobat de Andreea (~8-10 cuvinte).**
+   - Regula: `preferinte.md`, 2026-09-29 („Da, aprob testul”: coperta cu fața ei, hook ~8-10 cuvinte) și brief („hook ~8-10 cuvinte”).
+   - Citat: „5 produse de skincare, o lună întreagă: nicio diferență pe pielea mea.” = 12 cuvinte (numărat: 5, produse, de, skincare, o, lună, întreagă, nicio, diferență, pe, pielea, mea).
+   - Fișierul menționează „12 cuvinte”, dar nu spune că depășește ținta aprobată și scrie „✅ toate punctele”. Fie se scurtează (de ex. fără „întreagă”: 11; fără „pe pielea mea”: 9), fie abaterea se declară explicit și Andreea o aprobă. Alternativa în două propoziții (10 cuvinte) e în țintă, dar pică regula „o singură propoziție”, deci nu e soluție.
+   - Regula „o singură propoziție” (`verificare.md` §2, `tone_of_voice.md`) e acum ÎNDEPLINITĂ (două puncte în hook, dar o singură propoziție).
 
-2. **Caption IG 3-5 propoziții — PICAT.** Regula: `verificare.md` §2 și `instagram_carousel_prompt.md` („3-5 propozitii”). Caption-ul are 6:
-   1. „Skincare Yenges, … nicio diferență.”
-   2. „Cele 5 produse au venit din abonamentul meu BelleBox.”
-   3. „Nu iau bani … zic doar ce am simțit eu 🤍.”
-   4. „Mă așteptam să simt ceva.”
-   5. „Care skincare nu ți-a schimbat nimic? Scrie-mi produsul în comentarii 👇”
-   6. „Trimite-i-o prietenei …”
-   - Fraza 5 e de fapt două propoziții (întrebarea și cererea), deci sunt 6-7. Se comprimă (de ex. se unesc 2 și 3, sau se scoate una), păstrând întrebarea și fraza de trimitere.
+2. **Caption TikTok: 3 propoziții, regula §5b spune 1-2.**
+   - Citat: „Cinci produse de skincare, o lună, și pentru mine nicio diferență. Care skincare nu ți-a schimbat nimic? Scrie-mi produsul în comentarii.”
+   - Sunt 3 propoziții. Am numărat identic cu runda 1, unde „întrebarea + cererea” la IG au fost socotite două propoziții. Brief-ul permite „1-2 propoziții + întrebarea de final”, deci e o zonă gri, dar regula scrisă în `verificare.md` e 1-2. Fix simplu: se unește întrebarea cu cererea, ca la IG („Care skincare nu ți-a schimbat nimic (scrie-mi produsul în comentarii)?”).
 
-3. **Auto-verificare falsă: „Cuvântul-fir «produse» pe copertă, slide 2, 4, 5”.** Regula: §3 Firul („acelasi cuvant pe tot setul”).
-   - Textul de pe slide 2 („Cele 5, o lună: / Yenges … / Părerea mea: nu simt vreo diferență →”) nu conține cuvântul „produse”.
-   - Slide 5 are „skincare” în întrebare (cuvântul „produsul” apare doar în „Scrie-mi produsul”).
-   - Firul real funcționează prin „5” / „o lună”, dar afirmația din fișier e inexactă.
-   - De corectat afirmația, sau de adăugat „produse” pe slide 2 (de ex. „Cele 5 produse, o lună:”, +1 cuvânt, rămâne 30).
+## Remarci de curățenie (nu blochează singure, de reparat odată cu rest)
 
-4. **Numărători greșite în fișier** (neesențial, dar „Verificare ✅” trebuie să fie exactă):
-   - Slide 5 e notat „12 cuvinte”. Real: „Care skincare nu ți-a schimbat nimic?” (6) + „Scrie-mi produsul în comentarii ↓” (4) = **10**.
-   - Titlul TikTok e notat „51 de caractere”. Real: „5 produse, o lună. N-am simțit nicio diferență.” = **47**. Sub limita de ~60, dar cifra e greșită.
-   - Slide 2 = 29, slide 3 = 20 și slide 4 = 25 sunt corecte.
+- Antetul fișierului spune „**Status: draft, runda 1**”; versiunea e runda 2.
+- Secțiunea Verificare și antetul spun încă „urmează re-verificarea”; se actualizează după acest verdict.
 
-## Avertismente (nu blochează, de decis de Andreea/orchestrator)
+## Avertisment (de decis de Andreea)
 
-- **Cifra 17 din 25 (slide 3):** `analiza_ten.md` pune analiza Focuskin la 14 sept. 2025, adică cu un an în urmă. „Tenul meu chiar duce lipsă de apă, 17 din 25 la analiză.” la prezent poate induce în eroare. Cifrele sunt aprobate pentru public (2026-09-25), deci nu e invenție; propun doar să se decidă dacă se adaugă „la analiza mea” fără prezent absolut.
-- **Auto-verificarea se contrazice:** spune „Nu spune de unde sunt produsele”, dar caption-ul spune „din abonamentul meu BelleBox”. Sursa există (`produse_incercate.md`, `profilul_meu.md`, confirmat 2026-09-29), deci e în regulă. Textul din secțiunea Verificare trebuie doar aliniat. Cutia/luna rămâne [DE CONFIRMAT] și nu apare nicăieri.
+- **Slide 3, „tenul meu duce lipsă de apă: 17 când optimul e 25, la analiza tenului.”**
+  - Cifrele sunt în `analiza_ten.md` (hidratare 17, optim 25, aprobate pentru public 2026-09-25), deci nu sunt inventate.
+  - Analiza e din 14 sept. 2025 (acum un an), iar textul e la prezent, fără dată. Fișierul o semnalează deja.
+  - „17 când optimul e 25” e puțin eliptic (fără „din”). Îl lasă corectorul de logică să judece.
+
+## Verificarea rezolvării problemelor din runda 1
+
+1. Hook o singură propoziție: REZOLVAT (o propoziție, cu „skincare”). Rămâne doar problema de lungime de la punctul 1 de mai sus.
+2. Caption IG 3-5 propoziții: REZOLVAT. Numărat: (1) „5 produse de skincare (…) nicio diferență.” (2) „Toate cinci au venit … 🤍.” (3) „Nu zic că sunt produse proaste, zic doar …” (4) „Care skincare nu ți-a schimbat nimic (scrie-mi …)?” (5) „Trimite postarea unei prietene …”. Total 5. Se termină cu întrebarea + fraza de trimitere.
+3. Cuvântul-fir: REZOLVAT. „produse” apare pe copertă, slide 2 („Cele 5 produse, o lună:”), slide 4; „skincare” pe copertă, slide 5 și în caption. Afirmația din fișier e acum exactă.
+4. Numărători greșite: REZOLVAT (vezi mai jos).
+5. Avertisment BelleBox: aliniat. Sursa există (`profilul_meu.md`, `despre_mine.md`; „au venit din abonament” spus de Andreea 2026-09-29). Cutia/luna rămâne [DE CONFIRMAT] și nu apare nicăieri. „Zic doar ce am simțit eu” e acum listat cu [DE APROBAT].
+
+## Numărători (refăcute de mine, toate corecte în fișier)
+
+- Slide 1: hook 12 (corect notat) + „Și ție ți s-a întâmplat?” 5 (Și, ție, ți, s-a, întâmplat) = 5. Corect.
+- Slide 2: 5 („Cele 5 produse, o lună:”) + 19 (3+5+3+4+4) + 6 („Părerea mea: n-am simțit nicio diferență”, săgeata nu se numără) = **30**. Corect, la plafon. Lista e în ordinea produselor din imagine (1→5).
+- Slide 3: 3 + 14 + 6 = **23**. Corect.
+- Slide 4: 6 + 4 + 8 = **18**. Corect.
+- Slide 5: 6 + 4 = **10**. Corect.
+- Titlu TikTok „5 produse de skincare, o lună: nicio diferență la mine.” = **55 de caractere** (sub ~60). Corect. Varianta alternativă „5 produse, o lună. N-am simțit nicio diferență.” = **47**. Corect.
+- Caption IG: 5 propoziții, 5 hashtag-uri, 2 emoji (🤍, 👇). Corect. TikTok: 4 hashtag-uri, corect.
 
 ## Ce TRECE (verificat)
 
-- **Nerepetarea hook-urilor:** OK. În `log.md` ultimele două sunt „Specific + contrast” (Collab YSL, 29.09) și „contrast/poveste” (baby pink, 29.09), iar înainte de ele „curiozitate” (sprâncene). „Confesiv” nu a mai fost folosit. Formularea nu apare în lista publicată din brief/banner (pct. 8). Rândul din log există (draft).
-- **Adevăr / persoana I:** toate frazele au sursă sau marcaj.
-  - „cam o lună” și „nu simt vreo diferență” au sursa în `produse_incercate.md`, 2026-09-29.
-  - „Mă așteptam să simt ceva.” e confirmată de Andreea, conform brief-ului.
-  - „Nu iau bani…” are sursa în `despre_mine.md`.
-  - BelleBox are sursa în `produse_incercate.md`.
-  - Trei fraze marcate corect [DE APROBAT]: formularea slide 4, fraza IG de deschidere, fraza de trimitere.
-  - Nu apar note, prețuri, ingrediente, „proaste/degeaba”, „recumpăr” sau „le-am cumpărat”.
-- **Retenție:** slide 2 dă răspunsul complet și „→”, motivul de swipe e livrat pe slide 3. Întrebarea scurtă e pe copertă. Re-hook la mijloc.
-- **Imagini:**
-  - Fiecare slide are imagine reală. Compozițiile sunt diferite (prim-plan → frontal → macro → flat lay → cadru mediu).
-  - Prompturile sunt complete și gata de lipit în conversație NOUĂ. Nu există „corectură”, „editare”, „păstrează imaginea”, Canva sau [POZA MEA].
-  - Toate au „o singură imagine, nu colaj”, 4:5, realism/pori și blocul de fidelitate a feței.
-  - Produsele sunt cele reale (poza de referință există), interdicție de coduri/texte inventate, fiecare o dată, fără mână.
-  - Hainele diferă (verde salvie / alb-crem+taupe / gri-mauve). Fără pulover bordo sau cămașă bej din Collab, fără eyeliner grafic.
-  - Diacritice corecte în tot textul de pe imagini.
-- **Bannerul preferinte.md:**
-  - Prompt complet de fiecare dată — OK.
-  - Fără Canva — OK.
-  - Fără Threads/Story/reel — OK.
-  - Nu a decis în locul ei — OK.
-  - Hook-uri nerepetate — OK.
-- **5b TikTok:** titlu hook scurt, caption 2 propoziții, 4 hashtag-uri, sunet fără titlu inventat, comentariu fixat fără rândul „Toate notele mele sunt pe IG” (corect: nu e „Dau note”).
-- **5b-IG:**
-  - Prima frază are cuvinte-cheie reale (Yenges, Skincyclopedia, Skin Sorbet) în vocea ei.
-  - Fraza de trimitere există (cere trimiterea, nu cumpărarea).
-  - Alt text pentru toate cele 5 imagini.
-  - Coperta cu fața ei.
-- **Hashtag-uri și emoji:** 5 hashtag-uri IG, 2 emoji în caption. OK.
-- **§5d:** „După publicare: verifică dacă descrierea a apărut…” există.
-- **Abateri față de regulile standard** (5 slide-uri, fără split greșit/corect, fără rezumat): consemnate în fișier și cerute de Andreea (max 4-5), deci acceptate.
+- **Nerepetarea hook-urilor:** „Confesiv” nu apare în log înainte de 30.09; ultimele două sunt contrast/poveste și Specific + contrast; formularea nu e în lista din brief. Notă: „Confesiv” lipsește din tabelul `tone_of_voice.md` (fișierul o semnalează deja; de trecut acolo).
+- **Adevăr / persoana I:** toate frazele au sursă sau `[DE APROBAT]`. „cam o lună întreagă” și „nu simt vreo diferență” → `produse_incercate.md` (2026-09-29); „Mă așteptam să simt ceva” → confirmată (brief, actualizare 2026-09-29); „Nimeni nu mă plătește să spun ce spun”, „Nu le dau note”, „Nu zic că sunt produse proaste”, „zic doar ce am simțit eu”, prima frază IG, fraza de trimitere, formularea hook-ului într-o propoziție → `[DE APROBAT]` (marcate). Nu apar note, prețuri, ingrediente, „recumpăr”, „le-am cumpărat/primit”, „colaborare”, Canva, Threads, Story.
+- **Retenție:** slide 2 = răspuns complet + „→”, livrat pe slide 3; întrebarea scurtă pe copertă; re-hook la mijloc.
+- **Imagini:** prompturi complete, gata de lipit într-o conversație nouă, fără corectură/editare; „o singură imagine, nu colaj”, 4:5, realism/pori, bloc de fidelitate pe slide 1/3/5; produsele reale cu interdicție de coduri/texte inventate, fiecare o dată, fără mână; compoziții diferite; haine diferite (verde salvie / alb-crem / gri-mauve), fără eyeliner grafic; diacritice corecte.
+- **TikTok:** titlu scurt, sunet fără titlu inventat, comentariu fixat fără rândul „Toate notele mele…” (corect).
+- **5b-IG:** cuvinte-cheie reale în prima frază, fraza de trimitere, alt text pe toate cele 5 imagini, coperta cu fața ei.
+- **§5d:** amintirea „după publicare” există.
+- **Abateri** (5 slide-uri, fără greșit/corect, fără rezumat): consemnate, cerute de Andreea.
 
 ## Fraze la persoana I și sursa
 
-- „Am folosit 5 produse o lună.” / „Cele 5, o lună:” / „după o lună” → `produse_incercate.md` (2026-09-29, „cam o lună”). OK
-- „N-am simțit nicio diferență” / „Părerea mea: nu simt vreo diferență” / „n-am simțit nimic” → `produse_incercate.md`. OK
-- „tenul meu chiar duce lipsă de apă, 17 din 25 la analiză” → `analiza_ten.md` (cifre aprobate; analiză din 09.2025, vezi avertismentul). OK
-- „Mă așteptam să simt ceva.” → confirmată de Andreea (brief, actualizare 2026-09-29). OK
-- „Fără note.” → `produse_incercate.md`. OK
-- „Nu iau bani ca să spun că-mi place.” → `despre_mine.md`. OK
-- „Cele 5 produse au venit din abonamentul meu BelleBox.” → `produse_incercate.md` (2026-09-29). OK. Cutia/luna: [DE CONFIRMAT].
-- „Nu zic că sunt produse proaste.” / „Zic doar că eu, după o lună, n-am simțit nimic.” → **[DE APROBAT]**
-- Fraza IG de deschidere → **[DE APROBAT]**
-- „Trimite-i-o prietenei care cumpără skincare după fiecare recomandare.” → **[DE APROBAT]** (neaprobată explicit până acum)
-- „Zic doar ce am simțit eu” (caption IG, fraza 3) → sursa = părerea ei. Nu e în lista din fișier, de adăugat. **[DE APROBAT]** ca formulare.
+- Hook „5 produse de skincare, o lună întreagă: nicio diferență pe pielea mea.” (copertă, alt text 1) și titlu TikTok „…nicio diferență la mine.” → sursă `produse_incercate.md`; formularea **[DE APROBAT]**.
+- „o lună” / „după o lună” → `produse_incercate.md` (2026-09-29). OK
+- „n-am simțit nicio diferență” (slide 2, comentariu fixat) → `produse_incercate.md`. OK
+- „tenul meu duce lipsă de apă: 17 când optimul e 25” → `analiza_ten.md` (aprobat 2026-09-25; vezi avertismentul). OK
+- „Deci mă așteptam să simt ceva.” → confirmată de Andreea (2026-09-29). OK („Deci” = conector)
+- „Nu le dau note.” → **[DE APROBAT]** ca formulare (sens din `produse_incercate.md`)
+- „Nimeni nu mă plătește să spun ce spun.” (slide 4, caption) → **[DE APROBAT]**
+- „Toate cinci au venit din abonamentul meu BelleBox.” → `produse_incercate.md` / `profilul_meu.md` + Andreea 2026-09-29. OK. Cutia/luna **[DE CONFIRMAT]**
+- „Nu zic că sunt produse proaste.” / „zic doar ce am simțit eu” → **[DE APROBAT]**
+- Prima frază IG și fraza de trimitere → **[DE APROBAT]**
 
-## Pași rămași după reparare
-Re-verificare rapidă a punctelor 1-4, apoi corector-logica (CLAR/NECLAR; §6, încă neexecutat) și avizul directorului.
+## Pași rămași
+
+Se reparează punctele 1-2 (și curățenia), apoi re-verificare rapidă, corector-logica (CLAR/NECLAR, §6, încă neexecutat) și avizul directorului.
