@@ -231,3 +231,5 @@ Ritm 4-5 postari/saptamana; 6 postari + personala propuse initial. Facute: #6 (2
 - **BRIEF SCRIS (director, 2026-09-30) pentru Vi 02.10 „combinații de buze”: `content_agent/outputs/briefuri/2026-10-02-combinatii-buze.md`** (carusel 5 slide-uri: copertă cu fața ei + 4 combinații, câte una pe slide; hook propus A „Creion, ruj, gloss: 4 combinații din trusa mea.” `[DE APROBAT]`; poze NUO primite; combinații finale: 1 Caramel [idee], 2 Alix Avien [a ei, înlocuiește „roz intens Douglas”], 3 Maro [a ei, o folosește], 4 Trio NUO; rămân [DE CONFIRMAT] doar nuanțele, dacă vrea să le scrie).
 
 - **Calendar Sephora (Andreea, 2026-09-30):** a trimis 16 poze cu produsele din calendar (`produse_incercate.md`, secțiunea „Calendar Sephora”). Idei posibile, doar la cererea ei: „Ce am găsit în calendar” (fără note), apoi „Dau note” pe produsele pe care le încearcă. Nimic notat/testat încă.
+
+- **APROBAT (Andreea, 2026-09-30): Luni 05.10 = „Ce am găsit în calendar”** (Sephora Favorites, cumpărat de ea de cum a apărut; fără note, fără prețuri; produsele din pozele 1–21). Carusel în categorii (ten/skincare, machiaj, păr/corp). Brief: director.
