@@ -193,3 +193,5 @@ Verificare: ✅ punctele obligatorii din review (2) și logică (1-4) și cele m
 **După publicare:** verifică dacă descrierea a apărut și pe TikTok, și pe Instagram. La ~48h (04.10) trimite capturile (IG: spectatori, % non-urmăritori, trimiteri, salvări; TikTok: fotografii văzute din 5, secunde pe vizualizare, comentarii cu număr, salvări).
 
 **Pasul următor (unul singur):** re-verificarea rapidă (verificator + corector de logică) pe runda 2, apoi avizul final al directorului.
+
+**CONFIRMAT de Andreea (2026-09-30):** în `buze-03`, stânga = Tarte, mijloc = ruj Charlotte Tilbury, **ultimul (caramel) = ruj Anastasia Beverly Hills** → „Ruj: Anastasia Beverly Hills” (slide 4) e corect; `[DE CONFIRMAT]`-ul de la punctul 1 e rezolvat, slide 4 se poate publica. Rămân `[DE APROBAT]`: formulările, haina kaki, varianta A/B.
