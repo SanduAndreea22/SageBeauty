@@ -184,6 +184,16 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
 - **Pilonii de conținut (curs, Ziua 2):** Educație → Culise/conexiune → Dovadă → Valori. Fiecare item din plan are pilonul
   lui; planul nu stă doar pe Educație — conexiunea (culise + postările personale) construiește încrederea în ea ca persoană.
   Toți cei 4 piloni au reguli mai jos (Culise în categoria Rutina/culise).
+- **Funcția de încredere a fiecărei postări** (curs 30.09, regulă aprobată: „fă reguli din toate”) — directorul o scrie în brief ca o întrebare cu răspuns:
+  Educație → *ce învață omul?* · Culise → *ce proces vede?* · Dovadă → *ce rezultat observă?* · Valori → *ce înțelege
+  despre ea?* Dacă întrebarea nu are răspuns clar, postarea nu e gata.
+- **Structura săptămânii (pentru planurile noi)** (curs 30.09, regulă aprobată: „fă reguli din toate”) — cursul are 7 zile; la ea sunt 4-5 postări, așa că planul
+  acoperă rolurile, nu zilele fixe: **autoritate** (Educație/Dovadă) · **conexiune** (Culise sau postarea personală) ·
+  **schimbarea perspectivei** (mit / insight — pilon Valori) · **interactiv** (o alegere: „natural sau definit?”) ·
+  **valori**. „Conversie” la ea = acțiunea de încredere (urmărește / salvează / Glow Diary), nu vânzare. Planul aprobat
+  acum nu se schimbă; structura se aplică de la planul următor.
+- **Refolosirea conținutului** (curs 30.09, regulă aprobată: „fă reguli din toate”): se refolosește **materialul** (fapte, cifre, poze reale, produse din
+  `produse_incercate.md`) în alt pilon/format, nu ideea principală — regula de nerepetare (`verificare.md` §2) rămâne.
 - **Pilonul Valori** (curs 30.09, regulă aprobată: „fă reguli din toate”) — arată cum gândește ea și ce susține; atrage oamenii compatibili:
   - **Valorile ei** (deja în `brand.md`/postări): fără sponsorizări, cu banii ei, păreri sincere, testat pe pielea ei,
     „o notă mică nu înseamnă un produs prost”. **Se repetă** — repetarea creează identitate.

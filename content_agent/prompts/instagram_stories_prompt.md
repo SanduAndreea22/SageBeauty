@@ -3,6 +3,9 @@
 > **Reguli din curs (aprobate de Andreea 2026-09-30: „fă reguli din toate”):** hook-urile (tipuri, formula, alegerea finală,
 > poziție nu atac) din `tone_of_voice.md`; structura hook → valoare → re-hook → payoff → o singură acțiune; pilonul conținutului de la care pornești
 > (Educație / Culise / Dovadă / Valori) cu regulile lui din `content_strategy.md`; verificarea din `verificare.md` §1–§2.
+> **Story „picant”, nu banal** (curs 30.09): problemă recognoscibilă, opinie clară, dovadă cu context, interacțiune
+> relevantă — niciodată „bună dimineața”/cafea fără context sau înainte/după fără poveste. **CTA = un pas simplu:** „Scrie-mi…”,
+> o alegere („natural sau definit?”). Story Instagram rămâne oprit (decizia 27.09) — regula se aplică doar dacă Andreea îl cere.
 > Sursa: `knowledge/curs/notite.md`. Regula „nimic inventat” rămâne mai presus de orice formulă.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**

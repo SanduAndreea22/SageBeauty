@@ -257,3 +257,24 @@ creează identitate · respectul păstrează conversația deschisă.
 Adaptat pentru ea: valorile ei deja scrise — fără sponsorizări, cumpărat cu banii ei, păreri sincere, o notă mică nu înseamnă
 un produs prost, testat pe pielea ei. Opinia ei vine doar din ce a spus ea (`[PAREREA MEA]` altfel). Fără atac la mărci sau
 la alte creatoare.
+
+## 2026-09-30 — Integrare + început Ziua 3 (funcția de încredere, sistem repetabil, săptămâna, Story)
+
+Poze: `2026-09-30-functie-de-incredere.jpg`, `-ziua-3-agenda.jpg`, `-prompturi-chatgpt-1.jpg`, `-prompturi-chatgpt-2.jpg`,
+`-sistem-repetabil.jpg`, `-structura-saptamanala-1.jpg`, `-structura-saptamanala-2.jpg`, `-story-banal-picant.jpg`, `-cta-story.jpg`.
+
+**Fiecare postare are o funcție de încredere:** Educație → ce învață omul? · Culise → ce proces vede? · Dovadă → ce rezultat
+observă? · Valori → ce înțelege despre tine?
+**Ziua III (agenda):** Pilonul V — gestionează obiecțiile înainte să apară · VI — conținutul de conversie · VII — conținutul care
+deschide conversații în DM · tactici psihologice de conversie. (Slide-urile lor vin mâine.)
+**Prompturi ChatGPT (din curs):** (1) postare de autoritate din povestea unui client (situația inițială → proces → rezultate) ·
+(2) postare care demontează un mit (mitul / adevărul / de ce contează) · (3) postare din culise despre proces, în pași
+concreți, fără să oferi totul gratuit · (4) testimonial → postare de conversie cu CTA subtil. Adaptate pentru ea în
+`prompturi_ziua2.md` (doar 2 și 3 — ea nu are clienți, testimoniale sau ofertă).
+**Transformarea conținutului într-un sistem repetabil:** 1) planifică materialele ca un funnel (de la conștientizare la
+cumpărare) · 2) refolosește conținutul (nu crea totul de la zero zilnic) · 3) calendar cu o structură săptămânală clară.
+**Structura săptămânală din curs:** Luni autoritate · Marți conexiune · Miercuri schimbarea perspectivelor · Joi conversie ·
+Vineri interactiv · Sâmbătă + Duminică valori.
+**Story banal vs. „picant”:** banal = „Bună dimineața” fără context, cafea și muzică, before & after fără poveste, „locuri
+disponibile”; picant = problemă recognoscibilă, opinie clară, dovadă cu context, interacțiune relevantă.
+**CTA în Story:** un pas simplu — „Scrie-mi […]”, „Ce rezultat preferi: natural sau definit?”, „Vrei să îți spun ce variantă ți s-ar potrivi?”.
