@@ -240,3 +240,20 @@ Adaptat pentru ea (nu are clienți): **propriul rezultat** = cifrele ei (analiza
 o lună: nicio diferență”, cât ține fondul până la prânz; **procesul repetat** = metoda ei constantă (cu banii ei, o lună pe
 ten gras, notă) — aceeași în fiecare review; **rezultatul altcuiva** doar dintr-un comentariu/mesaj real, cu acordul persoanei.
 Dovada vizuală = doar poze reale ale ei / capturi reale (ex. analiza tenului) — o imagine generată cu AI nu e dovadă.
+
+## 2026-09-30 — Ziua 2: Treapta 4 — Valori și opinie
+
+Poze: `2026-09-30-valori-ce-sustii.jpg`, `-valori-tipuri-postari.jpg`, `-valori-pozitie-nu-atac.jpg`, `-valori-polarizare-sanatoasa.jpg`.
+
+**Valorile arată ce susții:** publicul înțelege cum gândești · atragi oameni compatibili · te diferențiezi prin perspectivă.
+**Trei tipuri de postări:** care demontează mituri (greșeli frecvente și de ce îi țin pe loc) · comparative (diferența dintre ce fac
+cei care se chinuie și cei care reușesc — „Eu fac asta greșit”) · insight-uri avansate (mai adânc decât sfaturile de suprafață —
+„Nu am mai auzit niciodată explicat așa”).
+**O poziție clară nu cere atac:** atac = „Cine face asta greșește”, „Doar metoda mea funcționează”, „Ceilalți nu înțeleg”;
+poziție = „Eu aleg această abordare pentru că…”, „Nu recomand asta când…”, „Pentru clientul meu contează…”.
+**Polarizarea sănătoasă selectează:** unii nu se vor regăsi · publicul potrivit se recunoaște mai repede · repetarea valorilor
+creează identitate · respectul păstrează conversația deschisă.
+
+Adaptat pentru ea: valorile ei deja scrise — fără sponsorizări, cumpărat cu banii ei, păreri sincere, o notă mică nu înseamnă
+un produs prost, testat pe pielea ei. Opinia ei vine doar din ce a spus ea (`[PAREREA MEA]` altfel). Fără atac la mărci sau
+la alte creatoare.

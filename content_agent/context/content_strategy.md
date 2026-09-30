@@ -183,7 +183,16 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   nenegociabil (fără sponsorizări, cu banii ei), corecțiile/greșelile reale și lecția lor.
 - **Pilonii de conținut (curs, Ziua 2):** Educație → Culise/conexiune → Dovadă → Valori. Fiecare item din plan are pilonul
   lui; planul nu stă doar pe Educație — conexiunea (culise + postările personale) construiește încrederea în ea ca persoană.
-  Regulile pentru Valori vin când Andreea trimite slide-urile lor.
+  Toți cei 4 piloni au reguli mai jos (Culise în categoria Rutina/culise).
+- **Pilonul Valori** (curs 30.09, regulă aprobată: „fă reguli din toate”) — arată cum gândește ea și ce susține; atrage oamenii compatibili:
+  - **Valorile ei** (deja în `brand.md`/postări): fără sponsorizări, cu banii ei, păreri sincere, testat pe pielea ei,
+    „o notă mică nu înseamnă un produs prost”. **Se repetă** — repetarea creează identitate.
+  - **Forme:** mit demontat (de ce greșeala te ține pe loc) · comparativ (ce se face des vs. ce face ea, fără rușinare:
+    „dacă faci și tu asta, nu ești singura”) · insight mai adânc decât sfatul de suprafață (din cifrele/testele ei).
+  - **Poziție, nu atac:** „Eu aleg asta pentru că…”, „Nu recomand asta când…”, „Pentru mine contează…” — niciodată
+    „cine face asta greșește”, „doar așa merge”, fără atac la mărci, produse sau alte creatoare.
+  - **Opinia e doar a ei:** din ce a spus ea; lipsește → `[PAREREA MEA: …]`, nu se completează.
+  - E în regulă ca unii să nu se regăsească; tonul rămâne respectuos, ca discuția din comentarii să rămână deschisă.
 - **Pilonul Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”) — arată că metoda ei (testat cu banii ei, pe ten gras, o perioadă reală) dă rezultate:
   - **Surse, la ea:** propriul rezultat (cifrele din `analiza_ten.md`, cât a ținut un produs, „o lună, nicio diferență”) ·
     procesul repetat (aceeași metodă în fiecare review) · rezultatul altcuiva **doar** din comentariu/mesaj real, cu acord.
