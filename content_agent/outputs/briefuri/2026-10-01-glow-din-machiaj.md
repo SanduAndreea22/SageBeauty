@@ -34,17 +34,13 @@ Cu aceste 5 produse, în această ordine, machiajul îmi iese cu glow, cum îmi 
 
 **Idee principală ≠ 30.09** (skincare fără nicio diferență): azi e o **rutină de machiaj în ordine**, care începe cu un ser. Fără cifra **17/25**. Legătura cu ieri se pomenește doar dacă ea vrea (și fără a critica cele 5 produse de ieri).
 
-## Hook — 3 variante noi + alegerea mea
+## Hook — FINAL, ales și aprobat de Andreea (2026-09-30)
+
+**„Glow-ul meu: de la ser până la iluminator, în ordine.”** (10 cuvinte, o propoziție; tip **Curiozitate**: promite ce e între ser și iluminator și livrează pe slide 2). Nu mai există variante alternative (A/B au căzut). Se folosește **identic** pe copertă, în titlul TikTok, în alt text 1 și în prima frază din caption-ul IG (fără reformulări).
 
 Hook-uri deja folosite (din `log.md` + postări; nu se repetă formularea/tema): exfolierea zilnică (mit contrazis) · fondul care se topește până la prânz (identificare/curiozitate) · „nu te lua după cod” (detaliu concret) · „Waterproof nu înseamnă ce crezi” / waterproof B (mit / adresare directă) · pudra de fixare doar pe frunte (detaliu) · „Rutina corectă de sprâncene are 3 pași…” (curiozitate) · „O notă mică nu înseamnă un produs prost.” (mit contrazis) · „Am cerut baby pink. Am primit roșu.” (contrast/poveste) · „Același fond de ten YSL: eu îi dau 9, ea 7.” (Specific + contrast) · **30.09: „5 produse de skincare, o lună: nicio diferență la mine.” (Confesiv)**. **Ultimele două tipuri (Confesiv, Specific + contrast), „nicio diferență” și „nu din skincare” nu se folosesc azi.**
 
-| # | Hook (o propoziție) | Tip (`tone_of_voice.md` / Hook Lab) | Note |
-|---|---|---|---|
-| **A (ALEGEREA MEA)** | **„Adevărul despre machiajul meu glowy: începe cu un ser.”** (9 cuvinte) | **Adevărul despre X** (nou în log) | Surpriza e reală: ordinea ei confirmată începe cu serul (skincare), apoi machiajul. Perspectiva ei („meu”), nu o lege. Se livrează imediat pe slide 2 (lista în ordine). `[DE APROBAT]` |
-| B | „Glow cum îmi place mie: 5 produse, în ordine.” (9 cuvinte) | Detaliu concret + preferința ei | Folosește exact ideea ei de „glow cum îmi place mie”; „5” doar dacă rămân 5 produse. `[DE APROBAT]` |
-| C | „Glow-ul meu: de la ser până la iluminator, în ordine.” (10 cuvinte) | Curiozitate (ce e între ele) | Rezervă, mai puțin specific decât A. `[DE APROBAT]` |
-
-Hook-ul și ultimul slide promit același lucru (glow-ul din acest machiaj). Executantul recitește doar coperta și slide-ul 4. Fără „glow up”/„self-care” fără detaliu concret.
+Hook-ul e livrat: slide 2 arată cele 5 produse numerotate, de la ser la iluminator, în ordine (fond, concealer, blush între ele), iar slide 3 arată rezultatul. Hook-ul și ultimul slide promit același lucru (glow-ul din acest machiaj). Executantul recitește doar coperta și slide-ul 4. Fără „glow up”/„self-care” fără detaliu concret.
 
 ## Produse (FIXATE de Andreea, 2026-09-30) și ordinea rutinei ei
 
@@ -55,7 +51,7 @@ Sursă: `produse_incercate.md`, secțiunea „Adăugat 2026-09-30”. Rutina ei 
 | 1 | **Ser Canopy Borealis Light Brightening Brilliance Serum** | **Skincare după brand** (luminozitate / ton uniform; sursă publică: canopybeauty.co.uk, Skincarisma); pe ambalaj scrie „pentru glow”; Andreea a confirmat că îi dă glow | poza |
 | 2 | **Fond de ten Rare Beauty** | Rare Beauty True to Myself, **2 Fair Warm** (captură de pe site-ul magazinului, 2026-09-29); numele oficial: „fond de ten mat natural rezistent” | poza + nuanța confirmată pentru acest look |
 | 3 | **Concealer Rodial Banana** (= Rodial Banana Lowlighter, cum îl are notat) | Nota ei din 2026-09-23: se aplică ușor, textură cremoasă (fără cifra) | poza |
-| 4 | **Blush Rare Beauty** | Rare Beauty blush e pe lista ei (preț nu se folosește). **Andreea nu știe nuanța și tipul**; se citesc din poză | poza (din ea se citesc nuanța și tipul; nu le ghicim) |
+| 4 | **Blush Rare Beauty „Hope”** (Soft Pinch Liquid Blush, după nume) | Rare Beauty blush e pe lista ei (preț nu se folosește). Numele „Hope” = nuanța, după nume (`produse_incercate.md`, 2026-09-30); Andreea nu știe tipul, deci „Soft Pinch Liquid” e după nume | poza confirmă nuanța și linia (nu descriem nimic în plus din memorie) |
 | 5 | **Iluminator Rare Beauty — LICHID** | Confirmat de Andreea (2026-09-30): **lichid**; linia probabilă **Positive Light Liquid Luminizer** (`produse_incercate.md`) | poza (confirmă linia și nuanța) |
 
 - **Ordinea din slide = ordinea de mai sus** (ser → fond → concealer → blush → iluminator), confirmată de ea.
@@ -76,7 +72,7 @@ Executantul scrie textele și prompturile. **Compoziții diferite:** față → 
 
 | # | Rol | Ce conține (limite) | Imagine |
 |---|---|---|---|
-| 1 | **Coperta / HOOK** | Hook-ul ales (A) + mic, jos, întrebarea scurtă (ex. direcție: „Tu cu ce începi?”) `[DE APROBAT]` | **O singură față: Andreea**, prim-plan, privire spre cameră, **glow vizibil, intens dar credibil** pe pomeți/nas/sub ochi (nu „gras”, nu airbrushed, pori și textură reale). Fără produse |
+| 1 | **Coperta / HOOK** | Hook-ul final, exact: „Glow-ul meu: de la ser până la iluminator, în ordine.” + mic, jos, întrebarea scurtă (ex. direcție: „Tu cu ce începi?”) `[DE APROBAT]` | **O singură față: Andreea**, prim-plan, privire spre cameră, **glow vizibil, intens dar credibil** pe pomeți/nas/sub ochi (nu „gras”, nu airbrushed, pori și textură reale). Fără produse |
 | 2 | **Răspunsul complet + motiv de swipe** (max ~25-30 cuvinte) | Titlu scurt + **cele 5 produse în ordine, numerotate 1-5** (nume scurte, exacte de pe ambalaj, ca să încapă în 30) + săgeată spre slide 3 („cum îmi iese”). Nicio propoziție despre efecte | **Cele 5 produse reale**, aliniate frontal, la nivelul ochilor, **fără față, fără mână**; referințe = pozele ei |
 | 3 | **RE-HOOK (mijloc): rezultatul împreună** | Rezultatul pe ansamblu, cu vocea ei: acest machiaj, cu aceste produse, iese cu glow, **glow cum îmi place mie, intens** (sursă: notele ei, „acel glow intens pe care îl caut”; formularea = `[DE APROBAT]`). Fără efecte per produs, fără cifre, fără note | **O singură față**, **macro pe pometele și sub ochi**, alt cadru decât coperta, lumină laterală ca să se vadă glow-ul. Fără produse |
 | 4 | **ÎNCHEIERE / întrebare** | Întrebarea de final (mai jos), într-un singur loc | **O singură față**, cadru mediu, relaxat, altă haină și altă lumină decât 1 și 3; fără produse în mână |
@@ -107,8 +103,8 @@ Executantul scrie textele și prompturile. **Compoziții diferite:** față → 
 
 ## Platforme și creștere IG (plan aprobat 2026-09-29, fără comentariul fixat)
 
-1. **TikTok (photo mode):** titlu = **„Ce folosesc ca să am machiaj glowy”** (titlul aprobat de ea, 34 de caractere; hook-ul rămâne pe copertă). Caption 1-2 propoziții + întrebarea. 3-5 hashtag-uri. Sunet: calm, în trend, volum mic. **Fără comentariu fixat.**
-2. **Instagram feed:** caption 3-5 propoziții, **prima frază cu cuvinte-cheie reale** (ex. „machiaj glowy”, „iluminator”, „ser”, „glow”), în vocea ei; se termină cu întrebarea + fraza de trimitere. **Max 5 hashtag-uri**, 2-3 emoji. **Alt text la fiecare slide.** Coperta cu fața ei = prioritate.
+1. **TikTok (photo mode):** titlu = **hook-ul final, identic cu coperta: „Glow-ul meu: de la ser până la iluminator, în ordine.”** (~53 de caractere, sub 60). „Ce folosesc ca să am machiaj glowy” (titlul postării în plan) rămâne ca **prima propoziție din caption-ul TikTok / cuvinte-cheie**, ca să se găsească la căutare. Caption 1-2 propoziții + întrebarea. 3-5 hashtag-uri. Sunet: calm, în trend, volum mic. **Fără comentariu fixat.**
+2. **Instagram feed:** caption 3-5 propoziții, **prima frază cu cuvinte-cheie reale** (ex. hook-ul final sau „Ce folosesc ca să am machiaj glowy”; „iluminator”, „ser”, „glow”), în vocea ei; se termină cu întrebarea + fraza de trimitere. **Max 5 hashtag-uri**, 2-3 emoji. **Alt text la fiecare slide.** Coperta cu fața ei = prioritate.
 3. Ambele: fără Threads, fără Story.
 
 ## De evitat
@@ -124,28 +120,29 @@ Executantul scrie textele și prompturile. **Compoziții diferite:** față → 
 
 - „Serul îmi dă glow” / cele 5 produse îi dau glow → confirmat de Andreea (2026-09-30, `produse_incercate.md`); mesajul e pe ansamblu, nu pe produs.
 - „Glow cum îmi place mie” (intens) → cuvintele ei (2026-09-30) + notele ei (`produse_incercate.md`: „acel glow intens pe care îl caut”); formularea exactă pe slide = `[DE APROBAT]`.
-- „Adevărul despre machiajul meu glowy: începe cu un ser.” → ordinea ei confirmată; **hook `[DE APROBAT]`**.
+- „Glow-ul meu: de la ser până la iluminator, în ordine.” → **hook ales și APROBAT de Andreea (2026-09-30)**; ordinea = ordinea rutinei ei, confirmată.
+- Blush Rare Beauty „Hope” (Soft Pinch Liquid) → `produse_incercate.md` (2026-09-30), după nume; poza confirmă.
 - Fraza de trimitere, întrebarea, întrebarea scurtă de pe copertă, prima frază IG → `[DE APROBAT]`.
 - Iluminator lichid, fond 2 Fair Warm (mat natural) → confirmate de Andreea (2026-09-30, `produse_incercate.md`).
 
 ## De la Andreea (`[DE CONFIRMAT]`) — un singur mesaj, de acasă
 
-1. **Pozele celor 5 produse** (câte una, ambalajul cu eticheta vizibilă): ser Canopy Borealis Light · fond Rare Beauty · concealer Rodial Banana · blush Rare Beauty · iluminator Rare Beauty (lichid). Din poze citim noi nuanța și tipul blushului și confirmăm linia iluminatorului.
+1. **O poză de grup cu cele 5 produse, cu etichetele spre cameră** (ser Canopy Borealis Light · fond Rare Beauty · concealer Rodial Banana · blush Rare Beauty „Hope” · iluminator Rare Beauty lichid), eventual + câte o poză de detaliu la fiecare dacă o etichetă nu se citește. Din poze confirmăm blushul „Hope” și linia iluminatorului.
 
-(Atât. Nu cerem părerea ei pe produs, „care se vede cel mai tare” sau nuanțele: mesajul e pe ansamblu; fondul 2 Fair Warm și iluminatorul lichid sunt confirmate; Tilbury nu mai intră.)
+(Atât. Nu cerem părerea ei pe produs sau „care se vede cel mai tare”: mesajul e pe ansamblu; fondul 2 Fair Warm și iluminatorul lichid sunt confirmate; Tilbury nu mai intră.)
 
 ## Metrica de succes (~48h după publicare; Andreea trimite capturile)
 
 - **IG (principal):** spectatori față de reperul 76, **trimiteri/distribuiri**, **% non-urmăritori** (acum 0%), **urmăriri din postare** (acum 0), vizite de profil. Captura „Urmăritori / Non-urmăritori” obligatorie.
 - **TikTok:** slide-uri văzute (reper #6: 1,5/8), secunde/vizualizare (>~4 s), distribuiri, urmăritori noi, comentarii cu nume de produs, rata de like față de 3,6%.
-- **Riscuri:** (a) fără efecte per produs, postarea depinde de coperta cu glow vizibil și de macro: imaginile trebuie să arate glow real, nu „gras”; (b) generatorul poate greși 5 produse pe un slide: verificare strictă „fiecare exact o dată”; (c) hook-ul A cere ca serul să fie primul pas (ordinea confirmată de ea o susține).
+- **Riscuri:** (a) fără efecte per produs, postarea depinde de coperta cu glow vizibil și de macro: imaginile trebuie să arate glow real, nu „gras”; (b) generatorul poate greși 5 produse pe un slide: verificare strictă „fiecare exact o dată”; (c) hook-ul C promite „în ordine”: slide 2 trebuie să respecte exact ordinea confirmată de ea, iar textul de pe copertă să fie identic cu titlul TikTok.
 
 ## Verificare (Output check — director)
 
-- [x] Hook-uri verificate în `log.md` și în postările publicate; tip nou (Adevărul despre X), diferit de ultimele două.
+- [x] Hook-uri verificate în `log.md` și în postările publicate; hook C (Curiozitate), ales de Andreea, diferit de ultimele două (Confesiv, Specific + contrast).
 - [x] Fapte cu sursă (`produse_incercate.md`, `profilul_meu.md`, spus de Andreea) sau `[DE CONFIRMAT]` / `[DE APROBAT]`.
 - [x] Niciun reel propus; fără Threads/Story; fără comentariu fixat; fără prețuri, note, cifra 17/25; YSL, Kylie, Rodial Blush Drops nu intră.
 - [x] Haine noi din `haine_folosite.md`; ideea principală diferită de 30.09; fără efecte per produs (cerința ei).
-- [ ] Nimic nu se execută fără pozele produselor și nuanțele exacte.
+- [ ] Nimic nu se execută fără poza de grup a produselor.
 
-**Pasul următor (unul singur):** Andreea trimite pozele celor 5 produse (de acasă); după aceea dau brief-ul agentului de carusel.
+**Pasul următor (unul singur):** Andreea trimite poza de grup a celor 5 produse (de acasă); după aceea dau brief-ul agentului de carusel.
