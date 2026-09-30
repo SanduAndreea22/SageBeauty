@@ -31,6 +31,10 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] Primul rand / coperta e un hook de **o singura propozitie**, dintr-un tip din `tone_of_voice.md`,
       diferit de ultimele 2 din `outputs/log.md`.
 - [ ] Un singur mesaj principal.
+- [ ] Hook: numește o **situație reală** a publicului (nu un subiect general), se înțelege în <2 secunde, iar
+      hook-ul și ultimul rând promit același lucru. Formulele care ar implica experiență/date inventate
+      („oamenii mă întreabă", „am vorbit cu cineva", „cel mai popular subiect") nu apar fără fapt real.
+      *(Hook Lab, Andreea 2026-09-30)*
 - [ ] Caption 3-5 propozitii, se termina cu o intrebare **specifica** (nu "ce parere aveti?").
 - [ ] **Maximum 5 hashtag-uri** *(limita Instagram, 2026-09-23)* si **maximum 2-3 emoji**.
 - [ ] Fara clisee goale ("glow up", "self-care", "in lumea de azi"), fara ton de reclama.

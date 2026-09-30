@@ -42,6 +42,12 @@ alege un singur tip din lista de mai jos, potrivit ideii:
 | **Mit contrazis** | contrazice direct o credinta comuna | "Waterproof nu inseamna ce crezi." |
 | **Adresare directa** | numeste exact cui ii vorbeste | "Pentru fetele cu ten mixt care au renuntat la fond de ten:" |
 | **Detaliu concret** | incepe cu un detaliu senzorial/practic real, nu cu o introducere | "Textura asta se intinde ca apa si dispare in 10 secunde." (doar daca faptul e confirmat in `knowledge/produse_incercate.md`) |
+| **Confesiv** *(adăugat 2026-09-30, folosit la carusel 30.09)* | recunoaște deschis ceva neașteptat din experiența ei | „5 produse de skincare, o lună: nicio diferență la mine." |
+| **Oprește-te din X dacă vrei Y** *(Hook Lab)* | intervenție directă + contrast; explici când sfatul comun nu merge | „Oprește-te din a pune fondul peste primer, dacă ți se adună." (doar dacă faptul e real) |
+| **Adevărul despre X** *(Hook Lab)* | sinceritate, perspectiva ei, nu revelație absolută | „Adevărul despre glow-ul din poze." |
+| **Aud mereu că X, dar…** *(Hook Lab)* | numești frustrarea publicului, apoi o corectezi | „Aud mereu că iluminatorul se pune la final. La mine nu e așa." (doar dacă e adevărat) |
+| **Ce n-aș mai cumpăra / ce aș face diferit** *(Hook Lab)* | regret + lecție din cumpărături reale | doar cu produse din `produse_incercate.md` |
+| **Înainte să faci X, citește asta** *(Hook Lab)* | avertisment care dă criterii, nu frică | „Înainte să-ți iei un fond de ten, uită-te la asta." (cu experiența ei) |
 
 Reguli:
 - **Maxim o propozitie scurta.** Fara "Salut fetelor!", "Azi vreau sa va vorbesc despre...", "In
@@ -51,3 +57,8 @@ Reguli:
 - Fara majuscule strigate, fara "SOCANT", "NIMENI NU-TI SPUNE" — suna a reclama, nu a prietena.
 - **Variaza tipul** — verifica in `outputs/log.md` hook-urile ultimelor 2-3 postari si nu folosi
   acelasi tip de trei ori la rand.
+- **Situația reală, nu subiectul general** *(Hook Lab, 2026-09-30)*: „5 sfaturi pentru ten" = slab; situația publicului + tensiune + direcție = puternic („Dacă fondul ți se topește până la prânz…").
+- **Scrie minimum 5 variante și alege cea mai clară**, nu cea mai dramatică. Test: se înțelege în mai puțin de 2 secunde, fără context?
+- **Hook-ul și ultimul rând promit același lucru** — recitești doar cele două înainte de livrare.
+- **Formule care cer experiență reală se folosesc DOAR cu fapte de la Andreea:** „Oamenii mă întreabă mereu…" (doar dacă primește întrebarea), „Am vorbit cu cineva…" (doar persoană reală, cu acord), „Unul dintre cele mai populare subiecte…" (doar cu date reale), „Nu am văzut niciodată X să funcționeze atât de bine" (doar demonstrat). Fără cifre sau intervale de timp inventate. Detalii: `knowledge/curs/hook-lab-20-formule.md`.
+- **Maxim ~8–10 cuvinte** rămâne țintă la noi (ghidul zice 12–15; testul aprobat 2026-09-29 e mai strict).
