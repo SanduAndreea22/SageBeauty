@@ -120,3 +120,31 @@ Adaptat pentru ea: „conversia” la noi nu e vânzare, ci acțiunea care arat�
 salvări, vizite în profil, click pe Glow Diary**. Pentru rapoartele directorului: vizualizările/like-urile sunt
 metrici de vanitate dacă nu se văd și în aceste cifre; „sistem” = fiecare postare are un ROL clar în plan
 (ideea de final din anunțul Zilei 2). Propunere de grilă, **neaprobată** — nu devine regulă până nu o aprobă ea.
+
+## 2026-09-30 — Ziua 2: Educație — „Ce se întâmplă, de fapt” → „Schimbarea pe care trebuie s-o faci”
+
+Poza: `2026-09-30-educatie-ce-produce-postarea.jpg`
+
+**Ce se întâmplă, de fapt:**
+- Postezi fără un scop, o ofertă clară sau un call-to-action clar.
+- Creezi conținut care atrage, educă, dar nu convertește.
+- Măsori succesul în like-uri, vizualizări și urmăritori, în loc de lead-uri și vânzări.
+
+**Schimbarea — începe să te întrebi:**
+1. Ce produce această postare?
+2. Acest conținut ajută audiența mea să aibă încredere în mine?
+3. Rezolvă obiecțiile înainte ca ele să apară?
+
+Adaptat pentru ea (cont personal, nu vinde, fără ofertă): cele 3 întrebări pot deveni o verificare
+înainte de scriere, pe fiecare item din plan — **propunere, neaprobată**:
+1. *Ce produce?* → un singur rol și o singură acțiune cerută: salvează / urmărește / intră pe Glow Diary /
+   răspunde la întrebare. CTA-ul există deja în formatul ei (întrebarea de final, Glow Diary) — problema
+   e doar să fie unul singur și legat de rolul postării.
+2. *Construiește încredere?* → dovezile ei reale: testat pe pielea ei, cumpărat cu banii ei, fără
+   sponsorizări, cifre concrete (sebum 432, nota, o lună de folosit).
+3. *Obiecțiile* → la un cont de recenzii nu sunt obiecții de cumpărare, ci îndoieli de credibilitate:
+   „merge pe tenul meu?” (ten gras, spune clar pentru cine e/nu e), „e reclamă?” (fără sponsorizări),
+   „cât l-ai folosit?” (perioada reală). Se răspunde doar cu fapte reale, nimic inventat.
+
+Pentru rapoartele directorului: se leagă de slide-ul 02 — like-urile/vizualizările nu sunt succesul;
+de urmărit urmăritori din profil, salvări, vizite în profil, click-uri pe Glow Diary.
