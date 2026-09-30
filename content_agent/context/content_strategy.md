@@ -30,6 +30,8 @@ formatele de baza pe termen nedeterminat.
 ## Ritm si mix de continut
 
 - **Ritm:** 4-5 postari pe saptamana (fara Story Instagram, decizia Andreei 2026-09-27).
+- **Postarea personală = conținut de conexiune** (curs 30.09, regulă aprobată: „fă reguli din toate”): are un sens, nu doar „cafea și laptop” — o frază de context
+  (de ce contează locul/momentul pentru ea), **doar din ce spune ea**; dacă nu are ce spune, rămâne simplă, nu se inventează.
 - **Mix beauty / personal (regula aprobata de Andreea, 2026-09-29):** ~80% beauty, ~20% personal —
   din 4-5 postari pe saptamana, **una e personala** (drumuri, ganduri). Motiv (date TikTok): beauty
   900-1.500 vizualizari/postare, personale 200-550. Si postarile personale le face echipa (actualizat
@@ -172,6 +174,14 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
 - **Look / machiaj / transformare** *(liber pentru idee, dar fara sa pretinzi ca poza exista deja)* — un concept de look; daca agentul de poza genereaza un prompt pentru el, se leaga; nu se afirma ca rezultatul e "al ei" din trecut daca nu e confirmat.
 - **Review sincer de produs** *(are nevoie de fapte)* — necesita o intrare reala din `knowledge/produse_incercate.md`. Daca fisierul e gol sau nu are o intrare potrivita, **agentul sare peste aceasta categorie automat** cand alege singur — nu o foloseste ca sa nu inventeze o experienta. O foloseste doar daca Andreea cere explicit un review si ii da detaliile pe loc.
 - **Rutina / culise** *(are nevoie de fapte)* — la fel, doar daca exista detalii reale (in `produse_incercate.md` sau date direct de Andreea). Altfel se sare.
+  **Formula culiselor** (curs 30.09, regulă aprobată: „fă reguli din toate”): **Momentul** (o etapă reală: cum alege/testează/notează produse, rutina) → **Decizia**
+  (de ce face așa) → **Criteriul** (ce urmărește: ex. „cât ține fondul până la prânz”) → **Legătura** (ce câștigă cine o
+  urmărește: știe înainte să cumpere). **Mereu cu context** — nu „machiajul de dimineață”, ci „de ce îmi iau 20 de minute
+  dimineața pentru fond” (doar cu cifre/fapte reale). Ce merită arătat: pregătirea, deciziile nevăzute, standardul
+  nenegociabil (fără sponsorizări, cu banii ei), corecțiile/greșelile reale și lecția lor.
+- **Pilonii de conținut (curs, Ziua 2):** Educație → Culise/conexiune → Dovadă → Valori. Fiecare item din plan are pilonul
+  lui; planul nu stă doar pe Educație — conexiunea (culise + postările personale) construiește încrederea în ea ca persoană.
+  Regulile pentru Dovadă și Valori vin când Andreea trimite slide-urile lor.
 
 ## Cum genereaza agentul un plan nou
 

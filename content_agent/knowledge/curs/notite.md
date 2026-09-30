@@ -194,3 +194,27 @@ Poza: `2026-09-30-educatia-mai-multe-forme.jpg` (primul titlu e neclar în poză
 Adaptat pentru ea: demonstrația = carusel pas cu pas cu poze reale / prompturi (reels doar la cererea ei); analiza = de ce
 un produs/look a mers la ea (din `produse_incercate.md`, analiza tenului); răspunsul = doar întrebări reale din comentarii/DM.
 Celelalte 5 slide-uri retrimise (formula, specific, o singură problemă, exemple) erau deja salvate și făcute reguli.
+
+## 2026-09-30 — Ziua 2: Treapta 2 — Culise (conținutul de conexiune)
+
+Poze: `2026-09-30-culise-arata-cum-lucrezi.jpg`, `-culise-procesul-reduce-distanta.jpg`, `-oamenii-cumpara-de-la-oameni.jpg`,
+`-culise-cu-context.jpg`, `-culise-ce-merita-aratat.jpg`, `-formula-material-culise.jpg` (toate 2026-09-30).
+
+**Scara celor 4 piloni:** Educație → **Culise / conținutul de conexiune** → Dovadă → Valori.
+**Culisele arată cum lucrezi:** procesul reduce distanța · publicul vede efortul și criteriile tale · consecvența devine vizibilă.
+**Oamenii cumpără de la oameni:** autoritatea prin educație = încredere în abilitățile tale; conexiunea = încredere în tine ca
+persoană. Dacă audiența nu simte că te cunoaște, te place și are încredere în tine, nu cumpără. Conținutul de conexiune
+umanizează brandul.
+**Culisele relevante au un sens** — fără context: „Laptop și cafea”, „Merg la sală”, „Pregătesc o clientă”; cu context:
+„Cum aleg subiectele unei săptămâni în 10 minute la o cafea”, „Ce urmăresc într-un antrenament de 40 de minute”, „De ce
+pregătirea durează 20 de minute”.
+**Ce merită arătat:** 1) pregătirea înainte de rezultat / rutina / momentele haotice din mijlocul proiectelor · 2) deciziile pe
+care publicul nu le vede · 3) standardele pe care nu le negociezi / de ce-ul și misiunea ta · 4) corecțiile pe parcurs /
+provocările și lecțiile învățate.
+**Formula unui material din culise:** MOMENTUL (arată o etapă reală) → DECIZIA (explică de ce faci așa) → CRITERIUL (spune ce
+urmărești) → LEGĂTURA (arată beneficiul pentru client).
+
+Adaptat pentru ea (fără vânzare; „client” = cine o urmărește): culisele ei reale = cum alege și cumpără produse (cu banii ei),
+cum testează (o lună, pe ten gras), cum dă notele, rutina de dimineață, Glow Diary; standardul nenegociabil = fără
+sponsorizări; corecții = greșeli reale (fondul „warm” portocaliu, concealer peste fondul greșit). Pilonii Dovadă și Valori:
+slide-urile lor încă nu au venit — se completează când le trimite.

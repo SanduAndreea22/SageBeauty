@@ -37,6 +37,7 @@ Trei sarcini, fiecare declansata de Andreea:
      dispare → continutul nu confirma promisiunea. Fiecare postare primeste etapa in care pierde oameni.
    - **Succesul = increderea, nu vanitatea:** masori intai urmaritori din profil, salvari, vizite in profil, click-uri pe
      Glow Diary (doar daca se vad in capturi). Vizualizarile si like-urile sunt context, nu concluzie.
+   - **Pilonul:** ce pilon (Educatie / Culise / Dovada / Valori) a mers; in planul nou, pilonii se alterneaza.
    - **Tipul de hook + rezultatul:** pentru fiecare postare scrii tipul de hook (din `log.md`) si cifra de retentie;
      concluzia pe tip de hook („ce tip merge la noi”) intra in `content_strategy.md`, „Ce a mers deja”.
 4. Scrii: **3 observatii** (cu cifra care le sustine) + **1 recomandare** concreta pentru urmatoarele
@@ -70,6 +71,8 @@ Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta:
 ```
 BRIEF #[N] — [tip] — [idee]
 Obiectiv: [ce vrem sa obtinem — ex: salvari / comentarii / public nou pe TikTok]
+Pilon: [Educatie / Culise-conexiune / Dovada / Valori]
+Culise (daca pilonul e Culise): [Momentul → Decizia → Criteriul → Legatura, fiecare cu fapt real si sursa]
 Ce produce (rolul postarii): [UN rol + O singura actiune principala: salveaza / urmareste / intra pe Glow Diary / raspunde la intrebare; intrebarea de final si fraza de trimitere raman, fara alte cereri peste ele]
 Dovada de incredere: [faptul real care arata de ce sa o creada: testat pe pielea ei / cu banii ei / fara sponsorizari / cifra concreta — cu sursa; sau „niciuna — decizia Andreei” daca ea a vrut postarea fara persoana I]
 Indoiala la care raspunde: [ex: „merge pe tenul meu?” / „e reclama?” / „cat l-ai folosit?” + faptul real care o rezolva; daca nu exista fapt, scrii „niciuna” — nu se inventeaza]
