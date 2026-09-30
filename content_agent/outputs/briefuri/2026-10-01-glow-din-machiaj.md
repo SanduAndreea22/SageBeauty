@@ -74,7 +74,7 @@ Executantul scrie textele și prompturile. **Compoziții diferite:** față → 
 |---|---|---|---|
 | 1 | **Coperta / HOOK** | Hook-ul final, exact: „Glow-ul meu: de la ser până la iluminator, în ordine.” + mic, jos, întrebarea scurtă (ex. direcție: „Tu cu ce începi?”) `[DE APROBAT]` | **O singură față: Andreea**, prim-plan, privire spre cameră, **glow vizibil, intens dar credibil** pe pomeți/nas/sub ochi (nu „gras”, nu airbrushed, pori și textură reale). Fără produse |
 | 2 | **Răspunsul complet + motiv de swipe** (max ~25-30 cuvinte) | Titlu scurt + **cele 5 produse în ordine, numerotate 1-5** (nume scurte, exacte de pe ambalaj, ca să încapă în 30) + săgeată spre slide 3 („cum îmi iese”). Nicio propoziție despre efecte | **Cele 5 produse reale**, aliniate frontal, la nivelul ochilor, **fără față, fără mână**; referințe = pozele ei |
-| 3 | **RE-HOOK (mijloc): rezultatul împreună** | Rezultatul pe ansamblu, cu vocea ei: acest machiaj, cu aceste produse, iese cu glow, **glow cum îmi place mie, intens** (sursă: notele ei, „acel glow intens pe care îl caut”; formularea = `[DE APROBAT]`). Fără efecte per produs, fără cifre, fără note | **O singură față**, **macro pe pometele și sub ochi**, alt cadru decât coperta, lumină laterală ca să se vadă glow-ul. Fără produse |
+| 3 | **RE-HOOK (mijloc): glow-ul împreună (ilustrare AI)** | Rezultatul pe ansamblu, cu vocea ei: acest machiaj, cu aceste produse, iese cu glow, **glow cum îmi place mie, intens** (sursă: notele ei, „acel glow intens pe care îl caut”; formularea = `[DE APROBAT]`). Fără efecte per produs, fără cifre, fără note | **O singură față**, **macro pe pometele și sub ochi**, alt cadru decât coperta, lumină laterală ca să se vadă glow-ul. Fără produse |
 | 4 | **ÎNCHEIERE / întrebare** | Întrebarea de final (mai jos), într-un singur loc | **O singură față**, cadru mediu, relaxat, altă haină și altă lumină decât 1 și 3; fără produse în mână |
 
 - **Test fir:** coperta + slide 2 se înțeleg singure (hook → lista în ordine); slide 4 se leagă de copertă prin „glow”.
@@ -154,7 +154,7 @@ Executantul scrie textele și prompturile. **Compoziții diferite:** față → 
 - **Îndoiala la care răspunde:** niciuna. Fapt disponibil, dar neintrodus în draft: fără sponsorizări (`brand.md`); nu se adaugă în text fără decizia Andreei.
 - **Întrebarea precisă (educațional):** neaplicabil (postare de rutină, nu educațională).
 - **Ce crede publicul acum → ce arătăm diferit:** „glow = un iluminator bun” → „la mine glow-ul e o ordine de 5 produse, care începe cu un ser” `[DE APROBAT]` (formularea e a mea; ordinea și produsele sunt ale ei).
-- **Re-hook:** slide 2 „Rezultatul urmează →” livrat pe slide 3 (slide 3 = ilustrare AI, preferința ei (nu rezultat)); încheierea = întrebarea de pe slide 4.
+- **Re-hook:** slide 2 „Glow-ul urmează →” (ales de Andreea 30.09) duce la slide 3 (slide 3 = ilustrare AI, preferința ei (nu rezultat)); încheierea = întrebarea de pe slide 4.
 
 ## Nota slide 3 (2026-09-30, regula „Dovadă”)
-Slide 3 = **ilustrare generată cu AI**, nu rezultatul Andreei (regulă: nicio imagine AI prezentată ca rezultatul ei); decizia Andreei: „e ok varianta cu ChatGPT”. Textul slide-ului e preferință, nu rezultat; swipe-ul de pe slide 2 propus „Glow-ul urmează →”.
+Slide 3 = **ilustrare generată cu AI**, nu rezultatul Andreei (regulă: nicio imagine AI prezentată ca rezultatul ei); decizia Andreei: „e ok varianta cu ChatGPT”. Textul slide-ului e preferință, nu rezultat; swipe-ul de pe slide 2 = „Glow-ul urmează →” (ales de Andreea 30.09).
