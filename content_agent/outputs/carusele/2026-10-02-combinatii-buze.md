@@ -174,7 +174,7 @@ Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine):
 
 **De confirmat / de aprobat (pentru Andreea, prin director):**
 1. **[DE CONFIRMAT] Stick-ul caramel „Anastasia Beverly Hills” (slide 4):** în `buze-03` seamănă cu un corector/contur în stick, nu neapărat cu un ruj, și pe carcasă nu se citește niciun nume. Slide 4 îl numește „Ruj: Anastasia Beverly Hills”, după clarificarea ei din 30.09 („rujul… ultimul produs”). Dacă nu e ruj, se schimbă eticheta.
-2. **Nuanțele sunt acum complete** (toate 4 combinațiile, de la Andreea 30.09). **[DE CONFIRMAT]** rămâne doar ortografia „Frizer Berry” (glossul NUO cu SPF; scrisă așa de ea, nu se citește pe ambalaj). Codul „SMLL33” (NYX) nu se scrie pe imagine. Nuanțele „Caramel Toffee” și „Warm Taupe” erau scrise de ea „caramel togfee” / „warm tape” și au fost normalizate; merită o privire la aprobare.
+2. **Nuanțele sunt acum complete** (toate 4 combinațiile, de la Andreea 30.09). ortografia „Frizer Berry” (glossul NUO cu SPF) e CONFIRMATĂ de Andreea 30.09 („Fix așa se scrie”). Codul „SMLL33” (NYX) nu se scrie pe imagine. Nuanțele „Caramel Toffee” și „Warm Taupe” erau scrise de ea „caramel togfee” / „warm tape” și au fost normalizate; merită o privire la aprobare.
 3. **[DE CONFIRMAT]** ordinea la maro: în lista ei era „creion + gloss + ruj”; pe slide e creion → ruj → gloss (ordinea rutinei, `profilul_meu.md`).
 4. **[DE APROBAT]** hook-ul B retușat (formulare), „idei de combinații de buze”, întrebarea, fraza de trimitere, haina kaki de pe copertă.
 5. `buze-06` (selfie) nu se folosește ca referință și nu se publică.
