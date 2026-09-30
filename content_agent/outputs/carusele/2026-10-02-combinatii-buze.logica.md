@@ -154,3 +154,63 @@ Răspuns direct la întrebare: **nu e complet clar.** Se înțelege că e un cre
 2. **Opțional:** C (titlul „caramel”), D (șablon unic „Tip: …”).
 3. **Din runda 2, încă neaplicate:** retușul 1 (două puncte în TikTok) și 2 (marcă repetată; acum punctele 2 din slide 3 și 5 au rămas fără „Toate trei”, dar formatul e inconsecvent, vezi D).
 4. **Condiție de publicare, nu de logică:** `[DE CONFIRMAT]` de la Andreea, în fișier, pentru „Frizer Berry” figurează încă la slide 5/caption, deși punctul 2 din „De confirmat” spune că e confirmat (30.09, „Fix așa se scrie”); marcajul din linia slide 5 și din nota caption-ului poate fi scos ca să nu încurce următoarea verificare.
+
+---
+---
+
+# Runda 4 (2026-09-30): după repararea rundei 3
+
+Citit din nou ca o străină care dă scroll, în ordinea publicului: copertă, slide 2-5, caption IG, alt text, TikTok. Fără Threads/Story în fișier, corect. Nu am rescris nimic în fișierul de conținut.
+
+## Verdict runda 4: CLAR
+
+Cele două probleme mari din runda 3 sunt rezolvate; nu mai rămâne nimic care să facă o cititoare să înțeleagă greșit sau să se împiedice. Rămân 4 retușuri mici, toate opționale.
+
+### Ce s-a verificat din runda 3
+
+| Problema runda 3 | Stare | Cum arată acum |
+|---|---|---|
+| A. Lista din caption IG | Rezolvat | Regula e aceeași în toate 4 punctele: tip + marcă + nuanță între ghilimele, „+” între produsele aceleiași combinații, „;” între combinații. Virgula nu mai are două roluri. Fiecare nuanță are tipul ei (creion / ruj / gloss / ulei), deci se leagă de hook („creion, ruj sau gloss”). Marca și nuanța sunt despărțite de ghilimele („Anastasia Beverly Hills „Warm Taupe””). La 2 și 4 marca stă o singură dată, înaintea „:”. Emoji-ul 🤍 nu mai e lipit de listă. 4 propoziții, număr corect. |
+| B. „Creion 2 în 1” | Rezolvat | „Creion-ruj 2 în 1: Gosh, Caramel Toffee”: spune ce sunt cele două lucruri, iar „2” e lipit de cuvânt, deci nu se mai citește ca număr de combinație. În caption e „creion-ruj Gosh „Caramel Toffee”” (fără „2 în 1”), cum s-a cerut. Alt text 4: „(creion și ruj într-unul, Caramel Toffee)”. |
+| C. Titlul „caramel” | Rezolvat | „Combinația 1: NYX + Gisou”. Nu mai promite o culoare pe care imaginea o arată slab. |
+| D. Format rânduri | Rezolvat | „Tip: produs, nuanță” pe toate rândurile de la slide 2-5, inclusiv „Ruj: NUO, Twilight Pink” și „Gloss: NUO cu SPF, Frizer Berry”. Ordinea creion → ruj/ulei → gloss e aceeași peste tot. |
+| Runda 2, retușul 1 (TikTok) | Rezolvat | Fără „:” înaintea întrebării; 3 propoziții. |
+| Runda 2, retușul 2 (marcă repetată) | Rezolvat | Rândul „Toate trei de la …” scos; marca stă în titlu. |
+| `[DE CONFIRMAT]` Frizer Berry | Rezolvat | Marcat ca CONFIRMAT peste tot. |
+
+### Ce am verificat și e în regulă
+
+- **Copertă → restul:** „Ai creion, ruj sau gloss în trusă: iată 4 combinații.” = exact 4 titluri „Combinația 1-4”, diferite între ele. „Care ți-ar plăcea?” (copertă) și „Care combinație ai purta? Scrie numărul în comentarii ↓” (slide 5) se răspund la fel: un număr, 1-4.
+- **Swipe-uri:** „Încă 3 / 2 / 1 combinație(i) →” corecte ca număr și ca singular/plural; slide 5 nu are, corect.
+- **Fiecare slide spune ceva nou:** 4 combinații, niciuna repetată; rândurile dintr-un slide sunt 3 produse diferite (sau 2, la slide 2), fără dubluri.
+- **Caption vs slide-uri:** toate cele 12 nuanțe și toate mărcile din caption sunt aceleași ca pe slide-uri; tipul fiecărui produs la fel (creion / ruj / gloss / ulei; „creion-ruj” la Gosh). Nicio contradicție.
+- **Imagine vs text:** promptul de imagine și alt textele descriu produsele la fel cu rândurile de pe slide (creion negru cu mină nude-maro + ulei portocaliu; creion gri + ruj lichid roz-somon + gloss nude-roz; creion-ruj maro-caramel + ruj în carcasă auriu-roz + gloss maro-vișiniu; creion crem + ruj în carcasă aurie + gloss maro-vișiniu). Coperta: buze fără produs, nu contrazice textul.
+- **Numărători** (recalculate): slide 2 = 23, slide 3 = 25, slide 4 = 24, slide 5 = 29; copertă 10 + 3; titlul TikTok 53 de caractere. Toate corecte.
+- **Cauză → efect, pronume:** nu există „de-asta / deci”; „le combine” (caption) = creion, ruj, gloss din aceeași frază; „numărul” = numărul combinației, clar din titluri.
+- **Persoana I:** nicio afirmație despre ce poartă sau folosește ea; „idei” peste tot. Fără platforme în plus, fără comentariu fixat.
+- **Limba:** naturală, diacritice cu virguliță. Numele englezești de produse rămân englezești, corect.
+
+### Retușuri mici, opționale (nu blochează avizul)
+
+1. **Slide 2, rândul uleiului se rupe în două și are alt format decât celelalte.**
+   - **Unde:** „Ulei de buze: Gisou Honey Infused,” / „Mango Passion Punch” (prompt slide 2, „Text pe imagine”, varianta B, alt text 2).
+   - **De ce:** „Mango Passion Punch” stă singur pe un rând și, la 2-3 secunde, se poate citi ca un al treilea produs sau ca numele unei băuturi. În plus, slide 2 e singurul cu numele întreg al produsului; slide 3-5 au format scurt „marcă/produs, nuanță”.
+   - **Reformulare (fără fapt nou, același format ca „Gosh, Caramel Toffee” de la slide 4):** „Ulei de buze: Gisou, Mango Passion Punch” (un singur rând, 6 cuvinte; slide 2 ar avea 20 de cuvinte în loc de 23, pe 4 rânduri). Dacă directorul vrea numele complet, rămâne cum e: nu e greșit.
+2. **„London” nu se recunoaște ca nuanță la prima întâlnire.**
+   - **Unde:** „Creion: NYX Suede Matte Lip Liner, London” (slide 2) și „creion NYX „London”” (caption).
+   - **De ce:** nicăieri nu scrie „nuanța”; „London” la capătul unui nume de produs se poate citi ca oraș sau ca parte din nume. La celelalte (Soft Brown, Peachy Nude, Warm Taupe, Bon Bon Blush) e evident că sunt nuanțe; „London” și „Mango Passion Punch” sunt mai ambigue. Ghilimelele din caption ajută; pe slide rămâne doar formatul „…, nuanță”, pe care cititoarea îl învață de la rând la rând.
+   - **Reformulare (opțională):** nimic de schimbat pe slide; în caption, dacă se vrea zero ambiguitate, „Idei de combinații de buze (nuanța e între ghilimele):”. Altfel, se lasă cum e.
+3. **Caption, primele două propoziții se suprapun.**
+   - **Unde:** „Ai creion, ruj sau gloss în trusă: iată 4 combinații. Idei de combinații de buze: 1) …”.
+   - **De ce:** „combinații” apare de două ori la 6 cuvinte distanță, iar a doua propoziție spune încă o dată „iată combinațiile”. Nu e contradicție, doar o mică repetiție. Formularea „idei de combinații de buze” e aprobată de Andreea (30.09), deci nu se atinge.
+   - **Reformulare (opțională):** „Ideile sunt:” în locul „Idei de combinații de buze:”. Altfel se lasă cum e, pentru aliniere cu „idei” din TikTok.
+4. **Titlurile nu au aceeași regulă** (slide 2 „NYX + Gisou”, 3 „Alix Avien”, 4 „maro”, 5 „trio NUO”): trei după marcă, unul după culoare. Se înțelege, „maro” descrie corect combinația (Caramel Toffee, Warm Taupe, Mocha Magic). Dacă se vrea aceeași regulă peste tot, „Combinația 3: Gosh + ABH + NL Beauty” e prea lung pentru titlu; rămâne „maro”. Doar observație.
+
+Observații (nu de reparat):
+- **Cifrele de pe slide 4:** „3” (titlu), „2 în 1” și „Încă 1 combinație” apar încă pe același slide, dar „2” e lipit de „creion-ruj”, deci nu se mai confundă cu numărul combinației. Suficient.
+- **Alt text 4** spune „ruj … caramel” la nuanța „Warm Taupe”. Descrie culoarea stick-ului din poză (`buze-09`), nu nuanța; nu contrazice rândul de pe slide. Doar pentru cine citește prea literal: „taupe” e gri-maroniu, „caramel” e culoarea văzută. Se lasă.
+- **„în trusă”** în hook (retușul 3 din runda 2): sună ușor nenatural față de „în trusa de machiaj”, dar s-a păstrat hook-ul ales de director. Nu se înțelege greșit.
+- **Lizibilitate slide 5:** întrebarea (8 cuvinte) pe un singur rând sub 3 rânduri de produse; e cerință de aspect, verificată la generare, nu de logică.
+
+## De reparat înainte de aviz
+Nimic obligatoriu. Dacă se vrea o singură schimbare: retușul 1 (rândul uleiului pe un singur rând).

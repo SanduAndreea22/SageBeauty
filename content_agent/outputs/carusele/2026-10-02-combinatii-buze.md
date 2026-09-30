@@ -134,7 +134,7 @@ HASHTAG-URI: #combinatiidebuze #creiondebuze #rujuri #glossuri #makeupromania
 
 VARIANTA TIKTOK (aceleași imagini, photo mode):
 Titlu: Ai creion, ruj sau gloss în trusă: iată 4 combinații. `[DE APROBAT]` *(53 de caractere; identic cu hook-ul de pe copertă)*
-Caption: 4 idei de combinații de buze, câte una pe fiecare slide de după copertă. Care combinație ai purta? Scrie numărul în comentarii. *(3 propoziții: 1 informație + întrebarea, care are două părți; fără „:” înainte de întrebare, retușul corectorului de logică din runda 2.)*
+Caption: 4 idei de combinații de buze, câte una pe fiecare slide de după copertă. Care combinație ai purta, scrie numărul în comentarii? `[DE APROBAT]` *(2 propoziții: informația + întrebarea cu cererea de răspuns într-o singură propoziție, ca să respecte „caption 1–2 propoziții” din verificare.md §5b; fără „:” înainte de întrebare, retușul corectorului de logică din runda 2.)*
 Hashtag-uri: #combinatiidebuze #creiondebuze #rujuri #makeupromania
 Sunet: **„Sunday Best” – Surfaces** (aprobat de Andreea 30.09), volum mic (să nu acopere lectura slide-urilor); alternativă: sunet original dacă vrea să promoveze
 Comentariu fixat: NU (Andreea, 2026-09-30: „nu vreau comentarii de fixat”).

@@ -94,3 +94,40 @@ Nicio frază la persoana I în textul publicabil. `[DE APROBAT]` (formulări, nu
 ## Ce se repară pentru APROBAT (fără să rescriu eu)
 
 (1) slide 3 = 27 în ambele locuri; (2) scoate `[DE CONFIRMAT]` de la „Frizer Berry” (4 locuri) și „rămâne doar ortografia”; (3) taie marcajele vechi despre Anastasia; (4) text fără nume pe carcasa Anastasia; (5) un singur capac la Gosh. După asta: APROBAT, apoi corector-logică și aviz director.
+
+---
+
+# Runda 4 (după repararea rundei 3): verificare integrală
+
+Verificat: fișierul integral contra `verificare.md` ACTUAL (inclusiv regula Dovadă clarificată 30.09: privește dovada falsă, nu imaginile AI de atmosferă; fără mențiune „ilustrație AI”), brief, `produse_incercate.md` + `preferinte.md`, `hook-ales.md`, `log.md` și pozele `buze-07..10` (văzute din nou). Convenție: cifrele se numără ca cuvânt, săgețile și „+” nu.
+
+## VERDICT: RESPINS (un singur punct, mic, reparabil într-un minut)
+
+## Punct picat
+
+1. **Caption TikTok = 3 propoziții; `verificare.md` §5b cere „caption 1-2 propozitii”.** Citat: „4 idei de combinații de buze, câte una pe fiecare slide de după copertă. Care combinație ai purta? Scrie numărul în comentarii.” = 1 + 1 + 1. Fișierul o numără singur ca „3 propoziții: 1 informație + întrebarea, care are două părți”, dar „Care combinație ai purta?” și „Scrie numărul în comentarii.” sunt două propoziții de sine stătătoare. Brief-ul spune „1-2 propoziții + întrebarea” (îngăduitor), dar checklist-ul obligatoriu e mai strict și în runda 2 caption-ul fusese la 2 propoziții; scoaterea „:” (retuș logică) l-a împins la 3. Fix posibil (fără să rescriu eu): unește întrebarea într-o singură propoziție („…Care combinație ai purta, scrie numărul în comentarii?” sau similar), păstrând fără „:” înaintea ei; sau scurtează la informație + o întrebare cu cererea în aceeași propoziție. Dacă orchestratorul/Andreea preferă formularea din brief, să se noteze explicit abaterea.
+
+## Puncte reparate din runda 3: toate confirmate
+
+- **Numărători, recalculate cuvânt cu cuvânt:** hook B = 10 cuvinte / 53 de caractere (corect); copertă 10 + 3; slide 2 = 23 (4+7+9+3); slide 3 = 25 (4+5+6+7+3); slide 4 = 24 (3+7+6+5+3); slide 5 = 29 (4+7+4+6+8). Tabel hook-uri: A 8, G 9, C 10, D 10, E 11, F 11, B 10, toate corecte. Toate ≤ 30, maximum 5 rânduri, întrebarea finală pe un singur rând.
+- **„Frizer Berry”:** confirmat (`preferinte.md` 30.09, „Fix așa se scrie”); nu mai există `[DE CONFIRMAT]` pe el în fișier.
+- **Anastasia:** confirmat de Andreea (ruj); marcajele vechi scoase; în prompt, pe carcasa stick-ului nu apare niciun text (în `buze-09` numele e pe capacul separat, care nu se desenează; pe carcasă e doar un emblem în relief). Corect.
+- **Gosh:** un singur capac, pus pe produs, fără capac separat în cadru; consecvent în prompt, în varianta B și în regula „copiază doar produsele”. Poza `buze-09` are capacul separat (se exclude), ok. „Creion-ruj 2 în 1: Gosh, Caramel Toffee” = „LIP LINE'N COAT / 2 EN 1 CRAYON ET ROUGE À LÈVRES” de pe ambalaj + „Caramel Toffee” de la Andreea („cel din poză”, `preferinte.md` 30.09).
+- **Caption IG:** lista uniformă (tip + marcă + nuanță între ghilimele, „+” între produse, „;” între combinații), 4 propoziții, 2 emoji, 5 hashtag-uri, prima frază = hook, fraza de trimitere la final (acceptat la 5b-IG), nuanțele = `produse_incercate.md`.
+- **Titlul slide 2 „Combinația 1: NYX + Gisou”** apare identic în prompt, „Text pe imagine”, varianta B și alt text 2. Format rânduri uniform „Tip: produs, nuanță” pe toate slide-urile.
+- **Fidelitate ambalaje, recitit pe poze:** NYX (corp negru, „NYX • PROFESSIONAL MAKEUP”, „Suède MATTE LIP LINER”, mină și capăt nude-maro; capacul negru exclus), Gisou (sticlă ondulată, ulei portocaliu, capac roz pal), Alix Avien (creion gri, Silky Care nude-piersică cu capăt plat striat, Matte Liquid Lipstick cu capac gri mat; capacul gri separat și „01M3” excluse), Gosh, NL Beauty (tub înghețat, capac auriu lung, „NL BEAUTY” vertical), NUO (gloss brun-vișiniu cu logo auriu, ruj cu bază crem, creion crem „Bon Bon Blush”; cutia și capacul crem excluse). Interdicția de cod/text inventat e în toate cele 4 prompturi. `buze-06` exclus.
+- **Regula Dovadă (clarificată 30.09):** nicio poză falsă prezentată ca rezultat real (nu există înainte/după, „pielea mea după…”, rezultate). Imaginile sunt de stil/atmosferă și produse, deci ok. **Nicio mențiune „ilustrație AI”** în textul publicabil: „AI” apare doar în formula din prompturile de imagine („nu generată vizibil de AI”, instrucțiune pentru ChatGPT, nepublicată); alt textele nu o menționează.
+- **Încredere/îndoială/Dovadă ca câmpuri:** brief „niciuna — decizia Andreei” (excepția din §2 se aplică). **Doar idei:** nicio afirmație despre ce poartă/folosește ea în textul publicabil; „trusă” din hook se adresează cititoarei.
+- **Hook:** o propoziție, Adresare directă, diferit de ultimele 2 din `log.md`, identic în copertă, titlu TikTok, alt text 1 și caption IG; `hook-ales.md` e acum actualizat la forma „sau” (observația rundei 3 rezolvată). Fir „combinație/combinații” peste tot; coperta + slide 5 se înțeleg singure.
+- **Retenție și re-hook:** slide 2 complet + „Încă 3 combinații →”; re-hook = „Încă 2 combinații →” pe slide 3; ultimul slide = acțiune (scrie numărul).
+- **Haine/idee/log:** top kaki-măsliniu în `haine_folosite.md` (02.10), idee nouă, rând în `log.md` cu draft. Diacritice cu virguliță cerute peste tot. 4:5, „o singură imagine, nu colaj”, „nu schimba trăsăturile” pe copertă. Fără Threads/Story/Canva/comentariu fixat; sunet „Sunday Best – Surfaces” aprobat 30.09; §5d prezent.
+
+## Lista frazelor la persoana I
+
+Nicio frază la persoana I în textul publicabil, deci nimic de listat cu sursă. `[DE APROBAT]` (formulări): hook B retușat, „Care ți-ar plăcea?”, „Care combinație ai purta?”, „idei de combinații de buze”, fraza de trimitere, formulările cu nuanțe, titlul „NYX + Gisou”, „Creion-ruj 2 în 1”, varianta A/B (decide Andreea după fotografii). Haina kaki: aprobată 30.09.
+
+## Observații (nu blochează)
+
+1. Antetul și „Pasul următor” din fișier încă spun „runda 3”; la repararea rundei 4 actualizează-le.
+2. Titlurile slide-urilor nu au același tip de etichetă (NYX + Gisou / Alix Avien / maro / trio NUO: două mărci, una culoare, una set). Nu pică o regulă; corectorul de logică poate avea o părere.
+3. Slide 5: rândul întrebării (55 de caractere) și rândul creionului (≈40) pe un singur rând fiecare: verificare vizuală la generare (slide 5 primul, cum scrie fișierul).
