@@ -1,9 +1,9 @@
 > Item din `context/plan_continut.md` (Vi 02.10, seria 5e „Rutina mea pe zone: buze”), după brief-ul `outputs/briefuri/2026-10-02-combinatii-buze.md` (inclusiv secțiunea „De la Andreea”).
 > **Platforme: TikTok (photo mode) + Instagram feed.** Fără Threads, fără Story, fără reel. **Fără Canva:** toate imaginile = prompt ChatGPT complet, într-o conversație NOUĂ. **Fără comentariu fixat pe TikTok.**
 > **Status: draft, runda 1** (urmează: verificator → corector-logica → aviz director). Fapte doar din `knowledge/produse_incercate.md` (secțiunea buze + clarificările din 30.09) și pozele `knowledge/poze/buze/`. Fără prețuri, note, promisiuni, fără „cum stau pe ea”.
-> **Corecții Andreea (30.09, `preferinte.md`), aplicate în această versiune:** (1) „vreau doar idei, fără să scriem dacă folosesc sau nu” → **toate cele 4 combinații sunt IDEI**; nu apare nicio afirmație despre ce poartă/folosește ea (nici „o folosesc”, nici „combinația mea”); „din trusa mea” rămâne doar ca sursă a produselor și e `[DE APROBAT]`. (2) „aș pune poze cu produsele mele reale… vedem” → pe slide-urile 2-5 sunt **două variante**: **A** = prompt complet ChatGPT cu poza reală ca referință; **B** = ghid de fotografiat produsele reale + text pus în editorul nativ TikTok/Instagram (fără Canva). Ea alege după ce vede.
+> **Corecții Andreea (30.09, `preferinte.md`), aplicate în această versiune:** (1) „vreau doar idei, fără să scriem dacă folosesc sau nu” → **toate cele 4 combinații sunt IDEI**; nu apare nicio afirmație despre ce poartă/folosește ea (nici „o folosesc”, nici „combinația mea”); după alegerea hook-ului B de către director, „din trusa mea” nu mai apare nicăieri în afara tabelului de hook-uri propuse. (Atenție la nume: „hook B” = hook-ul ales; „varianta B” = ghidul cu poze reale, de pe slide-urile 2-5.) (2) „aș pune poze cu produsele mele reale… vedem” → pe slide-urile 2-5 sunt **două variante**: **A** = prompt complet ChatGPT cu poza reală ca referință; **B** = ghid de fotografiat produsele reale + text pus în editorul nativ TikTok/Instagram (fără Canva). Ea alege după ce vede.
 
-CARUSEL: „Combinații de buze” (5 slide-uri) — MESAJ PRINCIPAL: Iată 4 idei de combinații de buze (creion, ruj, gloss), cu produse din trusa mea.
+CARUSEL: „Combinații de buze” (5 slide-uri) — MESAJ PRINCIPAL: Iată 4 idei de combinații de buze (creion, ruj, gloss).
 
 Cuvântul-fir al setului: **„combinație / combinații”** (copertă, titlul fiecărui slide „Combinația N”, întrebarea finală).
 Întrebarea finală (aceeași peste tot): **„Care combinație ai purta? Scrie numărul în comentarii.”** Pe copertă, varianta scurtă: „Care ți-ar plăcea?”. Apare pe copertă, pe slide 2 (mic) și pe slide 5.
@@ -18,13 +18,13 @@ Cuvântul-fir al setului: **„combinație / combinații”** (copertă, titlul 
 |---|---|---|---|---|
 | **A** (din brief) | „Creion, ruj, gloss: 4 combinații din trusa mea.” | Detaliu concret | 8 | Spune ce sunt, câte (= firul cu slide-urile 1-4) și de unde sunt produsele. Cuvinte-cheie de căutare: combinații, creion, ruj, gloss. **Atenție (corecția Andreei 30.09):** „din trusa mea” = doar sursa produselor, nu „le port”; `[DE APROBAT]`. Dacă directorul vrea zero ambiguitate, alege G. |
 | **G** | „4 idei de combinații de buze: creion, ruj, gloss.” | Detaliu concret (varianta „doar idei”, fără „trusa mea”) | 8 | Aliniat 1:1 cu „vreau doar idei”; nu spune nimic despre ea. Cuvinte-cheie: idei, combinații de buze, creion, ruj, gloss. |
-| B | „Ai creion, ruj și gloss în trusă: iată 4 combinații.” | Adresare directă / identificare | 9 | Se adresează cititoarei și numește situația (produse în trusă, nu știi ce merge cu ce). Nu spune „ale mele” / „din trusa mea”, deci nu afirmă nimic despre ea. |
+| **B — ALES DE DIRECTOR** | „Ai creion, ruj și gloss în trusă: iată 4 combinații.” | Adresare directă / identificare | 9 | Se adresează cititoarei și numește situația (produse în trusă, nu știi ce merge cu ce). Nu spune „ale mele” / „din trusa mea”, deci nu afirmă nimic despre ea. |
 | C | „Oprește-te din cumpărat ruj nou: încearcă întâi aceste 4 combinații.” | „Oprește-te din X dacă vrei Y” (Hook Lab) | 10 | Intervenție directă. Sfat general, nu experiență inventată; dar poate suna a „nu mai cumpăra” (ton de reclamă inversă) și „aceste” nu spune că sunt din trusa ei. |
 | D | „Înainte să-ți iei alt ruj, uită-te la aceste 4 combinații.” | „Înainte să faci X” (Hook Lab) | 11 | Ton de avertisment blând, cu criteriu concret. Puțin peste ținta de 8-10 cuvinte; aceeași observație ca la C (nu spune „din trusa mea”). |
 | E | „Am o trusă plină de buze; iată 4 combinații din ea.” | Confesiv / personal | 10 | Adevărat (pozele cu produsele ei). Spune „din ea” = din trusă, ca sursă. Nu spune „le port” și nu spune cum stau. „Plină” = pozele `buze-01..04` (mult mai multe produse decât cele 11 din combinații). Dacă directorul alege E, corpul rămâne „idei”. |
 | F | „Ce merge cu ce la buze: 4 combinații din trusa mea.” | Curiozitate (întrebare implicită, cu răspuns livrat) | 10 | Numește nedumerirea publicului (ce merge cu ce), răspunsul vine pe slide-uri. „Din trusa mea” păstrat. |
 
-**Provizoriu, alege directorul:** în tot fișierul de mai jos folosesc **hook-ul A**. Dacă directorul alege altul, se schimbă în 4 locuri: textul de pe copertă (promptul slide 1), titlul TikTok, alt text 1 și prima frază din caption-ul IG. Restul slide-urilor nu se schimbă (slide 5 rămâne cu întrebarea despre combinații, care se leagă cu oricare din cele 7).
+**ALES DE DIRECTOR: B** („Ai creion, ruj și gloss în trusă: iată 4 combinații.”; motivul în `2026-10-02-combinatii-buze.hook-ales.md`). Aplicat în tot fișierul: textul de pe copertă (promptul slide 1), titlul TikTok, alt text 1 și prima frază din caption-ul IG. Celelalte variante rămân aici doar ca evidență. Restul slide-urilor nu se schimbă (slide 5 rămâne cu întrebarea despre combinații, care se leagă cu oricare din cele 7).
 
 ---
 
@@ -47,14 +47,14 @@ Haină pe copertă: **top tricotat fin kaki-măsliniu** (nefolosit în `haine_fo
 
 ---
 
-SLIDE 1 (coperta) — HOOK: Detaliu concret (A, provizoriu, alege directorul) — COMPOZIȚIE: prim-plan față, privire directă spre cameră, fără produse, buze naturale
+SLIDE 1 (coperta) — HOOK: Adresare directă (B, ales de director) — COMPOZIȚIE: prim-plan față, privire directă spre cameră, fără produse, buze naturale
 
 Imagine (prompt complet pentru ChatGPT, cu `andreea-referinta-fata.jpg` încărcată):
 Păstrează exact trăsăturile femeii din fotografia de referință încărcată. Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din poză DOAR fața și părul; ignoră bluza cu dungi și fundalul.
 O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Prim-plan de la piept în sus cu aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, cu fire individuale vizibile. Stă ușor în lateral față de cameră, cu privirea directă spre obiectiv, expresie relaxată, cu un zâmbet mic, curios. Poartă un top tricotat fin, kaki-măsliniu, cu decolteu rotund; textura tricotului se vede. Machiaj natural: fără eyeliner, gene curbate cu puțină mascara, sprâncene aranjate natural, un strop de blush rece-trandafiriu pe pomeți. Buzele sunt naturale, în culoarea lor, fără ruj, fără gloss, fără creion și fără nicio culoare adăugată. Nu se ține nimic în mână și nu apare niciun produs în cadru. Piele reală: pori vizibili pe nas și pe obraji, mici imperfecțiuni, nuanțe naturale, ușoară asimetrie, fără aspect airbrushed sau plastic. Lumină naturală caldă de fereastră, din stânga, umbre moi. Fundal: o ușă de dulap din lemn de nuc mediu, mată, foarte estompată, în interiorul unei camere reale, fără alte obiecte vizibile. Tonuri calde: nuc, kaki-măsliniu, piersică pal pe piele, accent terracotta; aspect de viață reală, nu de reclamă. Fața ocupă jumătatea de jos și zona din dreapta; treimea de sus e lemn de nuc estompat, liniștit, liber pentru text.
 Text în imagine, exact, cu diacritice (ș și ț cu virguliță, nu cu sedilă), font sans-serif: în treimea de sus, peste lemn, îngroșat, mare, alb cald (crem foarte deschis), pe două rânduri (o singură propoziție): "Ai creion, ruj și gloss în trusă:" și "iată 4 combinații." Cifra "4" e într-un terracotta luminos. În partea de jos, mic, într-o bandă îngustă semitransparentă crem, cu text maro-roșcat închis: "Care ți-ar plăcea?". Nu scrie niciun alt cuvânt, cifră, logo sau semn în imagine. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
 
-Text pe imagine: „Creion, ruj, gloss: 4 combinații din trusa mea.” `[DE APROBAT]` — poziție: treimea de sus, peste lemn, pe două rânduri; + „Care ți-ar plăcea?” — poziție: bandă îngustă jos. *(8 + 4 cuvinte.)*
+Text pe imagine: „Ai creion, ruj și gloss în trusă: iată 4 combinații.” `[DE APROBAT]` — poziție: treimea de sus, peste lemn, pe două rânduri; + „Care ți-ar plăcea?” — poziție: bandă îngustă jos. *(9 + 4 cuvinte.)*
 
 ---
 
@@ -126,24 +126,24 @@ Text pe imagine: Combinația 4: trio NUO / Un set, toate trei de la NUO / Creion
 
 ---
 
-CAPTION (Instagram) — HOOK: Detaliu concret (A, provizoriu, alege directorul):
-Creion, ruj, gloss: 4 combinații din trusa mea. Sunt patru idei de combinații de buze, în ordinea din slide-uri: prima cu NYX și Gisou, a doua toată de la Alix Avien, a treia cu Sephora, Anastasia Beverly Hills și NL Beauty, iar ultima e setul NUO 🤍. Care combinație ai purta? Scrie numărul în comentarii 👇 și trimite postarea prietenei care nu știe ce ruj să-și ia.
+CAPTION (Instagram) — HOOK: Adresare directă (B, ales de director):
+Ai creion, ruj și gloss în trusă: iată 4 combinații. Sunt idei de combinații de buze, în ordinea din slide-uri: prima cu NYX și Gisou, a doua toată de la Alix Avien, a treia cu Sephora, Anastasia Beverly Hills și NL Beauty, iar ultima e setul NUO 🤍. Care combinație ai purta? Scrie numărul în comentarii 👇 și trimite postarea prietenei care nu știe ce ruj să-și ia.
 *(4 propoziții: hook-ul; „idei” + lista; întrebarea; cererea de răspuns + trimiterea într-o propoziție. 2 emoji. „Ruj” apare în hook și în trimitere. Dacă directorul alege alt hook, prima propoziție se schimbă, restul rămâne. Nimic despre ce poartă sau folosește ea.)*
 
 HASHTAG-URI: #combinatiidebuze #creiondebuze #rujuri #glossuri #makeupromania
 
 VARIANTA TIKTOK (aceleași imagini, photo mode):
-Titlu: Creion, ruj, gloss: 4 combinații din trusa mea. `[DE APROBAT]` *(47 de caractere; identic cu hook-ul de pe copertă)*
+Titlu: Ai creion, ruj și gloss în trusă: iată 4 combinații. `[DE APROBAT]` *(52 de caractere; identic cu hook-ul de pe copertă)*
 Caption: Patru idei de combinații de buze, câte una pe slide. Care combinație ai purta? Scrie numărul în comentarii. *(3 propoziții scurte; dacă e nevoie, unește-le: „…câte una pe slide: care combinație ai purta? Scrie numărul în comentarii.”)*
 Hashtag-uri: #combinatiidebuze #creiondebuze #rujuri #makeupromania
 Sunet: calm, în trend, volum mic (să nu acopere lectura slide-urilor); nu un titlu anume
 Comentariu fixat: NU (Andreea, 2026-09-30: „nu vreau comentarii de fixat”).
 
 INSTAGRAM — CREȘTERE (plan aprobat 2026-09-29):
-Prima frază din caption: „Creion, ruj, gloss: 4 combinații din trusa mea.” `[DE APROBAT]` — cuvintele-cheie: combinații, creion, ruj, gloss; mărcile reale (NYX, Gisou, Alix Avien, Sephora, Anastasia Beverly Hills, NL Beauty, NUO) apar în a doua frază.
+Prima frază din caption: „Ai creion, ruj și gloss în trusă: iată 4 combinații.” `[DE APROBAT]` — cuvintele-cheie: combinații, creion, ruj, gloss; mărcile reale (NYX, Gisou, Alix Avien, Sephora, Anastasia Beverly Hills, NL Beauty, NUO) apar în a doua frază.
 Fraza de trimitere (la final, după întrebare): „Trimite postarea prietenei care nu știe ce ruj să-și ia.” `[DE APROBAT]` (cere trimiterea, nu cumpărarea).
 Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine):
-1. Andreea, în prim-plan, cu părul blond ondulat și un top tricotat kaki, privește direct în cameră, cu un zâmbet mic; deasupra scrie „Creion, ruj, gloss: 4 combinații din trusa mea.” și jos „Care ți-ar plăcea?”.
+1. Andreea, în prim-plan, cu părul blond ondulat și un top tricotat kaki, privește direct în cameră, cu un zâmbet mic; deasupra scrie „Ai creion, ruj și gloss în trusă: iată 4 combinații.” și jos „Care ți-ar plăcea?”.
 2. Un creion de buze NYX Suede Matte Lip Liner, negru, culcat în diagonală, și o sticlă Gisou Honey Infused Lip Oil cu ulei portocaliu, pe un blat de lemn deschis; deasupra scrie „Combinația 1: caramel” și „Încă 3 combinații”.
 3. Văzute de sus, pe un textil crem: un creion de buze gri Alix Avien, un ruj lichid roz Matte Liquid Lipstick și un gloss Silky Care într-un tub nude-roz; deasupra scrie „Combinația 2: Alix Avien”.
 4. Pe un blat de nuc, un ruj caramel în carcasă aurie și un gloss NL Beauty maro-auriu în picioare, iar în față un creion maro Sephora Molasses 15; deasupra scrie „Combinația 3: maro”.
@@ -154,7 +154,7 @@ Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine):
 ## Verificare
 
 **Fraze la persoana I / afirmații despre Andreea, cu sursa:**
-- **Singura frază la persoana I: „din trusa mea”** (copertă, titlul TikTok, prima frază din caption, alt text 1, mesajul principal; nu apare pe slide-urile 2-5) → produsele apar în pozele ei `buze-01..05` și în `produse_incercate.md` (buze, 30.09). Are rol de **sursă a produselor**, nu de „le port” (Andreea, 30.09: „vreau doar idei, fără să scriem dacă folosesc sau nu”). **Formularea = `[DE APROBAT]`**; dacă Andreea/directorul o găsește ambiguă, hook-ul G nu o conține.
+- **Nicio frază la persoana I despre ea.** Hook-ul B („Ai creion, ruj și gloss în trusă…”) se adresează cititoarei; „din trusa mea” nu mai apare nicăieri în afara tabelului de hook-uri propuse (Andreea, 30.09: „vreau doar idei, fără să scriem dacă folosesc sau nu”). Hook-ul B rămâne `[DE APROBAT]` ca formulare.
 - **Toate cele 4 combinații sunt prezentate ca „idei”** (caption: „patru idei de combinații de buze”). **Nu apare** „o folosesc”, „combinația mea”, „le port”, „nu o port”, „pe asta o folosesc și eu” (eliminate față de brief, la cererea ei). Faptele din `produse_incercate.md` (maro = o folosește; Alix Avien = „mai am unul”) rămân în knowledge, dar **nu se scriu**.
 - „Un set, toate trei de la NUO” / „cu SPF” (slide 5) → pozele `buze-05`, Andreea, 30.09 (ruj, gloss cu SPF, creion; SPF spus de ea). „Set” = cum e în poza cu cutia; **cum a obținut NUO nu apare nicăieri**.
 - „Toate trei de la Alix Avien” (slide 3) → identificarea produselor în `produse_incercate.md` (30.09); e o descriere a mărcii, nu o afirmație despre ea.
@@ -162,10 +162,10 @@ Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine):
 **Ce nu apare nicăieri:** prețuri; note și „x/10”; „recumpăr”; efecte („rezistă”, „hidratează”, „pigmentat”); cum stau pe ea; nuanțe; „look de zi/seară”; culori „recomandate ei”; „subton rece/cald”; comentariu fixat; Canva; prompturi de corectură/editare; swatch-uri; buze cu produs pe imagine. Nu apar notele deja date (GOSH Caramel Toffee, NL Beauty Lip Butter) și nici produsele din afara celor 4 combinații.
 
 **Puncte verificate:**
-- **Hook:** 7 variante (A-G), tipuri diferite, fiecare o propoziție, 8-11 cuvinte, nerepetate din `log.md`/brief; hook-ul A (provizoriu, alege directorul) e livrat identic în copertă, titlu TikTok, alt text 1 și prima frază din caption. Recitit doar hook-ul A + slide 5: promit același lucru (combinații; „Care combinație ai purta?”).
+- **Hook:** 7 variante (A-G), tipuri diferite, fiecare o propoziție, 8-11 cuvinte, nerepetate din `log.md`/brief; hook-ul B (ales de director) e livrat identic în copertă, titlu TikTok (52 de caractere), alt text 1 și prima frază din caption (a doua frază nu repetă „4 combinații”). Recitit doar hook-ul B + slide 5: promit același lucru (combinații; „Care combinație ai purta?”).
 - **Fir:** „combinație/combinații” pe copertă, pe fiecare titlu de slide și în întrebarea finală; coperta anunță „4 combinații”, slide-urile sunt 1-4 (nu ca în lista ei); coperta + slide 5 se înțeleg singure.
 - **Retenție:** slide 2 dă o combinație completă (ambele produse pe nume) + motivul de swipe „Încă 3 →”, livrat pe 3, 4, 5; culoarea se schimbă la fiecare swipe (caramel → Alix Avien nude-roz → maro → NUO roz-mauve); întrebarea scurtă pe copertă și pe slide 2, cea completă pe slide 5.
-- **Cuvinte pe slide** (fără numerotare): copertă 8 + 4; slide 2 = 22; slide 3 = 25; slide 4 = 17; slide 5 = 30. Toate în plafonul ~25-30, text ≤ 1/3 din imagine. Varianta B are exact aceleași texte.
+- **Cuvinte pe slide** (fără numerotare): copertă 9 + 4; slide 2 = 22; slide 3 = 25; slide 4 = 17; slide 5 = 30. Toate în plafonul ~25-30, text ≤ 1/3 din imagine. Varianta B are exact aceleași texte.
 - **Vizual:** o singură față (doar coperta), haină nouă kaki-măsliniu (nefolosită), fundal nou (lemn de nuc estompat, față de peretele crem-bej de pe 30.09); compoziții diferite (prim-plan → 45° → flat lay pe textil → frontal la nivelul ochilor → flat lay pe piatră; slide 3 și 5 sunt ambele flat lay de sus, dar cu suprafețe diferite, textil vs piatră, și cu slide 4 între ele); produse reale, descrise după pozele din `knowledge/poze/buze/`, cu interdicție de coduri/texte inventate, cod de bare Alix Avien exclus, fără fundalul pozelor, fără mâini; fără produse pe buze; 4:5, „o singură imagine, nu colaj”, realism cerut, lumină caldă, accent terracotta.
 - **Diacritice** cu virguliță cerute explicit în fiecare prompt (regula rămasă din 30.09); 5 hashtag-uri IG, 4 TikTok; 2 emoji în caption IG.
 - **Abateri față de regulile standard de carusel (din brief):** 5 slide-uri în loc de 6-10, fără „greșit vs corect”, fără rezumat separat, fără re-hook la mijloc (cerința ei: max 4-5; motivul de swipe e deja în structură).
@@ -175,7 +175,7 @@ Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine):
 1. **[DE CONFIRMAT] Stick-ul caramel „Anastasia Beverly Hills” (slide 4):** în `buze-03` seamănă cu un corector/contur în stick, nu neapărat cu un ruj, și pe carcasă nu se citește niciun nume. Slide 4 îl numește „Ruj: Anastasia Beverly Hills”, după clarificarea ei din 30.09 („rujul… ultimul produs”). Dacă nu e ruj, se schimbă eticheta.
 2. **[DE CONFIRMAT]** nuanța rujului Anastasia și numele nuanțelor NUO: nu apar pe imagini (nu se cer în text).
 3. **[DE CONFIRMAT]** ordinea la maro: în lista ei era „creion + gloss + ruj”; pe slide e creion → ruj → gloss (ordinea rutinei, `profilul_meu.md`).
-4. **[DE APROBAT]** „din trusa mea” (doar ca sursă), „patru idei de combinații de buze”, întrebarea, fraza de trimitere, haina kaki de pe copertă.
+4. **[DE APROBAT]** hook-ul B (formulare), „idei de combinații de buze”, întrebarea, fraza de trimitere, haina kaki de pe copertă.
 7. **Varianta A sau B pe slide-urile 2-5:** alege Andreea după ce vede (A = ChatGPT cu poza ca referință, B = poze reale pe fundal simplu, refăcute; pozele actuale au fundal cu model).
 5. `buze-06` (selfie) nu se folosește ca referință și nu se publică.
 6. Pe slide 3, creionul gri Alix Avien apare în `buze-04` doar cu spatele (cod de bare); ChatGPT poate inventa fața creionului: dacă iese cu text greșit, se regenerează cu același prompt.
