@@ -218,3 +218,25 @@ Adaptat pentru ea (fără vânzare; „client” = cine o urmărește): culisele
 cum testează (o lună, pe ten gras), cum dă notele, rutina de dimineață, Glow Diary; standardul nenegociabil = fără
 sponsorizări; corecții = greșeli reale (fondul „warm” portocaliu, concealer peste fondul greșit). Pilonii Dovadă și Valori:
 slide-urile lor încă nu au venit — se completează când le trimite.
+
+## 2026-09-30 — Ziua 2: Treapta 3 — Dovadă
+
+Poze: `2026-09-30-dovada-metoda-rezultate.jpg`, `-dovada-trei-surse.jpg`, `-dovada-context.jpg`, `-dovada-testimonial-vag.jpg`,
+`-dovada-povestea-proprie.jpg`, `-dovada-idei-nise.jpg`.
+
+**Dovada arată că metoda produce rezultate:** reduce îndoiala · face promisiunea mai credibilă · arată rezultatul într-un context real.
+**Trei surse de dovadă:** rezultatul unui client · propriul rezultat · procesul repetat.
+**Contextul face dovada credibilă:** PUNCTUL DE PLECARE (cu ce problemă a început) → INTERVENȚIA (ce a aplicat concret) →
+REZULTATUL (ce s-a schimbat observabil) → PERIOADA (în cât timp).
+**Un testimonial vag spune prea puțin:** vag = „A fost extraordinar”, „Recomand cu drag”, „Mi-a plăcut foarte mult”; util = ce problemă
+avea, ce a aplicat, ce rezultat a observat. („Iată cum clientul meu a trecut de la 5K la 50K în 90 de zile” > „M-a ajutat să scalez”.)
+**Povestea proprie poate deveni dovadă:** situația inițială → decizia luată → ce ai aplicat → rezultatul observat → ce ai învățat.
+„Condu oamenii prin procesul tău — nu doar ce ai făcut, ci și cum.”
+**Idei în 5 nișe:** nails — fotografie după 4 săptămâni cu rutina explicată; fitness — progres măsurat + schimbările din program;
+marketing — cereri după repoziționare; dezvoltare personală — o situație în care clienta a pus o limită; content — timp redus
+de producție după un sistem.
+
+Adaptat pentru ea (nu are clienți): **propriul rezultat** = cifrele ei (analiza tenului: sebum 432 / hidratare 17), „5 produse,
+o lună: nicio diferență”, cât ține fondul până la prânz; **procesul repetat** = metoda ei constantă (cu banii ei, o lună pe
+ten gras, notă) — aceeași în fiecare review; **rezultatul altcuiva** doar dintr-un comentariu/mesaj real, cu acordul persoanei.
+Dovada vizuală = doar poze reale ale ei / capturi reale (ex. analiza tenului) — o imagine generată cu AI nu e dovadă.

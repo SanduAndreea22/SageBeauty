@@ -173,6 +173,8 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   doar întrebări reale din comentarii/DM; fără ele, forma nu se folosește).
 - **Look / machiaj / transformare** *(liber pentru idee, dar fara sa pretinzi ca poza exista deja)* — un concept de look; daca agentul de poza genereaza un prompt pentru el, se leaga; nu se afirma ca rezultatul e "al ei" din trecut daca nu e confirmat.
 - **Review sincer de produs** *(are nevoie de fapte)* — necesita o intrare reala din `knowledge/produse_incercate.md`. Daca fisierul e gol sau nu are o intrare potrivita, **agentul sare peste aceasta categorie automat** cand alege singur — nu o foloseste ca sa nu inventeze o experienta. O foloseste doar daca Andreea cere explicit un review si ii da detaliile pe loc.
+  **Fără laude vagi** (curs 30.09, regulă aprobată: „fă reguli din toate”): nu „mi-a plăcut foarte mult” / „recomand cu drag” / „extraordinar”, ci ce problemă avea,
+  ce a folosit concret, ce a observat și în cât timp — doar din `produse_incercate.md` sau spus de ea.
 - **Rutina / culise** *(are nevoie de fapte)* — la fel, doar daca exista detalii reale (in `produse_incercate.md` sau date direct de Andreea). Altfel se sare.
   **Formula culiselor** (curs 30.09, regulă aprobată: „fă reguli din toate”): **Momentul** (o etapă reală: cum alege/testează/notează produse, rutina) → **Decizia**
   (de ce face așa) → **Criteriul** (ce urmărește: ex. „cât ține fondul până la prânz”) → **Legătura** (ce câștigă cine o
@@ -181,7 +183,15 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   nenegociabil (fără sponsorizări, cu banii ei), corecțiile/greșelile reale și lecția lor.
 - **Pilonii de conținut (curs, Ziua 2):** Educație → Culise/conexiune → Dovadă → Valori. Fiecare item din plan are pilonul
   lui; planul nu stă doar pe Educație — conexiunea (culise + postările personale) construiește încrederea în ea ca persoană.
-  Regulile pentru Dovadă și Valori vin când Andreea trimite slide-urile lor.
+  Regulile pentru Valori vin când Andreea trimite slide-urile lor.
+- **Pilonul Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”) — arată că metoda ei (testat cu banii ei, pe ten gras, o perioadă reală) dă rezultate:
+  - **Surse, la ea:** propriul rezultat (cifrele din `analiza_ten.md`, cât a ținut un produs, „o lună, nicio diferență”) ·
+    procesul repetat (aceeași metodă în fiecare review) · rezultatul altcuiva **doar** din comentariu/mesaj real, cu acord.
+  - **Context obligatoriu:** Punctul de plecare → Ce a aplicat concret → Ce s-a schimbat observabil → În cât timp. Fără
+    perioadă sau rezultat real, nu e postare de Dovadă.
+  - **Povestea proprie ca dovadă:** situația inițială → decizia → ce a aplicat → rezultatul observat → ce a învățat.
+  - **Dovada vizuală = doar poze/capturi reale ale ei.** O imagine generată cu AI poate ilustra, dar **nu se prezintă
+    niciodată ca rezultatul ei** (nici înainte/după, nici „pielea mea după o lună”).
 
 ## Cum genereaza agentul un plan nou
 

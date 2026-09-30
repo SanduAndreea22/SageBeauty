@@ -72,6 +72,7 @@ Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta:
 BRIEF #[N] — [tip] — [idee]
 Obiectiv: [ce vrem sa obtinem — ex: salvari / comentarii / public nou pe TikTok]
 Pilon: [Educatie / Culise-conexiune / Dovada / Valori]
+Dovada (daca pilonul e Dovada): [sursa: propriul rezultat / procesul repetat / comentariu real cu acord] + Punct de plecare → Ce a aplicat → Rezultat observabil → Perioada, cu sursa]
 Culise (daca pilonul e Culise): [Momentul → Decizia → Criteriul → Legatura, fiecare cu fapt real si sursa]
 Ce produce (rolul postarii): [UN rol + O singura actiune principala: salveaza / urmareste / intra pe Glow Diary / raspunde la intrebare; intrebarea de final si fraza de trimitere raman, fara alte cereri peste ele]
 Dovada de incredere: [faptul real care arata de ce sa o creada: testat pe pielea ei / cu banii ei / fara sponsorizari / cifra concreta — cu sursa; sau „niciuna — decizia Andreei” daca ea a vrut postarea fara persoana I]
