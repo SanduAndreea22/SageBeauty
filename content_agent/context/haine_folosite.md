@@ -16,6 +16,7 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 29.09 | Collab YSL | pulover bordo-vișiniu; cămașă din in bej-nisip |
 | 30.09 | Skincare fără diferență (aprobat; Andreea a ales să LASE hainele așa, 30.09) | cardigan verde salvie + maiou alb-crem *(repetă 28.09 și 23.09)*; tricou alb-crem *(repetă crem/alb)*; pulover gri-mauve |
 | 02.10 | Combinații de buze (draft, așteaptă aprobare) | top tricotat fin kaki-măsliniu (doar coperta) |
+| 05.10 | Ce am găsit în calendar (draft, **așteaptă aprobare**) | pulover fin tricotat roșu-cărămiziu, guler scurt ridicat (doar coperta) |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
 lila-lavandă pudrat, albastru-cer / gri-albăstrui, negru simplu, alb pur (nu crem), kaki/măsliniu, roșu-cărămiziu, denim, verde smarald închis. (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
