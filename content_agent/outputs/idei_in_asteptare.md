@@ -16,3 +16,6 @@ Glow 01.10 · Combinații buze 02.10 · Relax time 03.10 (în citire finală) ·
 - Măsurări: 48h skincare (02.10), Collab YSL, rapoarte la 30 de zile (~29.10).
 - Curățenie: poze duplicate (lăsate așa), verificat dacă repo-ul e privat, mutat adresa repo-ului (`SageBeauty` fără „-”).
 - Story făcut de Andreea (01.10, 01:00): poză cu Balance Me Super Firming Body Oil la apus + sondaj „Tu ce preferi după duș? Body oil / Body lotion”. Instagram a afișat automat eticheta „Conținut AI” sub numele ei (eticheta vine de la Instagram, nu de la echipă). Idee: când are rezultatele sondajului, postare „Body oil sau body lotion?” cu rezultatul ei real (doar cifre din capturile ei).
+
+## Idee de proiect Django (Andreea, 01.10, noaptea)
+Să ia **un business real (sau tip de business)** și să construiască **toate sistemele de care are nevoie** într-un singur proiect Django, ca produs/portofoliu: primul exemplu dat de ea = **organizator de evenimente**. Legătură cu portofoliul existent: Al Noir (rezervări, Stripe, inventar, dashboard), Bookora (booking), Platform Tickets (ticketing Stripe/QR/PDF). Pas următor când pornește: procesul „aplicație nouă” (brief prin întrebări → fișă de brand → mock vizual → confirmarea ei → cod Django/DRF/PostgreSQL → audit).
