@@ -1,9 +1,9 @@
-# Brief: „Ce folosesc ca să am machiaj glowy” (Jo 01.10.2026)
+# Brief (v2, rescris 2026-09-30): „Ce folosesc ca să am machiaj glowy” (Jo 01.10.2026)
 
 > Flux: **director → executant (Agent 4, carusel, `prompts/instagram_carousel_prompt.md`) → verificator → corector-logica → aviz final director**.
-> Decizia Andreei (2026-09-30, `preferinte.md` + `plan_continut.md`): joi 01.10 = glow fără proceduri, **varianta 1: „Glow-ul meu vine din machiaj, nu din skincare.”**
-> **Platforme: TikTok (photo mode) + Instagram feed.** Fără Threads, fără Story, fără reel. **Fără comentariu fixat** (regula 2026-09-30). **Fără Canva:** toate imaginile = prompt ChatGPT COMPLET, gata de lipit într-o conversație NOUĂ (fidelitatea feței + scena + produsul + textul + etichetele; fără prompturi de „corectură”/„editare”).
-> **Status fapte:** brief-ul se poate da executantului pentru structură acum, dar **textele cu părerea ei per produs nu se scriu până nu trimite Andreea răspunsurile din secțiunea „De la Andreea” (`[DE CONFIRMAT]`).** Executantul nu inventează părerile.
+> **Schimbare aprobată de Andreea (2026-09-30, „da glow ok… mie îmi place”, `preferinte.md` + `plan_continut.md`):** titlu „Ce folosesc ca să am machiaj glowy”; **serul Canopy INTRĂ (ea a confirmat că îi dă glow)**; ordinea = ordinea rutinei ei: **ser → fond de ten → concealer → blush → iluminator**. Postarea leagă **ten + obraji + glow** și **ține locul lui 5c „Ten” și 5d „Obraji”** (o singură postare în loc de două). Hook-ul „vine din machiaj, nu din skincare” **cade** (v1 anulat).
+> **Platforme: TikTok (photo mode) + Instagram feed.** Fără Threads, fără Story, fără reel, **fără comentariu fixat**. **Fără Canva:** imaginile = prompt ChatGPT COMPLET, gata de lipit într-o conversație NOUĂ (fidelitatea feței + scena + produsul + textul + etichetele; fără prompturi de „corectură”/„editare”).
+> **Status:** structura se poate da executantului acum; **fondul, concealer-ul și blush-ul exacte, pozele lor și părerea ei per produs sunt `[DE CONFIRMAT]`** (le trimite Andreea de acasă). Executantul nu le inventează și nu scrie textele de părere până nu ajung.
 
 ```
 BRIEF — carusel 5 slide-uri (+ TikTok photo mode) — „Ce folosesc ca să am machiaj glowy”
@@ -11,153 +11,155 @@ BRIEF — carusel 5 slide-uri (+ TikTok photo mode) — „Ce folosesc ca să am
 
 ## Format: carusel 5 slide-uri (păstrat) — și de ce
 
-- **Carusel de 5 slide-uri = alegerea mea.** Motive: (1) trebuie arătate 3 produse reale, iar fiecare are nevoie de loc și de un rând cu părerea ei; (2) testul aprobat cere coperta cu fața ei + re-hook la mijloc, ceea ce un singur cadru nu dă; (3) TikTok photo mode + IG feed se măsoară pe slide-uri văzute și pe trimiteri, iar formatul „produsele mele reale + părerea mea” e direcția din date (produsele reale au rata de like de 4-11 ori mai mare, `preferinte.md` 2026-09-25; „Dau note” 9,3% like vs sfat general 0,8-1,6%).
-- **Alternative respinse:** *poză singură* (stil 5a/5d) = un singur cadru, fără retenție și fără loc pentru 3 produse + părere; *reel* = nu se propune (regula: doar dacă îl cere ea).
+- Ea a cerut max 4-5 slide-uri; **5 slide-uri = propunerea mea, cu altă împărțire decât cea sugerată** (vezi structura): slide 2 dă **lista completă în ordine** (răspunsul), ca să respecte regula de retenție, iar detaliile (ten, obraji) vin după.
+- Formatul „produsele mele reale + părerea mea” = direcția din date (produsele reale au rata de like de 4-11 ori mai mare, `preferinte.md` 2026-09-25; „Dau note” 9,3% like vs sfat general 0,8-1,6%). Coperta cu fața ei + re-hook la mijloc = testul aprobat.
+- Respinse: poză singură (un cadru, 5 produse ilizibile) și reel (doar dacă îl cere ea).
 
 ## Obiectiv
 
-**Urmăritori noi + trimiteri, pe ambele platforme.** Nu comentarii ca scop unic.
-- **IG (principal, obiectivul ei de creștere):** **trimiteri** (fraza „Trimite postarea unei prietene…”), **% non-urmăritori** (acum 0%), **urmăriri din postare** (acum 0), vizite de profil. Captura „Urmăritori / Non-urmăritori” la ~48h.
-- **TikTok:** **distribuiri**, **urmăritori noi**, slide-uri văzute (>~40% din 5) și >~4 s/vizualizare.
-- Întrebarea de final aduce și comentarii, dar succesul se citește în trimiteri + urmăritori.
-- **De ce (dată reală):** Andreea a văzut pe IG două carusele „glow fără proceduri” cu **10-13 trimiteri** (`plan_continut.md`, 2026-09-29). Coperta cu fața ei = primele 3 postări IG după spectatori au toate fața ei (76/64/56). Nu promitem cifre.
+**Urmăritori noi + trimiteri, pe ambele platforme.**
+- **IG (principal):** **trimiteri** (fraza „Trimite postarea unei prietene…”), **% non-urmăritori** (acum 0%), **urmăriri din postare** (acum 0), vizite de profil. Captura „Urmăritori / Non-urmăritori” la ~48h.
+- **TikTok:** distribuiri, urmăritori noi, slide-uri văzute (>~40% din 5), >~4 s/vizualizare.
+- Întrebarea de final aduce comentarii, dar succesul se citește în trimiteri + urmăritori.
+- **De ce (dată reală):** Andreea a văzut pe IG două carusele „glow fără proceduri” cu **10-13 trimiteri** (`plan_continut.md`, 2026-09-29); formatul ei „rutină în ordine” a fost cerut de ea (rutina de dimineață vs seară: 38 like-uri, 10 trimiteri). Primele 3 postări IG după spectatori au fața ei pe copertă (76/64/56). Nu promitem cifre.
 - **Test:** al patrulea carusel cu testul aprobat (copertă cu fața ei, hook ~8-10 cuvinte, slide 2 max ~25-30 cuvinte, re-hook la mijloc), tot pe 5 slide-uri.
 
 ## Pentru cine
 
-Femei 18-34, multe cu ten gras/mixt (`audience.md`). Dorința: un ten care arată luminos, fără proceduri. Frustrarea aprobată (`prompt_hookuri.md`): bani pe produse laudate care pe ele nu merg. Promisiunea contului: testează cu banii ei, fără sponsorizări, spune ce merită. **Aici nu promitem un rezultat pentru cititoare**: arătăm doar ce folosește ea și ce vede ea.
+Femei 18-34, multe cu ten gras/mixt (`audience.md`). Dorința: machiaj care arată luminos, cu ce ai în casă, fără proceduri. Contul: testează cu banii ei, fără sponsorizări. **Nu promitem un rezultat cititoarei**: arătăm ce folosește ea, în ce ordine, și ce vede ea.
 
 ## Mesaj principal (o propoziție)
 
-Glow-ul din machiajul meu vine, la mine, din câteva produse de machiaj anume, pe care ți le arăt în ordinea rutinei mele.
+Machiajul meu glowy are o ordine de 5 produse, de la ser la iluminator, și îți arăt ce folosesc și ce zic eu despre fiecare.
 
-**Idee principală ≠ postarea de ieri (30.09).** Ieri: skincare-ul care n-a schimbat nimic. Azi: ce **folosesc** pentru glow (produse de machiaj, în ordine). **Riscul de repetiție e real** (aceeași temă „skincare nu-mi dă nimic”, două zile la rând). Regula: skincare-ul apare **cel mult într-o singură propoziție de contrast**; niciun alt „n-am simțit nicio diferență”, nicio listă de skincare, fără cifra **17/25** (folosită 30.09).
+**Idee principală ≠ 30.09** (skincare fără nicio diferență): azi e o **rutină de machiaj în ordine**, cu un ser care îi dă glow. Fără cifra **17/25**. Dacă apare legătura cu ieri, doar ca o propoziție cinstită (ea a spus că serul acesta îi dă glow, celelalte cinci n-au făcut nimic), **fără a critica cele 5 produse de ieri** și **numai dacă vrea ea**; altfel nu se pomenește.
 
-## Hook — 3 variante noi (tip nou față de log) + alegerea mea
+## Hook — 3 variante noi + alegerea mea
 
-Hook-uri deja folosite (din `log.md` + postări; NU se repetă formularea/tema): exfolierea zilnică (mit contrazis) · fondul care se topește până la prânz (identificare/curiozitate) · „nu te lua după cod” la nuanța fondului (detaliu concret) · „Waterproof nu înseamnă ce crezi” / waterproof B (mit / adresare directă) · pudra de fixare doar pe frunte (detaliu) · „Rutina corectă de sprâncene are 3 pași…” (curiozitate) · „O notă mică nu înseamnă un produs prost.” (mit contrazis) · „Am cerut baby pink. Am primit roșu.” (contrast/poveste) · „Același fond de ten YSL: eu îi dau 9, ea 7.” (Specific + contrast) · **30.09: „5 produse de skincare, o lună: nicio diferență la mine.” (Confesiv)**. Ultimele două tipuri = Specific + contrast și Confesiv → **azi nu folosim niciunul dintre ele** și nici „nicio diferență”.
+Hook-uri deja folosite (din `log.md` + postări; nu se repetă formularea/tema): exfolierea zilnică (mit contrazis) · fondul care se topește până la prânz (identificare/curiozitate) · „nu te lua după cod” (detaliu concret) · „Waterproof nu înseamnă ce crezi” / waterproof B (mit / adresare directă) · pudra de fixare doar pe frunte (detaliu) · „Rutina corectă de sprâncene are 3 pași…” (curiozitate) · „O notă mică nu înseamnă un produs prost.” (mit contrazis) · „Am cerut baby pink. Am primit roșu.” (contrast/poveste) · „Același fond de ten YSL: eu îi dau 9, ea 7.” (Specific + contrast) · **30.09: „5 produse de skincare, o lună: nicio diferență la mine.” (Confesiv)**. **Ultimele două tipuri (Confesiv, Specific + contrast) și „nicio diferență”, „nu din skincare” nu se folosesc azi.**
 
-| # | Hook (o propoziție, ~10 cuvinte) | Tip (`tone_of_voice.md` / Hook Lab) | Note |
+| # | Hook (o propoziție) | Tip (`tone_of_voice.md` / Hook Lab) | Note |
 |---|---|---|---|
-| **A (ALEGEREA MEA)** | **„Adevărul despre glow-ul meu: vine din machiaj, nu din skincare.”** (10 cuvinte) | **Adevărul despre X** (nou în log) | Păstrează propoziția aleasă de Andreea din plan („Glow-ul meu vine din machiaj, nu din skincare.”), cu „meu” = perspectiva ei, nu o lege generală. Se înțelege în 2 secunde. Fraza-hook trebuie livrată: slide 2 spune imediat ce produse. `[DE APROBAT]` ca formulare. |
-| B | „Toți zic ser. Glow-ul meu vine din machiaj.” (8 cuvinte) | Toată lumea spune X, dar Y (Hook Lab P2 #10) | Doar dacă Andreea confirmă că serul nu-i dă glow (vezi secțiunea ser); „toți zic” e o generalizare, o folosim doar dacă ea o vrea. `[DE APROBAT]` |
-| C | „Înainte să cumperi ceva pentru glow, uită-te la asta.” (9 cuvinte) | Înainte să faci X, citește asta | Cea mai slabă aici: promite un „ghid de cumpărare”, iar contul nu vinde nimic; păstrată doar ca rezervă. `[DE APROBAT]` |
+| **A (ALEGEREA MEA)** | **„Adevărul despre machiajul meu glowy: începe cu un ser.”** (9 cuvinte) | **Adevărul despre X** (nou în log) | Surpriza e reală și confirmată de ea: în rutina ei glow-ul începe cu un ser (skincare) și continuă cu machiajul. Perspectiva ei („meu”), nu o lege generală. Livrat pe slide 2 (lista) și slide 3. `[DE APROBAT]`. Condiție: serul e într-adevăr primul pas din rutina ei (vezi „De la Andreea”, punctul 4) |
+| B | „Machiaj glowy: 5 produse, în ordinea în care le pun.” (10 cuvinte) | Detaliu concret (secvență) | Doar dacă rămân exact 5 produse. Ordinea apare imediat pe slide 2. `[DE APROBAT]` |
+| C | „Glow-ul meu: de la ser până la iluminator, în ordine.” (10 cuvinte) | Curiozitate (ce e între ele) | Mai puțin specific decât A; rezervă. `[DE APROBAT]` |
 
-Hook-ul și ultimul slide promit același lucru: coperta = „glow din machiaj”, slide 5 = „ce iluminator îți dă ție glow”. Executantul recitește doar coperta și slide-ul 5 înainte de livrare.
-**Atenție la hook-ul A:** propriile ei note (Supergoop Glowscreen: „glow real dar subtil”; Tatcha: „ten hidratat din interior”) arată că și skincare/SPF-ul i-a dat un aspect luminos, deci „nu din skincare” nu e o lege. De aceea rămâne strict „la mine / al meu” și postarea nu afirmă nimic general despre skincare (vezi slide 4).
+Hook-ul și slide-ul 5 promit același lucru: coperta = glow-ul meu, slide 5 = „ce te ajută pe tine la glow”. Executantul recitește doar coperta și slide-ul 5 înainte de livrare. Evită „glow up”/„self-care” fără detaliu concret.
 
-## Ce produse intră (max 3, doar cu sursă) și în ce ordine a rutinei ei
+## Ce produse intră și în ce ordine (ordinea rutinei ei)
 
-Rutina ei de machiaj (`profilul_meu.md`, `produse_incercate.md`, 2026-09-25): primer → **fond (2)** → **concealer (3)** → … → contur → blush → **iluminator (8)** → pudră de fixare (doar frunte + partea de jos a obrazului) → buze. Contur, blush, iluminator sunt pudre. „Folosește ce îi vine” la fiecare pas → produsele nu se prezintă ca „preferatul zilnic” decât dacă spune ea.
+Rutina ei (`profilul_meu.md`): primer → fond → concealer → sprâncene → contur → blush → iluminator → pudră de fixare → buze. Postarea urmează doar cele 5 confirmate de ea. „Folosește ce îi vine” la fiecare pas → produsele nu se prezintă drept „preferatul zilnic” decât dacă spune ea.
 
-| Ordine | Produs | Pas din rutina ei | Sursă / ce știm | Ce rămâne `[DE CONFIRMAT]` |
-|---|---|---|---|---|
-| 1 | **Charlotte Tilbury Hollywood Flawless Filter** | baza (pas 2, lângă fond) | Oferit de ea ca produs de glow (2026-09-30); e pe lista ei de produse (preț nu se folosește). **Informație publică (brand):** „glow booster”; se poate pune **sub fond, în fond sau deasupra ca iluminator** (executantul verifică descrierea pe pagina brandului și o dă ca informație generală, cu sursă, nu ca experiență a ei) | părerea ei; **cum îl folosește ea** (sub / în / peste fond); nuanța |
-| 2 | **Rodial Banana Lowlighter** (propus de mine din `produse_incercate.md`, nu era în lista din cerere) | sub ochi / lângă concealer (pas 3) | **Nota ei, 2026-09-23, în cuvintele ei:** „Luminează sub ochi… textură foarte cremoasă… face tenul să arate mai fresh și odihnit” (fără nota numerică în postare) | dacă îl socotește produs de glow și vrea să intre; **cum/unde îl pune** |
-| 3 | **Iluminator Rare Beauty** | iluminator (pas 8, după blush) | E pe lista ei de produse (preț nu se folosește). Nu avem nimic altceva | **varianta (lichid / pudră)**, nuanța, părerea ei |
-
-- **Ordinea din slide = ordinea rutinei** (bază → sub ochi → iluminator). Dacă Andreea spune că le pune altfel, ordinea ei bate ordinea din tabel.
-- Dacă unul din cele 3 nu-i dă glow sau nu vrea să apară, cădem la **2 produse** (postarea rămâne validă) — nu inventăm un al treilea.
-- **Nu intră:** Kylie Highlighter Salted Caramel (2/10) și Rodial Blush Drops (apărute pe 28.09 în „Note mici”, prea aproape); YSL cushion (folosit în Collab pe 29.09); Supergoop (SPF/skincare, terminat).
-- **Fără preț, fără note, fără „recumpăr / nu recumpăr”, fără „le-am cumpărat / le-am primit”** (proveniența Tilbury/Rare/Rodial nu e în `knowledge/`; Rodial vine din BelleBox după notele din postarea „Dau note”, dar nu e confirmat aici → nu se scrie).
-- Fără afirmații despre ingrediente sau despre ce „face” produsul în afara descrierii publice a brandului (cu sursă) și a părerii ei.
-
-## Rolul serului Canopy — cinstit: skincare, nu machiaj
-
-- **Fapte:** ser Canopy Borealis Light Brightening Brilliance Serum. După brand = ser de luminozitate / ton uniform (skincare). Pe ambalaj scrie „pentru glow” = **ce scrie ambalajul, nu un rezultat confirmat pe pielea ei** (`produse_incercate.md`, 2026-09-30).
-- **Recomandarea mea: rămâne AFARĂ din slide-urile cu produse.** Motive: (1) e skincare, iar mesajul este „glow din machiaj”; dacă l-am pune la egalitate cu iluminatoarele, am spune ceva fals despre ce e; (2) nu avem părerea ei (ne-ar obliga să inventăm); (3) ar aduce a doua zi la rând tema „skincare”.
-- **Trei cazuri, în funcție de răspunsul ei:**
-  1. **Serul nu-i dă glow** → poate apărea **o singură propoziție de contrast** pe slide 4 (ex. direcție: pe ambalajul unui ser scrie „pentru glow”, iar la mine glow-ul se vede din machiaj), fără „nu funcționează”, fără să-l critice; ca formulare = `[DE APROBAT]`.
-  2. **Serul îi dă glow** → **hook-ul A/B devine fals** («nu din skincare»). Cădem pe un hook fără „nu din skincare” (ex. direcție: ce pun eu pentru glow, în ordine) și serul intră cinstit ca „skincare care ajută, alături de machiaj”. Îmi spui și rescriu brief-ul.
-  3. **Nu știe / nu spune** → rămâne afară, fără nicio mențiune.
-- În toate cazurile: **niciun fel de promisiune de tratament**, nicio afirmație despre acid kojic / niacinamidă / pigmentare, fără proceduri.
-
-## Structura slide cu slide (5 slide-uri; cuvânt-fir: „glow”, la fel pe tot setul)
-
-Executantul scrie textele și prompturile; mai jos sunt rolul, limitele și compoziția. **Compoziții diferite:** copertă față → produse frontal → macro față → produse de sus → față cadru mediu (nu două de același tip la rând). Text pe imagine ≤ 1/3 din imagine, sans-serif, diacritice corecte, fără preț, fără notă, fără stele.
-
-| # | Rol | Ce trebuie să conțină (limite) | Imagine (compoziție) |
+| Ordine | Produs | Sursă / ce știm | `[DE CONFIRMAT]` |
 |---|---|---|---|
-| 1 | **Coperta / HOOK** | Hook-ul ales (A, ~10 cuvinte) + mic, jos, întrebarea scurtă (ex. direcție: „Și tu îl cauți?”) `[DE APROBAT]`. Fără nimic altceva | **O singură față: Andreea**, prim-plan, privire spre cameră, **pielea vizibil luminoasă din machiaj** (glow pe pomeți, pe nas, sub ochi), realistă (pori, textură; nu airbrushed, nu „gras”). Fără produse în cadru |
-| 2 | **Răspunsul complet + motiv de swipe** (max ~25-30 cuvinte) | Titlu scurt + cele 3 produse **în ordinea rutinei** (nume exacte de pe ambalaj) + săgeata spre slide 3 (motivul de swipe trebuie livrat pe slide 3) | **Doar cele 3 produse reale** aliniate, frontal, la nivelul ochilor, **fără față, fără mână**. Referințe = pozele trimise de Andreea (vezi mai jos) |
-| 3 | **RE-HOOK (mijloc)** | Un fapt real + o frază a ei. Direcție: **ea caută glow INTENS, nu discret** (sursă: `produse_incercate.md`, notele ei: „acel glow intens pe care îl caut”, „preferă glow intens, nu subtil”), + **care din cele 3 se vede cel mai tare la ea** = `[DE CONFIRMAT]` (fără asta, slide-ul are doar prima jumătate). Fără cifre, fără note | **O singură față**, **macro pe pometele/sub ochi** unde se vede glow-ul, alt cadru decât coperta; lumină laterală (glow-ul se vede în lumină) |
-| 4 | **Cum și de ce (părerea ei, scurt)** | Câte **o singură propoziție** cu părerea ei per produs (**doar după ce le trimite**, în cuvintele ei) + **o propoziție de claritate**: „la mine” / „nu zic că skincare-ul nu contează” (direcție) `[DE APROBAT]`. Opțional: propoziția de contrast cu serul (doar cazul 1 de mai sus) | **Doar produsele**, flat lay **de sus**, altă compoziție decât slide 2 (ex. evantai/rând pe o suprafață, altă culoare decât perete crem), **fără față, fără mână** |
-| 5 | **ÎNCHEIERE / întrebare** | Întrebarea de final (mai jos), într-un singur loc, clar | **O singură față**, cadru mediu, relaxat, altă haină, altă lumină decât 1 și 3; fără produse în mână |
+| 1 | **Ser Canopy Borealis Light Brightening Brilliance Serum** | **Skincare după brand** (ser de luminozitate / ton uniform; sursă publică: canopybeauty.co.uk, Skincarisma); pe ambalaj scrie „pentru glow”; **Andreea a confirmat că îi dă glow** (2026-09-30). Fără ingrediente, fără promisiuni | cum îl folosește (când: înainte de machiaj? cât timp înainte de fond), o propoziție a ei despre cum arată pielea după el |
+| 2 | **Fond de ten** | Fapte deja sursate: Rare Beauty True to Myself, 2 Fair Warm, e „fond de ten mat natural rezistent” (nu se numește luminos); textura mai groasă decât MUP; MUP 2 NBW mai subțire. YSL (Collab 29.09) **nu intră** | **fondul EXACT** pe care îl pune pentru look-ul glowy + părerea ei despre el |
+| 3 | **Concealer** | Fapt sursat: **Estée Lauder** peste **fond Rare Beauty = „se estompa imediat”**; peste **fond MUP = se estompează mai greu, „nu prea rezonează la textură”** (observația ei, nu un test; motivul tehnic neconfirmat, `produse_incercate.md`) | **concealer-ul EXACT** folosit aici (Estée Lauder sau MUP) + o propoziție a ei |
+| 4 | **Blush** | Rutina ei: blush = pudră. Pe listele ei: Rare Beauty blush, MUP blush, NL Beauty blush, Make Up For Ever blush. **Rodial Blush Drops nu intră** (3/10, folosit 28.09) | **blushul EXACT + nuanța** + o propoziție a ei |
+| 5 | **Iluminator Rare Beauty** | Pe lista ei de produse (preț nu se folosește) | **varianta (lichid / pudră)** — atenție: rutina ei spune că iluminatorul e pudră, deci se confirmă — nuanța, o propoziție a ei |
 
-- **Slide 2 înțelege singur** (test fir): coperta („Adevărul despre glow-ul meu…”) + slide 2 (cele 3 produse) răspund la promisiune. Slide 5 se leagă de copertă prin cuvântul „glow”.
-- **Re-hook la mijloc = slide 3** (mijlocul unui set de 5), cu fapte reale + o singură frază personală `[DE APROBAT]`.
-- **Retenție (slide 2):** dă lista completă (răspunsul) **și** motivul de swipe: pe slide 3 afli care din cele 3 se vede cel mai tare la ea. Motivul de swipe e adevărat doar dacă ea spune care; altfel slide 3 se rescrie fără promisiunea „care” și săgeata de pe slide 2 se scoate.
-- **Fără** slide „greșit vs corect”, **fără** slide-rezumat separat (max 5, cerința ei; abatere consemnată, ca la carusele 29-30.09).
+- Ordinea din slide = ordinea rutinei ei (ser → fond → concealer → blush → iluminator); dacă ea le pune altfel, ordinea ei bate ordinea din tabel.
+- Dacă fondul ei glowy e Rare Beauty, postarea **nu-l numește luminos** (sursa spune „mat natural”): glow-ul vine din ser + iluminator, iar fondul rămâne baza. Nu se scrie o părere despre fond fără ea.
+- Dacă unul dintre cele 5 nu-i dă glow sau nu vrea să apară, postarea rămâne validă cu 4.
+- **Nu intră (deja folosite):** YSL cushion (Collab 29.09), Kylie Highlighter și Rodial Blush Drops (28.09), skincare-ul de ieri (30.09).
+- **Fără preț, fără note, fără „recumpăr / nu recumpăr”, fără „le-am cumpărat / le-am primit”**, fără afirmații despre ingrediente sau despre ce „face” produsul (în afara părerii ei).
+
+### Tilbury Filter și Rodial Banana Lowlighter — nu sunt în lista ei (decide Andreea)
+
+- **Recomandarea mea: se scot din această postare** — ținem 5 produse curate, toate ale ei, în ordinea rutinei, iar un al șaselea/al șaptelea strică lista din slide 2 și limita de 30 de cuvinte.
+- Dacă ea vrea totuși să apară, **unde ar intra:** **Charlotte Tilbury Hollywood Flawless Filter = sub fond** (între ser și fond; informație publică de brand: „glow booster”, se poate pune sub fond, în fond sau deasupra ca iluminator; executantul o verifică pe pagina brandului, o dă ca informație generală cu sursă, nu ca experiență a ei) și **Rodial Banana Lowlighter = sub ochi, lângă concealer** (nota ei din 2026-09-23, în cuvintele ei: „luminează sub ochi… face tenul să arate mai fresh și odihnit”, fără cifră). Fiecare cere părerea ei și cum le folosește; fără ele nu intră.
+- Alternativă mai curată: le păstrăm pentru o postare separată („Dau note”, Filter / Lowlighter).
+
+## Structura slide cu slide (5 slide-uri; cuvânt-fir: „glow”)
+
+Executantul scrie textele și prompturile; mai jos sunt rolul, limitele și compoziția. **Compoziții diferite** (nu două de același tip la rând): față → produse frontal → macro față → produse de sus → față cadru mediu. Text pe imagine ≤ 1/3, sans-serif, diacritice, fără preț/notă/stele.
+
+| # | Rol | Ce conține (limite) | Imagine |
+|---|---|---|---|
+| 1 | **Coperta / HOOK** | Hook-ul ales (A) + mic, jos, întrebarea scurtă (ex. direcție: „Tu cu ce începi?”) `[DE APROBAT]` | **O singură față: Andreea**, prim-plan, privire spre cameră, **glow vizibil** pe pomeți/nas/sub ochi, realistă (pori, textură; nu „gras”, nu airbrushed). Fără produse |
+| 2 | **Răspunsul complet + motiv de swipe** (max ~25-30 cuvinte) | Titlu scurt + **lista celor 5 produse în ordinea rutinei** (nume scurte, exacte de pe ambalaj; executantul scurtează „Canopy Borealis Serum” etc. ca să încapă în 30) + săgeată spre slide 3. Motivul de swipe: pe slide 3 afli ce face **baza** (ser + fond + concealer) | **Cele 5 produse reale**, aliniate frontal, la nivelul ochilor, **fără față, fără mână**; referințe = pozele ei |
+| 3 | **RE-HOOK (mijloc): TENUL, baza** | **Ser + fond + concealer.** Fapte reale: ea spune că serul îi dă glow (cuvintele ei, `[DE CONFIRMAT]`) + **fapt sursat: Estée Lauder se estompează imediat peste Rare Beauty, mai greu peste MUP** (doar dacă asta e combinația pe care o arată; nu se dă motiv tehnic). Fără cifre, fără note | **O singură față**, **macro pe obraz și sub ochi** (baza, pielea), alt cadru decât coperta. Fără produse |
+| 4 | **OBRAJII: glow-ul** | **Blush + iluminator**: câte o propoziție a ei per produs (`[DE CONFIRMAT]`) + **care se vede cel mai tare** la ea (dacă spune) + direcție: ea caută glow **intens**, nu discret (sursă: notele ei la Kylie, „acel glow intens pe care îl caut”) `[DE APROBAT]` | **Doar produsele** (blush + iluminator), flat lay **de sus**, altă compoziție decât slide 2, **fără față, fără mână** |
+| 5 | **ÎNCHEIERE / întrebare** | Întrebarea de final (mai jos), într-un singur loc | **O singură față**, cadru mediu, relaxat, altă haină și altă lumină decât 1 și 3; fără produse în mână |
+
+- **Test fir:** coperta + slide 2 se înțeleg singure (hook → lista în ordine); slide 5 se leagă de copertă prin „glow”.
+- **Retenție:** slide 2 dă lista completă (răspunsul) și motivul de swipe; el e adevărat doar dacă slide 3 livrează ceva concret. Dacă Andreea nu trimite părerile, slide 3 = doar faptul sursat fond/concealer + fraza cu serul, iar săgeata de pe slide 2 se ajustează.
+- **Re-hook la mijloc = slide 3** (al treilea din 5), cu fapte reale; o singură frază personală nouă `[DE APROBAT]`.
+- **Fără** slide „greșit vs corect” și **fără** slide-rezumat (max 5, cerința ei; abatere consemnată, ca la carusele 29-30.09).
+- Combinația fond/concealer apare aici ca **o propoziție**; ideea completă „Același concealer, două fonduri” rămâne în „Idei” pentru o postare separată.
 
 ## Întrebarea de final
 
-**Direcție (executantul scrie formularea):** una specifică, cu un singur răspuns, diferită ca formă de cea de ieri („Care skincare nu ți-a schimbat nimic? Scrie-mi produsul”). Ex.: **„Ce iluminator ți-a dat ție cel mai mult glow? Scrie-mi numele lui.”** `[DE APROBAT]`. Apare pe slide 5 și în ambele caption-uri; pe copertă, varianta scurtă.
-**Fraza de trimitere (IG, la final):** alta decât cea de ieri („prietenei care încearcă mereu produse noi de skincare”). Direcție: „Trimite postarea unei prietene care caută iluminatorul potrivit.” `[DE APROBAT]`. **Fără comentariu fixat pe TikTok.**
+**Direcție (executantul scrie formularea):** una specifică, cu un singur răspuns, diferită ca formă de cea de ieri („Care skincare nu ți-a schimbat nimic? Scrie-mi produsul”). Ex.: **„Cu ce începi tu machiajul glowy? Scrie-mi produsul.”** `[DE APROBAT]`. Apare pe slide 5 și în ambele caption-uri; pe copertă, varianta scurtă.
+**Fraza de trimitere (IG, la final):** alta decât cea de ieri. Direcție: „Trimite postarea unei prietene care vrea un machiaj glowy.” `[DE APROBAT]`. **Fără comentariu fixat pe TikTok.**
 
 ## Imagini — reguli pentru executant (prompt COMPLET la fiecare slide)
 
-- **Format** 4:5, „o singură imagine, nu colaj”, realism cerut explicit (pori vizibili, textură reală, asimetrie ușoară, fără piele „perfectă”), text pe imagine cerut direct în prompt cu ghilimele, poziție și stil (`identitate_vizuala.md`).
-- **Fața (slide 1, 3, 5):** referința `knowledge/poze/andreea-referinta-fata.jpg` + **blocul de fidelitate a feței din `identitate_vizuala.md`**, adaptat la o singură persoană, în fiecare prompt. **O singură față pe imagine**, nimeni în oglindă sau fundal. Ochi albaștri, păr blond ondulat, **fără eyeliner grafic**.
-- **Machiajul din imagini = subiectul postării:** glow **intens dar credibil** pe pomeți/nas/sub ochi (nu „gras”, nu strălucire de ulei), tonuri **neutre-moi cu accent rece** (trandafiriu-rece, mauve-pudrat), **nu** piersică/bronz/cald (`preferinte.md`, 2026-09-29: subton neutru, nu se scrie „subton rece/cald”).
-- **Haine NOI** (din `context/haine_folosite.md`, culori încă nefolosite; verifică lista la generare):
-  - Slide 1: **negru simplu** (top/maiou negru, mat; glow-ul se vede pe fundal închis).
+- **Format** 4:5, „o singură imagine, nu colaj”, realism cerut explicit (pori, textură reală, asimetrie ușoară), text pe imagine cu ghilimele + poziție + stil (`identitate_vizuala.md`).
+- **Fața (slide 1, 3, 5):** referința `knowledge/poze/andreea-referinta-fata.jpg` + **blocul de fidelitate a feței din `identitate_vizuala.md`**, adaptat la o singură persoană, în fiecare prompt. **O singură față pe imagine.** Ochi albaștri, păr blond ondulat, **fără eyeliner grafic**.
+- **Machiajul din imagini = subiectul postării:** glow **intens dar credibil**, nu „gras”; blush și tonuri **neutre-moi cu accent rece** (trandafiriu-rece, mauve-pudrat), **nu** piersică/bronz/cald (`preferinte.md`, 2026-09-29); nu se scrie „subton rece/cald”.
+- **Haine NOI** (culori încă nefolosite din `context/haine_folosite.md`; se reverifică la generare):
+  - Slide 1: **negru simplu** (top/maiou negru mat).
   - Slide 3: **albastru-cer / gri-albăstrui** (vizibil doar gulerul/umărul).
-  - Slide 5: **lila-lavandă pudrat** (nu „gri-mauve”, care a fost pe 30.09; dacă vrea altă familie: **denim**).
+  - Slide 5: **lila-lavandă pudrat** (nu „gri-mauve” de pe 30.09; alternativă: **denim**).
   - **Nu:** verde salvie, alb-crem, bej/caramel/nisip, gri-mauve, bordo, maro-ciocolată, galben-muștar, albastru-marin striat, dungi alb-negru-roz, roz deschis.
-  - Fundal: **nu peretele crem-bej de pe 30.09**; scene diferite (ex. lângă o fereastră cu lumină laterală, masă de machiaj cu oglindă, alt colț de cameră). După aprobare, hainele noi se adaugă în `haine_folosite.md`.
-- **Produsele (slide 2, 4):** **DOAR produsele reale din pozele ei**, încărcate ca referință în ChatGPT + descriere fidelă (formă, culoare, text de pe ambalaj), cu interdicția: „pe ambalaje nu apare niciun alt cod, număr sau text în afara celor din poza de referință; nu inventa texte, ingrediente sau procente; fiecare produs apare exact o dată”. Fundalul din pozele ei nu se copiază. **Fără mână, fără față** pe aceste slide-uri.
-- **Referințe de încărcat:** pozele pe care le trimite Andreea (mai jos). Nu există încă în `knowledge/poze/`: Tilbury Filter, Rare Beauty iluminator, Rodial Banana Lowlighter (nu le descriem din memorie).
+  - Fundal: nu peretele crem-bej de pe 30.09; scene diferite. După aprobare, hainele noi se adaugă în `haine_folosite.md`.
+- **Produsele (slide 2, 4):** **DOAR produsele ei reale**, pozele încărcate ca referință în ChatGPT + descriere fidelă (formă, culoare, text de pe ambalaj), cu interdicția: „pe ambalaje nu apare niciun alt cod, număr sau text în afara celor din poza de referință; nu inventa texte, ingrediente sau procente; fiecare produs apare exact o dată”. Fundalul din pozele ei nu se copiază. **Fără mână, fără față** pe aceste slide-uri. Nu descriem din memorie produse fără poză.
 - Executantul livrează și **alt text pentru 5 imagini** și numără cuvintele (slide 2 ≤ 30).
 
 ## Platforme și creștere IG (plan aprobat 2026-09-29, fără comentariul fixat)
 
-1. **TikTok (photo mode):** titlu = **„Ce folosesc ca să am machiaj glowy”** (formularea ei din plan, 34 de caractere, folosită ca titlu căutabil; hook-ul rămâne pe copertă) `[DE APROBAT]`. Caption 1-2 propoziții + întrebarea. 3-5 hashtag-uri. Sunet: calm, în trend, volum mic. **Fără comentariu fixat.**
-2. **Instagram feed:** caption 3-5 propoziții, **prima frază cu cuvinte-cheie reale** (ex. „machiaj glowy”, „iluminator”, „glow”), în vocea ei; se termină cu întrebarea + fraza de trimitere. **Max 5 hashtag-uri**, 2-3 emoji. **Alt text la fiecare slide.** Coperta cu fața ei = prioritate.
+1. **TikTok (photo mode):** titlu = **„Ce folosesc ca să am machiaj glowy”** (titlul aprobat de ea, 34 de caractere, căutabil; hook-ul rămâne pe copertă). Caption 1-2 propoziții + întrebarea. 3-5 hashtag-uri. Sunet: calm, în trend, volum mic. **Fără comentariu fixat.**
+2. **Instagram feed:** caption 3-5 propoziții, **prima frază cu cuvinte-cheie reale** (ex. „machiaj glowy”, „iluminator”, „ser”, „glow”), în vocea ei; se termină cu întrebarea + fraza de trimitere. **Max 5 hashtag-uri**, 2-3 emoji. **Alt text la fiecare slide.** Coperta cu fața ei = prioritate.
 3. Ambele: fără Threads, fără Story.
 
 ## De evitat
 
-- Repetarea hook-urilor din lista de mai sus; „nicio diferență”; hook Confesiv sau Specific + contrast (ultimele două tipuri).
-- **Hainele și culorile din `haine_folosite.md`; cifra 17/25; ideea „skincare care nu merge”** ca subiect al postării (ieri). Skincare cel mult o propoziție.
-- **Formule cu experiență inventată** (Hook Lab: „oamenii mă întreabă mereu”, „am vorbit cu cineva”, „cel mai popular subiect”): fără fapte reale, nu se folosesc.
-- Note, stele, „x/10”, prețuri, „recumpăr”, „le-am cumpărat/primit”, „colaborare”, ingrediente, promisiuni („ten luminos garantat”, „în 5 minute”), **proceduri**, ton medical, afirmații despre porfirine/sebum.
-- Ton de reclamă sau de demolare a serului/skincare-ului; „glow up / self-care” fără detaliu concret.
-- Mână care ține obiecte mici; două fețe pe imagine; produse generice sau cu texte inventate; slide doar text pe fundal plat; ton calzi (piersică/bronz) pe machiajul ei; Canva; prompturi de corectură.
-- Mențiunea „e produs bun/prost” pentru ceva ce nu are părerea ei confirmată.
+- Hook-urile din lista de mai sus; „nicio diferență”; „nu din skincare” (nu mai e adevărat); hook Confesiv sau Specific + contrast (ultimele două tipuri).
+- **Hainele și culorile din `haine_folosite.md`; cifra 17/25.**
+- **Formule cu experiență inventată** (Hook Lab: „oamenii mă întreabă mereu”, „am vorbit cu cineva”, „cel mai popular subiect”, „nu am văzut niciodată X funcționând așa”): fără fapte reale, nu se folosesc.
+- Note, stele, „x/10”, prețuri, „recumpăr”, „le-am cumpărat/primit”, „colaborare”, **ingrediente** (kojic, niacinamidă etc.), promisiuni („ten luminos garantat”, „în 5 minute”), **proceduri**, ton medical, afirmații despre porfirine/sebum, „tratează / repară / uniformizează”.
+- Serul prezentat ca „machiaj” sau ca minune; el e **skincare** și așa se spune, cu părerea ei.
+- Fondul Rare Beauty numit „luminos” (sursa: mat natural); motiv tehnic pentru estomparea concealer-ului (neconfirmat).
+- Mână care ține obiecte mici; două fețe pe imagine; produse generice sau cu texte inventate; slide doar text pe fundal plat; tonuri calde de machiaj; Canva; prompturi de corectură.
+- „Glow up”/„self-care” fără detaliu concret.
 
 ## Fraze la persoana I și sursa lor (pentru verificare)
 
-- „Glow-ul meu vine din machiaj, nu din skincare.” → **alegerea ei din plan** (2026-09-30); ca hook complet („Adevărul despre glow-ul meu: …”) = `[DE APROBAT]`.
-- „Caut glow intens, nu subtil.” → `produse_incercate.md` (notele ei la Kylie Highlighter; „preferă glow intens”); formularea pe slide = `[DE APROBAT]`.
-- Părerea despre Tilbury / Rare Beauty / Rodial → **`[DE CONFIRMAT]`** (Rodial: are nota ei din 2026-09-23, dar dacă îl socotește produs de glow = de confirmat).
-- „Nu zic că skincare-ul nu contează.” → direcție, `[DE APROBAT]` (protejează vocea; contrazice orice sens de „skincare inutil”).
-- Fraza de trimitere, întrebarea, titlul TikTok, prima frază IG → `[DE APROBAT]`.
-- Informația despre Tilbury Filter (sub/în/peste fond) → publică, de la brand, dată ca „informație generală”, cu sursă.
+- „Serul îmi dă glow.” → confirmat de Andreea (2026-09-30, `plan_continut.md` / `preferinte.md`); formulările exacte = `[DE APROBAT]`.
+- „Adevărul despre machiajul meu glowy: începe cu un ser.” → construit pe ordinea ei confirmată + serul confirmat; **hook `[DE APROBAT]`**.
+- „Concealer-ul se estompează imediat peste Rare Beauty / mai greu peste MUP.” → `produse_incercate.md` (Andreea, 2026-09-29), observația ei, nu un test.
+- „Caut glow intens, nu discret.” → `produse_incercate.md` (notele ei; „preferă glow intens”); formularea pe slide = `[DE APROBAT]`.
+- Părerea despre fond, concealer, blush, iluminator → **`[DE CONFIRMAT]`**.
+- Fraza de trimitere, întrebarea, întrebarea scurtă de pe copertă, prima frază IG → `[DE APROBAT]`.
+- Descrierea Tilbury Filter (dacă intră) → publică, de la brand, „informație generală” cu sursă.
 
-## De la Andreea (`[DE CONFIRMAT]`) — un singur mesaj, doar ce nu se poate afla altfel
+## De la Andreea (`[DE CONFIRMAT]`) — un singur mesaj, de acasă
 
-1. **Pozele produselor** (câte una, ambalajul cu eticheta vizibilă; cerute acum, la programare, conform regulii 2026-09-30):
-   - Charlotte Tilbury Hollywood Flawless Filter (cu nuanța vizibilă)
-   - Iluminatorul Rare Beauty (**care variantă: lichid sau pudră**, și nuanța)
-   - Rodial Banana Lowlighter, dacă vrei să intre (dacă nu, rămânem cu 2 produse)
-2. **Părerea ta per produs**, în cuvintele tale, 1-2 propoziții fiecare: îți dă glow? cum arată pe pielea ta?
-3. **Cum îl folosești pe fiecare** (Tilbury: sub fond / în fond / deasupra; Rodial: unde; Rare Beauty: pe ce zone).
-4. **Care din cele 3 se vede cel mai tare** la tine (pentru re-hook, slide 3).
-5. **Serul Canopy: îți dă glow, nu îți dă, sau nu știi?** (decide dacă hook-ul rămâne „nu din skincare”, vezi secțiunea ser).
-6. Aprobi cele 3 produse (Tilbury, Rodial, Rare Beauty) sau vrei altele?
+1. **Pozele produselor** (câte una, ambalajul cu eticheta vizibilă; cerute acum, la programare):
+   - serul Canopy Borealis Light Brightening Brilliance Serum
+   - **fondul de ten** cu care faci machiajul glowy (**care anume**, cu nuanța)
+   - **concealer-ul** (**care anume**: Estée Lauder sau MUP?)
+   - **blushul** (**care anume**, cu nuanța)
+   - **iluminatorul Rare Beauty** (**lichid sau pudră**, cu nuanța)
+2. **Câte o propoziție a ta per produs** (ser, fond, concealer, blush, iluminator), în cuvintele tale: cum arată/ce îți place la tine.
+3. **Care din cele 5 se vede cel mai tare** la tine ca glow.
+4. **Serul:** îl pui primul, înainte de machiaj? Cât timp înainte de fond? (ca „începe cu un ser” să fie adevărat).
+5. **Fondul și concealer-ul de aici sunt combinația Rare Beauty + Estée Lauder** (cea care se estompează imediat) sau alta?
+6. **Tilbury Filter și Rodial Banana Lowlighter:** rămân afară (recomandarea mea) sau vrei să intre? Dacă intră: le pui sub fond / sub ochi și ce părere ai?
 
 ## Metrica de succes (~48h după publicare; Andreea trimite capturile)
 
-- **IG (principal):** spectatori față de reperul 76 (portretul), **trimiteri/distribuiri**, **% non-urmăritori** (acum 0%), **urmăriri din postare** (acum 0), vizite de profil. Captura „Urmăritori / Non-urmăritori” obligatorie.
-- **TikTok:** slide-uri văzute (reper #6: 1,5/8), secunde/vizualizare (>~4 s), distribuiri, urmăritori noi, comentarii cu nume de produs, rata de like față de 3,6% (formate personale).
-- **Riscuri de urmărit:** (a) tema „skincare” a doua zi la rând → dacă slide-urile sună a „iar skincare-ul”, aviz negativ; (b) **suprapunere cu seria 5d „Obraji” (contur, blush, iluminator)**: aici e doar glow/iluminator, iar 5d rămâne pentru altă zi cu unghi nou (contur + blush) — decizia ei dacă o amână.
+- **IG (principal):** spectatori față de reperul 76, **trimiteri/distribuiri**, **% non-urmăritori** (acum 0%), **urmăriri din postare** (acum 0), vizite de profil. Captura „Urmăritori / Non-urmăritori” obligatorie.
+- **TikTok:** slide-uri văzute (reper #6: 1,5/8), secunde/vizualizare (>~4 s), distribuiri, urmăritori noi, comentarii cu nume de produs, rata de like față de 3,6%.
+- **Riscuri:** (a) **5 produse pe 5 slide-uri = text mult** → limita de 30 de cuvinte pe slide 2 și o propoziție per produs; (b) părerile ei lipsesc → postarea devine „listă”: fără ele nu pornește generarea; (c) hook-ul A cere ca serul să fie realmente primul pas.
 
 ## Verificare (Output check — director)
 
 - [x] Hook-uri verificate în `log.md` și în postările publicate; tip nou (Adevărul despre X), diferit de ultimele două.
-- [x] Fiecare fapt are sursă (`produse_incercate.md`, `profilul_meu.md`, spus de Andreea) sau e `[DE CONFIRMAT]` / `[DE APROBAT]`.
-- [x] Niciun reel propus; fără Threads/Story; fără comentariu fixat; fără prețuri, note, cifra 17/25.
+- [x] Fapte cu sursă (`produse_incercate.md`, `profilul_meu.md`, spus de Andreea) sau `[DE CONFIRMAT]` / `[DE APROBAT]`.
+- [x] Niciun reel propus; fără Threads/Story; fără comentariu fixat; fără prețuri, note, cifra 17/25; produsele deja folosite (YSL, Kylie, Rodial Blush Drops) nu intră.
 - [x] Haine noi din `haine_folosite.md`; ideea principală diferită de 30.09.
-- [ ] Nimic nu se execută fără părerile ei (secțiunea „De la Andreea”).
+- [ ] Nimic nu se execută fără pozele și părerile ei (secțiunea „De la Andreea”).
 
 **Pasul următor (unul singur):** Andreea trimite pozele + părerile (secțiunea „De la Andreea”); după aceea dau brief-ul agentului de carusel.
