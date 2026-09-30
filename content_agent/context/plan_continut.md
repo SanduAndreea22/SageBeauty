@@ -206,3 +206,5 @@ Ritm 4-5 postari/saptamana; 6 postari + personala propuse initial. Facute: #6 (2
 - **DECIZIE (Andreea, 2026-09-30): Joi 01.10 = „glow” (fără proceduri).** Varianta 1 sau 2 de ales. Atenție: varianta 2 refolosește cifra 17/25, deja pe slide 3 din caruselul de azi (30.09). 5d Obraji rămâne următorul în ordinea rutinei.
 
 - **DECIZIE (Andreea, 2026-09-30): Joi 01.10 = glow, VARIANTA 1** „Glow-ul meu vine din machiaj, nu din skincare.” Așteptăm pozele produselor + care îi dau glow; apoi brief → agent → verificator → corector → aviz. Haine nefolosite (vezi `haine_folosite.md`); ideea principală ≠ cea de azi (skincare fără diferență), fără cifra 17/25.
+
+- **Glow joi 01.10 (Andreea, 2026-09-30):** pozele produselor le trimite de acasă (acum e la job). Până atunci: brief + texte/caption. Prompturile de imagine cu produsele se finalizează DUPĂ poze (descriere fidelă a ambalajelor); nu se inventează ambalaje.
