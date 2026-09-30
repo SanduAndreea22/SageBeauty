@@ -306,3 +306,4 @@ Cum a fost primit (cumpărat / primit) și dacă e „calendarul GoodieBox” sa
 20. **Color Wow — Dreaming** Advanced Repair and Resurfacing Treatment (păr), 50 ml.
 21. Poza cu cutia deschisă („Sephora Favorites”): se mai văd **Tatcha The Dewy Skin Cream** (15 ml; are deja cremă Tatcha, notată), **Phlur Vanilla Skin** (Eau de Parfum), un spray „waterproof … until dawn” (marca/produsul `[DE CONFIRMAT]`), plus produsele din pozele 1–16.
 Total aproximativ 22–23 de produse. Părerile ei despre cele noi = necunoscute (nu le-a încercat). Cele deja notate de ea (Tatcha Dewy Skin Cream, Glow Recipe toner, Pink Dew, Huda Easy Blur) au sursă în notițele existente.
+- **Calendar Sephora Favorites — cum l-a obținut (Andreea, 2026-09-30):** „L-am cumpărat de cum a apărut” → **cumpărat de ea**, cu banii ei, imediat ce a apărut (fapt confirmat). Se poate scrie („calendarul pe care l-am cumpărat”), fără preț. Se leagă de regula „nu iau bani ca să spun ce spun”.
