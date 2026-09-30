@@ -218,3 +218,5 @@ Ritm 4-5 postari/saptamana; 6 postari + personala propuse initial. Facute: #6 (2
 - **Glow joi 01.10 (Andreea, 2026-09-30): Tilbury Filter NU intră.** Produse finale: ser Canopy Borealis Light → fond Rare Beauty 2 Fair Warm → concealer Rodial Banana → blush Rare Beauty → iluminator Rare Beauty (lichid). Tot ce urmează: poze de la ea, acasă.
 
 - **HOOK APROBAT (Andreea, 2026-09-30) pentru joi 01.10:** „Glow-ul meu: de la ser până la iluminator, în ordine.” Următorul pas: pozele produselor → agent-carusel → verificator → corector → aviz.
+
+- **PUBLICAT (Andreea, 2026-09-30): caruselul „5 produse de skincare, o lună: nicio diferență la mine.”** pe TikTok + Instagram. De măsurat la ~48h (02.10): IG (spectatori, % non-urmăritori, urmăriri din postare, vizite profil, distribuiri) și TikTok (fotografii văzute din 5, aprecieri, comentarii reale, salvări, urmăritori noi).
