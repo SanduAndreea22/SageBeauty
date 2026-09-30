@@ -341,3 +341,20 @@ Nicio în textele publicabile; singura, hook B (nefolosit): „Am cumpărat cale
 
 ## După reparație
 Editare de două propoziții (r. 243, r. 223); apoi APROBAT fără altă rundă.
+
+---
+
+# Runda 13 (recitire punctuală: r. 223, r. 243, antet r. 3 + `outputs/log.md` r. 24)
+
+## VERDICT: APROBAT
+
+## Confirmat
+- **r. 223:** „slide 5 = 13 (cu întrebarea „tot calendarul”, aprobată pe imagine 30.09)”. „Poate ieși” a dispărut; nu mai contrazice „Da da la ambele”.
+- **r. 243 (pct. 5):** „prefixul „Categoria N:” = păstrat (ulterior aprobat de Andreea 30.09, „Da da la ambele”)”. „`[DE APROBAT]`” și „varianta strictă” au dispărut (căutare în fișier: 0 apariții, inclusiv „runda 10”/„runda 7”).
+- **Numărătoare:** antetul r. 3 spune „runda 12”; `outputs/log.md` r. 24 spune „runda 12”. Aceeași rundă.
+- `[DE APROBAT]` rămâne doar pe numele exacte ale titlurilor (r. 232), corect.
+
+## Fraze la persoana I
+Neschimbat: nicio frază în textele publicabile; doar hook B (nefolosit), sursa `produse_incercate.md` r. 309, [DE APROBAT].
+
+Nimic altceva verificat sau modificat.
