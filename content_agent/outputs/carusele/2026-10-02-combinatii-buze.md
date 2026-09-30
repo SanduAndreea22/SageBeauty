@@ -197,3 +197,5 @@ Verificare: ✅ punctele obligatorii din review (2) și logică (1-4) și cele m
 **CONFIRMAT de Andreea (2026-09-30):** în `buze-03`, stânga = Tarte, mijloc = ruj Charlotte Tilbury, **ultimul (caramel) = ruj Anastasia Beverly Hills** → „Ruj: Anastasia Beverly Hills” (slide 4) e corect; `[DE CONFIRMAT]`-ul de la punctul 1 e rezolvat, slide 4 se poate publica. Rămân `[DE APROBAT]`: formulările, haina kaki, varianta A/B.
 
 **APROBAT de Andreea (2026-09-30): „e ok pentru formulări”** → hook-ul, „idei de combinații de buze”, întrebarea și fraza de trimitere sunt aprobate. Rămân de decis: haina kaki (copertă) și varianta A/B pe slide-urile 2-5.
+
+**Andreea (2026-09-30): haina kaki OK.** Varianta A/B: diseară ea fotografiază produsele; echipa le evaluează, apoi se alege A sau B.
