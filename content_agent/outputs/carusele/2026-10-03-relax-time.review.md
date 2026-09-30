@@ -57,3 +57,47 @@ Nicio frază la persoana I în textul publicat (hook, slide-uri, caption IG, Tik
 5. Verificare: formularea despre lipsa „greșit vs corect”/rezumat (nu „consemnată în brief”).
 
 Fara git, nimic rescris de verificator.
+
+---
+
+## Runda 2 (reverificare dupa repararea rundei 1)
+
+**VERDICT: APROBAT.** Cele 5 puncte picate in runda 1 sunt reparate; nicio regula din `verificare.md` actual nu mai e incalcata. Recitit integral fisierul, contra `verificare.md` (§1-§6), brief, `preferinte.md`, `haine_folosite.md`, aviz/hook-ales si pozele din `knowledge/poze/relax/` (vazute).
+
+### Cele 5 puncte din runda 1, reverificate
+1. **Numaratori:** slide 2 = 21 fara swipe / 25 cu „Încă 5, de skincare” (3+7+5+6 = 21; +4 = 25), corect si spus explicit. Slide 3 = 32 (1+5+7+5+8+6), scris 32 peste tot, fara „30 fara cifre”. Recalculate de mine, corecte. Hook A = 8, copertă 8+3 = 11, slide 4 = 6, titlu TikTok = 39 caractere (numarate).
+2. **Slide 4 (Tatcha/Balance Me):** acum „Tatcha mic si jos”, Balance Me „de câteva ori mai înaltă decât borcănelul”, fara „palma”/„deget”. Corespunde pozei (borcanel mic, sticla cu pipeta mult mai inalta).
+3. **Slide 2 (Summer Fridays):** „aproximativ 2/3 din înălțimea tubului Terre de Mars, lățime apropiată”. Masurat pe poza: ~0,66 inaltime, latime aproape egala. Corect. Frank Body „aproximativ la aceeasi inaltime” cu Terre de Mars (~80% in poza): acceptabil.
+4. **Avant:** fara contradictie; poza = tub pe capatul turtit, text rasturnat (spus); imaginea generata = pe capac, text drept, „unde scrisul mărunt nu se poate reda, lasă suprafața neagră simplă”. Coerent, si limita B (poza ei reala, text rasturnat) e declarata.
+5. **Abaterea de structura:** acum „4 slide-uri, fara «greșit vs corect» si fara rezumat; structura de 4 poze vine de la Andreea (30.09), nu din brief; directorul a confirmat la aviz” — corect si verificabil in `aviz.md` (punctul „Structura celor 4 poze: DA”).
+
+### Retusurile rundei de logica, verificate
+- Swipe „Încă 5, de skincare →”: prezent consecvent (prompt A, text pe imagine, varianta B, alt text 2, numaratoare); livrat pe slide 3 cu exact 5 produse; marcat `[DE APROBAT]`.
+- Slide 3 fara numerotare: prompt A („Nu numerota rândurile”), varianta B, lista, checklist; 3+5 = 8 ramane clar.
+- Fraza de trimitere „Trimite postarea prietenei cu care ai face un relax time.”: in caption IG si in sectiunea Crestere, marcata `[DE APROBAT]`; cere trimiterea, nu cumpararea; o singura actiune principala (raspunde la intrebare).
+- TikTok: „Cele 8 produse: Terre de Mars, Frank Body, Summer Fridays, Tatcha, Glow Recipe (2 produse), Avant, Balance Me.” = 8; 2 propozitii, 4 hashtag-uri, melodie reala si aprobata (30.09), fara comentariu fixat.
+- „pe categorii” scos din caption IG; caption IG = 4 propozitii, 2 emoji, 5 hashtag-uri, prima fraza = hook cu „relax time” + „baie cu spumă”.
+- „aspect de fotografie reală” in prompturile 2 si 3; fraza „nu generată vizibil de AI” a disparut.
+
+### Dovada / mentiunea „ilustratie AI”
+- Cautat in tot fisierul: **nicio mentiune „ilustratie AI” / „AI” in textul care se publica** (copertă, slide-uri, caption IG, TikTok, alt text 1-4, prompturi). Apare doar in notele interne ale fisierului (randul 4 si randul 163: „nicio mențiune «ilustrație AI»”, formulate ca interdictie) si in numele fisierului-referinta `…referinta-baie-spuma-ai.jpg` din tabelul de incarcare. Nu sunt text de postare; nu pica. (Daca vrei curatenie totala: poti rescrie notele interne fara expresia, dar nu e cerinta.)
+- Dovada (clarificata 30.09): nicio poza prezentata ca rezultat/inainte-dupa/„asa imi iese”; alt textul doar descrie ce se vede. Brief „dovada”: cele 8 produse = ale ei din pozele ei, nimic despre „cu banii mei”/sponsorizari. Trece (exceptie §2 „Încredere” acoperita: postare fara persoana I, decizia Andreei/brief).
+
+### Puncte generale (toate trec)
+- §1 Adevar: nicio parere/rezultat/rutina; nicio fraza la persoana I; numele celor 8 = exact pe ambalaj (verificat pe ambele poze); Summer Fridays nu e „de corp”, Balance Me nu e „de fata”; Avant scurt = `[DE CONFIRMAT]`.
+- §2 Hook: 6 variante (≥5), tipuri diferite de ultimele 2 din log, o propozitie; ales A de director. Hainele: slide 1 fara haine, slide 4 halat alb pur; registrul `haine_folosite.md` are randul 03.10 si „alb pur” nu mai e in lista nefolosite.
+- §3 Carusel: fir („relax time”), retentie (intrebarea si pe coperta, swipe pe slide 2), re-hook, compozitii diferite, forme diferite ale produselor, „o singura imagine, nu colaj”, 4:5, „nu schimba trasaturile fetei” la slide 1 si 4; o singura fata pe imagine; slide 2-3 fara persoana.
+- §4: interdictie cod/text inventat pe ambalaje in ambele prompturi; produse = cele reale, cu poza ca referinta; prompturi complete ChatGPT; varianta B permisa si livrata alaturi de A; textura pielii ceruta; machiaj fara eyeliner.
+- Modestie: spuma acopera tot sub claviculă, de la umeri in sus, fara nuditate, marginea cadii goala; halat inchis. Frank Body: ambalaj exact, fara text suplimentar.
+- §5b, §5b-IG (prima fraza cu cuvinte-cheie, trimitere, alt text pe toate 4, fara comentariu fixat), §5d, §6 (flux in ordine: verificator, logica, aviz) prezente. Platforme: doar TikTok + IG feed.
+
+### Frazele la persoana I
+Nicio fraza la persoana I in textul publicat. Singura de marcat: imperativul „Trimite postarea prietenei cu care ai face un relax time.” = `[DE APROBAT]` (marcat corect). Plus `[DE CONFIRMAT]` forma Avant si `[DE APROBAT]`: „Baie sau duș?” pe coperta, „Produse de baie”/„Skincare”, „Încă 5, de skincare →”, slide 3 fara numerotare, „Cele 8 produse:”, hashtag-urile, halatul alb pur.
+
+### Observatii minore (NU blocheaza; de curatat de orchestrator daca vrea)
+1. Randul 90 (nota de la slide 3): propozitia „Nu se scurtează numele și nu se scrie nimic despre efectul produselor.” apare de doua ori (semnalat si de director). Nota interna, nu text publicat.
+2. Caption IG: eticheta „Baie:” sta langa intrebarea „Baie cu spumă sau duș rapid?”; director a sugerat „Produse de baie:”. Optional.
+3. `preferinte.md` (30.09) spune pentru slide 3 „5 produse skincare pe **tăviță** roz”; fisierul si brief-ul folosesc „raft roz”. Nu e punct picat (brief-ul, verificat de director, spune raft), dar daca Andreea a vrut tavita, e un cuvant de schimbat in prompt.
+4. Riscurile deschise ramase de la brief: „nu doua personale la rand” conditionat de ramanerea postarii ca hibrid (conform aviz); fara Canva/Story/Threads respectat.
+
+Fara git, nimic rescris de verificator.

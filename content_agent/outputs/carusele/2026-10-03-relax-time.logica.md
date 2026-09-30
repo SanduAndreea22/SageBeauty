@@ -51,3 +51,32 @@ Nu am găsit pronume neclare („il”, „asta”). Nu sunt semne de tip „=�
 ## Fapte care lipsesc / de marcat
 
 Reformulările de mai sus nu cer fapte noi în afara `content_agent/knowledge/`. Singurul element deja marcat `[DE APROBAT]` este fraza de trimitere din caption (punctul 3).
+
+---
+
+# Runda 2 (recitire după retușuri, 2026-09-30)
+
+Fișier recitit: `2026-10-03-relax-time.md` (draft runda 3). Citit ca o fată de 25 de ani care dă scroll, fără să o cunoască pe Andreea. Ordinea: copertă → slide 2 → slide 3 → slide 4 → caption IG → TikTok → alt text. Nu s-a rescris conținutul.
+
+## Verdict Runda 2: CLAR
+
+Cele 4 retușuri cerute în runda 1 sunt aplicate și funcționează. Nu am găsit probleme care blochează. Mai jos: ce am verificat și 3 observații mici, opționale.
+
+## Retușurile, verificate
+
+1. **Slide 2, „Încă 5, de skincare →”.** Se citește corect: după 3 produse de baie, anunță 5 de skincare, iar slide 3 se numește „Skincare” și are exact 5 nume. Nu mai poate fi înțeles „încă 5 de baie”. Virgula e ok. Săgeata duce la ce anunță.
+2. **Slide 3 fără numerotare.** Dispare citirea „pași de rutină”. Nu mai există contradicție cu slide 2, care nu are cifre. „8” rămâne ușor de verificat: 3 nume pe slide 2 + 5 nume pe slide 3 (+ în caption). Promptul A cere „nu numerota”, textul de pe imagine nu are cifre, iar „30” din „SPF 30” nu se confundă cu o numerotare.
+3. **„Trimite postarea prietenei cu care ai face un relax time.”** Se înțelege din prima: „postarea” = ce a văzut, „prietenei” = cui, „relax time” = cuvântul-fir din copertă. Nu mai promite „o zi întreagă”. Româna e ok („a face un relax time” e vorbit, nu forțat).
+4. **TikTok „Cele 8 produse: …”.** Acum lista are cuvânt de legătură cu titlul. Numărătoarea iese: Terre de Mars 1, Frank Body 1, Summer Fridays 1, Tatcha 1, Glow Recipe 2, Avant 1, Balance Me 1 = 8. „(2 produse)” se înțelege. Două propoziții, a doua e întrebarea.
+
+Verificate în plus: titlu TikTok = copertă; alt text 2 include „Încă 5, de skincare”, deci se potrivește cu imaginea; alt text 3 fără numerotare; „pe categorii” scos din caption; nicio mențiune „ilustrație AI”; întrebarea de pe copertă („Baie sau duș?”) și cea de pe slide 4 („Baie cu spumă sau duș rapid?”) nu se contrazic și se răspund dintr-un cuvânt. Imaginea și textul nu se contrazic în nicio descriere (copertă fără produse = „o baie cu spumă”; slide 4 cu 2 produse în fundal, nenumite, sunt din cele 5 deja arătate).
+
+## Observații mici (opționale, nu schimbă verdictul)
+
+1. **Caption IG, eticheta „Baie:” lângă „Baie cu spumă sau duș rapid?”.** Rămâne ușor ambiguă (etichetă de listă vs. „baie” din întrebare). Nu se citește greșit, pentru că întrebarea vine după listă și are semn de întrebare. Dacă se vrea cap limpede, aceleași titluri ca pe slide-uri: „Produse de baie:” și „Skincare:”. Nu cere fapte noi.
+2. **Nota internă din caption (rândul „4 propoziții … O singură acțiune: răspunde la întrebare”).** Contrazice fraza de trimitere: acum sunt două acțiuni (răspunde + trimite). Nu e text publicabil, dar nota ar trebui corectată ca să nu inducă în eroare verificările viitoare. În plus, caption-ul IG are un rând în plus față de formularea din notă („Produsele de baie și de skincare” + listă + întrebare + trimitere).
+3. **Nota din antet „punctele slide-urilor 2-3 se numesc toate «produse».”** Nu e chiar așa: slide 3 are titlul „Skincare”, nu „Produse de skincare”. Cititorul nu e afectat (titlurile „Produse de baie” / „Skincare” se înțeleg), doar nota internă e imprecisă. În plus, în descrierea numărătorii slide 3 o propoziție („Nu se scurtează numele…”) apare de două ori; curățenie, nu logică.
+
+Rămâne din runda 1 (neschimbat, decizie director/Andreea): slide 3 are 6 rânduri cu nume lungi, de citit cu pauză, nu de scanat în 2-3 secunde; numele complete sunt oricum în caption.
+
+Fapte noi necesare: niciunul. Elementele marcate `[DE APROBAT]` rămân cele din fișier (swipe, slide 3 fără numerotare, fraza de trimitere, „Cele 8 produse:”).
