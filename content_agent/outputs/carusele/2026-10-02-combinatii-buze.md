@@ -136,7 +136,7 @@ VARIANTA TIKTOK (aceleași imagini, photo mode):
 Titlu: Ai creion, ruj sau gloss în trusă: iată 4 combinații. `[DE APROBAT]` *(53 de caractere; identic cu hook-ul de pe copertă)*
 Caption: 4 idei de combinații de buze, câte una pe fiecare slide de după copertă: care combinație ai purta? Scrie numărul în comentarii. *(2 propoziții.)*
 Hashtag-uri: #combinatiidebuze #creiondebuze #rujuri #makeupromania
-Sunet: **„Sunday Best” – Surfaces** `[DE APROBAT]`, volum mic (să nu acopere lectura slide-urilor); alternativă: sunet original dacă vrea să promoveze
+Sunet: **„Sunday Best” – Surfaces** (aprobat de Andreea 30.09), volum mic (să nu acopere lectura slide-urilor); alternativă: sunet original dacă vrea să promoveze
 Comentariu fixat: NU (Andreea, 2026-09-30: „nu vreau comentarii de fixat”).
 
 INSTAGRAM — CREȘTERE (plan aprobat 2026-09-29):

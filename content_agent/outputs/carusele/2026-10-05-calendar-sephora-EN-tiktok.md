@@ -49,7 +49,7 @@ VARIANTA TIKTOK (EN, photo mode, aceleași imagini ca mai sus):
 Titlu: 24 products in the Sephora Favorites advent calendar: what’s inside. `[DE APROBAT]` *(identic cu coperta; 68 de caractere; fără emoji)*
 Caption: By category: skincare (Glowery, Drunk Elephant, Glow Recipe, Tatcha, Aestura, Summer Fridays); masks, hair & body (Laneige, BYOMA, Gisou, Color Wow, Rituals, Invisibobble); makeup (Huda Beauty, Sephora (powder), Merit, Rare Beauty, Tarte, Makeup By Mario, One/Size); lips & fragrance (Kosas, Sephora (lip liner), Haus Labs, Sol de Janeiro, Phlur). Which product would you try first? `[DE APROBAT]` *(2 propoziții; traducere 1:1 a caption-ului TikTok RO aprobat: doar mărcile, în aceeași ordine; „creion de buze” → „lip liner”; „;” între categorii ca „masks, hair & body” să nu pară două categorii (4 în total, ca pe copertă); „advent calendar” apare în titlu, iar caption-ul are întrebarea uniformă „Which product would you try first?”; Glow Recipe = 1 duo box, precizat în alt text 2. Lista completă a numelor rămâne doar în caption-ul IG (RO) și în alt text. Fără preț, note, păreri, persoana I, emoji.)*
 Hashtag-uri: #sephorafavorites #beautycalendar #sephora #beautytok *(4; ca în brief; față de RO, „#calendarbeauty” → „#beautycalendar”)*
-Sunet: **„Sunday Best” – Surfaces** `[DE APROBAT]`, volum mic *(aceeași melodie ca la RO buze, pentru test)*; alternativă: sunet original dacă vrea să promoveze
+Sunet: **„Sunday Best” – Surfaces** (aprobat de Andreea 30.09), volum mic *(aceeași melodie ca la RO buze, pentru test)*; alternativă: sunet original dacă vrea să promoveze
 Comentariu fixat: NU (Andreea, 30.09).
 
 Alt text (TikTok / descriere imagini, EN; câte unul pe imagine) `[DE APROBAT]`:

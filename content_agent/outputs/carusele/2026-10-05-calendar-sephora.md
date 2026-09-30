@@ -193,7 +193,7 @@ VARIANTA TIKTOK (aceleași imagini, photo mode):
 Titlu: 24 de produse în calendarul Sephora Favorites: ce e înăuntru. `[DE APROBAT]` *(HOOK A, ales de director; identic cu coperta; 61 de caractere; fără emoji)*
 Caption: Pe categorii: skincare (Glowery, Drunk Elephant, Glow Recipe, Tatcha, Aestura, Summer Fridays), măști, păr și corp (Laneige, BYOMA, Gisou, Color Wow, Rituals, Invisibobble), machiaj (Huda Beauty, Sephora (pudră), Merit, Rare Beauty, Tarte, Makeup By Mario, One/Size), buze și parfum (Kosas, Sephora (creion de buze), Haus Labs, Sol de Janeiro, Phlur). Ce produs din tot calendarul ai încerca primul? *(2 propoziții; începe cu „Pe categorii:”, fără să repete titlul; mărcile, nu numele complete, ca să încapă; „Sephora (pudră)” / „Sephora (creion de buze)” ca să nu pară o repetiție (rândurile 5 și felt liner din `produse_incercate.md`); numele produselor: caption IG (ca pe ambalaj, cu prescurtări ușoare la Glow Recipe, Rituals, One/Size `[DE APROBAT]`). Dacă directorul vrea lista completă și pe TikTok, se copiază din caption-ul IG.)*
 Hashtag-uri: #sephorafavorites #calendarbeauty #sephora #beautytok
-Sunet: **„Sunday Best” – Surfaces** `[DE APROBAT]`, volum mic; alternativă: sunet original dacă vrea să promoveze
+Sunet: **„Sunday Best” – Surfaces** (aprobat de Andreea 30.09), volum mic; alternativă: sunet original dacă vrea să promoveze
 Comentariu fixat: NU (Andreea, 2026-09-30: „nu vreau comentarii de fixat”).
 
 INSTAGRAM — CREȘTERE (plan aprobat 2026-09-29):
