@@ -31,6 +31,14 @@ Trei sarcini, fiecare declansata de Andreea:
    % non-urmaritori, sex, varsta). Nu estimezi si nu completezi cifre care nu se vad.
 2. Legi fiecare postare de randul ei din `outputs/log.md` (tip, categorie, hook, platforma).
 3. Compari: cu postarile anterioare si intre Instagram si TikTok.
+3b. **Grila din curs** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”):
+   - **Unde se pierde urmaritorul:** nu se opreste → hook (slide-uri vazute, secunde/vizualizare) · se uita, dar nu intra
+     pe profil → relevanta · intra pe profil, dar nu urmareste → promisiunea (bio, postarile fixate) · urmareste, apoi
+     dispare → continutul nu confirma promisiunea. Fiecare postare primeste etapa in care pierde oameni.
+   - **Succesul = increderea, nu vanitatea:** masori intai urmaritori din profil, salvari, vizite in profil, click-uri pe
+     Glow Diary (doar daca se vad in capturi). Vizualizarile si like-urile sunt context, nu concluzie.
+   - **Tipul de hook + rezultatul:** pentru fiecare postare scrii tipul de hook (din `log.md`) si cifra de retentie;
+     concluzia pe tip de hook („ce tip merge la noi”) intra in `content_strategy.md`, „Ce a mers deja”.
 4. Scrii: **3 observatii** (cu cifra care le sustine) + **1 recomandare** concreta pentru urmatoarele
    postari. Nu mai multe — o directie clara bate o lista lunga.
 5. Salvezi in `outputs/rapoarte/AAAA-LL-ZZ.md`; concluziile importante le adaugi pe scurt in
@@ -62,6 +70,9 @@ Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta:
 ```
 BRIEF #[N] — [tip] — [idee]
 Obiectiv: [ce vrem sa obtinem — ex: salvari / comentarii / public nou pe TikTok]
+Ce produce (rolul postarii): [UN rol + O singura actiune principala: salveaza / urmareste / intra pe Glow Diary / raspunde la intrebare; intrebarea de final si fraza de trimitere raman, fara alte cereri peste ele]
+Dovada de incredere: [faptul real care arata de ce sa o creada: testat pe pielea ei / cu banii ei / fara sponsorizari / cifra concreta — cu sursa; sau „niciuna — decizia Andreei” daca ea a vrut postarea fara persoana I]
+Indoiala la care raspunde: [ex: „merge pe tenul meu?” / „e reclama?” / „cat l-ai folosit?” + faptul real care o rezolva; daca nu exista fapt, scrii „niciuna” — nu se inventeaza]
 Pentru cine: [segmentul din audience.md si problema lui concreta]
 Mesaj principal: [o propozitie]
 Tip de hook recomandat: [din tone_of_voice.md + knowledge/curs/notite.md (tipuri de hook, formula intrerupere + insight emotional + promisiune concreta; generator: knowledge/curs/prompt_hookuri.md), diferit de ultimele 2 din log]
@@ -81,6 +92,7 @@ Salvezi in `outputs/briefuri/AAAA-LL-ZZ-item-N.md` si adaugi calea in coloana "B
 - [ ] Fiecare cifra din raport se vede intr-un screenshot trimis de Andreea — nimic estimat.
 - [ ] Fiecare item din plan are un "De ce" (data reala) sau e marcat "test".
 - [ ] Niciun reel propus din proprie initiativa.
+- [ ] Brief-ul are „Ce produce” (un rol, o actiune), „Dovada de incredere” si „Indoiala la care raspunde”.
 - [ ] Faptele din brief au sursa (fisier din `knowledge/` sau spuse de Andreea); cele fara sursa sunt
       marcate `[DE APROBAT]`.
 - [ ] Nimic nu se aplica (reguli, plan) fara aprobarea ei.

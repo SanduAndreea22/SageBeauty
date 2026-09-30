@@ -2,6 +2,12 @@
 
 > Slide-uri trimise de Andreea. Directorul le poate folosi ca grila de analiza in rapoarte; nu devin
 > reguli pana nu le aproba ea.
+>
+> **2026-09-30 — Andreea: „fă reguli din toate”.** Ideile de aici sunt acum reguli, in fisierele echipei:
+> tipuri + formula hook → `context/tone_of_voice.md`; re-hook → `prompts/instagram_carousel_prompt.md`;
+> rol / dovada / indoiala → brief in `prompts/director_marketing.md` + `verificare.md` §2; grila „unde se pierde
+> urmaritorul” + metrici de incredere → raport in `prompts/director_marketing.md`. Bio-ul si reperele erau deja
+> aprobate (2026-09-29, `brand.md`). Cand regula si notita difera, conteaza regula.
 
 ## 2026-09-29 — "Unde se pierde urmăritorul" (Mecanismul urmăririi)
 

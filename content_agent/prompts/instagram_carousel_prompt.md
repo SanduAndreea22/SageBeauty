@@ -57,6 +57,11 @@ celalalt ca idee separata.
   slide 4 →"), adevarat si livrat mai departe in carusel.
 - Intrebarea pentru comentarii apare **si pe coperta sau pe slide-ul 2** (scurt), nu doar pe ultimul slide.
 
+**Structura din curs: hook → valoare → re-hook → încheiere** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”); până acum era doar test la #9/#7:
+- **Re-hook la mijloc:** un slide din mijloc (sau rândul lui de swipe) **redeschide curiozitatea** cu un fapt real
+  care vine mai departe (ex.: „Surpriza: tenul meu gras duce lipsă de apă.”, „Încă 2 categorii →”). Nu promite ce nu livrează.
+- **Încheierea spune următorul pas** — o singură acțiune (vezi „Rolul postării” din brief).
+
 **Firul caruselului (obligatoriu):** coperta anunta explicit ce urmeaza si cate sunt ("5 greseli",
 "3 mituri") ca slide-urile numerotate sa aiba sens; toate slide-urile folosesc acelasi cuvant pentru
 punctele lor (greseli / pasi / mituri — nu amestecat); rezumatul are un titlu; intrebarea finala

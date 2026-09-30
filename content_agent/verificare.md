@@ -36,6 +36,10 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
       hook-ul și ultimul rând promit același lucru. Formulele care ar implica experiență/date inventate
       („oamenii mă întreabă", „am vorbit cu cineva", „cel mai popular subiect") nu apar fără fapt real.
       *(Hook Lab, Andreea 2026-09-30)*
+- [ ] **Rolul postării** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): postarea cere **o singură acțiune principală**, cea din „Ce produce” din brief. Întrebarea de final și fraza de trimitere (§5b-IG) rămân, dar nu se adaugă alte cereri peste ele (salvează + urmărește + intră pe link în aceeași postare = pică).
+- [ ] **Încredere:** există cel puțin o dovadă reală (testat pe pielea ei, cu banii ei, fără sponsorizări, cifră concretă) — cu sursă. Excepție: postările pe care Andreea le-a vrut explicit fără persoana I (ex. calendar 05.10, buze 02.10) — brief „niciuna — decizia Andreei”.
+- [ ] **Îndoiala** din brief („merge pe tenul meu?” / „e reclamă?” / „cât l-ai folosit?”) primește răspuns în text, cu fapt real. Brief „niciuna” → punct neaplicabil.
+- [ ] **Hook:** insight-ul emoțional nu e o trăire inventată a ei; tipul Transformare doar cu înainte/după real; coperta de tip pattern interrupt e legată direct de mesaj.
 - [ ] Caption 3-5 propozitii, se termina cu o intrebare **specifica** (nu "ce parere aveti?").
 - [ ] **Maximum 5 hashtag-uri** *(limita Instagram, 2026-09-23)* si **maximum 2-3 emoji**.
 - [ ] Fara clisee goale ("glow up", "self-care", "in lumea de azi"), fara ton de reclama.
@@ -51,6 +55,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
       TikTok, 0 comentarii.)*
 - [ ] Fiecare slide are o imagine reala (fata, piele, produs, textura, mana) — niciun slide cu
       iconita pe fundal plat. *(2026-09-23: v1 "nu e asa wow".)*
+- [ ] **Re-hook** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): un slide din mijloc (sau rândul lui de swipe) redeschide curiozitatea cu un fapt real livrat mai departe; ultimul slide spune următorul pas (o acțiune).
 - [ ] Compozitii diferite, nu acelasi tip de doua ori la rand; minimum un slide gresit vs corect.
 - [ ] Obiectele-subiect au forme diferite (nu doua "picaturi"). *(2026-09-23.)*
 - [ ] Fiecare prompt de imagine: "o singura imagine, nu colaj", 4:5, realism, "nu schimba

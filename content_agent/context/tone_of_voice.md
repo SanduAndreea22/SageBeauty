@@ -48,6 +48,10 @@ alege un singur tip din lista de mai jos, potrivit ideii:
 | **Aud mereu că X, dar…** *(Hook Lab)* | numești frustrarea publicului, apoi o corectezi | „Aud mereu că iluminatorul se pune la final. La mine nu e așa." (doar dacă e adevărat) |
 | **Ce n-aș mai cumpăra / ce aș face diferit** *(Hook Lab)* | regret + lecție din cumpărături reale | doar cu produse din `produse_incercate.md` |
 | **Înainte să faci X, citește asta** *(Hook Lab)* | avertisment care dă criterii, nu frică | „Înainte să-ți iei un fond de ten, uită-te la asta." (cu experiența ei) |
+| **Contraintuitiv** *(curs 29.09)* | contrazice o idee răspândită; formula „nu [soluția evidentă], ci [adevărul neașteptat]” (rudă cu Mit contrazis) | „Tenul gras nu duce lipsă de sebum. Duce lipsă de apă.” (sebum 432 / hidratare 17 — `analiza_ten.md`) |
+| **Specific** *(curs 29.09)* | cifre, perioade, detalii exacte → credibil | „Sebum 432, media 190: de-asta nu-mi ține fondul.” — doar cifre din `knowledge/` |
+| **Transformare** *(curs 29.09)* | contrast înainte/după, cu context (de unde a pornit, ce a schimbat) | **DOAR cu un înainte/după real al ei** — fără el, tipul nu se folosește |
+| **Pattern interrupt** *(curs 29.09, vizual)* | coperta arată altceva decât feed-ul (nu „produse pe masă”): fața ei, două stări, un obiect simbolic — **legat direct de mesaj** | ex.: fața ei „dimineața / la prânz” pentru fondul care se topește |
 
 Reguli:
 - **Maxim o propozitie scurta.** Fara "Salut fetelor!", "Azi vreau sa va vorbesc despre...", "In
@@ -61,4 +65,6 @@ Reguli:
 - **Scrie minimum 5 variante și alege cea mai clară**, nu cea mai dramatică. Test: se înțelege în mai puțin de 2 secunde, fără context?
 - **Hook-ul și ultimul rând promit același lucru** — recitești doar cele două înainte de livrare.
 - **Formule care cer experiență reală se folosesc DOAR cu fapte de la Andreea:** „Oamenii mă întreabă mereu…" (doar dacă primește întrebarea), „Am vorbit cu cineva…" (doar persoană reală, cu acord), „Unul dintre cele mai populare subiecte…" (doar cu date reale), „Nu am văzut niciodată X să funcționeze atât de bine" (doar demonstrat). Fără cifre sau intervale de timp inventate. Detalii: `knowledge/curs/hook-lab-20-formule.md`.
+- **Formula hook-ului** *(curs 29.09 + Hook Lab)* (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): **întreruperea tiparului + insight emoțional + promisiune concretă**. Promisiunea = cifrele/faptele ei. Insight-ul emoțional (ce simte publicul, dar n-a spus încă — ex. fondul care se topește la prânz) se scrie **doar din ce a spus ea sau ca întrebare/situație a publicului**, niciodată ca trăire inventată a ei.
+- **Hook-ul atrage persoana potrivită, nu doar atenție** *(tema din curs)*: dintre variante, directorul o alege pe cea care oprește exact publicul postării (ex. fata cu ten gras), nu pe cea mai „șocantă”.
 - **Maxim ~8–10 cuvinte** rămâne țintă la noi (ghidul zice 12–15; testul aprobat 2026-09-29 e mai strict).
