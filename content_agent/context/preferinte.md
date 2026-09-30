@@ -86,3 +86,4 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-09-30] [glow] — Andreea: nu vrea „o propoziție pe produs” la glow; mesajul = „acest machiaj cu aceste produse îți iese cu glow, cum îmi place mie”. Fără efecte inventate per produs.
 - [2026-09-30] [glow joi 01.10] — Andreea: „tilbury nu mai intră”. Charlotte Tilbury Hollywood Flawless Filter NU intră în postarea „Ce folosesc ca să am machiaj glowy”. Produsele rămân: ser Canopy → fond Rare Beauty 2 Fair Warm → concealer Rodial Banana → blush Rare Beauty → iluminator Rare Beauty lichid.
 - [2026-09-30] [hook glow joi 01.10] — Andreea CONFIRMĂ: „aleg varianta C: Glow-ul meu: de la ser până la iluminator, în ordine.” → hook APROBAT pentru caruselul de joi. Rămân: pozele produselor (acasă).
+- [2026-09-30] [plan] — Andreea aprobă: vineri 02.10 = combinații de buze (4 combinații: caramel, roz intens, maro, trio NUO), ca idei din trusa ei. Poza NUO urmează.
