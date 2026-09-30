@@ -155,3 +155,6 @@ Executantul scrie textele și prompturile. **Compoziții diferite:** față → 
 - **Întrebarea precisă (educațional):** neaplicabil (postare de rutină, nu educațională).
 - **Ce crede publicul acum → ce arătăm diferit:** „glow = un iluminator bun” → „la mine glow-ul e o ordine de 5 produse, care începe cu un ser” `[DE APROBAT]` (formularea e a mea; ordinea și produsele sunt ale ei).
 - **Re-hook:** slide 2 „Rezultatul urmează →” livrat pe slide 3 (rezultatul pe față); încheierea = întrebarea de pe slide 4.
+
+## Nota slide 3 (2026-09-30, regula „Dovadă”)
+Slide 3 = **ilustrare generată cu AI**, nu rezultatul Andreei (regulă: nicio imagine AI prezentată ca rezultatul ei); decizia Andreei: „e ok varianta cu ChatGPT”. Textul slide-ului e preferință, nu rezultat; swipe-ul de pe slide 2 propus „Glow-ul urmează →”.
