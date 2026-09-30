@@ -20,4 +20,4 @@ Observații (doar din capturi):
 - Ajungerea a crescut de ~4 ori față de la 17h: 355 → 1.334. E a doua ca vizualizări după caruselul „fondul dispare” (1.501).
 - Publicul e cel vizat: femei, 25–34 ani.
 - Dar oamenii văd în medie doar 1,5 din 8 fotografii, sunt 0 salvări, 0 distribuiri, 0 urmăritori noi și ~0,5% aprecieri. Atenția se pierde după primele slide-uri.
-- Cine a scris cele 2 comentarii: de aflat `[DE CONFIRMAT]`.
+- **Cele 2 comentarii sunt ale Andreei** (captura `...-16h06-comentarii.jpg`): unul de la contul ei „Andreea | beauty fără filtru” (creator) și unul de la contul ei „BbyGPT” (Prieteni), plus răspunsul ei. **Comentarii reale de la public: 0.**
