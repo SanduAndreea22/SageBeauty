@@ -131,3 +131,23 @@ Nicio frază la persoana I în textul publicabil, deci nimic de listat cu sursă
 1. Antetul și „Pasul următor” din fișier încă spun „runda 3”; la repararea rundei 4 actualizează-le.
 2. Titlurile slide-urilor nu au același tip de etichetă (NYX + Gisou / Alix Avien / maro / trio NUO: două mărci, una culoare, una set). Nu pică o regulă; corectorul de logică poate avea o părere.
 3. Slide 5: rândul întrebării (55 de caractere) și rândul creionului (≈40) pe un singur rând fiecare: verificare vizuală la generare (slide 5 primul, cum scrie fișierul).
+
+---
+
+# Runda 5 (recitire punctuală: caption-ul TikTok după repararea rundei 4)
+
+Verificat: doar secțiunea „VARIANTA TIKTOK” din `2026-10-02-combinatii-buze.md` contra `verificare.md` §5b + o trecere de consecvență peste restul fișierului.
+
+## VERDICT: APROBAT
+
+- **Caption:** „4 idei de combinații de buze, câte una pe fiecare slide de după copertă. Care combinație ai purta, scrie numărul în comentarii?” = **2 propoziții** (informația + întrebarea cu cererea de răspuns într-o singură propoziție). Respectă „caption 1-2 propoziții” (§5b). Fără „:” înaintea întrebării (retușul din runda 2 păstrat).
+- **Hashtag-uri:** #combinatiidebuze #creiondebuze #rujuri #makeupromania = **4** (în 3-5).
+- **Melodie:** „Sunday Best” – Surfaces, titlu + artist, aprobată de Andreea 30.09 (`preferinte.md`), cu alternativă (sunet original).
+- **Titlu:** identic cu hook-ul B, 53 de caractere; comentariu fixat = NU (corect, 5b-IG).
+- **Nimic stricat:** caption IG (4 propoziții, 2 emoji, 5 hashtag-uri, listă cu nuanțe), alt texte 5/5, textele de pe slide-uri, numărătorile (copertă 10+3; 23, 25, 24, 29), varianta A/B și regula „doar idei” sunt neschimbate. Nicio frază la persoana I în textul publicabil, deci nimic de listat cu sursă; `[DE APROBAT]` rămân formulările (inclusiv caption-ul TikTok nou).
+
+## Observații (nu blochează)
+
+1. Antetul (linia 3, „Status: draft, runda 3 reparată”) și „Pasul următor” (final, „runda 3 reparată”) sunt depășite: fișierul e acum după runda 4/5. De actualizat de orchestrator, cosmetic.
+2. În „Ce s-a schimbat în runda 3” rămâne o frază istorică „caption-ul TikTok (3 propoziții)”; nu mai e valabilă (acum 2). Istoric, nu text publicabil; poate fi ștearsă.
+3. Stilistic, „…ai purta, scrie numărul în comentarii?” e o propoziție cu virgulă între întrebare și cerere; acceptabil, conform regulii de 1-2 propoziții.
