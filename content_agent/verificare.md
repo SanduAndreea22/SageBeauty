@@ -115,6 +115,8 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 
 ## 6. Plan si evidenta
 
+- [ ] **Citirea orchestratorului ca un om care vede postarea prima oara** (Andreea, 2026-09-30): slide cu slide; constatarile ii sunt spuse Andreei la livrare; firul nu se leaga → inapoi la agent.
+
 - [ ] **Corectorul de logica (`corector-logica`) a raspuns CLAR** inainte de livrare — textele se inteleg
       din prima si fiecare punct spune ceva nou. *(2026-09-26, cerut de Andreea dupa waterproof A si B.)*
 

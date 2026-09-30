@@ -94,6 +94,7 @@ raspunde APROBAT/RESPINS → **corectorul de logica** (citeste textele ca un str
 usor, fiecare punct spune ceva nou?) raspunde CLAR/NECLAR → **directorul da avizul final** (strategic: serveste obiectivul din brief si datele?) →
 orchestratorul repara ce e cazul, face git si i-l arata Andreei.
 **Hook-ul (2026-09-30, Andreea):** executantul propune minimum 5 variante, **directorul o alege pe cea mai buna** (Andreea nu mai alege hook-ul; i se comunica alegerea).
+**Citirea orchestratorului (regulă Andreea, 2026-09-30):** înainte să-i dea Andreei un carusel/postare, orchestratorul îl citește **ca un om care vede postarea pentru prima dată**, slide cu slide, și îi spune **ce constată** (ce înțelege, ce nu se leagă, ce întreabă un cititor). Întrebări: coperta se înțelege singură? fiecare swipe duce la slide-ul următor? titlurile slide-urilor repetă cuvântul-fir? întrebarea finală răspunde la ce s-a văzut? există un „și ce?” (de ce m-ar interesa)? Dacă firul nu se leagă, trimite înapoi la agent înainte de livrare. Constatările intră în mesajul către Andreea, pe scurt.
 Agentii nu vorbesc direct intre ei — comunica prin fisiere. Itemi independenti (ex: #4 si #5) pot rula
 in paralel. Testat prima data pe itemul #3 (2026-09-24).
 
