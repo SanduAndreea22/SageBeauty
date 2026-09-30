@@ -57,7 +57,7 @@ celalalt ca idee separata.
   slide 4 →"), adevarat si livrat mai departe in carusel.
 - Intrebarea pentru comentarii apare **si pe coperta sau pe slide-ul 2** (scurt), nu doar pe ultimul slide.
 
-**Structura din curs: hook → valoare → re-hook → payoff → încheiere** (payoff = răspunsul pentru care a rămas, dat clar înainte de întrebarea finală) (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”); până acum era doar test la #9/#7:
+**Structura din curs: hook → valoare → re-hook → payoff → încheiere** (payoff = răspunsul pentru care a rămas, dat clar înainte de întrebarea finală). Structura stă pe **slide-uri**; caption-ul rămâne 3-5 propoziții (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”); până acum era doar test la #9/#7:
 - **Re-hook la mijloc:** un slide din mijloc (sau rândul lui de swipe) **redeschide curiozitatea** cu un fapt real
   care vine mai departe (ex.: „Surpriza: tenul meu gras duce lipsă de apă.”, „Încă 2 categorii →”). Nu promite ce nu livrează.
 - **Încheierea spune următorul pas** — o singură acțiune (vezi „Rolul postării” din brief).
@@ -90,8 +90,8 @@ se inteleaga singure.
   imagine, nu un colaj sau grid cu mai multe casete". **Exceptie:** slide-ul split gresit/corect —
   acolo ceri explicit "o singura imagine impartita vertical in doua jumatati", si nimic in plus.
 - **Textul de pe slide se cere direct in prompt**, intre ghilimele, cu pozitia si stilul lui
-  (ChatGPT l-a redat corect, cu diacritice, la caruselul din 2026-09-23). Daca iese gresit, Andreea
-  genereaza imaginea fara text si il adauga in Canva — de aceea prompturile descriu si zona libera.
+  (ChatGPT l-a redat corect, cu diacritice, la caruselul din 2026-09-23). Daca iese gresit, se da un
+  prompt nou complet (fara Canva — Andreea, 2026-09-29); prompturile descriu si zona libera pentru text.
 - **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`), cu nota
   "incarca poza produsului ca referinta" si fara coduri inventate — nu produse generice fara brand
   (Andreea, 2026-09-25). Lipseste produsul potrivit → intrebi. Accesoriile simple (discuri, hartie
@@ -139,11 +139,6 @@ Fraza de trimitere (la final, dupa intrebare): [cere o trimitere, nu like/cumpar
 Alt text: [cate o propozitie per imagine/slide care descrie ce se vede — Andreea o lipeste la Setari avansate → Scrie textul alternativ]
 Fără comentariu fixat pe TikTok (Andreea, 2026-09-30: „nu vreau comentarii de fixat”) — trimiterea la IG merge doar în bio și caption.
 
-
-VARIANTA THREADS (text, poza optionala):
-Text: [1-2 propozitii conversationale, ton de prietena, pornind de la mesajul postarii + o intrebare
-directa la care se raspunde usor; fara hashtag-uri sau maxim 1; max 1 emoji]
-Imagine: [optional — prima imagine din postare/carusel sau fara imagine]
 ```
 
 **Important pentru generare:** genereaza fiecare slide ca o cerere separata in generatorul de imagine
@@ -165,10 +160,10 @@ Daca Andreea da feedback de stil/vizual despre caruselul asta, adauga un rand in
 `content_agent/context/preferinte.md` (sau ajusteaza direct `identitate_vizuala.md` daca feedback-ul
 e despre stilul general, nu despre un carusel anume).
 
-**Share in Story (obligatoriu, aprobat 2026-09-24):** la final ii amintesti Andreei sa distribuie postarea in Story imediat dupa publicare (a adus 18% din vizualizarile IG la caruselul cu fondul de ten).
+*(Share in Story — oprit din 2026-09-27: Andreea nu posteaza Story Instagram. Nu se mai aminteste la livrare.)*
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu Stories pentru acest continut, urmatorul item din plan, sau intrebarea pentru un fapt care
+exemplu urmatorul item din plan, sau intrebarea pentru un fapt care
 ar face continutul mai bun. Nu mai multe optiuni, una.
 
 Ideea de continut a Andreei (daca lipseste, alege-o singur — vezi mai sus): **[introdu ideea, sau lasa gol]**

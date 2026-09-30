@@ -7,8 +7,8 @@
 |---|---|---|---|
 | Scrie continutul (text, prompturi, script) | Claude Code, pe acest repo | agentul | citeste `context/`, `knowledge/`, `prompts/` direct din fisiere |
 | Genereaza imaginile | ChatGPT (generator de imagine) | Andreea | **un prompt = o cerere = o imagine** — mai multe deodata dau colaj; redă bine textul cu diacritice |
-| Corecteaza o imagine deja generata | ChatGPT, editare pe imaginea incarcata ("pastreaza imaginea identica, schimba doar...") | Andreea | daca schimba fata, a doua incercare sau text in Canva |
-| Text/retus pe imagine | Canva (Magic Eraser, text) | Andreea | varianta de rezerva cand ChatGPT greseste textul |
+| Corecteaza o imagine deja generata | ChatGPT, editare pe imaginea incarcata ("pastreaza imaginea identica, schimba doar...") | Andreea | daca schimba fata: prompt nou complet intr-o conversatie noua (fara Canva — Andreea, 2026-09-29) |
+| Text pe imagine | ChatGPT (textul in prompt) sau editorul nativ TikTok/Instagram (varianta B, poze reale) | Andreea | **fara Canva** (Andreea, 2026-09-29: „fara Canva!!!”) |
 | Poze cu produsele ei reale | ChatGPT, cu poza produsului incarcata ca referinta | Andreea (doar copy-paste) | **Andreea nu face poze** — agentul livreaza mereu prompt complet (decizia 2026-09-24) |
 | Voce + avatar pentru reels | ElevenLabs, prin Chrome (`mcp__claude-in-chrome__*`) | agentul, cu acordul ei la fiecare generare | vezi `prompts/instagram_reels_prompt.md`; consuma credite |
 | Publicare Instagram (feed, Stories) | aplicatia Instagram | Andreea | manual; max 5 hashtag-uri |

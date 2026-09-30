@@ -63,8 +63,8 @@ Reguli:
 - **Hook-ul trebuie sa fie adevarat si livrat in continut.** Fara clickbait: daca promite un
   motiv/secret, postarea chiar il da. Fara promisiuni nerealiste ("piele perfecta in 3 zile").
 - Fara majuscule strigate, fara "SOCANT", "NIMENI NU-TI SPUNE" — suna a reclama, nu a prietena.
-- **Variaza tipul** — verifica in `outputs/log.md` hook-urile ultimelor 2-3 postari si nu folosi
-  acelasi tip de trei ori la rand.
+- **Variaza tipul** — tipul de hook e diferit de ultimele 2 din `outputs/log.md` (aliniat cu `verificare.md` §2 si
+  regula „NU REPETA HOOK-URI” din `preferinte.md`, 2026-09-29).
 - **Situația reală, nu subiectul general** *(Hook Lab, 2026-09-30)*: „5 sfaturi pentru ten" = slab; situația publicului + tensiune + direcție = puternic („Dacă fondul ți se topește până la prânz…").
 - **Scrie minimum 5 variante și alege cea mai clară**, nu cea mai dramatică. Test: se înțelege în mai puțin de 2 secunde, fără context?
 - **Hook-ul și ultimul rând promit același lucru** — recitești doar cele două înainte de livrare.
