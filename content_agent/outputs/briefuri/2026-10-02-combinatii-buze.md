@@ -1,9 +1,10 @@
 # Brief: „Combinații de buze” (Vi 02.10.2026), seria 5e „Rutina mea pe zone: buze”
 
 > Flux: **director → executant (Agent 4, carusel, `prompts/instagram_carousel_prompt.md`) → verificator → corector-logica → aviz final director**.
-> **Decizii ale Andreei (`preferinte.md` / `plan_continut.md`, 2026-09-30):** vineri 02.10 = combinații de buze; 4 combinații păstrate (caramel, roz intens, maro, trio NUO); sunt **idei de combinații din trusa ei, nu neapărat ce poartă**; fără prețuri, note, promisiuni; max 4-5 slide-uri; fără comentariu fixat pe TikTok.
+> **Decizii ale Andreei (`preferinte.md` / `plan_continut.md`, 2026-09-30):** vineri 02.10 = combinații de buze; 4 combinații păstrate (caramel, roz intens, maro, trio NUO); sunt **idei de combinații din trusa ei**; fără prețuri, note, promisiuni; max 4-5 slide-uri; fără comentariu fixat pe TikTok.
+> **Ce e confirmat că FOLOSEȘTE ea (2026-09-30, `produse_incercate.md`):** doar combinația **maro** („și asta o mai folosesc”). Celelalte 3 rămân „idei” (nu se scrie „le port”, „port toate”). Combinația ei cu **Alix Avien** (creion gri / Matte Liquid Lipstick / Silky Care Lip Gloss) NU intră: produsele exacte sunt `[DE CONFIRMAT]`, nu o scriem până le știm.
 > **Platforme:** TikTok (photo mode) + Instagram feed. Fără Threads, fără Story, fără reel. **Fără Canva:** imaginile = prompt ChatGPT complet, gata de lipit într-o conversație NOUĂ (fără prompturi de „corectură”/„editare”).
-> **Status:** structura poate fi dată executantului. Rămân `[DE CONFIRMAT]` doar: poza + produsele + nuanțele NUO, și rujul ABH (vezi „De la Andreea”). Slide-ul 5 se finalizează după poza NUO.
+> **Status (actualizat după pozele NUO `buze-05`/`buze-06`):** structura poate fi dată executantului, inclusiv slide-ul 5. Rămân `[DE CONFIRMAT]` doar **numele nuanțelor NUO** și **nuanța rujului Anastasia** (nu apar pe imagini dacă nu se știu).
 
 ```
 BRIEF — carusel 5 slide-uri (TikTok photo mode + Instagram feed) — „Combinații de buze”
@@ -34,7 +35,8 @@ Femei 18-34 din România (`audience.md`), care au creioane, rujuri și glossuri 
 
 Iată 4 idei de combinații (creion, ruj, gloss) cu ce am în trusă.
 
-Formularea onestă din text: „idei de combinații cu ce am în trusă” `[DE APROBAT]` (nu spune că le poartă, nu spune cum stau). Se folosește **identic** în caption-ul IG și, pe scurt, într-un slide (recomandat: slide 2, ca fir).
+Formularea onestă din text: „idei de combinații cu ce am în trusă” `[DE APROBAT]` (nu spune că le poartă pe toate, nu spune cum stau). Se folosește **identic** în caption-ul IG și, pe scurt, pe slide 2, ca fir.
+**Excepția maro (fapt confirmat, 2026-09-30):** pe slide 3 (combinația maro) se poate spune la persoana I că **o folosește și ea**, într-o jumătate de propoziție (ex. direcție: „Pe asta o folosesc și eu.”) `[DE APROBAT]` ca formulare (sensul e al ei: „și asta o mai folosesc”). Nu se adaugă niciun „cum stă”, „mi se potrivește”, „rezistă”. Caption-ul nu generalizează la celelalte: **nu apare „port/folosesc toate”**.
 
 ## Hook: 3 variante (o propoziție, 8-10 cuvinte) + alegerea mea
 
@@ -63,11 +65,12 @@ Ordinea produselor **în fiecare combinație = ordinea aplicării din rutina ei*
 | 1 Copertă | Fața ei + hook A + întrebarea scurtă (bandă jos). **Fără produse în mână/în cadru** și fără ruj vizibil: buze naturale, neutre (nu sugerăm că poartă o combinație) | Prim-plan pe față, privire spre cameră | `knowledge/poze/andreea-referinta-fata.jpg` |
 | 2 Combinația 1: **Caramel** | Creion **NYX Professional Makeup Suede Matte Lip Liner** (caramel) + **Gisou Honey Infused Lip Oil**. Text scurt: „idei de combinații cu ce am în trusă” `[DE APROBAT]` + „Încă 3 →” (motivul de swipe) + întrebarea mică | Produse pe blat de lemn deschis, unghi 45°, creionul culcat în diagonală | `buze-01-creioane.jpg` (NYX, al treilea) + `buze-02-glossuri-rujuri.jpg` (Gisou, stânga jos) |
 | 3 Combinația 2: **Roz intens** | Creion **Douglas** (roz-zmeuriu) + **Alix Avien Matte Liquid Lipstick** (roz) | Flat lay de sus pe textil deschis, produse paralele | `buze-01-creioane.jpg` (Douglas, primul) + `buze-02-glossuri-rujuri.jpg` (Alix Avien, al 5-lea) |
-| 4 Combinația 3: **Maro** | Creion **Sephora Molasses 15** + ruj **Anastasia Beverly Hills** + gloss **NL Beauty maro-auriu** | Frontal, la nivelul ochilor, produsele în picioare, creionul întins în față | `buze-01-creioane.jpg` (Molasses, al doilea) + `buze-03-tarte-rujuri.jpg` (stick caramel, dreapta) + `buze-02-glossuri-rujuri.jpg` (NL Beauty gloss, al 3-lea) |
-| 5 Combinația 4: **Trio NUO** + întrebarea | Creion + ruj + gloss cu SPF, **toate NUO**. Text: numele celor 3 + întrebarea „Care combinație ai purta? Scrie numărul în comentarii ↓” | Flat lay de sus, trio aliniat, pe altă suprafață decât 3 (ex. tavă/piatră deschisă) | **poza NUO de la ea** (urmează) |
+| 4 Combinația 3: **Maro** | Creion **Sephora Molasses 15** + ruj **Anastasia Beverly Hills** + gloss **NL Beauty maro-auriu**. Aici, și numai aici, se poate spune „o folosesc și eu” (vezi „Mesaj principal”) | Frontal, la nivelul ochilor, produsele în picioare, creionul întins în față | `buze-01-creioane.jpg` (Molasses, al doilea) + `buze-03-tarte-rujuri.jpg` (stick caramel, dreapta) + `buze-02-glossuri-rujuri.jpg` (NL Beauty gloss, al 3-lea) |
+| 5 Combinația 4: **Trio NUO** + întrebarea | Creion **NUO Longwear Matte Lip Definer** (corp crem, roz-mauve) + ruj NUO (roz-mauve, carcasă auriu-crem) + gloss NUO cu SPF (tub maro-vișiniu, logo „NUO” auriu, produs mauve cu degrade), toate NUO. Text: numele celor 3 + întrebarea „Care combinație ai purta? Scrie numărul în comentarii ↓”. **Nimic despre cum au ajuns la ea** și nu se copiază biletul din cutie | Flat lay de sus, trio aliniat, pe altă suprafață decât 3 (ex. tavă/piatră deschisă); tonuri roz-mauve, deci fundal neutru cald ca să iasă în evidență | `buze-05-nuo-cutie.webp` (cele 3 produse; se copiază DOAR produsele, nu cutia, biletul „Thank you for choosing us…”, perdeaua roșie, uscătorul de rufe) și, doar pentru gloss/creion/ruj în mână, `buze-06-nuo-andreea-tine-produsele.jpg` (**fără fața și mâna ei**: e selfie personal, nu se publică ca atare) |
 
 - **Prompturile slide-urilor 2-5:** produsele reale, descrise fidel după poze, cu textul standard din caruselul 30.09: „pe ambalaje nu apare niciun alt cod, număr sau text în afara celor din poza de referință; nu inventa texte, ingrediente sau procente; fiecare produs apare exact o dată; fără mână, fără față; **copiază DOAR produsele, nu și fundalul din poză** (față de masă cu cercuri maro-bej, husa neagră cu model, cutii, bureți)”. Fără **swatch-uri** pe piele/buze/hârtie (ar fi „cum arată” inventat de AI).
-- **Slide 5 (trio NUO):** prompt se scrie DOAR după poza NUO. Până atunci executantul lasă marcat „slide 5: prompt după poza NUO” și nu descrie din memorie produsele.
+- **Slide 5 (trio NUO):** prompt complet acum, după `buze-05`/`buze-06`. **Numele nuanțelor NUO nu se citesc** (`[DE CONFIRMAT]`): pe imagine apare doar „NUO” + tipul produsului (Longwear Matte Lip Definer, ruj, gloss cu SPF), fără nuanțe; culorile rămân cele reale (roz-mauve). Ambalajele reale: gloss = tub maro-vișiniu cu logo auriu „NUO”, creion = corp crem cu capăt roz-mauve, ruj = carcasă auriu-crem (baza crem, geometrică).
+- Combinațiile 2 (roz intens) și 4 (NUO, roz-mauve) sunt apropiate ca ton: fundalul și compoziția diferă clar între slide 3 și slide 5.
 - Fiecare slide are și **titlul „Combinația N: [culoare]”** (fir clar cu coperta: „4 combinații”).
 - **Alt text** pe fiecare imagine (IG), numărat de executant; **nu** scrie cum stau pe ea.
 
@@ -85,8 +88,9 @@ Sursă: `knowledge/produse_incercate.md`, „Produse de buze” (poze din 30.09,
 |---|---|---|
 | 1 Caramel | NYX Professional Makeup **Suede Matte Lip Liner** (caramel) + **Gisou Honey Infused Lip Oil** | citite pe ambalaj (buze-01, buze-02); combinație aprobată de Andreea |
 | 2 Roz intens | **Douglas** creion + **Alix Avien Matte Liquid Lipstick** | Douglas scris parțial pe creion (buze-01); Alix Avien pe ambalaj (buze-02); combinație aprobată |
-| 3 Maro | **Sephora Molasses 15** (transfer-proof lip liner) + gloss **NL Beauty** maro + ruj **Anastasia Beverly Hills** | clarificat de Andreea (2026-09-30: „idee de combinație, nu neapărat ce poartă”); ruj ABH = `[DE CONFIRMAT]`, vezi mai jos |
-| 4 Trio NUO | creion + ruj + gloss cu SPF, toate **NUO** | spus de Andreea (2026-09-30); care e rujul/creionul/glossul și nuanțele = `[DE CONFIRMAT]`, poza de la ea |
+| 3 Maro | **Sephora Molasses 15** (transfer-proof lip liner) + gloss **NL Beauty** maro + ruj **Anastasia Beverly Hills** | Andreea (2026-09-30): „și asta o mai folosesc” = **fapt confirmat, o folosește ea**; nuanța rujului Anastasia = `[DE CONFIRMAT]` (nu apare pe imagine) |
+| 4 Trio NUO | **NUO Longwear Matte Lip Definer** (creion) + ruj NUO + gloss NUO cu SPF | pozele `buze-05`/`buze-06` + Andreea (2026-09-30); SPF = spus de ea; nuanțele (nume) = `[DE CONFIRMAT]`; cum le-a obținut NU se spune |
+| (nu intră) Alix Avien | creion gri / Matte Liquid Lipstick roz / Silky Care Lip Gloss | Andreea are o combinație cu Alix Avien, produsele exacte `[DE CONFIRMAT]`; nu se scrie până le știm |
 
 **Nu apar nicăieri:** prețuri; note și „x/10”; „recumpăr”; efecte („rezistă”, „hidratează”, „nu se transferă”, „pigmentat”); cum stau pe ea sau „le port”; „look de zi/seară”; culoarea ca „recomandată ei”; „gloss cu SPF protejează” (doar „cu SPF”, cum spune ea); promisiuni de rezultat. **Notele deja date (GOSH Caramel Toffee 9/10, NL Beauty Lip Butter) NU se folosesc**: nu sunt în combinații. Nu se folosesc nici produsele care nu sunt în cele 4 combinații (Tarte, GOSH Lip Stain, Alix Avien Silky Care etc.).
 
