@@ -204,3 +204,5 @@ Ritm 4-5 postari/saptamana; 6 postari + personala propuse initial. Facute: #6 (2
 - **CORECTURĂ ORDINE (Andreea, 2026-09-30): „după sprâncene ce urmează la make up”** → seria urmează rutina ei: 5a Sprâncene (făcut) → **5d Obraji (contur, blush, iluminator) — propus Jo 01.10** → pudră de fixare → 5e Buze. 5b Ochi = doar „uneori”, în afara ordinii. 5c Ten (primer, fond, concealer) e înaintea sprâncenelor în rutină: loc de decis cu ea. Anulează nota „5b urmează” de mai sus.
 
 - **DECIZIE (Andreea, 2026-09-30): Joi 01.10 = „glow” (fără proceduri).** Varianta 1 sau 2 de ales. Atenție: varianta 2 refolosește cifra 17/25, deja pe slide 3 din caruselul de azi (30.09). 5d Obraji rămâne următorul în ordinea rutinei.
+
+- **DECIZIE (Andreea, 2026-09-30): Joi 01.10 = glow, VARIANTA 1** „Glow-ul meu vine din machiaj, nu din skincare.” Așteptăm pozele produselor + care îi dau glow; apoi brief → agent → verificator → corector → aviz. Haine nefolosite (vezi `haine_folosite.md`); ideea principală ≠ cea de azi (skincare fără diferență), fără cifra 17/25.
