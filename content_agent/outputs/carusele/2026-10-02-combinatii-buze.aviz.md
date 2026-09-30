@@ -27,3 +27,23 @@
 2. **[DE APROBAT] de Andreea:** formularea hook-ului B, „idei de combinații de buze”, fraza de trimitere, haina kaki, varianta A sau B pe slide-urile 2-5. Combinația 1 rămâne fără ruj (hook-ul cu „sau” e adevărat așa). `buze-06` (selfie) nu se folosește.
 
 **Pasul următor:** orchestratorul face git și îi spune lui Andreea într-o propoziție că hook-ul ales e B, cu „sau”, iar ea poate schimba dacă vrea. Tot atunci o întreabă dacă stick-ul de la slide 4 e ruj.
+
+---
+
+## Aviz suplimentar (2026-09-30): după adăugarea nuanțelor la toate 4 combinațiile
+
+**AVIZ: DA, cu 2 rezerve mici (nu blochează).** Înlocuiește cifrele din motivul 1 de mai sus („≤ 28 de cuvinte”, „slide 3 și 5 au 27 și 28”): acum sunt 22 / 26 / 24 / 30.
+
+1. **Servește obiectivul (idei de combinații, comentarii cu număr, salvări, utilitate)? DA.** Nuanțele sunt exact ce lipsea: acum o fată poate recrea combinația (marcă + produs + nuanță pe fiecare slide), iar asta dă motiv de salvare și de trimitere. Întrebarea cere un număr 1-4, rămasă neschimbată. Hook-ul, swipe-urile și „doar idei” nu s-au atins; nicio afirmație despre ea. Numele de mărci din caption ajută și la căutare.
+2. **Slide-urile încap și se citesc? DA, la limită, cu un risc la slide 5.**
+   - Cuvinte (recalculate de mine): slide 2 = 22, slide 3 = 26, slide 4 = 24, slide 5 = 30. Toate în plafonul 24-30, dar slide 5 e exact pe plafon și nu mai are loc de adăugat nimic.
+   - Rânduri: titlu + 3 rânduri + swipe = 5 pe slide 2-4, în regulă. La slide 5 întrebarea are 8 cuvinte (~55 de caractere, cerută „pe un singur rând”) și rândul cu creionul are ~50 de caractere; în treimea de sus, pe un telefon, fontul ajunge mic, iar întrebarea probabil se rupe în 2 rânduri (= 6 rânduri, peste maximul de 5). Slide 5 e și cel cu întrebarea, deci cel mai important pentru comentarii.
+   - Rezervă: la generare, verifică întâi slide 5 (text lizibil, max 5 rânduri). Dacă nu se citește, se scurtează pe acel slide (ex. întrebarea, sau „Longwear Matte” din rândul creionului), nu se micșorează fontul. Varianta B (text nativ) are aceeași limită.
+3. **Caption-ul IG cu lista lungă de nuanțe? DA, acceptabil; o rezervă.**
+   - Regula (3-5 propoziții, lista = o unitate): respectată, 4 propoziții; lista 1)-4) e o singură unitate scanabilă, nu un zid de text; 2 emoji.
+   - Rezervă: lista are ~12 nuanțe și 7 mărci, deci întrebarea („Care combinație ai purta?”) și fraza de trimitere cad sub „mai mult…” (Instagram arată ~125 de caractere; hook-ul + începutul listei le consumă). Hook-ul stă primul, deci e ok; dar cele două cereri de răspuns se citesc doar după ce deschizi caption-ul. Nu e motiv de respingere: slide 5 și coperta pun deja întrebarea în imagine. Dacă vrei ca fraza de trimitere să se vadă fără „mai mult”, singura soluție ar fi lista mai scurtă (ex. fără nuanțe în caption, pentru că sunt deja pe slide-uri); decizia rămâne la orchestrator/Andreea, eu nu rescriu.
+   - Caption TikTok rămâne scurt (2 propoziții), corect.
+
+**Condițiile din avizul de mai sus rămân valabile.** Condiția 1 (stick-ul Anastasia = ruj) e între timp rezolvată: confirmată de Andreea 30.09. Rămân de decis de ea: varianta A/B (după pozele de diseară). Ortografia „Frizer Berry” e confirmată de ea.
+
+**Pasul următor (unul singur):** orchestratorul face git și, la generarea imaginilor, verifică întâi slide 5 (lizibilitate, max 5 rânduri).
