@@ -117,12 +117,14 @@ Recomandat: **Detaliu concret** (hook A). Hook-uri deja folosite (log + postări
 
 ## De la Andreea (ce așteptăm)
 
-1. **Poza NUO** (cele 3 produse împreună, cu numele NUO citibil pe ambalaj), plus **care e rujul, care e creionul, care e glossul cu SPF** și **nuanțele** (numele/codul de pe ambalaj) `[DE CONFIRMAT]`. Fără ele, slide-ul 5 rămâne fără prompt.
-2. **Rujul Anastasia Beverly Hills (combinația 3):** stick-ul caramel în carcasă aurie striată din `buze-03` (dreapta) seamănă în poză cu un corector/contur în stick, nu cu un ruj. Confirmă că e rujul ABH pe care îl vrei în combinație; dacă nu, o poză cu rujul ABH (cu numele citibil) `[DE CONFIRMAT]`.
-3. **Douglas:** pe creion apare doar parțial („…UGLAS”, vertical). Dacă poți, o poză cu numele întreg sau confirmă „Douglas” (în brief e scris „Douglas”, cum ai spus tu) `[DE CONFIRMAT]`.
+Poza NUO a venit (`buze-05`, `buze-06`): trio-ul e identificat. **Rămâne doar:**
+1. **Numele nuanțelor NUO** (gloss, creion, ruj), de pe ambalaj sau din comandă `[DE CONFIRMAT]`. Fără ele, pe imagine apare doar „NUO” + tipul produsului.
+2. **Nuanța rujului Anastasia Beverly Hills** (combinația maro) `[DE CONFIRMAT]`; opțional. Stick-ul caramel în carcasă aurie striată din `buze-03` (dreapta) seamănă în poză cu un corector/contur în stick; spune-mi dacă e ce vrei în combinație sau trimite o poză cu numele citibil.
+3. **Douglas:** pe creion apare doar parțial („…UGLAS”, vertical); confirmă „Douglas” sau trimite o poză cu numele întreg `[DE CONFIRMAT]`.
 4. **Ordinea din combinația 3:** în lista ta era „creion + gloss + ruj”; în rutina ta (`profilul_meu.md`) ordinea e creion → ruj → gloss. Pe slide o scriem creion → ruj → gloss; spune dacă vrei altfel `[DE CONFIRMAT]`.
-5. **Mărci nesigure din poze (nu apar în postare, se cer doar dacă vrei să intre altceva):** rujul nude în carcasă aurie striată (buze-03, mijloc), rujul nude-roz din carcasă crem-aurie (buze-04), „Encre à lèvres brillance bombée” cu capac roz, creionul nude-roz din buze-04 (poate NUO; nu e confirmat). Dacă vrei să înlocuiești ceva din cele 4 combinații cu ele, spune-mi marca.
-6. **Aprobări:** hook A; formularea „idei de combinații cu ce am în trusă”; întrebarea „Care combinație ai purta? Scrie numărul în comentarii.”; haina de coperta (kaki-măsliniu).
+5. **Combinația ta cu Alix Avien:** dacă vrei s-o punem în locul uneia dintre cele 4, spune-mi exact produsele (creion gri Alix Avien / Matte Liquid Lipstick roz / Silky Care Lip Gloss). Până atunci nu apare.
+6. **Mărci nesigure din poze (nu apar în postare):** rujul nude în carcasă aurie striată (buze-03, mijloc), rujul nude-roz din carcasă crem-aurie (buze-04), „Encre à lèvres brillance bombée” cu capac roz, creionul nude-roz din buze-04. Se cer doar dacă vrei să intre în altă combinație.
+7. **Aprobări:** hook A; „idei de combinații cu ce am în trusă”; „Pe asta o folosesc și eu.” (doar la maro); întrebarea „Care combinație ai purta? Scrie numărul în comentarii.”; haina de copertă (kaki-măsliniu); **selfie-ul `buze-06` nu se publică** ca atare fără acordul ei.
 
 ## De evitat (din `preferinte.md` / `bad_posts.md`)
 
@@ -139,4 +141,4 @@ Recomandat: **Detaliu concret** (hook A). Hook-uri deja folosite (log + postări
 - [x] Nimic despre cum stau pe ea; fără prețuri/note; notele deja date nu apar.
 - [x] Nimic nu se aplică fără aprobarea ei.
 
-**Pasul următor (unul singur):** Andreea trimite poza NUO + confirmă rujul ABH și hook-ul A; apoi dau brief-ul agentului de carusel (slide-urile 1-4 pot porni și înainte de poza NUO).
+**Pasul următor (unul singur):** dau brief-ul agentului de carusel (poze NUO primite; nuanțele nu blochează nimic), cu hook A și formularea „o folosesc și eu” la maro `[DE APROBAT]` de Andreea.
