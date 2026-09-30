@@ -94,3 +94,29 @@ Poze: `2026-09-29-formula-bio-clar.jpg`, `2026-09-29-repere-profil.jpg`.
 **Repere (highlights) care răspund întrebărilor:** servicii · rezultate · recenzii · despre mine · programări · întrebări.
 Adaptat pentru ea (cont personal, nu vinde): ce primesc de la ea · de ce să-i creadă (fără sponsorizări, cu banii ei)
 · unde găsesc notele complete (Glow Diary) · repere: Note/recenzii · Despre mine · Cutii (GoodieBox) · Glow Diary.
+
+## 2026-09-30 — Ziua 2 „Psihologia încrederii”: Deschidere — vizibilitate vs. încredere
+
+Poza: `2026-09-30-vizibilitate-vs-incredere.jpg`
+
+> **Vizibilitatea aduce prima vizită. Încrederea aduce următoarea și construiește drumul spre vânzare.**
+> Un Reel poate aduce omul pe profil, DAR **conținutul repetat și coerent îl face să rămână.**
+
+Adaptat pentru ea (cont personal, nu vinde): „drumul spre vânzare” = drumul spre **urmărire + revenire**
+(salvează, intră pe Glow Diary, se întoarce la următoarea notă). Pe grila „unde se pierde urmăritorul”:
+vizibilitatea rezolvă „nu se oprește”; încrederea rezolvă „urmărește, apoi dispare”. Coerent = aceleași
+formate recognoscibile (note, ten gras testat pe pielea ei, fără sponsorizări), nu subiecte la întâmplare.
+
+## 2026-09-30 — Ziua 2: „De ce majoritatea conținutului nu convertește” (slide 02)
+
+Poza: `2026-09-30-de-ce-continutul-nu-converteste.jpg`
+
+- Poți posta zilnic și avea zeci de mii de urmăritori și tot să nu faci nicio vânzare.
+- Nu din lipsă de muncă, ci pentru că majoritatea creează conținut **pentru engagement, nu pentru conversii**.
+- Greșelile: aleargă după **metrici de vanitate** în loc de venituri · urmăresc **algoritmul** în loc să-și
+  construiască **comunitatea** · postează **la întâmplare** în loc să folosească un **sistem** real.
+
+Adaptat pentru ea: „conversia” la noi nu e vânzare, ci acțiunea care arată încredere — **urmăritori din profil,
+salvări, vizite în profil, click pe Glow Diary**. Pentru rapoartele directorului: vizualizările/like-urile sunt
+metrici de vanitate dacă nu se văd și în aceste cifre; „sistem” = fiecare postare are un ROL clar în plan
+(ideea de final din anunțul Zilei 2). Propunere de grilă, **neaprobată** — nu devine regulă până nu o aprobă ea.
