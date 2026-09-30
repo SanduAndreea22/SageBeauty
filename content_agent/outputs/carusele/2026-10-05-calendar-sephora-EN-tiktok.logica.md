@@ -96,3 +96,30 @@ Recitit: copertă (hook + bandă), slide 2–5, titlu, caption, hashtag-uri, alt
 - Întrebarea e aceeași pe copertă, slide 5 și caption (uniformă, bine), dar e ambiguă (punctul 1); după reparare se leagă complet.
 
 **Concluzie Runda 2: NECLAR (ușor)** — repară „which one” → „which product” (sau „which of the 24”) și e CLAR. Nu am nevoie de niciun fapt nou: 24 și „product” există deja în text. Toate formulările rămân `[DE APROBAT]` la Andreea.
+
+---
+
+# Runda 3 (2026-09-30) — întrebarea „Which product…”
+
+**Verdict: CLAR.** Se înțelege la ce răspunzi: cu numele unui produs (sau al unei mărci) din calendar. Nu am rescris fișierul.
+
+Recitit ca o cititoare de TikTok care nu o știe pe Andreea: copertă (hook + bandă), slide 2–5, titlu, caption, hashtag-uri, alt text 1–5.
+
+## Întrebarea, loc cu loc
+
+- **Copertă, bandă:** „4 categories. Which product would you try first?” — „product” e numit explicit, deci „care categorie?” nu mai e o lectură posibilă. Hook-ul de deasupra spune „24 products in the Sephora Favorites advent calendar”, deci „produsul” = unul dintre cele 24 din calendar. Clar din 2–3 secunde. Răspuns: un nume, un cuvânt sau două.
+- **Slide 5:** „Which product from the whole calendar would you try first?” — spune explicit „din tot calendarul”, deci nu se citește „din cele 5 de pe slide”. Sensul din RO e păstrat. Încape logic după ce toate cele 4 categorii au fost arătate.
+- **Caption:** „…Phlur). Which product would you try first?” — după lista de mărci, „product” e clar (nu „care marcă?”). Titlul spune „24 products … advent calendar”, deci referentul există.
+- **Alt text 1 și 5:** identice cu textul de pe imagini; nicio contradicție imagine–text.
+
+## Legături
+
+- Copertă și caption au forma scurtă, slide 5 forma completă. Nu se contrazic: aceeași întrebare, cu referentul („din tot calendarul”) spus explicit pe slide 5, unde vine după categorii. Nu deranjează cititoarea.
+- Întrebarea decurge din ce s-a arătat (24 de produse, toate afișate) și se răspunde ușor.
+- Numărători verificate: banda de copertă 2 + 6 = 8 cuvinte; slide 5: 4 + 10 (întrebarea completă = 10 cuvinte). Corecte.
+
+## Observație minoră (nu schimbă verdictul)
+
+- „from the whole calendar” sună puțin a calc („whole” e rar folosit așa de vorbitorii nativi), dar se înțelege corect. Dacă e nevoie să încapă în ≤ 1/3 din imagine sau vrei mai natural: „Which product in the calendar would you try first?” — atunci schimbat identic pe slide 5 și în alt text 5. Fără fapt nou. Rămâne la alegerea Andreei (`[DE APROBAT]`).
+
+**Concluzie Runda 3: CLAR.** Problema din Runda 2 („one” fără referent) e rezolvată; nu mai rămân probleme de claritate sau logică.
