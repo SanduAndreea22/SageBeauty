@@ -87,12 +87,12 @@ Sursă: `knowledge/produse_incercate.md`, „Produse de buze” (poze din 30.09,
 | Combinație | Produse | Sursă / stare |
 |---|---|---|
 | 1 Caramel | NYX Professional Makeup **Suede Matte Lip Liner** (caramel) + **Gisou Honey Infused Lip Oil** | citite pe ambalaj (buze-01, buze-02); combinație aprobată de Andreea |
-| 2 Roz intens | **Douglas** creion + **Alix Avien Matte Liquid Lipstick** | Douglas scris parțial pe creion (buze-01); Alix Avien pe ambalaj (buze-02); combinație aprobată |
+| 2 Alix Avien | creion gri **Alix Avien** + **Matte Liquid Lipstick** (roz) + **Silky Care Lip Gloss** | Andreea (2026-09-30): „mai am unul cu Alix Avien” = combinație a ei; produsele identificate în `produse_incercate.md` și pozele buze-02/buze-04; înlocuiește „roz intens Douglas + Alix Avien”; „o folosesc” NU se scrie (nespus explicit) |
 | 3 Maro | **Sephora Molasses 15** (transfer-proof lip liner) + gloss **NL Beauty** maro + ruj **Anastasia Beverly Hills** | Andreea (2026-09-30): „și asta o mai folosesc” = **fapt confirmat, o folosește ea**; nuanța rujului Anastasia = `[DE CONFIRMAT]` (nu apare pe imagine) |
 | 4 Trio NUO | **NUO Longwear Matte Lip Definer** (creion) + ruj NUO + gloss NUO cu SPF | pozele `buze-05`/`buze-06` + Andreea (2026-09-30); SPF = spus de ea; nuanțele (nume) = `[DE CONFIRMAT]`; cum le-a obținut NU se spune |
-| (nu intră) Alix Avien | creion gri / Matte Liquid Lipstick roz / Silky Care Lip Gloss | Andreea are o combinație cu Alix Avien, produsele exacte `[DE CONFIRMAT]`; nu se scrie până le știm |
+| (nu intră) Douglas | creion roz-zmeuriu | combinația „roz intens” a căzut (înlocuită de Alix Avien, decizia ei) |
 
-**Nu apar nicăieri:** prețuri; note și „x/10”; „recumpăr”; efecte („rezistă”, „hidratează”, „nu se transferă”, „pigmentat”); cum stau pe ea sau „le port”; „look de zi/seară”; culoarea ca „recomandată ei”; „gloss cu SPF protejează” (doar „cu SPF”, cum spune ea); promisiuni de rezultat. **Notele deja date (GOSH Caramel Toffee 9/10, NL Beauty Lip Butter) NU se folosesc**: nu sunt în combinații. Nu se folosesc nici produsele care nu sunt în cele 4 combinații (Tarte, GOSH Lip Stain, Alix Avien Silky Care etc.).
+**Nu apar nicăieri:** prețuri; note și „x/10”; „recumpăr”; efecte („rezistă”, „hidratează”, „nu se transferă”, „pigmentat”); cum stau pe ea sau „le port”; „look de zi/seară”; culoarea ca „recomandată ei”; „gloss cu SPF protejează” (doar „cu SPF”, cum spune ea); promisiuni de rezultat. **Notele deja date (GOSH Caramel Toffee 9/10, NL Beauty Lip Butter) NU se folosesc**: nu sunt în combinații. Nu se folosesc nici produsele care nu sunt în cele 4 combinații (Tarte, GOSH Lip Stain, Douglas etc.). Combinațiile 1 și 2 nu poartă „o folosesc”: doar maro.
 
 ## Tip de hook recomandat / hook-uri deja folosite
 
@@ -111,7 +111,7 @@ Recomandat: **Detaliu concret** (hook A). Hook-uri deja folosite (log + postări
 
 ## Livrabile pentru echipă
 
-- **Instagram:** caption (prima frază = hook A, cuvinte-cheie „combinații de buze”, „creion”, „ruj”, „gloss” + mărci reale) + întrebarea + **fraza de trimitere** `[DE APROBAT]` (ex. direcție: către prietena care nu știe ce ruj să-și ia; scrisă de executant) + alt text pe imagine + max. 5 hashtag-uri. Caption-ul spune onest „idei de combinații cu ce am în trusă”.
+- **Instagram:** caption (prima frază = hook A, cuvinte-cheie „combinații de buze”, „creion”, „ruj”, „gloss” + mărci reale) + întrebarea + **fraza de trimitere** `[DE APROBAT]` (ex. direcție: către prietena care nu știe ce ruj să-și ia; scrisă de executant) + alt text pe imagine + max. 5 hashtag-uri. Caption-ul spune onest „combinații din trusa mea” (caramel = idee; „o folosesc” doar la maro).
 - **TikTok (photo mode):** titlu (= hook A), caption 1-2 propoziții + întrebarea, 3-5 hashtag-uri, tip de sunet (calm, volum mic). **Fără comentariu fixat** (regula ei, 2026-09-30).
 - Fără Threads, fără Story, fără reel. Fără prețuri, note, promisiuni.
 
@@ -120,11 +120,11 @@ Recomandat: **Detaliu concret** (hook A). Hook-uri deja folosite (log + postări
 Poza NUO a venit (`buze-05`, `buze-06`): trio-ul e identificat. **Rămâne doar:**
 1. **Numele nuanțelor NUO** (gloss, creion, ruj), de pe ambalaj sau din comandă `[DE CONFIRMAT]`. Fără ele, pe imagine apare doar „NUO” + tipul produsului.
 2. **Nuanța rujului Anastasia Beverly Hills** (combinația maro) `[DE CONFIRMAT]`; opțional. Stick-ul caramel în carcasă aurie striată din `buze-03` (dreapta) seamănă în poză cu un corector/contur în stick; spune-mi dacă e ce vrei în combinație sau trimite o poză cu numele citibil.
-3. **Douglas:** pe creion apare doar parțial („…UGLAS”, vertical); confirmă „Douglas” sau trimite o poză cu numele întreg `[DE CONFIRMAT]`.
-4. **Ordinea din combinația 3:** în lista ta era „creion + gloss + ruj”; în rutina ta (`profilul_meu.md`) ordinea e creion → ruj → gloss. Pe slide o scriem creion → ruj → gloss; spune dacă vrei altfel `[DE CONFIRMAT]`.
-5. **Combinația ta cu Alix Avien:** dacă vrei s-o punem în locul uneia dintre cele 4, spune-mi exact produsele (creion gri Alix Avien / Matte Liquid Lipstick roz / Silky Care Lip Gloss). Până atunci nu apare.
+3. **Nuanțele/culorile pe buze, dacă vrei să le scrii** (ex. pentru Alix Avien roz, creionul gri, NYX caramel): implicit **nu le scriem** (pe slide apar doar mărcile + tipul produsului). Dacă vrei numele nuanțelor, trimite-le `[DE CONFIRMAT]`.
+4. **Ordinea din combinația 3 (maro):** în lista ta era „creion + gloss + ruj”; în rutina ta (`profilul_meu.md`) ordinea e creion → ruj → gloss. Pe slide o scriem creion → ruj → gloss; spune dacă vrei altfel `[DE CONFIRMAT]`.
+5. **Combinația Alix Avien (2):** confirmă că e cea din pozele `buze-04`/`buze-02` (creion gri, Matte Liquid Lipstick roz, Silky Care Lip Gloss) și dacă o putem numi „combinația mea” (fără „o folosesc”, dacă nu vrei) `[DE APROBAT]`.
 6. **Mărci nesigure din poze (nu apar în postare):** rujul nude în carcasă aurie striată (buze-03, mijloc), rujul nude-roz din carcasă crem-aurie (buze-04), „Encre à lèvres brillance bombée” cu capac roz, creionul nude-roz din buze-04. Se cer doar dacă vrei să intre în altă combinație.
-7. **Aprobări:** hook A; „idei de combinații cu ce am în trusă”; „Pe asta o folosesc și eu.” (doar la maro); întrebarea „Care combinație ai purta? Scrie numărul în comentarii.”; haina de copertă (kaki-măsliniu); **selfie-ul `buze-06` nu se publică** ca atare fără acordul ei.
+7. **Aprobări:** hook A; „combinații din trusa mea” + „idee” la caramel; „Pe asta o folosesc și eu.” (doar la maro); întrebarea „Care combinație ai purta? Scrie numărul în comentarii.”; haina de copertă (kaki-măsliniu); **selfie-ul `buze-06` nu se publică** ca atare fără acordul ei.
 
 ## De evitat (din `preferinte.md` / `bad_posts.md`)
 
