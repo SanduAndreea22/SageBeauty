@@ -186,3 +186,10 @@ Verificare: ✅ punctele obligatorii (fapte doar din brief/poze/decizii, fără 
 **După publicare:** verifică dacă descrierea a apărut și pe TikTok, și pe Instagram, și că alt textul IG a fost lipit. Măsurare la ~48h (05.10): vezi „Metrica” din brief.
 
 **Pasul următor (unul singur):** verificatorul + corectorul de logică pe acest fișier, apoi avizul final al directorului (care alege și hook-ul); după aviz, Andreea generează cele 2 imagini cu ea și decide A/B la slide 2-3.
+
+## Cum generezi ca pozele să se lege între ele (nota Andreei 30.09: „pozele relax time nu se leagă între ele”)
+1. **O singură conversație ChatGPT pentru toate 4 imaginile** (nu conversații noi). Începi cu slide 1.
+2. **Blocul de scenă** (lipește-l la începutul fiecărui prompt, înainte de restul): „Aceeași baie pe toate imaginile: faianță pătrată roz pudrat cu rosturi vizibile, cadă din email roz pudrat, lumină naturală caldă de la o fereastră mică din stânga, abur fin, picături de condens pe faianță, fără lumânări, fără marmură, fără alte culori dominante în afară de roz pudrat și alb. Același aspect de fotografie făcută cu telefonul, aceeași temperatură de culoare caldă, același contrast.”
+3. După slide 1, scrie în același chat: „Folosește imaginea de mai sus ca referință pentru baie (faianță, cadă, lumină) și păstrează-o identică. Acum generează:” + promptul slide-ului următor.
+4. La slide 2 și 3, încarcă poza reală a produselor ca referință pentru ambalaje, iar baia din slide 1 ca referință pentru decor.
+5. Dacă un slide iese cu altă nuanță de roz sau altă lumină, cere în același chat: „Regenerează cu exact aceeași faianță și lumină ca în prima imagine.” (nu edita imaginea).
