@@ -1,90 +1,91 @@
-# Corector logică: „Ce am găsit în calendar" (Sephora Favorites), Lu 05.10.2026
+# Corector logică (runda 2): „Ce am găsit în calendar" (Sephora Favorites), Lu 05.10.2026
 
-Fișier citit: `2026-10-05-calendar-sephora.md` (copertă, slide 2–5 varianta A și B, caption IG, alt text, TikTok). Citit ca un străin care dă scroll; fapte verificate doar față de `knowledge/produse_incercate.md` („Calendar Sephora").
+Fișier citit: `2026-10-05-calendar-sephora.md`, versiunea NOUĂ (coperta cu hook A, slide 2–5 doar titlu + rând mic, varianta B și A, caption IG cu lista celor 24, caption TikTok, alt text, întrebarea finală). Citit ca un străin care dă scroll, în ordinea publicului: copertă, slide 2, 3, 4, 5, caption IG, TikTok. Fapte verificate doar față de `knowledge/produse_incercate.md` („Calendar Sephora"). Acest fișier înlocuiește versiunea veche a `.logica.md`.
 
-## VERDICT: NECLAR (probleme mici și medii, nicio contradicție de fapt)
+## VERDICT: NECLAR (ușor, 2 ajustări reale + 1 de gust; nicio contradicție de fapt)
 
-Ce merge bine (CLAR):
-- **„24 de produse"**: 6 + 6 + 7 + 5 = 24 nume pe slide-uri, deci cifra e livrată. Coperta promite „4 categorii" și vin exact 4 (Categoria 1–4). Nu e nicio contradicție între slide-uri, caption și TikTok.
-- **Întrebarea finală** „Ce produs din calendar ai încerca primul?" se răspunde dintr-un cuvânt („Tatcha"). „Scrie-l" se înțelege (= produsul, propoziția dinainte).
-- **Alt text-urile** se potrivesc cu textul de pe imagini.
+Ce merge acum bine:
+- Structura „doar titlu" e ușor de înțeles în 2 secunde: „Categoria 1: Skincare / Încă 3 categorii →", apoi „Încă 2 categorii →", „Ultima categorie →". Numărătoarea inversă se leagă (coperta anunță „4 categorii", vin exact 4).
+- Cifra „24" e livrată: 6 + 6 + 7 + 5, toate în caption; duo-ul Glow Recipe = 1 produs, iar în varianta B se fotografiază „ca o singură cutie".
+- Un singur nume per categorie, la fel în titluri, caption IG, TikTok și alt text: Skincare / Măști, păr și corp / Machiaj / Buze și parfum.
+- „Calendarul l-am cumpărat de cum a apărut." vine imediat după hook, cu „Calendarul" ca subiect: „l-" se referă clar la calendar.
+- Alt text-urile descriu ce se vede și repetă exact textul de pe imagine.
 
 ---
 
-## Probleme (în ordinea gravității)
+## Ce s-a întâmplat cu problemele din versiunea veche
 
-### 1. „L-am cumpărat de cum a apărut": referință nesigură (CAPTION IG) — de reparat
-Context: „...pe 4 categorii: skincare, măști-păr-corp, machiaj, buze și parfum 🤍. **L-am cumpărat de cum a apărut.**"
-De ce se înțelege greșit: „l-" e masculin singular, iar ultimele substantive dinainte sunt „machiaj" și „parfum" (masculine). Cititorul poate înțelege „am cumpărat parfumul". Calendarul e în prima propoziție, la două fraze distanță. Și „a apărut" (ce a apărut?) se sprijină pe același „l-".
-Reformulare (aceeași informație confirmată, 30.09):
-- „**Calendarul l-am cumpărat de cum a apărut.**" (numește obiectul, păstrează tonul)
-- Alternativă: mut fraza imediat după prima propoziție: „24 de produse în calendarul Sephora Favorites: ce e înăuntru. L-am cumpărat de cum a apărut. Un calendar de beauty cu Glow Recipe, ...". Aici „l-" cade pe „calendarul", singurul substantiv dinainte.
-Nu propun „la Sephora"/„în ziua lansării": nu e în `knowledge/`.
-
-### 2. Categoriile au nume diferite în fiecare loc (slide 2, 3, 4, 5, caption)
-Citate:
-- Slide 2 (swipe): „Încă 3 categorii: **măști, machiaj, buze** →". Slide 3 (titlu): „**Măști, păr, corp**". Slide 3 (swipe): „**buze-parfum**". Slide 4 (swipe): „Ultima: **buze și parfum**". Slide 5 (titlu): „**Buze, parfum**". Caption/TikTok: „**măști-păr-corp**".
-De ce e neclar: aceeași categorie apare sub 3 nume („buze", „buze-parfum", „Buze, parfum", „buze și parfum"). Slide 2 anunță „măști" și „buze", iar când ajungi acolo sunt „Măști, păr, corp" și „Buze, parfum". Cratimele („buze-parfum", „măști-păr-corp") se citesc ca un singur cuvânt/produs, nu ca listă.
-Reformulare: un singur nume pe categorie, scris la fel peste tot:
-- Cat. 2 = „Măști, păr și corp"; Cat. 3 = „Machiaj"; Cat. 4 = „Buze și parfum".
-- Slide 2 swipe: „Încă 3 categorii: măști, păr și corp · machiaj · buze și parfum →" (punctul median separă categoriile). Poate fi prea lung pentru buget (vezi nota de cuvinte de mai jos); varianta scurtă acceptabilă: „Încă 3 categorii: măști, machiaj, buze →" doar dacă titlurile devin „Măști, păr și corp" / „Buze și parfum" (cuvintele-cheie se regăsesc).
-- Slide 3 swipe: „Încă 2 categorii: machiaj, buze și parfum →".
-- Caption/TikTok: „skincare; măști, păr și corp; machiaj; buze și parfum" (punct și virgulă între categorii, virgulă în interior).
-
-### 3. „Ultima:" fără substantiv (slide 4)
-Citat: „Ultima: buze și parfum →". „Ultima" ce? Se ghicește din context, dar la 2 secunde poate fi citit ca „ultima [postare/nuanță]". Ritmul e și rupt: „Încă 3" → „Încă 2" → „Ultima".
-Reformulare: „**Ultima categorie: buze și parfum →**" (+1 cuvânt; repetarea lui „categorie" e ok, e cuvântul-fir). Alternativă fără cuvânt în plus: „Încă 1 categorie: buze și parfum →" (păstrează numărătoarea inversă).
-
-### 4. Nume scurtate care nu se mai înțeleg (slide 2–5, ambele variante)
-Un străin nu are pachetul în față; numele scurtate pierd tocmai cuvântul care spune ce e produsul. Categoria din titlu ajută doar parțial. Propuneri, în ordinea importanței (fiecare cuvânt vine de pe ambalaj/din `knowledge`, nu e fapt nou):
-
-| Pe slide acum | Problema | Reformulare |
+| # vechi | Problema | Stare |
 |---|---|---|
-| „Haus Labs Atomic Shake" (5) | „Atomic Shake" sună a băutură/shake proteic | „Haus Labs Lip Lacquer" (sau „Haus Labs Atomic Shake Lip", +1) |
-| „Sol de Janeiro 91" (5) | „91" singur se citește ca an/număr | „Sol de Janeiro Cheirosa 91" (+1) |
-| „Mario Master Mattes" (4) | „Mario" e un prenume, nu se vede marca; nu se știe că e paletă | „Makeup By Mario Master Mattes" (+2) |
-| „Glow Recipe duo" (2) | duo de ce? | „Glow Recipe Watermelon duo" (+1) |
-| „Sephora 12HR Powder" (4) | „12HR" e cod tehnic, „Powder" rămâne engleză | „Sephora Setting Powder" (același nr. de cuvinte; „12HR" iese, dar e pe ambalaj) |
-| „Rare Beauty" (4) | e singurul rând fără produs; vezi punctul 5 | vezi 5 |
-| „One/Size On ’Til Dawn" (4) | nu se înțelege că e spray; „/" și apostroful încurcă | „One/Size Setting Spray" (păstrează tipul; „On ’Til Dawn" rămâne în alt text) |
-| „Gisou Honey Milk" (3) | sună a produs alimentar | „Gisou Honey Milk Cream" (+1; sub „păr" se înțelege) |
-| „Rituals Yozakura" (3) | „Yozakura" opac | rămâne (mica lipsă e acoperită de „corp" în titlu) |
-| „Invisibobble clamă" (3) | ordinea „marcă + tip" e inversată față de restul | „Invisibobble (clamă)" sau rămâne |
-
-**Notă buget:** directorul a fixat 28/26/29/31 cuvinte. Reformulările de mai sus cer +5…+7 cuvinte în total. Dacă bugetul nu se poate depăși, prioritate: Haus Labs, Sol de Janeiro Cheirosa 91, Makeup By Mario, Glow Recipe Watermelon duo.
-
-### 5. „Rare Beauty" fără produs (slide 4) — necesită confirmare
-Citat: „Rare Beauty". Toate celelalte rânduri = marcă + produs; aici e doar marca, iar în imagine e un tub alb-roz cu „Rare Beauty" pe el. Străinul întreabă „ce din Rare Beauty?".
-Reformulare: nu pot propune un nume de produs; `knowledge/produse_incercate.md` (rândul 7) spune „ce produs e = [DE CONFIRMAT]". Brief-ul zice „gel de sprâncene", dar asta nu e confirmat. Până la confirmare: fie rămâne „Rare Beauty" (înțeles ca „un produs Rare Beauty", acceptabil sub „Machiaj"), fie „Rare Beauty (tub)". După confirmare: „Rare Beauty [numele exact]".
-
-### 6. Ordinea listei nu urmează ordinea din imagine (slide 5; mai slab la 2–4)
-Slide 5, imagine: rândul din spate = Sol de Janeiro, Phlur, Haus Labs; față = Kosas, Sephora. Text: coloana stângă = Kosas, Sephora, Haus Labs; dreapta = Sol de Janeiro, Phlur. Ordinea din text amestecă rândurile. La slide 2–4, coloana stângă = rândul din spate, dreapta = rândul din față (corect, dar cititul „pe linii" din listă nu dă aceeași asociere ca în poză).
-Reformulare: la slide 5 inversează coloanele: stânga „Sol de Janeiro Cheirosa 91 / Phlur Vanilla Skin / Haus Labs Lip Lacquer", dreapta „Kosas Lip Pulse / Sephora Felt Liner". Sau mută în imagine Kosas + Sephora în spate. Importanța e mică (numele sunt pe ambalaje), dar e ușor de făcut.
-
-### 7. „Categoria 1: Skincare" vs „Categoria 2: Măști": suprapunere (slide 2, 3)
-O mască de față (Laneige, BYOMA) e tot skincare; un străin poate întreba „de ce nu sunt la skincare?". Nu e greșeală de fapt, dar nu e logic separată.
-Reformulare (fără fapt nou): „Categoria 1: Skincare" → „Categoria 1: Ser, cremă, curățare" nu acoperă tonerul Glow Recipe, deci prefer să rămână „Skincare" și titlul 2 să pună accentul pe ce e diferit: „Categoria 2: Măști, păr și corp". Dacă vrei separare curată: „Skincare de zi" ↔ „Măști" nu se poate susține fără fapt nou (unele ambalaje nu spun „de zi/noapte"). Las decizia directorului; rămâne minor.
-
-### 8. „Glow Recipe duo" numărat ca 1 în „24" (slide 2, varianta B)
-Varianta A: o singură cutie, nicio problemă. **Varianta B:** „cele două mini-uri, Dew Drops și Toner, așezate împreună" = 2 obiecte în poză, 1 rând în listă. Un străin care numără obiectele în poză găsește 7 pe slide 2 și 25 în total.
-Reformulare: în B fotografiază **cutia duo** (ca în A), nu cele două mini-uri. Cifra 24 rămâne confirmată de Andreea (30.09).
-(La slide 5, B, roll-on-ul Phlur lângă cutie e același produs, deci e ok.)
-
-### 9. Coperta: întrebarea vine înainte de orice produs (slide 1)
-Citat: „4 categorii. Ce produs ai încerca primul?". Nimeni nu a văzut încă un produs; fără „din calendar" întrebarea atârnă. Nu e greșit (hook-ul de deasupra spune „calendarul"), dar tăiată așa lasă impresia că se cere un răspuns prea devreme.
-Reformulare (opțional): „4 categorii, de la skincare la parfum. Glisează →". Întrebarea completă rămâne pe slide 5 și în caption. Dacă vrei să păstrezi întrebarea pe copertă (decizie a directorului), nu e o eroare de logică, doar de ritm.
-
-### 10. Mici probleme de citit (2–3 secunde)
-- **Slide 5 e cel mai dens:** titlu + 5 nume + întrebare pe 2 rânduri = 7 rânduri într-o treime. Întrebarea (singurul CTA) trebuie să fie vizibil mai mare decât lista, altfel se pierde.
-- **„↓" în „Scrie-l în comentarii ↓"** pe TikTok: comentariile sunt pe icoana din dreapta, nu „jos". Pe IG e ok. Reformulare: fără săgeată („Scrie-l în comentarii") pe slide, sau săgeata rămâne doar în caption IG (👇).
-- **Coperta nu arată calendarul sau vreun produs** (nici nu trebuie, față + text). Cine nu știe ce e „Sephora Favorites" poate crede că e un calendar de perete; „4 categorii" și „24 de produse" ajută. Dacă directorul acceptă: „calendarul de beauty Sephora Favorites" (+2 cuvinte). Minor.
-- **TikTok:** titlu „24 de produse în calendarul Sephora Favorites: ce e înăuntru." și caption „Ce e în calendarul Sephora Favorites, pe categorii..." spun același lucru în două locuri. Reformulare pentru caption: „Pe categorii: skincare; măști, păr și corp; machiaj; buze și parfum. Ce produs din calendar ai încerca primul?"
-
-### 11. Romgleză ușoară
-„Categoria 1: Skincare", „Setting Powder", „Master Mattes": sunt nume de produse, nu se traduc. „Categoria N" sună puțin a catalog față de „prietena care vorbește"; alternativă la aceeași structură: „Partea 1 din 4: Skincare". Se schimbă cuvântul-fir, deci decide directorul. Nu e problemă de înțeles. Diacriticele sunt corecte peste tot.
+| 1 | „L-am cumpărat" (referință nesigură) | **Rezolvat.** „Calendarul l-am cumpărat de cum a apărut." |
+| 2 | Nume diferite pentru aceeași categorie, cratime | **Rezolvat.** Un singur nume peste tot; în caption IG apare o problemă nouă cu virgulele (vezi N1). |
+| 3 | „Ultima:" fără substantiv | **Rezolvat.** „Ultima categorie →". |
+| 4 | Nume scurtate ilizibile pe slide | **Nerelevant pe imagini** (nu mai sunt nume pe imagine). Rămâne parțial în TikTok, unde apar doar mărcile (vezi N4). |
+| 5 | „Rare Beauty" fără produs | **Rămâne deschis, dar e `[DE CONFIRMAT]`** (`produse_incercate.md`: „ce produs e = [DE CONFIRMAT]"). Nu inventez tipul. În caption stă „Rare Beauty" printre produse cu nume complet; acceptabil, e singurul rând scurt. |
+| 6 | Ordinea coloanelor slide 5 față de poză | **Nerelevant** (fără liste pe imagine). Mică nepotrivire rămasă: în caption slide 5 e Kosas, Sephora, Haus Labs, Sol de Janeiro, Phlur; în poza B rândul din spate e Sol, Phlur, Haus. Nu o citește nimeni pe asta; nu cere reparație. |
+| 7 | Skincare vs Măști (suprapunere) | **Rămâne minor.** Două măști de față (Laneige, BYOMA) sunt sub „Măști, păr și corp", nu sub Skincare. Titlul „Măști, …" explică de ce; nu e contradicție. Nu modific. |
+| 8 | Duo Glow Recipe = 2 obiecte în poză B | **În mare parte rezolvat.** Slide 2 B cere acum „o singură cutie". Rest de curățat: tabelul de mapare (rândul Glow Recipe) mai spune „sau cele două mini-uri împreună, dacă le scoate". Scoate „sau…", ca să nu iasă 7 obiecte pe slide 2 și un „24" care nu se numără în poze. |
+| 9 | Coperta: întrebarea înainte de orice produs | **Neschimbat, minor.** „4 categorii. Ce produs ai încerca primul?" pe copertă, înainte să fi văzut ceva, e o întrebare cam devreme. Nu e greșeală de logică; decizia e a directorului (întrebarea e aprobată). |
+| 10 | Slide 5 prea dens; „↓" pe TikTok; TikTok titlu = caption | Slide 5 și săgeata: **rezolvate** (2 rânduri pe imagine; 👇 doar în IG). TikTok titlu vs caption: **rămâne** (vezi N4). |
+| 11 | „Categoria N" sună a catalog | Vezi N3. |
 
 ---
 
-## Rezumat scurt pentru orchestrator
-Prioritate 1: pronumele „L-am cumpărat" (punctul 1). Prioritate 2: un singur nume per categorie și fără cratime (2, 3). Prioritate 3: numele scurtate care nu se mai înțeleg (4) și „Rare Beauty" fără tip (5, așteaptă confirmarea Andreei). Restul sunt ajustări mici (ordine coloane slide 5, B cu cutia duo, ritmul copertei).
-Nu s-a inventat niciun fapt nou; singurul loc unde reformularea ar cere unul e „Rare Beauty" ([DE CONFIRMAT] în `knowledge/produse_incercate.md`).
+## Probleme noi sau rămase
+
+### N1. Lista celor 24 din caption IG e un zid și etichetele de categorie se confundă cu produsele (CAPTION IG) — de reparat
+Text exact: „…Tatcha The Dewy Skin Cream, Aestura Atobarrier365 Cream, Summer Fridays Pink Dew Gel Cleanser; **măști, păr și corp:** Laneige Bouncy & Firm Sleeping Mask, …; **machiaj:** Huda Beauty …"
+De ce se înțelege greșit sau greu:
+- Etichetele stau în același paragraf, cu litere mici, între virgule și punct și virgulă. „măști, păr și corp" are virgulă în el și, până ajungi la „:", se citește ca 3 produse ale categoriei de dinainte. Un străin nu vede unde se termină o categorie și unde începe alta.
+- Sunt ~24 de nume lungi într-o singură propoziție-listă: pe telefon nu se scanează, iar „Skincare:" pare începutul frazei de după „a apărut".
+- Întrebarea („Ce produs din calendar ai încerca primul?") și trimiterea vin abia după tot zidul; puțini ajung acolo.
+- Între „a apărut." și „Skincare:" nu e nicio punte („Pe categorii:" apare doar în TikTok).
+Reformulare (aceleași cuvinte, doar aranjate; instagram acceptă rânduri goale și rând nou):
+```
+24 de produse în calendarul Sephora Favorites: ce e înăuntru. Calendarul l-am cumpărat de cum a apărut.
+
+Pe categorii:
+SKINCARE: Glowery Daily Dew Tiger Grass Glow Serum, Drunk Elephant B-Goldi Bright Drops, Glow Recipe Watermelon duo (Dew Drops + Toner), Tatcha The Dewy Skin Cream, Aestura Atobarrier365 Cream, Summer Fridays Pink Dew Gel Cleanser.
+MĂȘTI, PĂR ȘI CORP: Laneige Bouncy & Firm Sleeping Mask, … o clamă de păr Invisibobble.
+MACHIAJ: Huda Beauty Easy Blur Primer, … One/Size On ’Til Dawn Setting Spray.
+BUZE ȘI PARFUM: Kosas Lip Pulse, … Phlur Vanilla Skin 🤍
+
+Ce produs din calendar ai încerca primul? Scrie-l în comentarii 👇 și trimite postarea prietenei care se gândește să-și ia un calendar de beauty.
+```
+(Fiecare categorie pe rând propriu, etichetă cu majuscule, punct la final de categorie; toate numele rămân neschimbate. Primele două rânduri rămân vizibile înainte de „mai mult".) Nu cere niciun fapt nou. Consecință pentru verificarea internă: caption-ul nu mai e „o singură propoziție-listă", ci 4 rânduri; se actualizează nota „6 propoziții".
+
+### N2. Întrebarea de pe slide 5 pare să se refere doar la buze și parfum (SLIDE 5, imagine)
+Text exact pe imagine: „Categoria 4: Buze și parfum" + dedesubt „Ce produs din calendar ai încerca primul?".
+De ce se înțelege greșit: întrebarea stă direct sub titlul de categorie și vine exact în momentul în care ai văzut 5 produse de buze și parfum; cititorul poate răspunde doar dintre ele, deși întrebarea e despre tot calendarul (cele 24, văzute pe 4 slide-uri). „din calendar" ajută, dar nu se vede cât de departe merge.
+Reformulare (aceleași cuvinte + „tot"):
+- „Ce produs din tot calendarul ai încerca primul?" (+1 cuvânt; 8 cuvinte pe rândul 2)
+- Sau, dacă directorul preferă imagine fără întrebare (varianta deja prevăzută în fișier): titlu „Categoria 4: Buze și parfum" singur pe slide, iar întrebarea rămâne doar în caption și pe copertă. Fără riscul de mai sus.
+Nu e greșeală de fapt; e o ambiguitate de scop.
+
+### N3. „Categoria N:" sună a catalog? (SLIDE 2–5) — gust, decide directorul
+Citit ca străin: „Categoria 1: Skincare" e clar și funcționează ca marcaj de progres („Încă 3 categorii →" se leagă direct), dar sună puțin a fișă de magazin, nu a prietenă. Nu împiedică înțelegerea. Dacă vrei ton mai cald, aceeași structură:
+- „1 din 4: Skincare" / „2 din 4: Măști, păr și corp" / „3 din 4: Machiaj" / „4 din 4: Buze și parfum", cu „Încă 3 →" / „Încă 2 →" / „Ultimul →" sau păstrând „Încă 3 categorii →". Avantaj: „1 din 4" se leagă cu „4 categorii" de pe copertă; nu pare catalog. „Ultima categorie →" rămâne ok.
+Nu recomand schimbarea obligatorie: ea a cerut „doar titlu"; cuvântul „Categoria" e neutru și corect.
+
+### N4. TikTok: caption și titlu spun același lucru; mărcile fără produs (TIKTOK) — minor
+- Titlu: „24 de produse în calendarul Sephora Favorites: ce e înăuntru." Caption: „Ce e în calendarul Sephora Favorites, pe categorii: …". Prima jumătate repetă titlul.
+  Reformulare caption: „Pe categorii: skincare (…), măști, păr și corp (…), machiaj (…), buze și parfum (…). Ce produs din calendar ai încerca primul?".
+- Parantezele delimitează bine categoriile (aici nu apare problema din N1: „măști, păr și corp (Laneige, …)" se citește corect).
+- „Sephora" apare de două ori (machiaj și buze), iar într-un calendar Sephora sună a repetiție. E adevărat (pudra și creionul de buze), dar un străin poate crede că e greșeală de copiere. Lipsa tipului nu poate fi reparată fără cuvinte în plus: „Sephora (pudră)" și „Sephora (creion de buze)" vin din `knowledge/` (rândurile 5 și felt liner), deci se pot scrie; decide directorul dacă încape.
+- Cine nu cunoaște mărcile (Invisibobble, Color Wow, Kosas) nu știe ce e produsul; imaginile și lista completă din IG acoperă. Dacă directorul vrea lista completă pe TikTok, se copiază din caption IG (fișierul spune deja asta).
+
+---
+
+## Verificări suplimentare făcute (fără probleme)
+
+- **Copertă:** „24 de produse în calendarul Sephora Favorites: ce e înăuntru." se înțelege singur; „4 categorii" jos e adevărat. Cine nu știe ce e Sephora Favorites poate crede „calendar de perete"; „24 de produse" și „ce e înăuntru" rezolvă. Nu e nevoie de „de beauty" (opțional, +2 cuvinte, minor).
+- **Fir:** copertă („4 categorii") → slide 2 („Încă 3 categorii") → 3 („Încă 2") → 4 („Ultima categorie") → 5 (întrebarea). Matematica pe imagine e corectă (1 + 3 = 4; 2 + 2 = 4; 3 + 1 = 4).
+- **Imagine vs text:** prompturile A și B pun exact textul din tabelul de titluri; alt text 2–5 numește produsele din lista din caption, în aceeași ordine; „Șase/Șapte/Cinci produse" = 6/7/5 corect. Alt text 4 spune „Șapte produse de machiaj"; lista: Huda, Sephora, Merit, Rare Beauty, Tarte, Mario, One/Size = 7 corect.
+- **Întrebarea:** se răspunde din 1–2 cuvinte („Tatcha", „Kosas"); „Scrie-l" se leagă de „produs" (singurul substantiv masculin înainte de „Scrie-l" în aceeași frază).
+- **Cauză → efect:** nicio concluzie („de-aia", „deci") în text; nicio contradicție între copertă, slide-uri, caption, TikTok, alt text.
+- **Persoana I:** doar „Calendarul l-am cumpărat de cum a apărut." (sursă: `produse_incercate.md`, 2026-09-30, `[DE APROBAT]` pentru formulare). Nimic altceva despre ea, nicio părere.
+- **Diacritice:** corecte (virguliță la ș și ț) în tot fișierul citit.
+- **Romgleză:** „Categoria 1: Skincare", „Setting Powder" etc. sunt nume de produse, nu se traduc; nicio „traducere" ciudată în text.
+
+## Rezumat pentru orchestrator
+Problemele grave din versiunea veche sunt rezolvate (pronumele „L-am", numele categoriilor, „Ultima categorie", liste pe imagine dispărute). Rămân: **N1** (caption IG: lista celor 24 pusă pe rânduri, câte o categorie, etichete cu majuscule, altfel etichetele se confundă cu produsele), **N2** („tot calendarul" sau întrebarea doar în caption, ca să nu pară că se referă doar la buze și parfum), plus gust: **N3** („Categoria N" vs „N din 4") și minore **N4** (TikTok). Curățenie: scoate „sau cele două mini-uri" din tabelul de mapare la Glow Recipe. Niciun fapt nou nu a fost inventat; singurul loc deschis rămâne „Rare Beauty" (`[DE CONFIRMAT]`).
