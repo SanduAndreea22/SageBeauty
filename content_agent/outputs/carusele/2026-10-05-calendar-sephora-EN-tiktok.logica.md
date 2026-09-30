@@ -1,0 +1,59 @@
+# Corector logică — 2026-10-05-calendar-sephora-EN-tiktok
+
+**Verdict: NECLAR (ușor)** — logica și structura sunt corecte (nicio contradicție, numărătoarea se leagă), dar sunt 2 probleme de claritate pentru un cititor străin și 4 de naturalețe în engleză. Nu am rescris fișierul.
+
+Citit: copertă, slide-uri 2–5, titlu + caption + hashtag-uri TikTok, alt text 1–5. Verificat și `knowledge/produse_incercate.md` / `despre_mine.md`.
+
+## Ce se leagă (fără probleme)
+
+- Coperta promite „24 products” și „4 categories”; slide-urile chiar au 4 categorii (6+6+7+5 = 24). Se leagă.
+- Trimiterile: slide 2 „3 more categories →” (rămân 3), slide 3 „2 more” (rămân 2), slide 4 „Last category →”, slide 5 fără săgeată. Corecte și fără repetiții.
+- Fiecare slide spune ceva nou (categorii diferite, produse diferite). Nu sunt puncte repetate.
+- Întrebarea („Which product … would you try first?”) decurge din ce s-a arătat și se răspunde dintr-un nume de produs.
+- Imagine vs. text: alt textul descrie exact textul de pe imagini; nicio contradicție. „hair clip” are sursă (`produse_incercate.md`: „clamă de păr”).
+
+## Probleme
+
+### 1. „calendar” singur nu spune ce fel de calendar — NECLAR (claritate)
+- **Unde:** hook/copertă/titlu TikTok: „24 products in the Sephora Favorites calendar: what’s inside.”; și întrebarea de pe slide 5 („from the whole calendar”).
+- **De ce:** un cititor în engleză, fără context, poate înțelege „calendar” ca agendă sau calendar de perete. În engleză obiectul e „advent calendar” / „beauty advent calendar”. Hashtag-ul #beautycalendar nu ajută pe copertă. Faptul are sursă: `knowledge/despre_mine.md` (colecții: „Sephora Favorites Calendar Advent”). Poți spune „advent calendar”. Cuvântul „beauty” în față e doar clarificare, nu fapt nou.
+- **Propunere (copertă/titlu):** „What’s inside the Sephora Favorites beauty advent calendar: all 24 products.”
+  Dacă e prea lung pe copertă (limita de cuvinte din RO): „24 products in the Sephora Favorites advent calendar: what’s inside.” (schimbă doar „calendar” → „advent calendar”). Nota `[DE APROBAT]` rămâne; „advent” apare în `despre_mine.md`, dar nu în fișierele de brief. Orchestratorul confirmă cu Andreea.
+
+### 2. Hook-ul sună a traducere din română — naturalețe
+- **Text:** „24 products in the Sephora Favorites calendar: what’s inside.”
+- **De ce:** structura „număr + loc : ce e înăuntru” e calc după RO. O fată care dă scroll ar citi mai ușor „What’s inside … : all 24 products” (întrebarea/promisiunea întâi, cifra la sfârșit). Nu adaugă niciun fapt.
+- **Propunere:** aceeași ca la punctul 1 („What’s inside the Sephora Favorites advent calendar: all 24 products.”). „all” nu e fapt nou, calendarul are 24 de produse, iar slide-urile le arată pe toate 24.
+
+### 3. Caption: lista de categorii se citește ambiguu — NECLAR
+- **Text:** „By category: skincare (…), masks, hair & body (…), makeup (…), lips & fragrance (…).”
+- **Unde:** caption TikTok, prima propoziție.
+- **De ce:** categoria „masks, hair & body” conține virgulă, iar categoriile sunt separate tot prin virgulă. Cititorul poate vedea „masks” și „hair & body” ca două categorii (deci 5 în loc de 4, în conflict cu „4 categories” de pe copertă). Mai mult, „By category:” urmat de o listă de ~110 de cuvinte nu e o propoziție întreagă, iar parantezele din paranteze (duo, Toner) îngreunează citirea.
+- **Propunere:** separă categoriile cu punct și virgulă și scoate „duo” din paranteză dublă: „By category: skincare (…); masks, hair & body (…); makeup (…); lips & fragrance (…).” Alternativa deja menționată în fișier (doar mărcile) ar fi mai ușor de citit; decizia rămâne la Andreea.
+
+### 4. „from the whole calendar” — naturalețe (slide 5, caption, alt text 5)
+- **Text:** „Which product from the whole calendar would you try first?”
+- **De ce:** „from the whole calendar” e calc din „din tot calendarul”; un vorbitor nativ nu ar zice „whole” aici. Nu se înțelege greșit, dar sună tradus.
+- **Propunere:** „Which product in the calendar would you try first?” sau, mai scurt, pe imagine: „Which one would you try first?” (după 24 de produse arătate, „one” e clar). Schimbarea trebuie făcută la fel în slide 5, caption și alt text 5, ca textele să rămână identice.
+
+### 5. Coperta și slide 5 au aceeași întrebare, în două forme — mică repetiție
+- **Text:** copertă „4 categories. Which product would you try first?” vs. slide 5 „Which product from the whole calendar would you try first?”
+- **De ce:** cititorul vede aceeași întrebare de două ori (la început și la sfârșit) cu formulări ușor diferite. Nu e greșit (în RO e aprobat așa), dar formularea diferită sună a inconsecvență. Dacă se aplică punctul 4, uniformizează: aceeași formă pe ambele.
+
+### 6. „24 products” vs. duo-ul Glow Recipe — risc mic de numărat greșit
+- **Text:** caption „Glow Recipe Watermelon Glow Dew Drops + Toner (duo)”; alt text 2 „the pink Glow Recipe Watermelon Glow duo (Dew Drops and Toner)”.
+- **De ce:** dacă cititorul numără produsele, „Dew Drops + Toner” pare 2, deci 25. Faptul (duo = 1 loc, 24 total) e în `produse_incercate.md`, deci nu-l schimb. Formularea „(one box)” din secțiunea de conținut ar ajuta dacă vrei să eviți numărătoarea greșită: caption „…Toner (one duo box)”. Alt textul spune deja „duo”.
+- **Propunere (opțională):** „Glow Recipe Watermelon Glow Dew Drops + Toner (1 duo box)”.
+
+### 7. Alt text: „above it says” — claritate minoră
+- **Text:** alt text 1–5: „above it says “…””
+- **De ce:** „it” = imaginea sau produsele? Pentru un cititor de ecran, „text at the top reads” e mai clar. La slide 1 textul e pe perete (sus), nu „deasupra ei”.
+- **Propunere:** „text at the top reads “Category 1: Skincare” and “3 more categories →”.” La 1: „text on the wall reads …”. În alt text 5, „plain background” vs. „plain light background” la 2–4: uniformizează cu „plain light background”.
+
+## Rezumat propuneri pe ordine de importanță
+1. „advent calendar” în hook/titlu (sursă: `despre_mine.md`) și hook reformulat.
+2. Punct și virgulă între categoriile din caption.
+3. „whole calendar” → „in the calendar” / „Which one …” (uniform pe slide 5, caption, alt text 5).
+4. Opțional: „(1 duo box)”, alt text „text at the top reads”.
+
+Nu am inventat fapte: singurul cuvânt nou din propuneri („advent”) are sursă în `knowledge/despre_mine.md`; e totuși formulare nouă și rămâne `[DE APROBAT]` la Andreea.
