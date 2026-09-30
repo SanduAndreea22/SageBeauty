@@ -8,8 +8,8 @@
 > (Demonstrație / Analiză / Răspuns). Dovada de încredere și îndoiala din brief primesc loc în text. Detalii: `verificare.md` §2.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, tip de sunet, comentariul
-> fixat daca ajuta) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
+> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, tip de sunet; **fără comentariu
+> fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
 
@@ -88,7 +88,7 @@ INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-pl
 Prima fraza din caption: [contine cuvintele pe care le-ar cauta publicul — doar din faptele ei: ex. "ten gras", numele produselor/brandurilor reale — in vocea ei, fara liste de cuvinte]
 Fraza de trimitere (la final, dupa intrebare): [cere o trimitere, nu like/cumparare — ex. "Trimite-i-o prietenei cu ten gras."]
 Alt text: [cate o propozitie per imagine/slide care descrie ce se vede — Andreea o lipeste la Setari avansate → Scrie textul alternativ]
-Comentariu fixat TikTok — rand in plus DOAR la postarile "Dau note"/cu notele ei: "Toate notele mele sunt pe IG, fixate sus: andreea.sandu22"
+Fără comentariu fixat pe TikTok (Andreea, 2026-09-30: „nu vreau comentarii de fixat”) — trimiterea la IG merge doar în bio și caption.
 
 
 VARIANTA THREADS (text, poza optionala):

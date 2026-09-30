@@ -98,7 +98,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] Prima fraza din caption-ul IG are cuvinte-cheie reale (ten gras / produsele ei), in vocea ei, nu lista de cuvinte.
 - [ ] Exista fraza de trimitere la final (cere trimiterea, nu cumparare).
 - [ ] Exista alt text pentru fiecare imagine/slide.
-- [ ] La "Dau note": randul "Toate notele mele sunt pe IG, fixate sus: andreea.sandu22" in comentariul fixat TikTok (nu pe coperta, nu in caption).
+- [ ] **Niciun comentariu fixat** pe TikTok *(Andreea, 2026-09-30: „nu vreau comentarii de fixat”)*; trimiterea la IG doar în bio și caption.
 - [ ] Coperta cu fata ei are prioritate la ce se posteaza pe IG.
 
 ## 5c. Varianta Threads (carusel / postare) — din 2026-09-25

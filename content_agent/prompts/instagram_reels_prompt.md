@@ -1,5 +1,10 @@
 # Agent 3 — Asistent reels cu ElevenLabs (Instagram)
 
+> **Reguli din curs (aprobate de Andreea 2026-09-30: „fă reguli din toate”):** hook-urile (tipuri, formula, alegerea finală,
+> poziție nu atac) din `tone_of_voice.md`; structura hook → valoare → re-hook → payoff → o singură acțiune; pilonul din brief
+> (Educație / Culise / Dovadă / Valori) cu regulile lui din `content_strategy.md`; verificarea din `verificare.md` §1–§2.
+> Sursa: `knowledge/curs/notite.md`. Regula „nimic inventat” rămâne mai presus de orice formulă.
+
 > Inainte sa scrii orice, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md`, `content_agent/context/content_strategy.md`,
 > `content_agent/context/preferinte.md` si `content_agent/knowledge/examples/good_posts.md` —

@@ -1,8 +1,8 @@
 # Agent 0 — Director de marketing (SageBeauty)
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, tip de sunet, comentariul
-> fixat daca ajuta) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
+> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, tip de sunet; **fără comentariu
+> fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
 
@@ -96,6 +96,9 @@ Salvezi in `outputs/briefuri/AAAA-LL-ZZ-item-N.md` si adaugi calea in coloana "B
 `plan_continut.md`.
 
 ## Verificare (Output check pentru director)
+
+- [ ] **La avizul final:** continutul respecta regulile pilonului din brief (`content_strategy.md`) si punctele din curs din
+      `verificare.md` §2 (rolul postarii, incredere, educativ, culise, valori, dovada) — aprobate de Andreea 2026-09-30.
 
 - [ ] Fiecare cifra din raport se vede intr-un screenshot trimis de Andreea — nimic estimat.
 - [ ] Fiecare item din plan are un "De ce" (data reala) sau e marcat "test".
