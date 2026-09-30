@@ -2,6 +2,15 @@
 
 > **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) citeste si `knowledge/curs/notite.md` (+ promptul de hook-uri `knowledge/curs/prompt_hookuri.md`). Regula „nimic inventat” ramane mai presus de orice formula.
 
+> **Reguli din curs pentru POZĂ (aprobate de Andreea 2026-09-30: „fă reguli din toate”):**
+> - **Pattern interrupt vizual:** poza arată altceva decât feed-ul obișnuit de beauty (nu „produse pe masă” generic) — fața ei,
+>   două stări (ex. „dimineața / la prânz”), un obiect simbolic — dar **legat direct de mesajul postării**, nu o acțiune ciudată.
+> - **Specific, nu general:** poza arată situația exactă din brief (fondul topit pe zona T, pudra doar pe frunte), nu „o fată
+>   frumoasă cu machiaj”. Un singur mesaj pe imagine.
+> - **Text pe poză = hook-ul ales** (regulile de alegere din `tone_of_voice.md`: se înțelege fără context, detaliu concret, ~8–10 cuvinte).
+> - **Încredere:** când brief-ul are „Dovada de încredere”, poza o arată dacă se poate (produsul ei real, pielea ei reală, cifra ei).
+> - **Transformare / înainte-după** doar cu un înainte/după real al ei — altfel nu se face.
+
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
 > Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, tip de sunet, comentariul
 > fixat daca ajuta) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
