@@ -93,7 +93,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 ## 5b. Varianta TikTok (carusel / postare)
 
 - [ ] Exista sectiunea "Varianta TikTok": titlu = hook scurt, caption 1-2 propozitii, 3-5 hashtag-uri,
-      melodie aleasă (titlu + artist reale, nu inventate; alternativă: sunet original) — Andreea, 2026-09-30: „vreau și melodie”. Imaginile sunt aceleasi.
+      melodie aleasă (titlu + artist reale, nu inventate, marcată `[DE APROBAT]`; alternativă: sunet original) — Andreea, 2026-09-30: „vreau și melodie”. Imaginile sunt aceleasi.
 
 ## 5b-IG. Crestere pe Instagram (plan aprobat 2026-09-29)
 

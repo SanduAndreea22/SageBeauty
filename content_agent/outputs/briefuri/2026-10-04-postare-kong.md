@@ -43,7 +43,7 @@ De ce nu celelalte:
 - Poza e reală, făcută de ea (proiecția cu pantera este a locației, nu creată de ea).
 
 Tot restul = `[DE APROBAT]` (nu se scrie în caption fără acordul ei):
-- cu cine a fost în seara pozei, ce a comandat, ce cocktail, cât de des merge, când a fost făcută poza (nu „aseară”, nu „sâmbătă”), ce muzică era, cine cântă, prețuri, părere despre mâncare, „recomand”/„merită”.
+- cu cine a fost în seara pozei, ce a comandat, ce cocktail, cât de des merge, când a fost făcută poza (nu „aseară”, nu „sâmbătă”), ce muzică era în seara pozei, cine cântă (melodia TikTok de la regula din 30.09 e doar sunetul postării, nu o afirmație despre seara respectivă), prețuri, părere despre mâncare, „recomand”/„merită”.
 - Nu se pun handle-uri, nume ale prietenilor sau fețe. Nu „Fam night” (acel story e cu familia și nu se leagă de poza aleasă).
 - Se poate spune că e terasă-club doar dacă rămâne la formularea ei; „club” nu se detaliază (nu „petreceri”, nu „DJ”).
 

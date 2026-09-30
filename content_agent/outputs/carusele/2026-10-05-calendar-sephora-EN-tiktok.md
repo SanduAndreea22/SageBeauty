@@ -71,9 +71,9 @@ Alt text (TikTok / descriere imagini, EN; câte unul pe imagine) `[DE APROBAT]`:
 - **Fraze la persoana I / afirmații despre Andreea: niciuna.** Nicio notă, părere, „am încercat”, efect, preț, cadou, comparație (fără Rare Beauty vs Anastasia). Întrebarea e către public și nu promite că ea testează.
 - Numele complete (Glowery … Tiger Grass Glow Serum, Haus Labs by Lady Gaga …) nu mai apar în caption; rămân în caption-ul IG (RO) și în alt text.
 
-**Reguli TikTok (`verificare.md` §5b):** titlu = hook-ul de pe copertă; caption 2 propoziții (cere brief: 1-2) + întrebarea; 4 hashtag-uri; tip de sunet, nu titlu; 0 emoji; fără comentariu fixat; fără Threads/Story/Canva. Pozele: reale (B), text în editorul nativ; coperta = prompt complet ChatGPT, fără „editare”, cu blocul de fidelitate a feței.
+**Reguli TikTok (`verificare.md` §5b):** titlu = hook-ul de pe copertă; caption 2 propoziții (cere brief: 1-2) + întrebarea; 4 hashtag-uri; melodie aleasă („Sunday Best” – Surfaces, titlu + artist reale, `[DE APROBAT]`); 0 emoji; fără comentariu fixat; fără Threads/Story/Canva. Pozele: reale (B), text în editorul nativ; coperta = prompt complet ChatGPT, fără „editare”, cu blocul de fidelitate a feței.
 
-**Pentru test (brief §2):** același format, aceeași structură, același tip de sunet, 4 hashtag-uri ca la RO buze; postare la **aceeași oră** cu buze (o notează Andreea); în engleză publicul e probabil în majoritate românesc, deci semnal slab, nu dovadă.
+**Pentru test (brief §2):** același format, aceeași structură, aceeași melodie („Sunday Best” – Surfaces), 4 hashtag-uri ca la RO buze; postare la **aceeași oră** cu buze (o notează Andreea); în engleză publicul e probabil în majoritate românesc, deci semnal slab, nu dovadă.
 
 **De aprobat / de confirmat (Andreea):**
 1. `[DE APROBAT]` toate traducerile: hook nou „24 products in the Sephora Favorites advent calendar: what’s inside.”, textul de pe copertă („4 categories. Which product would you try first?”), titlurile („Masks, hair & body”, „Lips & fragrance”), swipe („3 more categories →”, „2 more categories →”, „Last category →”), întrebările („Which product would you try first?” și „Which product from the whole calendar would you try first?” pe slide 5), caption-ul (doar mărci) și alt textul.
