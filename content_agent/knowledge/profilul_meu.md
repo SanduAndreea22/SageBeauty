@@ -55,7 +55,7 @@
 
   Uneori adaug fard și setting spray. Contur, blush și iluminator sunt pudre. → `knowledge/produse_incercate.md`
 - **Preferatele mele:**
-  - ABH Brow Freeze 100/10
+  - ABH Brow Freeze 100/10 (nota veche, dată înainte de gelul de sprâncene Rare Beauty, pe care acum îl preferă; 30.09)
   - ABH Brow Powder Duo (Ash Brown) 100/10
   - Natasha Denona Mini Palette 10/10
   - Dr. PAWPAW Tinted Peach Pink Balm 10/10
