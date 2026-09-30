@@ -1,0 +1,24 @@
+# Haine folosite în imagini (registru — NU se repetă)
+
+Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea principală.”
+Înainte de orice prompt de imagine cu Andreea: citești lista de mai jos, alegi o haină + culoare **nefolosită** și, la final, o adaugi aici. Nu contează doar articolul, ci și **culoarea**: nu repeta nici „același verde / același crem” de la o postare la alta.
+
+| Data | Postare | Haine în imagini |
+|---|---|---|
+| 22.09 | Mit exfoliere zilnică | halat de baie alb-crem |
+| 23.09 | Fondul de ten se topește | pulover bej-caramel; maiou alb-crem |
+| 24.09 | Nuanța fondului | tricou striat albastru-marin |
+| 25.09 | Waterproof A | maiou din in galben-muștar; cămașă poplin alb-crem cu dungi terracotta |
+| 25.09 | Waterproof B | helancă reiată maro-ciocolată |
+| 28.09 | Note mici | bluză tricotată verde-salvie |
+| 29.09 | Baby pink vs roșu | pulover cu dungi alb-negru-roz; bluză roz deschis |
+| 29.09 | Glow Diary „despre” | pulover crem gros, mâneci largi |
+| 29.09 | Collab YSL | pulover bordo-vișiniu; cămașă din in bej-nisip |
+| 30.09 | Skincare fără diferență (draft, în lucru) | cardigan verde salvie + maiou alb-crem *(repetă 28.09 și 23.09)*; tricou alb-crem *(repetă crem/alb)*; pulover gri-mauve |
+
+## Culori/haine încă NEFOLOSITE (de ales din ele)
+lila-lavandă pudrat, albastru-cer / gri-albăstrui, negru simplu, alb pur (nu crem), kaki/măsliniu, roșu-cărămiziu, denim, verde smarald închis. (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
+
+## Ideea principală — nu se repetă
+- Verifici în `outputs/log.md` și în `plan_continut.md`: aceeași idee/mesaj principal nu revine în 2 postări la rând și nu se reia ca subiect fără unghi nou.
+- Cifrele/faptele folosite ca argument central (ex. **17/25 hidratare**, folosit pe 30.09) nu se repetă ca ideea principală a altei postări imediat după.
