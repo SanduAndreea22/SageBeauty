@@ -98,3 +98,4 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-09-30] [carusel calendar 05.10] — Andreea: „Păstrează swipe-ul” → pe slide-urile 2–5 rămâne titlul categoriei + rândul mic de swipe („Încă 3 categorii →”, „Încă 2 categorii →”, „Ultima categorie →”). Prefixul „Categoria N:” rămâne (neexplicit respins).
 - [2026-09-30] [carusel calendar 05.10] — Andreea: „da fara fraza 3” → scoasă din caption fraza „Calendarul l-am cumpărat de cum a apărut.”; caption IG = hook, lista „Pe categorii:”, întrebarea, fraza de trimitere.
 - [2026-09-30] [carusel calendar 05.10] — Andreea: „Da da la ambele” → APROBATE: întrebarea „Ce produs din tot calendarul ai încerca primul?” rămâne pe imaginea de la slide 5 și prefixul „Categoria N:” se păstrează.
+- [2026-09-30] [carusel calendar 05.10] — Andreea a confirmat: Rare Beauty din calendar = Brow Harmony Flexible Lifting Gel (gel de sprâncene). Comparația cu Anastasia rămâne nepublicată.
