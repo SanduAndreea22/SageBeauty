@@ -21,7 +21,7 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 03.10 | Relax time (draft, **așteaptă verificare**) | slide 1: nicio haină în cadru (cadă cu spumă, de la umeri în sus); slide 4: halat de baie alb pur (nu alb-crem) |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
-alb pur (nu crem), denim, verde smarald închis, gri-albăstrui. *(Luate pe 01.10: lila-lavandă pudrat, albastru-cer, negru simplu; luate în drafturile 02.10 / 05.10: kaki/măsliniu, roșu-cărămiziu.)* (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
+denim, verde smarald închis, gri-albăstrui. *(Luate pe 01.10: lila-lavandă pudrat, albastru-cer, negru simplu; luate în drafturile 02.10 / 05.10: kaki/măsliniu, roșu-cărămiziu.)* (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
 
 ## Ideea principală — nu se repetă
 - Verifici în `outputs/log.md` și în `plan_continut.md`: aceeași idee/mesaj principal nu revine în 2 postări la rând și nu se reia ca subiect fără unghi nou.

@@ -15,7 +15,7 @@ BRIEF — carusel 4 slide-uri (+ TikTok photo mode) — „Relax time”
 |---|---|---|---|
 | 1 | **Coperta / hook** | Hook de o propoziție (vezi „Hook”) + întrebarea scurtă, mică, jos | **Poza cu Andreea singură în cadă**, baie roz, spumă, cadru de la umeri în sus, fără produse în cadru (vezi „Imaginea cu ea în cadă”) |
 | 2 | **Produsele de baie (3)** + motiv de swipe | Titlu scurt de categorie + cele 3 nume exacte + rând de swipe („Încă 5 produse →”, re-hook: promite slide-ul 3) | Cele 3 produse reale din `2026-09-30-baie-produse-corp.jpg`, pe marginea aceleiași căzi roz, fără persoană (B: poza lor reală; A: prompt ChatGPT cu poza ca referință) |
-| 3 | **Produsele de skincare (5)** | Titlu scurt + cele 5 nume exacte, numerotate 1-5 | Cele 5 produse reale din `2026-09-30-skincare-5-produse.jpg`, pe raft roz lângă cadă, fără persoană, fiecare exact o dată (B: poza lor reală; A: prompt) |
+| 3 | **Produsele de skincare (5)** | Titlu scurt + cele 5 nume exacte, fără numerotare (retuș logică, `[DE APROBAT]`) | Cele 5 produse reale din `2026-09-30-skincare-5-produse.jpg`, pe raft roz lângă cadă, fără persoană, fiecare exact o dată (B: poza lor reală; A: prompt) |
 | 4 | **Încheiere / întrebare** | Întrebarea de final, într-un singur loc | Ea în halat alb pur la chiuvetă/oglindă în aceeași baie roz; 2 produse de skincare doar pe raft în spate, estompate, nu în mână |
 
 *Corecturi Andreea 30.09 (aplicate):* exact 4 poze, aceeași baie roz pe tot setul (faianță, lumină caldă, decor), o singură față pe imagine (slide 2 și 3 fără persoană), mâinile nu țin obiecte, fără nicio mențiune „ilustrație AI” nicăieri.
@@ -82,7 +82,7 @@ BRIEF — carusel 4 slide-uri (+ TikTok photo mode) — „Relax time”
 - **Direcție recomandată:** tip **Pattern interrupt vizual** (coperta cu baia toată roz e neașteptată) cu text **foarte scurt, de o propoziție**, care promite ce urmează (8 produse). Ex. de direcție, nu text final: „Relax time: 8 produse, o baie cu spumă.” Fără „self-care”, fără „toată baia mea roz”, fără „azi”, fără claim despre rutină.
 - **Excepția Kong (fără hook):** e decizia ei pentru Kong (30.09); aici **se aplică regula normală (hook de o propoziție)**, până spune altceva.
 - **Întrebarea de final (direcție, o alegere simplă, cu un singur răspuns):** „Baie cu spumă sau duș rapid?” `[DE APROBAT]`. Apare pe slide 4, în ambele caption-uri; pe copertă, varianta scurtă („Baie sau duș?”).
-- **Fraza de trimitere IG (alta decât cele de până acum):** „Trimite postarea prietenei cu care ai face o zi de relax.” `[DE APROBAT]` (fără „seară”/„weekend”, nu știm ora/momentul).
+- **Fraza de trimitere IG (alta decât cele de până acum):** „Trimite postarea prietenei cu care ai face un relax time.” `[DE APROBAT]` (fără „seară”/„weekend”, nu știm ora/momentul).
 - **Caption IG:** 3-5 propoziții, prima cu cuvinte-cheie reale („baie cu spumă”, „relax time”, „skincare”), în vocea ei, **fără** claim de rutină; lista celor 8 nume (pe categorii, ca la calendar); întrebarea + fraza de trimitere. Max 5 hashtag-uri, 2-3 emoji, **alt text pentru fiecare slide** (doar descriere a ce se vede, fără mențiune „ilustrație AI”).
 - **Caption TikTok:** titlu = hook-ul ales; caption 1-2 propoziții + întrebarea; 3-5 hashtag-uri; **fără comentariu fixat**.
 - **Melodie TikTok (titlu + artist reale, `[DE APROBAT]`; Andreea o caută în TikTok):** „Put Your Records On” – Corinne Bailey Rae (calm, relaxat; nu s-a mai folosit: Golden, Sunday Best, Siempre me quedará au fost luate). **Alternativă:** sunet original.
