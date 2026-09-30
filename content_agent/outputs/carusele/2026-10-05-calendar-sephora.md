@@ -1,6 +1,6 @@
 > Item: Lu 05.10.2026, „Ce am găsit în calendar” (Sephora Favorites, cumpărat de ea), după brief-ul `outputs/briefuri/2026-10-05-calendar-sephora.md` (citit integral, inclusiv „De la Andreea”), avizul directorului `2026-10-05-calendar-sephora.hook-ales.md` și **structura nouă cerută de Andreea (30.09, `preferinte.md`): „doar titlu… primul poza e ok… după punem doar titlu, produsele de skincare, ș.a.m.d.”**
 > **Platforme: TikTok (photo mode) + Instagram feed.** Fără Threads, fără Story, fără reel. **Fără Canva.** **Fără comentariu fixat pe TikTok.**
-> **Status: draft, runda 5** (după `.review.md` RESPINS, `.logica.md` NECLAR ușor și `.aviz.md` DA; structură nouă: slide-urile 2–5 au doar titlul categoriei + swipe minimal (**swipe-ul aprobat de Andreea 30.09: „Păstrează swipe-ul”**; prefixul „Categoria N:” = păstrat, `[DE APROBAT]`); lista celor 24 de nume a trecut în caption; **varianta B = poze reale e prima, A = prompt ChatGPT e secundară**). Urmează: corector-logica + verificator + aviz director. Fapte doar din `knowledge/produse_incercate.md` („Calendar Sephora”, incl. clarificările din 30.09) și din pozele `knowledge/poze/sephora-calendar/` (`-01..-33`). Fără note, păreri, „am încercat”, prețuri, efecte, comparații.
+> **Status: draft, runda 7 (caption 4 unități, fără frază la persoana I)** (după `.review.md` RESPINS, `.logica.md` NECLAR ușor și `.aviz.md` DA; structură nouă: slide-urile 2–5 au doar titlul categoriei + swipe minimal (**swipe-ul aprobat de Andreea 30.09: „Păstrează swipe-ul”**; prefixul „Categoria N:” = păstrat, `[DE APROBAT]`); lista celor 24 de nume a trecut în caption; **varianta B = poze reale e prima, A = prompt ChatGPT e secundară**). Urmează: corector-logica + verificator + aviz director. Fapte doar din `knowledge/produse_incercate.md` („Calendar Sephora”, incl. clarificările din 30.09) și din pozele `knowledge/poze/sephora-calendar/` (`-01..-33`). Fără note, păreri, „am încercat”, prețuri, efecte, comparații.
 
 CARUSEL: „Ce am găsit în calendar” (5 slide-uri) — MESAJ PRINCIPAL: Iată ce e în calendarul Sephora Favorites, pe categorii.
 
@@ -17,11 +17,11 @@ Cuvintele-fir ale setului: **„calendar”** (copertă, întrebare) + **„Cate
 | | Hook | Tip | Cuvinte | Note pentru director |
 |---|---|---|---|---|
 | **A — ALES DE DIRECTOR** (`2026-10-05-calendar-sephora.hook-ales.md`) | „24 de produse în calendarul Sephora Favorites: ce e înăuntru.” | Detaliu concret (cifră + nume) | 10 (61 caractere) | Cuvinte-cheie „calendarul Sephora Favorites”; tip nou față de ultimele 3; cifra e adevărată și livrată. |
-| B | „Am cumpărat calendarul Sephora Favorites de cum a apărut.” | Confesiv / poveste scurtă | 9 | Adevărul ei confirmat; nu promite lista. |
+| B *(nefolosit; singura la persoana I; sursă `produse_incercate.md` r. 309, formulare [DE APROBAT])* | „Am cumpărat calendarul Sephora Favorites de cum a apărut.” | Confesiv / poveste scurtă | 9 | Adevărul ei confirmat; nu promite lista. |
 | C | „Ce e în calendarul Sephora Favorites: doar lista, fără păreri.” | Adevărul despre X / transparență | 10 | Se leagă de „nu iau bani ca să spun ce spun”. |
 | D | „Te gândești la calendarul Sephora Favorites? Ce e înăuntru.” | Identificare / adresare directă | 9 | Prea aproape de 02.10 (adresare directă). |
 | E | „Înainte să-ți iei un calendar de beauty, vezi ce conține unul.” | Înainte să faci X (Hook Lab) | 11 | Nu numește Sephora Favorites; lung. |
-| F | „Ce e într-un calendar de beauty cumpărat de cum a apărut?” | Curiozitate (cu răspuns livrat) | 11 | Fără numele calendarului în hook. |
+| F *(nefolosit; implică „cumpărat de ea”, [DE APROBAT])* | „Ce e într-un calendar de beauty cumpărat de cum a apărut?” | Curiozitate (cu răspuns livrat) | 11 | Fără numele calendarului în hook. |
 
 Hook A folosit identic pe copertă, în titlul TikTok, în alt text 1 și în prima frază IG.
 
@@ -211,7 +211,7 @@ Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine; *
 ## Verificare
 
 **Fraze la persoana I / afirmații despre Andreea, cu sursa:**
-- **Nu mai există fraze la persoana I în caption** (fraza „Calendarul l-am cumpărat…” scoasă de Andreea 30.09).
+- **Nu mai există fraze la persoana I în textele publicate** (hook-urile nefolosite B și F o pomenesc, marcate [DE APROBAT]) (fraza „Calendarul l-am cumpărat…” scoasă de Andreea 30.09).
 - Structura („doar titlu… produsele de skincare, ș.a.m.d.”) → Andreea, 30.09, `preferinte.md`.
 - Nicio altă afirmație despre ea. Nicio notă, părere, „am încercat/testat”, „am deja”, „abia aștept”, „merită/recomand”, efect, preț, cadou, cine/ce a primit, comparație între produse (fără Rare Beauty vs Anastasia; fără Huda vs primerul ei), număr de zile/„o ușiță pe zi”. Întrebarea e către public și nu promite că ea testează.
 

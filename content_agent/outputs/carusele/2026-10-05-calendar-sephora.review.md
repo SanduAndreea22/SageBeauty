@@ -151,3 +151,43 @@ Sincron cu fișierul: 24 = 6 + 6 + 7 + 5, hook A, întrebarea „tot calendarul�
 Neschimbat: singura frază „Calendarul l-am cumpărat de cum a apărut.” (sursă `produse_incercate.md`, Andreea 30.09; formularea `[DE APROBAT]`).
 
 Rest: aprobat în runda 5, neverificat din nou. Urmează corector-logica și aviz director.
+
+---
+
+# Runda 7 (după decizia Andreei: fraza „Calendarul l-am cumpărat de cum a apărut.” scoasă din caption IG)
+
+Citit integral: `2026-10-05-calendar-sephora.md`, rândul 05.10 din `outputs/log.md`, contra `verificare.md` (§1, §2, §3, §5b, §5b-IG, §6). Căutat „l-am cumpărat / cumpărat de cum / de cum a apărut / fraza 3” în tot `content_agent/`.
+
+## VERDICT: RESPINS (reparații mici, de document de lucru și evidență; textul publicabil al caption-ului e curat)
+
+## Confirmat curat
+- **Caption IG (rânduri 177–187):** fraza lipsește. Unități: (1) hook, (2) lista „Pe categorii:” cu cele 4 rânduri (una), (3) „Ce produs din tot calendarul ai încerca primul?”, (4) „Scrie-l în comentarii 👇 și trimite postarea…”. **4 unități** (limita 3–5); nota din rând 188 spune tot 4. 2 emoji, 5 hashtag-uri, se termină cu întrebare + fraza de trimitere. **Nicio frază la persoana I în caption.**
+- **TikTok (rând 194), alt text 1–5 (rânduri 203–207), „De confirmat” 1–6 (rânduri 230–235), „Verificare” (rânduri 213–239):** fără „l-am cumpărat” și fără altă afirmație despre Andreea. Prima frază IG (rând 200) și fraza de trimitere (rând 201) nu conțin fraza scoasă. Rândul 214 o pomenește doar ca ștearsă (legitim).
+- Numărătoarea 24 = 6 + 6 + 7 + 5, cuvinte pe slide 6/9/5/13 și hook A identic pe copertă / titlu TikTok / alt text 1 / prima frază: neschimbate.
+
+## Puncte picate
+
+1. **Rest al faptului scos, la persoana I, nelistat în Verificare (`verificare.md` §1: fiecare frază la persoana I cu sursă, nimic nemarcat).**
+   - Rând 20, hook B: „Am cumpărat calendarul Sephora Favorites de cum a apărut.” (propoziție la persoana I, aceeași afirmație ca fraza scoasă); rând 24, hook F: „Ce e într-un calendar de beauty cumpărat de cum a apărut?” (același fapt).
+   - Rândul 214 din „Verificare” spune „Nu mai există fraze la persoana I”, deci fișierul se contrazice cu propria listă de hook-uri; B nu apare în lista frazelor la persoana I cu sursă (`produse_incercate.md` r. 309).
+   - Reparație: fie marchezi B și F „nefolosite; fapt confirmat (`produse_incercate.md` r. 309), formulare [DE APROBAT]”, fie le scoți; iar rândul 214 devine „în textele publicabile nu mai există; hook B (nealeasă) e la persoana I, sursa r. 309”.
+
+2. **Decizia Andreei nu e înregistrată în sursă (`verificare.md` §1 sursă / §6 evidență).**
+   - Rândul 188 și rândul 214 atribuie: „scoasă la decizia Andreei (30.09: «fără fraza 3»)”. În `context/preferinte.md` nu există nicio intrare cu „fraza 3” sau despre această scoatere (căutat; ultima intrare pe calendar = „Păstrează swipe-ul”). Citatul nu poate fi verificat din fișiere; vine doar din cererea orchestratorului.
+   - Reparație: orchestratorul notează decizia în `preferinte.md` (data + formularea ei exactă), apoi citatul din fișier rămâne cu sursă; până atunci, în fișier: „decizia Andreei, comunicată de orchestrator, nenotată încă în `preferinte.md`”.
+
+3. **Evidență și avize rămase pe caption-ul vechi (`verificare.md` §6: log corect, reverificare draft la schimbare).**
+   - Log rând 24, status: „draft (verificat runda 6: verificator APROBAT, logică CLAR, director DA …)”. Textul rândului nu spune nimic despre caption cu 4 unități / fără fraza personală, iar statusul „logică CLAR, director DA” se referă la caption-ul cu fraza scoasă.
+   - `2026-10-05-calendar-sephora.aviz.md` r. 9, 25, 41 și `.logica.md` r. 24, 28, 65 citează „Calendarul l-am cumpărat de cum a apărut.” ca parte din caption; avizul r. 9 spune că fraza era „vizibilă înainte de «mai mult»” (acum după hook vine direct „Pe categorii:”, deci partea vizibilă e altă). Avizele sunt pe versiunea veche.
+   - Reparație: log = „runda 7, caption 4 unități, fără fraza la persoana I (decizia Andreei)”; corector-logica citește din nou caption-ul (mai ales trecerea hook → „Pe categorii:”) și directorul confirmă avizul pe versiunea nouă (sau notează în avize că fraza a fost scoasă după aviz).
+
+Minor (nu blochează): antetul (rând 3) spune „runda 5”, „Pasul următor” (rând 245) nu reflectă încă runda 7; „Ce s-a schimbat în runda 3” nu menționează scoaterea fraței (rezolvat de nota de la rând 188).
+
+## Fraze la persoana I cu sursă (stare după runda 7)
+| Frază | Unde | Sursă | Marcaj |
+|---|---|---|---|
+| — | Caption IG, TikTok, alt text, slide-uri | — | Nicio frază la persoana I în textele publicabile |
+| „Am cumpărat calendarul Sephora Favorites de cum a apărut.” | Doar hook B, nealeasă (rând 20) | `produse_incercate.md` r. 309 (Andreea, 2026-09-30) | fapt confirmat; formulare [DE APROBAT]; de trecut în Verificare (punctul 1) |
+| „Ce produs … ai încerca primul?” / „trimite postarea prietenei…” | Copertă, slide 5, caption | adresări către public | [DE APROBAT] (marcat) |
+
+După reparațiile 1–3 (fără schimbări în textul publicabil): APROBAT fără altă rundă completă, cu recitirea punctuală a rândurilor 20, 24, 214 și a rândului din log.
