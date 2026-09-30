@@ -217,3 +217,44 @@ Cele 3 puncte din runda 7 sunt rezolvate; niciun text publicabil nu s-a schimbat
 ## Minor (nu blochează)
 - Rând 214 nu repetă sursa r. 309 (e dată la rândul 20) și „o pomenesc” e ușor ambiguu pentru F, care nu e la persoana I; cosmetic.
 - Avizul director și `.logica.md` mai citează fraza scoasă din caption; statusul din log spune deja că recitirea e în curs. De închis de orchestrator după recitirile corectorului și directorului.
+
+---
+
+# Runda 9 (după confirmarea Andreei: Rare Beauty din calendar = „Brow Harmony Flexible Lifting Gel”, gel de sprâncene)
+
+Citit integral `2026-10-05-calendar-sephora.md`, contra `verificare.md` (§1, §2, §3, §5b, §5b-IG), `knowledge/produse_incercate.md` (rând 316, confirmarea din 2026-09-30) și `context/preferinte.md` (rând 101, aceeași confirmare, cu „comparația cu Anastasia rămâne nepublicată”). Căutat „Rare Beauty / Brow Harmony / Anastasia / DE CONFIRMAT” în tot `content_agent/`.
+
+## VERDICT: RESPINS (textul publicabil e curat; rămân 3 note interne care contrazic noul nume, în documentul de lucru)
+
+## Confirmat curat
+- **Sursa:** `produse_incercate.md` r. 316 și `preferinte.md` r. 101 (Andreea, 30.09). Numele complet + „gel de sprâncene” sunt fapt confirmat, nu invenție.
+- **Unde apare numele (doar unde trebuie):** caption IG, rândul MACHIAJ (r. 183): „Rare Beauty Brow Harmony Flexible Lifting Gel”; alt text 4 (r. 206): „tubul Rare Beauty Brow Harmony (gel de sprâncene)”. Nu apare pe copertă, în titlurile slide-urilor, în prompturile A/B (pe ambalaj rămâne doar „Rare Beauty”, „niciun alt text”), în caption TikTok (r. 194: doar „Rare Beauty”), în titlul TikTok, în alt text 1–3 și 5, în fraza de trimitere. Corect conform cererii.
+- **Fără note / păreri / comparație:** niciun „Anastasia”, „Brow Freeze”, notă, „îmi place mai mult”, efect sau preț în textele publicabile; „Anastasia” apare doar în notele de lucru ca interdicție (r. 62, 216).
+- **Caption IG:** 4 unități (hook; lista „Pe categorii:” ca una; întrebarea; „Scrie-l… și trimite…”), în limita 3–5; ~176 cuvinte (verificare.md nu fixează limită de cuvinte pe caption; lista de 24 de nume o justifică, iar prima frază, vizibilă înainte de „mai mult”, e hook-ul); 2 emoji (🤍 👇), 5 hashtag-uri; se termină cu întrebare + trimitere. Nicio frază la persoana I în textele publicabile (singura, hook B, e nefolosită, sursa r. 309). Nu s-a schimbat nimic altceva față de runda 8.
+- **Alt text:** „Brow Harmony (gel de sprâncene)” e prescurtat față de „Brow Harmony Flexible Lifting Gel” din caption, dar nu se contrazic; acceptabil (alt text descrie ce se vede).
+- Numărătoarea 24 = 6 + 6 + 7 + 5 și cuvintele pe slide (6/9/5/13) neschimbate.
+
+## Puncte picate (contradicții cu „[DE CONFIRMAT] Rare Beauty” rămas în același fișier)
+1. **Rând 62 (mapare, „Rare Beauty:”).** Citat: „în poze/caption apare doar „Rare Beauty”, fără tip, până confirmă Andreea că e gelul de sprâncene și numele exact `[DE CONFIRMAT]`”. Falsă acum: caption-ul (r. 183) și alt text 4 (r. 206) au numele; Andreea a confirmat. Regulă: §1 adevăr, fișierul se contrazice singur.
+2. **Rând 137 (nota de sub slide 4).** Citat: „„Rare Beauty” fără tip pe ambalaj = `[DE CONFIRMAT]`”. Rămâne `[DE CONFIRMAT]` pe un lucru confirmat; corect ar fi „pe imagine/ambalaj rămâne doar „Rare Beauty”; numele complet e în caption IG și alt text 4 (confirmat 30.09)”.
+3. **Rând 188 (nota de sub caption IG).** Citat: „„Rare Beauty” fără tip = `[DE CONFIRMAT]`” — chiar sub un caption care are „Rare Beauty Brow Harmony Flexible Lifting Gel”. Contradicție directă în aceeași notă.
+
+Minor (nu blochează): antetul/statusul (r. 3) nu menționează runda 9 (numele Rare Beauty adăugat în caption IG + alt text 4); nota de la r. 188 ar trebui să adauge „Rare Beauty: nume complet confirmat de Andreea 30.09” la lista prescurtărilor/[DE APROBAT]; formularea exactă în caption rămâne `[DE APROBAT]` doar ca la celelalte nume (nu e nevoie de marcaj separat, faptul e confirmat).
+
+## Alte locuri cu „[DE CONFIRMAT] Rare Beauty” rămas (de actualizat de orchestrator; nu blochează dacă fișierul principal e reparat)
+- `outputs/log.md` r. 24 (status: „[DE CONFIRMAT] Rare Beauty tip, Huda variantă”).
+- `outputs/carusele/2026-10-05-calendar-sephora.aviz.md` r. 27 și r. 41 („Rare Beauty” fără tip, Huda fără variantă).
+- `outputs/carusele/2026-10-05-calendar-sephora.logica.md` r. 43 și r. 85 (avizul citește caption-ul fără numele gelului; corectorul ar trebui să recitească rândul MACHIAJ).
+- `outputs/briefuri/2026-10-05-calendar-sephora.md` r. 20 și r. 129 (brief: „Rare Beauty … `[DE CONFIRMAT]`”).
+- `knowledge/produse_incercate.md` r. 290 („Rare Beauty — tub roz… ce produs e = `[DE CONFIRMAT]`”): istoric, deja depășit de r. 312/314 („gel sprâncene”) și r. 316 (confirmare); poate primi o trimitere la r. 316.
+- Rundele 3–8 din acest `.review.md` (r. 37, 41, 143, 148, 209): istorice, nu se modifică.
+Rămâne `[DE CONFIRMAT]` doar Huda (numele variantei) și nuanța Merit (nu se scrie nicio nuanță).
+
+## Fraze la persoana I (stare finală, neschimbată)
+| Frază | Unde | Sursă | Marcaj |
+|---|---|---|---|
+| — | Caption IG, TikTok, alt text, slide-uri | — | Nicio frază la persoana I în textele publicabile |
+| „Am cumpărat calendarul Sephora Favorites de cum a apărut.” | Doar hook B, nefolosit | `produse_incercate.md` r. 309 (Andreea, 2026-09-30) | fapt confirmat; formulare [DE APROBAT] |
+
+## După reparație
+Editare de 3 note interne (r. 62, 137, 188) + actualizare log; niciun text publicabil nu se schimbă. Apoi APROBAT fără altă rundă completă (recitire punctuală a r. 62, 137, 188), cu corector-logica pe rândul MACHIAJ și confirmarea avizului directorului.
