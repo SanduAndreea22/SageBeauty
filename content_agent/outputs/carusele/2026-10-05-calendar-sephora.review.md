@@ -58,3 +58,40 @@ Nicio altă frază la persoana I în textele publicabile.
 ## Reparație cerută (unică)
 
 1. Prefixul „Categoria N:” → nu „aprobat”, ci „păstrat / `[DE APROBAT]`”, în antet, status, „Regulă comună”, „De confirmat” pct. 3 și „Ce s-a schimbat”. Opțional: repară propoziția ruptă din „Regulă comună” și alinierea numelor din caption cu sursa. După aceea, verdictul devine APROBAT fără altă rundă (nu se schimbă niciun text publicabil), apoi corector-logica și aviz director.
+
+---
+
+# Runda 4 (verificator independent, versiunea finală curentă)
+
+Verificat în întregime: `2026-10-05-calendar-sephora.md` contra `verificare.md` (§1–6, excepțiile B / fără „greșit vs corect”), `knowledge/produse_incercate.md` (rândurile 282–314), `outputs/log.md` (rândul 05.10) și review-ul din runda 3.
+
+## VERDICT: RESPINS (reparație minoră, doar de formulare în documentul de lucru; niciun text publicabil nu se schimbă)
+
+## Reparat corect din runda 3 (confirmat)
+- Prefixul „Categoria N:” nu mai e „aprobat”: apare „păstrat, `[DE APROBAT]`” în status (rând 3), „Cuvintele-fir” (rând 8), „Regulă comună” (rând 81), „De confirmat” pct. 3 (rând 232), „Ce s-a schimbat” (rând 243) și în log. Doar swipe-ul („Încă N categorii →” / „Ultima categorie →”) e „aprobat de Andreea 30.09: «Păstrează swipe-ul»” (sursă `preferinte.md`). Căutare după „aprobat de Andreea / APROBAT de Andreea / (aprobat)”: nicio atribuire greșită rămasă.
+- Propoziția ruptă din „Regulă comună” e refăcută și se citește curat.
+- Antetul (rând 7) spune acum: „în forma de pe ambalaj (unele prescurtate ușor, `[DE APROBAT]`)”.
+- Numărători recalculate: 24 = 6 + 6 + 7 + 5 (duo Glow Recipe = 1), conform `produse_incercate.md` rândul 314 („RECALCUL FINAL”, incl. Haus Labs, Phlur, One/Size); cuvinte pe slide 6 / 9 / 5 / 13; caption IG 5 unități, 2 emoji, 5 hashtag-uri; TikTok 4 hashtag-uri, fără comentariu fixat.
+- Fraze la persoana I: singura este „Calendarul l-am cumpărat de cum a apărut.” (sursa `produse_incercate.md` rândul 309, Andreea 2026-09-30; formularea `[DE APROBAT]`, marcat). Nicio altă afirmație despre ea; fără note, păreri, prețuri, comparații, nuanțe.
+
+## Puncte picate
+
+1. **Afirmație falsă despre propriul text: „nume exacte / complete”, contrazisă de caption (`verificare.md` §1, adevăr: nimic prezentat ca fapt care nu e).**
+   - Caption IG, rândurile SKINCARE / MĂȘTI / MACHIAJ, prescurtează față de sursă: „Glow Recipe Watermelon Glow Dew Drops + Toner (duo)” (sursa, rând 304: „Niacinamide Dew Drops” + „PHA + BHA Pore-Tight Toner”); „Rituals The Ritual of Yozakura Body Lotion Mousse” (sursa: „Nourishing Body Lotion Mousse”); „One/Size On ’Til Dawn Setting Spray” (sursa, rând 313: „Mattifying Waterproof Setting Spray”).
+   - Dar fișierul afirmă în trei locuri opusul: nota de sub caption: „Numele produselor exact ca în `produse_incercate.md`”; secțiunea „Verificare”, punctul „Cele 24 de produse”: „toate cu nume complet în caption IG”; „Ce s-a schimbat în runda 3”, (3): „nume exacte ca în sursă în caption IG”. Mai are aceeași problemă nota din TikTok: „numele complete: caption IG”.
+   - Antetul (rând 7) e corect („unele prescurtate ușor, `[DE APROBAT]`”), deci fișierul se contrazice singur.
+   - Reparație: în cele 4 locuri scrie „numele ca pe ambalaj / din sursă, cu prescurtări ușoare la Glow Recipe, Rituals și One/Size (`[DE APROBAT]`)”. Alternativ, aliniază caption-ul cu sursa (ar depăși însă ușor lungimea, decizie la Andreea). Nu schimbă nimic din textul publicabil dacă rămâne varianta cu prescurtări marcate.
+
+2. **Log desincronizat cu fișierul (`verificare.md` §6: evidență corectă).**
+   - Rândul 05.10 din `outputs/log.md`: „întrebare «Ce produs din calendar ai încerca primul?» (aprobată de director)”, dar în fișier întrebarea finală e „Ce produs din **tot** calendarul ai încerca primul?” (pe imagine slide 5: `[DE APROBAT]`; pe copertă varianta scurtă „Ce produs ai încerca primul?”). Repară în log cu formularea curentă și fără „aprobată de director” dacă avizul nu e dat pe formularea nouă.
+   - Status-ul din log e ok („draft, verificat runda 3”): actualizează-l după această rundă.
+
+## Fraze la persoana I cu sursă (nemodificat)
+| Frază | Sursă | Marcaj |
+|---|---|---|
+| „Calendarul l-am cumpărat de cum a apărut.” (caption IG) | `produse_incercate.md` r. 309, Andreea 2026-09-30 | fapt confirmat; formularea `[DE APROBAT]` |
+| „Ce produs … ai încerca primul?” / „trimite postarea prietenei…” | adresări către public, nu afirmații despre ea | `[DE APROBAT]` |
+| Structura „doar titlu”, swipe păstrat | `preferinte.md` 30.09 | aprobat (titlu + swipe); prefix „Categoria N:” = `[DE APROBAT]` |
+
+## După reparație
+Cele două puncte sunt de formulare; după ce sunt aplicate, verdictul devine APROBAT fără altă rundă completă (recitire punctuală a celor 4 locuri + a rândului din log), apoi corector-logica și aviz director.
