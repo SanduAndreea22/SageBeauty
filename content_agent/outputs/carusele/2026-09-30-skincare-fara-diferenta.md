@@ -101,7 +101,7 @@ Titlu: 5 produse de skincare, o lună: nicio diferență la mine. `[DE APROBAT]`
 Caption: Cinci produse de skincare, o lună, nicio diferență la mine: care skincare nu ți-a schimbat nimic? Scrie-mi produsul în comentarii. *(2 propoziții)*
 Hashtag-uri: #skincare #recenziesincera #produsebeauty #skincareromania
 Sunet: calm, în trend, volum mic (să nu acopere lectura slide-urilor); nu un titlu anume
-Comentariu fixat: Cele 5 produse, o lună: Yenges Barrier Bodyguard, Skin Sorbet Cherry on Top, Skincyclopedia Milky Toner, Yenges Age Freeze Drops, Skin Sorbet Dew Drops. Părerea mea: n-am simțit nicio diferență. Nu le dau note. *(NU se pune rândul „Toate notele mele sunt pe IG”: nu e postare „Dau note”.)*
+Comentariu fixat: NU (Andreea, 2026-09-30: „nu vreau comentarii de fixat, mi se par aiurea”). Nu se fixează nimic pe TikTok.
 
 INSTAGRAM — CREȘTERE (plan aprobat 2026-09-29):
 Prima frază din caption: „5 produse de skincare (Yenges, Skincyclopedia, Skin Sorbet) după o lună: pentru mine, nicio diferență.” `[DE APROBAT]` Cuvintele-cheie sunt „skincare” și numele reale ale brandurilor; nu apare „ten gras” ca explicație a produselor.
