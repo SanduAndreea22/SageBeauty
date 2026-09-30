@@ -154,3 +154,5 @@ Verificare: ✅ toate punctele reparate din review, cu `[DE APROBAT]`: hook-ul �
 **După publicare:** verifică dacă descrierea a apărut și pe TikTok, și pe Instagram. La ~48h trimite capturile (IG: spectatori, % non-urmăritori, urmăriri din postare, vizite de profil, distribuiri; TikTok: slide-uri văzute, secunde pe vizualizare, comentarii cu nume de produs, rata de like, salvări).
 
 **Pasul următor (unul singur):** Andreea alege hook-ul (varianta într-o propoziție sau cea veche în două), decide dacă adăugăm data la cifra 17/25 și aprobă frazele `[DE APROBAT]` de mai sus.
+
+**Decizie Andreea (2026-09-30): hook-ul „5 produse de skincare, o lună: nicio diferență la mine.” e APROBAT** („e ok hook ul”). Rămân de aprobat: data la 17/25 și frazele `[DE APROBAT]` din secțiunea Verificare.
