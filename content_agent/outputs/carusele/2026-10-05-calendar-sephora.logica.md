@@ -119,3 +119,40 @@ Text exact acum: „24 de produse în calendarul Sephora Favorites: ce e înăun
 
 ## Rezumat pentru orchestrator
 CLAR. Scoaterea frazei nu strică nimic: hook → „Pe categorii:” curge natural, fără trimiteri rămase în aer. Opțional rămân doar R5-1 și R5-2. Niciun fapt nou inventat.
+
+---
+
+# Runda 7 (2026-09-30)
+
+Fișier citit: `2026-10-05-calendar-sephora.md`, textele publicabile, ca un străin care dă scroll. Motiv: rândul MACHIAJ din caption IG are acum „Rare Beauty Brow Harmony Flexible Lifting Gel” (confirmat de Andreea), iar alt text 4 are „Brow Harmony (gel de sprâncene)”. Nimic rescris în fișierul de conținut; niciun fapt nou introdus (numele și „gel de sprâncene” vin din confirmarea Andreei, 30.09, `preferinte.md` / brief).
+
+## VERDICT RUNDA 7: CLAR
+
+## Rândul MACHIAJ (caption IG)
+
+Text exact: „MACHIAJ: Huda Beauty Easy Blur Primer, Sephora 12HR Setting & Mattifying Powder, Merit Flush Balm, Rare Beauty Brow Harmony Flexible Lifting Gel, Tarte Tartelette XL Tubing Mascara, Makeup By Mario Master Mattes The Neutrals, One/Size On ’Til Dawn Setting Spray.”
+- **Se numără corect:** 7 produse separate prin virgulă, iar noul nume nu conține nicio virgulă sau „și”, deci nu se rupe în două produse. Marca (Rare Beauty) + numele (Brow Harmony Flexible Lifting Gel) se citesc ca un singur produs, exact ca celelalte (marcă + nume). Total rămâne 6 + 6 + 7 + 5 = 24.
+- **Se înțelege ce e:** „Brow” și „Gel” spun unui public de beauty că e ceva pentru sprâncene; e același nivel de claritate ca la „Setting Spray”, „Primer”, „Flush Balm”, care nu sunt traduse nici ele. Nu cer explicație în caption.
+- **Rândul MACHIAJ e coerent:** sprâncenele sunt tot machiaj, deci gel de sprâncene sub „Machiaj” nu surprinde. Înainte, „Rare Beauty” singur era singurul element fără tip de produs; acum lista e uniformă.
+
+## Alt text 4
+
+Text exact: „…tubul Rare Beauty Brow Harmony (gel de sprâncene), o mascara Tarte Tartelette XL, …”
+- Se înțelege din prima: ce se vede (un tub), cum se numește, ce e (gel de sprâncene). Parantezea e în română, deci un cititor cu cititor de ecran nu rămâne cu englezește neexplicat.
+- **Nu contrazice caption-ul:** alt text 4 folosește forma scurtă „Brow Harmony”, caption-ul forma completă „Brow Harmony Flexible Lifting Gel”. Aceeași marcă, același produs, primul cuvânt-cheie comun; niciun cititor nu ar crede că sunt două produse. Diferența e la fel ca la celelalte (ex. „Glowery Daily Dew” în alt text vs „Glowery Daily Dew Tiger Grass Glow Serum” în caption), deci e un tipar deja prezent în set.
+- **Text și imagine:** pe imagine (prompt A) tubul are scris doar „Rare Beauty”, fără „Brow Harmony”. Alt text-ul numește produsul, nu citează scrisul de pe tub (citează doar textul suprapus, cu „deasupra scrie”), deci nu e contradicție. Doar de știut: „tubul Rare Beauty Brow Harmony” poate lăsa impresia că numele se citește pe tub; risc mic, nu blochează.
+
+## Restul textelor publicabile (recitite)
+
+- Copertă, slide 2–5, swipe („Încă 3 → Încă 2 → Ultima → întrebarea”), întrebarea „Ce produs din tot calendarul ai încerca primul?”, caption TikTok (care are doar marca „Rare Beauty”, cum e și pentru celelalte) și hashtag-urile sunt neschimbate și coerente.
+- Nu există „de-asta/deci”; nicio persoană I; română naturală, diacritice cu virguliță.
+- „Rămâne deschis” din runda 5 (Rare Beauty fără tip de produs) este **rezolvat**. Rămâne doar Huda (numele variantei, `[DE CONFIRMAT]`).
+
+## Observații (minore, nu blochează)
+
+- **R7-1 (opțional): alt text 4, uniformitate.** Doar Rare Beauty are explicație în paranteză; celelalte șase produse nu au. E un ajutor util, nu o greșeală. Dacă vrei consecvență cu caption-ul: „tubul Rare Beauty Brow Harmony Flexible Lifting Gel (gel de sprâncene)”; forma actuală e la fel de clară.
+- **R7-2 (opțional): R5-1 și R5-2 rămân** neschimbate („Ultima categorie →” pe slide 4; „Sephora (pudră)” / „Sephora (creion de buze)” în TikTok).
+- **Notă internă, nu text public:** antetul fișierului spune „runda 9” și „runda 7” cu sensuri diferite (runda 7 = caption 4 unități, iar această rundă de logică = tot 7); riscă confuzie la numărare. Secțiunea „Ce s-a schimbat în runda 3” de la final e veche. De curățat de orchestrator.
+
+## Rezumat pentru orchestrator
+CLAR. Numele complet Rare Beauty în caption și „Brow Harmony (gel de sprâncene)” în alt text 4 se înțeleg și nu se contrazic; lista de 24 rămâne corectă (7 la machiaj). Opțional: R7-1 (aceeași formă lungă în alt text 4) și cele două de mai sus. Niciun fapt nou inventat.

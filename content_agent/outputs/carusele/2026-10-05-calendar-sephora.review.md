@@ -258,3 +258,34 @@ Rămâne `[DE CONFIRMAT]` doar Huda (numele variantei) și nuanța Merit (nu se 
 
 ## După reparație
 Editare de 3 note interne (r. 62, 137, 188) + actualizare log; niciun text publicabil nu se schimbă. Apoi APROBAT fără altă rundă completă (recitire punctuală a r. 62, 137, 188), cu corector-logica pe rândul MACHIAJ și confirmarea avizului directorului.
+
+---
+
+# Runda 10 (recitire punctuală: Rare Beauty r. 62, 137, 188 + rândul 05.10 din `outputs/log.md`)
+
+## VERDICT: RESPINS (Rare Beauty e reparat; log sincron pe Rare Beauty/Huda; dar fișierul contrazice log-ul și `preferinte.md` r. 100 pe prefix și întrebarea de pe slide 5)
+
+## Confirmat reparat (cererea de recitire)
+- **r. 62:** „CONFIRMAT de Andreea 30.09: Brow Harmony Flexible Lifting Gel (gel de sprâncene)”; „fără tip” a dispărut. Rămâne `[DE CONFIRMAT]` doar Huda.
+- **r. 137:** „Rare Beauty = Brow Harmony Flexible Lifting Gel (confirmat, în caption IG); fără nuanțe; Huda fără numele variantei = `[DE CONFIRMAT]`”. Curat.
+- **r. 188:** „Rare Beauty = Brow Harmony Flexible Lifting Gel (confirmat 30.09)”. Curat, coerent cu caption-ul de deasupra (r. 183).
+- **r. 230 (lista de confirmat):** Rare Beauty CONFIRMAT. Căutat „fără tip”, „Rare Beauty … [DE CONFIRMAT]”: 0 rezultate. Cele 4 `[DE CONFIRMAT]` rămase (r. 62, 137, 231, 239) sunt toate despre Huda / nuanța Merit. Anastasia apare doar ca interdicție (r. 62, 216).
+- **`log.md` r. 24:** „Rare Beauty = Brow Harmony Flexible Lifting Gel confirmat; [DE CONFIRMAT] Huda variantă” = același lucru ca în fișier. Sincron pe acest punct.
+
+## Puncte picate (noi, contradicție fișier vs. log/`preferinte.md`)
+1. **`log.md` r. 24** spune: „prefix «Categoria N:» și întrebarea pe slide 5 APROBATE de Andreea 30.09”, iar `preferinte.md` r. 100 („Da da la ambele” → APROBATE). Fișierul încă le marchează ca nedecise. Regulă: §1 adevăr / fișierul se contrazice singur; evidența nu e sincronă.
+   - r. 3 (antet, aceeași linie): „aprobat de Andreea: întrebarea pe slide 5 + prefixul «Categoria N:» … prefixul „Categoria N:” = păstrat, `[DE APROBAT]`”.
+   - r. 8: „prefix păstrat, `[DE APROBAT]`”.
+   - r. 9: „în caption și, `[DE APROBAT]`, pe slide 5 … Decizia «pe imagine sau doar în caption» = Andreea”.
+   - r. 81: „De decis mai rămâne întrebarea pe slide 5 (`[DE APROBAT]`…)”; „prefixul … `[DE APROBAT]`”.
+   - r. 90: „`[DE APROBAT]` să rămână pe imagine; altfel doar în caption”.
+   - r. 145 și r. 152: „`[DE APROBAT]`” pe întrebarea de pe imagine.
+   - r. 232 (pct. 3) și r. 233 (pct. 4): prefixul și întrebarea pe imagine listate ca `[DE APROBAT]`.
+   - r. 245: „doar aprobările Andreei (întrebarea pe slide 5, prefixul, …)”.
+2. **Antet r. 3 vs. log:** fișierul zice „runda 9”, log-ul „runda 7” (minor; de aliniat la aceeași numărătoare).
+
+## După reparație
+Doar note interne (marcaje `[DE APROBAT]` -> „aprobat de Andreea 30.09, «Da da la ambele»”, plus rândurile 3 și 245 și r. 24 din log); niciun text publicabil nu se schimbă. Apoi recitire punctuală a r. 3, 8, 9, 81, 90, 145, 152, 232, 233, 245 și APROBAT. Formulările hook/listă/trimitere/haină rămân `[DE APROBAT]` legitim.
+
+## Fraze la persoana I (neschimbat)
+Nicio frază la persoana I în textele publicabile; singura, hook B (nefolosit): „Am cumpărat calendarul Sephora Favorites de cum a apărut.” — sursa `produse_incercate.md` r. 309, [DE APROBAT].
