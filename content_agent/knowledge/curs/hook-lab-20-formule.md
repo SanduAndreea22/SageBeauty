@@ -1,5 +1,10 @@
 # Hook Lab — 20 de formule (ghid primit de Andreea, 2026-09-30)
 
+> PDF-ul complet: `hook-lab-20.pdf` (retrimis 30.09). Tot ce se aplică la noi e acum regulă: `tone_of_voice.md`
+> (tipuri + alegerea finală), `verificare.md` §2, carusel (hook → valoare → re-hook → payoff → CTA), brief
+> („ce crede publicul acum → ce îi arătăm diferit”), `prompt_hookuri.md` (a doua comandă). Tracker-ul = rapoartele
+> directorului (tip de hook + rezultat → „Ce a mers deja” în `content_strategy.md`).
+
 Sursă: PDF „HOOK LAB 20”, „Instagram cu AI” by Crenganiș Geanina (22 pagini). Rezumat în cuvinte proprii, doar pentru inspirație. **Nu se copiază exemplele.** Regula din ghid = regula noastră: hook-ul câștigă atenția, conținutul trebuie s-o merite; fără promisiuni imposibile, fără cifre inventate; curiozitatea doar cu răspuns real.
 
 ## Formula hook-ului (același lucru ca în cursul din 29.09)

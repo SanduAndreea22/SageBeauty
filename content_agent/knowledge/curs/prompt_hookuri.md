@@ -37,4 +37,8 @@ de hook, apoi aleg 1-2 care respecta regulile noastre (nimic inventat, tonul ei,
 > rezultat sau beneficiu clar; **fără experiențe, rezultate sau cifre inventate**.
 > Oferă rezultatul sub forma unei liste numerotate cu 10 hook-uri.
 
+**A doua comandă (Hook Lab, aprobată 30.09):** „Rescrie primele trei variante astfel încât să sune mai mult ca mine” + 3 texte
+ale ei deja aprobate (hook-urile/caption-urile marcate APROBAT în `context/preferinte.md`) — AI-ul păstrează ideea, ajustează
+ritmul și vocabularul, fără să copieze formulările. La prima comandă se cere și mecanismul fiecărui hook în paranteză.
+
 Dupa generare: se aleg hook-urile care au sursa in `knowledge/`; orice formulare personala noua = `[DE APROBAT]`.

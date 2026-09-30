@@ -41,6 +41,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] **Încredere:** există cel puțin o dovadă reală (testat pe pielea ei, cu banii ei, fără sponsorizări, cifră concretă) — cu sursă. Excepție: postările pe care Andreea le-a vrut explicit fără persoana I (ex. calendar 05.10, buze 02.10) — brief „niciuna — decizia Andreei”.
 - [ ] **Îndoiala** din brief („merge pe tenul meu?” / „e reclamă?” / „cât l-ai folosit?”) primește răspuns în text, cu fapt real. Brief „niciuna” → punct neaplicabil.
 - [ ] **Conținut educațional** (curs 30.09, regulă aprobată: „fă reguli din toate”): o singură problemă, precisă (nu „sfaturi pentru…”); are Problema → Cauza → Pasul → Limita; pasul e o acțiune pe care cititoarea o face fără să ghicească ce urmează; limita spune când nu se aplică.
+- [ ] **Alegerea hook-ului** (Hook Lab, regulă aprobată 30.09: „fă reguli din toate”): relevant acum, detaliu concret, curiozitate care nu ascunde sensul, sună ca ea, fără cuvinte inutile, fără certitudini absolute acolo unde rezultatul depinde de tipul de ten.
 - [ ] **Hook:** insight-ul emoțional nu e o trăire inventată a ei; tipul Transformare doar cu înainte/după real; coperta de tip pattern interrupt e legată direct de mesaj.
 - [ ] Caption 3-5 propozitii, se termina cu o intrebare **specifica** (nu "ce parere aveti?").
 - [ ] **Maximum 5 hashtag-uri** *(limita Instagram, 2026-09-23)* si **maximum 2-3 emoji**.

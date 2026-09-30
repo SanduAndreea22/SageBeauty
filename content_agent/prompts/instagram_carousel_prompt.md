@@ -57,7 +57,7 @@ celalalt ca idee separata.
   slide 4 →"), adevarat si livrat mai departe in carusel.
 - Intrebarea pentru comentarii apare **si pe coperta sau pe slide-ul 2** (scurt), nu doar pe ultimul slide.
 
-**Structura din curs: hook → valoare → re-hook → încheiere** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”); până acum era doar test la #9/#7:
+**Structura din curs: hook → valoare → re-hook → payoff → încheiere** (payoff = răspunsul pentru care a rămas, dat clar înainte de întrebarea finală) (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”); până acum era doar test la #9/#7:
 - **Re-hook la mijloc:** un slide din mijloc (sau rândul lui de swipe) **redeschide curiozitatea** cu un fapt real
   care vine mai departe (ex.: „Surpriza: tenul meu gras duce lipsă de apă.”, „Încă 2 categorii →”). Nu promite ce nu livrează.
 - **Încheierea spune următorul pas** — o singură acțiune (vezi „Rolul postării” din brief).
