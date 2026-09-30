@@ -57,3 +57,42 @@ Citit: copertă, slide-uri 2–5, titlu + caption + hashtag-uri TikTok, alt text
 4. Opțional: „(1 duo box)”, alt text „text at the top reads”.
 
 Nu am inventat fapte: singurul cuvânt nou din propuneri („advent”) are sursă în `knowledge/despre_mine.md`; e totuși formulare nouă și rămâne `[DE APROBAT]` la Andreea.
+
+---
+
+# Runda 2 (2026-09-30) — după reparații
+
+**Verdict: NECLAR (ușor)** — o singură problemă reală de claritate (întrebarea „Which one…”); restul e CLAR și natural. Nu am rescris fișierul.
+
+Recitit: copertă (hook + bandă), slide 2–5, titlu, caption, hashtag-uri, alt text 1–5.
+
+## Ce s-a reparat corect (verificat)
+
+- „advent calendar” apare la fel în copertă, titlu și alt text 1; nu mai poate fi înțeles ca agendă. Hook-ul „24 products in the Sephora Favorites advent calendar: what’s inside.” e natural, clar din 2–3 secunde. Nu mai sună a calc.
+- Caption cu „;” între categorii: „masks, hair & body” nu mai pare două categorii; 4 categorii = „4 categories” de pe copertă. Doar mărci, fără liste imbricate; „Sephora (powder)” / „Sephora (lip liner)” diferențiază cele două produse Sephora. Mărcile din caption = cele din slide-urile 2–5, în aceeași ordine (6+6+7+5 = 24, verificat).
+- Swipe-urile („3 more categories →”, „2 more →”, „Last category →”) și titlurile „Category N: …” duc corect; alt text 1–5 = textul de pe imagini, cu „text at the top reads”. „Whole calendar” a dispărut.
+
+## Problemă rămasă
+
+### 1. „Which one would you try first?” — „one” nu are referent clar (copertă, slide 5, caption) — NECLAR
+- **Unde:** banda de pe copertă („4 categories. Which one would you try first?”), slide 5 (sub „Category 4: Lips & fragrance”), ultima propoziție din caption (după o listă de mărci), alt text 1 și 5.
+- **De ce se înțelege greșit:** „one” se leagă de ultimul substantiv.
+  - Pe copertă vine imediat după „4 categories”, deci se citește „care categorie?”. Fiind prima dată când vede întrebarea, cititoarea nu a văzut încă niciun produs.
+  - Pe slide 5 stă sub „Category 4: Lips & fragrance” și lângă doar 5 produse: se poate înțelege „care dintre cele 5” sau „care categorie”, nu „din tot calendarul” (sensul din RO, pierdut prin scurtare).
+  - În caption vine după o listă de mărci: „care marcă?”.
+  Fișierul spune că „one” = produs, dar cititoarea de TikTok nu vede nota. Soluția din runda 1 a scos „whole”, dar a lăsat un pronume fără substantiv.
+- **Reformulare propusă (aceeași în toate cele 3 locuri + alt text):** „Which product would you try first?” (spune clar că e produs; formă deja folosită în varianta de la început, fără fapt nou). Dacă vrei să păstrezi „din toate 24”: „Which of the 24 would you try first?” (24 e confirmat de Andreea). Pe copertă: „4 categories. Which product would you try first?”. Uniformă pe copertă, slide 5, caption, alt text 1 și 5; actualizează și nota „(sens: un produs…)” și rândul din verificare.
+
+## Observații minore (nu schimbă verdictul)
+
+- **Număr de cuvinte greșit în notă:** hook-ul „24 products in the Sephora Favorites advent calendar: what’s inside.” are **10 cuvinte**, nu 11 (rândul 7 și rândul 20, „11 + 8”). 68 de caractere e corect. Doar corectezi cifra din notă; textul de pe imagine nu se schimbă.
+- **Copertă:** dacă se păstrează „Which one”, banda „4 categories. Which one…” e cea mai expusă la citirea „care categorie”; punctul 1 rezolvă asta.
+- Caption: prima propoziție e un fragment („By category: …”), dar pe TikTok se citește normal; nu cere modificare.
+- Verificare internă: „Singura abatere de formă: hair clip” contrazice lista de abateri de mai sus (advent calendar, întrebarea); e doar redactare, nu text publicabil.
+
+## Legătura copertă – slide 5 – caption
+
+- Copertă promite „24 products” și „4 categories”; slide 2–5 livrează exact 4 categorii și 24 de produse; caption le enumeră în aceeași ordine. **Se leagă.**
+- Întrebarea e aceeași pe copertă, slide 5 și caption (uniformă, bine), dar e ambiguă (punctul 1); după reparare se leagă complet.
+
+**Concluzie Runda 2: NECLAR (ușor)** — repară „which one” → „which product” (sau „which of the 24”) și e CLAR. Nu am nevoie de niciun fapt nou: 24 și „product” există deja în text. Toate formulările rămân `[DE APROBAT]` la Andreea.
