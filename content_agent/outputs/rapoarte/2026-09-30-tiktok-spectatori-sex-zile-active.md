@@ -8,3 +8,5 @@
 **Ce NU se poate spune din asta:** cifrele exacte (graficul dă doar bare); cauza vârfului din 23 sep (nu are o postare atribuită în datele noastre); ce înseamnă „0” pe 28 sep (ziua pare goală în grafic, probabil date incomplete — se verifică în TikTok Studio).
 
 **Pentru director:** publicul TikTok e în majoritate feminin (76%) — consistent cu publicul-țintă din `context/audience.md`. Nu se schimbă nimic din plan fără decizia Andreei.
+
+**Clarificare Andreea (30.09):** vârful e legat de **data de 23** (ziua în care a postat). În log, pe 23.09: carusel „De ce se topește fondul de ten până la prânz” (5 greșeli) + Stories. Rămâne de verificat în TikTok Studio, la vizionări pe postare, dacă e caruselul „Fondul tău de ten dispare până la prânz” (1.527 vizionări pe profil).
