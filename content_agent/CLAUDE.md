@@ -93,6 +93,7 @@ Fluxul (sesiunea principala = orchestrator): **director** scrie brief-ul in `out
 raspunde APROBAT/RESPINS → **corectorul de logica** (citeste textele ca un strain: au logica, se inteleg
 usor, fiecare punct spune ceva nou?) raspunde CLAR/NECLAR → **directorul da avizul final** (strategic: serveste obiectivul din brief si datele?) →
 orchestratorul repara ce e cazul, face git si i-l arata Andreei.
+**Hook-ul (2026-09-30, Andreea):** executantul propune minimum 5 variante, **directorul o alege pe cea mai buna** (Andreea nu mai alege hook-ul; i se comunica alegerea).
 Agentii nu vorbesc direct intre ei — comunica prin fisiere. Itemi independenti (ex: #4 si #5) pot rula
 in paralel. Testat prima data pe itemul #3 (2026-09-24).
 
