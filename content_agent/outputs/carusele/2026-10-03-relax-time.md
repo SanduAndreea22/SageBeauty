@@ -1,3 +1,4 @@
+> **APROBAT de Andreea (01.10, „Aprob tot”): toate formulările marcate [DE APROBAT] din acest fișier.**
 > Item dat explicit de Andreea (30.09), nu din plan: Sâ 03.10, după brief-ul `outputs/briefuri/2026-10-03-relax-time.md`.
 > **Platforme: TikTok (photo mode) + Instagram feed.** Fără Threads, fără Story, fără reel, **fără comentariu fixat**, **fără Canva**: imaginile generate = prompt ChatGPT COMPLET, nou, într-o conversație NOUĂ (nu editare). Slide 2 și 3 au două variante: B (pozele ei reale, doar ghid de fotografiat/decupat, fără text) și A (prompt ChatGPT cu pozele ca referință).
 > **Status: draft, runda 4 (decizia Andreei 30.09: firul caruselului = „Cum arată ziua mea de relaxare”).** Așteaptă reverificare (verificator → corector-logica → aviz director).
