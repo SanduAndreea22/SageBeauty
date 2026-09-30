@@ -1,8 +1,8 @@
 # Brief: „Combinații de buze” (Vi 02.10.2026), seria 5e „Rutina mea pe zone: buze”
 
 > Flux: **director → executant (Agent 4, carusel, `prompts/instagram_carousel_prompt.md`) → verificator → corector-logica → aviz final director**.
-> **Decizii ale Andreei (`preferinte.md` / `plan_continut.md`, 2026-09-30):** vineri 02.10 = combinații de buze; 4 combinații păstrate (caramel, roz intens, maro, trio NUO); sunt **idei de combinații din trusa ei**; fără prețuri, note, promisiuni; max 4-5 slide-uri; fără comentariu fixat pe TikTok.
-> **Ce e confirmat că FOLOSEȘTE ea (2026-09-30, `produse_incercate.md`):** doar combinația **maro** („și asta o mai folosesc”). Celelalte 3 rămân „idei” (nu se scrie „le port”, „port toate”). Combinația ei cu **Alix Avien** (creion gri / Matte Liquid Lipstick / Silky Care Lip Gloss) NU intră: produsele exacte sunt `[DE CONFIRMAT]`, nu o scriem până le știm.
+> **Decizii ale Andreei (`preferinte.md` / `plan_continut.md`, 2026-09-30):** vineri 02.10 = combinații de buze; 4 combinații finale (**caramel, Alix Avien, maro, trio NUO**; „roz intens Douglas + Alix Avien” a fost ÎNLOCUITĂ cu combinația ei completă Alix Avien, 2026-09-30); din trusa ei; fără prețuri, note, promisiuni; max 4-5 slide-uri; fără comentariu fixat pe TikTok.
+> **Statutul celor 4 combinații (Andreea, 2026-09-30, `produse_incercate.md`):** (1) Caramel = **idee**; (2) Alix Avien = **a ei** („mai am unul cu Alix Avien”); (3) Maro = **a ei, o folosește** („și asta o mai folosesc”); (4) Trio NUO = **set al ei**. Regula de text: pentru 2 și 3 se poate spune la persoana I doar că sunt **din trusa/combinațiile ei**; „o folosesc” doar la maro (fapt spus explicit); pentru 1 se spune „idee”. **Nu apare „le port pe toate”** și nimic despre cum stau pe ea.
 > **Platforme:** TikTok (photo mode) + Instagram feed. Fără Threads, fără Story, fără reel. **Fără Canva:** imaginile = prompt ChatGPT complet, gata de lipit într-o conversație NOUĂ (fără prompturi de „corectură”/„editare”).
 > **Status (actualizat după pozele NUO `buze-05`/`buze-06`):** structura poate fi dată executantului, inclusiv slide-ul 5. Rămân `[DE CONFIRMAT]` doar **numele nuanțelor NUO** și **nuanța rujului Anastasia** (nu apar pe imagini dacă nu se știu).
 
@@ -13,12 +13,12 @@ BRIEF — carusel 5 slide-uri (TikTok photo mode + Instagram feed) — „Combin
 ## Format: 5 slide-uri, o combinație pe slide (decizia mea)
 
 Copertă cu fața ei + **4 combinații, câte una pe slide** (nu 4 slide-uri cu 2 combinații pe slide). De ce:
-- **Lizibilitate:** cele 4 combinații au 2 + 2 + 3 + 3 = 10 produse. Pe 2 combinații într-o imagine ar fi 4-6 produse + numele lor sub regula „text max. 1/3 din imagine”: produse mici, ambalaje ilizibile. ChatGPT deformează scrisul mic; cu 2-3 produse pe imagine, ambalajele reale se pot reproduce.
-- **Retenție:** o combinație pe slide = 4 swipe-uri motivate („încă 3”, „încă 2”…), fiecare cu o culoare nouă (caramel → roz intens → maro → trio). La 2 pe slide, cititorul vede totul în 2 swipe-uri, iar TikTok măsoară tocmai slide-urile văzute (ținta din plan: >~40%).
+- **Lizibilitate:** cele 4 combinații au 2 + 3 + 3 + 3 = 11 produse. Pe 2 combinații într-o imagine ar fi 5-6 produse + numele lor sub regula „text max. 1/3 din imagine”: produse mici, ambalaje ilizibile. ChatGPT deformează scrisul mic; cu 2-3 produse pe imagine, ambalajele reale se pot reproduce.
+- **Retenție:** o combinație pe slide = 4 swipe-uri motivate („încă 3”, „încă 2”…), fiecare cu o culoare nouă (caramel → Alix Avien roz-nude → maro → trio NUO roz-mauve). La 2 pe slide, cititorul vede totul în 2 swipe-uri, iar TikTok măsoară tocmai slide-urile văzute (ținta din plan: >~40%).
 - **Fața ei pe copertă** rămâne testul aprobat (primele 3 postări IG după spectatori au avut fața ei pe copertă, 76/64/56 — brief 01.10, din raportul de statistici).
 - Din aceeași cauză nu punem fața ei pe slide-urile 2-5: **nimic despre cum stau pe ea**, deci nici buze cu produsul aplicat (ar fi o afirmație vizuală inventată).
-- Respinse: poză singură cu 10 produse (ilizibilă), reel (doar dacă îl cere ea). Abatere de la regulile standard: 5 slide-uri în loc de 6-10, fără „greșit vs corect”, fără rezumat separat (cerința ei: max 4-5).
-- **Numerotare pe slide-uri: 1-4** (în lista ei erau 1, 3, 4, 5, dar cititorul nu vede lista). Ordinea: **1 Caramel → 2 Roz intens → 3 Maro → 4 Trio NUO** (de la delicat la intens; trio-ul la final, cu 3 produse de la aceeași marcă).
+- Respinse: poză singură cu 11 produse (ilizibilă), reel (doar dacă îl cere ea). Abatere de la regulile standard: 5 slide-uri în loc de 6-10, fără „greșit vs corect”, fără rezumat separat (cerința ei: max 4-5).
+- **Numerotare pe slide-uri: 1-4** (în lista ei erau 1, 3, 4, 5, dar cititorul nu vede lista). Ordinea: **1 Caramel → 2 Alix Avien → 3 Maro → 4 Trio NUO** (culori diferite la fiecare swipe; trio-ul la final, cu 3 produse de la aceeași marcă). Combinațiile 2, 3 și 4 au fiecare 3 produse: același ritm (creion → ruj → gloss) pe slide-uri.
 - Re-hook la mijloc (slide 4-5 din testul aprobat) NU se aplică: testul a fost aprobat doar pentru #9 și #7, iar aici motivul de swipe e deja în structură („încă 3 combinații”). Opțional, slide 3 poate avea în text „Încă 2 →”.
 
 ## Obiectiv
@@ -33,9 +33,9 @@ Femei 18-34 din România (`audience.md`), care au creioane, rujuri și glossuri 
 
 ## Mesaj principal (o propoziție)
 
-Iată 4 idei de combinații (creion, ruj, gloss) cu ce am în trusă.
+Iată 4 combinații (creion, ruj, gloss) din trusa mea.
 
-Formularea onestă din text: „idei de combinații cu ce am în trusă” `[DE APROBAT]` (nu spune că le poartă pe toate, nu spune cum stau). Se folosește **identic** în caption-ul IG și, pe scurt, pe slide 2, ca fir.
+Formularea onestă din text: „combinații din trusa mea” `[DE APROBAT]`; caramel se marchează „idee” (`[DE APROBAT]`: de ex. „Combinația 1: o idee”). Nu spune că le poartă pe toate, nu spune cum stau. Se folosește **identic** în caption-ul IG și, pe scurt, pe slide 2, ca fir.
 **Excepția maro (fapt confirmat, 2026-09-30):** pe slide 3 (combinația maro) se poate spune la persoana I că **o folosește și ea**, într-o jumătate de propoziție (ex. direcție: „Pe asta o folosesc și eu.”) `[DE APROBAT]` ca formulare (sensul e al ei: „și asta o mai folosesc”). Nu se adaugă niciun „cum stă”, „mi se potrivește”, „rezistă”. Caption-ul nu generalizează la celelalte: **nu apare „port/folosesc toate”**.
 
 ## Hook: 3 variante (o propoziție, 8-10 cuvinte) + alegerea mea
@@ -63,21 +63,21 @@ Ordinea produselor **în fiecare combinație = ordinea aplicării din rutina ei*
 | Slide | Conținut | Compoziție (variată, fără față) | Referințe de încărcat în ChatGPT |
 |---|---|---|---|
 | 1 Copertă | Fața ei + hook A + întrebarea scurtă (bandă jos). **Fără produse în mână/în cadru** și fără ruj vizibil: buze naturale, neutre (nu sugerăm că poartă o combinație) | Prim-plan pe față, privire spre cameră | `knowledge/poze/andreea-referinta-fata.jpg` |
-| 2 Combinația 1: **Caramel** | Creion **NYX Professional Makeup Suede Matte Lip Liner** (caramel) + **Gisou Honey Infused Lip Oil**. Text scurt: „idei de combinații cu ce am în trusă” `[DE APROBAT]` + „Încă 3 →” (motivul de swipe) + întrebarea mică | Produse pe blat de lemn deschis, unghi 45°, creionul culcat în diagonală | `buze-01-creioane.jpg` (NYX, al treilea) + `buze-02-glossuri-rujuri.jpg` (Gisou, stânga jos) |
-| 3 Combinația 2: **Roz intens** | Creion **Douglas** (roz-zmeuriu) + **Alix Avien Matte Liquid Lipstick** (roz) | Flat lay de sus pe textil deschis, produse paralele | `buze-01-creioane.jpg` (Douglas, primul) + `buze-02-glossuri-rujuri.jpg` (Alix Avien, al 5-lea) |
+| 2 Combinația 1: **Caramel** (idee) | Creion **NYX Professional Makeup Suede Matte Lip Liner** (caramel) + **Gisou Honey Infused Lip Oil**. Text scurt: „combinații din trusa mea” `[DE APROBAT]` + „aceasta e o idee” `[DE APROBAT]` + „Încă 3 →” (motivul de swipe) + întrebarea mică | Produse pe blat de lemn deschis, unghi 45°, creionul culcat în diagonală | `buze-01-creioane.jpg` (NYX, al treilea) + `buze-02-glossuri-rujuri.jpg` (Gisou, stânga jos) |
+| 3 Combinația 2: **Alix Avien** (a ei) | Creion gri **Alix Avien** (lip pencil, corp gri, capăt nude-roz) + **Alix Avien Matte Liquid Lipstick** (roz) + **Alix Avien Silky Care Lip Gloss** (tub nude-roz). Text: „Combinația mea cu Alix Avien” `[DE APROBAT]` | Flat lay de sus pe textil deschis, produse paralele | `buze-04-alix-nl-gosh.jpg` (creion gri, al 5-lea din stânga; Silky Care, tubul din stânga) + `buze-02-glossuri-rujuri.jpg` (Matte Liquid Lipstick, al 5-lea din stânga). Pe creion, în poză, se vede spatele cu codul de bare: **nu se copiază codul, adresa sau alt text**; pe creion nu se scrie nimic în afară de „Alix Avien” dacă apare |
 | 4 Combinația 3: **Maro** | Creion **Sephora Molasses 15** + ruj **Anastasia Beverly Hills** + gloss **NL Beauty maro-auriu**. Aici, și numai aici, se poate spune „o folosesc și eu” (vezi „Mesaj principal”) | Frontal, la nivelul ochilor, produsele în picioare, creionul întins în față | `buze-01-creioane.jpg` (Molasses, al doilea) + `buze-03-tarte-rujuri.jpg` (stick caramel, dreapta) + `buze-02-glossuri-rujuri.jpg` (NL Beauty gloss, al 3-lea) |
 | 5 Combinația 4: **Trio NUO** + întrebarea | Creion **NUO Longwear Matte Lip Definer** (corp crem, roz-mauve) + ruj NUO (roz-mauve, carcasă auriu-crem) + gloss NUO cu SPF (tub maro-vișiniu, logo „NUO” auriu, produs mauve cu degrade), toate NUO. Text: numele celor 3 + întrebarea „Care combinație ai purta? Scrie numărul în comentarii ↓”. **Nimic despre cum au ajuns la ea** și nu se copiază biletul din cutie | Flat lay de sus, trio aliniat, pe altă suprafață decât 3 (ex. tavă/piatră deschisă); tonuri roz-mauve, deci fundal neutru cald ca să iasă în evidență | `buze-05-nuo-cutie.webp` (cele 3 produse; se copiază DOAR produsele, nu cutia, biletul „Thank you for choosing us…”, perdeaua roșie, uscătorul de rufe) și, doar pentru gloss/creion/ruj în mână, `buze-06-nuo-andreea-tine-produsele.jpg` (**fără fața și mâna ei**: e selfie personal, nu se publică ca atare) |
 
 - **Prompturile slide-urilor 2-5:** produsele reale, descrise fidel după poze, cu textul standard din caruselul 30.09: „pe ambalaje nu apare niciun alt cod, număr sau text în afara celor din poza de referință; nu inventa texte, ingrediente sau procente; fiecare produs apare exact o dată; fără mână, fără față; **copiază DOAR produsele, nu și fundalul din poză** (față de masă cu cercuri maro-bej, husa neagră cu model, cutii, bureți)”. Fără **swatch-uri** pe piele/buze/hârtie (ar fi „cum arată” inventat de AI).
 - **Slide 5 (trio NUO):** prompt complet acum, după `buze-05`/`buze-06`. **Numele nuanțelor NUO nu se citesc** (`[DE CONFIRMAT]`): pe imagine apare doar „NUO” + tipul produsului (Longwear Matte Lip Definer, ruj, gloss cu SPF), fără nuanțe; culorile rămân cele reale (roz-mauve). Ambalajele reale: gloss = tub maro-vișiniu cu logo auriu „NUO”, creion = corp crem cu capăt roz-mauve, ruj = carcasă auriu-crem (baza crem, geometrică).
-- Combinațiile 2 (roz intens) și 4 (NUO, roz-mauve) sunt apropiate ca ton: fundalul și compoziția diferă clar între slide 3 și slide 5.
+- Combinațiile 2 (Alix Avien, roz-nude) și 4 (NUO, roz-mauve) sunt apropiate ca ton: fundalul și compoziția diferă clar între slide 3 și slide 5.
 - Fiecare slide are și **titlul „Combinația N: [culoare]”** (fir clar cu coperta: „4 combinații”).
 - **Alt text** pe fiecare imagine (IG), numărat de executant; **nu** scrie cum stau pe ea.
 
 ## Retenție (carusel)
 
 - **Slide 2 dă un răspuns complet:** combinația 1 (caramel) cu ambele produse pe nume, deci cititorul primește o idee utilizabilă din primul swipe, plus **motivul de swipe** „Încă 3 →”, adevărat și livrat (3, 4, 5).
-- **Motive suplimentare:** culoarea se schimbă la fiecare slide (caramel → roz intens → maro → trio); ultima combinație are 3 produse de la aceeași marcă (spus pe slide 4 în text doar dacă e confirmat: „Ultima: doar NUO →”).
+- **Motive suplimentare:** culoarea se schimbă la fiecare slide (caramel → Alix Avien → maro → trio NUO); ultima combinație are 3 produse de la aceeași marcă (spus pe slide 4 în text doar dacă e confirmat: „Ultima: doar NUO →”).
 - Întrebarea scurtă pe copertă, cea completă pe slide 5.
 
 ## Fapte reale de folosit (cu sursă) și ce NU se scrie
