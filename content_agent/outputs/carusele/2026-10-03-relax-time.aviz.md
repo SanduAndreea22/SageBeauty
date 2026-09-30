@@ -34,3 +34,19 @@
 ## Ce urmează
 
 Andreea generează cele 2 imagini cu ea (slide 1 și 4), alege A sau B pentru slide 2-3 și aprobă punctele `[DE APROBAT]`. Măsurare la ~48h (05.10), conform „Metrica” din brief.
+
+---
+
+## Runda 2 (reconfirmare după retușurile logicii)
+
+**VERDICT: DA.** Hook-ul A rămâne. Retușurile sunt aplicate și nu schimbă obiectivul (răspunde la întrebare) sau structura celor 4 poze.
+
+| Retuș | Verificat în fișier | Răspuns |
+|---|---|---|
+| Swipe „Încă 5, de skincare →” | slide 2 (prompt A, text pe imagine, varianta B, alt text 2); duce la slide 3 cu exact 5 produse | **DA** |
+| Slide 3 fără numerotare | prompt A, varianta B, lista produselor, verificare; 3 + 5 = 8 rămâne clar (coperta, caption) | **DA** |
+| Trimitere „…prietenei cu care ai face un relax time.” | caption IG + secțiunea Creștere; repetă cuvântul-fir, rămâne `[DE APROBAT]` | **DA** |
+| TikTok „Cele 8 produse:” | caption TikTok leagă lista de titlu; „Glow Recipe (2 produse)” = tot 8 | **DA** |
+| „pe categorii” scos din caption IG | rândul 2 = „Produsele de baie și de skincare” | **DA** |
+
+Observații mici (nu blochează): (1) în caption IG, eticheta „Baie:” stă lângă întrebarea „Baie cu spumă sau duș rapid?”; poate rămâne, sau devine „Produse de baie:” ca pe slide. (2) Nota de la slide 3 are o propoziție duplicată („Nu se scurtează numele…”), curățenie de text. (3) Rămân `[DE APROBAT]` / `[DE CONFIRMAT]` ca în runda 1 (Avant, „Baie sau duș?” pe copertă, titluri de slide, hashtag-uri).
