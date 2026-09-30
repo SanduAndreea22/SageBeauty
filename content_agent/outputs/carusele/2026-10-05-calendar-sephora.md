@@ -1,12 +1,12 @@
 > Item: Lu 05.10.2026, „Ce am găsit în calendar” (Sephora Favorites, cumpărat de ea), după brief-ul `outputs/briefuri/2026-10-05-calendar-sephora.md` (citit integral, inclusiv „De la Andreea”), avizul directorului `2026-10-05-calendar-sephora.hook-ales.md` și **structura nouă cerută de Andreea (30.09, `preferinte.md`): „doar titlu… primul poza e ok… după punem doar titlu, produsele de skincare, ș.a.m.d.”**
 > **Platforme: TikTok (photo mode) + Instagram feed.** Fără Threads, fără Story, fără reel. **Fără Canva.** **Fără comentariu fixat pe TikTok.**
-> **Status: draft, runda 2** (structură nouă: slide-urile 2–5 au DOAR titlul categoriei; lista celor 24 de nume a trecut în caption; **varianta B = poze reale e prima, A = prompt ChatGPT e secundară**). Urmează: corector-logica + verificator + aviz director. Fapte doar din `knowledge/produse_incercate.md` („Calendar Sephora”, incl. clarificările din 30.09) și din pozele `knowledge/poze/sephora-calendar/` (`-01..-33`). Fără note, păreri, „am încercat”, prețuri, efecte, comparații.
+> **Status: draft, runda 3** (după `.review.md` RESPINS, `.logica.md` NECLAR ușor și `.aviz.md` DA; structură nouă: slide-urile 2–5 au doar titlul categoriei (+ swipe minimal `[DE APROBAT]`); lista celor 24 de nume a trecut în caption; **varianta B = poze reale e prima, A = prompt ChatGPT e secundară**). Urmează: corector-logica + verificator + aviz director. Fapte doar din `knowledge/produse_incercate.md` („Calendar Sephora”, incl. clarificările din 30.09) și din pozele `knowledge/poze/sephora-calendar/` (`-01..-33`). Fără note, păreri, „am încercat”, prețuri, efecte, comparații.
 
 CARUSEL: „Ce am găsit în calendar” (5 slide-uri) — MESAJ PRINCIPAL: Iată ce e în calendarul Sephora Favorites, pe categorii (l-am cumpărat de cum a apărut).
 
-**Structura (după Andreea):** slide 1 = coperta cu fața ei (rămâne, „primul poza e ok”); slide 2–5 = **un titlu de categorie + produsele reale în poză, fără liste de nume pe imagine**. Numele complete ale celor 24 de produse sunt în caption (IG și TikTok).
-Cuvintele-fir ale setului: **„calendar”** (copertă, întrebare) + **„Categoria N: …”** (titlul fiecărui slide 2–5) + „Încă N categorii →” (swipe minimal, doar numărul; fără nume de produse sau categorii pe imagine).
-Întrebarea finală: **„Ce produs din calendar ai încerca primul?”** (aprobată de director). Pe copertă, varianta scurtă „Ce produs ai încerca primul?”; **în caption**; pe slide 5 apare **ca al doilea rând scurt sub titlu** (7 cuvinte); dacă directorul/verificarea decid că nu încape ca titlu scurt, se scoate de pe imagine și rămâne doar în caption + pe copertă (slide-ul 5 rămâne „Categoria 4: Buze și parfum”). Nu apare pe slide 2–4. Nu promite că ea testează ceva.
+**Structura (după Andreea):** slide 1 = coperta cu fața ei (rămâne, „primul poza e ok”); slide 2–5 = **doar titlul categoriei (+ swipe minimal `[DE APROBAT]`) + produsele reale în poză, fără liste de nume pe imagine**. Numele complete ale celor 24 de produse sunt în caption (IG; TikTok are mărcile).
+Cuvintele-fir ale setului: **„calendar”** (copertă, întrebare) + **„Categoria N: …”** (prefix `[DE APROBAT]`; varianta strictă = doar „Skincare”, „Măști, păr și corp”, „Machiaj”, „Buze și parfum”) + „Încă N categorii →” / „Ultima categorie →” (swipe minimal `[DE APROBAT]`; varianta strictă = fără el).
+Întrebarea finală: **„Ce produs din tot calendarul ai încerca primul?”** (în caption și, `[DE APROBAT]`, pe slide 5 ca al doilea rând sub titlu; „tot” ca să nu pară că se referă doar la buze și parfum). Pe copertă, varianta scurtă „Ce produs ai încerca primul?”. Decizia „pe imagine sau doar în caption” = Andreea; dacă nu vrea pe imagine, slide 5 rămâne doar „Categoria 4: Buze și parfum”. Nu apare pe slide 2–4. Nu promite că ea testează ceva.
 
 ---
 
@@ -35,7 +35,7 @@ Sunt **33 de poze pe disc** (`-01..-33`), nu 21; unele produse apar în două po
 |---|---|---|---|
 | 2 | Glowery Daily Dew | `-01` | cutia portocaliu-corai (degrade spre galben), „glowery”, „DAILY DEW”, siluetă de pipetă |
 | 2 | Drunk Elephant B-Goldi Bright Drops | `-12` | sticla albă cu capac auriu pătrat |
-| 2 | Glow Recipe duo (Dew Drops 15 ml + Toner 25 ml = 1 produs) | `-18` (= `-23`) | cutia roz „GLOW RECIPE” cu cele două mini-uri (sau cele două mini-uri împreună, dacă le scoate) |
+| 2 | Glow Recipe duo (Dew Drops 15 ml + Toner 25 ml = 1 produs) | `-18` (= `-23`) | cutia roz „GLOW RECIPE” cu cele două mini-uri ilustrate pe ea (duo = **o singură cutie**) |
 | 2 | Tatcha The Dewy Skin Cream | `-27` | borcanul mov-lavandă cu scris auriu „TATCHA / THE DEWY SKIN CREAM” |
 | 2 | Aestura Atobarrier365 Cream | `-14` (= `-32`) | cutia alb-lila cu triunghi albastru, „AESTURA” |
 | 2 | Summer Fridays Pink Dew Gel Cleanser | `-10` | tubul roz-somon cu capac alb |
@@ -76,9 +76,9 @@ Text pe imagine: „24 de produse în calendarul Sephora Favorites: ce e înăun
 
 ---
 
-## Slide-urile 2–5 — DOAR titlul categoriei pe imagine; produsele reale în poză
+## Slide-urile 2–5 — doar titlul categoriei (+ swipe minimal `[DE APROBAT]`); produsele reale în poză
 
-**Regulă comună (Andreea, 30.09):** pe imagine apare un titlu de categorie (+ „Încă N categorii →” minimal, unde e cazul), **fără liste de nume**; numele produselor sunt doar pe ambalajele din poză, în caption și în alt text. **Varianta B (poze reale) e cea preferată acum**, pentru ortografia mărcilor (numele de pe ambalaje sunt reale, nu redate de ChatGPT); **A (prompt ChatGPT) e secundară**, doar dacă ea vrea.
+**Regulă comună (Andreea, 30.09: „doar titlu”):** pe imagine apare titlul categoriei, **fără liste de nume**. **Abatere de la „doar titlu” (`[DE APROBAT]`, decide Andreea):** (a) prefixul „Categoria N:” (varianta strictă: doar „Skincare”, „Măști, păr și corp”, „Machiaj”, „Buze și parfum”); (b) rândul mic „Încă 3 categorii →” / „Încă 2 categorii →” / „Ultima categorie →” (varianta strictă: fără el; îl păstrez pentru motivul de swipe și pentru firul „4 categorii” de pe copertă); (c) întrebarea pe slide 5 (varianta strictă: doar în caption și pe copertă). Dacă Andreea alege varianta strictă, se scot doar aceste rânduri; nu se schimbă nimic altceva.  numele produselor sunt doar pe ambalajele din poză, în caption și în alt text. **Varianta B (poze reale) e cea preferată acum**, pentru ortografia mărcilor (numele de pe ambalaje sunt reale, nu redate de ChatGPT); **A (prompt ChatGPT) e secundară**, doar dacă ea vrea.
 
 **Titluri (textul de pus pe slide):**
 
@@ -87,7 +87,7 @@ Text pe imagine: „24 de produse în calendarul Sephora Favorites: ce e înăun
 | 2 | Categoria 1: Skincare | Încă 3 categorii → | 3 + 3 = 6 |
 | 3 | Categoria 2: Măști, păr și corp | Încă 2 categorii → | 6 + 3 = 9 |
 | 4 | Categoria 3: Machiaj | Ultima categorie → | 3 + 2 = 5 |
-| 5 | Categoria 4: Buze și parfum | Ce produs din calendar ai încerca primul? (`[DE APROBAT]` să rămână pe imagine; altfel doar în caption) | 5 + 7 = 12 |
+| 5 | Categoria 4: Buze și parfum | Ce produs din tot calendarul ai încerca primul? (`[DE APROBAT]` să rămână pe imagine; altfel doar în caption) | 5 + 8 = 13 |
 
 **Un singur nume per categorie, identic peste tot** (titluri, alt text, caption, TikTok): „Skincare”, „Măști, păr și corp”, „Machiaj”, „Buze și parfum”. „Măști” rămâne în titlu fiindcă în categorie sunt și două măști de față (Laneige, BYOMA); „Buze și parfum” = buze (Kosas, Sephora, Haus Labs) + parfum (Sol de Janeiro, Phlur).
 
@@ -160,7 +160,7 @@ Text pe imagine: Categoria 4: Buze și parfum / Ce produs din calendar ai încer
 | 1 (copertă, fața ei) | `knowledge/poze/andreea-referinta-fata.jpg` |
 | 2 | `-01`, `-12`, `-18`, `-27`, `-14`, `-10` |
 | 3 | `-04`, `-11`, `-08`, `-20`, `-16`, `-15` |
-| 4 | `-06`, `-05`, `-19`, `-26`, `-07`, `-02`, `-17` |
+| 4 | `-06`, `-05`, `-19`, `-07`, `-02`, `-17`, `-26` |
 | 5 | `-09`, `-13`, `-29`, `-03`, `-28` |
 
 Prompturile A sunt **complete**, gata de lipit într-o conversație nouă, după ce încarci pozele indicate. Nu există prompturi de „corectură”/„editare”: dacă iese greșit, generezi din nou cu același prompt. Pe copertă apare o singură față; pe slide-urile 2–5 nu apare nicio față și nicio mână. **Limită reală A:** 5–7 produse cu scris mic pe același cadru = risc ca ChatGPT să deformeze numele de pe ambalaje; de aceea B e preferată.
