@@ -184,6 +184,16 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
 - **Pilonii de conținut (curs, Ziua 2):** Educație → Culise/conexiune → Dovadă → Valori. Fiecare item din plan are pilonul
   lui; planul nu stă doar pe Educație — conexiunea (culise + postările personale) construiește încrederea în ea ca persoană.
   Toți cei 4 piloni au reguli mai jos (Culise în categoria Rutina/culise).
+- **Pachete PR — obiectivul pe termen lung (Andreea, 2026-09-30)** — ce caută un brand și cum lucrăm spre asta:
+  - **Nișă clară și constantă:** makeup + skincare pe ten gras/mixt, păreri sincere — același fir în fiecare postare.
+  - **Produsele apar clar și corect:** numele exact al produsului/mărcii (fără coduri inventate), mărcile etichetate în
+    caption/pe imagine când produsul e subiectul; poze reale sau prompturi fidele cu produsul real.
+  - **Review-uri cu context** (pilonul Dovadă): ce problemă, ce a folosit, ce a observat, în cât timp — exact ce vrea un
+    brand să vadă despre felul în care vorbește despre produse. Notele mici rămân, cu respect (poziție, nu atac).
+  - **Metrici care contează pentru branduri:** directorul urmărește în rapoarte salvările, comentariile, distribuirile,
+    publicul (vârstă, sex, țară) — materialul pentru un viitor media kit. Doar cifre din capturile ei.
+  - **Onestitate când vin pachete:** produsul primit PR se spune clar („primit PR / cadou de la [brand]”); „cu banii mei” doar
+    la ce a cumpărat ea; părerea rămâne sinceră, inclusiv nota mică. Colaborare plătită = altă discuție, se decide cu ea.
 - **Funcția de încredere a fiecărei postări** (curs 30.09, regulă aprobată: „fă reguli din toate”) — directorul o scrie în brief ca o întrebare cu răspuns:
   Educație → *ce învață omul?* · Culise → *ce proces vede?* · Dovadă → *ce rezultat observă?* · Valori → *ce înțelege
   despre ea?* Dacă întrebarea nu are răspuns clar, postarea nu e gata.

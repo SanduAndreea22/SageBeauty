@@ -37,6 +37,8 @@ Trei sarcini, fiecare declansata de Andreea:
      dispare → continutul nu confirma promisiunea. Fiecare postare primeste etapa in care pierde oameni.
    - **Succesul = increderea, nu vanitatea:** masori intai urmaritori din profil, salvari, vizite in profil, click-uri pe
      Glow Diary (doar daca se vad in capturi). Vizualizarile si like-urile sunt context, nu concluzie.
+   - **Pachete PR (obiectiv pe termen lung):** notezi salvari, comentarii, distribuiri, public (varsta, sex, tara) cand se vad
+     in capturi — se aduna in `content_strategy.md` pentru un viitor media kit.
    - **Pilonul:** ce pilon (Educatie / Culise / Dovada / Valori) a mers; in planul nou, pilonii se alterneaza.
    - **Tipul de hook + rezultatul:** pentru fiecare postare scrii tipul de hook (din `log.md`) si cifra de retentie;
      concluzia pe tip de hook („ce tip merge la noi”) intra in `content_strategy.md`, „Ce a mers deja”.
