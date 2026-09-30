@@ -1,6 +1,6 @@
 # Amelia — 3 texte de exemplu (trimise de Andreea, 2026-09-30)
 
-Andreea a trimis 3 texte, fără explicații. Se leagă de contul _.amelias._28 și hashtagul „#MarketingDarCuGlitter”, deci sunt probabil în vocea Ameliei. **Autor / dacă sunt scrise de ea sau pentru ea: `[DE CONFIRMAT]`.** Se folosesc doar ca material de ton pentru un eventual sistem pentru Amelia (nedecis). Textele sunt scrise fără diacritice în original; aici sunt păstrate ca atare.
+Andreea a trimis 3 texte, fără explicații. Se leagă de contul _.amelias._28 și hashtagul „#MarketingDarCuGlitter”, deci sunt probabil în vocea Ameliei. **Autor: Amelia (confirmat de Andreea, 2026-09-30: „sunt scrise de ea”).** Se folosesc doar ca material de ton pentru un eventual sistem pentru Amelia (nedecis). Textele sunt scrise fără diacritice în original; aici sunt păstrate ca atare.
 
 ## Text 1 — cât să postezi
 Cel mai des ma intreaba oamenii cat sa posteze pe saptamana, si raspunsul meu e mereu acelasi: cat poti tine trei luni la rand fara sa te urasti. Trei postari bune pe saptamana bat sapte facute in graba, pentru ca oamenii nu numara cate postari ai, ci daca ai spus ceva ce le-a folosit. Alege un ritm care se potriveste cu viata ta reala, nu cu cel pe care l-ai vazut la altcineva. Daca poti, scrie-mi in comentarii cate postari faci acum, sa vedem impreuna daca ritmul e potrivit.
