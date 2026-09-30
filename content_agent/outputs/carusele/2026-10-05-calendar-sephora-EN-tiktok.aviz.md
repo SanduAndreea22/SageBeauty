@@ -61,3 +61,16 @@ Limite de notat in raportul de la 48h (nu blocheaza):
 Ramane de la Andreea: aprobarea tuturor traducerilor `[DE APROBAT]` (inclusiv „advent calendar”).
 
 Pasul urmator: i-o arati Andreei pentru aprobarea traducerilor?
+
+---
+
+## Runda 3 (2026-09-30)
+
+**Verdict: DA, serveste in continuare testul RO vs EN si brieful.**
+
+Verificat in fisier (versiunea finala, verificator APROBAT r3, corector CLAR r3):
+- Intrebarea: coperta, caption si alt text 1 = „Which product would you try first?” (echivalentul copertei RO); slide 5 + alt text 5 = „Which product from the whole calendar would you try first?” (1:1 cu intrebarea aprobata si cu brieful, §1 si fisa). Se repara abaterea „Which one” din runda 2 (fara referent). Cu forma scurta ca varianta de rezerva daca nu incape pe slide 5.
+- Structura neschimbata: 5 slide-uri, 6+6+7+5 = 24, aceeasi ordine, aceleasi poze reale, hook 10 cuvinte (ca RO), titlu = coperta, caption cu 2 propozitii doar pe marci, 4 hashtag-uri, sunet identic, ora identica, fara comentariu fixat / Threads / Story / Canva, fara note, preturi sau persoana I.
+- Diferenta de forma (intrebare scurta pe coperta/caption, completa pe slide 5) are acelasi sens si e minora; se noteaza la raportul de 48h, nu strica variabila (limba).
+
+Limite neschimbate: public in mare parte romanesc, idei diferite, semnal slab. Ramane de la Andreea aprobarea traducerilor `[DE APROBAT]` (inclusiv „advent calendar”).
