@@ -26,3 +26,24 @@ Rămân: corector-logica CLAR + aviz director (aviz DA pe structură, cu aceeaș
 **Rămân `[DE APROBAT]` pentru Andreea:** toate traducerile (hook, copertă, titluri, swipe, întrebare, caption, alt text), „advent calendar” (sursa: `despre_mine.md`, „Sephora Favorites Calendar Advent”, ok), „hair clip”; `[DE CONFIRMAT]` Huda (din RO).
 
 **Verdict runda 2: RESPINS** (2 erori factuale de text în fișier + 1 problemă de claritate a întrebării). Reparațiile sunt mici; după ele, reverificare rapidă (numărători, aliniere caption/antet, întrebare) și corector-logica pe întrebare.
+
+---
+
+# Runda 3: APROBAT
+
+Recitit integral fișierul, contra `verificare.md` (§1-3, 5b, 6), brieful `2026-09-30-test-limba-tiktok-ro-vs-en.md` §3 și RO aprobat `2026-10-05-calendar-sephora.md`.
+
+**Cele 3 puncte din runda 2, reparate corect:**
+1. Numărători: hook = 24/products/in/the/Sephora/Favorites/advent/calendar/what’s/inside = **10** cuvinte, 68 de caractere (numărat) ; copertă 10 + 8 (“4 categories. Which product would you try first?” = 8). Slide 2 = 3+3, slide 3 = 5+3, slide 4 = 3+2, slide 5 = 4+10 (4+6 cu forma scurtă): toate corecte.
+2. Antet cuvinte-fir: „advent calendar” (copertă, titlu, alt text 1) = exact unde apare; caption-ul nu îl conține și nu mai e pretins. Întrebarea scurtă (copertă, caption, alt text 1) și forma completă (slide 5, alt text 5) = exact cum apar în text.
+3. Întrebarea: „Which product would you try first?” (copertă/caption) și „Which product from the whole calendar would you try first?” (slide 5) = brief §1 (copertă + slide 5), echivalent cu RO aprobat („Ce produs ai încerca primul?” / „Ce produs din tot calendarul ai încerca primul?”). „Produs” și „tot calendarul” păstrate unde contează.
+
+**Restul verificat:** traducere fidelă (hook, copertă, „Category N:”, swipe, titluri, aceleași 24 de produse 6+6+7+5, aceeași ordine); caption = doar mărci, 2 propoziții, „Sephora (powder)” / „Sephora (lip liner)”, fără preț/note/emoji; titlu = hook = copertă; 4 hashtag-uri = brief; sunet doar tip; fără comentariu fixat/Threads/Story/Canva; coperta = prompt ChatGPT complet (nu editare, o singură imagine, 4:5, bloc de fidelitate a feței, textul EN fără diacritice, fără produse în cadru); haina roșu-cărămiziu = cea din RO, în registru „așteaptă aprobare”, nerepetată; alt text pe toate cele 5 imagini, „text at the top reads” corect; „advent calendar” are sursă (`despre_mine.md` r. 31); log.md r. 26 = draft, runda 3.
+
+**Fraze la persoana I: niciuna** (căutat în tot fișierul: copertă, slide-uri, caption, titlu, alt text; „Andreea” apare doar la persoana a III-a în alt text 1; întrebările sunt către public). Nicio afirmație despre Andreea de pus la sursă.
+
+**Observație minoră (nu blochează):** în secțiunea Verificare, „caption 2 propoziții (cere brief: 1-2) + întrebarea” se poate citi ca 3; în realitate caption-ul are 2 propoziții, a doua fiind întrebarea (nota de la caption spune corect „2 propoziții”). Recomandat: „caption 2 propoziții, ultima = întrebarea”.
+
+**Rămân `[DE APROBAT]` pentru Andreea:** toate traducerile (hook, copertă, titluri „Masks, hair & body” / „Lips & fragrance”, swipe, întrebările, caption, alt text), „advent calendar”, „hair clip”, „lip liner”, #beautycalendar; `[DE CONFIRMAT]` Huda (din RO); haina roșu-cărămiziu (așteaptă aprobare, ca în RO).
+
+**Verdict runda 3: APROBAT** (din partea verificatorului; corector-logica a dat NECLAR ușor pe întrebare în runda 2, deci mai trebuie confirmarea CLAR pe forma reparată, apoi aviz director).
