@@ -1,88 +1,60 @@
-# Review verificator — „Ce am găsit în calendar” (Lu 05.10.2026), runda 2
+# Review verificator — „Ce am găsit în calendar” (Lu 05.10.2026), runda 3 (versiunea finală)
 
-Fișier verificat: `outputs/carusele/2026-10-05-calendar-sephora.md` (versiunea NOUĂ: slide-uri 2–5 cu titlu de categorie, lista celor 24 în caption, B primă / A secundară, hook A).
-Contra: `verificare.md` (§1–6; excepții acceptate: varianta B, fără „greșit vs corect”, fără rezumat separat), `context/preferinte.md` (banner + reguli 30.09 + „doar titlu” 30.09), `context/haine_folosite.md`, brief `outputs/briefuri/2026-10-05-calendar-sephora.md`, lista celor 24 din `knowledge/produse_incercate.md`, `.review.md` vechi.
+Fișier verificat: `outputs/carusele/2026-10-05-calendar-sephora.md` (runda 3).
+Contra: `verificare.md` (§1–6; excepții: varianta B, fără „greșit vs corect”/rezumat), `context/preferinte.md` (banner + reguli 30.09; „doar titlu” + „Păstrează swipe-ul”), `context/haine_folosite.md`, brief `outputs/briefuri/2026-10-05-calendar-sephora.md`, lista celor 24 din `knowledge/produse_incercate.md`.
 
-## VERDICT: RESPINS
-
-Conținutul e în mare curat (24 produse, hook A, cifre, persoana I). Rămân trei puncte de reparat: o eroare operațională veche nerezolvată (ordinea pozelor pe slide 4 în tabelul de încărcare), o numărătoare greșită în notă (propoziții caption) și o abatere nemarcată de la „doar titlu”.
+## VERDICT: RESPINS (un singur punct, mic, de formulare/adevăr; restul curat)
 
 ## Puncte picate
 
-1. **Ordinea pozelor încărcate pe slide 4 încă contrazice promptul (punctul 1 din review-ul vechi, NEREZOLVAT). `verificare.md` §4: prompt complet, fără ambiguitate.**
-   - Tabelul „Ce încarci în ChatGPT”, rândul slide 4: `| 4 | -06, -05, -19, -26, -07, -02, -17 |` (One/Size pe poziția 4).
-   - Promptul A slide 4: „cu `-06`, `-05`, `-19`, `-07`, `-02`, `-17`, `-26` încărcate, în această ordine”, cu „(4) Rare Beauty … (5) Tarte … (6) Mario … (7) One/Size”.
-   - Cine urmează tabelul încarcă spray-ul ca poză 4 și ChatGPT îl asociază cu „(4) Rare Beauty”: produse amestecate. Tabelul de mapare are acum ordinea corectă; rămâne greșit doar tabelul de încărcare.
-   - Reparație: tabel la `-06, -05, -19, -07, -02, -17, -26`.
+1. **Aprobare atribuită Andreei fără sursă (`verificare.md` §1: nimic despre Andreea nu trece nemarcat).**
+   - Citat (antet, rândul „Cuvintele-fir”): „„Categoria N: …” (prefix, **aprobat de Andreea 30.09**)”; la fel în „De confirmat” pct. 3: „**APROBAT de Andreea (30.09, `preferinte.md`):** structura „doar titlu” cu **swipe-ul păstrat** și prefixul „Categoria N:””; și în status: „prefixul „Categoria N:” (aprobat)”.
+   - Sursa (`preferinte.md`, 30.09, ultima intrare): „Păstrează swipe-ul” → aprobat doar swipe-ul; despre prefix scrie „rămâne (**neexplicit respins**)”. Neexplicit respins ≠ aprobat. Exemplele ei de titluri au fost „Skincare”, „Machiaj”, „Păr și corp”, „Buze și parfum”, fără „Categoria N:”.
+   - Reparație: „Categoria N:” = „păstrat, neexplicit respins; **[DE APROBAT]** (variantă strictă: doar „Skincare”, „Măști, păr și corp” etc.)”, în antet, în „Regulă comună”, în „De confirmat” pct. 3 și în lista „Ce s-a schimbat”. Rândul „Încă N categorii →” rămâne „aprobat” (corect).
 
-2. **Numărătoare greșită în notă (cifrele se numără): nota de sub caption spune „6 propoziții”, textul are 5.**
-   - Propozițiile reale: (1) „24 de produse … ce e înăuntru.” (2) „Calendarul l-am cumpărat de cum a apărut.” (3) lista „Skincare: … Phlur Vanilla Skin 🤍.” (o singură propoziție, corect) (4) „Ce produs din calendar ai încerca primul?” (5) „Scrie-l în comentarii 👇 și trimite postarea prietenei …” (o propoziție, cu „și”).
-   - Nota enumeră „Scrie-l în comentarii” și „trimiterea” ca două propoziții separate și totalizează 6, peste limita 3–5 din `verificare.md` §2. Textul respectă 3–5 (sunt 5); doar nota e greșită și, citită literal, declară o încălcare.
-   - Reparație: „5 propoziții” și lista corectă (hook; fapt; listă; întrebare; „Scrie-l … și trimite …”).
+Minor (nu blochează, de curățat la același pas):
+- „Regulă comună” (secțiunea slide-urilor 2–5): „…(varianta strictă: doar în caption și pe copertă, atunci slide 5 = doar „Categoria 4: Buze și parfum”).  numele produselor sunt doar pe ambalajele din poză…” → propoziție ruptă (dublu spațiu, început lipsă, cu minusculă). Document de lucru, nu text publicabil.
+- „One/Size On ’Til Dawn Setting Spray” în caption omite „Mattifying Waterproof” din sursă (poate fi intenționat, ca să nu apară „waterproof” ca promisiune); „Glow Recipe Watermelon Glow Dew Drops + Toner (duo)” și „Rituals … Body Lotion Mousse” sunt prescurtate față de sursă. Acceptabil, dar antetul spune „numele complete”: aliniază sau notează `[DE APROBAT]`.
 
-3. **Abatere nemarcată de la „doar titlu” (Andreea, 30.09, `preferinte.md`): „slide-uri 2–5 cu DOAR un titlu de categorie … fără liste de nume”.**
-   - Fișierul declară în status și în „Regulă comună” „DOAR titlul categoriei”, dar pe fiecare slide 2–5 adaugă un al doilea rând: „Încă 3 categorii →”, „Încă 2 categorii →”, „Ultima categorie →”, iar pe slide 5 întrebarea „Ce produs din calendar ai încerca primul?”. Titlurile au și prefixul „Categoria N:” (Andreea a dat exemplele „Skincare”, „Machiaj”, „Păr și corp”, „Buze și parfum”).
-   - Doar întrebarea de pe slide 5 e marcată `[DE APROBAT]`; rândurile „Încă N categorii →” și prefixul „Categoria N:” nu apar în lista „De confirmat / de aprobat” și contrazic „doar titlu” literal. Ele acoperă cerința de retenție (§3, motiv de swipe), deci pot rămâne, dar trebuie decise de Andreea, nu introduse pe ascuns.
-   - Reparație (alege una): (a) adaugă la punctul 4 din „De confirmat / de aprobat”: „rândul mic «Încă N categorii →» și prefixul «Categoria N:» pe slide 2–5 = [DE APROBAT] (variantă strictă: doar «Skincare», «Măști, păr și corp» etc.)” și corectează formularea „DOAR titlul” din status/„Regulă comună” ca să spună „titlu + rând mic de swipe”; sau (b) scoate rândurile mici.
+## Cele 3 puncte din review-ul anterior
 
-## Minore (nu blochează, de curățat la același pas)
-
-- Titlurile interne ale secțiunilor: „SLIDE 3 — CATEGORIA 2: MĂȘTI, PĂR, CORP” și „SLIDE 5 — … BUZE, PARFUM” nu reiau denumirea din titluri („Măști, păr și corp”, „Buze și parfum”). Doar document de lucru; textele publicabile sunt consecvente.
-- Antetul caption-ului promite „numele complete”, dar unele sunt prescurtate față de sursă: „Sephora 12HR Setting Powder” (sursă: „Setting & Mattifying Powder”), „Makeup By Mario Master Mattes” (fără „The Neutrals”), „Glow Recipe Watermelon duo”. Prescurtările sunt acceptabile; ar fi de trecut la `[DE APROBAT]` sau de aliniat pe „Setting & Mattifying Powder”, pentru coerență cu sursa și cu textul de pe ambalaj din B/A.
-
-## Puncte din review-ul vechi
-
-| # vechi | Punct | Stare |
+| # | Punct | Stare |
 |---|---|---|
-| 1 | Ordinea pozelor slide 4 în tabelul de încărcare | **NEREZOLVAT** (punctul 1 de mai sus) |
-| 2 | Sol de Janeiro dublu în tabelul de mapare | Rezolvat: 24 rânduri, o dată fiecare (6+6+7+5) |
-| 3 | „21” vs „33” poze | Rezolvat: 33 peste tot; pe disc există `-01..-33` (verificat) |
-| 4 | Cuvinte hook C/E | Rezolvat: C = 10, E = 11 (numărat; A = 10, 61 caractere; B 9, D 9, F 11) |
-| 5 | Denumirea categoriilor în teasere | Nerelevant acum: teaserele sunt „Încă N categorii”, fără nume; numele categoriilor identice în titluri, caption IG, TikTok și alt text |
-| „Abatere” | Fără „greșit vs corect” / rezumat | Scutit conform cererii; e notat explicit în fișier |
+| 1 | Ordinea pozelor slide 4 în tabelul de încărcare | **REZOLVAT**: `-06, -05, -19, -07, -02, -17, -26` = ordinea din promptul A (Huda, Sephora, Merit, Rare, Tarte, Mario, One/Size) = ordinea din tabelul de mapare = rândurile din varianta B. Verificat și slide 2 (`-01,-12,-18,-27,-14,-10`), 3 (`-04,-11,-08,-20,-16,-15`), 5 (`-09,-13,-29,-03,-28`): toate coincid cu prompturile. „Sau cele două mini-uri” scos. |
+| 2 | Nota cu numărul de propoziții din caption | **REZOLVAT**: nota spune 5 unități (hook; „Calendarul l-am cumpărat…”; lista „Pe categorii:” ca una; întrebarea; „Scrie-l… și trimite…”). Recalculat independent: 5 (limita 3–5, lista = una). |
+| 3 | Abaterea de la „doar titlu” marcată | **REZOLVAT PARȚIAL**: swipe-ul e acum corect atribuit („Păstrează swipe-ul”, confirmat în `preferinte.md`); întrebarea de pe slide 5 = `[DE APROBAT]` și în „De confirmat” pct. 4, cu varianta strictă descrisă; titlurile categoriilor = `[DE APROBAT]`. Rămâne doar prefixul „Categoria N:” prezentat drept aprobat (punctul 1 de mai sus). |
 
-## Ce a trecut (verificat punct cu punct)
+## Numărători recalculate (cifrele se numără, săgețile nu)
 
-**Cele 24 de produse în caption IG, exact o dată (duo Glow Recipe = 1):** Skincare 6 (Glowery, Drunk Elephant, Glow Recipe duo, Tatcha, Aestura, Summer Fridays); măști, păr și corp 6 (Laneige, BYOMA, Gisou, Color Wow, Rituals, Invisibobble); machiaj 7 (Huda, Sephora powder, Merit, Rare Beauty, Tarte, Mario, One/Size); buze și parfum 5 (Kosas, Sephora Lip Tint, Haus Labs, Sol de Janeiro, Phlur). Confruntat cu 1–24 din `produse_incercate.md` (recalcul final 30.09): nimic lipsă, nimic în plus, nimic dublat. Aceeași împărțire 6+6+7+5 în tabelul de mapare, prompturile A și B, alt text și caption TikTok (mărci: 6+6+7+5).
+- Hook A: „24 de produse în calendarul Sephora Favorites: ce e înăuntru.” = **10 cuvinte, 61 caractere**. Hook C = 10, E = 11, F = 11, B = 9, D = 9 (coincid cu tabelul).
+- Copertă: 10 + banda „4 categorii. Ce produs ai încerca primul?” = **7**.
+- Slide 2: „Categoria 1: Skincare” 3 + „Încă 3 categorii” 3 = **6**. Slide 3: 6 + 3 = **9**. Slide 4: 3 + 2 = **5**. Slide 5: 5 + „Ce produs din tot calendarul ai încerca primul?” 8 = **13**. Toate coincid cu tabelul, notele de sub prompturi și linia „Verificare”.
+- Produse: 6 + 6 + 7 + 5 = **24** (duo Glow Recipe = 1) în tabelul de mapare, prompturile B/A, alt text, caption TikTok (mărci) și caption IG.
+- Caption IG: 5 propoziții (lista = una), 2 emoji (🤍 👇), 5 hashtag-uri. TikTok: 2 propoziții, 4 hashtag-uri, „Comentariu fixat: NU”.
 
-**Numărători (cifrele se numără, săgețile nu):**
-- Hook A = 10 cuvinte, 61 caractere (numărat literă cu literă).
-- Copertă: 10 + banda „4 categorii. Ce produs ai încerca primul?” = 7.
-- Slide 2 = 3+3 = **6**; slide 3 = 6+3 = **9**; slide 4 = 3+2 = **5**; slide 5 = 5+7 = **12**. Toate coincid cu tabelul și cu notele de sub prompturi.
-- Hashtag-uri: IG 5 (max 5), TikTok 4 (3–5). Emoji în caption IG: 2 (🤍 👇).
+## Cele 24 de produse în caption IG, fiecare exact o dată
 
-**Hook A peste tot:** copertă (două rânduri, aceeași propoziție), titlu TikTok, alt text 1, prima frază IG. Identic. Tip „Detaliu concret”, nou față de ultimele 3 din log (Confesiv 30.09, Curiozitate 01.10, Adresare directă 02.10); 6 variante A–F, tipuri diferite; ales de director; fără formule care inventează experiență.
+Confruntat cu 1–24 din recalculul final (`produse_incercate.md`, 30.09): 1 Glowery, 2 Tarte, 3 Sol de Janeiro, 4 Laneige, 5 Sephora powder, 6 Huda, 7 Rare Beauty (fără tip), 8 Gisou, 9 Kosas, 10 Summer Fridays, 11 BYOMA, 12 Drunk Elephant, 13 Sephora Lip Tint Felt Liner, 14 Aestura, 15 Invisibobble, 16 Rituals, 17 Makeup By Mario, 18 Glow Recipe duo, 19 Merit, 20 Color Wow, 21 Tatcha, 22 Phlur, 23 One/Size, 24 Haus Labs. Toate prezente, nimic dublat, nimic în plus.
 
-**Caption IG:** 5 propoziții (3–5 ok), lista = o propoziție (cu „;” între categorii), prima frază cu cuvinte-cheie („calendarul Sephora Favorites”), întrebare specifică, fraza de trimitere la final (cere trimiterea, nu cumpărarea), fără preț/note/efecte/promisiuni. Alt text pe toate cele 5 imagini, descrie produsele.
-**Caption TikTok:** 2 propoziții (1–2 ok), titlu = hook, 4 hashtag-uri, sunet calm fără titlu de melodie, „Comentariu fixat: NU” (regula 30.09). Imagini aceleași.
+## Restul punctelor (trecut)
 
-**`preferinte.md` / banner:** fără note, „x/10”, „am încercat/testat”, „am deja”, „abia aștept”, „merită/recomand”, efecte, prețuri (apar doar în listele de interdicții din notele de lucru); fără comparația Rare Beauty vs Anastasia; Rare Beauty fără tip; Huda fără nume de variantă; fără nuanțe; fără Canva (B = editorul nativ, excepția din `verificare.md` §4, cerută de Andreea 30.09), fără Threads/Story/reel; prompturi A complete, pentru conversație nouă, fără prompturi de corectură; hook ales de director, nu de Andreea. Fără sedilă (ş/ţ) în fișier; diacritice cu virguliță cerute în fiecare prompt.
+- **§1 Adevăr:** fără note, „x/10”, „am încercat/testat”, „am deja”, „abia aștept”, „merită/recomand”, efecte, prețuri, comparații (Rare Beauty vs Anastasia absentă), nuanțe, „ușiță pe zi” (cuvintele apar doar în listele de interdicții din notele de lucru; verificat cu căutare). Fără sedilă (ş/ţ) în fișier.
+- **§2 Text:** hook de o propoziție, tip „Detaliu concret” (nou față de Confesiv 30.09, Curiozitate 01.10, Adresare directă 02.10), 6 variante A–F, ales de director, identic pe copertă, titlu TikTok, alt text 1 și prima frază IG; un mesaj principal; caption se încheie cu întrebare + fraza de trimitere (acceptat ca la rundele anterioare); max 5 hashtag-uri, max 2 emoji.
+- **Haine:** pulover fin roșu-cărămiziu, absent din `haine_folosite.md` la data verificării ca „folosit” (rând 05.10 „așteaptă aprobare” înscris), singura haină cu fața ei (doar coperta); ideea (inventar) nu repetă postările din log.
+- **§3 Carusel:** coperta anunță „4 categorii”; același fir „calendar” + „Categoria N”; swipe „Încă 3 → Încă 2 → Ultima categorie → întrebarea”; coperta + slide 5 se înțeleg singure; întrebarea pe copertă (scurt) și pe slide 5 (complet, `[DE APROBAT]` pe imagine); slide 2 = 6 produse vizibile + lista completă în caption + motiv de swipe (abatere de la „nume pe slide 2” marcată, cerută de Andreea). Compoziții variate; prompturi A complete, „o singură imagine, nu colaj”, 4:5, realism, interdicție cod/număr/text inventat, „nu schimba trăsăturile” pe copertă; B în editorul nativ (excepția §4), fără Canva.
+- **§5b/5b-IG:** secțiune TikTok (titlu = hook, 2 propoziții, 4 hashtag-uri, sunet fără titlu de melodie); prima frază IG cu cuvinte-cheie; fraza de trimitere; alt text pe toate cele 5 imagini. Fără Threads/Story/reel/comentariu fixat. §5d „După publicare” prezent.
+- **Evidență:** rând în `outputs/log.md` cu status draft (textul rândului încă spune „așteaptă verificator + corector-logica”; se actualizează de orchestrator după avizul final).
 
-**Haine:** pulover fin roșu-cărămiziu, nefolosit în `haine_folosite.md`, rândul 05.10 „așteaptă aprobare” există; singura haină din prompturile cu fața ei (doar coperta). Ideea (inventar „ce e în cutie”) nu repetă postările din log.
-
-**Vizual:** compoziții variate (prim-plan → flat lay → 45° → flat lay pe piatră → frontal); fiecare prompt „O singură imagine, nu un colaj”, 4:5, realism, interdicție de cod/număr/text inventat pe ambalaj; pe copertă „Păstrează exact trăsăturile…”, textură reală a pielii, fără eyeliner; nicio față pe slide 2–5.
-
-**Retenție / fir:** coperta anunță „4 categorii”; slide 2 = 6 produse vizibile + lista completă în caption + motiv de swipe; întrebarea pe copertă (scurt) și slide 5 (complet); coperta + slide 5 se înțeleg singure.
-
-**Evidență:** rând 05.10 în `outputs/log.md` cu Status draft, descrie versiunea nouă (structura „doar titlu”, hook A, B primă). §5d „După publicare” prezent.
-
-## Fraze la persoana I și sursa lor
+## Fraze la persoana I / afirmații despre Andreea, cu sursa
 
 | Frază | Unde | Sursă | Marcaj |
 |---|---|---|---|
-| „Calendarul l-am cumpărat de cum a apărut.” | Caption IG, propoziția 2 (singura) | `produse_incercate.md`, „Calendar Sephora Favorites — cum l-a obținut” (Andreea, 2026-09-30: „L-am cumpărat de cum a apărut”) | Fapt confirmat; formularea exactă `[DE APROBAT]` (corect marcată în fișier) |
+| „Calendarul l-am cumpărat de cum a apărut.” | Caption IG, propoziția 2 (singura în textele publicabile) | `produse_incercate.md`, „Calendar Sephora Favorites — cum l-a obținut” (Andreea, 2026-09-30) | Fapt confirmat; formularea exactă `[DE APROBAT]` (marcat corect) |
+| „Ce produs … ai încerca primul?” / „trimite postarea prietenei…” | Copertă, slide 5, caption | Adresări către public, nu afirmații despre ea | `[DE APROBAT]` (marcat corect) |
+| Structura „doar titlu” + swipe păstrat | Toate slide-urile 2–5 | `preferinte.md` 30.09 (ambele intrări) | Aprobat (doar swipe-ul, titlul); prefixul „Categoria N:” = de marcat `[DE APROBAT]` |
 
-Nicio altă frază la persoana I în textele publicabile (copertă, slide-uri, TikTok, alt text): restul sunt adresări către public sau impersonale. Hook B („Am cumpărat …”) e doar propunere nealeasă. `[DE APROBAT]` rămase în fișier: hook A (formulare), întrebarea, fraza de trimitere, haina, titlurile categoriilor. De adăugat: rândul mic „Încă N categorii →” și prefixul „Categoria N:” (punctul 3). `[DE CONFIRMAT]`: tip Rare Beauty, variantă Huda (nu blochează).
+Nicio altă frază la persoana I în textele publicabile.
 
-## Ce mai lipsește în flux (nu e vina conținutului)
+## Reparație cerută (unică)
 
-- `verificare.md` §6 / `preferinte.md` 29.09: **corector-logica** nu a rulat pe versiunea nouă; rulează după reparații.
-- Aviz director pe structura nouă.
-
-## Reparații cerute (în ordine)
-
-1. Tabelul „Ce încarci în ChatGPT”, slide 4 → `-06, -05, -19, -07, -02, -17, -26`.
-2. Nota de sub caption IG: „5 propoziții”, cu enumerarea corectă.
-3. „Doar titlu”: fie marchezi `[DE APROBAT]` rândul mic + „Categoria N:” și corectezi formularea „DOAR titlul”, fie scoți rândurile mici.
-4. (Minor) aliniază denumirile din titlurile secțiunilor și numele din caption cu sursa.
-5. Apoi corector-logica și o re-verificare rapidă (doar punctele 1–3).
+1. Prefixul „Categoria N:” → nu „aprobat”, ci „păstrat / `[DE APROBAT]`”, în antet, status, „Regulă comună”, „De confirmat” pct. 3 și „Ce s-a schimbat”. Opțional: repară propoziția ruptă din „Regulă comună” și alinierea numelor din caption cu sursa. După aceea, verdictul devine APROBAT fără altă rundă (nu se schimbă niciun text publicabil), apoi corector-logica și aviz director.
