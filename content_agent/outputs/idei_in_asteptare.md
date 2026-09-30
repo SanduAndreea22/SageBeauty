@@ -15,3 +15,4 @@ Glow 01.10 · Combinații buze 02.10 · Relax time 03.10 (în citire finală) ·
 - Test limbă TikTok: rezultat la 48h (buze RO vs calendar EN) — când trimite capturile.
 - Măsurări: 48h skincare (02.10), Collab YSL, rapoarte la 30 de zile (~29.10).
 - Curățenie: poze duplicate (lăsate așa), verificat dacă repo-ul e privat, mutat adresa repo-ului (`SageBeauty` fără „-”).
+- Story făcut de Andreea (01.10, 01:00): poză cu Balance Me Super Firming Body Oil la apus + sondaj „Tu ce preferi după duș? Body oil / Body lotion”. Instagram a afișat automat eticheta „Conținut AI” sub numele ei (eticheta vine de la Instagram, nu de la echipă). Idee: când are rezultatele sondajului, postare „Body oil sau body lotion?” cu rezultatul ei real (doar cifre din capturile ei).
