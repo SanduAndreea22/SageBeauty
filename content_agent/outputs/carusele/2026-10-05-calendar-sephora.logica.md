@@ -45,3 +45,46 @@ Reformulare opțională, fără fapte noi (ambele tipuri vin din `produse_incerc
 
 ## Rezumat pentru orchestrator
 CLAR. N1, N2 și N4 sunt rezolvate; N3 e închis (aprobat de Andreea). Opțional: N5 (paranteze imbricate în TikTok, reformulare dată) și N6 (fragment în nota internă de la „Regulă comună"). Niciun fapt nou nu a fost inventat.
+
+---
+
+# Runda 5 (2026-09-30)
+
+Fișier citit: `2026-10-05-calendar-sephora.md`, doar textele publicabile, ca un străin care dă scroll: copertă, slide 2–5, caption IG, hashtag-uri, alt text 1–5, varianta TikTok. Ultimele modificări au fost doar în notele de lucru (nume produse, log), deci textele publicabile sunt aceleași ca în runda 3. Le-am recitit integral, nu doar am presupus asta. Niciun fapt nou introdus; nimic rescris în fișierul de conținut.
+
+## VERDICT RUNDA 5: CLAR
+
+Nicio contradicție, nicio repetiție între puncte, nicio referință neclară. Două observații minore, opționale, mai jos (R5-1 nouă, R5-2 = N5 rămas).
+
+## Verificat din nou, pe textul publicabil
+
+- **Copertă (2–3 secunde):** „24 de produse în calendarul Sephora Favorites: ce e înăuntru." + „4 categorii. Ce produs ai încerca primul?" se înțeleg singure și promit exact ce livrează.
+- **Numărătoarea 24:** caption IG: SKINCARE 6 (Glowery, Drunk Elephant, Glow Recipe duo, Tatcha, Aestura, Summer Fridays) + MĂȘTI, PĂR ȘI CORP 6 + MACHIAJ 7 + BUZE ȘI PARFUM 5 = 24. „(duo)" arată că Glow Recipe e un singur produs. Alt text 2–5 (Șase / Șase / Șapte / Cinci) se potrivesc cu listele.
+- **Fir de swipe:** 4 categorii (copertă) → „Încă 3 categorii →" (slide 2) → „Încă 2 categorii →" (3) → „Ultima categorie →" (4) → slide 5 „Categoria 4". Aritmetica iese.
+- **Un nume per categorie**, identic în titluri, caption IG, TikTok și alt text. Fiecare slide are conținut diferit (4 categorii distincte); nu există puncte numerotate care să se repete.
+- **Pronume:** „Calendarul l-am cumpărat de cum a apărut." (subiectul e înaintea lui „l-"); „Scrie-l" se leagă de „produs"; „trimite postarea prietenei…" clar.
+- **Text și imagine:** alt text-urile repetă exact textul de pe imagine și descriu produsele; nu văd contradicții între ce se vede și ce scrie.
+- **Întrebare:** „Ce produs din tot calendarul ai încerca primul?" se răspunde dintr-un cuvânt („Kosas", „Tatcha"); e clar ce trebuie scris.
+- **Cauză → efect:** nu există „de-asta/deci"; nimic nu decurge greșit.
+- **Română și diacritice:** naturale, cu virguliță; sună a prietenă.
+- **N6 din runda 3** (fragment fără început în „Regulă comună") e rezolvat: propoziția începe acum corect cu „Numele produselor sunt doar pe ambalajele din poză…".
+
+## Observații minore (nu blochează)
+
+### R5-1. „Ultima categorie →" pe slide 4 (SLIDE 4, rândul mic) — opțional
+Text exact: titlul „Categoria 3: Machiaj" și dedesubt „Ultima categorie →".
+Ce se poate înțelege greșit: în 2–3 secunde, cine citește „Categoria 3" și „Ultima categorie" pe același slide poate crede că **acesta** e ultimul (deși numărul e 3 din 4). Pe slide 2 și 3, „Încă 3 / Încă 2 categorii →" spun clar „ce mai urmează"; „Ultima categorie" e singurul care poate suna ca „asta e ultima". Săgeata și slide 5 („Categoria 4") lămuresc imediat, deci riscul e mic, iar swipe-ul „Ultima categorie →" e aprobat de Andreea (30.09).
+Reformulare opțională, fără fapte noi, care păstrează seria „Încă N": „Încă o categorie →". Dacă Andreea vrea neapărat forma aprobată, rămâne cum e.
+
+### R5-2. TikTok: paranteze în paranteze (= N5, rămas neschimbat) — opțional
+Text exact (caption TikTok): „…machiaj (Huda Beauty, **Sephora (pudră)**, Merit, …), buze și parfum (Kosas, **Sephora (creion de buze)**, Haus Labs, …)".
+Sensul e corect; doar încarcă ochiul pe telefon. Reformulare opțională: „pudra Sephora" și „creionul de buze Sephora" (ambele tipuri sunt în `produse_incercate.md`).
+
+## Rămâne deschis (nu e problemă de logică)
+
+- „Rare Beauty" apare în caption și în alt text 4 („un tub Rare Beauty") doar ca marcă, fără tip de produs, pe când celelalte au și nume de produs; corect marcat `[DE CONFIRMAT]`. Nu inventez tipul.
+- Întrebarea pe imaginea slide 5: decizie Andreea. Dacă iese de pe imagine, se modifică și alt text 5 (nu mai spune „și întrebarea…").
+- Notă internă, nu text public: antetul fișierului încă spune „draft, runda 3"; de actualizat de orchestrator când închide runda.
+
+## Rezumat pentru orchestrator
+CLAR. Textele publicabile sunt coerente și complete. Opțional: R5-1 („Ultima categorie →" pe slide 4 → „Încă o categorie →") și R5-2 (paranteze imbricate în TikTok). Niciun fapt nou inventat.

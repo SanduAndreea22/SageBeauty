@@ -27,3 +27,19 @@
 4. `[DE CONFIRMAT]` (nu blochează): tipul Rare Beauty și varianta Huda.
 
 Pasul următor (unul singur): orchestratorul rulează verificatorul și corectorul pe runda 3, apoi îi arată Andreei caruselul și îi pune doar întrebarea de la punctul 1.
+
+---
+
+## Runda 5 — re-aviz după ultimele modificări
+
+**Verdict: DA** (strategic). Nu rescriu conținutul.
+
+Față de avizul de mai sus s-au schimbat doar note de lucru: atribuirea prefixului „Categoria N:” ca `[DE APROBAT]`, numele produselor cu prescurtări marcate `[DE APROBAT]` (Glow Recipe, Rituals, One/Size) și logul. Am recitit fișierul și brief-ul și am verificat lista față de `produse_incercate.md` (24 de produse, duo Glow Recipe = 1, 6 + 6 + 7 + 5).
+
+- **Obiectivul din brief e servit la fel.** Salvări, trimiteri și urmăritori, postare ușor de trimis; hook A identic pe copertă, în titlul TikTok, în alt text 1 și în prima frază IG. Coperta cu fața rămâne. Structura cerută de Andreea (doar titlu + swipe) e neschimbată.
+- **Marcajele sunt corecte.** Prefixul „Categoria N:” e `[DE APROBAT]`, cu varianta strictă descrisă, iar swipe-ul rămâne aprobat de ea („Păstrează swipe-ul”). Prescurtările de nume sunt `[DE APROBAT]`. Nimic despre ea nu apare ca aprobat fără sursă. Un „da” la o întrebare dublă nu se socotește aprobare.
+- **Fapte.** Singura frază la persoana I („Calendarul l-am cumpărat de cum a apărut.”) are sursă (Andreea, 30.09). Nu apar note, păreri, prețuri, efecte, nuanțe sau comparații. „Rare Beauty” rămâne fără tip și Huda fără variantă (`[DE CONFIRMAT]`). Fără Threads, Story, reel, comentariu fixat sau Canva.
+- **Riscurile din avizul anterior rămân cele de acolo** (salvări sub „mai mult”, slide 2 fără nume pe imagine, efortul pentru B). Nu apare niciun risc nou.
+- **Formalitate rămasă:** `.review.md` și `.logica.md` sunt tot de pe runda 2. Orchestratorul rulează verificatorul și corectorul pe versiunea finală înainte să spună „verificat”.
+
+Pasul următor (unul singur): orchestratorul face git și îi arată Andreei caruselul, cu o singură întrebare: întrebarea de pe slide 5, pe imagine sau doar în caption.

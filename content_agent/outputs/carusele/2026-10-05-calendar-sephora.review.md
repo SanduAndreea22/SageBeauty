@@ -95,3 +95,36 @@ Verificat în întregime: `2026-10-05-calendar-sephora.md` contra `verificare.md
 
 ## După reparație
 Cele două puncte sunt de formulare; după ce sunt aplicate, verdictul devine APROBAT fără altă rundă completă (recitire punctuală a celor 4 locuri + a rândului din log), apoi corector-logica și aviz director.
+
+---
+
+# Runda 5 (recitire punctuală + trecere pe scurt prin tot fișierul)
+
+## VERDICT: RESPINS (un singur rest, o propoziție din documentul de lucru; niciun text publicabil nu se schimbă)
+
+## Confirmat reparat
+- Nota de sub caption IG (rând 188): „ca pe ambalaj / în `produse_incercate.md`, cu prescurtări ușoare la Glow Recipe, Rituals, One/Size `[DE APROBAT]`”. OK.
+- „Verificare”, „Cele 24 de produse” (rând 222): „ca pe ambalaj, cu prescurtări ușoare … `[DE APROBAT]`”. OK.
+- Nota TikTok (rând 194): „mărcile, nu numele complete, ca să încapă … caption IG (ca pe ambalaj, cu prescurtări … `[DE APROBAT]`)”. OK (nu mai pretinde nume complete; „nu numele complete” descrie TikTok-ul, corect).
+- De confirmat pct. 4 (rând 233) și antetul (rând 7): aliniate.
+- **Log (rând 05.10):** întrebarea = „Ce produs din tot calendarul ai încerca primul?” (pe imagine `[DE APROBAT]`, pe copertă varianta scurtă); „aprobată de director” a dispărut; statusul „draft (verificat runda 4, reparații mici aplicate; așteaptă aprobarea Andreei; … `[DE APROBAT]` prefix, întrebarea pe slide 5)”. Sincron cu fișierul. OK.
+
+## Punct picat (1)
+1. **Rămâne o afirmație „nume exacte ca în sursă” care contrazice caption-ul (`verificare.md` §1, adevăr).**
+   - Rând 243, „Ce s-a schimbat în runda 3”, (3): „nume exacte ca în sursă în caption IG, „Sephora (pudră)” / …”. Caption-ul prescurtează Glow Recipe, Rituals și One/Size față de sursă (`produse_incercate.md` rândurile 304, 313), deci afirmația e falsă; era al 4-lea loc din lista rundei 4 și a scăpat.
+   - Reparație: „(3) nume ca pe ambalaj / din sursă în caption IG (prescurtări ușoare la Glow Recipe, Rituals, One/Size `[DE APROBAT]`), „Sephora (pudră)” / …”.
+
+## Minor (nu blochează, de curățat la același pas)
+- Rândul 245, „Pasul următor”, încă zice „re-verificare rapidă (punctele 1–3 din review) + corector-logica pe runda 3”: învechit după rundele 4–5; actualizează la „corector-logica + aviz director”.
+- Antetul (rând 3) spune „draft, runda 3”; putea fi „runda 5”. Cosmetic.
+
+## Restul fișierului (verificat pe scurt, nemodificat față de runda 4, nimic stricat)
+- 24 = 6 + 6 + 7 + 5 în mapare, prompturi A/B, alt text, caption IG; toate cele 24 o dată.
+- Cuvinte pe slide 6 / 9 / 5 / 13 și copertă 10 + 7 coincid cu tabelul. Hook A identic pe copertă, titlu TikTok, alt text 1, prima frază IG.
+- Caption IG: 5 unități, 2 emoji (🤍 👇), 5 hashtag-uri; TikTok 2 propoziții, 4 hashtag-uri, comentariu fixat NU. Fără Threads/Story/Canva; §5d prezent.
+- Prefixul „Categoria N:” = păstrat, `[DE APROBAT]` peste tot; doar swipe-ul e „aprobat 30.09”.
+- Persoana I: singura frază „Calendarul l-am cumpărat de cum a apărut.” (sursă `produse_incercate.md` r. 309; formularea `[DE APROBAT]`). Nicio notă/păreri/preț/comparație.
+- Prompturi A: „o singură imagine”, 4:5, realism, interdicție cod/număr/text inventat, „nu schimba trăsăturile” pe copertă; B în editorul nativ (excepția §4).
+
+## După reparație
+Editare de o propoziție (rând 243, + opțional rândul 245); apoi APROBAT fără altă rundă (recitire punctuală a rândului 243), apoi corector-logica și aviz director.
