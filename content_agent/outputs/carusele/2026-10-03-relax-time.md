@@ -120,7 +120,7 @@ HASHTAG-URI: #relaxtime #baiecuspuma #skincare #skincareromania #beautyromania
 
 VARIANTA TIKTOK (aceleași imagini, photo mode):
 Titlu: Cum arată ziua mea de relaxare *(30 de caractere; identic cu coperta și cu prima frază din caption-ul IG)*
-Caption: Cele 8 produse din poze: Terre de Mars, Frank Body, Summer Fridays, Tatcha, Glow Recipe (2 produse), Avant, Balance Me. Tu cum te relaxezi după o săptămână cu job? *(2 propoziții: lista mărcilor + întrebarea; „Cele 8 produse:” `[DE APROBAT]`)*
+Caption: Cele 8 produse din poze: Terre de Mars, Frank Body, Summer Fridays, Tatcha, Glow Recipe (2 produse), Avant, Balance Me. Tu cum te relaxezi după o săptămână cu job? *(2 propoziții: lista mărcilor + întrebarea; „Cele 8 produse din poze:” `[DE APROBAT]`)*
 Hashtag-uri: #relaxtime #baiecuspuma #skincare #beautyromania
 Sunet: **„Put Your Records On” – Corinne Bailey Rae** (aprobat de Andreea 30.09; o caută ea în TikTok), volum mic; alternativă: sunet original dacă vrea să promoveze
 Comentariu fixat: NU (Andreea, 30.09: „nu vreau comentarii de fixat”).
@@ -151,7 +151,7 @@ Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine; d
 - **Hook:** titlul Andreei, o propoziție, 6 cuvinte; înlocuiește regula celor 5 variante (decizia ei). Tip: Culise / curiozitate; se înțelege în <2 secunde.
 - **Vizual:** baie roz coerentă pe toate cele 4 imagini (aceeași faianță roz pudrat, lumină caldă, abur); compoziții diferite (ea singură în cadă → 3 produse de baie pe marginea căzii, fără persoană → 5 produse de skincare pe raft lângă cadă, fără persoană → ea în halat la chiuvetă, 2 produse pe raft în spate); o singură față pe imagine; 4:5, „o singură imagine, nu colaj”, realism cerut; modestie explicită (spuma acoperă tot sub claviculă, de la umeri în sus, fără nuditate/haine); fidelitatea feței din `andreea-referinta-fata.jpg` + poza de stil doar pentru atmosferă; produse reale cu pozele ca referință și interdicția de text/coduri inventate; slide 2 și 3: „fără niciun text adăugat în imagine, doar scrisul de pe ambalaje”; fundalul cu alte sticle exclus; diacritice cu virguliță cerute.
 - **Haine/idee:** singura haină = halat alb pur pe slide 4 (nu alb-crem ca pe 22.09; articol repetat, culoare nouă, cerut de Andreea); slide 1 fără haine în cadru; unghi nou față de 22.09 (halat + exfoliere) și 29.09 (baby pink, ruj roșu).
-- **Numărători:** hook/copertă 6 cuvinte; slide 2 = 0 (fără text); slide 3 = 0 (fără text); slide 4 = 9 („Tu cum te relaxezi după o săptămână cu job?”); caption IG 3 propoziții + lista celor 8 (2 etichete), 2 emoji, 5 hashtag-uri; TikTok titlu 31 de caractere, caption 2 propoziții, 4 hashtag-uri, sunet aprobat.
+- **Numărători:** hook/copertă 6 cuvinte; slide 2 = 0 (fără text); slide 3 = 0 (fără text); slide 4 = 9 („Tu cum te relaxezi după o săptămână cu job?”); caption IG 3 propoziții + lista celor 8 (2 etichete), 2 emoji, 5 hashtag-uri; TikTok titlu 30 de caractere, caption 2 propoziții, 4 hashtag-uri, sunet aprobat.
 - **Platforme:** TikTok + Instagram feed.
 
 **De confirmat / de aprobat (pentru Andreea, prin director):**

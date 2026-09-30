@@ -32,3 +32,22 @@ Verificat contra: `verificare.md` actual (§1, §2, §3, §4, §5b, §5b-IG, §5
 ## Rezumat
 
 RESPINS pentru: (1) 31 → 30 caractere la titlul TikTok; (2) „Cele 8 produse:” în caption-ul TikTok contrazice linia „Nu apar „8 produse”” și cererea de a nu mai avea planul vechi în texte publicabile (scoate-l, sau păstrează-l și corectează linia). Restul trece; după cele 2 corecturi, reverificare rapidă (logica/aviz).
+
+## Runda 5 (recitire punctuală)
+
+**RESPINS (o singură picare, rămășiță; restul corectat).**
+
+Corectat OK:
+- Titlu TikTok (l.122) = „Cum arată ziua mea de relaxare” = 30 de caractere (numărat: 25 litere + 5 spații) ✓.
+- Caption TikTok (l.123) începe cu „Cele 8 produse din poze:” ✓.
+- Linia „Nu apar” (l.146) nu mai contrazice: „Baie sau duș?” / „Încă 5” apar doar în lista a ceea ce NU apare, nu în texte publicabile ✓.
+- Texte publicabile (caption IG, caption TikTok, alt text 1-4, text pe imagini): fără „Baie sau duș?”, „Încă 5”, titluri „Produse de baie”/„Skincare” pe imagini ✓. Restul neschimbat.
+
+Picat:
+1. L.154 (Numărători): „TikTok titlu 31 de caractere” — contrazice l.122 („30 de caractere”) și numărătoarea reală (30). Regulă: numărătorile din verificare trebuie să fie corecte și consecvente. Corectură: „31” → „30”.
+
+Observații minore (nu picări, de curățat dacă se mai editează):
+- L.123, în nota din paranteză: „„Cele 8 produse:” [DE APROBAT]” nu mai e identic cu textul real („Cele 8 produse din poze:”, cum e scris în l.145/159). Aliniază nota.
+- L.146: rămâne un „,  /” cu spațiu dublu înaintea lui „Baie sau duș?” (punctuație ciudată, nu afectează nimic publicabil).
+
+Frazele la persoana I: neschimbate — „Cum arată ziua mea de relaxare” = formularea Andreei 30.09 (sursă); întrebarea finală = cuvintele ei 30.09; restul `[DE APROBAT]` ca în rundele anterioare (fraza de trimitere, etichete Baie:/Skincare:, „Cele 8 produse din poze:”, hashtag-uri, halat alb pur).
