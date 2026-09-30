@@ -119,8 +119,8 @@ Tu cum te relaxezi după o săptămână cu job? 🤍 Trimite postarea prietenei
 HASHTAG-URI: #relaxtime #baiecuspuma #skincare #skincareromania #beautyromania
 
 VARIANTA TIKTOK (aceleași imagini, photo mode):
-Titlu: Cum arată ziua mea de relaxare *(31 de caractere; identic cu coperta și cu prima frază din caption-ul IG)*
-Caption: Cele 8 produse: Terre de Mars, Frank Body, Summer Fridays, Tatcha, Glow Recipe (2 produse), Avant, Balance Me. Tu cum te relaxezi după o săptămână cu job? *(2 propoziții: lista mărcilor + întrebarea; „Cele 8 produse:” `[DE APROBAT]`)*
+Titlu: Cum arată ziua mea de relaxare *(30 de caractere; identic cu coperta și cu prima frază din caption-ul IG)*
+Caption: Cele 8 produse din poze: Terre de Mars, Frank Body, Summer Fridays, Tatcha, Glow Recipe (2 produse), Avant, Balance Me. Tu cum te relaxezi după o săptămână cu job? *(2 propoziții: lista mărcilor + întrebarea; „Cele 8 produse:” `[DE APROBAT]`)*
 Hashtag-uri: #relaxtime #baiecuspuma #skincare #beautyromania
 Sunet: **„Put Your Records On” – Corinne Bailey Rae** (aprobat de Andreea 30.09; o caută ea în TikTok), volum mic; alternativă: sunet original dacă vrea să promoveze
 Comentariu fixat: NU (Andreea, 30.09: „nu vreau comentarii de fixat”).
@@ -142,8 +142,8 @@ Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine; d
 - „Cum arată ziua mea de relaxare” (copertă, titlu TikTok, prima frază IG, alt text 1) → formularea Andreei, 30.09 (decizia ei). Nu se adaugă nimic despre cum/când folosește produsele, păreri, rezultate sau prețuri; lista produselor e doar nume. Notă pentru director: „ziua mea” + lista de produse sugerează că sunt produsele din ziua ei de relaxare; e formularea ei și rămâne; textul nu spune „le folosesc”, rutină sau frecvență.
 - Numele celor 8 produse → exact de pe ambalaj, din pozele ei reale din 30.09 (tabelul din brief). „Avant Eye Cream SPF 30” = numele cerut de ea; forma lungă de pe tub doar dacă o confirmă `[DE CONFIRMAT]`.
 - Aprobate/cerute de Andreea (30.09): firul „Cum arată ziua mea de relaxare”; slide 2 și 3 fără text pe imagine; exact 4 poze, aceeași baie roz; nicio mențiune „ilustrație AI” nicăieri; întrebarea finală „Tu cum te relaxezi după o săptămână cu job?” (cuvintele ei, înlocuiește „Baie cu spumă sau duș rapid?”); melodia „Put Your Records On” – Corinne Bailey Rae; fără propoziție în plus despre „relaxare”.
-- `[DE APROBAT]` (texte noi): fraza de trimitere „Trimite postarea prietenei care are nevoie de o zi de relaxare.”, etichetele „Baie:” / „Skincare:” din caption, „Cele 8 produse:” în TikTok, hashtag-urile, halatul alb pur (slide 4), fallback-ul de 3 slide-uri cu întrebarea pe slide 3.
-- Nu apar: „le folosesc”, rutină/frecvență/ordine de folosire, păreri/note/efecte/ingrediente, prețuri, „din calendar”/„cumpărat”/„primit”, „baia mea (roz)”, „toate produsele sunt roz”, „azi”/„acum”, „self-care”/„glow up”, nuditate, Story, Threads, comentariu fixat, Canva, prompturi de editare, a doua față, „8 produse” / „Baie sau duș?” / „Încă 5, de skincare →” / titluri „Produse de baie”/„Skincare” (planul vechi, scos).
+- `[DE APROBAT]` (texte noi): fraza de trimitere „Trimite postarea prietenei care are nevoie de o zi de relaxare.”, etichetele „Baie:” / „Skincare:” din caption, „Cele 8 produse din poze:” în TikTok, hashtag-urile, halatul alb pur (slide 4), fallback-ul de 3 slide-uri cu întrebarea pe slide 3.
+- Nu apar: „le folosesc”, rutină/frecvență/ordine de folosire, păreri/note/efecte/ingrediente, prețuri, „din calendar”/„cumpărat”/„primit”, „baia mea (roz)”, „toate produsele sunt roz”, „azi”/„acum”, „self-care”/„glow up”, nuditate, Story, Threads, comentariu fixat, Canva, prompturi de editare, a doua față,  / „Baie sau duș?” / „Încă 5, de skincare →” / titluri „Produse de baie”/„Skincare” (planul vechi, scos).
 
 **Puncte verificate:**
 - **Fir:** „relaxare” pe copertă și în fraza de trimitere; coperta anunță „cum arată ziua”, slide 2-3 arată produsele, slide 4 pune întrebarea. Coperta + slide 4 se înțeleg singure.
@@ -156,7 +156,7 @@ Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine; d
 
 **De confirmat / de aprobat (pentru Andreea, prin director):**
 1. Varianta A sau B la slide 2 și 3 (ea alege după ce vede imaginile generate vs pozele ei; pot fi combinate; B = fundal real, nu roz).
-2. Fraza de trimitere „Trimite postarea prietenei care are nevoie de o zi de relaxare.”, etichetele „Baie:” / „Skincare:”, „Cele 8 produse:” (TikTok), hashtag-urile, halatul alb pur.
+2. Fraza de trimitere „Trimite postarea prietenei care are nevoie de o zi de relaxare.”, etichetele „Baie:” / „Skincare:”, „Cele 8 produse din poze:” (TikTok), hashtag-urile, halatul alb pur.
 3. Avant: „Eye Cream SPF 30” (cerut de ea) sau forma lungă de pe tub.
 4. Riscuri de generare: fața pe copertă/slide 4 (dacă slide 4 iese deformat → versiunea de 3 slide-uri de mai sus); plicul Frank Body (ambalajul real, fără text suplimentar; dacă ChatGPT îl deformează, regenerezi).
 5. Produsele Tatcha, Glow Recipe Dew Drops și Toner apar și în calendarul de luni 05.10: se refolosește materialul, nu ideea; nu se spune de unde sunt.
