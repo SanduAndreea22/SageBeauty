@@ -156,3 +156,5 @@ Verificare: ✅ toate punctele reparate din review, cu `[DE APROBAT]`: hook-ul �
 **Pasul următor (unul singur):** Andreea alege hook-ul (varianta într-o propoziție sau cea veche în două), decide dacă adăugăm data la cifra 17/25 și aprobă frazele `[DE APROBAT]` de mai sus.
 
 **Decizie Andreea (2026-09-30): hook-ul „5 produse de skincare, o lună: nicio diferență la mine.” e APROBAT** („e ok hook ul”). Rămân de aprobat: data la 17/25 și frazele `[DE APROBAT]` din secțiunea Verificare.
+
+**Decizie Andreea (2026-09-30): „da e ok tot”** → frazele `[DE APROBAT]` sunt aprobate; cifra 17/25 rămâne fără dată. Caruselul e APROBAT pentru publicare (după generarea imaginilor). Rămâne `[DE CONFIRMAT]` doar cutia/luna BelleBox (nu apare în text).
