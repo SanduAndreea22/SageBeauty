@@ -214,3 +214,5 @@ Ritm 4-5 postari/saptamana; 6 postari + personala propuse initial. Facute: #6 (2
 
 - **APROBAT (Andreea, 2026-09-30): „da glow ok… mie îmi place”** → joi 01.10 = „Ce folosesc ca să am machiaj glowy”: ser → fond → concealer → blush → iluminator (ten + obraji + glow). Brief rescris de director; pozele + fondul/concealer-ul/blush-ul exacte vin de la Andreea, de acasă.
 - **NOTĂ (director, 2026-09-30): postarea de joi 01.10 „Ce folosesc ca să am machiaj glowy” ÎNLOCUIEȘTE 5c „Ten” și 5d „Obraji”** din seria „Rutina mea pe zone” (ten + obraji + glow într-o singură postare; ordine: ser → fond → concealer → blush → iluminator). În serie rămân 5b Ochi (în afara ordinii) și 5e Buze. Brief v2: `content_agent/outputs/briefuri/2026-10-01-glow-din-machiaj.md` (hook propus: „Adevărul despre machiajul meu glowy: începe cu un ser.”).
+
+- **Glow joi 01.10 (Andreea, 2026-09-30): Tilbury Filter NU intră.** Produse finale: ser Canopy Borealis Light → fond Rare Beauty 2 Fair Warm → concealer Rodial Banana → blush Rare Beauty → iluminator Rare Beauty (lichid). Tot ce urmează: poze de la ea, acasă.
