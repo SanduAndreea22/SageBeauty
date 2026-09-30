@@ -54,3 +54,43 @@ Nicio frază la persoana I despre Andreea în textul publicabil. Nu e nimic de m
 ## Ce se face mai departe
 
 Corectorul de logică rulează pe runda 2 (§6: nu se livrează înainte de „CLAR”). Apoi avizul directorului (inclusiv confirmarea retușului „sau”).
+
+---
+
+# Runda 3 (după adăugarea nuanțelor la toate 4 combinațiile, 30.09): verificare integrală
+
+Verificat: fișierul integral contra `verificare.md` actual, brief, `produse_incercate.md` (intrările din 30.09 pentru NYX/Gisou, NUO, buze-09/-10), `preferinte.md` (melodii) și pozele `buze-07..10` (văzute). Convenție: cifrele se numără ca cuvânt, săgețile nu.
+
+## VERDICT: RESPINS (puncte mici, toate reparabile în 2 minute; conținutul publicabil în sine e în regulă)
+
+## Puncte picate
+
+1. **Numărătoare greșită, slide 3.** Rândul „Creion de buze Alix Avien, Soft Brown” are **7** cuvinte (Creion, de, buze, Alix, Avien, Soft, Brown), nu 6. Total real slide 3 = 4+7+6+7+3 = **27**, nu 26. Apare greșit la „Text pe imagine” slide 3 („26 de cuvinte: 4 + 6 + 6 + 7 + 3”) și în „Puncte verificate” („slide 3 = 26 (era 27…)”). Plafonul ≤30 rămâne respectat, dar cifra scrisă e falsă (Verificare: numărători exacte, cerute din runda 2).
+2. **`[DE CONFIRMAT] „Frizer Berry”` rămas pe alocuri, deși ortografia e confirmată** de Andreea (`produse_incercate.md`: „CONFIRMATĂ”). Citate: slide 5 „`[DE CONFIRMAT]` ortografia „Frizer Berry” (scrisă așa de Andreea; nu se citește pe ambalaj)”; varianta B slide 5 „rând 4: … `[DE CONFIRMAT]` ortografia”; caption IG „`[DE CONFIRMAT]` ortografia „Frizer Berry””; Verificare, rândul „Nuanțele”: „`[DE CONFIRMAT]` „Frizer Berry” (ortografie)”; „Actualizare nuanțe 2-4”: „Nuanțele sunt acum complete; rămâne doar ortografia”. Contrazic punctul 2 din „De confirmat”, care o dă CONFIRMATĂ. Regula: §1 Adevăr (marcajele să spună adevărul; Andreea nu mai e întrebată de ce a confirmat deja).
+3. **Anastasia: marcaje vechi contradictorii.** „De confirmat” pct. 1 („[DE CONFIRMAT] Stick-ul caramel… Dacă nu e ruj, se schimbă eticheta”), „Ce s-a schimbat în runda 2” („Ruj: Anastasia… rămâne `[DE CONFIRMAT]`… nu se publică slide 4 înainte de confirmare”) și „Verificare: … #8 (Anastasia) rămâne `[DE CONFIRMAT]`” sunt înlocuite de blocul „CONFIRMAT de Andreea (2026-09-30)” de la final (sursa reală: `produse_incercate.md`, „ultimul… = ruj Anastasia Beverly Hills (confirmat că e ruj)”). Fișierul se contrazice; scoate/taie cele vechi.
+4. **Fidelitate ambalaj, Anastasia (slide 4, `buze-09`).** Numele „ANASTASIA BEVERLY HILLS” de pe poză e pe **capacul separat** (auriu-roz, scris vertical), nu pe carcasa cu stick-ul. Promptul cere capacul exclus, dar permite numele „pe carcasă… dacă se poate reda”. Pe carcasa reală nu e scris nimic (doar un logo în relief). Risc: ChatGPT inventează text pe carcasă. Reparat prin formulare: „pe carcasa stick-ului nu apare niciun text; suprafață simplă, cu logo în relief discret”. (Mic, dar „interzice orice text inventat pe ambalaj” e regulă din 24.09.)
+5. **Gosh (slide 4): ambiguitate de capac.** Produsul e descris „cu capac în aceeași culoare” și așezat „cu capătul cu capac spre dreapta”, dar tot promptul zice „nu și capacul separat al creionului Gosh”. În poză, capacul e separat (lângă creion); risc de capac dublu sau fără. Clarifică: „creionul cu capacul pus, un singur capac, fără capac separat în cadru”. Varianta B spune „cu capacul pus” (consecvent cu asta).
+
+## Puncte verificate: trecute
+
+- **Numărători:** slide 2 = 22 (3+7+9+3) corect; slide 4 = 24 (3+7+6+5+3) corect; slide 5 = 30 (4+8+4+6+8) corect. Toate ≤ 30. **Rânduri ≤ 5** la fiecare (titlu + 3 + swipe/întrebare; slide 2: titlu, creion, ulei, nuanță, swipe). Risc de generare: slide 5 are pe un singur rând „Care combinație ai purta? Scrie numărul în comentarii ↓” (55 caractere) și „Creion: Longwear Matte Lip Definer, Bon Bon Blush” (50); cere verificare vizuală la încadrarea în 1/3; nu pică regula.
+- **Doar idei:** în textul publicabil (copertă, slide 2-5, caption IG/TikTok, alt text) nu apare „folosesc”, „port”, „a mea”, „combinația mea”, „din trusa mea”. Apar doar în tabelul de hook-uri nealese, în note meta și în citatele regulii. Hook ales „în trusă” se adresează cititoarei. Nicio frază la persoana I despre Andreea în textul publicabil, deci nimic de marcat cu sursă; `[DE APROBAT]` rămân doar formulările.
+- **Alt text:** 5/5 prezente, descriu imaginea, nuanțele coerente cu slide-urile, fără afirmații despre ea.
+- **Caption IG:** 4 propoziții, 2 emoji, 5 hashtag-uri, prima frază = hook (cuvinte-cheie), lista cu nuanțele la toate 4, fraza de trimitere la final. Nuanțele din caption = cele din `produse_incercate.md`. Caption TikTok: 2 propoziții, 4 hashtag-uri, fără comentariu fixat; **„Sunday Best – Surfaces”** aprobat: `preferinte.md` 30.09 („buze „Sunday Best” – Surfaces”).
+- **Nuanțe vs sursă:** London, Mango Passion Punch; Soft Brown, Peachy Nude, Rose Petal; Caramel Toffee, Warm Taupe, Mocha Magic; Bon Bon Blush, Twilight Pink, Frizer Berry = `produse_incercate.md` (30.09). „Bon Bon Blush” se citește și pe creionul din `buze-08`. Codul „SMLL33” și „01M3” nu sunt puse pe imagine.
+- **Upload-uri de referință:** slide 2 → `buze-07`, slide 3 → `buze-10`, slide 4 → `buze-09`, slide 5 → `buze-08`; identice în tabel și în promptul fiecărui slide; `buze-06` (selfie) exclus explicit; coperta = `andreea-referinta-fata.jpg`.
+- **„Ruj Anastasia” = stick:** confirmat de Andreea (`produse_incercate.md`: „ultimul (dreapta, stick caramel în carcasă aurie striată) = ruj Anastasia Beverly Hills (confirmat că e ruj)”). Eticheta „Ruj:” e deci corectă (vezi punctul 3 doar pentru marcajele vechi).
+- **„Creion 2 în 1: Gosh” față de ambalaj:** OK. Poza `buze-09` are „GOSH / LIP LINE’N COAT / 2 EN 1 CRAYON ET ROUGE À LÈVRES”; „2 în 1” și „creion” traduc exact „2 en 1 crayon”; ortografia „Line’n” e cea de pe ambalaj (nu „Liner’n”, cum e în knowledge). Nuanța „Caramel Toffee” e de la ea.
+- **Fidelitate celelalte ambalaje (poze văzute):** slide 2 NYX (corp negru, „NYX • PROFESSIONAL MAKEUP”, „Suède MATTE LIP LINER”, mină nude-maro, textul în franceză păstrat mărunt, capacul negru și produsul maro din dreapta excluse) și Gisou (sticlă ondulată, ulei portocaliu, capac roz pal) corecte. Slide 3: creion gri „ALiX AViEN PARIS”, tub Silky Care nude-piersică cu capăt plat striat, Matte Liquid Lipstick cu capac gri mat și lichid roz, capacul gri separat exclus: corecte. Slide 4: NL Beauty (tub mat-înghețat, lichid maro-vișiniu, capac auriu lung, „NL BEAUTY” vertical) corect. Slide 5: gloss NUO (capac/corp maro închis, logo auriu, degrade roz-mauve→caramel), ruj (carcasă aurie, bază crem geometrică, fără capac), creion crem cu capăt roz-mauve, cutia și capacul crem excluse: corecte.
+- **Interzicere cod/text inventat pe ambalaj (§4):** prezentă în toate 4 prompturile. „Nu schimba trăsăturile”, 4:5, „o singură imagine, nu colaj”, textura pielii: prezente pe copertă. Diacritice cu virguliță cerute peste tot.
+- **Haine/idee/hook:** kaki nefolosit anterior, trecut în `haine_folosite.md` (02.10); idee nouă; hook Adresare directă ≠ ultimele 2.
+- **Platforme:** TikTok + IG feed; fără Threads/Story/reel; fără Canva; fără comentariu fixat.
+- **Observație moștenită (nu blochează):** `hook-ales.md` conține încă „și” și „9 cuvinte / 52 caractere” (hook-ul livrat e „sau”, 10 cuvinte, 53 caractere); directorul confirmă retușul la aviz.
+
+## Lista frazelor la persoana I
+
+Nicio frază la persoana I în textul publicabil. `[DE APROBAT]` (formulări, nu fapte): hook-ul B retușat, „Care ți-ar plăcea?”, „Care combinație ai purta?”, „idei de combinații de buze”, fraza de trimitere, formulările cu nuanțe, haina kaki (aprobată deja 30.09).
+
+## Ce se repară pentru APROBAT (fără să rescriu eu)
+
+(1) slide 3 = 27 în ambele locuri; (2) scoate `[DE CONFIRMAT]` de la „Frizer Berry” (4 locuri) și „rămâne doar ortografia”; (3) taie marcajele vechi despre Anastasia; (4) text fără nume pe carcasa Anastasia; (5) un singur capac la Gosh. După asta: APROBAT, apoi corector-logică și aviz director.
