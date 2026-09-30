@@ -87,4 +87,35 @@ Sensul e corect; doar încarcă ochiul pe telefon. Reformulare opțională: „p
 - Notă internă, nu text public: antetul fișierului încă spune „draft, runda 3"; de actualizat de orchestrator când închide runda.
 
 ## Rezumat pentru orchestrator
-CLAR. Textele publicabile sunt coerente și complete. Opțional: R5-1 („Ultima categorie →" pe slide 4 → „Încă o categorie →") și R5-2 (paranteze imbricate în TikTok). Niciun fapt nou inventat.
+CLAR. Textele publicabile sunt coerente și complete. Opțional: R5-1 („Ultima categorie →” pe slide 4 → „Încă o categorie →”) și R5-2 (paranteze imbricate în TikTok). Niciun fapt nou inventat.
+
+---
+
+# Runda 6 (2026-09-30)
+
+Fișier citit: `2026-10-05-calendar-sephora.md`, textele publicabile, ca un străin care dă scroll: copertă, slide 2–5, caption IG, hashtag-uri, alt text 1–5, varianta TikTok. Motiv: din caption-ul IG a fost scoasă fraza „Calendarul l-am cumpărat de cum a apărut.” (decizia Andreei). Nimic rescris în fișierul de conținut; niciun fapt nou introdus.
+
+## VERDICT RUNDA 6: CLAR
+
+## Trecerea hook → „Pe categorii:” (caption IG)
+
+Text exact acum: „24 de produse în calendarul Sephora Favorites: ce e înăuntru.” / rând gol / „Pe categorii:” / cele 4 rânduri cu etichete.
+- Se leagă bine. Hook-ul promite „ce e înăuntru”, iar „Pe categorii:” răspunde direct la asta și anunță forma listei. Nimic nu rămâne agățat: nu există pronume sau trimitere care depindea de fraza scoasă („l-”, „Calendarul” erau doar în ea).
+- Ordinea cititorului: cifră (24) → ce e → cum e organizat (4 categorii, cum spune și coperta) → lista. Aritmetica se păstrează (6 + 6 + 7 + 5 = 24).
+- „Pe categorii:” e puțin telegrafic, dar tocmai fiindcă urmează imediat etichetele MAJUSCULE (SKINCARE: …), se înțelege din prima. Nu recomand nicio schimbare.
+- Caption-ul TikTok are aceeași construcție (titlu → „Pe categorii: …”) și se citește la fel de bine.
+- Caption-ul are acum 4 unități (hook, lista, întrebarea, trimiterea), în limita 3–5; întrebarea „Ce produs din tot calendarul ai încerca primul?” vine după listă, deci „tot calendarul” are ce să rezume. „Scrie-l” se leagă în continuare de „produs”.
+
+## Restul textelor publicabile (recitite)
+
+- Coperta („24 de produse în calendarul Sephora Favorites: ce e înăuntru.” + „4 categorii. Ce produs ai încerca primul?”), swipe-ul (Încă 3 → Încă 2 → Ultima → întrebarea), un singur nume per categorie și alt text 1–5 (Șase / Șase / Șapte / Cinci) sunt neschimbate și coerente. Nu există „de-asta/deci”, nu există contradicții între imagine și text.
+- Nu mai există nicio frază la persoana I în textele publicate. Niciun alt text nu depindea de faptul că Andreea „a cumpărat” calendarul (alt text 1 descrie doar ce se vede).
+- Română naturală, diacritice cu virguliță.
+
+## Observații (minore, nu blochează)
+
+- **R5-1 și R5-2 rămân opționale și neschimbate:** „Ultima categorie →” pe slide 4 (poate fi citit „asta e ultima”, deși e „Categoria 3”; alternativă: „Încă o categorie →”, dar forma actuală e aprobată de Andreea) și „Sephora (pudră)” / „Sephora (creion de buze)” în TikTok (alternativă: „pudra Sephora” / „creionul de buze Sephora”).
+- **Notă internă, nu text public:** antetul fișierului spune „draft, runda 7”, iar tabelul de hook-uri și rândul „Verificare” încă pomenesc că „B” (Am cumpărat calendarul…) și „F” rămân nefolosite; e corect, doar de ținut minte că B nu mai are legătură cu caption-ul. Linia „(fraza „Calendarul l-am cumpărat…” scoasă de Andreea 30.09)” din secțiunea Verificare e pusă într-o paranteză ciudată după punct; curățenie de redactare, nu ajunge la public.
+
+## Rezumat pentru orchestrator
+CLAR. Scoaterea frazei nu strică nimic: hook → „Pe categorii:” curge natural, fără trimiteri rămase în aer. Opțional rămân doar R5-1 și R5-2. Niciun fapt nou inventat.

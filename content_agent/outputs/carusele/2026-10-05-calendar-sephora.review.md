@@ -191,3 +191,29 @@ Minor (nu blochează): antetul (rând 3) spune „runda 5”, „Pasul următor�
 | „Ce produs … ai încerca primul?” / „trimite postarea prietenei…” | Copertă, slide 5, caption | adresări către public | [DE APROBAT] (marcat) |
 
 După reparațiile 1–3 (fără schimbări în textul publicabil): APROBAT fără altă rundă completă, cu recitirea punctuală a rândurilor 20, 24, 214 și a rândului din log.
+
+---
+
+# Runda 8 (recitire punctuală: rândurile 20, 24, 214, ultima intrare din `preferinte.md`, rândul 05.10 din log)
+
+## VERDICT: APROBAT
+
+Cele 3 puncte din runda 7 sunt rezolvate; niciun text publicabil nu s-a schimbat.
+
+1. **Hook B / F (rândurile 20, 24) — REZOLVAT.**
+   - Rând 20, B: „*(nefolosit; singura la persoana I; sursă `produse_incercate.md` r. 309, formulare [DE APROBAT])*”. Sursa există: r. 309, „L-am cumpărat de cum a apărut” (Andreea, 2026-09-30), fapt confirmat.
+   - Rând 24, F: „*(nefolosit; implică „cumpărat de ea”, [DE APROBAT])*”. Nu e la persoana I (formulare impersonală); faptul are aceeași sursă (r. 309); marcat [DE APROBAT].
+   - Ambele sunt „nefolosite”; textul publicabil (copertă, TikTok, alt text, caption) folosește doar hook A.
+2. **Rând 214 (Verificare) — REZOLVAT.** Nu mai spune „nu există fraze la persoana I” fără rezerve: precizează „în textele publicate” și listează B și F cu [DE APROBAT]; ștergerea frazei din caption e atribuită lui Andreea, 30.09. Fișierul nu se mai contrazice cu lista de hook-uri.
+3. **Decizia Andreei în sursă — REZOLVAT.** `preferinte.md`, ultima intrare: „[2026-09-30] [carusel calendar 05.10] — Andreea: „da fara fraza 3” → scoasă din caption fraza „Calendarul l-am cumpărat de cum a apărut.”; caption IG = hook, lista „Pe categorii:”, întrebarea, fraza de trimitere.” Corespunde cu rândul 188 (nota) și cu rândul 214. Data, citatul și efectul sunt consemnate.
+4. **Log, rândul 05.10 — REZOLVAT.** Status: „draft (runda 7: caption 4 unități, fără frază la persoana I (decizia Andreei); recitire corector + director în curs; așteaptă aprobarea Andreei; [DE CONFIRMAT] Rare Beauty tip, Huda variantă; [DE APROBAT] prefix „Categoria N:”, întrebarea pe slide 5)”. Sincron cu fișierul (24 = 6+6+7+5, hook A, întrebarea „tot calendarul”, fără comentariu fixat). Statusul „recitire în curs” e ok.
+
+## Fraze la persoana I (stare finală)
+| Frază | Unde | Sursă | Marcaj |
+|---|---|---|---|
+| — | Caption IG, TikTok, alt text, slide-uri | — | Nicio frază la persoana I în textele publicabile |
+| „Am cumpărat calendarul Sephora Favorites de cum a apărut.” | Doar hook B, nefolosit (rând 20) | `produse_incercate.md` r. 309 (Andreea, 2026-09-30) | fapt confirmat; formulare [DE APROBAT] |
+
+## Minor (nu blochează)
+- Rând 214 nu repetă sursa r. 309 (e dată la rândul 20) și „o pomenesc” e ușor ambiguu pentru F, care nu e la persoana I; cosmetic.
+- Avizul director și `.logica.md` mai citează fraza scoasă din caption; statusul din log spune deja că recitirea e în curs. De închis de orchestrator după recitirile corectorului și directorului.
