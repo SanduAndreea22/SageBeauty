@@ -127,3 +127,12 @@ Toate imaginile = **prompt ChatGPT complet** (fără Canva), câte o conversați
 - [x] Nimic nu se aplică fără aprobarea ei.
 
 **Pasul următor (unul singur):** dau brief-ul agentului de carusel (nu blochează nimic dintre `[DE CONFIRMAT]`: pe slide 4, „Rare Beauty” rămâne fără tip până confirmă), cu cerința de min. 5 hook-uri, ca să aleg eu hook-ul.
+
+## Câmpuri noi din curs (regulă aprobată de Andreea 2026-09-30, „fă reguli din toate”; adăugat la reverificarea draftului)
+
+- **Ce produce (rolul postării):** rol = „inventar de referință: ce e în calendar”; **o singură acțiune principală: răspunde la întrebare** („Ce produs din tot calendarul ai încerca primul?”). Întrebarea și fraza de trimitere (IG) rămân; nu se adaugă „salvează”, „urmărește” sau „intră pe Glow Diary”.
+- **Dovada de încredere:** niciuna — decizia Andreei (30.09: „fără fraza 3”, fraza „l-am cumpărat de cum a apărut” scoasă din text; fără persoana I). Faptul există (`produse_incercate.md` r. 309: cumpărat de ea, cu banii ei) și rămâne disponibil dacă vrea să-l pună înapoi.
+- **Îndoiala la care răspunde:** niciuna (textul nu poartă nicio afirmație despre ea; „e reclamă?” ar avea răspuns din fapt, dar nu e în text, deci nu se declară).
+- **Întrebarea precisă (educațional):** neaplicabil (listă/inventar, nu material educațional).
+- **Ce crede publicul acum → ce arătăm diferit:** „calendarul se cumpără pe încredere, lista nu e la îndemână” (din „Pentru cine”) → „lista completă, pe 4 categorii, cu produsele reale”.
+- **Re-hook:** „Încă 2 categorii →” de pe slide 3 (mijlocul) e re-hook-ul, exemplu în regulă; înlocuiește nota din „Test aprobat aplicat” („Re-hook la mijloc NU se aplică”). Încheierea = întrebarea de pe slide 5.

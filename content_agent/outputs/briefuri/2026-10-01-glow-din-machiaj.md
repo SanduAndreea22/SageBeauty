@@ -146,3 +146,12 @@ Executantul scrie textele și prompturile. **Compoziții diferite:** față → 
 - [ ] Nimic nu se execută fără poza de grup a produselor.
 
 **Pasul următor (unul singur):** Andreea trimite poza de grup a celor 5 produse (de acasă); după aceea dau brief-ul agentului de carusel.
+
+## Câmpuri noi din curs (regulă aprobată de Andreea 2026-09-30, „fă reguli din toate”; adăugat la reverificarea draftului)
+
+- **Ce produce (rolul postării):** rol = „rețetă de machiaj în ordine, de văzut și de comentat”; **o singură acțiune principală: răspunde la întrebare** („Care e primul produs pe care îl pui pentru un machiaj glowy?”, cu un produs ca răspuns). Întrebarea și fraza de trimitere (IG) rămân; nu se adaugă „salvează”, „urmărește” sau „intră pe Glow Diary”.
+- **Dovada de încredere:** produsele ei reale, în ordinea rutinei ei, și rezultatul spus de ea („glow cum îmi place mie”, `produse_incercate.md`, 2026-09-30; notele ei: „acel glow intens pe care îl caut”); contul nu are sponsorizări (`brand.md`). Nu se scrie în text „cu banii mei” (neconfirmat pentru cele 5 produse).
+- **Îndoiala la care răspunde:** niciuna. Fapt disponibil, dar neintrodus în draft: fără sponsorizări (`brand.md`); nu se adaugă în text fără decizia Andreei.
+- **Întrebarea precisă (educațional):** neaplicabil (postare de rutină, nu educațională).
+- **Ce crede publicul acum → ce arătăm diferit:** „glow = un iluminator bun” → „la mine glow-ul e o ordine de 5 produse, care începe cu un ser” `[DE APROBAT]` (formularea e a mea; ordinea și produsele sunt ale ei).
+- **Re-hook:** slide 2 „Rezultatul urmează →” livrat pe slide 3 (rezultatul pe față); încheierea = întrebarea de pe slide 4.

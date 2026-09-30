@@ -94,3 +94,12 @@ Poză REALĂ a ei (nu prompt ChatGPT, nu AI, nu Canva). Nu apare fața ei (deci 
 
 Platforme: Instagram feed + TikTok photo mode.
 Pasul următor: dau brief-ul agentului de postare (cu pantera ca poză, rezerva interior), iar Andreea confirmă poza înainte de scris?
+
+## Câmpuri noi din curs (regulă aprobată de Andreea 2026-09-30, „fă reguli din toate”; adăugat la reverificarea draftului)
+
+- **Ce produce (rolul postării):** rol = „o arată pe Andreea ca om, nu doar ca beauty”; **o singură acțiune principală: răspunde la întrebare** (un loc din București). Întrebarea și fraza de trimitere rămân; nicio altă cerere.
+- **Dovada de încredere:** poză reală, făcută de ea, și faptele spuse de ea despre Kong (merge acolo cu prietenii, îi place atmosfera; `despre_mine.md`, 29.09). Nu e dovadă de tip „testat/cu banii mei”: postarea nu recomandă nimic.
+- **Îndoiala la care răspunde:** niciuna (nu există fapt; nu se inventează).
+- **Întrebarea precisă (educațional):** neaplicabil (postare personală).
+- **Ce crede publicul acum → ce arătăm diferit:** neaplicabil (postare personală, fără mesaj de corectat).
+- **Re-hook / încheiere:** re-hook neaplicabil (o poză, nu carusel); încheierea = întrebarea cu nume de loc. Fără expertiză pretinsă (nu se spune „recomand”/„merită”).

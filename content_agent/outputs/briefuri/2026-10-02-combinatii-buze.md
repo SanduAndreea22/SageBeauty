@@ -142,3 +142,12 @@ Poza NUO a venit (`buze-05`, `buze-06`): trio-ul e identificat. **Rămâne doar:
 - [x] Nimic nu se aplică fără aprobarea ei.
 
 **Pasul următor (unul singur):** dau brief-ul agentului de carusel (poze NUO primite; nuanțele nu blochează nimic), cu hook A și formularea „o folosesc și eu” la maro `[DE APROBAT]` de Andreea.
+
+## Câmpuri noi din curs (regulă aprobată de Andreea 2026-09-30, „fă reguli din toate”; adăugat la reverificarea draftului)
+
+- **Ce produce (rolul postării):** rol = „referință cu idei de combinații de buze”; **o singură acțiune principală: răspunde la întrebare** („Care combinație ai purta? Scrie numărul în comentarii.”). Întrebarea și fraza de trimitere (IG) rămân; nu se adaugă „salvează”, „urmărește” sau „intră pe Glow Diary”.
+- **Dovada de încredere:** niciuna — decizia Andreei (30.09: „vreau doar idei, fără să scriem dacă folosesc sau nu”; fără persoana I).
+- **Îndoiala la care răspunde:** niciuna (nu există fapt pe care textul să-l folosească; faptele despre ce folosește ea nu se scriu, la cererea ei).
+- **Întrebarea precisă (educațional):** neaplicabil (idei de combinații, nu material educațional).
+- **Ce crede publicul acum → ce arătăm diferit:** „nu știu ce merge cu ce la buze” → „4 combinații gata făcute, creion + ruj/gloss, ca idei” (problema din „Pentru cine”).
+- **Re-hook:** regula din curs **înlocuiește** nota din secțiunea „Format” („Re-hook la mijloc NU se aplică”): „Încă 2 combinații →” de pe slide 3 (mijlocul) e re-hook-ul, exemplu în regulă; încheierea = întrebarea cu numărul de pe slide 5.

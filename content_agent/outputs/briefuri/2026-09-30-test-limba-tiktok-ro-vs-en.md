@@ -140,3 +140,13 @@ Măsurătorile de 48h pentru skincare (02.10), glow (03.10) și Collab YSL (01.1
 2. **Instagram:** calendarul rămâne în română pe IG (cum ai aprobat) și facem **2 coperte** (RO + EN), sau îl postăm în engleză și pe IG (1 copertă, dar schimbăm ce ai aprobat)?
 
 **Pasul următor:** aprobi perechea buze (RO) + calendar (EN pe TikTok), ca să dau brief-ul agentului-carusel?
+
+## Câmpuri noi din curs (regulă aprobată de Andreea 2026-09-30, „fă reguli din toate”; adăugat la reverificarea draftului EN)
+
+Se aplică variantei EN a calendarului (`outputs/carusele/2026-10-05-calendar-sephora-EN-tiktok.md`); perechea RO (buze) are câmpurile în brief-ul ei.
+- **Ce produce (rolul postării):** rol = „inventar de referință, în engleză”; **o singură acțiune principală: răspunde la întrebare** („Which product would you try first?” / pe slide 5 „…from the whole calendar…”). Nicio altă cerere; pe TikTok nu există frază de trimitere în caption.
+- **Dovada de încredere:** niciuna — decizia Andreei (fără persoana I în calendar; brief §3 „nu se adaugă niciuna în EN”).
+- **Îndoiala la care răspunde:** niciuna (nu există fapt folosit în text).
+- **Întrebarea precisă (educațional):** neaplicabil.
+- **Ce crede publicul acum → ce arătăm diferit:** ca în RO (lista completă, pe 4 categorii); variabila testului e limba, nu mesajul.
+- **Re-hook:** „2 more categories →” pe slide 3 (mijlocul); încheierea = întrebarea de pe slide 5.

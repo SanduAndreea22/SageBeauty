@@ -168,7 +168,7 @@ Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine):
 - **Cuvinte pe slide** (convenție unică: cifrele „1-4” se numără ca cuvânt, săgețile „→ ↓” nu): copertă 10 + 3; slide 2 = 18; slide 3 = 27; slide 4 = 17; slide 5 = 28. Toate ≤ 28-30, text ≤ 1/3 din imagine. Varianta B are exact aceleași texte.
 - **Vizual:** o singură față (doar coperta), haină nouă kaki-măsliniu (nefolosită), fundal nou (lemn de nuc estompat, față de peretele crem-bej de pe 30.09); compoziții diferite (prim-plan → 45° → flat lay pe textil → frontal la nivelul ochilor → flat lay pe piatră; slide 3 și 5 sunt ambele flat lay de sus, dar cu suprafețe diferite, textil vs piatră, și cu slide 4 între ele); produse reale, descrise după pozele din `knowledge/poze/buze/`, cu interdicție de coduri/texte inventate, cod de bare Alix Avien exclus, fără fundalul pozelor, fără mâini; fără produse pe buze; 4:5, „o singură imagine, nu colaj”, realism cerut, lumină caldă, accent terracotta.
 - **Diacritice** cu virguliță cerute explicit în fiecare prompt (regula rămasă din 30.09); 5 hashtag-uri IG, 4 TikTok; 2 emoji în caption IG.
-- **Abateri față de regulile standard de carusel (din brief):** 5 slide-uri în loc de 6-10, fără „greșit vs corect”, fără rezumat separat, fără re-hook la mijloc (cerința ei: max 4-5; motivul de swipe e deja în structură).
+- **Abateri față de regulile standard de carusel (din brief):** 5 slide-uri în loc de 6-10, fără „greșit vs corect”, fără rezumat separat, re-hook la mijloc = rândul de swipe „Încă 2 combinații →” de pe slide 3 (regula nouă din curs, 30.09; nu e abatere) (cerința ei: max 4-5).
 - **Platforme:** TikTok + Instagram feed; fără Threads, fără Story, fără reel.
 
 **De confirmat / de aprobat (pentru Andreea, prin director):**
