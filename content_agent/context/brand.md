@@ -57,11 +57,16 @@ Nespecificat — nu e relevant pentru continut deocamdata.
 
 ## Bio nou — APROBAT de Andreea (2026-09-29, dupa cursul „formula unui bio clar”)
 
-- **Instagram (andreea.sandu22)** — nume „Andreea | beauty fără filtru” (pus deja de ea); bio:
-  > Testez machiaj și skincare cu banii mei și îți spun sincer ce merită 💄
-  > Fără sponsorizări, doar păreri reale
+- **Instagram (andreea.sandu22)** — nume „Andreea | beauty fără filtru” (pus deja de ea); bio **actualizat 2026-09-30**
+  (varianta B, aleasă de Andreea pentru obiectivul pachete PR; categoria profilului: „Creator digital”):
+  > Testez machiaj și skincare și îți spun sincer ce merită 💄
+  > Fără colaborări plătite, doar păreri reale
+  > 📩 PR: DM
   > 👇 Notele complete pe Glow Diary
   + link glowdiary.pythonanywhere.com
+  De ce: „fără colaborări plătite” rămâne adevărat și când primește pachete PR (cadou ≠ colaborare plătită); „📩 PR: DM”
+  arată brandurilor că pot scrie. Recomandat și butonul de contact (email) din setările profilului.
+  *(Versiunea anterioară, 29.09: „…cu banii mei…” / „Fără sponsorizări, doar păreri reale”.)*
 - **TikTok (@andreea.sandu22)** — bio (link-urile nu sunt inca disponibile pe TikTok):
   > Machiaj testat pe bune, fără sponsorizări 💄 Drumuri și gânduri
   > IG: andreea.sandu22
