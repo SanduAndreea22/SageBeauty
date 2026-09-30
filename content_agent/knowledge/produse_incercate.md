@@ -278,3 +278,23 @@ Poze: `poze/buze/2026-09-30-buze-01..04-*.jpg`. Ce se citește pe ambalaje (ce n
 - **Combinații buze — ce FOLOSEȘTE ea (Andreea, 2026-09-30):** „Maro: Sephora Molasses 15 + gloss NL Beauty maro + ruj Anastasia… și asta o mai folosesc” → combinația maro o poartă chiar ea (fapt confirmat; nuanța rujului Anastasia = `[DE CONFIRMAT]`). Mai are **încă o combinație cu Alix Avien** (produsele exacte = `[DE CONFIRMAT]`: creion gri Alix Avien, Matte Liquid Lipstick roz, Silky Care Lip Gloss). Celelalte combinații (caramel, roz intens Douglas + Alix Avien, trio NUO) rămân „idei”, dacă nu spune altfel.
 - **Combinația Alix Avien (Andreea, 2026-09-30):** **creion gri Alix Avien + ruj lichid roz Alix Avien (Matte Liquid Lipstick) + Alix Avien Silky Care Lip Gloss** — o combinație a ei („mai am unul cu Alix Avien”). Ea înlocuiește „roz intens Douglas + Alix Avien” din lista de combinații. Combinații finale vineri 02.10: (1) Caramel [idee]: NYX + Gisou; (2) Alix Avien [a ei]; (3) Maro [a ei]: Sephora Molasses 15 + NL Beauty gloss + Anastasia; (4) Trio NUO [set]. Notă: „creion gri” = culoarea corpului creionului, nuanța de pe buze nu se vede din poze `[DE CONFIRMAT]`.
 - **Poza `buze-03` — identificat de Andreea (2026-09-30):** stânga = **Tarte** gloss (ok); mijloc = **ruj Charlotte Tilbury**; ultimul (dreapta, stick caramel în carcasă aurie striată) = **ruj Anastasia Beverly Hills** (confirmat că e ruj).
+
+## Calendar Sephora — conținut primit (Andreea, 2026-09-30: „Calendar sephora”; poze: `poze/sephora-calendar/2026-09-30-calendar-sephora-01..16.jpg`)
+Fără păreri de la ea încă; nimic testat/notat. Ce se citește pe ambalaje:
+1. **Glowery Daily Dew** — Tiger Grass Glow Serum („Sérum booster d’éclat”), 30 ml; niacinamidă, glicerină, centella asiatica.
+2. **Tarte Tartelette XL Tubing Mascara**, black, 8 ml.
+3. **Sol de Janeiro Cheirosa 91** — Perfume Mist.
+4. **Laneige Bouncy & Firm Sleeping Mask**, 25 ml.
+5. **Sephora 12HR Setting & Mattifying Powder**, „universal”, 8 g.
+6. **Huda Beauty Easy Blur Primer**, 30 ml (silicone-free smoothing primer). *(Are deja un primer Huda Easy Blur, notat 7–8/10 — nu se confundă cele două.)*
+7. **Rare Beauty** — tub roz cu capac argintiu; ce produs e = `[DE CONFIRMAT]` (nu se citește).
+8. **Gisou Honey Milk 5-in-1 Styling Cream**, 50 ml.
+9. **Kosas Lip Pulse** — Glassy Lip Plumper, 2,5 ml (plic).
+10. **Summer Fridays Pink Dew Gel Cleanser**, 50 ml. *(Are deja Pink Dew, folosit aproape zilnic.)*
+11. **BYOMA Bio-Collagen Radiance Facial Mask**, 60 ml.
+12. **Drunk Elephant B-Goldi Bright Drops**, 30 ml (5% niacinamidă, acid galic diglucozil).
+13. **Sephora Lip Tint Felt Liner** (creion/felt liner de buze, nuanță maro-roz).
+14. **Aestura Atobarrier365 Cream**, 20 ml.
+15. **Invisibobble** — clamă de păr Premium Collection (negru cu sclipici).
+16. **Rituals The Ritual of Yozakura** — Nourishing Body Lotion Mousse, 150 ml.
+Cum a fost primit (cumpărat / primit) și dacă e „calendarul GoodieBox” sau alt calendar Sephora = `[DE CONFIRMAT]`; nimic despre asta nu se scrie.
