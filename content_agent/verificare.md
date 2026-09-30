@@ -70,6 +70,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
       de referinta) — niciun produs cosmetic generic fara brand; lipseste unul → intrebi. *(2026-09-25.)*
 - [ ] **Fiecare imagine e un prompt complet pentru ChatGPT** — niciun `[POZA MEA]`, nicio cerere ca
       Andreea sa fotografieze ceva. *(2026-09-24: "vreau prompturi pentru ChatGPT, nu fac eu nimic".)*
+      **Excepție:** Varianta B (ghid de fotografiat produse reale, cu text pus în editorul nativ TikTok/Instagram, fără Canva) e permisă pe slide-urile cu produse, cerută de Andreea 2026-09-30 („aș pune poze cu produsele mele reale… vedem”); se livrează alături de varianta A (prompt ChatGPT), nu în locul ei.
 
 ## 5. Reel / Stories
 
