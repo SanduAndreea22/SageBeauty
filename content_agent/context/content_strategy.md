@@ -219,8 +219,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   - **Context obligatoriu:** Punctul de plecare → Ce a aplicat concret → Ce s-a schimbat observabil → În cât timp. Fără
     perioadă sau rezultat real, nu e postare de Dovadă.
   - **Povestea proprie ca dovadă:** situația inițială → decizia → ce a aplicat → rezultatul observat → ce a învățat.
-  - **Dovada vizuală = doar poze/capturi reale ale ei.** O imagine generată cu AI poate ilustra, dar **nu se prezintă
-    niciodată ca rezultatul ei** (nici înainte/după, nici „pielea mea după o lună”).
+  - **Dovada vizuală = poze/capturi reale ale ei când e vorba de dovadă.** Nu se prezintă poze false drept rezultat real (înainte/după, „pielea mea după o lună”, rezultate de vânzări). **Clarificare Andreea (2026-09-30):** regula din curs privește dovada/rezultatele false, nu toate imaginile AI; imaginile AI de stil/atmosferă cu ea sunt ok, fără mențiune „ilustrație AI”.
 
 ## Cum genereaza agentul un plan nou
 
