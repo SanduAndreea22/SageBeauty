@@ -128,3 +128,26 @@ Cele două puncte sunt de formulare; după ce sunt aplicate, verdictul devine AP
 
 ## După reparație
 Editare de o propoziție (rând 243, + opțional rândul 245); apoi APROBAT fără altă rundă (recitire punctuală a rândului 243), apoi corector-logica și aviz director.
+
+---
+
+# Runda 6 (recitire punctuală: „exact”/„complet” despre numele produselor + rândul 05.10 din log)
+
+## VERDICT: APROBAT
+
+## Căutare „exact”/„complet” în `2026-10-05-calendar-sephora.md` (toate aparițiile)
+- Rând 243 (runda 3, punctul 3), cel picat în runda 5: acum „nume ca pe ambalaj / din sursă în caption IG (prescurtări ușoare la Glow Recipe, Rituals, One/Size `[DE APROBAT]`)”. Reparat, nu mai contrazice caption-ul.
+- Rândurile 7, 188, 222, 233: „în forma de pe ambalaj / ca pe ambalaj, cu prescurtări ușoare la Glow Recipe, Rituals, One/Size `[DE APROBAT]`”. Consecvent cu caption-ul.
+- Rând 194 (TikTok): „mărcile, nu numele complete” descrie corect TikTok-ul; „lista completă” = se poate copia din caption IG, fără pretenția de nume neprescurtate.
+- Rândurile 221 și 226: „lista completă a celor 24” = toate cele 24 de produse sunt numite (număr, nu formă de nume). Nu contrazice prescurtările.
+- Rândurile 62, 230, 231, 232: „numele exact” doar la Huda / Rare Beauty, marcate `[DE CONFIRMAT]`. OK.
+- Rândurile 15, 70–73, 96–150, 166, 170, 214: „exact” / „complet” la hook, prompturi (text în imagine, „exact o dată”, „prompt complet”, „formularea exactă”). Nu privesc numele produselor din caption.
+- Nicio apariție care să pretindă „nume exacte / complete” pentru cele 24 de produse.
+
+## Rândul 05.10 din `outputs/log.md` (rând 24)
+Sincron cu fișierul: 24 = 6 + 6 + 7 + 5, hook A, întrebarea „tot calendarul” (pe imagine `[DE APROBAT]`), fără preț, fără comentariu fixat, status „draft … așteaptă aprobarea Andreei”, `[DE CONFIRMAT]` Rare Beauty / Huda, `[DE APROBAT]` prefix și întrebare. Nu conține „exact”/„complet” despre nume. Minor, cosmetic (nu blochează): rândul zice „runda 3” și „verificat runda 4”; poate fi ridicat la „runda 6” la următoarea editare.
+
+## Persoana I
+Neschimbat: singura frază „Calendarul l-am cumpărat de cum a apărut.” (sursă `produse_incercate.md`, Andreea 30.09; formularea `[DE APROBAT]`).
+
+Rest: aprobat în runda 5, neverificat din nou. Urmează corector-logica și aviz director.
