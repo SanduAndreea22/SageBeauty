@@ -1,11 +1,11 @@
 > Item: Lu 05.10.2026, „Ce am găsit în calendar” (Sephora Favorites, cumpărat de ea), după brief-ul `outputs/briefuri/2026-10-05-calendar-sephora.md` (citit integral, inclusiv „De la Andreea”), avizul directorului `2026-10-05-calendar-sephora.hook-ales.md` și **structura nouă cerută de Andreea (30.09, `preferinte.md`): „doar titlu… primul poza e ok… după punem doar titlu, produsele de skincare, ș.a.m.d.”**
 > **Platforme: TikTok (photo mode) + Instagram feed.** Fără Threads, fără Story, fără reel. **Fără Canva.** **Fără comentariu fixat pe TikTok.**
-> **Status: draft, runda 3** (după `.review.md` RESPINS, `.logica.md` NECLAR ușor și `.aviz.md` DA; structură nouă: slide-urile 2–5 au doar titlul categoriei (+ swipe minimal `[DE APROBAT]`); lista celor 24 de nume a trecut în caption; **varianta B = poze reale e prima, A = prompt ChatGPT e secundară**). Urmează: corector-logica + verificator + aviz director. Fapte doar din `knowledge/produse_incercate.md` („Calendar Sephora”, incl. clarificările din 30.09) și din pozele `knowledge/poze/sephora-calendar/` (`-01..-33`). Fără note, păreri, „am încercat”, prețuri, efecte, comparații.
+> **Status: draft, runda 3** (după `.review.md` RESPINS, `.logica.md` NECLAR ușor și `.aviz.md` DA; structură nouă: slide-urile 2–5 au doar titlul categoriei + swipe minimal, **aprobat de Andreea 30.09 („Păstrează swipe-ul”)**; lista celor 24 de nume a trecut în caption; **varianta B = poze reale e prima, A = prompt ChatGPT e secundară**). Urmează: corector-logica + verificator + aviz director. Fapte doar din `knowledge/produse_incercate.md` („Calendar Sephora”, incl. clarificările din 30.09) și din pozele `knowledge/poze/sephora-calendar/` (`-01..-33`). Fără note, păreri, „am încercat”, prețuri, efecte, comparații.
 
 CARUSEL: „Ce am găsit în calendar” (5 slide-uri) — MESAJ PRINCIPAL: Iată ce e în calendarul Sephora Favorites, pe categorii (l-am cumpărat de cum a apărut).
 
-**Structura (după Andreea):** slide 1 = coperta cu fața ei (rămâne, „primul poza e ok”); slide 2–5 = **doar titlul categoriei (+ swipe minimal `[DE APROBAT]`) + produsele reale în poză, fără liste de nume pe imagine**. Numele complete ale celor 24 de produse sunt în caption (IG; TikTok are mărcile).
-Cuvintele-fir ale setului: **„calendar”** (copertă, întrebare) + **„Categoria N: …”** (prefix `[DE APROBAT]`; varianta strictă = doar „Skincare”, „Măști, păr și corp”, „Machiaj”, „Buze și parfum”) + „Încă N categorii →” / „Ultima categorie →” (swipe minimal `[DE APROBAT]`; varianta strictă = fără el).
+**Structura (după Andreea):** slide 1 = coperta cu fața ei (rămâne, „primul poza e ok”); slide 2–5 = **doar titlul categoriei + swipe minimal (aprobat de Andreea 30.09) + produsele reale în poză, fără liste de nume pe imagine**. Numele complete ale celor 24 de produse sunt în caption (IG; TikTok are mărcile).
+Cuvintele-fir ale setului: **„calendar”** (copertă, întrebare) + **„Categoria N: …”** (prefix, **aprobat de Andreea 30.09**) + „Încă N categorii →” / „Ultima categorie →” (swipe minimal, **aprobat de Andreea 30.09: „Păstrează swipe-ul”**).
 Întrebarea finală: **„Ce produs din tot calendarul ai încerca primul?”** (în caption și, `[DE APROBAT]`, pe slide 5 ca al doilea rând sub titlu; „tot” ca să nu pară că se referă doar la buze și parfum). Pe copertă, varianta scurtă „Ce produs ai încerca primul?”. Decizia „pe imagine sau doar în caption” = Andreea; dacă nu vrea pe imagine, slide 5 rămâne doar „Categoria 4: Buze și parfum”. Nu apare pe slide 2–4. Nu promite că ea testează ceva.
 
 ---
@@ -76,9 +76,9 @@ Text pe imagine: „24 de produse în calendarul Sephora Favorites: ce e înăun
 
 ---
 
-## Slide-urile 2–5 — doar titlul categoriei (+ swipe minimal `[DE APROBAT]`); produsele reale în poză
+## Slide-urile 2–5 — doar titlul categoriei + swipe minimal (aprobat de Andreea 30.09); produsele reale în poză
 
-**Regulă comună (Andreea, 30.09: „doar titlu”):** pe imagine apare titlul categoriei, **fără liste de nume**. **Abatere de la „doar titlu” (`[DE APROBAT]`, decide Andreea):** (a) prefixul „Categoria N:” (varianta strictă: doar „Skincare”, „Măști, păr și corp”, „Machiaj”, „Buze și parfum”); (b) rândul mic „Încă 3 categorii →” / „Încă 2 categorii →” / „Ultima categorie →” (varianta strictă: fără el; îl păstrez pentru motivul de swipe și pentru firul „4 categorii” de pe copertă); (c) întrebarea pe slide 5 (varianta strictă: doar în caption și pe copertă). Dacă Andreea alege varianta strictă, se scot doar aceste rânduri; nu se schimbă nimic altceva.  numele produselor sunt doar pe ambalajele din poză, în caption și în alt text. **Varianta B (poze reale) e cea preferată acum**, pentru ortografia mărcilor (numele de pe ambalaje sunt reale, nu redate de ChatGPT); **A (prompt ChatGPT) e secundară**, doar dacă ea vrea.
+**Regulă comună (Andreea, 30.09: „doar titlu”, apoi „Păstrează swipe-ul”):** pe imagine apare titlul categoriei („Categoria N: …”) și rândul mic de swipe („Încă 3 categorii →” / „Încă 2 categorii →” / „Ultima categorie →”), **ambele aprobate de Andreea**, **fără liste de nume**. Singura abatere rămasă de decis: întrebarea pe slide 5 (`[DE APROBAT]`; varianta strictă: doar în caption și pe copertă, atunci slide 5 = doar „Categoria 4: Buze și parfum”).  numele produselor sunt doar pe ambalajele din poză, în caption și în alt text. **Varianta B (poze reale) e cea preferată acum**, pentru ortografia mărcilor (numele de pe ambalaje sunt reale, nu redate de ChatGPT); **A (prompt ChatGPT) e secundară**, doar dacă ea vrea.
 
 **Titluri (textul de pus pe slide):**
 
@@ -173,28 +173,38 @@ Prompturile A sunt **complete**, gata de lipit într-o conversație nouă, după
 
 ---
 
-CAPTION (Instagram) — HOOK: A, ales de director (**lista completă a celor 24, pe categorii, într-o singură propoziție-listă**):
-24 de produse în calendarul Sephora Favorites: ce e înăuntru. Calendarul l-am cumpărat de cum a apărut. Skincare: Glowery Daily Dew Tiger Grass Glow Serum, Drunk Elephant B-Goldi Bright Drops, Glow Recipe Watermelon duo (Dew Drops + Toner), Tatcha The Dewy Skin Cream, Aestura Atobarrier365 Cream, Summer Fridays Pink Dew Gel Cleanser; măști, păr și corp: Laneige Bouncy & Firm Sleeping Mask, BYOMA Bio-Collagen Radiance Facial Mask, Gisou Honey Milk 5-in-1 Styling Cream, Color Wow Dreaming, Rituals The Ritual of Yozakura Body Lotion Mousse, o clamă de păr Invisibobble; machiaj: Huda Beauty Easy Blur Primer, Sephora 12HR Setting Powder, Merit Flush Balm, Rare Beauty, Tarte Tartelette XL Tubing Mascara, Makeup By Mario Master Mattes, One/Size On ’Til Dawn Setting Spray; buze și parfum: Kosas Lip Pulse, Sephora Lip Tint Felt Liner, Haus Labs Atomic Shake Lip Lacquer, Sol de Janeiro Cheirosa 91, Phlur Vanilla Skin 🤍. Ce produs din calendar ai încerca primul? Scrie-l în comentarii 👇 și trimite postarea prietenei care se gândește să-și ia un calendar de beauty.
-*(6 propoziții: hook; faptul confirmat, imediat după hook; lista pe categorii (6 + 6 + 7 + 5 = 24, duo Glow Recipe = 1) cu numele produselor; întrebarea; „Scrie-l în comentarii”; trimiterea. 2 emoji. Fără preț, note, efecte sau promisiuni; „Rare Beauty” fără tip = `[DE CONFIRMAT]`; fără nuanțe. „Calendarul l-am cumpărat de cum a apărut” = Andreea 30.09 (forma „Calendarul l-am…”, nu „L-am…”, ca să fie clar la ce se referă „l-”); formularea `[DE APROBAT]`.)*
+CAPTION (Instagram) — HOOK: A, ales de director (**lista celor 24, pe categorii, fiecare categorie pe rând propriu, cu etichetă MAJUSCULE**; rândurile goale și rândurile noi se pun la copiere):
+```
+24 de produse în calendarul Sephora Favorites: ce e înăuntru. Calendarul l-am cumpărat de cum a apărut.
+
+Pe categorii:
+SKINCARE: Glowery Daily Dew Tiger Grass Glow Serum, Drunk Elephant B-Goldi Bright Drops, Glow Recipe Watermelon Glow Dew Drops + Toner (duo), Tatcha The Dewy Skin Cream, Aestura Atobarrier365 Cream, Summer Fridays Pink Dew Gel Cleanser.
+MĂȘTI, PĂR ȘI CORP: Laneige Bouncy & Firm Sleeping Mask, BYOMA Bio-Collagen Radiance Facial Mask, Gisou Honey Milk 5-in-1 Styling Cream, Color Wow Dreaming, Rituals The Ritual of Yozakura Body Lotion Mousse, o clamă de păr Invisibobble.
+MACHIAJ: Huda Beauty Easy Blur Primer, Sephora 12HR Setting & Mattifying Powder, Merit Flush Balm, Rare Beauty, Tarte Tartelette XL Tubing Mascara, Makeup By Mario Master Mattes The Neutrals, One/Size On ’Til Dawn Setting Spray.
+BUZE ȘI PARFUM: Kosas Lip Pulse, Sephora Lip Tint Felt Liner, Haus Labs by Lady Gaga Atomic Shake Lip Lacquer, Sol de Janeiro Cheirosa 91, Phlur Vanilla Skin 🤍
+
+Ce produs din tot calendarul ai încerca primul? Scrie-l în comentarii 👇 și trimite postarea prietenei care se gândește să-și ia un calendar de beauty.
+```
+*(Numărătoare propoziții: (1) hook; (2) „Calendarul l-am cumpărat de cum a apărut.”; (3) lista „Pe categorii:” cu cele 4 rânduri, o singură unitate-listă (nu propoziții de sine stătătoare, 6 + 6 + 7 + 5 = 24 de produse, duo Glow Recipe = 1); (4) întrebarea; (5) „Scrie-l în comentarii 👇 și trimite postarea…” (o propoziție cu „și”). **Total 5 unități, în limita 3–5.** 2 emoji. Fără preț, note, efecte sau promisiuni; „Rare Beauty” fără tip = `[DE CONFIRMAT]`; fără nuanțe. Numele produselor exact ca în `produse_incercate.md`. „Calendarul l-am cumpărat de cum a apărut” = Andreea 30.09 (forma „Calendarul l-am…”, ca să fie clar la ce se referă „l-”); formularea `[DE APROBAT]`.)*
 
 HASHTAG-URI: #sephorafavorites #calendarbeauty #sephora #skincare #makeupromania
 
 VARIANTA TIKTOK (aceleași imagini, photo mode):
 Titlu: 24 de produse în calendarul Sephora Favorites: ce e înăuntru. `[DE APROBAT]` *(HOOK A, ales de director; identic cu coperta; 61 de caractere; fără emoji)*
-Caption: Ce e în calendarul Sephora Favorites, pe categorii: skincare (Glowery, Drunk Elephant, Glow Recipe, Tatcha, Aestura, Summer Fridays), măști, păr și corp (Laneige, BYOMA, Gisou, Color Wow, Rituals, Invisibobble), machiaj (Huda Beauty, Sephora, Merit, Rare Beauty, Tarte, Makeup By Mario, One/Size), buze și parfum (Kosas, Sephora, Haus Labs, Sol de Janeiro, Phlur). Ce produs din calendar ai încerca primul? *(2 propoziții; mărcile, nu numele complete, ca să încapă și să se citească; numele complete: caption IG. Dacă directorul vrea lista completă și pe TikTok, se copiază din caption-ul IG: TikTok permite caption lung.)*
+Caption: Pe categorii: skincare (Glowery, Drunk Elephant, Glow Recipe, Tatcha, Aestura, Summer Fridays), măști, păr și corp (Laneige, BYOMA, Gisou, Color Wow, Rituals, Invisibobble), machiaj (Huda Beauty, Sephora (pudră), Merit, Rare Beauty, Tarte, Makeup By Mario, One/Size), buze și parfum (Kosas, Sephora (creion de buze), Haus Labs, Sol de Janeiro, Phlur). Ce produs din tot calendarul ai încerca primul? *(2 propoziții; începe cu „Pe categorii:”, fără să repete titlul; mărcile, nu numele complete, ca să încapă; „Sephora (pudră)” / „Sephora (creion de buze)” ca să nu pară o repetiție (rândurile 5 și felt liner din `produse_incercate.md`); numele complete: caption IG. Dacă directorul vrea lista completă și pe TikTok, se copiază din caption-ul IG.)*
 Hashtag-uri: #sephorafavorites #calendarbeauty #sephora #beautytok
 Sunet: calm, în trend, volum mic; nu un titlu anume
 Comentariu fixat: NU (Andreea, 2026-09-30: „nu vreau comentarii de fixat”).
 
 INSTAGRAM — CREȘTERE (plan aprobat 2026-09-29):
 Prima frază din caption: „24 de produse în calendarul Sephora Favorites: ce e înăuntru.” `[DE APROBAT]` (HOOK A, ales de director) — cuvinte-cheie: calendarul Sephora Favorites, produse, „calendar de beauty” (în trimitere) și mărcile reale în lista din caption.
-Fraza de trimitere (la final, după întrebare): „Trimite postarea prietenei care se gândește să-și ia un calendar de beauty.” `[DE APROBAT]` (cere trimiterea, nu cumpărarea).
+Fraza de trimitere (la final, după întrebare, în aceeași propoziție cu „Scrie-l în comentarii”): „…trimite postarea prietenei care se gândește să-și ia un calendar de beauty.” `[DE APROBAT]` (cere trimiterea, nu cumpărarea).
 Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine; **descrie produsele**, fiindcă pe imagini nu mai sunt liste):
 1. Andreea, în prim-plan, cu părul blond ondulat și un pulover fin roșu-cărămiziu, privește direct în cameră, cu un zâmbet mic, pe un perete gri-albăstrui deschis; deasupra scrie „24 de produse în calendarul Sephora Favorites: ce e înăuntru.” și jos „4 categorii. Ce produs ai încerca primul?”.
 2. Șase produse de skincare, văzute de sus, în două rânduri, pe un fundal simplu deschis: cutia portocalie Glowery Daily Dew, sticla albă cu capac auriu Drunk Elephant B-Goldi Bright Drops, duo-ul roz Glow Recipe Watermelon Glow (Dew Drops și Toner), borcanul mov Tatcha The Dewy Skin Cream, cutia alb-lila Aestura Atobarrier365 Cream și tubul roz Summer Fridays Pink Dew; deasupra scrie „Categoria 1: Skincare” și „Încă 3 categorii →”.
 3. Șase produse pentru măști, păr și corp, pe un fundal simplu deschis: borcanul roz Laneige Bouncy & Firm Sleeping Mask, borcanul fucsia BYOMA Bio-Collagen Radiance Facial Mask, tubul alb Gisou Honey Milk 5-in-1 Styling Cream, tubul argintiu Color Wow Dreaming, flaconul violet Rituals Yozakura Body Lotion Mousse și o clamă de păr neagră Invisibobble; deasupra scrie „Categoria 2: Măști, păr și corp” și „Încă 2 categorii →”.
 4. Șapte produse de machiaj, văzute de sus, pe un fundal simplu deschis: tubul negru Huda Beauty Easy Blur Primer, o pudră Sephora 12HR, borcanul Merit Flush Balm, un tub Rare Beauty, o mascara Tarte Tartelette XL, cutia neagră Makeup By Mario și spray-ul roz One/Size On ’Til Dawn; deasupra scrie „Categoria 3: Machiaj” și „Ultima categorie →”.
-5. Cinci produse pe un fundal simplu: plicul Kosas Lip Pulse, un creion Sephora Lip Tint Felt Liner, un tub roșu Haus Labs Atomic Shake Lip Lacquer, un parfum Sol de Janeiro Cheirosa 91 și cutia Phlur Vanilla Skin; deasupra scrie „Categoria 4: Buze și parfum” și întrebarea „Ce produs din calendar ai încerca primul?”.
+5. Cinci produse pe un fundal simplu: plicul Kosas Lip Pulse, un creion Sephora Lip Tint Felt Liner, un tub roșu Haus Labs Atomic Shake Lip Lacquer, un parfum Sol de Janeiro Cheirosa 91 și cutia Phlur Vanilla Skin; deasupra scrie „Categoria 4: Buze și parfum” și întrebarea „Ce produs din tot calendarul ai încerca primul?”.
 
 ---
 
@@ -210,7 +220,7 @@ Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine; *
 - **Fir:** „calendar” pe copertă și în întrebare; „Categoria N: …” pe slide 2–5; coperta anunță „4 categorii”; swipe minimal: „Încă 3 categorii” (2) → „Încă 2 categorii” (3) → „Ultima categorie” (4) → întrebarea (5); un singur nume per categorie peste tot: Skincare, Măști, păr și corp, Machiaj, Buze și parfum. Test coperta + slide 5: se înțeleg singure.
 - **Retenție (abatere semnalată directorului):** cerința standard „slide 2 = răspuns complet” e îndeplinită de imagine (cele 6 produse reale se văd) + de caption (lista completă a celor 24), dar pe slide 2 nu mai sunt nume; motiv de swipe = „Încă 3 categorii →” (adevărat, livrat pe 3, 4, 5). Structura e cea cerută de Andreea; măsurăm la 48h (fotografii văzute din 5, salvări).
 - **Cele 24 de produse:** toate în poze (6 + 6 + 7 + 5) și toate cu nume complet în caption IG; cifra „24” de pe copertă e livrată.
-- **Cuvinte pe slide** (cifrele se numără, săgețile nu): copertă 10 + 7; slide 2 = 6; slide 3 = 9; slide 4 = 5; slide 5 = 12 (cu întrebarea, care poate ieși de pe imagine). Mult sub ținta ~25–30, cum a cerut Andreea (doar titlu).
+- **Cuvinte pe slide** (cifrele se numără, săgețile nu): copertă 10 + 7; slide 2 = 6; slide 3 = 9; slide 4 = 5; slide 5 = 13 (cu întrebarea „tot calendarul”, care poate ieși de pe imagine). Mult sub ținta ~25–30, cum a cerut Andreea (doar titlu).
 - **Vizual:** o singură față (doar coperta, rămâne); haină nouă roșu-cărămiziu (nefolosită); fundal nou pe copertă; compoziții diferite (prim-plan → flat lay → 45° → flat lay pe piatră → frontal); produse reale (B = pozele ei refăcute pe fundal simplu; A = referințe), fără mână, fără swatch-uri, fără cod/număr/nuanță inventată; 4:5; realism; lumină caldă; accent terracotta. Fără Canva (B = editorul nativ, permis de excepția din `verificare.md` §4; B e acum prima variantă, cerută de Andreea).
 - **Diacritice** cu virguliță cerute în fiecare prompt; 5 hashtag-uri IG, 4 TikTok; 2 emoji în caption IG.
 - **Scutiri de la standardul de carusel (deliberate, din brief + avizul directorului):** 5 slide-uri în loc de 6–10 (cerința ei: puține slide-uri); **fără slide „greșit vs corect”** și **fără slide de rezumat separat** (setul e un inventar, nu o serie de sfaturi; lista completă a celor 24 e în caption și joacă rolul rezumatului salvabil); fără re-hook la mijloc (brief: nu se aplică; motivul de swipe e „Încă N categorii”); slide-urile 2–5 fără liste pe imagine (cerința ei).
@@ -219,15 +229,17 @@ Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine; *
 **De confirmat / de aprobat (pentru Andreea, prin director):**
 1. **[DE CONFIRMAT] Rare Beauty (`-07`):** ce produs e (brief: gelul de sprâncene) și numele exact; în poză se citește doar „Rare Beauty”. Comparația cu Anastasia nu se publică.
 2. **[DE CONFIRMAT] Numele variantei Huda Easy Blur** din calendar (în poză: „Easy Blur Primer”) și nuanța Merit (nu se scrie nicio nuanță).
-3. **[DE APROBAT] Titluri:** „Skincare”, „Măști, păr și corp”, „Machiaj”, „Buze și parfum” (un singur nume per categorie, identic în titluri, caption și alt text).
-4. **[DE APROBAT]** întrebarea pe imagine la slide 5 (sau doar în caption), lista din caption (numele produselor), „Calendarul l-am cumpărat de cum a apărut.”, fraza de trimitere, haina roșu-cărămiziu.
+3. **APROBAT de Andreea (30.09, `preferinte.md`):** structura „doar titlu” cu **swipe-ul păstrat** și prefixul „Categoria N:” („Încă 3 categorii →”, „Încă 2 categorii →”, „Ultima categorie →”). **[DE APROBAT]** rămân doar numele exacte ale titlurilor: „Skincare”, „Măști, păr și corp”, „Machiaj”, „Buze și parfum” (un singur nume per categorie, identic în titluri, caption și alt text).
+4. **[DE APROBAT]** întrebarea pe imaginea de la slide 5 „Ce produs din tot calendarul ai încerca primul?” (sau doar în caption și pe copertă; decizia = Andreea), lista din caption (numele produselor, exact ca în sursă), „Calendarul l-am cumpărat de cum a apărut.”, fraza de trimitere, haina roșu-cărămiziu.
 5. **Pentru B (preferată):** Andreea refotografiază produsele pe fundal simplu (produsele se scot din calendar); pozele actuale (față de masă leopard, marginea calendarului) rămân referință pentru A.
 6. Limită reală A: 5–7 produse cu scris mic într-un cadru; dacă ChatGPT deformează numele, se regenerează cu același prompt sau se trece la B.
 
 **Evidență:** rând în `outputs/log.md` (Status draft) și haina roșu-cărămiziu în `context/haine_folosite.md` marcată „așteaptă aprobare”; `plan_continut.md` neatins.
 
-Verificare: ✅ adevăr, hook, fir, retenție (cu abaterea semnalată), vizual, TikTok/IG, cuvinte pe slide (6/9/5/12). Rămân doar `[DE CONFIRMAT]` / `[DE APROBAT]` de mai sus.
+Verificare: ✅ adevăr, hook, fir, retenție (cu abaterea semnalată), vizual, TikTok/IG, cuvinte pe slide (6/9/5/13). Rămân doar `[DE CONFIRMAT]` / `[DE APROBAT]` de mai sus.
 
 **După publicare:** verifică dacă descrierea a apărut și pe TikTok, și pe Instagram. La ~48h (07.10) trimite capturile (IG: spectatori, % non-urmăritori, trimiteri, salvări, urmăriri din postare; TikTok: fotografii văzute din 5, secunde pe vizualizare, comentarii cu produs numit, salvări, urmăritori noi).
 
-**Pasul următor (unul singur):** corector-logica + verificatorul pe versiunea nouă (structura „doar titlu”), apoi avizul directorului.
+**Ce s-a schimbat în runda 3** (după review RESPINS, logică NECLAR, aviz DA): (1) tabelul de încărcare slide 4 = ordinea din prompt (`-06, -05, -19, -07, -02, -17, -26`); „sau cele două mini-uri” scos (duo = o singură cutie); (2) caption IG pe rânduri, câte o categorie cu etichetă MAJUSCULE, „Pe categorii:”, întrebarea „tot calendarul” la final, nota cu 5 propoziții corectată; (3) nume exacte ca în sursă în caption IG, „Sephora (pudră)” / „Sephora (creion de buze)” și început nou în caption TikTok; (4) întrebarea de pe slide 5 = „tot calendarul”; (5) swipe-ul și prefixul „Categoria N:” = aprobate de Andreea (30.09), antet corectat; titluri interne = aceleași denumiri; (6) numărători actualizate (6/9/5/13).
+
+**Pasul următor (unul singur):** re-verificare rapidă (punctele 1–3 din review) + corector-logica pe runda 3, apoi orchestratorul face git.
