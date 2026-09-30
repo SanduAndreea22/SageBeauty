@@ -12,7 +12,7 @@
 > - **Transformare / înainte-după** doar cu un înainte/după real al ei — altfel nu se face.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, tip de sunet; **fără comentariu
+> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, melodie aleasă (titlu + artist reale, [DE APROBAT]; alternativă: sunet original); **fără comentariu
 > fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
