@@ -154,3 +154,31 @@ Adaptat pentru ea (cont personal, nu vinde, fără ofertă): cele 3 întrebări 
 
 Pentru rapoartele directorului: se leagă de slide-ul 02 — like-urile/vizualizările nu sunt succesul;
 de urmărit urmăritori din profil, salvări, vizite în profil, click-uri pe Glow Diary.
+
+## 2026-09-30 — Ziua 2: Educație — formula, specificul, o singură problemă, expertiza
+
+Poze: `2026-09-30-formula-material-educational.jpg`, `2026-09-30-exemple-educatie-specifica.jpg`,
+`2026-09-30-educational-specific-vs-general.jpg`, `2026-09-30-o-singura-problema.jpg`,
+`2026-09-30-incredere-prin-expertiza.jpg` (a mai venit o poză identică cu „o singură problemă”, nesalvată).
+
+**Formula unui material educațional:** PROBLEMA (numește situația exactă) → CAUZA (explică ce se întâmplă) →
+PASUL (oferă o acțiune clară) → LIMITA (spune când soluția nu se aplică).
+
+**Conținutul educațional este specific — informația generală se uită repede.**
+General: „Ai grijă cum pilești unghia”, „Fii consecventă”, „Postează conținut valoros”.
+Precis: „De ce apare liftingul în colțuri”, „Ce faci când sari două antrenamente”, „Ce conținut păstrezi în postările fixate”.
+Exemple din curs: „De ce baza se desprinde doar la degetele mari” (nails) · „Ce ajustezi când greutatea stagnează două
+luni” (fitness) · „De ce reach-ul crește, dar cererile rămân la fel” (marketing) · „Cum formulezi o limită fără să te
+justifici excesiv” · „Cum transformi o întrebare din DM în […]” (text tăiat în poză).
+
+**Conținutul educațional rezolvă o singură problemă.** Un material bun răspunde unei întrebări reale. Publicul poate
+aplica ideea fără să ghicească următorul pas.
+
+**Construiește încredere prin expertiză.** Oamenii cumpără/colaborează doar dacă cred că îi poți ajuta să obțină
+rezultate.
+
+Adaptat pentru ea: exemple precise pe beauty, din faptele ei — „De ce fondul se topește doar pe zona T la prânz”,
+„De ce concealer-ul nu se estompează peste un anumit fond” (Estée Lauder vs. Rare Beauty). Expertiza ei = ce a
+testat pe pielea ei + datele ei (analiza tenului), **nu** un titlu profesional (nu e makeup artist / dermatolog).
+Limita = „pentru ten gras/mixt ca al meu; pe ten uscat poate fi altfel” — se potrivește cu regula „pentru mine”.
+Regulile rezultate: `content_strategy.md` (categorii educaționale), `verificare.md` §1–§2, brief în `director_marketing.md`.

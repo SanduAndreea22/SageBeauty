@@ -159,6 +159,12 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
 - **Sfat practic** *(liber)* — un tips concret, usor de aplicat, care rezolva o problema reala a audientei. Nu are nevoie de experienta personala — e cunostinta generala de beauty.
 - **Mit demontat / greseala frecventa** *(liber)* — o idee gresita raspandita in beauty, corectata cu argumente. La fel, cunostinta generala, nu experienta personala.
 - **Intrebare frecventa** *(liber)* — un raspuns la o intrebare tipica pe care ar putea-o primi cineva in nisa asta (nu trebuie sa fie o intrebare primita chiar de ea, doar plauzibila).
+- **Structura educațională** (curs 30.09, regulă aprobată: „fă reguli din toate”) — la *Sfat practic*, *Mit demontat*, *Intrebare frecventa*:
+  **Problema** (situația exactă) → **Cauza** (ce se întâmplă) → **Pasul** (o acțiune clară, aplicabilă fără să ghicești
+  următorul pas) → **Limita** (când nu se aplică: ex. „pe ten uscat poate fi altfel”). **O singură problemă** pe postare.
+  Unghiul e **precis, nu general**: „De ce fondul se topește doar pe zona T la prânz”, nu „sfaturi pentru fond de ten”.
+  Întrebarea vine din situații reale ale publicului (`audience.md`, comentarii, rapoarte); nu se prezintă ca primită
+  de ea („mă întreabați des”) decât dacă a primit-o.
 - **Look / machiaj / transformare** *(liber pentru idee, dar fara sa pretinzi ca poza exista deja)* — un concept de look; daca agentul de poza genereaza un prompt pentru el, se leaga; nu se afirma ca rezultatul e "al ei" din trecut daca nu e confirmat.
 - **Review sincer de produs** *(are nevoie de fapte)* — necesita o intrare reala din `knowledge/produse_incercate.md`. Daca fisierul e gol sau nu are o intrare potrivita, **agentul sare peste aceasta categorie automat** cand alege singur — nu o foloseste ca sa nu inventeze o experienta. O foloseste doar daca Andreea cere explicit un review si ii da detaliile pe loc.
 - **Rutina / culise** *(are nevoie de fapte)* — la fel, doar daca exista detalii reale (in `produse_incercate.md` sau date direct de Andreea). Altfel se sare.
