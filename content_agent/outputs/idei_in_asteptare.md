@@ -1,0 +1,17 @@
+# Idei în așteptare (vacanță de la 01.10.2026, decizia Andreei)
+
+> Andreea (30.09): „De mâine ești în vacanță. Dacă e ceva, rămân doar ca idei.” → de la 01.10 echipa nu mai produce conținut nou din proprie inițiativă; ce urmează rămâne aici ca **idei**, până spune Andreea „pornim”.
+
+## Deja făcut și aprobat (nu mai e de lucru)
+Glow 01.10 · Combinații buze 02.10 · Relax time 03.10 (în citire finală) · Kong 04.10 · Calendar Sephora 05.10 (RO și EN TikTok). Andreea generează imaginile și postează; spune „am postat” ca să se noteze „publicat”.
+
+## Idei (fără termen)
+- Postare cu toate blush-urile și toate corectoarele ei (Merit Flush Balm poate intra la blush-uri).
+- GoodieBox / calendar „Dau note” — după ce testează ea.
+- Format „rutina de dimineață / seară”.
+- Rare Beauty Brow Harmony Flexible Lifting Gel: „Am schimbat gelul preferat” (doar dacă vrea).
+- Sistem de marketing pentru Amelia (chestionar nepornit).
+- Pachete PR: checklist (email în bio, urmăritori actuali, engleză/română 28 zile, cum menționează colaborările).
+- Test limbă TikTok: rezultat la 48h (buze RO vs calendar EN) — când trimite capturile.
+- Măsurări: 48h skincare (02.10), Collab YSL, rapoarte la 30 de zile (~29.10).
+- Curățenie: poze duplicate (lăsate așa), verificat dacă repo-ul e privat, mutat adresa repo-ului (`SageBeauty` fără „-”).
