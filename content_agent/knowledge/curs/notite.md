@@ -182,3 +182,15 @@ Adaptat pentru ea: exemple precise pe beauty, din faptele ei — „De ce fondul
 testat pe pielea ei + datele ei (analiza tenului), **nu** un titlu profesional (nu e makeup artist / dermatolog).
 Limita = „pentru ten gras/mixt ca al meu; pe ten uscat poate fi altfel” — se potrivește cu regula „pentru mine”.
 Regulile rezultate: `content_strategy.md` (categorii educaționale), `verificare.md` §1–§2, brief în `director_marketing.md`.
+
+## 2026-09-30 — Ziua 2: „Educația poate avea mai multe forme”
+
+Poza: `2026-09-30-educatia-mai-multe-forme.jpg` (primul titlu e neclar în poză; din context: „Demonstrație — arăți procesul în timp real”).
+
+1. **Demonstrație** → arăți procesul în timp real.
+2. **Analiză** → explici de ce un exemplu funcționează.
+3. **Răspuns** → transformi întrebarea publicului în lecție.
+
+Adaptat pentru ea: demonstrația = carusel pas cu pas cu poze reale / prompturi (reels doar la cererea ei); analiza = de ce
+un produs/look a mers la ea (din `produse_incercate.md`, analiza tenului); răspunsul = doar întrebări reale din comentarii/DM.
+Celelalte 5 slide-uri retrimise (formula, specific, o singură problemă, exemple) erau deja salvate și făcute reguli.

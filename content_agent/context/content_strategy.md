@@ -165,6 +165,10 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   Unghiul e **precis, nu general**: „De ce fondul se topește doar pe zona T la prânz”, nu „sfaturi pentru fond de ten”.
   Întrebarea vine din situații reale ale publicului (`audience.md`, comentarii, rapoarte); nu se prezintă ca primită
   de ea („mă întreabați des”) decât dacă a primit-o.
+- **Forma conținutului educațional** (curs 30.09, regulă aprobată: „fă reguli din toate”) — directorul alege una în brief:
+  **Demonstrație** (procesul pas cu pas: carusel cu poze reale/prompturi; reels doar la cererea ei) · **Analiză** (de ce
+  un exemplu a mers — produs/look testat de ea, cu sursă) · **Răspuns** (o întrebare a publicului transformată în lecție —
+  doar întrebări reale din comentarii/DM; fără ele, forma nu se folosește).
 - **Look / machiaj / transformare** *(liber pentru idee, dar fara sa pretinzi ca poza exista deja)* — un concept de look; daca agentul de poza genereaza un prompt pentru el, se leaga; nu se afirma ca rezultatul e "al ei" din trecut daca nu e confirmat.
 - **Review sincer de produs** *(are nevoie de fapte)* — necesita o intrare reala din `knowledge/produse_incercate.md`. Daca fisierul e gol sau nu are o intrare potrivita, **agentul sare peste aceasta categorie automat** cand alege singur — nu o foloseste ca sa nu inventeze o experienta. O foloseste doar daca Andreea cere explicit un review si ii da detaliile pe loc.
 - **Rutina / culise** *(are nevoie de fapte)* — la fel, doar daca exista detalii reale (in `produse_incercate.md` sau date direct de Andreea). Altfel se sare.

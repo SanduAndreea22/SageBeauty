@@ -75,6 +75,7 @@ Dovada de incredere: [faptul real care arata de ce sa o creada: testat pe pielea
 Indoiala la care raspunde: [ex: „merge pe tenul meu?” / „e reclama?” / „cat l-ai folosit?” + faptul real care o rezolva; daca nu exista fapt, scrii „niciuna” — nu se inventeaza]
 Pentru cine: [segmentul din audience.md si problema lui concreta]
 Mesaj principal: [o propozitie]
+Forma (la continut educational): [Demonstratie / Analiza / Raspuns — Raspuns doar cu intrebare reala din comentarii/DM]
 Intrebarea precisa la care raspunde (la continut educational): [o singura problema, formulata precis, nu general — ex: „De ce fondul se topeste doar pe zona T la pranz”] + Problema → Cauza → Pasul → Limita, pe scurt
 Ce crede publicul acum → ce ii aratam diferit: [din Hook Lab — ex: „pudra se pune peste tot” → „ea o pune doar pe frunte și jos pe obraz”]
 Tip de hook recomandat: [din tone_of_voice.md + knowledge/curs/notite.md (tipuri de hook, formula intrerupere + insight emotional + promisiune concreta; generator: knowledge/curs/prompt_hookuri.md), diferit de ultimele 2 din log]
