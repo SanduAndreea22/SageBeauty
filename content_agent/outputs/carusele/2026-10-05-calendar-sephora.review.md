@@ -289,3 +289,28 @@ Doar note interne (marcaje `[DE APROBAT]` -> „aprobat de Andreea 30.09, «Da d
 
 ## Fraze la persoana I (neschimbat)
 Nicio frază la persoana I în textele publicabile; singura, hook B (nefolosit): „Am cumpărat calendarul Sephora Favorites de cum a apărut.” — sursa `produse_incercate.md` r. 309, [DE APROBAT].
+
+---
+
+# Runda 11 (recitire punctuală: r. 3, 8, 9, 81, 90, 145, 152, 232, 233, 245 + `outputs/log.md` r. 24)
+
+## VERDICT: RESPINS (reparat parțial; rămân 6 contradicții cu „Da da la ambele”, `preferinte.md` r. 100)
+
+## Curat acum
+- r. 8 (prefix „aprobat de Andreea 30.09”), r. 81 (prefix și întrebare aprobate „Da da la ambele”), r. 145 (întrebare „aprobat de Andreea 30.09”), r. 233 (pct. 4 APROBAT). Formulările hook/listă/trimitere/haină rămân `[DE APROBAT]` legitim.
+
+## Puncte picate
+1. **r. 3 (antet):** „prefixul „Categoria N:” = păstrat, `[DE APROBAT]`” — în aceeași linie cu „aprobat de Andreea 30.09: întrebarea pe slide 5 + prefixul”. Se contrazice singur. Regulă: §1 adevăr / consecvență.
+2. **r. 9:** „Decizia „pe imagine sau doar în caption” = Andreea; dacă nu vrea pe imagine, slide 5 rămâne doar „Categoria 4: Buze și parfum”.” — decizia e luată (pe imagine).
+3. **r. 90 (tabel, slide 5):** „(`[DE APROBAT]` să rămână pe imagine; altfel doar în caption)”.
+4. **r. 152:** „`[DE APROBAT]` pe imagine sau doar în caption.”
+5. **r. 232 (pct. 3):** începe „APROBAT de Andreea (30.09…): doar swipe-ul” — „doar” exclude prefixul, apoi același punct spune că prefixul e aprobat; plus „(Andreea nu l-a respins explicit; varianta strictă: doar „Skincare”…, fără prefix)” tratează prefixul ca neconfirmat. Trebuie: swipe + prefix aprobate; rămâne `[DE APROBAT]` doar numele exacte ale titlurilor, dacă se păstrează.
+6. **r. 245 (Pasul următor):** „doar aprobările Andreei (întrebarea pe slide 5, prefixul, formulările, pozele reale…)” — întrebarea și prefixul sunt aprobate; rămân formulările și pozele reale.
+7. **`log.md` r. 24:** finalul (Status) spune corect „prefix … și întrebarea pe slide 5 APROBATE de Andreea 30.09”, dar descrierea din același rând spune încă „prefix „Categoria N:” [DE APROBAT]” și „întrebare … (pe imagine [DE APROBAT], pe copertă varianta scurtă)”. Rândul se contrazice singur, deci nu e sincron cu fișierul reparat.
+8. (minor, istoric) r. 243, „Ce s-a schimbat în runda 3”, pct. 5: „prefixul … `[DE APROBAT]`” — poate fi păstrat ca istoric, dar recomand „(ulterior aprobat 30.09)”.
+
+## După reparație
+Doar note interne: r. 3, 9, 90, 152, 232, 245 și descrierea din r. 24 a log-ului; niciun text publicabil nu se schimbă. Apoi recitire punctuală și APROBAT.
+
+## Fraze la persoana I (neschimbat)
+Nicio în textele publicabile; singura, hook B (nefolosit): „Am cumpărat calendarul Sephora Favorites de cum a apărut.” — sursa `produse_incercate.md` r. 309, [DE APROBAT].
