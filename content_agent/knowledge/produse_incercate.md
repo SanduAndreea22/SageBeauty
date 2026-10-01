@@ -329,3 +329,14 @@ Total aproximativ 22–23 de produse. Părerile ei despre cele noi = necunoscute
   - **Combinația 4 NUO:** vezi intrarea anterioară (gloss „Frizer Berry” `[DE CONFIRMAT]` ortografie, ruj „Twilight Pink”, creion „Bon Bon Blush”).
 - [2026-09-30] **Baie / relax (poze `knowledge/poze/relax/`):** Terre de Mars „008” gel de duș corporal (Gel nettoyant corporel Reddition, bio); Frank Body Original Coffee Scrub (100 g); Summer Fridays Pink Dew Gel Cleanser (50 ml); skincare: Tatcha The Dewy Skin Cream, Glow Recipe Watermelon Glow Niacinamide Dew Drops (serum 15 ml), Avant Niacinamide Hyaluronic Daily Dark Circles Defense Eye Cream SPF 30 (15 ml), Glow Recipe Watermelon Glow PHA+BHA Pore-Tight Toner (25 ml), Balance Me Super Firming Body Oil (30 ml). Idee Andreea: postare „relax time” de sâmbătă, cu baia roz și spumă. Referința de poză `referinta-baie-spuma-ai.jpg` = imagine AI dată de ea ca model („o poză cu mine de genul ăsta, cât mai reală, dar cu baia roz”).
 - [2026-10-01] **Huda Easy Blur Primer din calendarul Sephora:** Andreea a confirmat: este varianta normală (există și una bronzer; aceea NU e în calendar). Numele din caption rămâne „Huda Beauty Easy Blur Primer”.
+
+## Calendar GoodieBox (poze trimise de Andreea, 2026-10-01 — „prima parte”)
+Poze: `knowledge/poze/goodiebox-calendar/` (cutie maro cu fermoar auriu „GOODIEBOX”; înăuntru pungi de satin roz-pudră numerotate). Andreea a trimis până acum pungile 1–7; urmează restul (tot calendarul = 24 de produse, confirmat de ea). Ea îl ridicase 01.10. Doar produsele citite de pe ambalaj; nicio notă, părere, preț, efect sau „am încercat”.
+- Punga fără număr vizibil (probabil **1**, `[DE CONFIRMAT]`): **Rodial Cream Blusher** „cashmere pink”, blush cremă, 4,5 g (compact cu oglindă).
+- **2:** **L’beautii scented — Sweet Lemon**, jelly perfume stick, 8,5 g.
+- **3:** **SKIN&CO — Truffle Therapy Whipped Cleansing Cream** (demachiant cremă spumă, trufă neagră), 100 ml, made in Italy.
+- **4:** **Cent Pur Cent — Eye Pencil „Noir Intense”**.
+- **5:** **Hair mask „Passionfruit Pop”**, 100 ml, cu unt de shea și ulei de argan, pentru toate tipurile de păr; **numele mărcii nu se citește complet pe tub** `[DE CONFIRMAT]`.
+- **6:** **Canopy Beauty** — sticlă cu pipetă (numele produsului nu se citește pe poză) `[DE CONFIRMAT]`.
+- **7:** **grüum — smör Body Butter** (Sensitive Skin, unt de shea și extract de ovăz).
+- Pe poză se mai vede o pungă cu numărul **22** (conținut încă nevăzut).
