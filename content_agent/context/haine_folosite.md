@@ -16,9 +16,9 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 29.09 | Collab YSL | pulover bordo-vișiniu; cămașă din in bej-nisip |
 | 30.09 | Skincare fără diferență (aprobat; Andreea a ales să LASE hainele așa, 30.09) | cardigan verde salvie + maiou alb-crem *(repetă 28.09 și 23.09)*; tricou alb-crem *(repetă crem/alb)*; pulover gri-mauve |
 | 01.10 | Glow (draft, așteaptă verificare) | top simplu negru mat (copertă); guler albastru-cer (slide 3, doar marginea); top tricotat fin lila-lavandă pudrat (slide 4) |
-| 02.10 | Combinații de buze (draft, așteaptă aprobare) | top tricotat fin kaki-măsliniu (doar coperta) |
-| 05.10 | Ce am găsit în calendar (draft, **așteaptă aprobare**) | pulover fin tricotat roșu-cărămiziu, guler scurt ridicat (doar coperta) |
-| 06.10 | Calendar GoodieBox (draft, **așteaptă aprobare**) | cămașă din denim albastru mediu, mâneci suflecate, primul nasture desfăcut (doar coperta) |
+| 02.10 | Combinații de buze (draft, aprobată de Andreea 01.10) | top tricotat fin kaki-măsliniu (doar coperta) |
+| 05.10 | Ce am găsit în calendar (draft, **aprobată de Andreea 01.10**) | pulover fin tricotat roșu-cărămiziu, guler scurt ridicat (doar coperta) |
+| 06.10 | Calendar GoodieBox (draft, **aprobată de Andreea 01.10**) | cămașă din denim albastru mediu, mâneci suflecate, primul nasture desfăcut (doar coperta) |
 | 03.10 | Relax time (draft, **așteaptă verificare**) | slide 1: nicio haină în cadru (cadă cu spumă, de la umeri în sus); slide 4: halat de baie alb pur (nu alb-crem) |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)

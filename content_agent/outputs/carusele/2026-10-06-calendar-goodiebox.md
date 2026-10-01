@@ -170,9 +170,9 @@ HASHTAG-URI (5): #goodiebox #calendarbeauty #skincare #makeupromania #beautyroma
 ## VARIANTA TIKTOK (aceleași imagini, photo mode; în română)
 
 Titlu: Calendarul de beauty GoodieBox nu e doar machiaj: are și lumânare. *(HOOK A, identic cu coperta; 67 de caractere, peste ~60: abatere semnalată; fără emoji)*
-Caption: Pe categorii: skincare pentru față; măști și păr; machiaj și buze; corp, parfum și o lumânare, cu Terre de Mars, Rodial, GOSH, Avant și meraki. Te-ai fi așteptat la o lumânare într-un calendar de beauty? *(2 propoziții; categoriile separate prin „;” ca să se citească 4, nu 7; a doua = întrebarea)*
+Caption: Pe categorii: skincare pentru față; măști și păr; machiaj și buze; corp, parfum și o lumânare (printre mărci: Terre de Mars, Rodial, GOSH, Avant, meraki). Te-ai fi așteptat la o lumânare într-un calendar de beauty? *(2 propoziții; categoriile separate prin „;” ca să se citească 4, nu 7; a doua = întrebarea)*
 Hashtag-uri (4): #goodiebox #calendarbeauty #beautytok #skincare
-Sunet: **„Good Days” – SZA** `[DE APROBAT]`, volum mic (nouă: nefolosită la „Golden” – Harry Styles, „Sunday Best” – Surfaces, „Siempre me quedará” – Bebe, „Put Your Records On” – Corinne Bailey Rae); alternativă: „Golden Hour” – JVKE; alternativă: sunet original dacă vrea să promoveze.
+Sunet: **„Good Days” – SZA** (APROBAT de Andreea 01.10), volum mic (nouă: nefolosită la „Golden” – Harry Styles, „Sunday Best” – Surfaces, „Siempre me quedará” – Bebe, „Put Your Records On” – Corinne Bailey Rae); alternativă: „Golden Hour” – JVKE; alternativă: sunet original dacă vrea să promoveze.
 Comentariu fixat: NU (Andreea, 30.09).
 
 ## INSTAGRAM — CREȘTERE
@@ -209,7 +209,7 @@ Prima frază din caption: hook A (cuvinte-cheie: „calendarul de beauty GoodieB
 6. **Dominantă repetată:** a doua listă de produse în două zile; atenuată prin hook de alt tip, copertă cu obiect, întrebare diferită, categorii diferite.
 
 **De confirmat / de aprobat (pentru Andreea, prin director):**
-1. **Haina de pe copertă:** cămașă din denim albastru mediu (draft 06.10 în `haine_folosite.md`).
+1. ~~Haina~~ **APROBATĂ de Andreea 01.10:** cămașă din denim albastru mediu.
 2. **Formulări:** hook A (cu „de beauty”), întrebarea „Te-ai fi așteptat la o lumânare într-un calendar de beauty?”, titlurile categoriilor („Skincare pentru față”, „Măști și păr”, „Machiaj și buze”, „Corp, parfum și o lumânare”, fără prefix „Categoria N:”), swipe-ul „Încă 2 categorii, lumânarea e în ultima →”, caption IG (o propoziție), fraza de trimitere (opțională), numele scurte de pe imagini.
 3. **Melodia** „Good Days” – SZA (alternative: „Golden Hour” – JVKE / sunet original).
 4. **Tabelul zi → fișier foto** (varianta A) e gata; la cererea ei se poate face și varianta B (poze reale ale produselor, text în editorul nativ).
