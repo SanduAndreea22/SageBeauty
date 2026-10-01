@@ -48,7 +48,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] **Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”): are punct de plecare, ce a aplicat, rezultat observabil și perioadă — toate reale, cu sursă; fără laude vagi („recomand cu drag”, „mi-a plăcut foarte mult”) în locul faptelor; **nu se prezintă poze false drept dovadă/rezultat real** (înainte/după, „pielea mea după o lună”, rezultate de vânzări, recenzii/testimoniale de la clienți inventate sau poze false cu ele) — clarificat de Andreea 30.09: regula din curs privește dovada falsă, NU imaginile AI de stil/atmosferă cu ea (acelea sunt ok, **fără mențiune „ilustrație AI”** în postare sau alt text); rezultatul altcuiva doar din mesaj real, cu acord.
 - [ ] **Culise** (curs 30.09, regulă aprobată: „fă reguli din toate”): are context (nu „cafea și laptop”); Momentul → Decizia → Criteriul → Legătura; momentul și decizia sunt reale, cu sursă. Postarea personală are sens doar din cuvintele ei.
 - [ ] **Hook:** insight-ul emoțional nu e o trăire inventată a ei; tipul Transformare doar cu înainte/după real; coperta de tip pattern interrupt e legată direct de mesaj.
-- [ ] Caption 3-5 propozitii, se termina cu o intrebare **specifica** (nu "ce parere aveti?").
+- [ ] **Caption IG = O SINGURA FRAZA** pentru postarile noi (de la 2026-10-01, Andreea: „aleg să zic doar o frază… hook și întrebare e deja în postare”): hook-ul și întrebarea sunt pe imagini; fără liste de produse/nuanțe în caption (rămân în alt text și pe slide-uri); max 5 hashtag-uri. Caption-urile deja aprobate pentru 02.10, 03.10 și 05.10 rămân neschimbate. *(Înainte: 3-5 propoziții cu întrebare specifică.)*
 - [ ] **Maximum 5 hashtag-uri** *(limita Instagram, 2026-09-23)* si **maximum 2-3 emoji**.
 - [ ] Fara clisee goale ("glow up", "self-care", "in lumea de azi"), fara ton de reclama.
 - [ ] Diacritice corecte in tot textul care apare pe imagini.
@@ -98,7 +98,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 ## 5b-IG. Crestere pe Instagram (plan aprobat 2026-09-29)
 
 - [ ] Prima fraza din caption-ul IG are cuvinte-cheie reale (ten gras / produsele ei), in vocea ei, nu lista de cuvinte.
-- [ ] Exista fraza de trimitere la final (cere trimiterea, nu cumparare).
+- [ ] Fraza de trimitere: pentru postarile cu caption deja aprobat (02.10, 03.10, 05.10) ramane la final; pentru postarile noi (de la 01.10) caption-ul e o singura fraza, deci fraza de trimitere nu mai e obligatorie in caption (poate fi pe imagine daca vrea Andreea).
 - [ ] Exista alt text pentru fiecare imagine/slide.
 - [ ] **Niciun comentariu fixat** pe TikTok *(Andreea, 2026-09-30: „nu vreau comentarii de fixat”)*; trimiterea la IG doar în bio și caption.
 - [ ] Coperta cu fata ei are prioritate la ce se posteaza pe IG.

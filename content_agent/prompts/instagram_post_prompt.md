@@ -46,7 +46,7 @@ au prioritate fata de alegerile tale.
 
 Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
 
-1. **Un caption** (3-5 propozitii, ton direct si cald, ca la o cafea cu o prietena). **Prima
+1. **Un caption** (O SINGURA FRAZA din 2026-10-01, regula Andreei: hook si intrebare sunt deja in postare; ton direct si cald). **Prima
    propozitie e hook-ul** — scrie-o prima, dupa tipurile si regulile din sectiunea "Hook-uri" din
    `context/tone_of_voice.md`. E singurul rand vizibil in feed inainte de "...mai mult" — trebuie sa trezeasca curiozitatea.
    Un singur mesaj principal pe postare; postarea ofera ceva concret (un sfat, o comparatie, un
