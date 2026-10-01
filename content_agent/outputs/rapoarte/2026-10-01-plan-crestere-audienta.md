@@ -1,6 +1,6 @@
 # Plan de creștere a audienței noi — TikTok @andreea.sandu22 + Instagram andreea.sandu22 (2026-10-01)
 
-> **Status: DRAFT, așteaptă aprobarea Andreei.** Nimic de mai jos nu se aplică fără „aprob”.
+> **Status: APROBAT de Andreea (01.10): acțiunile 1–5 se aplică; 6 (profil) se aplică, dar bio-ul TikTok „fără sponsorizări” NU se schimbă până decide ea; 7 (Collab) amânată, doar dacă are o prietenă interesată.**
 > Cerere: Andreea, 01.10, „trebuie audiență neapărat”. Ferestre: 02.10 – 15.10 (2 săptămâni), judecată finală ~29.10.
 > Doar cifre din rapoartele din repo (capturi trimise de Andreea). **Calcul** = calculat de noi. **[DE CONFIRMAT]** = presupunere.
 > Neschimbat: 1 carusel/zi (ea postează), 05.10 calendar Sephora, 06.10 calendar GoodieBox (24 produse), Kong 04.10 rămâne cum e decis. Echipa e în „vacanță”, Andreea lucrează.
