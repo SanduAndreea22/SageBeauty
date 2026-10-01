@@ -228,7 +228,7 @@ Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine; *
 
 **De confirmat / de aprobat (pentru Andreea, prin director):**
 1. **Rare Beauty (`-07`): CONFIRMAT de Andreea 30.09: „Brow Harmony Flexible Lifting Gel – gel de sprâncene”** (în IG caption cu numele; TikTok doar marca; în poză se citește „Rare Beauty”). Comparația cu Anastasia nu se publică.
-2. ~~Varianta Huda~~ **CONFIRMAT 01.10: primerul normal, nu cel bronzer**. Nuanța Merit (nu se scrie nicio nuanță).
+2. ~~Varianta Huda~~ **CONFIRMAT 01.10: primerul normal, nu cel bronzer**. Merit = „Cheeky” (confirmat 01.10); nu se scrie nicio nuanță.
 3. **APROBAT de Andreea (30.09, `preferinte.md`): swipe-ul** („Păstrează swipe-ul”: „Încă 3 categorii →”, „Încă 2 categorii →”, „Ultima categorie →”). **Prefixul „Categoria N:” = păstrat, aprobat de Andreea 30.09 („Da da la ambele”)**. **[DE APROBAT]** și numele exacte ale titlurilor: „Skincare”, „Măști, păr și corp”, „Machiaj”, „Buze și parfum” (un singur nume per categorie, identic în titluri, caption și alt text).
 4. **APROBAT de Andreea 30.09:** întrebarea pe imaginea de la slide 5 „Ce produs din tot calendarul ai încerca primul?” , lista din caption (numele produselor, ca pe ambalaj, cu prescurtări ușoare la Glow Recipe, Rituals, One/Size), fraza de trimitere, haina roșu-cărămiziu.
 5. **Pentru B (preferată):** Andreea refotografiază produsele pe fundal simplu (produsele se scot din calendar); pozele actuale (față de masă leopard, marginea calendarului) rămân referință pentru A.
