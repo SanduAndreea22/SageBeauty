@@ -5,7 +5,8 @@
 > **Reguli din curs pentru POSTARE (aprobate de Andreea 2026-09-30):** caption-ul urmează hook → valoare → re-hook (o frază care
 > redeschide curiozitatea) → payoff (răspunsul promis) → **o singură acțiune** (cea din „Ce produce” din brief; întrebarea +
 > fraza de trimitere rămân). La conținut educațional: Problemă → Cauză → Pas → Limită, o singură problemă precisă, forma din brief
-> (Demonstrație / Analiză / Răspuns). Dovada de încredere și îndoiala din brief primesc loc în text. Detalii: `verificare.md` §2.
+> (Demonstrație / Analiză / Răspuns). Dovada de încredere și îndoiala din brief primesc loc în text. **Limita de 3-5
+> propoziții rămâne:** structura se strânge în ele (re-hook-ul poate fi o jumătate de frază, întrebarea + fraza de trimitere intră în cele 5). Detalii: `verificare.md` §2.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
 > Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, melodie aleasă (titlu + artist reale, [DE APROBAT]; alternativă: sunet original); **fără comentariu
@@ -90,11 +91,6 @@ Fraza de trimitere (la final, dupa intrebare): [cere o trimitere, nu like/cumpar
 Alt text: [cate o propozitie per imagine/slide care descrie ce se vede — Andreea o lipeste la Setari avansate → Scrie textul alternativ]
 Fără comentariu fixat pe TikTok (Andreea, 2026-09-30: „nu vreau comentarii de fixat”) — trimiterea la IG merge doar în bio și caption.
 
-
-VARIANTA THREADS (text, poza optionala):
-Text: [1-2 propozitii conversationale, ton de prietena, pornind de la mesajul postarii + o intrebare
-directa la care se raspunde usor; fara hashtag-uri sau maxim 1; max 1 emoji]
-Imagine: [optional — prima imagine din postare/carusel sau fara imagine]
 ```
 
 ## Inainte de livrare — verificare (obligatoriu)
@@ -108,10 +104,10 @@ Salveaza postarea in `content_agent/outputs/postari/AAAA-LL-ZZ-titlu-scurt.md` s
 
 Daca Andreea da feedback de stil/ton despre postarea asta (nu o corectie factuala — aia se aplica direct), adauga un rand in `content_agent/context/preferinte.md`.
 
-**Share in Story (obligatoriu, aprobat 2026-09-24):** la final ii amintesti Andreei sa distribuie postarea in Story imediat dupa publicare (a adus 18% din vizualizarile IG la caruselul cu fondul de ten).
+*(Share in Story — oprit din 2026-09-27: Andreea nu posteaza Story Instagram. Nu se mai aminteste la livrare.)*
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu Stories pentru acest continut, urmatorul item din plan, sau intrebarea pentru un fapt care
+exemplu urmatorul item din plan, sau intrebarea pentru un fapt care
 ar face continutul mai bun. Nu mai multe optiuni, una.
 
 Ideea de continut a Andreei (daca lipseste, alege-o singur — vezi sectiunea "Idee de continut" de mai sus): **[introdu ideea, sau lasa gol]**

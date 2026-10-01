@@ -38,7 +38,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
       („oamenii mă întreabă", „am vorbit cu cineva", „cel mai popular subiect") nu apar fără fapt real.
       *(Hook Lab, Andreea 2026-09-30)*
 - [ ] **Rolul postării** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): postarea cere **o singură acțiune principală**, cea din „Ce produce” din brief. Întrebarea de final și fraza de trimitere (§5b-IG) rămân, dar nu se adaugă alte cereri peste ele (salvează + urmărește + intră pe link în aceeași postare = pică).
-- [ ] **Încredere:** există cel puțin o dovadă reală (testat pe pielea ei, cu banii ei, fără sponsorizări, cifră concretă) — cu sursă. Excepție: postările pe care Andreea le-a vrut explicit fără persoana I (ex. calendar 05.10, buze 02.10) — brief „niciuna — decizia Andreei”.
+- [ ] **Încredere:** există cel puțin o dovadă reală (testat pe pielea ei, cumpărat de ea sau PR declarat, fără colaborări plătite, cifră concretă) — cu sursă. Excepție: postările pe care Andreea le-a vrut explicit fără persoana I (ex. calendar 05.10, buze 02.10) — brief „niciuna — decizia Andreei”.
 - [ ] **Îndoiala** din brief („merge pe tenul meu?” / „e reclamă?” / „cât l-ai folosit?”) primește răspuns în text, cu fapt real. Brief „niciuna” → punct neaplicabil.
 - [ ] **Conținut educațional** (curs 30.09, regulă aprobată: „fă reguli din toate”): o singură problemă, precisă (nu „sfaturi pentru…”); are Problema → Cauza → Pasul → Limita; pasul e o acțiune pe care cititoarea o face fără să ghicească ce urmează; limita spune când nu se aplică.
 - [ ] **Alegerea hook-ului** (Hook Lab, regulă aprobată 30.09: „fă reguli din toate”): relevant acum, detaliu concret, curiozitate care nu ascunde sensul, sună ca ea, fără cuvinte inutile, fără certitudini absolute acolo unde rezultatul depinde de tipul de ten.
@@ -103,10 +103,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] **Niciun comentariu fixat** pe TikTok *(Andreea, 2026-09-30: „nu vreau comentarii de fixat”)*; trimiterea la IG doar în bio și caption.
 - [ ] Coperta cu fata ei are prioritate la ce se posteaza pe IG.
 
-## 5c. Varianta Threads (carusel / postare) — din 2026-09-25
-
-- [ ] Exista "Varianta Threads": 1-2 propozitii conversationale + o intrebare directa, max 1 emoji,
-      fara lista de hashtag-uri; aceleasi reguli de adevar (fraze la persoana I cu sursa).
+## 5c. (scos 2026-09-30 — Threads oprit din 2026-09-27)
 
 ## 5d. Dupa publicare (amintire pentru Andreea)
 

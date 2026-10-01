@@ -161,7 +161,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
 
 - **Sfat practic** *(liber)* — un tips concret, usor de aplicat, care rezolva o problema reala a audientei. Nu are nevoie de experienta personala — e cunostinta generala de beauty.
 - **Mit demontat / greseala frecventa** *(liber)* — o idee gresita raspandita in beauty, corectata cu argumente. La fel, cunostinta generala, nu experienta personala.
-- **Intrebare frecventa** *(liber)* — un raspuns la o intrebare tipica pe care ar putea-o primi cineva in nisa asta (nu trebuie sa fie o intrebare primita chiar de ea, doar plauzibila).
+- **Intrebare frecventa** *(liber)* — un raspuns la o intrebare tipica pe care ar putea-o primi cineva in nisa asta (nu trebuie sa fie o intrebare primita chiar de ea, dar trebuie sa fie o **situatie reala** a publicului din `audience.md`/rapoarte si **nu se prezinta ca primita** — „ma intrebati des” doar daca a primit-o; forma „Raspuns” din pilonul Educatie cere intrebare reala).
 - **Structura educațională** (curs 30.09, regulă aprobată: „fă reguli din toate”) — la *Sfat practic*, *Mit demontat*, *Intrebare frecventa*:
   **Problema** (situația exactă) → **Cauza** (ce se întâmplă) → **Pasul** (o acțiune clară, aplicabilă fără să ghicești
   următorul pas) → **Limita** (când nu se aplică: ex. „pe ten uscat poate fi altfel”). **O singură problemă** pe postare.
@@ -181,7 +181,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   (de ce face așa) → **Criteriul** (ce urmărește: ex. „cât ține fondul până la prânz”) → **Legătura** (ce câștigă cine o
   urmărește: știe înainte să cumpere). **Mereu cu context** — nu „machiajul de dimineață”, ci „de ce îmi iau 20 de minute
   dimineața pentru fond” (doar cu cifre/fapte reale). Ce merită arătat: pregătirea, deciziile nevăzute, standardul
-  nenegociabil (fără sponsorizări, cu banii ei), corecțiile/greșelile reale și lecția lor.
+  nenegociabil (fără colaborări plătite, cu banii ei / PR declarat), corecțiile/greșelile reale și lecția lor.
 - **Pilonii de conținut (curs, Ziua 2):** Educație → Culise/conexiune → Dovadă → Valori. Fiecare item din plan are pilonul
   lui; planul nu stă doar pe Educație — conexiunea (culise + postările personale) construiește încrederea în ea ca persoană.
   Toți cei 4 piloni au reguli mai jos (Culise în categoria Rutina/culise).
@@ -206,7 +206,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
 - **Refolosirea conținutului** (curs 30.09, regulă aprobată: „fă reguli din toate”): se refolosește **materialul** (fapte, cifre, poze reale, produse din
   `produse_incercate.md`) în alt pilon/format, nu ideea principală — regula de nerepetare (`verificare.md` §2) rămâne.
 - **Pilonul Valori** (curs 30.09, regulă aprobată: „fă reguli din toate”) — arată cum gândește ea și ce susține; atrage oamenii compatibili:
-  - **Valorile ei** (deja în `brand.md`/postări): fără sponsorizări, cu banii ei, păreri sincere, testat pe pielea ei,
+  - **Valorile ei** (deja în `brand.md`/postări): fără colaborări plătite, cumpărat cu banii ei (sau PR declarat clar), păreri sincere, testat pe pielea ei,
     „o notă mică nu înseamnă un produs prost”. **Se repetă** — repetarea creează identitate.
   - **Forme:** mit demontat (de ce greșeala te ține pe loc) · comparativ (ce se face des vs. ce face ea, fără rușinare:
     „dacă faci și tu asta, nu ești singura”) · insight mai adânc decât sfatul de suprafață (din cifrele/testele ei).

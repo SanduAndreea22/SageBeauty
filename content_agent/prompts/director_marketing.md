@@ -79,7 +79,7 @@ Valori (daca pilonul e Valori): [valoarea ei (cu sursa) + forma: mit / comparati
 Dovada (daca pilonul e Dovada): [sursa: propriul rezultat / procesul repetat / comentariu real cu acord] + Punct de plecare → Ce a aplicat → Rezultat observabil → Perioada, cu sursa]
 Culise (daca pilonul e Culise): [Momentul → Decizia → Criteriul → Legatura, fiecare cu fapt real si sursa]
 Ce produce (rolul postarii): [UN rol + O singura actiune principala: salveaza / urmareste / intra pe Glow Diary / raspunde la intrebare; intrebarea de final si fraza de trimitere raman, fara alte cereri peste ele]
-Dovada de incredere: [faptul real care arata de ce sa o creada: testat pe pielea ei / cu banii ei / fara sponsorizari / cifra concreta — cu sursa; sau „niciuna — decizia Andreei” daca ea a vrut postarea fara persoana I]
+Dovada de incredere: [faptul real care arata de ce sa o creada: testat pe pielea ei / cumparat de ea (sau PR declarat) / fara colaborari platite / cifra concreta — cu sursa; sau „niciuna — decizia Andreei” daca ea a vrut postarea fara persoana I]
 Indoiala la care raspunde: [ex: „merge pe tenul meu?” / „e reclama?” / „cat l-ai folosit?” + faptul real care o rezolva; daca nu exista fapt, scrii „niciuna” — nu se inventeaza]
 Pentru cine: [segmentul din audience.md si problema lui concreta]
 Mesaj principal: [o propozitie]
