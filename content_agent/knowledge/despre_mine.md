@@ -119,3 +119,4 @@ Poze: `knowledge/poze/personal/astro/harta-astrala-01..10.jpg` (prima = Horoscop
 - Elemente/modalitati: „Mutabil (Gemeni, Fecioara, Sagetator, Pesti)” apare cu 4 planete.
 - **Cele doua aplicatii se contrazic la case**: Soare casa XII (Urania) vs 11 (a doua); Venus casa X vs 9; Pluto XI vs 10. Semnele coincid. Daca apare in continut, se folosesc doar semnele, nu casele.
 - Bio-ul ei pe TikTok/IG nu menționează zodia; „sunt Sagetator” era deja notat.
+- **[2026-10-01] Kong (Andreea):** „doar în Kong ies eu” = Kong e singurul loc în care iese. Confirmă „Eu am ales Kong, în Herăstrău” din postarea 04.10. (Nu se scrie „doar la Kong” în postare decât dacă cere ea.)
