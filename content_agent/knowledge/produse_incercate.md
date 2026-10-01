@@ -350,3 +350,12 @@ Doar ce se citește de pe ambalaj; fără note/păreri/prețuri/„am încercat�
 - **12:** **dr botanicals — Vit C Ultra Brightening Facial Sheet Mask** (vitamina C + acid hialuronic), 1 foaie, 22,5 g.
 - **13:** **Miqura Hair Care — Hair Oil Hydrating** (păr normal și uscat), 27 ml.
 - **14:** **woods Copenhagen — Deep Cleansing Scrub** (scrub facial, fragrance-free, vegan), tub alb.
+
+### Calendar GoodieBox — „partea a treia” (zilele 15–20, poze trimise 2026-10-01; total acum 20 din 24)
+Doar ce se citește de pe ambalaj; fără note/păreri/prețuri/„am încercat”. Poze în `knowledge/poze/goodiebox-calendar/`.
+- **15:** **OoohSo! — Satin Flush**, Body Wash with Centella Extracts (gel de duș).
+- **16:** **PAESE — Beauty Lipgloss** (cutie; nuanța nu se citește) `[DE CONFIRMAT nuanța; oricum nu se scrie]`.
+- **17:** **S:KON Makeup — Quattro Eye Shadow Palette „Velvet Winter”** (vegan). *(S:KON apare și în cutia Welcome, vezi poza `skon-eyeshadow-palette-deschisa.jpg`; dacă e aceeași paletă = `[DE CONFIRMAT]`.)*
+- **18:** **Starskin — Fab Feet Fast**, After-Care Foot Cream (cremă pentru picioare).
+- **19:** **Jorgobé** (scris „Jorgobé”, ortografie `[DE CONFIRMAT]`) — **2% BHA Salicylic Acid Exfoliating Toner**, 10 ml (mini).
+- **20:** **meraki — Warm Tonka**, scented candle (lumânare parfumată).
