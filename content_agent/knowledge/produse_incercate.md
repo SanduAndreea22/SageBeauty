@@ -302,7 +302,7 @@ Cum a fost primit (cumpărat / primit) și dacă e „calendarul GoodieBox” sa
 **Calendar Sephora — partea 2 (Andreea, 2026-09-30; poze 17–21):** calendarul se numește **„Sephora Favorites”** (cutie; 38,4% materiale reciclate, după text). Încă produse:
 17. **Makeup By Mario — Master Mattes, The Neutrals** (paletă de farduri mate, 12 nuanțe).
 18. **Glow Recipe** — duo mini: Watermelon Glow **Niacinamide Dew Drops** (15 ml) + Watermelon Glow **PHA + BHA Pore-Tight Toner** (25 ml). *(Toner-ul îl folosește deja: „Da”, `produse_incercate.md`; nu se confundă cu mini-ul.)*
-19. **Merit — Flush Balm** (Cheek Color), 9 g — blush cremos în balsam (nuanța se vede prună/mauve în borcan; nume nuanță `[DE CONFIRMAT]`).
+19. **Merit — Flush Balm** (Cheek Color), 9 g — blush cremos în balsam (nuanța se vede prună/mauve în borcan; nuanța = „Cheeky” (confirmat de Andreea 01.10; nu se scrie în postări)).
 20. **Color Wow — Dreaming** Advanced Repair and Resurfacing Treatment (păr), 50 ml.
 21. Poza cu cutia deschisă („Sephora Favorites”): se mai văd **Tatcha The Dewy Skin Cream** (15 ml; are deja cremă Tatcha, notată), **Phlur Vanilla Skin** (Eau de Parfum), un spray „waterproof … until dawn” (marca/produsul `[DE CONFIRMAT]`), plus produsele din pozele 1–16.
 Total aproximativ 22–23 de produse. Părerile ei despre cele noi = necunoscute (nu le-a încercat). Cele deja notate de ea (Tatcha Dewy Skin Cream, Glow Recipe toner, Pink Dew, Huda Easy Blur) au sursă în notițele existente.
@@ -318,3 +318,60 @@ Total aproximativ 22–23 de produse. Părerile ei despre cele noi = necunoscute
 - [2026-09-30] Andreea: nu are produse „de buget mic”; cele mai accesibile din colecția ei sunt MUP și Alix Avien (fără prețuri; doar comparativ, spusă de ea). Nu se inventează alternative ieftine.
 
 - [2026-09-30] Poze de grup pentru caruselul glow (Joi 01.10): `knowledge/poze/glow/2026-09-30-glow-produse-01..04.jpg`. Cele 5 produse, de la stânga la dreapta în -01: fondul Rare Beauty (flacon cu pompă, alb-crem mat), blush-ul Rare Beauty (mini, capac argintiu, nuanță „Hope” după Andreea), corectorul **Banana Lowlighter** (pe ambalaj, cutie/tub cu capac argintiu; Andreea: „Rodial Banana”), iluminatorul Rare Beauty lichid (capac alb rotund, gold), serul **Canopy Borealis Light** (sticlă verde-aurie cu pipetă). Poza aleasă: **-01** (toate 5 întregi, în picioare, etichete Rare Beauty/Banana Lowlighter/CANOPY vizibile). Fundalul cu model verde-alb se înlocuiește de Andreea în ChatGPT (doar fundalul, produsele nu se ating).
+
+- [2026-09-30] **Combinația 1 buze — nuanțe (Andreea, 2026-09-30, poza `knowledge/poze/buze/2026-09-30-buze-07-nyx-gisou-nuante.jpg`):** creionul **NYX Suede Matte Lip Liner, nuanța „London” (SMLL33)** și uleiul **Gisou Honey Infused Lip Oil, nuanța „Mango Passion Punch”**. Pe ambalaj (poză): „NYX Professional Makeup · Suede Matte Lip Liner”, „gisou honey infused lip oil”; numele nuanțelor vin de la ea.
+
+- [2026-09-30] **Combinația 4 buze (trio NUO) — nuanțe (Andreea, 2026-09-30, poza `knowledge/poze/buze/2026-09-30-buze-08-nuo-nuante.jpg`):** gloss NUO = **„Frizer Berry”** (scris așa de ea; ortografia CONFIRMATĂ de Andreea, pe ambalajul glossului nu se citește), ruj NUO = **„Twilight Pink”** (spus de ea), creion NUO Longwear Matte Lip Definer = **„Bon Bon Blush”** (se citește pe creion în poză și l-a spus ea).
+
+- [2026-09-30] **Nuanțe buze (Andreea, poze `knowledge/poze/buze/2026-09-30-buze-09/-10`):**
+  - **Combinația 3 (poza -09):** gloss **NL Beauty „Mocha Magic”**, ruj **Anastasia Beverly Hills „Warm Taupe”** (scris de ea „warm tape”; stick-ul caramel în carcasă aurie), creion **Gosh Lip Liner’n Coat** (2-în-1 creion + ruj, pe ambalaj „GOSH Lip Line’n Coat”; nuanța **„Caramel Toffee”**, scrisă de ea „caramel togfee”). **`[DE CONFIRMAT]`:** creionul combinației 3 = Gosh (din poza -09) sau Sephora Molasses 15 (spus de ea mai devreme)?
+  - **Combinația 2 Alix Avien (poza -10):** creion **„Soft Brown”**, ruj lichid Matte Liquid Lipstick **„Peachy Nude”**, gloss Silky Care Lip Gloss **„Rose Petal”** (pe creion se citește „01M3”, necerut).
+  - **Combinația 4 NUO:** vezi intrarea anterioară (gloss „Frizer Berry” `[DE CONFIRMAT]` ortografie, ruj „Twilight Pink”, creion „Bon Bon Blush”).
+- [2026-09-30] **Baie / relax (poze `knowledge/poze/relax/`):** Terre de Mars „008” gel de duș corporal (Gel nettoyant corporel Reddition, bio); Frank Body Original Coffee Scrub (100 g); Summer Fridays Pink Dew Gel Cleanser (50 ml); skincare: Tatcha The Dewy Skin Cream, Glow Recipe Watermelon Glow Niacinamide Dew Drops (serum 15 ml), Avant Niacinamide Hyaluronic Daily Dark Circles Defense Eye Cream SPF 30 (15 ml), Glow Recipe Watermelon Glow PHA+BHA Pore-Tight Toner (25 ml), Balance Me Super Firming Body Oil (30 ml). Idee Andreea: postare „relax time” de sâmbătă, cu baia roz și spumă. Referința de poză `referinta-baie-spuma-ai.jpg` = imagine AI dată de ea ca model („o poză cu mine de genul ăsta, cât mai reală, dar cu baia roz”).
+- [2026-10-01] **Huda Easy Blur Primer din calendarul Sephora:** Andreea a confirmat: este varianta normală (există și una bronzer; aceea NU e în calendar). Numele din caption rămâne „Huda Beauty Easy Blur Primer”.
+
+## Calendar GoodieBox (poze trimise de Andreea, 2026-10-01 — „prima parte”)
+Poze: `knowledge/poze/goodiebox-calendar/` (cutie maro cu fermoar auriu „GOODIEBOX”; înăuntru pungi de satin roz-pudră numerotate). Andreea a trimis până acum pungile 1–7; urmează restul (tot calendarul = 24 de produse, confirmat de ea). Ea îl ridicase 01.10. Doar produsele citite de pe ambalaj; nicio notă, părere, preț, efect sau „am încercat”.
+- Punga fără număr vizibil (probabil **1**, `[DE CONFIRMAT]`): **Rodial Cream Blusher** „cashmere pink”, blush cremă, 4,5 g (compact cu oglindă).
+- **2:** **L’beautii scented — Sweet Lemon**, jelly perfume stick, 8,5 g.
+- **3:** **SKIN&CO — Truffle Therapy Whipped Cleansing Cream** (demachiant cremă spumă, trufă neagră), 100 ml, made in Italy.
+- **4:** **Cent Pur Cent — Eye Pencil „Noir Intense”**.
+- **5:** **Hair mask „Passionfruit Pop”**, 100 ml, cu unt de shea și ulei de argan, pentru toate tipurile de păr; **numele mărcii nu se citește complet pe tub** `[DE CONFIRMAT]`.
+- **6:** **Canopy Beauty** — sticlă cu pipetă (numele produsului nu se citește pe poză) `[DE CONFIRMAT]`.
+- **7:** **grüum — smör Body Butter** (Sensitive Skin, unt de shea și extract de ovăz).
+- Pe poză se mai vede o pungă cu numărul **22** (conținut încă nevăzut).
+
+### Calendar GoodieBox — „a doua parte” (zilele 8–14, poze trimise 2026-10-01; total acum 14 din 24)
+Doar ce se citește de pe ambalaj; fără note/păreri/prețuri/„am încercat”. Poze în `knowledge/poze/goodiebox-calendar/`.
+- **8:** **Bloss&Bloom (scris „bloss&bloom”) — Christmas Kisses**, Nourishing lip balm (balsam de buze) `[DE CONFIRMAT: ortografia mărcii]`.
+- **9:** **Marie-Stella-Maris — Nº12 Objets d’Amsterdam**, Caring Cream Body Scrub (green tea, citrus, sage), 180 ml.
+- **10:** **Avant — Daily Dark Circles Defense Niacinamide Eye Cream SPF 30**, 15 ml. *(Aceeași ca „Avant Eye Cream SPF 30” din skincare-ul ei: produs deja cunoscut din slide-ul relax 03.10.)*
+- **11:** **Terre de Mars — 044 Révélation Shampooing Brillance** (Brilliance Shampoo), 150 ml.
+- **12:** **dr botanicals — Vit C Ultra Brightening Facial Sheet Mask** (vitamina C + acid hialuronic), 1 foaie, 22,5 g.
+- **13:** **Miqura Hair Care — Hair Oil Hydrating** (păr normal și uscat), 27 ml.
+- **14:** **woods Copenhagen — Deep Cleansing Scrub** (scrub facial, fragrance-free, vegan), tub alb.
+
+### Calendar GoodieBox — „partea a treia” (zilele 15–20, poze trimise 2026-10-01; total acum 20 din 24)
+Doar ce se citește de pe ambalaj; fără note/păreri/prețuri/„am încercat”. Poze în `knowledge/poze/goodiebox-calendar/`.
+- **15:** **OoohSo! — Satin Flush**, Body Wash with Centella Extracts (gel de duș).
+- **16:** **PAESE — Beauty Lipgloss** (cutie; nuanța nu se citește) `[DE CONFIRMAT nuanța; oricum nu se scrie]`.
+- **17:** **S:KON Makeup — Quattro Eye Shadow Palette „Velvet Winter”** (vegan). *(S:KON apare și în cutia Welcome, vezi poza `skon-eyeshadow-palette-deschisa.jpg`; dacă e aceeași paletă = `[DE CONFIRMAT]`.)*
+- **18:** **Starskin — Fab Feet Fast**, After-Care Foot Cream (cremă pentru picioare).
+- **19:** **Jorgobé** (scris „Jorgobé”, ortografie `[DE CONFIRMAT]`) — **2% BHA Salicylic Acid Exfoliating Toner**, 10 ml (mini).
+- **20:** **meraki — Warm Tonka**, scented candle (lumânare parfumată).
+
+### Calendar GoodieBox — „partea a patra” (zilele 21–24, poze trimise 2026-10-01; **24 din 24, calendar complet**)
+Doar ce se citește de pe ambalaj; fără note/păreri/prețuri/„am încercat”. Poze în `knowledge/poze/goodiebox-calendar/` (ziua 20 trimisă a doua oară, același produs).
+- **21:** **WILDSCIENCE LAB — Smooth Touch Hair Serum** (ulei de migdale + ulei de cocos; colecția Leaf + Seed), 50 ml.
+- **22:** **GOSH — Catchy Eyes Drama Mascara**.
+- **23:** **delilah — Lip Line**, Long Wear Retractable Pencil (creion de buze retractabil), 0,31 g; nuanța nu se citește.
+- **24:** **able skincare London — Ultimate Pore Purifying & Soothing Kaolin Clay Mask** (mască cu argilă caolin), 50 ml.
+- **Lista completă (zi → produs):** 1 Rodial Cream Blusher (`[DE CONFIRMAT]` ziua) · 2 L’beautii Sweet Lemon · 3 SKIN&CO Whipped Cleansing Cream · 4 Cent Pur Cent Eye Pencil · 5 Hair mask Passionfruit Pop (marca `[DE CONFIRMAT]`) · 6 Canopy Beauty (produsul `[DE CONFIRMAT]`) · 7 grüum Body Butter · 8 Bloss&Bloom Christmas Kisses lip balm · 9 Marie-Stella-Maris Body Scrub · 10 Avant Eye Cream SPF 30 · 11 Terre de Mars Brilliance Shampoo · 12 dr botanicals Vit C Sheet Mask · 13 Miqura Hair Oil · 14 woods Deep Cleansing Scrub · 15 OoohSo! Satin Flush Body Wash · 16 PAESE Beauty Lipgloss · 17 S:KON Quattro Eye Shadow Palette „Velvet Winter” · 18 Starskin Fab Feet Fast · 19 Jorgobé 2% BHA Toner (10 ml) · 20 meraki Warm Tonka candle · 21 WILDSCIENCE LAB Smooth Touch Hair Serum · 22 GOSH Catchy Eyes Drama Mascara · 23 delilah Lip Line pencil · 24 able skincare London Kaolin Clay Mask.
+
+### Calendar GoodieBox — confirmări Andreea (2026-10-01)
+- **Ziua 1 = Rodial Cream Blusher** (confirmat).
+- **Ziua 6 = Canopy Beauty — Cloud Forest Botanical Essence Drops** (ser hidratant, vegan): numele citit de pe cutia din captura trimisă de Andreea (cutia ambalajului din alt video; produsul e al ei, ziua 6). Confirmat de ea prin „Poză”.
+- **Ziua 8 „Bloss&Bloom”** și **ziua 19 „Jorgobé”**: ortografia confirmată.
+- **Ziua 5** (mască de păr „Passionfruit Pop”): marca încă necitită → se scrie doar „hair mask Passionfruit Pop”, fără marcă, până confirmă ea.
+- **Ziua 5 = Styledry — Hair Mask Passionfruit Pop** (marca „Styledry” confirmată de Andreea, 2026-10-01; era necitită pe tub).
+- **Ziua 17 (S:KON Quattro Eye Shadow Palette „Velvet Winter”):** Andreea a confirmat (2026-10-01) că e **altă paletă** decât cea din cutia GoodieBox Welcome (două palete S:KON diferite). Nu se confundă. Dacă „Velvet Winter” e numele paletei sau al nuanței rămâne necunoscut; pe imagini apare doar „S:KON Quattro Eye Shadow Palette”.

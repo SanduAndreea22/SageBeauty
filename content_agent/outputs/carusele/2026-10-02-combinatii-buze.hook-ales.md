@@ -4,9 +4,9 @@ Ales de director (regula Andreei din 30.09: executantul propune, directorul aleg
 
 ## Hook ales: varianta B
 
-**„Ai creion, ruj și gloss în trusă: iată 4 combinații.”**
+**„Ai creion, ruj sau gloss în trusă: iată 4 combinații.”** (forma livrată: „și” din alegerea inițială a directorului a fost retușat în „sau” de orchestrator în runda 2, pentru că combinația 1 nu are ruj; directorul a confirmat retușul în `.aviz.md`. Mai jos, textul alegerii inițiale rămâne cum a fost scris, cu „și” și 9 cuvinte / 52 de caractere; forma livrată are 10 cuvinte / 53 de caractere.)
 
-Tip: Adresare directă / identificare. 9 cuvinte, o propoziție. `[DE APROBAT]` ca formulare (ca toate hook-urile).
+Tip: Adresare directă / identificare. 10 cuvinte în forma livrată (9 în alegerea inițială), o propoziție. `[DE APROBAT]` ca formulare (ca toate hook-urile).
 
 ## Motiv
 

@@ -32,6 +32,7 @@ formatele de baza pe termen nedeterminat.
 - **Ritm:** 4-5 postari pe saptamana (fara Story Instagram, decizia Andreei 2026-09-27).
 - **Postarea personală = conținut de conexiune** (curs 30.09, regulă aprobată: „fă reguli din toate”): are un sens, nu doar „cafea și laptop” — o frază de context
   (de ce contează locul/momentul pentru ea), **doar din ce spune ea**; dacă nu are ce spune, rămâne simplă, nu se inventează.
+- **Postare cu O POZA + câteva fraze (regulă Andreea, 2026-10-01): cel puțin 1 pe săptămână** (din cele 4-5 postări, nu în plus). Format: o singură imagine (fotografie reală sau AI de atmosferă, fără mențiune „ilustrație AI”), caption **2-4 propoziții** în vocea ei, ca postarea din 22.09 („Pentru mine, cel mai frumos machiaj e cel care abia se vede…”, 486 vizualizări la 01.10). **Excepție de la regula „caption = o singură frază”** (care rămâne pentru carusele). Directorul alege ziua și ideea; nimic inventat, doar ce a spus ea; fără liste de produse în caption.
 - **Mix beauty / personal (regula aprobata de Andreea, 2026-09-29):** ~80% beauty, ~20% personal —
   din 4-5 postari pe saptamana, **una e personala** (drumuri, ganduri). Motiv (date TikTok): beauty
   900-1.500 vizualizari/postare, personale 200-550. Si postarile personale le face echipa (actualizat
@@ -219,8 +220,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   - **Context obligatoriu:** Punctul de plecare → Ce a aplicat concret → Ce s-a schimbat observabil → În cât timp. Fără
     perioadă sau rezultat real, nu e postare de Dovadă.
   - **Povestea proprie ca dovadă:** situația inițială → decizia → ce a aplicat → rezultatul observat → ce a învățat.
-  - **Dovada vizuală = doar poze/capturi reale ale ei.** O imagine generată cu AI poate ilustra, dar **nu se prezintă
-    niciodată ca rezultatul ei** (nici înainte/după, nici „pielea mea după o lună”).
+  - **Dovada vizuală = poze/capturi reale ale ei când e vorba de dovadă.** Nu se prezintă poze false drept rezultat real (înainte/după, „pielea mea după o lună”, rezultate de vânzări, recenzii/testimoniale de la clienți inventate sau poze false cu ele). **Clarificare Andreea (2026-09-30):** regula din curs privește dovada/rezultatele false, nu toate imaginile AI; imaginile AI de stil/atmosferă cu ea sunt ok, fără mențiune „ilustrație AI”.
 
 ## Cum genereaza agentul un plan nou
 
