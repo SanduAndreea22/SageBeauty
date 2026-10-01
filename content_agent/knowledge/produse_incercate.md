@@ -373,3 +373,4 @@ Doar ce se citește de pe ambalaj; fără note/păreri/prețuri/„am încercat�
 - **Ziua 6 = Canopy Beauty — Cloud Forest Botanical Essence Drops** (ser hidratant, vegan): numele citit de pe cutia din captura trimisă de Andreea (cutia ambalajului din alt video; produsul e al ei, ziua 6). Confirmat de ea prin „Poză”.
 - **Ziua 8 „Bloss&Bloom”** și **ziua 19 „Jorgobé”**: ortografia confirmată.
 - **Ziua 5** (mască de păr „Passionfruit Pop”): marca încă necitită → se scrie doar „hair mask Passionfruit Pop”, fără marcă, până confirmă ea.
+- **Ziua 5 = Styledry — Hair Mask Passionfruit Pop** (marca „Styledry” confirmată de Andreea, 2026-10-01; era necitită pe tub).
