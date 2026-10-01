@@ -78,7 +78,7 @@ Alt text (TikTok / descriere imagini, EN; câte unul pe imagine) `[DE APROBAT]`:
 **De aprobat / de confirmat (Andreea):**
 1. `[DE APROBAT]` toate traducerile: hook nou „24 products in the Sephora Favorites advent calendar: what’s inside.”, textul de pe copertă („4 categories. Which product would you try first?”), titlurile („Masks, hair & body”, „Lips & fragrance”), swipe („3 more categories →”, „2 more categories →”, „Last category →”), întrebările („Which product would you try first?” și „Which product from the whole calendar would you try first?” pe slide 5), caption-ul (doar mărci) și alt textul.
 2. `[DE APROBAT]` „advent calendar” (în hook, titlu, alt text).
-3. `[DE CONFIRMAT]` (din RO, neschimbat) numele variantei Huda Easy Blur; nicio nuanță nu se scrie.
+3. Huda Easy Blur = varianta normală, CONFIRMAT de Andreea 01.10 (nu bronzerul); nicio nuanță nu se scrie.
 4. Haina roșu-cărămiziu de pe copertă: „așteaptă aprobare” în RO (același prompt, aceeași haină).
 
 Verificare: ✅ adevăr (fapte doar din RO aprobat), fidelitate traducere, TikTok, vizual (o singură față, poze reale), fără persoana I / note / preț. Rămân doar `[DE APROBAT]` / `[DE CONFIRMAT]` de mai sus.

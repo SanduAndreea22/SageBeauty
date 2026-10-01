@@ -59,7 +59,7 @@ Sunt **33 de poze pe disc** (`-01..-33`), nu 21; unele produse apar în două po
 | 5 | Phlur Vanilla Skin (Eau de Parfum, format mic roll-on) | `-28` | **cutia** înaltă, îngustă, roz-piersică pal, „PHLUR / VANILLA SKIN” (roll-on-ul poate sta lângă ea) |
 
 **Numărătoare (24, confirmat de Andreea; duo Glow Recipe = 1 produs):** slide 2 = 6, slide 3 = 6, slide 4 = 7, slide 5 = 5 → 24. Nimic nu rămâne în afara slide-urilor.
-**Rare Beauty:** **CONFIRMAT de Andreea 30.09:** Brow Harmony Flexible Lifting Gel (gel de sprâncene); pe imagini se citește doar „Rare Beauty”, numele complet apare în caption IG; comparația cu Anastasia NU se scrie nicăieri. **Huda:** numele exact al variantei din calendar `[DE CONFIRMAT]` (nu se scrie „am deja”, nu se compară). **Nu se scrie nicio nuanță** (Merit, Haus Labs etc.).
+**Rare Beauty:** **CONFIRMAT de Andreea 30.09:** Brow Harmony Flexible Lifting Gel (gel de sprâncene); pe imagini se citește doar „Rare Beauty”, numele complet apare în caption IG; comparația cu Anastasia NU se scrie nicăieri. **Huda:** CONFIRMAT de Andreea 01.10: varianta din calendar = primerul normal (nu cel bronzer) (nu se scrie „am deja”, nu se compară). **Nu se scrie nicio nuanță** (Merit, Haus Labs etc.).
 
 **Haină pe copertă:** pulover fin tricotat **roșu-cărămiziu** (nefolosit în `haine_folosite.md`; recomandat de brief; înscris „așteaptă aprobare”) `[DE APROBAT]`.
 
@@ -134,7 +134,7 @@ Pozele încărcate sunt referința pentru produsele reale; reproduce-le cât mai
 O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. Flat lay fotografiat exact de sus, cele 7 produse în 2 rânduri (4 în spate, 3 în față), cu spațiu între ele, cu etichetele spre cameră, pe o suprafață de piatră deschisă (travertin bej-gri, mat, cu textură fină, fără pete). Rândul din spate, de la stânga la dreapta: Huda Beauty, Sephora, Merit, Rare Beauty. Rândul din față: Tarte, Makeup By Mario (cutia), One/Size. Fiecare produs apare exact o dată, fără dubluri. Fără mâini, fără față, fără persoane, fără alte produse, fără swatch-uri sau urme de produs pe piatră, fără nimic în aer, fără produsul deschis. Pe ambalaje nu apare niciun alt cod, număr, nuanță sau text în afara celor din pozele de referință; nu inventa texte, ingrediente, procente sau nume de nuanțe; unde scrisul mic nu se poate reda, lasă suprafața simplă. Lumină naturală caldă de fereastră, laterală, umbre moi, aspect de viață reală, nu de reclamă. Tonuri calde: bej-gri deschis, negru, accent terracotta; culorile produselor rămân cele reale. Produsele ocupă cele două treimi de jos; treimea de sus e piatră netedă, liniștită, liberă pentru text.
 Text în imagine, exact, cu diacritice (ș și ț cu virguliță, nu cu sedilă), font sans-serif, în treimea de sus, peste piatră, aliniat la stânga, maro-roșcat închis: titlul îngroșat "Categoria 3: Machiaj", cifra "3" terracotta; dedesubt, mai mic, îngroșat, terracotta: "Ultima categorie →". Nu scrie niciun alt cuvânt, listă de nume, cifră, notă, stea sau preț în imagine (în afara scrisului de pe ambalaje). Textul nu acoperă ambalajele și ocupă maximum o treime din imagine. Rezoluție 4K.
 
-Text pe imagine: Categoria 3: Machiaj / Ultima categorie → — poziție: treimea de sus. *(5 cuvinte. Rare Beauty = Brow Harmony Flexible Lifting Gel (confirmat, în caption IG); fără nuanțe; Huda fără numele variantei = `[DE CONFIRMAT]`.)*
+Text pe imagine: Categoria 3: Machiaj / Ultima categorie → — poziție: treimea de sus. *(5 cuvinte. Rare Beauty = Brow Harmony Flexible Lifting Gel (confirmat, în caption IG); fără nuanțe; Huda = varianta normală, confirmată 01.10.)*
 
 ---
 
@@ -228,7 +228,7 @@ Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine; *
 
 **De confirmat / de aprobat (pentru Andreea, prin director):**
 1. **Rare Beauty (`-07`): CONFIRMAT de Andreea 30.09: „Brow Harmony Flexible Lifting Gel – gel de sprâncene”** (în IG caption cu numele; TikTok doar marca; în poză se citește „Rare Beauty”). Comparația cu Anastasia nu se publică.
-2. **[DE CONFIRMAT] Numele variantei Huda Easy Blur** din calendar (în poză: „Easy Blur Primer”) și nuanța Merit (nu se scrie nicio nuanță).
+2. ~~Varianta Huda~~ **CONFIRMAT 01.10: primerul normal, nu cel bronzer**. Nuanța Merit (nu se scrie nicio nuanță).
 3. **APROBAT de Andreea (30.09, `preferinte.md`): swipe-ul** („Păstrează swipe-ul”: „Încă 3 categorii →”, „Încă 2 categorii →”, „Ultima categorie →”). **Prefixul „Categoria N:” = păstrat, aprobat de Andreea 30.09 („Da da la ambele”)**. **[DE APROBAT]** și numele exacte ale titlurilor: „Skincare”, „Măști, păr și corp”, „Machiaj”, „Buze și parfum” (un singur nume per categorie, identic în titluri, caption și alt text).
 4. **APROBAT de Andreea 30.09:** întrebarea pe imaginea de la slide 5 „Ce produs din tot calendarul ai încerca primul?” , lista din caption (numele produselor, ca pe ambalaj, cu prescurtări ușoare la Glow Recipe, Rituals, One/Size), fraza de trimitere, haina roșu-cărămiziu.
 5. **Pentru B (preferată):** Andreea refotografiază produsele pe fundal simplu (produsele se scot din calendar); pozele actuale (față de masă leopard, marginea calendarului) rămân referință pentru A.
