@@ -1,3 +1,5 @@
+> **CORECTURĂ 02.10:** cifrele despre „Dau note BelleBox” (931 viz., 87 like, 9,3% rată de like, ~51% din like-urile lunii) vin în mare parte dintr-o **promovare plătită de 5 lei** (79 din 87 like), deci nu arată un format câștigător organic. Vezi `2026-10-02-promoveaza-belleboxro.md`. Acțiunea 4 („Dau note”) rămâne ca format personal/opinie, dar fără a se baza pe cifrele de like de la BelleBox; verdictul se ia din postările nepromovate, la 48h.
+
 # Plan de creștere a audienței noi — TikTok @andreea.sandu22 + Instagram andreea.sandu22 (2026-10-01)
 
 > **Status: APROBAT de Andreea (01.10): acțiunile 1–5 se aplică; 6 (profil) se aplică, dar bio-ul TikTok „fără sponsorizări” NU se schimbă până decide ea; 7 (Collab) amânată, doar dacă are o prietenă interesată.**

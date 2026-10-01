@@ -1,3 +1,5 @@
+> **CORECTURĂ 02.10:** „Dau note” are 9,3% rată de like pe TikTok doar în parte organic: 79 din cele 87 like vin dintr-o promovare plătită de 5 lei (`2026-10-02-promoveaza-belleboxro.md`). Acțiunea 3 se păstrează ca format cu părerea ei, dar fără argumentul „a avut cele mai multe like-uri”; se testează la 48h pe postări nepromovate.
+
 # Plan Instagram (andreea.sandu22): urmăritori potriviți, femei interesate de beauty (2026-10-01)
 
 > **Status: APROBAT de Andreea (01.10): acțiunile 1, 2, 3, 4 și 6 se aplică (la 6: rândul „Seria + notele: IG andreea.sandu22” în bio-ul TikTok, trimiterea scurtă la IG în caption doar la „Dau note”, „Nota completă: Glow Diary (link în bio)” pe ultimul slide; „fără sponsorizări” din bio NU se schimbă). Acțiunea 5 (comentarii la conturi beauty RO) NU e aprobată încă; 7 (Collab) amânată.**
