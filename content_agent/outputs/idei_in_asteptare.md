@@ -8,7 +8,7 @@ Glow 01.10 · Combinații buze 02.10 · Relax time 03.10 (în citire finală) ·
 ## Idei (fără termen)
 - Postare cu toate blush-urile și toate corectoarele ei (Merit Flush Balm poate intra la blush-uri).
 - GoodieBox / calendar „Dau note” — după ce testează ea.
-- **Calendar GoodieBox — carusel „ce e înăuntru”, același format ca la Sephora** (decizia Andreei, 01.10): o listă pe categorii, fără note și fără prețuri; ea îl ridică 01.10 și trimite pozele. Poate fi altă postare decât „Dau note” (care vine după ce testează). Conținutul = `[DE CONFIRMAT]` din poze. Format de reluat: `outputs/carusele/2026-10-05-calendar-sephora.md`.
+- **Calendar GoodieBox — carusel „ce e înăuntru”, același format ca la Sephora, 24 de produse, țintă marți 06.10** (decizia Andreei, 01.10; pozele cu produsele până luni seara): o listă pe categorii, fără note și fără prețuri; ea îl ridică 01.10 și trimite pozele. Poate fi altă postare decât „Dau note” (care vine după ce testează). Conținutul = `[DE CONFIRMAT]` din poze. Format de reluat: `outputs/carusele/2026-10-05-calendar-sephora.md`.
 - Format „rutina de dimineață / seară”.
 - Rare Beauty Brow Harmony Flexible Lifting Gel: „Am schimbat gelul preferat” (doar dacă vrea).
 - Sistem de marketing pentru Amelia (chestionar nepornit).
