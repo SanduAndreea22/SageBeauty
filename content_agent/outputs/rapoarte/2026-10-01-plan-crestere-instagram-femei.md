@@ -1,6 +1,6 @@
 # Plan Instagram (andreea.sandu22): urmăritori potriviți, femei interesate de beauty (2026-10-01)
 
-> **Status: APROBAT parțial de Andreea (01.10): acțiunile 1, 2, 3 și 4 se aplică. Acțiunea 5 (comentarii la conturi beauty RO) și 6 (punte TikTok → IG: bio TikTok, trimitere în caption, „Glow Diary” pe ultimul slide) NU sunt aprobate încă; 7 (Collab) amânată.**
+> **Status: APROBAT de Andreea (01.10): acțiunile 1, 2, 3, 4 și 6 se aplică (la 6: rândul „Seria + notele: IG andreea.sandu22” în bio-ul TikTok, trimiterea scurtă la IG în caption doar la „Dau note”, „Nota completă: Glow Diary (link în bio)” pe ultimul slide; „fără sponsorizări” din bio NU se schimbă). Acțiunea 5 (comentarii la conturi beauty RO) NU e aprobată încă; 7 (Collab) amânată.**
 > Ferestre: 02–15.10 și apoi până ~29.10. Doar cifre din capturile ei (rapoartele din repo). **Calcul** = calculat de noi.
 > **[DE CONFIRMAT]** = presupunere. Completează `2026-10-01-plan-crestere-audienta.md` (aprobat azi) și `2026-09-29-plan-crestere-instagram.md` (aprobat 29.09); nu le schimbă.
 > Neatins: 05.10 Sephora, 06.10 GoodieBox, 04.10 Kong, postările personale. Platforme: TikTok + IG feed.
