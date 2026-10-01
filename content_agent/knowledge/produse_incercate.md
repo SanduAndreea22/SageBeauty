@@ -286,7 +286,7 @@ Fără păreri de la ea încă; nimic testat/notat. Ce se citește pe ambalaje:
 3. **Sol de Janeiro Cheirosa 91** — Perfume Mist.
 4. **Laneige Bouncy & Firm Sleeping Mask**, 25 ml.
 5. **Sephora 12HR Setting & Mattifying Powder**, „universal”, 8 g.
-6. **Huda Beauty Easy Blur Primer**, 30 ml (silicone-free smoothing primer). *(Are deja un primer Huda Easy Blur, notat 7–8/10 — nu se confundă cele două.)*
+6. **Huda Beauty Easy Blur Primer**, 30 ml (silicone-free smoothing primer) — **varianta normală** (fără bronz; confirmat 2026-10-01 din poza `-06` + Andreea: „variantele de primer de la Huda: unul e bronzer, unul normal”). *(Are deja un primer Huda Easy Blur, notat 7–8/10 — nu se confundă cele două; care variantă e cel notat = `[DE CONFIRMAT]`.)*
 7. **Rare Beauty** — tub roz cu capac argintiu; ce produs e = `[DE CONFIRMAT]` (nu se citește).
 8. **Gisou Honey Milk 5-in-1 Styling Cream**, 50 ml.
 9. **Kosas Lip Pulse** — Glassy Lip Plumper, 2,5 ml (plic).
