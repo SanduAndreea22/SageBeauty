@@ -278,3 +278,34 @@ Vineri interactiv · Sâmbătă + Duminică valori.
 **Story banal vs. „picant”:** banal = „Bună dimineața” fără context, cafea și muzică, before & after fără poveste, „locuri
 disponibile”; picant = problemă recognoscibilă, opinie clară, dovadă cu context, interacțiune relevantă.
 **CTA în Story:** un pas simplu — „Scrie-mi […]”, „Ce rezultat preferi: natural sau definit?”, „Vrei să îți spun ce variantă ți s-ar potrivi?”.
+
+## 2026-10-01 — Ziua 3: cele 4 abilități de vânzare + Pilonul V (obiecții)
+
+Poze: `2026-10-01-*.jpg` (16 slide-uri).
+
+**Conținutul bun nu încheie vânzarea singur:** omul poate să te urmărească, să te aprecieze și să amâne. Vânzarea apare când îl
+ajuți să vadă **problema, rezultatul și următorul pas**.
+**Cele 4 abilități:** 01 Diagnostic (descoperi nevoia reală) · 02 Traducerea valorii (comunici rezultatul dorit) · 03 Forme multiple
+(vinzi același produs în mai multe moduri) · 04 Invitație (conduci spre un pas clar). „Diagnosticul dă direcția. Invitația dă următorul pas.”
+- **Diagnostic:** nu presupui ce vrea omul · separi simptomul de cauză · înțelegi impactul în viața lui.
+- **Forme multiple:** același produs, mai multe moduri — puncte de durere diferite, experiențe diferite (ex. fitness: slăbit /
+  tonifiere / luat în greutate).
+- **Traducerea valorii:** pleci de la rezultatul dorit · legi metoda de experiența omului · explici ce se schimbă concret.
+  „Friptura vs. sfârâitul”: „plan alimentar personalizat” → „știi ce mănânci fără calcule zilnice”. **Formula propoziției:**
+  PENTRU CINE (persoana potrivită) · PROBLEMA (situația) · REZULTATUL (schimbarea concretă) · MECANISMUL (cum lucrezi diferit).
+  Exemple: nails — „patru săptămâni în care nu-ți ascunzi mâinile” · content — „filmezi într-o oră conținutul pe o săptămână”.
+- **Invitația:** spune ce urmează · lasă persoanei libertatea de a decide · păstrează conversația simplă.
+**Pilonul V — gestionează obiecțiile înainte să apară:** dacă nu le răspunzi în conținut, apar în DM, în call sau pe pagina de vânzare.
+- **Pași pentru o obiecție:** ascultă (nu întrerupe, nu te apăra) → clarifică (ce înseamnă concret) → răspunde (informația relevantă)
+  → (atelier) încheie cu o invitație, nu cu presiune.
+- **Cele mai mari obiecții:** „nu îmi permit” (preț, prioritate, risc) · „nu am timp” (integrare, efort) · „nu funcționează pentru mine”
+  (încredere, identificare).
+- **Ce poate ascunde:** „nu am timp” = nu văd cum se integrează · „prea scump” = nu văd încă valoarea/siguranța · „mai trebuie să mă
+  gândesc” = nu știu ce criteriu să folosesc.
+- **Costul inacțiunii:** bani (oportunități pierdute) · timp (ore în același blocaj) · energie (efort fără progres) · încredere
+  (ezitare care se consolidează).
+
+Adaptat pentru ea (nu vinde): „vânzarea” = omul care urmărește/salvează/se întoarce + brandul care o contactează pentru PR.
+„Produsul” = review-ul / sfatul ei. Obiecțiile publicului ei sunt îndoielile dinaintea unei cumpărături de beauty: „e prea scump
+pentru ce face?”, „nu am timp de 7 pași”, „pe tenul meu nu merge”. Costul inacțiunii la ea = bani pe produse care nu merg, timp
+de re-machiat la prânz — spus fără frică și fără presiune.
