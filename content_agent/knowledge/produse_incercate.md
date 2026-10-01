@@ -367,3 +367,9 @@ Doar ce se citește de pe ambalaj; fără note/păreri/prețuri/„am încercat�
 - **23:** **delilah — Lip Line**, Long Wear Retractable Pencil (creion de buze retractabil), 0,31 g; nuanța nu se citește.
 - **24:** **able skincare London — Ultimate Pore Purifying & Soothing Kaolin Clay Mask** (mască cu argilă caolin), 50 ml.
 - **Lista completă (zi → produs):** 1 Rodial Cream Blusher (`[DE CONFIRMAT]` ziua) · 2 L’beautii Sweet Lemon · 3 SKIN&CO Whipped Cleansing Cream · 4 Cent Pur Cent Eye Pencil · 5 Hair mask Passionfruit Pop (marca `[DE CONFIRMAT]`) · 6 Canopy Beauty (produsul `[DE CONFIRMAT]`) · 7 grüum Body Butter · 8 Bloss&Bloom Christmas Kisses lip balm · 9 Marie-Stella-Maris Body Scrub · 10 Avant Eye Cream SPF 30 · 11 Terre de Mars Brilliance Shampoo · 12 dr botanicals Vit C Sheet Mask · 13 Miqura Hair Oil · 14 woods Deep Cleansing Scrub · 15 OoohSo! Satin Flush Body Wash · 16 PAESE Beauty Lipgloss · 17 S:KON Quattro Eye Shadow Palette „Velvet Winter” · 18 Starskin Fab Feet Fast · 19 Jorgobé 2% BHA Toner (10 ml) · 20 meraki Warm Tonka candle · 21 WILDSCIENCE LAB Smooth Touch Hair Serum · 22 GOSH Catchy Eyes Drama Mascara · 23 delilah Lip Line pencil · 24 able skincare London Kaolin Clay Mask.
+
+### Calendar GoodieBox — confirmări Andreea (2026-10-01)
+- **Ziua 1 = Rodial Cream Blusher** (confirmat).
+- **Ziua 6 = Canopy Beauty — Cloud Forest Botanical Essence Drops** (ser hidratant, vegan): numele citit de pe cutia din captura trimisă de Andreea (cutia ambalajului din alt video; produsul e al ei, ziua 6). Confirmat de ea prin „Poză”.
+- **Ziua 8 „Bloss&Bloom”** și **ziua 19 „Jorgobé”**: ortografia confirmată.
+- **Ziua 5** (mască de păr „Passionfruit Pop”): marca încă necitită → se scrie doar „hair mask Passionfruit Pop”, fără marcă, până confirmă ea.
