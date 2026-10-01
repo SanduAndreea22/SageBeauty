@@ -374,3 +374,4 @@ Doar ce se citește de pe ambalaj; fără note/păreri/prețuri/„am încercat�
 - **Ziua 8 „Bloss&Bloom”** și **ziua 19 „Jorgobé”**: ortografia confirmată.
 - **Ziua 5** (mască de păr „Passionfruit Pop”): marca încă necitită → se scrie doar „hair mask Passionfruit Pop”, fără marcă, până confirmă ea.
 - **Ziua 5 = Styledry — Hair Mask Passionfruit Pop** (marca „Styledry” confirmată de Andreea, 2026-10-01; era necitită pe tub).
+- **Ziua 17 (S:KON Quattro Eye Shadow Palette „Velvet Winter”):** Andreea a confirmat (2026-10-01) că e **altă paletă** decât cea din cutia GoodieBox Welcome (două palete S:KON diferite). Nu se confundă. Dacă „Velvet Winter” e numele paletei sau al nuanței rămâne necunoscut; pe imagini apare doar „S:KON Quattro Eye Shadow Palette”.
