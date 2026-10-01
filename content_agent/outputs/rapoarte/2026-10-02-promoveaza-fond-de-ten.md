@@ -12,3 +12,5 @@ Capturi: `2026-10-02-promoveaza-fond-inainte-01.jpg` (comanda), `…-02.jpg` (po
 **Cum citim rezultatul (regulă de corectitudine):** tot ce apare peste acest reper după pornirea comenzii e **plătit**, nu organic. După 1 zi, comparăm: aprecieri, comentarii, **salvări**, **urmăritori noi** și **vizite de profil** din „Rezultate Promovează”, cu costul. Concluzia nu e „postarea a crescut”, ci „ce a adus 8 lei”. Nu se amestecă cu cifrele organice ale altor postări.
 
 **Date de cerut de la Andreea după ~24h:** capturile din „Detaliile comenzii” (Rezultate Promovează + Date interacțiune + Analiza conținutului + Public) și, separat, statisticile postării (vizualizări totale, salvări).
+
+**Completare (captura `…-03.jpg`, TikTok Studio, 02.10 00:56, actualizat 01.10):** postat 23.09 06:46. 1.545 vizualizări, 15 like, 4 comentarii, 0 distribuiri, 5 salvări; **2,2 din 8 fotografii văzute** (~27%), **timp total de redare 2h35m34s**, **2 urmăritori noi**. Graficul: vârf în primele ~2 zile (~1.000 vizualizări/zi), apoi aproape zero din 25.09 până la 29.09. Deci distribuirea organică a fost o singură undă scurtă.
