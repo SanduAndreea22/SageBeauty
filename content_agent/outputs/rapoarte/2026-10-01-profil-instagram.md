@@ -20,4 +20,4 @@ Captură: `knowledge/poze/statistici/2026-10-01-profil-instagram.jpg`.
 1. Bio-ul și link-ul sunt aplicate; nu se schimbă nimic acum.
 2. Al treilea fixat e un portret fără text: nu arată ce conținut urmează. Se reevaluează după glow (03.10) și buze (04.10), conform planului: rămân fixate cele cu fața ei + opinia ei.
 3. Cifrele de mai sus sunt reperul pentru 15.10 și ~29.10.
-4. Pictograma Threads apare în aplicație (cu notificare), dar Threads nu e platformă a planului.
+4. Pictograma din dreapta sus (cu notificare) = Facebook, conform Andreei (am citit-o inițial greșit ca Threads); nicio acțiune.
