@@ -36,7 +36,7 @@ parerea/experienta pe loc si se adauga in tabelul de mai jos.
 
 | Produs | Brand | Categorie | Nota | Parerea mea reala |
 |---|---|---|---|---|
-| Easy Blur Primer | Huda Beauty | Primer | 7-8/10 (actualizat 2026-09-23; in postarea TikTok aparea 3/10 — nota veche, nu se mai foloseste) | "E ok." Tine cam jumatate de zi cand e cald — dar am si tenul mai ciudat (mixt), deci nu e doar vina primerului. (Motivul din postare, "nu rezonez cu siliconul", NU se foloseste: tubul e silicone-free.) |
+| Easy Blur Primer — **varianta bronzer** (confirmat de Andreea 2026-10-01) | Huda Beauty | Primer | 7-8/10 (actualizat 2026-09-23; in postarea TikTok aparea 3/10 — nota veche, nu se mai foloseste) | "E ok." Tine cam jumatate de zi cand e cald — dar am si tenul mai ciudat (mixt), deci nu e doar vina primerului. (Motivul din postare, "nu rezonez cu siliconul", NU se foloseste: tubul e silicone-free.) |
 | Mini Eyeshadow Palette | Natasha Denona | Paleta farduri | 10/10 | Una dintre paletele mele preferate! Pigmentare excelenta, culori superbe, se blenduieste foarte usor si ofera atat look-uri naturale, cat si mai intense. O folosesc mereu si obtin de fiecare data un rezultat elegant. |
 | Banana Lowlighter | Rodial | Iluminator sub ochi / complexion enhancer | 9.5/10 | Un produs excelent! Lumineaza sub ochi, are o textura foarte cremoasa si se aplica usor. Imi place mult efectul natural, face tenul sa arate mai fresh si odihnit. Unul dintre produsele mele preferate! |
 | Liquid Liner, Burgundy | Anastasia Beverly Hills | Eyeliner | 1/10 | Este un produs bun, are o culoare frumoasa si se aplica usor. Insa nu sunt fana de eyeliner, asa ca nu este pentru mine, desi calitatea este foarte buna. (Nota mica = preferinta personala, nu calitate slaba.) |
@@ -286,7 +286,7 @@ Fără păreri de la ea încă; nimic testat/notat. Ce se citește pe ambalaje:
 3. **Sol de Janeiro Cheirosa 91** — Perfume Mist.
 4. **Laneige Bouncy & Firm Sleeping Mask**, 25 ml.
 5. **Sephora 12HR Setting & Mattifying Powder**, „universal”, 8 g.
-6. **Huda Beauty Easy Blur Primer**, 30 ml (silicone-free smoothing primer) — **varianta normală** (fără bronz; confirmat de Andreea 2026-10-01: „unul e bronzer, unul normal” / „în calendar e normal”). *(Are deja un primer Huda Easy Blur, notat 7–8/10 — nu se confundă cele două; care variantă e cel notat = `[DE CONFIRMAT]`.)*
+6. **Huda Beauty Easy Blur Primer**, 30 ml (silicone-free smoothing primer) — **varianta normală** (fără bronz; confirmat de Andreea 2026-10-01: „unul e bronzer, unul normal” / „în calendar e normal”). *(Are deja un primer Huda Easy Blur, notat 7–8/10 — nu se confundă cele două; cel notat 7–8/10 e **varianta bronzer** — confirmat de Andreea 2026-10-01.)*
 7. **Rare Beauty** — tub roz cu capac argintiu; ce produs e = `[DE CONFIRMAT]` (nu se citește).
 8. **Gisou Honey Milk 5-in-1 Styling Cream**, 50 ml.
 9. **Kosas Lip Pulse** — Glassy Lip Plumper, 2,5 ml (plic).
