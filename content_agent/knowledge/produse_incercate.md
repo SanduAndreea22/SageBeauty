@@ -359,3 +359,11 @@ Doar ce se citește de pe ambalaj; fără note/păreri/prețuri/„am încercat�
 - **18:** **Starskin — Fab Feet Fast**, After-Care Foot Cream (cremă pentru picioare).
 - **19:** **Jorgobé** (scris „Jorgobé”, ortografie `[DE CONFIRMAT]`) — **2% BHA Salicylic Acid Exfoliating Toner**, 10 ml (mini).
 - **20:** **meraki — Warm Tonka**, scented candle (lumânare parfumată).
+
+### Calendar GoodieBox — „partea a patra” (zilele 21–24, poze trimise 2026-10-01; **24 din 24, calendar complet**)
+Doar ce se citește de pe ambalaj; fără note/păreri/prețuri/„am încercat”. Poze în `knowledge/poze/goodiebox-calendar/` (ziua 20 trimisă a doua oară, același produs).
+- **21:** **WILDSCIENCE LAB — Smooth Touch Hair Serum** (ulei de migdale + ulei de cocos; colecția Leaf + Seed), 50 ml.
+- **22:** **GOSH — Catchy Eyes Drama Mascara**.
+- **23:** **delilah — Lip Line**, Long Wear Retractable Pencil (creion de buze retractabil), 0,31 g; nuanța nu se citește.
+- **24:** **able skincare London — Ultimate Pore Purifying & Soothing Kaolin Clay Mask** (mască cu argilă caolin), 50 ml.
+- **Lista completă (zi → produs):** 1 Rodial Cream Blusher (`[DE CONFIRMAT]` ziua) · 2 L’beautii Sweet Lemon · 3 SKIN&CO Whipped Cleansing Cream · 4 Cent Pur Cent Eye Pencil · 5 Hair mask Passionfruit Pop (marca `[DE CONFIRMAT]`) · 6 Canopy Beauty (produsul `[DE CONFIRMAT]`) · 7 grüum Body Butter · 8 Bloss&Bloom Christmas Kisses lip balm · 9 Marie-Stella-Maris Body Scrub · 10 Avant Eye Cream SPF 30 · 11 Terre de Mars Brilliance Shampoo · 12 dr botanicals Vit C Sheet Mask · 13 Miqura Hair Oil · 14 woods Deep Cleansing Scrub · 15 OoohSo! Satin Flush Body Wash · 16 PAESE Beauty Lipgloss · 17 S:KON Quattro Eye Shadow Palette „Velvet Winter” · 18 Starskin Fab Feet Fast · 19 Jorgobé 2% BHA Toner (10 ml) · 20 meraki Warm Tonka candle · 21 WILDSCIENCE LAB Smooth Touch Hair Serum · 22 GOSH Catchy Eyes Drama Mascara · 23 delilah Lip Line pencil · 24 able skincare London Kaolin Clay Mask.
