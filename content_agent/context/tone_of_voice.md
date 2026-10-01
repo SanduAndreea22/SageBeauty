@@ -73,7 +73,7 @@ Reguli:
 - **Hook-ul atrage persoana potrivită, nu doar atenție** *(tema din curs)*: dintre variante, directorul o alege pe cea care oprește exact publicul postării (ex. fata cu ten gras), nu pe cea mai „șocantă”.
 - **Alegerea finală a hook-ului** (Hook Lab, regulă aprobată 30.09: „fă reguli din toate”): se înțelege fără context · subiectul e relevant ACUM pentru publicul ei (sezon, ce se discută) · are un detaliu concret · curiozitatea nu ascunde intenționat sensul și primește răspuns · sună ca ea, nu ca un șablon · fără cuvinte care nu schimbă sensul. Variantele propuse nu încep toate cu „Cum să”.
 - **Întrebarea de final poate fi o alegere simplă** (curs 30.09, regulă aprobată: „fă reguli din toate”): „Ce rezultat preferi: natural sau definit?” — un pas ușor, legat de subiect, nu „ce părere aveți?”.
-- **Invitație, nu presiune** (curs Ziua 3, 01.10 — de aprobat de Andreea): „dacă vrei, încearcă…”, „spune-mi dacă…” — niciodată „ultima șansă”, „acum sau niciodată”, frică. Rezultatul spus concret, nu caracteristica tehnică.
+- **Invitație, nu presiune** (curs Ziua 3, 01.10 — aprobat de Andreea, 2026-10-01): „dacă vrei, încearcă…”, „spune-mi dacă…” — niciodată „ultima șansă”, „acum sau niciodată”, frică. Rezultatul spus concret, nu caracteristica tehnică.
 - **Poziție, nu atac** (curs 30.09, regulă aprobată: „fă reguli din toate”): „Eu aleg… pentru că”, „Nu recomand când…”, „Pentru mine contează…”; niciodată „cine face asta greșește”, „doar metoda mea”, „ceilalți nu înțeleg”, fără atac la mărci/creatoare.
 - **Fără certitudini absolute** când rezultatul depinde de mai mulți factori (tip de ten, climă) — „la mine”, „pe ten gras”.
 - **Maxim ~8–10 cuvinte** rămâne țintă la noi (ghidul zice 12–15; testul aprobat 2026-09-29 e mai strict).

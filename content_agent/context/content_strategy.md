@@ -195,7 +195,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
     publicul (vârstă, sex, țară) — materialul pentru un viitor media kit. Doar cifre din capturile ei.
   - **Onestitate când vin pachete:** produsul primit PR se spune clar („primit PR / cadou de la [brand]”); „cu banii mei” doar
     la ce a cumpărat ea; părerea rămâne sinceră, inclusiv nota mică. Colaborare plătită = altă discuție, se decide cu ea.
-- **Ziua 3 — cele 4 abilități, adaptate** (curs Ziua 3, 01.10 — de aprobat de Andreea):
+- **Ziua 3 — cele 4 abilități, adaptate** (curs Ziua 3, 01.10 — aprobat de Andreea, 2026-10-01):
   - **Diagnostic:** postarea separă **simptomul** (fondul se topește la prânz) de **cauză** (sebum mult + deshidratare) și spune
     impactul în ziua ei (re-machiat, strălucire în poze). Nu presupune ce vrea publicul — pornește de la situații reale (`audience.md`).
   - **Traducerea valorii — rezultatul, nu caracteristica:** nu „primer fără silicon”, ci ce se schimbă concret pentru cititoare
@@ -204,7 +204,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   - **Forme multiple:** același produs real poate da mai multe postări pe dureri diferite (rezistență / timp / preț / ten gras) —
     se refolosește materialul, nu ideea principală.
   - **Invitația:** finalul spune ce urmează, fără presiune, lasă alegerea omului (deja: o singură acțiune + întrebarea).
-- **Pilonul V — obiecțiile înainte să apară** (curs Ziua 3, 01.10 — de aprobat de Andreea): cele 3 îndoieli mari ale publicului ei înainte de o cumpărătură de beauty —
+- **Pilonul V — obiecțiile înainte să apară** (curs Ziua 3, 01.10 — aprobat de Andreea, 2026-10-01): cele 3 îndoieli mari ale publicului ei înainte de o cumpărătură de beauty —
   **„e prea scump pentru ce face?”** (= nu văd încă valoarea), **„n-am timp de atâția pași”** (= nu văd cum intră în rutina mea),
   **„pe tenul meu nu merge”** (= nu mă regăsesc). Răspunsul vine din fapte reale (cât a ținut, pentru ce ten, cât durează pasul);
   prețul se spune doar dacă îl dă ea. **Costul inacțiunii** (bani pe produse care nu merg, timp de re-machiat) se poate numi,
