@@ -340,3 +340,13 @@ Poze: `knowledge/poze/goodiebox-calendar/` (cutie maro cu fermoar auriu „GOODI
 - **6:** **Canopy Beauty** — sticlă cu pipetă (numele produsului nu se citește pe poză) `[DE CONFIRMAT]`.
 - **7:** **grüum — smör Body Butter** (Sensitive Skin, unt de shea și extract de ovăz).
 - Pe poză se mai vede o pungă cu numărul **22** (conținut încă nevăzut).
+
+### Calendar GoodieBox — „a doua parte” (zilele 8–14, poze trimise 2026-10-01; total acum 14 din 24)
+Doar ce se citește de pe ambalaj; fără note/păreri/prețuri/„am încercat”. Poze în `knowledge/poze/goodiebox-calendar/`.
+- **8:** **Bloss&Bloom (scris „bloss&bloom”) — Christmas Kisses**, Nourishing lip balm (balsam de buze) `[DE CONFIRMAT: ortografia mărcii]`.
+- **9:** **Marie-Stella-Maris — Nº12 Objets d’Amsterdam**, Caring Cream Body Scrub (green tea, citrus, sage), 180 ml.
+- **10:** **Avant — Daily Dark Circles Defense Niacinamide Eye Cream SPF 30**, 15 ml. *(Aceeași ca „Avant Eye Cream SPF 30” din skincare-ul ei: produs deja cunoscut din slide-ul relax 03.10.)*
+- **11:** **Terre de Mars — 044 Révélation Shampooing Brillance** (Brilliance Shampoo), 150 ml.
+- **12:** **dr botanicals — Vit C Ultra Brightening Facial Sheet Mask** (vitamina C + acid hialuronic), 1 foaie, 22,5 g.
+- **13:** **Miqura Hair Care — Hair Oil Hydrating** (păr normal și uscat), 27 ml.
+- **14:** **woods Copenhagen — Deep Cleansing Scrub** (scrub facial, fragrance-free, vegan), tub alb.
