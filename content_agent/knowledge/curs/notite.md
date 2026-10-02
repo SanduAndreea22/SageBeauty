@@ -321,6 +321,6 @@ de re-machiat la prânz — spus fără frică și fără presiune.
 **Metrici dincolo de vanitate:** DM-uri despre ofertă, lead-uri, vânzări, engagement de la publicul potrivit.
 
 **Adaptat pentru ea (aprobat 2026-10-02: „pune-le”):**
-- **Nu se aplică (nu are ofertă/clienți):** pilonul Conversie ca vânzare, urgență/scarcity, testimoniale de client, prompturile 1, 7, 8, 9, metricile de vânzări. Conversia la ea = salvează / urmărește / Glow Diary / cerere PR.
+- **Conversia la ea = contact pentru pachete PR** (Andreea, 2026-10-02) + acțiunea de încredere. **Nu se aplică (nu are ofertă/clienți):** pilonul Conversie ca vânzare, urgență/scarcity, testimoniale de client, prompturile 1, 7, 8, 9, metricile de vânzări. Conversia la ea = salvează / urmărește / Glow Diary / cerere PR.
 - **Nu se copiază exemplele din ghid** („pe zeci de conturi”, „o clientă”): sunt experiențe inventate; la noi ar pica regula „nimic inventat”.
 - **Se aplică:** tipul de conținut (creștere / brand), analiza de „de ce a mers”, auditul pe piloni, prompturile 4, 5, 6, 10, 11 adaptate în `prompturi_ziua2.md`.
