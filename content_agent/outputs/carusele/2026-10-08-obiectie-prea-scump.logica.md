@@ -90,3 +90,82 @@ Fiecare slide, luat singur, se citeste destul de bine. Problemele sunt in fir: c
 - Daca tonerul sau gelul sunt „scumpe”: nu e in `knowledge/`; nu se poate scrie.
 - Daca YSL / Rare Beauty / Estee Lauder le recumpara: nu e confirmat (doar „ador”).
 - Daca gelul Terre de Mars a fost primit sau cumparat: `[DE CONFIRMAT]`.
+
+---
+
+# RUNDA 2
+
+Fisier citit: aceeasi varianta, acum cu 4 slide-uri (copertă, cushion YSL, split MUP vs Rare Beauty + Estée, verdict). Citit slide cu slide, ca o strainca. Regulile de format nu sunt verificate.
+
+## VERDICT RUNDA 2: NECLAR (ramas putin: 2 probleme de inteles gresit, 2 de logica, restul mici)
+
+Problemele mari din runda 1 sunt rezolvate. Firul se citeste acum de la cap la coada. Raman insa doua lucruri care pot fi citite gresit exact pe slide-urile cu produse, si un gol de logica: nicio verdict nu e „nu”, deci teza „nu prețul decide” e spusa, nu aratata.
+
+## Cele 4 probleme din runda 1
+
+| Problema r1 | Stare | De ce |
+|---|---|---|
+| A. Cerc logic la „3 intrebari” | **REZOLVATA** | Coperta „2 întrebări, un verdict.”; slide 2 si 3 au „Cât…? / Ce observ? / Verdict:”; „îl recumpăr” e verdict, nu intrebare. Caption IG si TikTok spun tot doua criterii. Cuvintele „întrebări” si „verdict” se repeta pe coperta, 2, 3, 4. |
+| B. „Scump” fara legatura cu exemplele | **MAI MULT REZOLVATA** | Toner si gel de dus au disparut; exemplele sunt machiaj (YSL, Rare Beauty, Estée, MUP), la fel ca pe coperta. Ramane: pe slide 2-3 cuvantul „scump” nu apare, se subintelege din coperta; si MUP e, spusa de ea, cel mai accesibil din colectie (vezi problema 6). |
+| C. Mesajul „nu prețul decide” absent de pe imagini | **REZOLVATA** | Slide 2 (titlu) si slide 4 (titlu) il spun. Slide 4 e acum concluzia. Dar formularea de pe slide 2 e stangace (problema 3). |
+| D. MUP neexplicat | **REZOLVATA** | Pe slide 3 apare „MUP Liquid Waterproof Foundation”: „Foundation” arata ca e fond de ten, iar „doar cu fondul MUP” a disparut. Cuvantul „MUP” ramane un nume de brand necunoscut unei strainci, dar nu mai blocheaza intelegerea. |
+
+---
+
+## Probleme ramase
+
+### 1. „Urmează un fond cu sebum →” se citeste „fond care contine sebum” (slide 2, ultimul rand)
+- **De ce:** „un fond cu sebum” = un fond in care e sebum. Intentia e „un fond la care apare sebumul pe fata”. Pe slide 3 se explica, dar cine vede doar sageata se incurca si cuvantul „sebum” nu e explicat nici macar ca ceva al pielii.
+- **Reformulare:** „Urmează un fond la care apare sebumul →” (aceeasi idee din sursa MUP, fara fapt nou). Alternativa mai scurta: „Urmează unul la care apare sebumul →”.
+
+### 2. „nu am sebum” (slide 3, dreapta) se citeste ca afirmatie despre pielea ei
+- **Unde:** „Ce observ? Nu crapă, nu am sebum, sunt hidratante.”
+- **De ce se intelege gresit:** pe imagine, „nu am sebum” = „n-am sebum, ten uscat”. In `knowledge/analiza_ten.md` si `profilul_meu.md` Andreea are ten gras, sebum 432 vs media 190. O cititoare care o stie (sau care a vazut alt continut) vede o contradictie, iar una care n-o stie intelege ca nu produce sebum. Sensul real (sursa 02.10): cu aceste produse nu apare sebumul prin fond, spre deosebire de MUP. Si pe stanga scrie „apare sebumul”, deci contrastul e pe fond, nu pe piele.
+- **Reformulare:** „Ce observ? Nu crapă, nu apare sebumul, sunt hidratante.” (paralel cu „La căldură apare sebumul” din stanga; aceeasi idee, alt verb). E o schimbare de formulare fata de citatul ei „nu am sebum”, deci `[DE APROBAT]` de Andreea. Nu e fapt nou.
+
+### 3. Titlul slide-ului 2 e greu de citit in 2-3 secunde
+- **Text:** „Prețul nu spune cât folosești, ce observi.”
+- **De ce:** virgula inlocuieste „si”, iar „ce observi” atarna fara verb. Se citeste „prețul nu-ți spune nici ce observi”. Mai mult: cititoarea nu a vazut inca ce inseamna „cât folosești” si „ce observi” (criteriile apar abia dedesubt). Pe slide 4 aceeasi idee e spusa clar („Prețul nu-mi spune dacă merită: mă uit cât folosesc și ce observ.”), deci slide 2 si 4 au doua formulari diferite pentru aceeasi teza.
+- **Reformulare:** „Nu prețul decide, ci două întrebări:” (anunta ce urmeaza si e aceeasi teza ca in caption). Sau varianta apropiata de slide 4: „Prețul nu-mi spune dacă merită.” (cu a doua jumatate lasata pentru randurile de dedesubt). Teza ramane `[DE APROBAT]` (directorul).
+
+### 4. Raspunsul la „Cât îl folosesc?” nu raspunde la „cât”
+- **Unde:** slide 2 „Cât îl folosesc? Când vreau machiaj sofisticat.”; slide 3 stanga „Cât îl folosesc? Când vreau ceva mai lejer.”
+- **De ce:** „Cât” cere o frecventa (des, rar, zilnic); „când vreau…” spune ocazia. Cititoarea nu afla cat de des. In plus, aceste doua produse sunt, dupa cum se vede, folosite ocazional, iar al treilea („în rutina mea”) zilnic, deci criteriul „cat folosesc” chiar diferentiaza, dar nu se vede asta pentru ca raspunsurile nu au aceeasi forma.
+- **Reformulare (fara fapt nou):** „Cât îl folosesc? Ocazional, când vreau machiaj sofisticat.” si „Cât îl folosesc? Ocazional, când vreau ceva mai lejer.” „Ocazional” e doar rezumatul lui „când vreau…”; daca Andreea nu e de acord, ramane varianta „Cât îl folosesc? Nu zilnic: când vreau…” sau schimbi intrebarea in „Când îl folosesc?” pe toate slide-urile (atunci si coperta/slide 4 spun „cât”, deci ar trebui adaptate; mai complicat).
+
+### 5. Verdictele nu arata teza: toate sunt „recumpăr”, iar MUP are un minus fara efect vizibil
+- **Unde:** slide 3, stanga: „Ce observ? La căldură apare sebumul. Verdict: l-aș recumpăra.”
+- **Ce nu se leaga:** slide 4 spune „mă uit cât folosesc și ce observ” ca sa decid. La MUP, ce observa e rau (sebum), iar verdictul e tot „da”. Cititoarea se intreaba „de ce il recumpara, daca i apare sebumul?” Raspunsul („îl poartă doar când are nevoie de ceva mai lejer”) e pe imagine, dar fara legatura cauzala. In plus, „l-aș recumpăra” (conditional) vs „îl recumpăr” / „le recumpăr” (sigur) nu e explicat; se citeste ca „poate”. Si, pe fond, nu exista niciun „nu” in tot caruselul, deci „prețul nu decide” nu e demonstrat cu un caz in care un produs scump pica; teza ramane afirmata. (Nu avem, in `knowledge/`, un machiaj scump pe care sa nu-l recumpere: nu se inventeaza.)
+- **Reformulare pe MUP (sursa 25.09: „îl poartă doar când are nevoie de ceva mai lejer”, „l-ar recumpăra”):** „Verdict: l-aș recumpăra, doar pentru zilele lejere.” — leaga minusul de motiv. Ca sa nu para ca teza e demonstrata mai mult decat e: pe slide 4, limita poate prinde asta, dar nu e obligatoriu. Decizia daca teza se mentine asa e a directorului.
+
+### 6. MUP sub „machiajul meu scump” (slide 3, stanga)
+- **De ce:** in `produse_incercate.md` (30.09) Andreea spune ca MUP si Alix Avien sunt cele mai accesibile din colectia ei. Coperta spune „machiajul meu scump”, iar jumatatea stanga e MUP; cititoarea nu are cum sti si ia MUP drept scump (si nici caruselul nu spune). Nu e fals, dar nu e nici legat.
+- **Reformulare optionala (spusa de ea, fara pret):** sub numele produsului, o linie scurta „cel mai accesibil din colecția mea” — e fapt din `knowledge/`, dar e o adaugare, `[DE APROBAT]`; arata si mai clar ca prețul nu decide. Daca nu intra pe imagine (prea mult text), ramane doar in alt text/caption ca nuanta.
+
+### 7. Coperta: intrebarea pusa inainte de context + repetata la final
+- **Text:** banda de jos „Ce ai recumpărat de mai multe ori?” apare pe coperta si, aproape identic, pe slide 4 („Ce produs ai recumpărat de mai multe ori?”).
+- **De ce:** pe coperta cititoarea e intrebata ce a recumparat inainte sa stie ce se intampla; la final ar trebui sa fie raspunsul la ce a vazut. Aceeasi intrebare de doua ori nu adauga nimic. Noteaza si ca decide directorul (regula de retentie), deci nu o scot eu.
+- **Reformulare:** pastreaza intrebarea doar pe slide 4; pe coperta banda poate lipsi sau poate spune „Verdictul, produs cu produs →”. (Nu e fapt nou.)
+
+### 8. „un verdict” pe coperta vs 3 verdicte in slide-uri
+- **Text:** „2 întrebări, un verdict.”
+- **De ce:** pe slide 2 si 3 sunt 3 produse si 3-4 randuri „Verdict:” (cushion, MUP, Rare Beauty + Estée = „le recumpăr”). „Un verdict” promite unul singur.
+- **Reformulare:** „2 întrebări, un verdict pe produs.” sau „2 întrebări, apoi verdictul.” (a doua e mai scurta si mai aproape de cuvantul „verdict” folosit peste tot).
+
+### 9. Slide 4 incarcat si limita fara obiect clar
+- **Text:** „Pe alt ten poate fi altfel; prea puțin încercat, nu pot răspunde.”
+- **De ce:** „nu pot răspunde” la ce? Cititoarea nu are o intrebare in minte; in plus, „prea puțin încercat” atarna (ce e prea putin incercat?). Nu se stie ca e vorba de „dacă merită”. Slide-ul are si doua texte mari (teza + intrebarea) pe langa limita: cam multe pentru 2-3 secunde.
+- **Reformulare (aceeasi idee din brief):** „Pe alt ten poate fi altfel. La ce am încercat puțin, nu pot spune dacă merită.” Si, daca slide-ul e prea plin, limita ar putea fi mai mica decat titlul si intrebarea (ierarhie), ceea ce tine de design, nu de logica.
+
+## Ce e in regula acum
+- Firul copertă → slide 2 → slide 3 → slide 4: promisiunea (2 intrebari, verdict) = ce se livreaza; cuvintele-fir se repeta.
+- Sagetile duc la ce anunta (cu exceptia formularii din problema 1).
+- Slide 3 e un contrast clar, pe doua jumatati, fara etichete „greșit/corect”.
+- Slide 4 e un rezumat (teza + limita) si intrebarea finala are legatura cu mesajul si se raspunde dintr-un cuvant.
+- Caption IG: „fiecare produs” rezolva ambiguitatea lui „îl”; spune 2 criterii, ca slide-urile. TikTok: la fel; titlul TikTok = coperta.
+- Imagine vs text: nicio contradictie (cushion deschis cu pufulet negru, 3 produse pe split, Andreea cu top verde); alt text se potriveste (alt text 3 repeta „nu are sebum” din problema 2, de ajustat odata cu ea).
+
+## Fapte lipsa (nu le inventez)
+- Niciun machiaj scump pe care Andreea sa nu-l recumpere: nu exista in `knowledge/`, deci „nu” nu se poate adauga ca exemplu (problema 5).
+- „Cât îl folosesc?” ca frecventa (zilnic / de X ori pe saptamana): nu e in `knowledge/` pentru YSL sau MUP; „ocazional” e doar rezumat al lui „când vreau…”, `[DE APROBAT]` (problema 4).
+- Daca „cel mai accesibil din colecția mea” poate aparea pe imagine: formularea e a ei (30.09, fara pret), dar aparitia pe slide e decizia directorului.
