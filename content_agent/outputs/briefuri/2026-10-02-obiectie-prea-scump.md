@@ -98,7 +98,7 @@ Hook-ul și ultimul slide promit același lucru (criteriul + exemplele recumpăr
 
 ## IDEE SEPARATĂ (nu intră în acest brief): „Costul unei alegeri greșite” — produsul Avant folosit pe obraji
 
-Fapt nou de la Andreea (mesaj direct, 02.10): a exfoliat o zi obrajii cu un produs **Avant**, deși eticheta spune clar că nu se aplică pe obraji; **a doua zi avea mult sebum și ten foarte uscat.** **[DE CONFIRMAT: ce produs Avant e (nu se presupune Avant Eye Cream SPF 30 din GoodieBox) și când s-a întâmplat.]**
+Fapt nou de la Andreea (mesaj direct, 02.10): a exfoliat o zi obrajii cu un produs **Avant**, deși eticheta spune clar că nu se aplică pe obraji; **a doua zi avea mult sebum și ten foarte uscat.** **[DE CONFIRMAT: ce produs Avant e (nu se presupune Avant Eye Cream SPF 30 din GoodieBox) și când s-a întâmplat.]** **Update 02.10 (Andreea): produsul e „ceva cu acizi”; numele exact încă neconfirmat.**
 
 **De ce nu se potrivește la „prea scump”:** costul din povestea ei nu e prețul, ci o folosire contrară etichetei; amestecat aici ar da două mesaje și ar muta postarea de la valoare la o greșeală de folosire. Ca idee separată e bună, pe pilonul Culise (greșelile reale și lecția lor) sau Educație.
 
