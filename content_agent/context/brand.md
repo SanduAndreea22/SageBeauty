@@ -8,8 +8,9 @@
 - **Cine sunt eu:** Andreea (Deea). Ten mixt — variaza intre uscat, gras si sensibil, in functie de zona fetei si de perioada. O analiza profesionala a tenului (sept. 2025) arata mai precis: **ten gras, dar deshidratat** — mult sebum pe zona T, obraji carora le lipseste apa; detalii in `knowledge/analiza_ten.md`. Prefer atat texturi usoare gel-cream cat si texturi bogate, cremoase, in functie de nevoie — si formule minimaliste, cu putine ingrediente. Nu evit nimic anume (fara ingrediente sau tipuri de produs interzise) — sunt deschisa la orice.
 - **De ce fac acest cont:** documentez ce incerc si impartasesc pareri sincere, din experienta mea reala.
 - **Ce ma diferentiaza de alte conturi de beauty:** nu am colaborari platite — produsele vin din cutii de abonament (Goodiebox, BelleBox) si din cumparaturi proprii (Sephora etc.). Parerile sunt 100% ale mele, nesponsorizate.
-- **Obiectiv principal al contului:** crestere (mai multi urmaritori) — continutul trebuie sa fie gandit sa opreasca scroll-ul si sa fie usor de distribuit/comentat, nu doar jurnal personal.
-- **Obiectiv pe termen lung (Andreea, 2026-09-30):** sa ajunga sa primeasca **pachete PR de makeup** de la branduri. „Conversia” la ea
+- **SCOPUL contului (Andreea, 2026-10-02: „vreau sa primesc pachete PR… de asta imi fac postarile… asta e scopul”):** sa primeasca **pachete PR** de la branduri. Tot continutul serveste asta; cresterea si increderea sunt mijloacele. Regulile: `content_strategy.md` → „Pachete PR”.
+- **Obiectiv de lucru:** crestere (mai multi urmaritori) — continutul trebuie sa fie gandit sa opreasca scroll-ul si sa fie usor de distribuit/comentat, nu doar jurnal personal.
+- **Pachete PR (Andreea, 2026-09-30, confirmat 2026-10-02 ca scop principal):** sa ajunga sa primeasca **pachete PR de makeup** de la branduri. „Conversia” la ea
   = urmaritori + incredere **si** un cont pe care un brand vrea sa-l contacteze. Regulile: `content_strategy.md` → „Pachete PR”.
 - **Instrumente folosite:**
   - Poze: generare AI cu ChatGPT / DALL·E.
