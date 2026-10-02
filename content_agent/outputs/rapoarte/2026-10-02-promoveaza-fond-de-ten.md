@@ -32,3 +32,14 @@ Capturi: `…-15h12-general.jpg`, `…-15h13-promoveaza.jpg`.
 - **Calcul:** 86 like-uri noi la ~408 vizualizări promovate = ~21% rată de like în promovare; aproape toate like-urile noi sunt plătite.
 - **Citire:** ca la „Dau note BelleBox”, promovarea pentru „aprecieri și comentarii” aduce **like-uri ieftine**, dar **0 comentarii noi, +2 salvări, 0–1 urmăritori noi**. Încă nu e rezultat final; verdictul la finalul zilei (după ~23:40).
 - **Public promovat (captura `…-15h14-public.jpg`, 15:14):** **55% femei, 45% bărbați**; rată de aprecieri **20,8%**. Comparație: la „Dau note BelleBox” publicul promovat era 63% femei / 37% bărbați. Cu publicul nesetat (toate sexele și vârstele), promovarea a mers mai mult spre bărbați. Data viitoare: femei, 18–34, România.
+
+## REZULTAT FINAL, 02.10 23:10 (capturile `…-final-01..04.jpg`)
+
+**Promovare (8 lei, 1 zi, România, obiectiv aprecieri/comentarii, public nesetat):**
+- 140 aprecieri, **0 comentarii**, cost 0,05 lei per apreciere; **2 urmăritori noi**, **1 vizită de profil**; rată de aprecieri 19,3%.
+- **Public promovat: 62% bărbați / 38% femei.** Vârstă: 13–17 0% · 18–24 18% · 25–34 25% · 35–44 26% · 45–54 20% · 55+ 11% → doar **43% în 18–34**.
+- Filă „Promovează”: 726 vizualizări plătite, 2 urmăritori noi.
+
+**Postarea în total (înainte → după):** vizualizări 1.545 → **2.438** (+893) · like-uri 15 → **156** (+141) · comentarii 4 → **4** (0) · distribuiri 0 → 1 · salvări 5 → **7** (+2).
+
+**Concluzie:** 8 lei au cumpărat like-uri și vizualizări, nu comentarii, nu salvări în număr relevant, nu urmăritori de calitate; publicul a fost mai mult bărbați și mai vârstnic decât ținta (femei 18–34). La fel ca la „Dau note BelleBox” (79 aprecieri, 0 comentarii, 1 urmăritor, 63% femei). Promovarea cu obiectiv „aprecieri” și public nesetat nu se mai repetă. Dacă se mai testează: public femei 18–34 România + obiectiv vizite de profil/urmăritori, buget mic, citit separat de organic.
