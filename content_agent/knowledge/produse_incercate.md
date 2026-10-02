@@ -199,7 +199,7 @@ intreaga** (Andreea, 2026-09-29). **Fara nota** — ea nu vrea sa le noteze; in 
 - **Fond MUP + concealer Estée Lauder:** "nu prea rezonează... la textură" — concealer-ul s-a estompat **mai greu**
   peste fondul MUP.
 - **Fond Rare Beauty + concealer Estée Lauder:** "se estompa imediat".
-- **Clarificare Andreea (2026-10-02):** concealer-ul Estée Lauder „nu rezonează cu fondul de ten MUP… în rest e super” — adică problema e doar combinația cu fondul MUP (textura), nu concealer-ul în sine; produsul îi place (ador Estée, YSL, Rare Beauty). Numele exact al concealer-ului: `[DE CONFIRMAT]`.
+- **Clarificare Andreea (2026-10-02):** concealer-ul Estée Lauder „nu rezonează cu fondul de ten MUP… în rest e super” — adică problema e doar combinația cu fondul MUP (textura), nu concealer-ul în sine; produsul îi place (ador Estée, YSL, Rare Beauty). **Produs confirmat (Andreea, 2026-10-02): Estée Lauder Double Wear Stay-in-Place 24-Hour Concealer, nuanța 1N.**
 - E observatia ei din folosire, nu un test controlat. Motivul tehnic (ex: baza diferita a formulelor) nu e
   confirmat — daca se foloseste in continut, se cauta public si se da ca informatie generala, cu sursa.
 - Legatura: episodul 5c ("Rutina mea pe zone: ten") foloseste fond + concealer — de stabilit cu ea ce combinatie
