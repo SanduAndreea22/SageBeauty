@@ -20,7 +20,7 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 03.10 | Relax time (draft, **așteaptă verificare**) | slide 1: nicio haină în cadru (cadă cu spumă, de la umeri în sus); slide 4: halat de baie alb pur (nu alb-crem) |
 | 05.10 | Ce am găsit în calendar (draft, **aprobată de Andreea 01.10**) | pulover fin tricotat roșu-cărămiziu, guler scurt ridicat (doar coperta) |
 | 06.10 | Calendar GoodieBox (draft, **aprobată de Andreea 01.10**) | cămașă din denim albastru mediu, mâneci suflecate, primul nasture desfăcut (doar coperta) |
-| 08.10 | „E prea scump pentru ce face?” (draft, runda 3) | bluză din bumbac corai-somon, mâneci ușor bufante, decolteu rotund (copertă + slide 5) |
+| 08.10 | „E prea scump pentru ce face?” (draft, runda 4) | bluză din bumbac corai-somon, mâneci ușor bufante, decolteu rotund (copertă + slide 6) |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
 verde smarald închis (apropiat de verdele din 22.09), gri-albăstrui. *(Luat în draftul 08.10: corai-somon.)* *(Luat în draftul 06.10: denim albastru mediu.)* *(Luate pe 01.10: lila-lavandă pudrat, albastru-cer, negru simplu; luate în drafturile 02.10 / 05.10: kaki/măsliniu, roșu-cărămiziu.)* (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
