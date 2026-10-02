@@ -220,6 +220,9 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   **valori**. „Conversie” la ea = acțiunea de încredere (urmărește / salvează / Glow Diary), nu vânzare. Planul aprobat
   acum nu se schimbă; structura se aplică de la planul următor.
 - **Refolosirea conținutului** (curs 30.09, regulă aprobată: „fă reguli din toate”): se refolosește **materialul** (fapte, cifre, poze reale, produse din
+- **Tipul de conținut: creștere sau brand** (ghid „un milion de euro”, adaptat — aprobat de Andreea 2026-10-02: „pune-le”): fiecare item are **un singur tip principal**. **Creștere** = ajunge la oameni noi (hook puternic, subiect căutat, format cu reach la non-urmăritori, ex. TikTok / copertă cu fața ei). **Brand** = construiește încrederea celor care o urmăresc deja (note, culise, valori, postarea personală). „Vânzare” nu există la ea (nu vinde nimic): în locul ei, acțiunea de încredere din „Rolul postării”. Un plan nou nu are toate itemii de același tip.
+- **Mai mult nu înseamnă mai bine** (ghid, aprobat 2026-10-02): nu se adaugă postări în plus ca să crească rezultatul; se schimbă rolul și unghiul. Fiecare item răspunde la: ce pas face omul după postare? ce îndoială a lămurit?
+- **Reluarea unei postări care a mers** (ghid, aprobat 2026-10-02): se ia **materialul** (faptul, cifra, produsul) și se schimbă **unghiul, formatul și rolul** — alt pilon, alt hook, altă întrebare; nu aceeași idee principală (regula de nerepetare din `verificare.md` rămâne). Doar după ce a trecut o perioadă și după decizia directorului + Andreea.
   `produse_incercate.md`) în alt pilon/format, nu ideea principală — regula de nerepetare (`verificare.md` §2) rămâne.
 - **Pilonul Valori** (curs 30.09, regulă aprobată: „fă reguli din toate”) — arată cum gândește ea și ce susține; atrage oamenii compatibili:
   - **Valorile ei** (deja în `brand.md`/postări): fără colaborări plătite, cumpărat cu banii ei (sau PR declarat clar), păreri sincere, testat pe pielea ei,

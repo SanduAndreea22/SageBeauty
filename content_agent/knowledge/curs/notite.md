@@ -309,3 +309,18 @@ Adaptat pentru ea (nu vinde): „vânzarea” = omul care urmărește/salvează/
 „Produsul” = review-ul / sfatul ei. Obiecțiile publicului ei sunt îndoielile dinaintea unei cumpărături de beauty: „e prea scump
 pentru ce face?”, „nu am timp de 7 pași”, „pe tenul meu nu merge”. Costul inacțiunii la ea = bani pe produse care nu merg, timp
 de re-machiat la prânz — spus fără frică și fără presiune.
+
+## 2026-10-02 — Ghidul „Conținutul de un milion de euro” (Crenganiș Geanina, PDF trimis de Andreea)
+
+**Ce e:** același sistem în 4 piloni din curs (autoritate / conexiune / psihologia cumpărătorului / conversie), scris pentru cine vinde o ofertă. 8 părți + 11 prompturi.
+**Mitul:** „postez mai mult = vând mai mult” — mai mult din același tip de conținut dublează volumul, nu rezultatul. Întrebările de control: ghidează postarea pe cineva spre pasul următor? ajută la o decizie? răspunde unei obiecții înainte să apară?
+**Cele 3 tipuri de conținut:** creștere (oameni noi) · brand (autoritate, conexiune, încredere) · vânzare (conversații, lead-uri, venit).
+**Reutilizare:** un material bun → alte formate, **același mesaj, alt unghi și alt rol**; postările bune se reiau după o perioadă dintr-un unghi nou.
+**Analiza unei postări bune (prompt 11):** hook · subiect · tensiune · emoție · utilitate · specific · dovadă · CTA.
+**Plan de 30 de zile:** S1 audit ultimele 20 de postări pe piloni + goluri · S2 autoritate · S3 conexiune + obiecții · S4 conversie + dublezi ce merge.
+**Metrici dincolo de vanitate:** DM-uri despre ofertă, lead-uri, vânzări, engagement de la publicul potrivit.
+
+**Adaptat pentru ea (aprobat 2026-10-02: „pune-le”):**
+- **Nu se aplică (nu are ofertă/clienți):** pilonul Conversie ca vânzare, urgență/scarcity, testimoniale de client, prompturile 1, 7, 8, 9, metricile de vânzări. Conversia la ea = salvează / urmărește / Glow Diary / cerere PR.
+- **Nu se copiază exemplele din ghid** („pe zeci de conturi”, „o clientă”): sunt experiențe inventate; la noi ar pica regula „nimic inventat”.
+- **Se aplică:** tipul de conținut (creștere / brand), analiza de „de ce a mers”, auditul pe piloni, prompturile 4, 5, 6, 10, 11 adaptate în `prompturi_ziua2.md`.

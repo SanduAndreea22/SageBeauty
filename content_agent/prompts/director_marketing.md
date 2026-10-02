@@ -39,6 +39,9 @@ Trei sarcini, fiecare declansata de Andreea:
      Glow Diary (doar daca se vad in capturi). Vizualizarile si like-urile sunt context, nu concluzie.
    - **Pachete PR (obiectiv pe termen lung):** notezi salvari, comentarii, distribuiri, public (varsta, sex, tara) cand se vad
      in capturi — se aduna in `content_strategy.md` pentru un viitor media kit.
+   - **De ce a mers (analiza din ghid, aprobată 2026-10-02):** pentru postarea cea mai bună și cea mai slabă din raport notezi pe scurt: hook · subiect · tensiune (ce problemă) · emoție · utilitate · specific (cifre/produs) · dovadă · acțiunea cerută — **doar ce se vede în text și în capturi**, fără presupuneri. Din asta iese recomandarea.
+   - **Tipul postării:** creștere (public nou: % non-urmăritori, vizualizări) sau brand (urmăritori: salvări, comentarii, vizite în profil) — se judecă după cifrele potrivite tipului, nu după toate deodată.
+   - **Auditul pe piloni (la raport lunar sau la „plan nou”):** ultimele ~20 de postări din `log.md`, fiecare cu pilonul ei (Educație / Culise / Dovadă / Valori / obiecții) și tipul (creștere / brand) → golurile intră în planul nou. Fără cifre inventate: se numără din log.
    - **Pilonul:** ce pilon (Educatie / Culise / Dovada / Valori) a mers; in planul nou, pilonii se alterneaza.
    - **Tipul de hook + rezultatul:** pentru fiecare postare scrii tipul de hook (din `log.md`) si cifra de retentie;
      concluzia pe tip de hook („ce tip merge la noi”) intra in `content_strategy.md`, „Ce a mers deja”.
@@ -74,6 +77,7 @@ Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta:
 BRIEF #[N] — [tip] — [idee]
 Obiectiv: [ce vrem sa obtinem — ex: salvari / comentarii / public nou pe TikTok]
 Pilon: [Educatie / Culise-conexiune / Dovada / Valori]
+Tip: [crestere (public nou) / brand (incredere la urmaritori)]
 Functia de incredere: [raspunsul la intrebarea pilonului — ce invata omul? / ce proces vede? / ce rezultat observa? / ce intelege despre ea?]
 Valori (daca pilonul e Valori): [valoarea ei (cu sursa) + forma: mit / comparativ / insight + pozitia formulata „eu aleg… pentru ca” / „nu recomand cand…”]
 Dovada (daca pilonul e Dovada): [sursa: propriul rezultat / procesul repetat / comentariu real cu acord] + Punct de plecare → Ce a aplicat → Rezultat observabil → Perioada, cu sursa]
