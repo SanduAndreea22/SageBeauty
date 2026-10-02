@@ -72,7 +72,7 @@ Poza încărcată e referința pentru un singur produs: fondul Rare Beauty (stic
 O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. Vedere frontală, la nivelul ochilor: fondul stă în picioare pe un blat de lemn de tei foarte deschis, mat, cu eticheta spre cameră, în treimea de jos, în dreapta. Fără mâini, fără față, fără alte produse, nimic în aer, fără urme de produs pe blat. Pe ambalaj nu apare niciun alt cod, număr sau text în afara celui din poza de referință; nu inventa texte, nuanțe, ingrediente sau procente. Lumină naturală caldă de fereastră, laterală, umbre moi, aspect de viață reală, nu de reclamă. Fundal: perete crem-bej cald, neted, foarte estompat. Culorile produsului rămân cele reale. Treimea de sus și stânga sunt blat și perete liniștite, libere pentru text.
 Text în imagine, exact, cu diacritice (ș și ț cu virguliță, nu cu sedilă), font sans-serif, în treimea de sus și în stânga, peste perete, maro-roșcat închis, aliniat la stânga: titlul îngroșat, mare: "Fond Rare Beauty"; dedesubt, mai subțire, pe trei rânduri: "Cât îl folosesc? Alternez cu MUP.", "Ce observ? Nu crapă, nu apare sebumul la mine.", "Verdict: îl recumpăr."; pe ultimul rând, îngroșat, terracotta: "Urmează concealerul →". "Verdict: îl recumpăr." e în terracotta. Nu scrie niciun alt cuvânt, cifră, notă, stea sau preț în imagine. Textul nu acoperă ambalajul. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 
-Text pe imagine: „Fond Rare Beauty” (3) / „Ce observ? Nu crapă, nu apare sebumul la mine.” (9) / „Verdict: îl recumpăr.” (3) / „Urmează concealerul →” (2) — **17 cuvinte.**
+Text pe imagine: „Fond Rare Beauty” (3) / „Cât îl folosesc? Alternez cu MUP.” (6; Andreea 02.10) / „Ce observ? Nu crapă, nu apare sebumul la mine.” (9) / „Verdict: îl recumpăr.” (3) / „Urmează concealerul →” (2) — **23 de cuvinte.**
 Surse: Andreea 02.10 (r. 380): „fondul de ten Rare Beauty și Estée nu crapă, nu am sebum, sunt hidratante”. Observațiile ei sunt date pentru ambele produse împreună; **repartizarea pe slide-uri (Rare: nu crapă + sebum; Estée: hidratant + sebum) e adaptare, `[DE APROBAT]`**, făcută ca propozițiile să nu se repete. „nu apare sebumul la mine” = adaptare a lui „nu am sebum” (ea are ten gras), `[DE APROBAT]`. Nuanța nu se scrie.
 
 Varianta B: poza ei reală cu fondul singur, în picioare, fundal simplu deschis, treimea de sus goală; text în editorul nativ.
@@ -163,7 +163,7 @@ Alt text (câte unul pe imagine):
 
 **Puncte verificate:** toner, Pink Dew, Tatcha, Terre de Mars, GoodieBox, calendar absente; fără prețuri/sume, „cu banii mei”, „ador” gol, „merită fiecare ban”, 17/25, glow, comentariu fixat, Canva; fără ierarhie ieftin=prost / scump=mai bun. Hook o singură propoziție, tip real. „Scump” și „accesibil” pe slide 2, 5 și 6. Cauza + limita pe slide 6. Re-hook pe slide 4 (livrat pe slide 5). Propoziții diferite pe slide-urile consecutive. Compoziții: față → 45° → frontal → flat lay de sus → lateral → față. Prompturi: 4:5, „o singură imagine”, realism, bloc de fidelitate pe slide 1 și 6, interdicția de coduri/texte inventate. 5 hashtag-uri IG, 4 TikTok, 1 emoji.
 
-**Numărători (cuvinte pe imagine):** slide 1 = 18; slide 2 = 28; slide 3 = 17; slide 4 = 27; slide 5 = 28; slide 6 = 29. Coperta nu mai promite „machiajul meu scump” (adevărat cu MUP).
+**Numărători (cuvinte pe imagine):** slide 1 = 18; slide 2 = 29; slide 3 = 23; slide 4 = 31; slide 5 = 30; slide 6 = 29. Coperta nu mai promite „machiajul meu scump” (adevărat cu MUP).
 
 **De confirmat / rămase:**
 1. Frecvența e confirmată de Andreea (02.10): Rare Beauty alternează cu MUP; Estée „nu mereu” (mai des MAC roz sau Rodial Banana; numele MAC neconfirmat, nu apare); YSL „ocazional” rămâne `[DE APROBAT]`. Nu am inventat alte frecvențe. Slide 4 are 31 de cuvinte (1 peste ~30).
@@ -175,4 +175,4 @@ Verificare: ✅ punctele obligatorii respectate; deschise doar cele de mai sus.
 
 **După publicare:** verifică dacă descrierea a apărut și pe TikTok, și pe Instagram. Măsurare la ~48h (10.10): comentarii, salvări, % non-urmăritori (IG), slide-uri văzute din 6 (țintă >~40%), >~4 s/vizualizare (TikTok).
 
-**Pasul următor (unul singur):** re-verificare (verificator, corector, aviz director); Andreea răspunde cât de des folosește fondul și concealer-ul.
+**Pasul următor (unul singur):** re-verificare (verificator, corector, aviz director).
