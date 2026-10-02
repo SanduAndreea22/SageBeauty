@@ -18,5 +18,16 @@ Glow 01.10 · Combinații buze 02.10 · Relax time 03.10 (în citire finală) ·
 - Curățenie: poze duplicate (lăsate așa), verificat dacă repo-ul e privat, mutat adresa repo-ului (`SageBeauty` fără „-”).
 - Story făcut de Andreea (01.10, 01:00): poză cu Balance Me Super Firming Body Oil la apus + sondaj „Tu ce preferi după duș? Body oil / Body lotion”. Instagram a afișat automat eticheta „Conținut AI” sub numele ei (eticheta vine de la Instagram, nu de la echipă). Idee: când are rezultatele sondajului, postare „Body oil sau body lotion?” cu rezultatul ei real (doar cifre din capturile ei).
 
+## Idei noi din 02.10 (Andreea + director)
+- **Avant exfoliant cu acizi — „costul unei alegeri greșite”:** a exfoliat o zi obrajii cu un produs Avant „cu acizi”, deși eticheta spune că nu se aplică pe obraji; a doua zi sebum mult și ten foarte uscat. `[DE CONFIRMAT]`: numele produsului și când. Atenție la regula de nerepetare față de postarea cu exfolierea din 22.09 (alt unghi: eticheta, nu frecvența). Brief parțial în `outputs/briefuri/2026-10-02-obiectie-prea-scump.md` (secțiunea „Idee separată”).
+- **Pilonul V, restul obiecțiilor** (zero postări până acum, vezi `rapoarte/2026-10-02-audit-piloni.md`): „n-am timp de atâția pași” (rutina ei de dimineață) și „pe tenul meu nu merge” (analiza tenului).
+- **„Ce folosesc de fapt” — anticorectoarele ei:** Estée Double Wear îl recumpără, dar mai des folosește un anticearcăn roz MAC (nume exact `[DE CONFIRMAT]`) sau Rodial Banana. Se leagă de ideea veche „toate corectoarele ei”.
+- **Cele 3 fonduri la căldură** (MUP vs Rare Beauty vs YSL): poza MUP e acum în repo (`knowledge/poze/2026-10-02-mup-liquid-waterproof-foundation.jpg`); Rare Beauty îl alternează cu MUP.
+- **Pachete PR — decizie 02.10:** contactul în bio și postarea „Cum lucrez cu un brand” se amână până are audiență; scopul contului rămâne PR (vezi `context/brand.md`).
+- **Ghidul „un milion de euro”:** adaptat și aplicat (tip creștere/brand, analiza „de ce a mers”, audit pe piloni, prompturi 4/5/6/10/11); auditul pe piloni propune 1 item/săptămână pentru creștere.
+
+## Făcut 02.10 (sesiunea de azi)
+Ziua 4 aprobată (4 abilități, Pilonul V, invitație) · ghidul adaptat · scopul contului = pachete PR · brief „prea scump” v3 + carusel 08.10 în runde de verificare (MUP revine la cererea ei) · poze noi salvate: concealer Estée Double Wear, MUP Liquid Waterproof Foundation · fapte noi în `knowledge/produse_incercate.md` (recumpără YSL / Rare Beauty / Estée, Tatcha; frecvența de folosire).
+
 ## Idee de proiect Django (Andreea, 01.10, noaptea)
 Să ia **un business real (sau tip de business)** și să construiască **toate sistemele de care are nevoie** într-un singur proiect Django, ca produs/portofoliu: primul exemplu dat de ea = **organizator de evenimente**. Legătură cu portofoliul existent: Al Noir (rezervări, Stripe, inventar, dashboard), Bookora (booking), Platform Tickets (ticketing Stripe/QR/PDF). Pas următor când pornește: procesul „aplicație nouă” (brief prin întrebări → fișă de brand → mock vizual → confirmarea ei → cod Django/DRF/PostgreSQL → audit).

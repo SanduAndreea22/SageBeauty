@@ -169,3 +169,167 @@ Problemele mari din runda 1 sunt rezolvate. Firul se citeste acum de la cap la c
 - Niciun machiaj scump pe care Andreea sa nu-l recumpere: nu exista in `knowledge/`, deci „nu” nu se poate adauga ca exemplu (problema 5).
 - „Cât îl folosesc?” ca frecventa (zilnic / de X ori pe saptamana): nu e in `knowledge/` pentru YSL sau MUP; „ocazional” e doar rezumat al lui „când vreau…”, `[DE APROBAT]` (problema 4).
 - Daca „cel mai accesibil din colecția mea” poate aparea pe imagine: formularea e a ei (30.09, fara pret), dar aparitia pe slide e decizia directorului.
+
+---
+
+# RUNDA 3
+
+Fisier citit: varianta cu 5 slide-uri (coperta, YSL cushion, fond Rare Beauty, concealer Estée Double Wear, incheiere), MUP scos. Citit slide cu slide, ca o strainca. Regulile de format nu sunt verificate.
+
+## VERDICT RUNDA 3: NECLAR (minor: 3 probleme de reparat, 3 de decis, restul mici)
+
+Firul se citeste de la cap la coada, fara contradictii de imagine sau de caption. Problemele mari din runda 2 sunt rezolvate; raman cateva locuri unde promisiunea nu e livrata exact.
+
+## Ce din runda 2 e rezolvat
+
+| Problema r2 | Stare | De ce |
+|---|---|---|
+| 1. „fond cu sebum” | **REZOLVATA** | Sagetile nu mai folosesc „sebum”. |
+| 2. „nu am sebum” | **REZOLVATA** | Acum „nu apare sebumul la mine” (`[DE APROBAT]`). Se mai poate citi „eu nu produc sebum”, dar mult mai putin; vezi punctul 8. |
+| 3. Titlu slide 2 stangaci | **REZOLVATA** | „Nu prețul decide, ci două întrebări:” anunta clar ce urmeaza. |
+| 4. „Cât îl folosesc?” fara frecventa | **REZOLVATA pe YSL** („Ocazional”); lipseste pe slide 3-4 (punctul 1). |
+| 5. MUP „l-aș recumpăra” / minus fara efect | **REZOLVATA** (MUP a iesit). |
+| 6. MUP sub „scump” | **REZOLVATA** (MUP a iesit). |
+| 7. Intrebarea pe coperta si la final | **RAMASA** (punctul 6). |
+| 8. „un verdict” vs 3 verdicte | **REZOLVATA** („apoi verdictul”). |
+| 9. Limita fara obiect | **PARTIAL** („nu pot spune dacă merită” are acum obiect; vezi punctul 4). |
+
+## Probleme ramase
+
+### 1. Coperta promite „2 întrebări”, dar slide 3 si 4 raspund la una singura
+- **Unde:** coperta „pune-ți două întrebări” / „2 întrebări, apoi verdictul.”; slide 2 „Nu prețul decide, ci două întrebări:”; slide 3 si 4: doar „Ce observ? …” + „Verdict”.
+- **De ce:** pe slide 2 se vad doua intrebari (Cât îl folosesc? / Ce observ?). Pe slide 3 si 4 lipseste „Cât îl folosesc?”. O strainca care a invatat formatul pe slide 2 se intreaba de ce acum e doar una. Titlul slide-ului 5 („Mă uit cât folosesc și ce observ”) spune iar ca se uita la amandoua.
+- **Reformulare:** fara fapt nou nu se poate umple randul. Optiuni: (a) Andreea da frecventa fondului si concealer-ului (fapt lipsa, nu in `knowledge/`; singurul apropiat: fondul Rare Beauty „uneori fara primer”, nu e frecventa); (b) pana atunci, pe slide 3 si 4 nu se promite nimic suplimentar, iar slide 2 titlu devine mai putin rigid: „Nu prețul decide. Mă uit la ce observ și cât folosesc:”. Aceasta nu rezolva complet, doar slabeste promisiunea. Optiunea (a) e singura curata.
+
+### 2. Slide 3 si slide 4 au exact aceeasi propozitie
+- **Text:** „Ce observ? Nu crapă, nu apare sebumul la mine, e hidratant.” pe ambele.
+- **De ce:** o strainca citeste ca s-a copiat; a doua oara nu spune nimic nou si nu e clar daca e un motiv sau o scapare. Adevarat in sursa (Andreea 02.10 le spune impreuna), dar pe imagine trebuie sa para intentionat.
+- **Reformulare (fara fapt nou):** slide 4: „Ce observ? La fel: nu crapă, nu apare sebumul la mine, e hidratant.” Sau slide 3 pastreaza randul complet, iar slide 4: „Ce observ? Același lucru ca la fond.”
+
+### 3. „Urmează: ce nu pot spune →” (slide 4) anunta altceva decat livreaza slide 5
+- **De ce:** sageata promite o lista sau un exemplu („ce nu pot spune”, se citeste ca secret sau produs nespus). Slide 5 incepe cu teza („Prețul nu-mi spune dacă merită.”), iar limita e abia a treia propozitie. Mai e si „Urmează:” cu doua puncte, iar la slide 2 si 3 e fara.
+- **Reformulare:** „Urmează concluzia →” (scurt, fara fapt nou, ca la celelalte sageti).
+
+### 4. „La ce am încercat puțin, nu pot spune dacă merită.” (slide 5): nimic din carusel nu e „încercat puțin”
+- **De ce:** cele trei produse arata folosire reala (si verdict „îl recumpăr”). Limita vorbeste despre produse nevazute, deci vine din senin; si „puțin” se poate lega de „Ocazional” de pe slide 2 (YSL), adica de un produs pe care chiar l-a verdictat. Rezulta o mica contradictie: „ocazional” = „puțin încercat”? iar la YSL are verdict.
+- **Reformulare:** „La produsele pe care nu le-am folosit destul, nu pot spune dacă merită.” („destul” ≠ „ocazional”, mai putin legat de YSL). Sau, mai clar: „Pe care nu le-am folosit destul, nu pot judeca.” Ambele sunt aceeasi idee din brief.
+
+### 5. „Prețul” si „scump” nu apar pe slide 2-4; teza „nu prețul decide” nu e demonstrata
+- **De ce:** cuvantul „scump” e doar pe coperta si in caption IG. Slide 2 spune „Nu prețul decide” fara sa fi spus ca produsele sunt scumpe (fara preturi, nici macar nu poti vedea). Mai e si ca toate verdictele sunt „da”: cititoarea nu vede un caz in care pretul nu a insemnat valoare. Decizie deja luata (fara contrapondere, fara cazul „nu”), deci o notez, nu o ridic ca eroare.
+- **Reformulare mica:** slide 2, titlu: „Scump sau nu, decid două întrebări:” — nu afirma preturi, leaga de copertă. Faptul „le recumpără, makeup scump” e in `produse_incercate.md` r. 380, deci „scump” e sustinut.
+
+### 6. Coperta: „Ce ai recumpărat de mai multe ori?” inainte de context (persista din r2, punctul 7)
+- **De ce:** cuvantul „recumpărat” apare pe coperta inainte sa stie despre ce e vorba; la slide 5 intrebarea revine (aproape identica). Decizie de retentie a directorului, deci o las la el. Daca ramane, nu e greseala de logica, doar o repetitie.
+- **Reformulare optionala:** banda de pe coperta: „Verdictul, produs cu produs →”.
+
+### 7. „verdict” = „recumpăr”, dar slide 5 spune „merită”
+- **De ce:** pe slide 2-4 verdictul e „îl recumpăr”; pe slide 5 apare „dacă merită”. Doua cuvinte pentru acelasi lucru; teza sta pe „merită”, dovada pe „recumpăr”. Nu e grav (e implicit ca „recumpăr = merită”), dar se poate spune.
+- **Reformulare:** slide 5: „Prețul nu-mi spune dacă merită; verdictul îl dau eu după ce folosesc.” — sau mai simplu: „Ce recumpăr arată dacă merită.” (aceasta e o afirmatie noua, `[DE APROBAT]`).
+
+### 8. Mici
+- **„sebumul”** e termen tehnic; „nu apare sebumul la mine” se citeste ok, dar „nu mă lucesc” ar fi mai natural. Nu schimb nimic fara acord (e `[DE APROBAT]` deja).
+- **„Nu crapă”** fara subiect: cititoarea intelege ca fondul si concealer-ul „crapa” pe piele. Se intelege din context, ok.
+- **Slide 5** are 4 propozitii (30 de cuvinte) pe un slide cu doua texte mari; citit in 2-3 secunde se pierde limita. Ierarhie de design, nu logica.
+- **Alt text 5** („ten gras, deshidratat”) e coerent cu `analiza_ten.md`.
+
+## Ce e in regula
+- Coperta se intelege singura: o situatie („prea scump”), un criteriu („două întrebări”), o promisiune („apoi verdictul”).
+- Cuvintele-fir „întrebări” si „verdict” apar pe coperta, 2, 3, 4.
+- Pronumele: „îl” (slide 2) se leaga de „YSL Skin Affair cushion” scris imediat deasupra; „la mine” are un singur referent.
+- Imagine vs text: fata cu o spranceana ridicata se potriveste cu „două întrebări”; cushion deschis, sticla Rare Beauty si concealer-ul Estée corespund textelor si alt text-urilor; nicio contradictie.
+- Sagetile slide 2 si 3 duc la ce anunta.
+- Intrebarea finala („Ce produs ai recumpărat de mai multe ori?”) se raspunde dintr-un cuvant si e legata de „verdict = recumpăr”.
+- Caption IG si TikTok: aceeasi teza, aceleasi doua criterii, „fiecare produs” rezolva „îl”; titlul TikTok = coperta.
+
+## Fapte lipsa (nu le inventez)
+- Cat de des foloseste fondul Rare Beauty si concealer-ul Estée (punctul 1): nu e in `knowledge/`.
+- Un machiaj scump pe care Andreea sa nu-l recumpere (punctul 5): nu exista; ramane decizia directorului.
+
+## De decis / de reparat
+- De reparat (fara fapt nou): punctele 2, 3, 4.
+- De decis (director/Andreea): punctele 1 (frecventa), 5 (teza nedemonstrata), 6 (intrebarea dubla).
+
+---
+
+# RUNDA 4
+
+Fisier citit: varianta cu 6 slide-uri (coperta, YSL, Rare Beauty, Estée, MUP, incheiere), MUP revenit ca exemplu accesibil. Citit slide cu slide, ca o strainca. Regulile de format nu sunt verificate. Faptele verificate in `knowledge/produse_incercate.md` (r. 66, 202, 319, 380, 383).
+
+## VERDICT RUNDA 4: NECLAR (minor: 1 problema de logica reala, 5 de reparat usor, restul mici)
+
+Firul se citeste curat: 2 intrebari, 4 exemple, concluzie. Frecventa („Cât îl folosesc?”) e acum pe toate cele 4 produse, deci promisiunea „două întrebări” e livrata. Ramane insa o tensiune intre criteriul „cât folosesc” si exemplele alese.
+
+## Ce din R1-R3 e rezolvat
+
+| Problema anterioara | Stare |
+|---|---|
+| R1 A (cerc logic „3 întrebări”) | Rezolvata: „două întrebări”, „Verdict” e concluzie. |
+| R1 B / R2 6 (scump fara legatura; MUP sub „scump”) | Rezolvata: toate sunt machiaj; MUP e spus „printre cele mai accesibile”. |
+| R1 C (teza lipsa de pe imagini) | Rezolvata: slide 6. |
+| R2 1, 2, 3 (sebum, titlu slide 2) | Rezolvate. |
+| R2 4 / R3 1 (lipsea „cât”) | Rezolvata: „Cât îl folosesc?” pe slide 2-5, cu raspuns real. |
+| R2 5 (MUP: minus fara efect) | Partial: acum e prezentat ca surpriza („Urmează unul cu o problemă”), dar slide 5 nu leaga minusul de verdict (punctul 2). |
+| R3 2 (aceeasi propozitie pe 3 si 4) | Partial: propozitii diferite ca formulare, dar aceeasi idee, vezi punctul 3. |
+| R3 3 („ce nu pot spune”) | Rezolvata: „Urmează concluzia →”. |
+| R3 4 (limita „puțin încercat”) | Reapare altfel, vezi punctul 1. |
+| R3 6 (intrebarea pe coperta si la final) | Ramasa; decizie de retentie a directorului, nu eroare. |
+| R3 7 (merită vs recumpăr) | Ramasa, minor (punctul 5). |
+
+## Probleme ramase
+
+### 1. Limita de pe slide 6 se bate cu YSL si Estée; „cât folosesc” nu decide nimic (slide 2, 4, 6, caption)
+- **Text:** slide 6 „La ce n-am folosit destul, nu pot spune dacă merită.” Slide 2: „Cât îl folosesc? Ocazional…” + „Verdict: îl recumpăr.” Slide 4: „Cât îl folosesc? Nu mereu; mai des alte concealere.” + „Verdict: îl recumpăr.” Caption IG si TikTok: „Nu prețul decide dacă recumpăr…, ci cât folosesc… și ce observ.”
+- **De ce nu are logica:** cititoarea vede ca doua produse sunt folosite rar (ocazional, nu mereu) si totusi au verdict „îl recumpăr”. Apoi aude „la ce n-am folosit destul, nu pot spune”. Intrebare fireasca: „dar YSL ti l-ai pus ocazional, de ce poti spune?”. Iar caption-ul spune ca „cât folosesc” decide recumpararea, dar exemplele arata ca folosirea redusa duce tot la „recumpăr”. Cauza din caption nu decurge din exemple.
+- **Reformulare slide 6 (aceeasi idee din brief, fara fapt nou):** „La ce n-am încercat deloc, nu pot spune dacă merită.” Sau, mai sigur, mutata pe obiect: „Despre ce n-am încercat, nu spun dacă merită.” (ambele evita „destul”, care se loveste de „ocazional”).
+- **Reformulare caption IG:** „Prețul nu-mi spune dacă recumpăr un produs de machiaj, scump sau accesibil; mă uit la cât îl folosesc și la ce observ 🤍” („mă uit la” nu mai pretinde ca „cât” decide singur.)
+- **Reformulare caption TikTok:** „Prețul nu-mi spune dacă recumpăr un machiaj, scump sau accesibil; mă uit la cât îl folosesc și la ce observ. Ce ai recumpărat de mai multe ori?”
+- Ambele schimbari tin de teza (`[DE APROBAT]`, director).
+
+### 2. Slide 5: minusul si verdictul nu se leaga (R2 pct. 5 ramas)
+- **Text:** „Ce observ? La căldură apare sebumul.” / „Verdict: îl recumpăr.”
+- **De ce:** slide 4 anunta „un produs cu o problemă”, deci surpriza e pregatita; dar pe slide 5 verdictul pare sec: o problema + „îl recumpăr”, fara nicio legatura. Alt text 4 are „și tot îl recumpăr”, imaginea nu.
+- **Reformulare:** „Verdict: tot îl recumpăr.” (acelasi fapt, doar leaga de „problema” anuntata; „îl recumpăr” ramane termenul unic).
+
+### 3. Slide 3 si 4 repeta aceeasi observatie, doar rasturnata
+- **Text:** slide 3 „Nu crapă, nu apare sebumul la mine.” / slide 4 „E hidratant, iar sebumul nu apare la mine.”
+- **De ce:** „nu apare sebumul la mine” de doua ori la rand. Cititoarea nu primeste o informatie noua; pare copiat (ce voia sa evite R3 pct. 2). Faptul real: Andreea le da impreuna (r. 380).
+- **Reformulare slide 4:** „Ce observ? Ca la fond: e hidratant, iar sebumul nu apare.” (spune explicit ca e aceeasi observatie si aduce „hidratant”, singurul element nou; fara fapt nou).
+
+### 4. „Alternez cu MUP” (slide 3): „MUP” inca nu a fost explicat
+- **De ce:** pe slide 3 „MUP” e un cod pentru o strainca; apare ca produs abia pe slide 5. Intelege „alternez cu ceva”, dar nu cu ce.
+- **Reformulare:** „Cât îl folosesc? Alternez cu fondul MUP.” (stie ca e alt fond; „MUP” e nume de brand, ca in R2 D.)
+
+### 5. Slide 5 „în zile lejere” se citeste „zile relaxate”; „ale mele” fara obiect
+- **Text:** „Alternez cu Rare Beauty, în zile lejere.” / „Printre cele mai accesibile ale mele.”
+- **De ce:** „zile lejere” = zile fara program, nu „cand vreau ceva mai lejer” (sursa 25.09: „când are nevoie de ceva mai lejer”, adica un produs mai usor). Alt text 5 spune corect „ceva mai lejer”, deci imaginea si alt text-ul difera. „Ale mele” = ale mele ce? (produse; se intelege din context, dar „printre cele mai accesibile” e prima data cand apare un produs „accesibil”).
+- **Reformulare:** „Cât îl folosesc? Alternez cu Rare Beauty, când vreau ceva mai lejer.” (9 cuvinte, la fel; slide-ul ramane la 30) si „Printre cele mai accesibile din machiajul meu.” (+1 cuvant; slide 5 = 31, la limita; alternativ lasa „ale mele”).
+
+### 6. Slide 6: „nu prețul decide” decide ce?
+- **Text:** „Accesibil sau scump: nu prețul decide.” + „Mă uit cât folosesc și ce observ.” + „…nu pot spune dacă merită.” + intrebarea cu „recumpărat”.
+- **De ce:** propozitia 1 are verb fara obiect; „merită” apare abia in a treia, dupa „observ”. Si „verdict”/„recumpăr” (cuvintele-fir ale slide-urilor 2-5) lipsesc din concluzie, singura lor aparitie e in intrebare, deci cititoarea nu leaga „merită” de „îl recumpăr” (R3 pct. 7).
+- **Reformulare:** „Scump sau accesibil, prețul nu spune dacă merită.” (inlocuieste prima propozitie; „decide” → „spune dacă merită”, deci obiectul e clar, acelasi numar de cuvinte, +1). Daca vrei firul: „Mă uit cât folosesc și ce observ, apoi: îl recumpăr?” (nou ca formulare, `[DE APROBAT]`).
+
+## Mici
+- **Coperta:** hook „pune-ți două întrebări” + sub el „2 întrebări, apoi verdictul” = „întrebări” de doua ori in 3 secunde. Reformulare: „Apoi verdictul.” sau „Verdictul vine la urma.” Banda „Ce ai recumpărat de mai multe ori?” identica cu slide 6: decizia directorului (retentie), nu eroare.
+- **Alt text 4:** scrie „Urmează unul cu o problemă, și tot îl recumpăr”, dar pe imagine e doar „Urmează unul cu o problemă →”. Alt text-ul citeaza ceva ce nu e pe imagine; scoate „și tot îl recumpăr” sau pune-l pe slide 5 (punctul 2).
+- **Slide 4:** „Nu mereu; mai des alte concealere” e clar, dar cu „îl recumpăr” alaturi poate parea „de ce il recumpara daca foloseste alte?”. E de fapt interesul slide-ului (onestitate); nu schimb nimic, doar semnalez ca e acelasi nod ca punctul 1.
+- **„Nu crapă”** (slide 3): subiect omis, dar se intelege din „fond”.
+- **Slide 2 titlu „Scump sau accesibil”:** nu spune care dintre YSL/Rare/Estée e scump; cititoarea deduce din numele brandurilor. Nu e eroare.
+- **Notele interne din fisierul caruselului** se contrazic: linia 3 (intro) si sursele slide-ului 2 spun inca „frecvența NU e confirmată / fără «Cât îl folosesc?»”, pe cand slide-urile o folosesc (confirmata 02.10). Curata-le ca sa nu insele verificarea.
+
+## Ce e in regula
+- Coperta se intelege singura (situatie + criteriu + promisiune); cele 2 intrebari sunt livrate pe slide 2-5, nu mai e cerc logic.
+- Cuvintele-fir „întrebări” (coperta, 2) si „verdict” (2-5) se repeta; „îl recumpăr” = un singur termen.
+- Sagetile duc la ce anunta (slide 4 → 5: „o problemă” = sebumul MUP; slide 5 → 6: „concluzia”).
+- Pronumele „îl” se leaga de produsul din titlu pe fiecare slide.
+- Imagine vs text: cushion deschis, sticla Rare, concealer, flaconul MUP, fata cu bluza corai: fara contradictii.
+- MUP nu e prezentat ca „scump” si nu apare ierarhie ieftin=prost; „recumpăr” pe toate, deci tonul e consecvent.
+- Intrebarea finala se raspunde dintr-un cuvant si se leaga de „recumpăr”.
+
+## Fapte lipsa (nu le inventez)
+- Cat inseamna „destul” pentru a judeca un produs: nu e in `knowledge/`; de aceea propun „n-am încercat deloc”, nu un prag.
+- Un machiaj scump pe care sa nu-l recumpere: nu exista; teza ramane afirmata, decizie deja luata.
+
+## De reparat / de decis
+- De reparat (fara fapt nou): 1 (slide 6 + caption), 2, 3, 4, 5, alt text 4, curatarea notelor.
+- De decis (director/Andreea): punctul 6 (conectarea „merită” = „recumpăr”), banda de pe coperta (intrebarea dubla).
