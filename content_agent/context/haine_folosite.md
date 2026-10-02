@@ -19,6 +19,7 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 02.10 | Combinații de buze (draft, aprobată de Andreea 01.10) | top tricotat fin kaki-măsliniu (doar coperta) |
 | 05.10 | Ce am găsit în calendar (draft, **aprobată de Andreea 01.10**) | pulover fin tricotat roșu-cărămiziu, guler scurt ridicat (doar coperta) |
 | 06.10 | Calendar GoodieBox (draft, **aprobată de Andreea 01.10**) | cămașă din denim albastru mediu, mâneci suflecate, primul nasture desfăcut (doar coperta) |
+| 08.10 | „E prea scump pentru ce face?” (draft) | cămașă oversize din bumbac gri-albăstrui (copertă + slide 5) |
 | 03.10 | Relax time (draft, **așteaptă verificare**) | slide 1: nicio haină în cadru (cadă cu spumă, de la umeri în sus); slide 4: halat de baie alb pur (nu alb-crem) |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
