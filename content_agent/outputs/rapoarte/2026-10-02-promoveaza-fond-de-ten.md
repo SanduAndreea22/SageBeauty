@@ -14,3 +14,20 @@ Capturi: `2026-10-02-promoveaza-fond-inainte-01.jpg` (comanda), `…-02.jpg` (po
 **Date de cerut de la Andreea după ~24h:** capturile din „Detaliile comenzii” (Rezultate Promovează + Date interacțiune + Analiza conținutului + Public) și, separat, statisticile postării (vizualizări totale, salvări).
 
 **Completare (captura `…-03.jpg`, TikTok Studio, 02.10 00:56, actualizat 01.10):** postat 23.09 06:46. 1.545 vizualizări, 15 like, 4 comentarii, 0 distribuiri, 5 salvări; **2,2 din 8 fotografii văzute** (~27%), **timp total de redare 2h35m34s**, **2 urmăritori noi**. Graficul: vârf în primele ~2 zile (~1.000 vizualizări/zi), apoi aproape zero din 25.09 până la 29.09. Deci distribuirea organică a fost o singură undă scurtă.
+
+## Citire intermediară, 02.10 ~15:12 (promovarea încă rulează; comanda 01.10 23:40, 1 zi)
+
+Capturi: `…-15h12-general.jpg`, `…-15h13-promoveaza.jpg`.
+
+| Metric | Înainte (02.10 00:48) | Acum (02.10 15:12) | Schimbare |
+|---|---|---|---|
+| Vizualizări | 1.545 | 2.017 | +472 |
+| Like-uri | 15 | 101 | **+86** |
+| Comentarii | 4 | 4 | 0 |
+| Salvări | 5 | 7 | +2 |
+| Distribuiri | 0 | 0 | 0 |
+| Urmăritori noi (postare) | 2 | 2 | 0 |
+
+- Fila „Promovează”: **408 vizualizări**, **1 urmăritor nou** (grafic 1–2 oct.; 363 vizualizări pe 2 oct.). *(Fila afișează „actualizat la 03.08.2026”: eticheta pare eronată în aplicație.)*
+- **Calcul:** 86 like-uri noi la ~408 vizualizări promovate = ~21% rată de like în promovare; aproape toate like-urile noi sunt plătite.
+- **Citire:** ca la „Dau note BelleBox”, promovarea pentru „aprecieri și comentarii” aduce **like-uri ieftine**, dar **0 comentarii noi, +2 salvări, 0–1 urmăritori noi**. Încă nu e rezultat final; verdictul la finalul zilei (după ~23:40).
