@@ -31,3 +31,4 @@ Capturi: `…-15h12-general.jpg`, `…-15h13-promoveaza.jpg`.
 - Fila „Promovează”: **408 vizualizări**, **1 urmăritor nou** (grafic 1–2 oct.; 363 vizualizări pe 2 oct.). *(Fila afișează „actualizat la 03.08.2026”: eticheta pare eronată în aplicație.)*
 - **Calcul:** 86 like-uri noi la ~408 vizualizări promovate = ~21% rată de like în promovare; aproape toate like-urile noi sunt plătite.
 - **Citire:** ca la „Dau note BelleBox”, promovarea pentru „aprecieri și comentarii” aduce **like-uri ieftine**, dar **0 comentarii noi, +2 salvări, 0–1 urmăritori noi**. Încă nu e rezultat final; verdictul la finalul zilei (după ~23:40).
+- **Public promovat (captura `…-15h14-public.jpg`, 15:14):** **55% femei, 45% bărbați**; rată de aprecieri **20,8%**. Comparație: la „Dau note BelleBox” publicul promovat era 63% femei / 37% bărbați. Cu publicul nesetat (toate sexele și vârstele), promovarea a mers mai mult spre bărbați. Data viitoare: femei, 18–34, România.
