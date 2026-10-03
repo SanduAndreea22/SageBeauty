@@ -123,7 +123,7 @@ VARIANTA TIKTOK (aceleași imagini, photo mode):
 Titlu: Cum arată ziua mea de relaxare *(30 de caractere; identic cu coperta și cu prima frază din caption-ul IG)*
 Caption: Cele 8 produse din poze: Terre de Mars, Frank Body, Summer Fridays, Tatcha, Glow Recipe (2 produse), Avant, Balance Me. Tu cum te relaxezi după o săptămână cu job? *(2 propoziții: lista mărcilor + întrebarea; „Cele 8 produse din poze:” `[DE APROBAT]`)*
 Hashtag-uri: #relaxtime #baiecuspuma #skincare #beautyromania
-Sunet: **„Put Your Records On” – Corinne Bailey Rae** (aprobat de Andreea 30.09; o caută ea în TikTok), volum mic; alternativă: sunet original dacă vrea să promoveze
+Sunet: **„Put Your Records On” – Corinne Bailey Rae** (aprobat de Andreea 30.09; folosit pe postarea publicată 03.10, confirmat de ea), volum mic; alternativă: sunet original dacă vrea să promoveze
 Comentariu fixat: NU (Andreea, 30.09: „nu vreau comentarii de fixat”).
 
 INSTAGRAM — CREȘTERE (plan aprobat 2026-09-29):
