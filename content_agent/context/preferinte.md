@@ -172,3 +172,4 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-10-04] [buze IG 48h] — 105 viz., 29 spectatori, 1 like, 0 comentarii/salvări, 1 vizită profil, 0 urmăritori noi. Cel mai slab reper IG de până acum; lipsește fila Audiență. Raport: `outputs/rapoarte/2026-10-04-buze-instagram-48h.md`.
 - [2026-10-04] [Kong] — Andreea: „nu postez aia cu Kong… nu știu ce am” → postarea NU se publică azi; rămâne draft, fără dată nouă (o programează ea când vrea).
 - [2026-10-04] [buze TikTok 48h+] — 1.154 viz., 13 like, 2 comentarii (de la prietene), 3 salvări, 0 urmăritori noi; spectatori 83% femei. ~3,8x glow la vizualizări. Raport: `outputs/rapoarte/2026-10-04-buze-tiktok-48h.md`.
+- [2026-10-04] [Kong] — Andreea: a postat Kong DOAR pe Instagram, „așa va rămâne”. Nu se face varianta TikTok, nu se mai întreabă.
