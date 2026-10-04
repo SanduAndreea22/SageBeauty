@@ -1,3 +1,5 @@
+> **ÎNLOCUIT (04.10):** acest fișier descrie pozele VECHI (cutie Glow Recipe duo, față de masă leopard). Pentru pozele reale noi folosește `2026-10-05-calendar-sephora-EN-prompturi-poze-reale.md`.
+
 # Calendar Sephora 05.10 — prompturi pentru imaginile slide 2–5, TikTok în ENGLEZĂ
 
 Fiecare slide = **o conversație NOUĂ** în ChatGPT. Încarci pozele produselor în ordinea indicată (poți folosi și pozele tale reale noi din `knowledge/poze/sephora-calendar/2026-10-02-calendar-sephora-poza-reala-slide-N.jpg`, în ordinea produselor din prompt) și lipești cele 3 paragrafe de mai jos. Singura diferență față de versiunea română: **textul de pe imagine e în engleză**. Coperta (EN) e în `2026-10-05-calendar-sephora-prompturi-coperta.md`. Titlul TikTok și descrierea: `2026-10-05-calendar-sephora-EN-tiktok.md`.
