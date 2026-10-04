@@ -74,7 +74,7 @@ fara sa ceara ea explicit), respectand mereu:
   `content_agent/knowledge/profil_frumusete.md` (ochi albastri, ochi cazuti, fata rotunda, tonuri calde)
 - **mereu prompt pentru ChatGPT — Andreea nu face poze.** Daca subiectul e un produs real al ei (din
   `knowledge/produse_incercate.md`), descrii ambalajul real cat mai exact si adaugi nota "incarca si
-  poza produsului in ChatGPT ca referinta" 
+  poza produsului in ChatGPT ca referinta" (metoda: `context/reguli_imagini.md`)
 - rezolutie 4K, aspect ratio 4:5 (format de postare pe feed Instagram — nu 9:16, care e pentru Stories/Reels)
 - stil ultrarealist, foarte detaliat
 - minim de elemente in fundal

@@ -1,0 +1,50 @@
+# Reguli pentru imagini — SURSA UNICĂ (curățat 2026-10-04, la cererea Andreei)
+
+> Aici e tot ce contează pentru imaginile generate. Dacă o regulă din alt fișier (`preferinte.md`,
+> `unelte.md`, `identitate_vizuala.md`, prompturile agenților) o contrazice pe una de aici, **câștigă fișierul ăsta**.
+> Ordinea generală de prioritate la orice conflict: **1)** ce spune Andreea acum · **2)** acest fișier (la imagini) ·
+> **3)** `CLAUDE.md` · **4)** `preferinte.md` (intrarea cea mai nouă o înlocuiește pe cea veche).
+
+## 1. Cine ce face
+- **Echipa** scrie prompturile. **Andreea** le lipește în ChatGPT și generează imaginile. Echipa **nu generează și nu vede**
+  imaginea până nu i-o trimite Andreea.
+- Andreea nu face poze noi și nu scoate fotografii „pentru postare". Pozele ei reale de produse există deja în
+  `knowledge/poze/` și servesc **doar ca referință** în ChatGPT.
+
+## 2. Metoda standard
+**A. Coperta / portret cu fața ei** — prompt complet într-o conversație NOUĂ, cu poza de referință a feței încărcată:
+blocul de fidelitate a feței (`identitate_vizuala.md`) + scena + textul exact de pe imagine. Model: `outputs/carusele/2026-10-05-calendar-sephora-prompturi-coperta.md`.
+
+**B. Slide-uri cu produse (calendare, cutii, flat lay)** — Andreea încarcă poza ei reală ca REFERINȚĂ. Imaginea
+**postată este cea generată**, nu poza reală. Promptul (scurt, în română, un slide = o conversație nouă = o imagine):
+
+```
+Păstrează EXACT cele N produse din fotografie, cu aceleași forme, culori, poziții și același scris pe ambalaj, fără să adaugi, să scoți sau să schimbi nimic la ele. Schimbă DOAR fundalul: scoate [fundalul din poză: placa cu model, hainele, peretele] și așază produsele pe [SUPRAFAȚA FIXĂ A SETULUI], cu lumină caldă de fereastră. Adaugă în treimea de sus, în engleză/română, "[titlu]" și dedesubt "[rând mic]", maro-roșcat închis, fără alt text. Pe ambalaje nu apare niciun alt cod, număr sau text în afara celor din fotografie. [Linii „pe X trebuie să scrie exact …", doar dacă ChatGPT a greșit anterior pe produsul respectiv.]
+```
+Promptul se scrie **din poza încărcată** (numărul și numele produselor se citesc din poză, nu din memorie sau din altă poză).
+
+**C. Aceeași suprafață/fundal pe toate slide-urile unui carusel** (nu o suprafață diferită per slide).
+
+## 3. Scrisul de pe ambalaje — ce se poate și ce nu
+- **Numele mari de pe produse și numărul de produse trebuie să fie exacte.** Dacă nu sunt, slide-ul se refă.
+- **Scrisul mic (ingrediente, mililitri, subtitluri)** ChatGPT nu îl poate reproduce exact, de nicio dată. Se listează separat în raport; decide Andreea dacă îl acceptă. Nu se promite că un prompt îl rezolvă.
+
+## 4. Când o imagine iese cu greșeli
+- **Nu se „editează" imaginea** (regula Andreei 2026-09-29: prompturile de corectură/editare nu merg). Se trimite **promptul COMPLET din nou**, plus linia „pe [produs] trebuie să scrie exact [text din poză]".
+- Linia „exact" se ia **din poza reală** (citită de echipă), nu din memorie.
+- Dacă după a doua generare scrisul mare tot e greșit, echipa spune **clar și o dată** ce rămâne greșit, fără bucle de variante noi; decide Andreea.
+- **Nu se propune niciodată poza reală ca rezervă / „plan B"** (Andreea a refuzat explicit, de 3 ori, 2026-10-04). Doar dacă cere ea.
+
+## 5. Verificarea înainte să zic „bun" (orchestratorul)
+Când Andreea trimite imaginile generate:
+1. Pun fiecare imagine **lângă poza reală** a aceluiași slide și compar produs cu produs: număr, ordine, culoare, nume mari, scris mic.
+2. Raportez în **două trepte**: (a) scris mare / nume / număr = trebuie exact; (b) scris mic = listat separat, decide ea.
+3. Nu declar „bun" sau „curat" fără comparația asta. Dacă n-am avut poza reală la îndemână, spun asta.
+
+## 6. Ce NU se mai face
+- Canva (nicăieri). Imagini AI cu mențiunea „ilustrație AI". Prompturi scrise pentru altă poză decât cea încărcată.
+- Prompturi lungi de 600 de cuvinte cu liste de produse, când ea folosește metoda B (nu au funcționat mai bine decât cele scurte).
+- „Variante" și teste multiple. Se decide și se livrează varianta cea mai sigură.
+
+## 7. Comanda `/lifestyleshot` a Andreei (2026-10-02)
+Andreea o folosește în ChatGPT cu poza ei reală încărcată (fără prompt scris): păstrează produsele și schimbă fundalul. E ok ca alternativă la metoda B; rezultatul se verifică la fel (§5).

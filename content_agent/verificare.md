@@ -78,13 +78,13 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
       *(2026-09-22: roz + nude la fiecare poza.)*
 - [ ] Machiajul porneste de la `knowledge/profil_frumusete.md`, fara eyeliner grafic.
 
-- [ ] La produse reale: promptul interzice explicit orice alt cod/text pe ambalaj in afara celor date.
+- [ ] La produse reale: promptul interzice explicit orice alt cod/text pe ambalaj in afara celor din poza incarcata.
       *(2026-09-24: "120C" inventat de ChatGPT pe Rare Beauty.)*
 - [ ] **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`, cu poza
       de referinta) — niciun produs cosmetic generic fara brand; lipseste unul → intrebi. *(2026-09-25.)*
 - [ ] **Fiecare imagine e un prompt complet pentru ChatGPT** — niciun `[POZA MEA]`, nicio cerere ca
       Andreea sa fotografieze ceva. *(2026-09-24: "vreau prompturi pentru ChatGPT, nu fac eu nimic".)*
-      **Excepție:** Varianta B (ghid de fotografiat produse reale, cu text pus în editorul nativ TikTok/Instagram, fără Canva) e permisă pe slide-urile cu produse, cerută de Andreea 2026-09-30 („aș pune poze cu produsele mele reale… vedem”); se livrează alături de varianta A (prompt ChatGPT), nu în locul ei.
+      *(Varianta B — poze reale cu text în editorul nativ — a fost cerută 30.09, apoi respinsă de Andreea 04.10: poza reală nu se mai propune. Metoda curentă: `context/reguli_imagini.md`.)*
 
 ## 5. Reel / Stories
 
@@ -127,9 +127,6 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
       toate randurile din log cu Status **draft** si repara-le — continutul nepublicat nu ramane pe
       reguli vechi. Cand Andreea spune ca a postat ceva, Status devine **publicat**.
 
-## Imagini generate din poze reale (regulă nouă, 2026-10-04 — corecție repetată de Andreea)
-Înainte să spun „bun/curat" despre o imagine generată (sau un prompt de imagine):
-1. Pun imaginea generată LÂNGĂ poza reală a aceluiași slide (`knowledge/poze/...`) și compar produs cu produs: număr, ordine, culoare, numele mari, scrisul mic.
-2. Raportez în două trepte: (a) scris mare / nume de produs / număr = trebuie exact, altfel slide-ul se refă; (b) scris mic = listat separat, decide Andreea. Nu declar „curat" fără comparația aceasta.
-3. Nu propun poza reală ca rezervă (Andreea a refuzat explicit, de 3 ori); același fundal pe toate slide-urile unui carusel.
-4. Promptul de imagine trece prin același flux ca orice livrabil (verificator) înainte să ajungă la Andreea; nu se scrie ad-hoc în chat.
+## Imagini generate (regulile complete: `context/reguli_imagini.md`)
+- [ ] Prompturile de imagine respecta metoda standard (`reguli_imagini.md` §2): produse din poza incarcata, aceeasi suprafata pe tot setul, „niciun alt cod/text pe ambalaje”.
+- [ ] Imaginile primite de la Andreea sunt comparate cu poza reala, produs cu produs, in doua trepte (scris mare / scris mic) INAINTE sa spun „bun” (§5). Poza reala nu se propune ca rezerva.

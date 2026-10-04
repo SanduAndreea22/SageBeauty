@@ -61,5 +61,5 @@ Daca schimbi produse incercate sau reguli de ton, editezi fisierul din `content_
 - **Postare directa pe Instagram** — agentii genereaza doar continutul, nu publica nimic automat.
   Publicarea ramane manuala (copy-paste) sau printr-un instrument separat (Buffer/Meta API), daca
   se decide ulterior.
-- **Generare efectiva de imagine** — Agentul 1 produce doar promptul text; imaginea se genereaza
-  manual, intr-un instrument de generare AI (Midjourney, Ideogram, DALL·E etc.).
+- **Generare efectiva de imagine** — echipa produce doar promptul text; imaginea o genereaza Andreea in ChatGPT
+  (regulile: `context/reguli_imagini.md`).

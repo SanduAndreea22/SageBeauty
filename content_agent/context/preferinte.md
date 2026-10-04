@@ -8,14 +8,21 @@
 > 4. **Nu muta vina** pe generator sau pe cont când ea cere un lucru clar; dă promptul cerut, apoi, scurt, o limită reală dacă există.
 > 5. **Nu spune „e gata / e verificat” decât dacă a citit tot fluxul pe VERSIUNEA FINALĂ.**
 > 6. Când nu e clar ce vrea: o singură întrebare scurtă, apoi execută.
-> 8. **NU REPETA HOOK-URI.** Înainte de orice hook (copertă, titlu, prima frază), verifică-l în `outputs/log.md` și în postările publicate (TikTok + IG): nu refolosi același hook, aceeași formulare sau aceeași temă de deschidere. Alege alt tip de hook (curiozitate / contraintuitiv / specific / confesiv / transformare) și scrie în brief ce hook-uri a mai folosit deja. (Andreea, 2026-09-29: „te rog să nu mai repeți hook-uri”)
 > 7. **PROMPTUL SE DĂ COMPLET DE FIECARE DATĂ** (tot: fidelitatea fețelor + scena + produsul + textul + etichetele), gata de lipit într-o conversație NOUĂ. Fără prompturi de „corectură”, „editare” sau „păstrează imaginea”: ChatGPT nu ține minte și nu merg. (Andreea, 2026-09-29)
+> 8. **NU REPETA HOOK-URI.** Înainte de orice hook (copertă, titlu, prima frază), verifică-l în `outputs/log.md` și în postările publicate (TikTok + IG): nu refolosi același hook, aceeași formulare sau aceeași temă de deschidere. Alege alt tip de hook (curiozitate / contraintuitiv / specific / confesiv / transformare) și scrie în brief ce hook-uri a mai folosit deja. (Andreea, 2026-09-29: „te rog să nu mai repeți hook-uri”)
+> 9. **PRIORITATE LA CONFLICT (2026-10-04):** ce spune Andreea acum › `context/reguli_imagini.md` (la imagini) › `CLAUDE.md` › această listă (intrarea cea mai nouă o înlocuiește pe cea veche). Regulile de imagini sunt acum într-un singur loc: `context/reguli_imagini.md`.
 >
 > **Fapt, 2026-09-29 (spus de Andreea, adevărat):** a petrecut ~4 ore la postarea Collab YSL și echipa NU a reușit să-i dea niciun prompt bun de imagine în acest interval.
 
 # Preferințe de stil — SageBeauty
 
 Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_of_voice.md` si `content_strategy.md`). Aici se adauga observatii concrete date de Andreea despre o poza/postare/reel anume, ca sa nu se repete aceeasi corectie de fiecare data.
+
+## Format unei intrari
+
+```
+- [data] [tip continut: poza/postare/reel] — [ce a spus Andreea] — [cum se aplica pe viitor]
+```
 
 - [2026-09-22] [poza] — Andreea a semnalat ca aproape toate pozele iesisera cu imbracaminte roz si machiaj nude (copiat din exemplul de referinta din `instagram_photo_prompt.md`) — pe viitor, culoarea imbracamintei si stilul de machiaj trebuie variate real de la o poza la alta, motivate de idee, nu implicite. **Exceptie:** cand ideea e despre un produs/look anume (ex: un luciu de buze), machiajul trebuie sa reflecte acel produs (Andreea vrea sa apara cu el vizibil), nu sa varieze arbitrar — variatia se aplica elementelor care nu sunt subiectul postarii. Regula intarita direct in `instagram_photo_prompt.md`.
 - [2026-09-22] [poza] — Andreea a semnalat ca formatul era 9:16 (Stories/Reels) in loc de 4:5 (feed) — corectat direct in `instagram_photo_prompt.md` (regula fixa si exemplu).
@@ -61,11 +68,6 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-09-29] [culori/makeup dna] — Andreea: nuanțele „reci” (Vară Soft) — răspuns la „cald sau rece?”. Makeup DNA (calde: piersică, bronz) nu i se potrivește; se folosește în #9 ca „două AI-uri, două păreri”. Nu se mai propun tonuri calde ca „recomandate ei” în prompturi de machiaj personal.
 - [2026-09-29] [culori] — Andreea: subtonul ei e „neutru” (îi plac nuanțele reci). Nu se scrie „subton rece”; în prompturile de machiaj se folosesc tonuri neutre-moi, cu accent rece.
 
-## Format unei intrari
-
-```
-- [data] [tip continut: poza/postare/reel] — [ce a spus Andreea] — [cum se aplica pe viitor]
-```
 - [2026-09-30] [plan] — Andreea: „doar sâmbăta e liber”. Singura zi liberă = SÂMBĂTĂ. Joia 01.10 NU e liberă (era o decizie a echipei, nu a ei, din „cum vreți voi”) → Joi 01.10 are nevoie de postare. Nu mai spune „joi liber”. Postarea de joi = de ales (opțiuni din „Idei” cu fapte deja date de ea), doar cu acordul ei; fără brief până nu cere.
 - [2026-09-30] [plan] — Andreea: când echipa spune „în data X facem postarea”, ea trimite ATUNCI pozele produselor. Deci lipsa pozelor NU e motiv să scoți o postare din plan (cum s-a întâmplat cu #10, 5b–5e). Regula: fiecare postare cu zi fixă → ceri pozele produselor în momentul programării, nu o muți în „Idei”.
 - [2026-09-30] [plan] — Andreea: seria „Rutina mea pe zone” se ia ÎN ORDINE: 5a (făcut) → **5b Ochi** → 5c Ten → 5d Obraji → 5e Buze. Nu sări peste ea. Joi 01.10 = 5b Ochi (propus, așteaptă „da”); pozele produselor + mascara + unde pune creionul NL Beauty se cer la programare.
@@ -164,8 +166,8 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-10-02] [corectură analiză TikTok] — Andreea a arătat că „Dau note BelleBox” a fost promovată cu TikTok Promovează (5 lei, 79 aprecieri, 0 comentarii, 1 urmăritor nou, 63% femei). Cifrele de like/vizualizări ale postării (9,3% rată de like, „4–11x”, vârful din 04–05.09) sunt în mare parte plătite și NU se mai folosesc ca dovadă că „Dau note” e formatul cel mai bun. Rapoartele de plan au primit nota de corectură.
 - [2026-10-02] [promovare TikTok fond de ten] — Andreea promovează „5 greșeli care îți topesc fondul de ten” (8 lei, 1 zi, România, obiectiv aprecieri/comentarii; comandă 01.10 23:40). Reper organic înainte: 1.545 viz., 15 like, 4 comentarii, 5 salvări. După promovare, cifrele noi sunt plătite și se citesc separat.
 - [2026-10-02] [TikTok urmăritori] — fila Urmăritori: 86,5% bărbați, 13,5% femei; 35–44 ani 44,3%, 25–34 34,7%. Statistici 7 zile (24–30.09): 4.882 viz., 4.326 public acoperit, 31 vizite profil, 49 aprecieri, 7 comentarii, 3 distribuiri. Distincție: spectatorii sunt mai ales femei, urmăritorii mai ales bărbați. Reper pentru 15.10 și ~29.10.
-- [2026-10-02] [calendar Sephora 05.10] — Andreea: coperta scrie „24 de produse” (Glow Recipe duo numărat ca un produs). Pozele pentru slide 2–5 = pozele ei reale (varianta B), text în editorul nativ; prompturi doar pentru coperta (TikTok EN + IG RO): `outputs/carusele/2026-10-05-calendar-sephora-prompturi-coperta.md`.
-- [2026-10-02] [metodă poze calendar] — Andreea folosește în ChatGPT comanda „/lifestyleshot” cu poza ei reală încărcată (fără prompt scris): păstrează produsele și schimbă fundalul în aspect lifestyle. Rezultatul trebuie verificat pe nume: la slide 2 a scris „Jet Dusk” pe tubul Summer Fridays (real: „Pink Dew”). Prompturile complete rămân varianta de rezervă.
+- [2026-10-02] [calendar Sephora 05.10] — *(partea cu „poze reale + text în editor” ÎNLOCUITĂ la 04.10, vezi `reguli_imagini.md`.)* Andreea: coperta scrie „24 de produse” (Glow Recipe duo numărat ca un produs). Pozele pentru slide 2–5 = pozele ei reale (varianta B), text în editorul nativ; prompturi doar pentru coperta (TikTok EN + IG RO): `outputs/carusele/2026-10-05-calendar-sephora-prompturi-coperta.md`.
+- [2026-10-02] [metodă poze calendar] — *(vezi `reguli_imagini.md` §2B și §7; „prompturile complete rămân rezerva” e înlocuit.)* Andreea folosește în ChatGPT comanda „/lifestyleshot” cu poza ei reală încărcată (fără prompt scris): păstrează produsele și schimbă fundalul în aspect lifestyle. Rezultatul trebuie verificat pe nume: la slide 2 a scris „Jet Dusk” pe tubul Summer Fridays (real: „Pink Dew”). Prompturile complete rămân varianta de rezervă.
 - [2026-10-02] [promovare fond de ten — rezultat final] — 8 lei: 140 aprecieri, 0 comentarii, 2 urmăritori noi, 62% bărbați/38% femei, 43% în 18–34. Postarea: 2.438 viz., 156 like, 4 comentarii, 7 salvări. Concluzie: promovarea cu obiectiv aprecieri și public nesetat nu aduce public util; nu se repetă în această formă.
 - [2026-10-02] [promovări TikTok — public] — Andreea vrea public mai tânăr, „maxim 30 de ani”. TikTok Promovează are doar intervale (18–24, 25–34, 35–44…), nu limită la 30: opțiunile sunt 18–34 (ambele) sau doar 18–24. Pentru următoarea promovare: femei, România, 18–34 (recomandat) sau doar 18–24 dacă decide ea.
 - [2026-10-03] [glow 48h TikTok] — 304 viz., 7 like, 0 comentarii, 0 salvări, 0 urmăritori noi; spectatori 84% femei, 91% 18–34, 90,7% România. Audiența e cea țintă, dar acțiunile lipsesc. Raport: `outputs/rapoarte/2026-10-03-glow-48h-tiktok.md`.
@@ -178,7 +180,9 @@ Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_
 - [2026-10-04] [arhivare postări vechi IG] — Andreea: o face ea, dar NU acum („nu postăm doar de makeup”). Nu se mai întreabă; se revine doar la 15.10, cu cifrele de vizite pe profil, dacă vrea.
 - [2026-10-04] [serie „Tested by Deea”] — Andreea: DA la numele seriei „Tested by Deea” (legat de Glow Diary) pentru formatul „Dau note”. Numele profilului IG: nedecis („nu știu ce să zic”); rămâne „Andreea | beauty fără filtru” până decide ea.
 - [2026-10-04] [calendar Sephora, prompturi EN] — Greșeală a mea: prompturile EN pentru slide 2–5 descriau pozele vechi (30.09), nu pozele reale noi (02.10), deci ChatGPT a desenat produse diferite (ex. cutie Glow Recipe duo). Refăcute pentru pozele reale noi: `outputs/carusele/2026-10-05-calendar-sephora-EN-prompturi-poze-reale.md`. Regulă: un prompt cu produse se scrie întotdeauna după POZA încărcată, nu după altă poză.
-- [2026-10-04] [REGULĂ — timp] — Andreea: „nu am timp mii de ore să tot reparăm; de asta te-am construit”. Produsele din poze reale NU se mai regenerează în ChatGPT (redesenează ambalajele și greșește numele, oricât de bun ar fi promptul). Implicit pentru slide-uri cu produse: pozele ei reale + text în editorul nativ. Prompturi de imagine doar pentru coperta cu fața ei. Nu mai propun bucle de teste/variante; decid și livrez varianta cea mai sigură.
+- [2026-10-04] [REGULĂ — timp] — *ÎNLOCUITĂ de intrarea de mai jos și de `reguli_imagini.md`.* Andreea: „nu am timp mii de ore să tot reparăm; de asta te-am construit”. Rămâne valabil: nu propun bucle de teste/variante; decid și livrez varianta cea mai sigură. (Partea „poze reale + text în editor” a fost respinsă de ea.)
 
 ## 2026-10-04 — REGULĂ (Andreea, repetată de 3 ori): fără poze reale / fără fundalul ei real
-Pentru slide-urile cu produse, Andreea vrea imagini GENERATE, cu fundal nou. NU se mai propune niciodată „folosește poza reală" ca rezervă sau variantă, nici ca „plan B". Dacă un slide iese cu etichetă greșită, singura cale e să se regenereze (promptul scurt: „Păstrează EXACT produsele din fotografie… schimbă DOAR fundalul…" + linia cu textul exact de pe ambalaj). Același fundal pe toate slide-urile unui carusel (nu o suprafață diferită per slide). Această regulă înlocuiește „REGULĂ — timp" de mai sus, partea cu pozele reale.
+Pentru slide-urile cu produse, Andreea vrea imagini GENERATE, cu fundal nou; poza reală servește doar ca referință în ChatGPT. NU se mai propune „folosește poza reală” ca rezervă/„plan B”. Metoda completă, verificarea și ce nu se mai face: `context/reguli_imagini.md` (sursa unică; corectarea = prompt COMPLET din nou + linia „exact”, nu editare, conform regulii 7 de sus). Același fundal pe toate slide-urile unui carusel.
+
+- [2026-10-04] [curățare fișiere] — Andreea: „ia toate fișierele la rând și corectează totul; postările și reels-urile le lași așa” → create `context/reguli_imagini.md`; contradicții rezolvate în `unelte.md`, `verificare.md`, `identitate_vizuala.md`, prompturile de carusel/poză/README, `content_strategy.md`, `CLAUDE.md`. Neatinse: `outputs/` și prompturile de postare/reels.

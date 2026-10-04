@@ -57,7 +57,7 @@ celalalt ca idee separata.
   slide 4 →"), adevarat si livrat mai departe in carusel.
 - Intrebarea pentru comentarii apare **si pe coperta sau pe slide-ul 2** (scurt), nu doar pe ultimul slide.
 
-**Structura din curs: hook → valoare → re-hook → payoff → încheiere** (payoff = răspunsul pentru care a rămas, dat clar înainte de întrebarea finală). Structura stă pe **slide-uri**; caption-ul rămâne 3-5 propoziții (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”); până acum era doar test la #9/#7:
+**Structura din curs: hook → valoare → re-hook → payoff → încheiere** (payoff = răspunsul pentru care a rămas, dat clar înainte de întrebarea finală). Structura stă pe **slide-uri**; caption-ul IG pentru carusele noi = **o singură frază** (Andreea, 2026-10-01; înlocuiește „3-5 propoziții” din 30.09); până acum era doar test la #9/#7:
 - **Re-hook la mijloc:** un slide din mijloc (sau rândul lui de swipe) **redeschide curiozitatea** cu un fapt real
   care vine mai departe (ex.: „Surpriza: tenul meu gras duce lipsă de apă.”, „Încă 2 categorii →”). Nu promite ce nu livrează.
 - **Încheierea spune următorul pas** — o singură acțiune (vezi „Rolul postării” din brief).
@@ -92,8 +92,7 @@ se inteleaga singure.
 - **Textul de pe slide se cere direct in prompt**, intre ghilimele, cu pozitia si stilul lui
   (ChatGPT l-a redat corect, cu diacritice, la caruselul din 2026-09-23). Daca iese gresit, se da un
   prompt nou complet (fara Canva — Andreea, 2026-09-29); prompturile descriu si zona libera pentru text.
-- **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`), cu nota
-  "incarca poza produsului ca referinta" si fara coduri inventate — nu produse generice fara brand
+- **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`), metoda din `context/reguli_imagini.md` (poza reala incarcata ca referinta, imaginea postata e cea generata) si fara coduri inventate — nu produse generice fara brand
   (Andreea, 2026-09-25). Lipseste produsul potrivit → intrebi. Accesoriile simple (discuri, hartie
   matifianta, servetele) pot ramane fara brand.
 - **Textele mici de pe obiectele din fundal** (citate pe cana, bilețele, titluri de carti) sunt ok —
@@ -135,7 +134,7 @@ Hashtag-uri: [3-5, specifice temei]
 Sunet: [melodie aleasă: "Titlu" – Artist (reale, nu inventate; [DE APROBAT]); volum mic; alternativă: sunet original dacă vrea să promoveze]
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-plan-crestere-instagram.md`):
 Prima fraza din caption: [contine cuvintele pe care le-ar cauta publicul — doar din faptele ei: ex. "ten gras", numele produselor/brandurilor reale — in vocea ei, fara liste de cuvinte]
-Fraza de trimitere (la final, dupa intrebare): [cere o trimitere, nu like/cumparare — ex. "Trimite-i-o prietenei cu ten gras."]
+Fraza de trimitere: [doar la caption-urile deja aprobate (02.10, 03.10, 05.10); la caruselele noi caption = o singura fraza si trimiterea nu e obligatorie]
 Alt text: [cate o propozitie per imagine/slide care descrie ce se vede — Andreea o lipeste la Setari avansate → Scrie textul alternativ]
 Fără comentariu fixat pe TikTok (Andreea, 2026-09-30: „nu vreau comentarii de fixat”) — trimiterea la IG merge doar în bio și caption.
 

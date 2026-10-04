@@ -1,5 +1,7 @@
 # Identitate vizuală — SageBeauty
 
+> **Pentru imaginile generate (metoda, verificare, ce nu se mai face) vezi `context/reguli_imagini.md` — sursa unica.**
+>
 > Reguli vizuale pentru **tot** continutul de feed (carusele, postari cu poza) — din brief-ul de
 > director de creatie dat de Andreea pe 2026-09-23. Inlocuieste stilul vechi de carusel (iconite
 > line-art pe fundal plat), pe care Andreea l-a gasit "nu asa wow": curat, dar plat, nu oprea
@@ -51,10 +53,9 @@ suprapus**, pastrate la fel pe toate slide-urile ca postarea sa se recunoasca in
 > Inlocuieste decizia din 2026-09-23 ("mix", cu `[POZA MEA]`) — `[POZA MEA]` nu se mai foloseste.
 
 - **Fata, look-uri, piele** → prompt AI; Andreea incarca in ChatGPT poza ei de referinta.
-- **Produse reale ale Andreei** (din `knowledge/produse_incercate.md`) → tot prompt AI, care descrie
-  ambalajul real cat mai exact (forma, culoare, material, numele brandului si al nuantei, daca e
-  subiectul postarii). In livrare adaugi o nota: "incarca si poza produsului in ChatGPT ca referinta"
-  — Andreea are pozele produselor ei (ex: cele 3 fonduri de ten) si ChatGPT le reproduce mai fidel.
+- **Produse reale ale Andreei** (din `knowledge/produse_incercate.md`) → tot prompt AI, cu poza ei reala incarcata ca
+  REFERINTA (nu se posteaza); metoda exacta in `context/reguli_imagini.md` §2B. Daca nu exista poza, promptul descrie
+  ambalajul real cat mai exact (forma, culoare, material, numele brandului si al nuantei).
   **Ceri explicit: "pe ambalaje nu apare niciun alt cod, numar sau text in afara celor scrise aici"**
   — ChatGPT a inventat codul "120C" pe sticla Rare Beauty la postarea #3 (2026-09-24).
 - **Produse reale, nu generice (decizia Andreei, 2026-09-25: "vreau sa fie produsele reale").**

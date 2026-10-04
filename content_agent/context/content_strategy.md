@@ -1,6 +1,6 @@
 # Strategie de conținut — SageBeauty
 
-## Stare actuala (pornire de la zero pe beauty)
+## Stare actuala (pornire de la zero pe beauty) — *cifre din 2026-09-22; cele curente sunt in `outputs/rapoarte/`*
 
 Contul e proaspat mutat pe nisa beauty — 855 urmaritori / 106 urmariri, dar engagement-ul e foarte
 mic (maxim ~20 aprecieri pe postare, comentarii aproape inexistente). Discrepanta (multi urmaritori,
@@ -95,6 +95,8 @@ varf mai mare decat primul, 45% din Republica Moldova. Salvarile doar 3 → 4, r
 Concluzie: TikTok poate reimpinge un carusel dupa 1-2 zile — **rezultatele se judeca la ~48h, nu la
 cateva ore**; distributia e buna, retentia ramane de rezolvat (vezi `outputs/rapoarte/2026-09-24.md`).
 
+> **CORECTURĂ 2026-10-02 (Andreea):** „Dau note BelleBox” a fost promovată cu TikTok Promovează (5 lei, 79 aprecieri plătite). Rata de like 9,3% și „4–11x” din tabelul de mai jos sunt în mare parte plătite — **NU se mai folosesc ca dovadă** că „dau note” e cel mai bun format. Concluziile din tabel rămân doar ca istoric.
+
 **Like-uri raportat la vizualizari (TikTok, 2026-09-25) — cea mai importanta comparatie de pana acum:**
 
 | Postare | Format | Vizualizari | Like-uri | Rata like |
@@ -106,7 +108,7 @@ cateva ore**; distributia e buna, retentia ramane de rezolvat (vezi `outputs/rap
 
 Concluzie: caruselele-sfat AI aduc **vizualizari** (ajung la straini), dar postarile cu **produsele ei
 reale + parerea/umorul ei** aduc de 4-11 ori mai multe like-uri. Planul urmator trebuie sa mute greutatea
-spre formatul "dau note" / produsele ei reale / opinie personala, nu doar sfaturi generale.
+spre formatul "dau note" / produsele ei reale / opinie personala, nu doar sfaturi generale. *(Vezi CORECTURA de mai sus: like-urile din tabel sunt in mare parte platite.)*
 Candidat pentru decizia Andreei: cross-postare sistematica a fiecarui carusel si pe TikTok.
 
 **Acelasi carusel, a doua zi (TikTok Studio, 2026-09-24 — raport `outputs/rapoarte/2026-09-24.md`):**
@@ -220,12 +222,12 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   **valori**. „Conversie” la ea = acțiunea de încredere (urmărește / salvează / Glow Diary), nu vânzare. Planul aprobat
   acum nu se schimbă; structura se aplică de la planul următor.
 - **Refolosirea conținutului** (curs 30.09, regulă aprobată: „fă reguli din toate”): se refolosește **materialul** (fapte, cifre, poze reale, produse din
+  `produse_incercate.md`) în alt pilon/format, nu ideea principală — regula de nerepetare (`verificare.md` §2) rămâne.
 - **Tipul de conținut: creștere sau brand — ambele în slujba pachetelor PR** (ghid „un milion de euro”, adaptat — aprobat de Andreea 2026-10-02): fiecare item are **un singur tip principal**. **Creștere** = ajunge la oameni noi (hook puternic, subiect căutat, format cu reach la non-urmăritori, ex. TikTok / copertă cu fața ei) — publicul mai mare și potrivit (femei 18-34, ten gras/mixt) e ce vede un brand în media kit. **Brand** = construiește încrederea și dovada de profesionalism (note, review-uri cu context, culise, valori, consecvență). „Vânzarea” din ghid = **primirea de pachete PR** (decizia Andreei, 2026-10-02: scopul contului): fiecare postare se întreabă „ce vede un brand aici?”. Un plan nou nu are toate itemii de același tip.
   - **Invitația la contact PR:** contactul real (email/DM) îl dă ea, altfel `[DE APROBAT]` — nu se inventează. Stă în **bio** (permanent) și într-un item dedicat din când în când („pentru colaborări / pachete PR: scrie-mi aici”); în postările obișnuite nu se adaugă (rămâne o singură acțiune pe postare), decât dacă ea cere altfel. Ton de invitație, nu rugăminte; nu se promite nimic ce n-a spus ea (tarife, livrabile, număr de postări).
   - **Ce arată postările spre branduri:** metoda ei constantă (cu banii ei, o lună, pe ten gras, notă sinceră), produsele exacte, calitatea imaginilor, „fără colaborări plătite”, produsul primit PR declarat clar, public din capturi (media kit).
 - **Mai mult nu înseamnă mai bine** (ghid, aprobat 2026-10-02): nu se adaugă postări în plus ca să crească rezultatul; se schimbă rolul și unghiul. Fiecare item răspunde la: ce pas face omul după postare? ce îndoială a lămurit?
 - **Reluarea unei postări care a mers** (ghid, aprobat 2026-10-02): se ia **materialul** (faptul, cifra, produsul) și se schimbă **unghiul, formatul și rolul** — alt pilon, alt hook, altă întrebare; nu aceeași idee principală (regula de nerepetare din `verificare.md` rămâne). Doar după ce a trecut o perioadă și după decizia directorului + Andreea.
-  `produse_incercate.md`) în alt pilon/format, nu ideea principală — regula de nerepetare (`verificare.md` §2) rămâne.
 - **Pilonul Valori** (curs 30.09, regulă aprobată: „fă reguli din toate”) — arată cum gândește ea și ce susține; atrage oamenii compatibili:
   - **Valorile ei** (deja în `brand.md`/postări): fără colaborări plătite, cumpărat cu banii ei (sau PR declarat clar), păreri sincere, testat pe pielea ei,
     „o notă mică nu înseamnă un produs prost”. **Se repetă** — repetarea creează identitate.

@@ -76,7 +76,7 @@ Nespecificat — nu e relevant pentru continut deocamdata.
 ## Biografie (aleasa de Andreea, 2026-09-25) — inlocuita de bio-ul de mai sus
 
 TikTok: "Machiaj, drumuri și gânduri 💄 Viața mea, fără filtru" — descrie tot contul personal
-(beauty + calatorii + ganduri), nu o singura tema. Poate fi folosita si pe Instagram/Threads.
+(beauty + calatorii + ganduri), nu o singura tema. Poate fi folosita si pe Instagram.
 
 **Link in bio (aprobat 2026-09-29):** https://glowdiary.pythonanywhere.com/ — Glow Diary, site-ul ei de
 review-uri (vezi `knowledge/despre_mine.md`). E site-ul ei personal, nu un magazin — nu contrazice "nu vinzi nimic".
