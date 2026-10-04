@@ -126,3 +126,10 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] **Cand se schimba o regula** (in orice fisier din `context/` sau aici), treci prin aceasta lista
       toate randurile din log cu Status **draft** si repara-le — continutul nepublicat nu ramane pe
       reguli vechi. Cand Andreea spune ca a postat ceva, Status devine **publicat**.
+
+## Imagini generate din poze reale (regulă nouă, 2026-10-04 — corecție repetată de Andreea)
+Înainte să spun „bun/curat" despre o imagine generată (sau un prompt de imagine):
+1. Pun imaginea generată LÂNGĂ poza reală a aceluiași slide (`knowledge/poze/...`) și compar produs cu produs: număr, ordine, culoare, numele mari, scrisul mic.
+2. Raportez în două trepte: (a) scris mare / nume de produs / număr = trebuie exact, altfel slide-ul se refă; (b) scris mic = listat separat, decide Andreea. Nu declar „curat" fără comparația aceasta.
+3. Nu propun poza reală ca rezervă (Andreea a refuzat explicit, de 3 ori); același fundal pe toate slide-urile unui carusel.
+4. Promptul de imagine trece prin același flux ca orice livrabil (verificator) înainte să ajungă la Andreea; nu se scrie ad-hoc în chat.
