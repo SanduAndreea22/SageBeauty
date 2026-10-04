@@ -118,6 +118,9 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] **Corectorul de logica (`corector-logica`) a raspuns CLAR** inainte de livrare — textele se inteleg
       din prima si fiecare punct spune ceva nou. *(2026-09-26, cerut de Andreea dupa waterproof A si B.)*
 
+- [ ] **`verificator-fapte` a raspuns CORECT** (produse, nuante, numere, coerenta intre slide-uri/caption/alt text/TikTok) inainte de aviz.
+- [ ] **`verificator-imagini`** a comparat imaginile generate cu pozele reale (cand exista imagini) inainte sa se spuna „bun”.
+
 - [ ] **Verificatorul independent ruleaza inainte ca Andreea sa vada continutul** — si cand orchestratorul
       scrie singur, fara brief. *(2026-09-25: poza #5 si Stories B livrate fara verificator → review RESPINS dupa livrare.)*
 

@@ -16,3 +16,5 @@ Reguli comune pentru toti agentii din echipa SageBeauty:
   (locul, momentul, ce a simtit/gandit) si pozele vin doar de la Andreea; nu inventezi nimic, propunerile tale sunt `[DE APROBAT]`.
   Nu le intorci spre beauty daca ea nu vrea. Subiectul e decis impreuna cu ea (directorul propune 2-3 idei si o intreaba) — il iei din brief.
 - **Platforme (2026-09-27):** TikTok + Instagram feed; fara Threads si fara Story Instagram, daca Andreea nu cere explicit.
+- **Prioritate la conflict (2026-10-04):** ce spune Andreea acum › `content_agent/context/reguli_imagini.md` (la imagini) › `content_agent/CLAUDE.md` › `context/preferinte.md` (intrarea cea mai noua). Daca doua reguli se bat cap in cap, nu alegi pe ghicite: pui in rezultat o linie „CONFLICT REGULI: …” ca orchestratorul sa o corecteze.
+- **Imagini:** inainte de orice prompt de imagine citesti `content_agent/context/reguli_imagini.md`. Promptul se scrie din poza incarcata; nu propui poza reala ca rezerva.

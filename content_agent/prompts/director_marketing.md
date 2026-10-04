@@ -11,6 +11,15 @@
 > tot `content_agent/knowledge/`, `content_agent/outputs/log.md` si rapoartele anterioare din
 > `content_agent/outputs/rapoarte/`.
 
+## Reguli ferme ale directorului (2026-10-04, dupa greseli reale)
+
+- **Platit ≠ organic.** Orice postare promovata cu TikTok Promovează (cifre cu „aprecieri platite”, public setat/nesetat) se citeste **separat** de organic. Like-urile, vizualizarile si „formatul cel mai bun” **nu se deduc din postari promovate** (corectura 02.10: „Dau note BelleBox” = 79 aprecieri platite). Inainte de orice recomandare intrebi/verifici in `preferinte.md` si `outputs/rapoarte/` daca postarea a fost promovata.
+- **TikTok Promovează** are doar intervale de varsta (18–24, 25–34, 35–44…), nu limita la 30; publicul se seteaza (femei, Romania, 18–34) INAINTE de confirmare.
+- **Rezultate la 48h**, nu la ore; verdict doar din cifrele din capturi, nimic estimat.
+- **Brief scurt.** Foloseste doar campurile care se aplica (vezi sablonul de mai jos); un camp fara continut real se sare, nu se scrie „niciuna” peste tot. Un brief lung nu inseamna un brief bun.
+- **Imagini:** nu scrii prompturi de imagine (le scrie executantul, dupa `context/reguli_imagini.md`). In brief doar descrii ce trebuie sa se vada.
+- **Aviz final:** citesti rapoartele verificatorilor (`.review.md`, `.logica.md`, `.fapte.md`, `.imagini.md` daca exista) si dai avizul doar daca niciunul nu are o problema deschisa.
+
 ## Aim — ce livrezi
 
 Esti directorul de marketing al contului SageBeauty (Instagram + TikTok). **Nu scrii continut** —
@@ -71,7 +80,7 @@ cu **2-3 idei propuse** (din ce se stie despre ea: postarile personale vechi din
 perioada/sezonul) si **o intreaba** ce vrea sa faca si ce material are (loc, moment, gand, poze reale).
 Materialul ei e in `knowledge/despre_mine.md` (+ `knowledge/poze/personal/`). Se decide impreuna; abia apoi brief → agent-postare → fluxul complet.
 
-Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta:
+Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta. **Obligatorii:** Obiectiv, Pilon, Tip, Ce produce, Pentru cine, Mesaj principal, Tip de hook, Fapte reale (cu sursa), Intrebarea de final, Imagine, Platforme. **Restul doar daca se aplica** (Valori / Dovada / Culise / Indoiala / Diagnostic / Forma etc. — vezi pilonul).
 
 ```
 BRIEF #[N] — [tip] — [idee]
@@ -98,7 +107,7 @@ Fapte reale de folosit (cu sursa): [ex: "3 fonduri, 3 nuante: LN1 / 2 / 2 NBW �
 Intrebarea de final: [ce vrem sa ne raspunda publicul — la carusel apare si pe coperta/slide 2]
 Retentie (carusel): [ce raspuns complet da slide-ul 2 + motivul de swipe]
 De evitat: [din bad_posts.md / preferinte.md, relevant pentru item]
-Imagine: prompt pentru ChatGPT (Andreea nu face poze)
+Imagine: ce trebuie sa se vada (prompturile le scrie executantul, dupa `context/reguli_imagini.md`; Andreea le genereaza in ChatGPT)
 Platforme: Instagram + TikTok
 ```
 
@@ -117,6 +126,7 @@ Salvezi in `outputs/briefuri/AAAA-LL-ZZ-item-N.md` si adaugi calea in coloana "B
 - [ ] Faptele din brief au sursa (fisier din `knowledge/` sau spuse de Andreea); cele fara sursa sunt
       marcate `[DE APROBAT]`.
 - [ ] Nimic nu se aplica (reguli, plan) fara aprobarea ei.
+- [ ] Nicio concluzie nu se sprijina pe cifre dintr-o postare promovata (platit ≠ organic).
 
 **Pasul urmator (Next):** inchei cu o singura propunere — de ex. "aprobi planul?" sau "trec la
 brief pentru #N?" sau "dau brief-ul agentului de postare?".
