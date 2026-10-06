@@ -31,7 +31,7 @@ Capturi și poze originale păstrate integral, fără politică de arhivare; fi�
 ### 2. DE ARHIVAT — mutat în `arhiva/` (nu șters), cu index
 | # | Ce | De ce | Recomandare |
 |---|---|---|---|
-| **2.1** | `outputs/carusele/2026-10-05-calendar-sephora-EN-prompturi-imagini.md` (marcat ÎNLOCUIT) și `…EN-prompturi-poze-reale.md` (prompturi lungi, înlocuite de cele scurte din `…EN-tiktok.md`) | învechite, descriu poze/metode vechi | **Arhivează** |
+| **2.1 — APROBAT de Andreea („Poți să ștergi și 2.1”) și APLICAT ca ȘTERGERE, nu arhivare; recuperabil din istoricul git** | `outputs/carusele/2026-10-05-calendar-sephora-EN-prompturi-imagini.md` (marcat ÎNLOCUIT) și `…EN-prompturi-poze-reale.md` (prompturi lungi, înlocuite de cele scurte din `…EN-tiktok.md`) | învechite, descriu poze/metode vechi | **Arhivează** |
 | **2.2** | `…calendar-sephora-EN-tiktok.review.md`, `.logica.md`, `.aviz.md` (runda veche; textul a fost rescris la 04.10) | descriu versiunea veche a fișierului | **Arhivează** (după ce se rulează noua verificare pe fișierul rescris) |
 | **2.3** | `outputs/stories/` (3 fișiere) | Stories oprite din 27.09 | **Arhivează** |
 | **2.4** | restul de 25 de poze Sephora din 30.09 (după 1.1) | înlocuite pentru TikTok de pozele din 02.10; pot fi sursă pentru faptele despre produse | **Arhivează**, nu șterge |
