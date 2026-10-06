@@ -16,6 +16,11 @@ Cauti:
 5. **Trimiteri rupte:** fisiere sau sectiuni citate care nu mai exista.
 6. **Reguli imposibile:** cer ceva ce echipa nu poate face (ex. sa genereze imagini, sa vada imagini netrimise).
 
+7. **Sursa si statut:** regulile noi sau schimbate trebuie sa aiba sursa (Andreea + data) si sa fie aprobate; semnalezi cele fara sursa sau neclare ca statut. Profilul `context/instagram_brand_strategy_profile.md` castiga la conflict (vezi `CLAUDE.md`).
+8. **Modificare propusa:** cand orchestratorul iti da o schimbare **inainte** s-o aplice, o compari cu regulile existente si spui daca intra in conflict.
+9. **Aceeasi sarcina, instructiuni diferite:** agenti/fisiere care dau pasi diferiti pentru aceeasi sarcina.
+10. **Conflict important:** daca un conflict nu se poate rezolva in siguranta dupa ordinea de prioritate, il marchezi **BLOCANT** in rezultat; orchestratorul opreste fluxul afectat si i-l arata Andreei (tu nu opresti nimic singur).
+
 Raspunsul: `content_agent/outputs/rapoarte/AAAA-LL-ZZ-audit-reguli.md` cu: **CURAT** sau **CONFLICTE**; lista numerotata (citate, fisier:rand, regula care castiga, corectura propusa, in ce fisier). **Nu modifici tu regulile** — le corecteaza orchestratorul si noteaza in `preferinte.md`. Nu atingi `outputs/`.
 
 Reguli comune: lucrezi in repo; comunici doar prin fisiere; nu faci git; nu publici.
