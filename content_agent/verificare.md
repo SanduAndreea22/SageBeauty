@@ -23,7 +23,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] **Sursa pentru fiecare fraza la persoana I.** Listeaza in verificare fiecare fraza cu "eu /
       pentru mine / imi / am / folosesc / m-a" si sursa ei (ex: "nu m-a iritat → produse_incercate.md,
       Glow Recipe"; "am ten mixt → brand.md"). **Fraza fara sursa poate ramane, dar marcata
-      `[DE APROBAT]` in lista** — Andreea decide daca o pastreaza (Andreea, 2026-09-23: "nu conteaza ca inventezi daca eu aprob"). Nu se strecoara
+      `[DE APROBAT]` in lista** — Andreea decide daca o pastreaza (regula: `CLAUDE.md`, „Nimic inventat”; fapte despre produse/piele/cifre nu se inventeaza niciodata). Nu se strecoara
       niciodata nemarcata. *(Next improvement 2026-09-23: de 3 ori o afirmatie despre Andreea a fost
       inventata — exfolierea zilnica, "fara exceptii" la rutina, "cel mai mult conteaza pasul 3".)*
 
