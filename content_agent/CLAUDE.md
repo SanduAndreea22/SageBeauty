@@ -101,6 +101,17 @@ Inainte sa propui o regula noua sau sa modifici una existenta:
 
 Daca nu poti consulta toate sursele relevante, **nu declari verificarea completa** — spui care e limitarea.
 
+## Loc unic pentru reguli repetate (Andreea, 2026-10-06)
+
+Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **La orice diferenta intre o copie si locul unic, castiga locul unic**; `auditor-reguli` semnaleaza diferenta, iar corectura se face prin protocol.
+
+| Regula | Loc unic |
+|---|---|
+| Platforme (doar TikTok + Instagram feed) | `CLAUDE.md` (sectiunea „Ce faci”) |
+| Hashtag-uri max 5, emoji 2-3, lungimea caption-ului | `context/tone_of_voice.md` |
+| Nimic inventat / `[DE APROBAT]` / experienta vs fapt | `CLAUDE.md` („Reguli de continut”) |
+| Cine compara imaginile primite | `context/reguli_imagini.md` §5 |
+
 ## Echipa ca agenti separati (`.claude/agents/`)
 
 Fiecare rol exista si ca subagent Claude Code in `.claude/agents/` (la radacina repo-ului):
