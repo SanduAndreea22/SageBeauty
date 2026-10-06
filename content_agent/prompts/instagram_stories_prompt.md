@@ -1,5 +1,7 @@
 # Agent 5 — Generator de Stories (Instagram)
 
+> **Inainte de orice, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
+
 > **Reguli din curs (aprobate de Andreea 2026-09-30: „fă reguli din toate”):** hook-urile (tipuri, formula, alegerea finală,
 > poziție nu atac) din `tone_of_voice.md`; structura hook → valoare → re-hook → payoff → o singură acțiune; pilonul conținutului de la care pornești
 > (Educație / Culise / Dovadă / Valori) cu regulile lui din `content_strategy.md`; verificarea din `verificare.md` §1–§2.

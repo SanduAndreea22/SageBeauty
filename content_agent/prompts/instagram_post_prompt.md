@@ -1,5 +1,7 @@
 # Agent 2 — Generator de postare (Instagram)
 
+> **Inainte de orice, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
+
 > **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) citeste si `knowledge/curs/notite.md` (+ promptul de hook-uri `knowledge/curs/prompt_hookuri.md`). Regula „nimic inventat” ramane mai presus de orice formula.
 
 > **Reguli din curs pentru POSTARE (aprobate de Andreea 2026-09-30):** caption-ul urmează hook → valoare → re-hook (o frază care
