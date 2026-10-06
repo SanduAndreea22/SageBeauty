@@ -1,0 +1,135 @@
+# Verificare înainte de livrare — SageBeauty (Output Check)
+
+> Litera **O** din ACTION framework. Fiecare agent din `prompts/` trece prin lista asta **inainte**
+> sa-i arate Andreei continutul. Daca un punct pica, repari si verifici din nou — nu livrezi cu
+> "mici probleme". Fiecare regula de aici vine dintr-o greseala reala prinsa de Andreea (data intre
+> paranteze), ca sa n-o mai prinda ea a doua oara.
+
+La final, in livrare, scrii lista frazelor la persoana I cu sursa fiecareia, apoi linia `Verificare: ✅ toate punctele` — sau, daca ceva nu se
+poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [PAREREA MEA]").
+
+> **Din 2026-09-27: TikTok + Instagram feed** (decizia Andreei). §5c (Threads) si orice Story Instagram (share
+> sau set) **nu se mai aplica**; §5d = "verifica dupa postare ca descrierea a aparut pe TikTok si pe Instagram".
+
+## 1. Adevar (pentru orice tip de continut)
+
+- [ ] Fiecare experienta, parere, nota sau rezultat al Andreei exista in `knowledge/` (produse,
+      analiza tenului, profil) sau a fost spus de ea in conversatie — **sau e marcat clar
+      `[DE APROBAT]`** ca propunere de-a ta. Problema nu e sa propui, e sa propui pe ascuns. *(2026-09-22: "am exfoliat zilnic o vara intreaga" — inventat.)*
+- [ ] Unde lipseste parerea ei → `[PAREREA MEA: ...]`, nu o fraza completata.
+- [ ] Nicio statistica sau cifra falsa despre piele/produse; sfaturile sunt cunostinte general acceptate.
+- [ ] **Expertiza = ce a testat ea**, nu un titlu: fără „ca makeup artist / specialist / dermatolog” sau autoritate profesională pe care n-o are. (curs 30.09, regulă aprobată: „fă reguli din toate”)
+- [ ] Parerile ei sunt formulate ca ale ei ("pentru mine"), nu ca adevar universal.
+- [ ] **Sursa pentru fiecare fraza la persoana I.** Listeaza in verificare fiecare fraza cu "eu /
+      pentru mine / imi / am / folosesc / m-a" si sursa ei (ex: "nu m-a iritat → produse_incercate.md,
+      Glow Recipe"; "am ten mixt → brand.md"). **Fraza fara sursa poate ramane, dar marcata
+      `[DE APROBAT]` in lista** — Andreea decide daca o pastreaza (Andreea, 2026-09-23: "nu conteaza ca inventezi daca eu aprob"). Nu se strecoara
+      niciodata nemarcata. *(Next improvement 2026-09-23: de 3 ori o afirmatie despre Andreea a fost
+      inventata — exfolierea zilnica, "fara exceptii" la rutina, "cel mai mult conteaza pasul 3".)*
+
+## 2. Text
+
+- [ ] Primul rand / coperta e un hook de **o singura propozitie**, dintr-un tip din `tone_of_voice.md`,
+      diferit de ultimele 2 din `outputs/log.md`.
+- [ ] Un singur mesaj principal.
+- [ ] **Haine și ideea principală nu se repetă** *(Andreea, 2026-09-30)*: hainele (articol ȘI culoare) din prompturile de imagine cu Andreea nu apar în `context/haine_folosite.md`; ideea principală / argumentul central nu repetă o postare recentă (`outputs/log.md`). Haina nouă se adaugă în registru.
+- [ ] Hook: numește o **situație reală** a publicului (nu un subiect general), se înțelege în <2 secunde, iar
+      hook-ul și ultimul rând promit același lucru. Formulele care ar implica experiență/date inventate
+      („oamenii mă întreabă", „am vorbit cu cineva", „cel mai popular subiect") nu apar fără fapt real.
+      *(Hook Lab, Andreea 2026-09-30)*
+- [ ] **Rolul postării** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): postarea cere **o singură acțiune principală**, cea din „Ce produce” din brief. Întrebarea de final și fraza de trimitere (§5b-IG) rămân, dar nu se adaugă alte cereri peste ele (salvează + urmărește + intră pe link în aceeași postare = pică).
+- [ ] **Încredere:** există cel puțin o dovadă reală (testat pe pielea ei, cumpărat de ea sau PR declarat, fără colaborări plătite, cifră concretă) — cu sursă. Excepție: postările pe care Andreea le-a vrut explicit fără persoana I (ex. calendar 05.10, buze 02.10) — brief „niciuna — decizia Andreei”.
+- [ ] **Îndoiala** din brief („merge pe tenul meu?” / „e reclamă?” / „cât l-ai folosit?”) primește răspuns în text, cu fapt real. Brief „niciuna” → punct neaplicabil.
+- [ ] **Conținut educațional** (curs 30.09, regulă aprobată: „fă reguli din toate”): o singură problemă, precisă (nu „sfaturi pentru…”); are Problema → Cauza → Pasul → Limita; pasul e o acțiune pe care cititoarea o face fără să ghicească ce urmează; limita spune când nu se aplică.
+- [ ] **Alegerea hook-ului** (Hook Lab, regulă aprobată 30.09: „fă reguli din toate”): relevant acum, detaliu concret, curiozitate care nu ascunde sensul, sună ca ea, fără cuvinte inutile, fără certitudini absolute acolo unde rezultatul depinde de tipul de ten.
+- [ ] **Produse și PR** (obiectiv Andreea 2026-09-30): numele produselor/mărcilor exacte; un produs primit PR e marcat clar („primit PR / cadou”), iar „cu banii mei” apare doar la produse cumpărate de ea.
+- [ ] **Ziua 3** (curs Ziua 3, 01.10 — aprobat de Andreea, 2026-10-01): simptomul e separat de cauză; se spune rezultatul concret (real), nu doar caracteristica; finalul invită fără presiune („acum sau niciodată”, frică = pică); costul inacțiunii, dacă apare, e real și fără ton de frică.
+- [ ] **Funcția de încredere** (curs 30.09, regulă aprobată: „fă reguli din toate”): întrebarea pilonului din brief (ce învață / ce proces vede / ce rezultat observă / ce înțelege despre ea) are răspuns clar în conținut.
+- [ ] **Valori** (curs 30.09, regulă aprobată: „fă reguli din toate”): poziție, nu atac (fără „cine face asta greșește”, fără atac la mărci/creatoare); opinia e a ei, cu sursă, altfel `[PAREREA MEA]`; comparativul nu rușinează publicul.
+- [ ] **Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”): are punct de plecare, ce a aplicat, rezultat observabil și perioadă — toate reale, cu sursă; fără laude vagi („recomand cu drag”, „mi-a plăcut foarte mult”) în locul faptelor; **nu se prezintă poze false drept dovadă/rezultat real** (înainte/după, „pielea mea după o lună”, rezultate de vânzări, recenzii/testimoniale de la clienți inventate sau poze false cu ele) — clarificat de Andreea 30.09: regula din curs privește dovada falsă, NU imaginile AI de stil/atmosferă cu ea (acelea sunt ok, **fără mențiune „ilustrație AI”** în postare sau alt text); rezultatul altcuiva doar din mesaj real, cu acord.
+- [ ] **Culise** (curs 30.09, regulă aprobată: „fă reguli din toate”): are context (nu „cafea și laptop”); Momentul → Decizia → Criteriul → Legătura; momentul și decizia sunt reale, cu sursă. Postarea personală are sens doar din cuvintele ei.
+- [ ] **Hook:** insight-ul emoțional nu e o trăire inventată a ei; tipul Transformare doar cu înainte/după real; coperta de tip pattern interrupt e legată direct de mesaj.
+- [ ] **Caption IG = O SINGURA FRAZA** pentru postarile noi (de la 2026-10-01, Andreea: „aleg să zic doar o frază… hook și întrebare e deja în postare”): hook-ul și întrebarea sunt pe imagini; fără liste de produse/nuanțe în caption (rămân în alt text și pe slide-uri); max 5 hashtag-uri. Caption-urile deja aprobate pentru 02.10, 03.10 și 05.10 rămân neschimbate. *(Înainte: 3-5 propoziții cu întrebare specifică.)*
+- [ ] **Maximum 5 hashtag-uri** *(limita Instagram, 2026-09-23)* si **maximum 2-3 emoji**.
+- [ ] Fara clisee goale ("glow up", "self-care", "in lumea de azi"), fara ton de reclama.
+- [ ] Diacritice corecte in tot textul care apare pe imagini.
+
+## 3. Carusel (in plus fata de 1-2)
+
+- [ ] **Firul:** coperta anunta ce urmeaza si cate sunt ("5 greseli"); acelasi cuvant pe tot setul;
+      rezumatul are titlu; intrebarea finala numeste exact la ce raspunzi. Test: coperta + ultimul
+      slide se inteleg singure. *(2026-09-23: "Care dintre ele e a ta?" — neclar.)*
+- [ ] **Retentie (2026-09-24):** slide-ul 2 da un raspuns util complet + un motiv de swipe; intrebarea
+      pentru comentarii apare si pe coperta sau pe slide-ul 2. *(Raport: 2.1 / 8 slide-uri vazute pe
+      TikTok, 0 comentarii.)*
+- [ ] Fiecare slide are o imagine reala (fata, piele, produs, textura, mana) — niciun slide cu
+      iconita pe fundal plat. *(2026-09-23: v1 "nu e asa wow".)*
+- [ ] **Re-hook** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): un slide din mijloc (sau rândul lui de swipe) redeschide curiozitatea cu un fapt real livrat mai departe; ultimul slide spune următorul pas (o acțiune).
+- [ ] Compozitii diferite, nu acelasi tip de doua ori la rand; minimum un slide gresit vs corect.
+- [ ] Obiectele-subiect au forme diferite (nu doua "picaturi"). *(2026-09-23.)*
+- [ ] Fiecare prompt de imagine: "o singura imagine, nu colaj", 4:5, realism, "nu schimba
+      trasaturile fetei" cand apare fata.
+
+## 4. Poza / portret
+
+- [ ] 4:5 pentru feed (9:16 doar la Stories/Reels). *(2026-09-22.)*
+- [ ] Textura reala a pielii ceruta explicit — nu "piele impecabila". *(2026-09-22.)*
+- [ ] Haina si machiajul difera de ultimele 2-3 poze din log (exceptie: produsul subiect).
+      *(2026-09-22: roz + nude la fiecare poza.)*
+- [ ] Machiajul porneste de la `knowledge/profil_frumusete.md`, fara eyeliner grafic.
+
+- [ ] La produse reale: promptul interzice explicit orice alt cod/text pe ambalaj in afara celor din poza incarcata.
+      *(2026-09-24: "120C" inventat de ChatGPT pe Rare Beauty.)*
+- [ ] **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`, cu poza
+      de referinta) — niciun produs cosmetic generic fara brand; lipseste unul → intrebi. *(2026-09-25.)*
+- [ ] **Fiecare imagine e un prompt complet pentru ChatGPT** — niciun `[POZA MEA]`, nicio cerere ca
+      Andreea sa fotografieze ceva. *(2026-09-24: "vreau prompturi pentru ChatGPT, nu fac eu nimic".)*
+      *(Varianta B — poze reale cu text în editorul nativ — a fost cerută 30.09, apoi respinsă de Andreea 04.10: poza reală nu se mai propune. Metoda curentă: `context/reguli_imagini.md`.)*
+
+## 5. Reel / Stories
+
+- [ ] Reel 15-30s, doar avatar, text pe ecran pe fiecare cadru, voiceover curat fara adnotari.
+- [ ] Stories: 2-3 frame-uri, pornesc de la un continut existent, max 1 emoji pe frame, fundal 9:16.
+
+## 5b. Varianta TikTok (carusel / postare)
+
+- [ ] Exista sectiunea "Varianta TikTok": titlu = hook scurt, caption 1-2 propozitii, 3-5 hashtag-uri,
+      melodie aleasă (titlu + artist reale, nu inventate, marcată `[DE APROBAT]`; alternativă: sunet original) — Andreea, 2026-09-30: „vreau și melodie”. Imaginile sunt aceleasi.
+
+## 5b-IG. Crestere pe Instagram (plan aprobat 2026-09-29)
+
+- [ ] Prima fraza din caption-ul IG are cuvinte-cheie reale (ten gras / produsele ei), in vocea ei, nu lista de cuvinte.
+- [ ] Fraza de trimitere: pentru postarile cu caption deja aprobat (02.10, 03.10, 05.10) ramane la final; pentru postarile noi (de la 01.10) caption-ul e o singura fraza, deci fraza de trimitere nu mai e obligatorie in caption (poate fi pe imagine daca vrea Andreea).
+- [ ] Exista alt text pentru fiecare imagine/slide.
+- [ ] **Niciun comentariu fixat** pe TikTok *(Andreea, 2026-09-30: „nu vreau comentarii de fixat”)*; trimiterea la IG doar în bio și caption.
+- [ ] Coperta cu fata ei are prioritate la ce se posteaza pe IG.
+
+## 5c. (scos 2026-09-30 — Threads oprit din 2026-09-27)
+
+## 5d. Dupa publicare (amintire pentru Andreea)
+
+- [ ] In livrare, la final: "Verifica dupa postare ca descrierea a aparut pe fiecare platforma."
+      *(2026-09-25: caruselul cu fondul de ten a stat pe Instagram fara descriere.)*
+
+## 6. Plan si evidenta
+
+- [ ] **Citirea orchestratorului ca un om care vede postarea prima oara** (Andreea, 2026-09-30): slide cu slide; constatarile ii sunt spuse Andreei la livrare; firul nu se leaga → inapoi la agent.
+
+- [ ] **Corectorul de logica (`corector-logica`) a raspuns CLAR** inainte de livrare — textele se inteleg
+      din prima si fiecare punct spune ceva nou. *(2026-09-26, cerut de Andreea dupa waterproof A si B.)*
+
+- [ ] **`verificator-fapte` a raspuns CORECT** (produse, nuante, numere, coerenta intre slide-uri/caption/alt text/TikTok) inainte de aviz.
+- [ ] **`verificator-imagini`** a comparat imaginile generate cu pozele reale (cand exista imagini) inainte sa se spuna „bun”.
+
+- [ ] **Verificatorul independent ruleaza inainte ca Andreea sa vada continutul** — si cand orchestratorul
+      scrie singur, fara brief. *(2026-09-25: poza #5 si Stories B livrate fara verificator → review RESPINS dupa livrare.)*
+
+- [ ] Ideea vine din `context/plan_continut.md` (sau a dat-o Andreea explicit).
+- [ ] Dupa livrare: salvat in `outputs/`, rand in `outputs/log.md` cu **Status: draft**, item marcat "facut" in plan.
+- [ ] **Cand se schimba o regula** (in orice fisier din `context/` sau aici), treci prin aceasta lista
+      toate randurile din log cu Status **draft** si repara-le — continutul nepublicat nu ramane pe
+      reguli vechi. Cand Andreea spune ca a postat ceva, Status devine **publicat**.
+
+## Imagini generate (regulile complete: `context/reguli_imagini.md`)
+- [ ] Prompturile de imagine respecta metoda standard (`reguli_imagini.md` §2): produse din poza incarcata, aceeasi suprafata pe tot setul, „niciun alt cod/text pe ambalaje”.
+- [ ] Imaginile primite de la Andreea sunt comparate cu poza reala, produs cu produs, in doua trepte (scris mare / scris mic) INAINTE sa spun „bun” (§5). Poza reala nu se propune ca rezerva.

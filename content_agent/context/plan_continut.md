@@ -1,0 +1,241 @@
+# Plan de conținut — SageBeauty
+
+Planul de postări curent. Mecanismul complet e in `content_strategy.md` ("Plan de continut — sursa
+de idei implicita" si "Cum genereaza agentul un plan nou") — nu se duplica aici, doar planul in sine.
+
+Regula pe scurt: cand Andreea cere continut fara sa dea o idee explicita, agentul ia **urmatorul**
+item cu status "de facut" din tabelul de mai jos, in ordine — nu mai alege liber. Planul devine
+activ abia dupa ce Andreea il aproba explicit (status trece din "draft" in "aprobat").
+
+## Status plan
+
+- **PLAN ACTUALIZAT 2026-09-29 (director) — APROBAT de Andreea (2026-09-29: „Aprob planul de mai sus”) pentru cele 3 postari si zilele lor. **Postarea personala de duminica 04.10: ALEASA de Andreea (2026-09-29) = KONG.** Ramane DESCHIS: „cald sau rece” la Makeup DNA.** Cerut de ea: „hai sa actualizam tot planul... ce a mai ramas de facut”, cu **3 postari** pentru restul saptamanii 30.09–04.10, dupa noile reguli. Pana aproba, ramane in vigoare planul aprobat din 2026-09-27 pentru itemii deja publicati; cei 3 itemi noi de mai jos NU se executa inainte de "aprob".
+- **Seria "Rutina mea pe zone" (5a-5e):** 5a publicat; 5b, 5c, 5d, 5e raman in "Idei" (vezi jos), nu in saptamana asta.
+- **Glow Diary (APROBAT de Andreea, 2026-09-29):** link in bio (actiune imediata) + postarea #11 la inceputul saptamanii urmatoare (05.10+).
+
+## Reguli noi, aplicate la fiecare item de mai jos (aprobate de Andreea, 2026-09-29)
+
+1. **Testul aprobat (carusel):** coperta cu fata ei (ref. `knowledge/poze/andreea-referinta-fata.jpg`), hook ~8-10 cuvinte, slide 2 max. ~25-30 cuvinte, **re-hook la mijloc** (slide 4-5, doar cu fapte reale). Tinta: >2/8 slide-uri vazute si >~4 s pe vizualizare (TikTok).
+2. **Planul de crestere IG (aprobat):** cuvinte-cheie in prima fraza a caption-ului IG; text alternativ (alt text) la fiecare imagine/slide; fraza de trimitere in caption („Trimite-i-o prietenei...”, nu „da like”); 3 postari fixate pe profilul IG; randul „Toate notele mele sunt pe IG” in comentariul fixat TikTok, doar la „Dau note”; hashtag-uri max. 5.
+3. **Imagini = DOAR prompt ChatGPT COMPLET**, gata de lipit intr-o conversatie NOUA (fidelitatea fetei + scena + produsul + textul + etichetele, tot in prompt). **Fara Canva**, fara prompturi de „corectura”/„editare”/„pastreaza imaginea”.
+4. **Bloc de fidelitate a fetei** din `context/identitate_vizuala.md` in fiecare prompt cu fata ei.
+5. **O singura fata pe imagine** cand se poate (generatorul deformeaza doua fete).
+6. **Produse reale din poze** (`knowledge/poze/`), nu produse generice.
+7. **Platforme: TikTok + Instagram feed.** Fara Story, fara Threads. Reels doar daca le cere ea.
+8. **Ritm:** 4-5 postari/saptamana ca tinta generala; **saptamana asta 3** (alegerea ei). Mix ~80% beauty / ~20% personal; niciodata doua personale la rand; beauty de preferinta cu ea in el.
+9. Nimic inventat: orice fraza personala noua = `[DE APROBAT]`. Ascult exact ce cere ea (banner `preferinte.md`): o intrebare scurta cand nu e clar, apoi execut.
+
+## Plan actualizat — APROBAT 2026-09-29 (saptamana 30.09-04.10, 3 postari)
+
+- **Makeup DNA (#9): răspuns de la Andreea, 2026-09-29 — îi plac „reci”, subtonul ei e NEUTRU** (a precizat ulterior). Unghi posibil: „Două AI-uri, două păreri: unul zicea cald, altul rece — eu sunt neutră” (`[DE APROBAT]`). Nuanțele RECI (Vară Soft) îi plac/i se potrivesc, nu cele calde din Makeup DNA. Unghi: „Două AI-uri, două păreri — și am câștigat eu/cel rece”. Dată încă nefixată.
+
+- **SCHIMBARE (Andreea, 2026-09-29, „cum vreți voi”): Miercuri 30.09 = „5 produse de skincare după care n-am simțit nicio diferență”** (mutat de pe 01.10). **Brief scris 2026-09-29 (hook Confesiv: „Am folosit 5 produse o lună. N-am simțit nicio diferență.”, carusel 5 slide-uri): `content_agent/outputs/briefuri/2026-09-30-skincare-fara-diferenta.md`.** **Joi 01.10 = liber.** Sâmbătă 03.10 = liber. Duminică 04.10 = Kong. Makeup DNA (#9) rămâne amânat (fără dată), cere întâi răspunsul ei „cald sau rece”.
+
+- **SCHIMBARE (Andreea, 2026-09-29): Sâmbătă 03.10 rămâne LIBER.** #9 Makeup DNA „Două AI-uri, două păreri” **nu mai e pe 03.10**; se mută în „Idei” / săptămâna următoare (fără dată fixă). Săptămâna 30.09-04.10 = doar Joi 01.10 (skincare fără nicio diferență) + Duminică 04.10 (Kong). Fără brief pentru #9 până nu cere ea.
+
+- **SCHIMBARE (Andreea, 2026-09-29): Joi 01.10 = „5 produse de skincare după care n-am simțit nicio diferență”** (hook „O lună, 5 produse de skincare. Diferența: zero.”, fără note, poza reală `knowledge/poze/skincare-yenges-skincyclopedia-skinsorbet.jpg`, părerea ei din `produse_incercate.md`). **#7 „Ten gras, dar deshidratat” iese din săptămâna asta** (verdict director: se repetă parțial cu 23.09 și 25.09); hidratarea 17/25 + obrazul stâng 6/25 se păstrează pentru o postare separată peste 1-2 săptămâni, cu unghi nou. Brief-ul #7 rămâne în `outputs/briefuri/2026-10-01-item-7-ten-gras-deshidratat.md` ca material. Brief nou pentru skincare: DOAR când cere Andreea.
+
+**Directia din date:** *mai mult din ea, mai putin sfat general* (waterproof B > A; „Dau note” 9,3% like vs carusele-sfat 0,8-1,6%). Ambele carusele beauty de mai jos sunt cu fata ei pe coperta, exact testul aprobat, dupa ce #6 a avut 1,5 / 8 slide-uri si ~2,7 s pe vizualizare (`rapoarte/2026-09-29-note-mici-17h.md`).
+
+| Zi (propusa) | # | Tip | Categorie | Idee | De ce (date) | Ce trebuie de la Andreea | Status | Brief |
+|---|---|---|---|---|---|---|---|---|
+| Mi 30.09 | S1 | carusel 5 slide-uri (+ TikTok foto) | Review sincer / experienta ei (hibrid beauty + ea) | **„5 produse de skincare după care n-am simțit nicio diferență”** — Yenges Barrier Bodyguard + Age Freeze Drops, Skincyclopedia Milky Toner, Skin Sorbet Cherry on Top + Dew Drops; „nu simt vreo diferență”, cam o luna, FARA NOTE. Hook Confesiv, coperta cu o singura fata, re-hook slide 3 (hidratare 17/25), intrebare de final cu numele produsului | Formatul „din ea” bate sfatul general (9,3% like „Dau note” vs 0,8-1,6% sfat); frustrarea aprobata (skincare fara diferenta); testul aprobat (fata pe coperta) | Doar 3 fraze `[DE APROBAT]` (in brief) | de facut — brief scris 2026-09-29 | content_agent/outputs/briefuri/2026-09-30-skincare-fara-diferenta.md |
+| Jo 01.10 | 7 | carusel (+ TikTok foto) | Mit demontat + experienta ei (hibrid beauty + ea) | **„Ten gras, dar deshidratat — analiza tenului meu”.** Hook (tema de curs, tip curiozitate, `knowledge/curs/tema-laborator-hookuri.md`): „Dacă fondul ți se topește până la prânz, uită-te întâi la cifrele astea” — **13 cuvinte, peste tinta de ~8-10**: pe coperta se scurteaza la ~9 („Fondul ți se topește? Uită-te la cifrele astea.”), varianta lunga ramane in caption-ul IG (cuvinte-cheie in prima fraza). **Coperta cu O SINGURA fata** (ea, eticheta „dimineața / la prânz”): promptul din tema imparte imaginea in doua jumatati cu doua fete → se rescrie cu o fata, un singur cadru (ten lucios la prânz), `[DE APROBAT]` cu Andreea daca vrea si micul „dimineața” ca eticheta. Slide 2 (max ~25-30 cuvinte): sebum 432 vs 190 medie + hidratare 17 din 25 optim. **Re-hook slide 4-5:** „Surpriza: tenul meu gras duce lipsă de apă.” (obrazul stang doar 6 din 25; „make up does not stay on long”). Incheiere: „Ție la ce oră ți se topește fondul?” + fraza de trimitere IG („Trimite-i-o prietenei cu ten gras.”) | Analiza reala a tenului = cea mai buna directie din date: waterproof B (cu analiza) a batut A: like 1,6% vs 1,0%, salvari 3 vs 1, 489 vs 405 viz.; IG B ~224 viz./zi vs ~93. Cifrele sunt aprobate pentru public (2026-09-25). Hook-ul are „promisiunea concreta” (cifre), iar re-hook-ul aduce insight-ul emotional. Din primele 3 postari IG dupa spectatori, toate au fata ei (76/64/56). Tinta: >2/8 slide-uri, >~4 s. | Nimic (cifre din `analiza_ten.md`). Doar: „o fata sau doua etichete pe aceeasi fata?” la coperta | de facut — brief scris 2026-09-29 | content_agent/outputs/briefuri/2026-10-01-item-7-ten-gras-deshidratat.md |
+| Sa 03.10 | 9 | carusel (+ TikTok foto) | Rutina / culise — experienta ei (hibrid beauty + ea) | **Makeup DNA — „Două AI-uri, două păreri”.** Doua AI-uri, facute dupa poza ei, spun lucruri diferite: **Makeup DNA** → nuante calde (maro cald, bronz, piersica; fard ridicat spre exterior; contur pe laterale, blush sus pe pometi; `profil_frumusete.md`) vs analiza de culori → **Vara Soft**, rece-pudrata (roz, mauve, lila, gri-albastru; `despre_mine.md`). Onest: ambele sunt estimari AI, nu parerea unui make-up artist; preferinta ei conteaza mai mult (liner 1/10). Coperta cu fata ei (o singura fata), hook ~8-10 cuvinte, ex.: „Două AI-uri, două păreri despre fața mea” (`[DE APROBAT]`, ~8 cuvinte), slide 2 max. ~25-30 cuvinte, re-hook slide 4-5 („Dar cele două nu se pun de acord pe culori”, doar fapte reale). Final: „Care ți se potrivește: cald sau rece?” + fraza de trimitere. **Legatura cu portretul #8 dispare** (#8 iese din saptamana) | Datele ei reale bat sfatul general (waterproof B 1,6% vs 1,0%; „Dau note” 9,3% vs carusele-sfat 0,8-1,6%). Hibrid = beauty cu ea in el (regula 80/20). Subiect nou fata de #7 (fata/analiza, nu cifrele tenului). Contradictia AI vs AI e material real, nu inventat; a aparut pe 29.09 | **Ce-i place ei de fapt: cald sau rece?** — `[DE APROBAT]`, fraza personala. Nimic altceva (analizele sunt in `knowledge/poze/`) | de facut — asteapta aprobarea planului | — |
+| Du 04.10 | P1 | postare (+ TikTok) | Postare personala | **Se decide impreuna cu Andreea** (vezi „Idei propuse pentru postarea personala” mai jos). Fluxul: director → agent-postare → verificator → corector-logica → aviz. Nu doua personale la rand: cele 2 postari dinainte (#7, #9) sunt beauty | Regula mix 80/20 (`content_strategy.md`, 2026-09-29): 1 personala din 3-5 postari; personale 200-550 viz. vs beauty 900-1.500 → punct de control la ~48h | **Alegerea ei** dintre idei + materialul (poze reale, ce vrea sa spuna) | **facut (draft, 2026-09-30)** — Kong, poza pantera, fara hook; asteapta verificator + aviz + aprobarea formularilor | content_agent/outputs/briefuri/2026-10-04-postare-kong.md; text: content_agent/outputs/postari/2026-10-04-kong.md |
+
+**Zile:** zilele sunt propuse (Jo / Sa / Du); Mi 30.09 ramane liber pentru briefuri si verificarile la 48h. Daca Andreea vrea #7 chiar maine, poate merge Mi 30.09 (retentia se vede mai devreme), dar cere ca pachetul sa fie gata azi/maine — decizia e a ei.
+
+### Idei propuse pentru postarea personala de Du 04.10 (director, 2026-09-29 — alege Andreea)
+
+Toate din material real (`knowledge/despre_mine.md`). **Nota director:** #9 din Sa 03.10 e deja „ce spune AI-ul despre mine” — ca sa nu fie doua zile la rand cu aceeasi tema, recomand **A sau C**; B ramane frumoasa, dar o mut pe saptamana urmatoare daca alege alta.
+
+- **A. Kong Herăstrău — „De ce merg la Kong: pentru atmosferă”** — pozele ei reale (interior din bambus, lumini mov-roz, saxofonista live, sushi, cocktail, meniul) + ce spune ea: „merg cu prietenii, e terasă-club, îmi place atmosfera”. Carusel/TikTok foto cu poze reale. Fara handle-ul persoanei etichetate, fara fetele altora. **Intrebari pentru ea:** ce anume iti place cel mai mult (muzica live? luminile? sushi-ul?), cand ai fost ultima data (seara „Fam night” sau cu prietenii)? Cel mai gata material (7+ poze).
+- **B. „Am întrebat ChatGPT cum mă vede”** — trendul „Cum mă vezi?”: calmă, ambițioasă, creativă, observatoare; lila/roz pudrat; „calm + ambiție”; primăvara răcoroasă; Lana Del Rey; bujorul roz; pisica; „Nu tot ce este delicat este și fragil.” Ea e de acord cu tot (2026-09-29), deci se pot folosi toate cele 12 raspunsuri, prezentate ca „ce mi-a spus ChatGPT, si eu confirm”. **Intrebari:** care 4-5 raspunsuri vrei pe slide-uri; e vreunul cu care ai glumit sau ai fost surprinsa? (Se leaga tematic de #9 — de aici recomandarea de a nu o pune imediat dupa.)
+- **C. „Pijamalele mele (și tricoul cu matcha)”** — 3 seturi cu dungi, unul cu matcha, selfie-uri in oglinda, fata acoperita de telefon (alegerea ei). Lejer, „viata mea, fara filtru”, cu matcha (ador matcha) ca fir. **Intrebari:** ce bei matcha si cum o preferi `[DE APROBAT]`; care set e preferatul; de ce doar pijamale cu dungi?
+
+## Ce a mai ramas de facut (actiunile Andreei)
+
+**FACUTE de Andreea (spus de ea, 2026-09-29: „mai am doar statisticile, restul e facut tot”):**
+- [x] Bio TikTok + Instagram.
+- [x] Link Glow Diary in bio.
+- [x] Cele 3 postari fixate pe IG.
+- [x] Raspunsul / acordul Ameliei si Collab-ul C1 publicat (TikTok + IG).
+- [ ] *De confirmat (nu avem dovada):* Amelia a **acceptat invitatia de Collab pe Instagram** (postarea apare pe ambele profiluri).
+
+**Ramane pentru ea — doar statisticile (capturi trimise ca sa le citeasca directorul):**
+- [ ] **Mi 30.09, dupa 04:30 (~48h): „Note mici” #6** — TikTok: vizualizari, like, coment., salvari, slide-uri vazute, timp de redare, **cine a scris cele 2 comentarii**; IG: cifrele + ora capturii + „Urmaritori / Non-urmaritori”. Decizia din brief: daca rata de like < 2,6%, urmatorul „Dau note” = slideshow video cu muzica (decizia e a ei).
+- [ ] **Jo 01.10 (~48h): Collab YSL cu Amelia (C1)**, TikTok + IG, cu captura **Urmaritori / Non-urmaritori** pe IG.
+- [ ] La fiecare postare noua pe IG, la ~48h: aceeasi captura Urmaritori / Non-urmaritori (planul de crestere IG).
+- [ ] **~29.10:** statisticile de 30 de zile IG (reper: 850 urmaritori, 15,3% femei, 0 urmariri din postari, 0% non-urmaritori).
+
+**Decizii ale ei (nu sunt „de facut” manual, dar asteapta raspunsul):**
+- [ ] Aprobarea acestui plan (3 postari + zilele) si alegerea postarii personale (A / B / C).
+- [ ] Intrebari deschise: Kong (ce-i place, cand, cu cine — fara nume); cald sau rece la #9 (`[DE APROBAT]`); „Ochi” 5b (mascara, unde pune creionul NL Beauty); SPF nou (Beauty of Joseon / BB cream „Nuo”); GoodieBox (ce e in Welcome, cand vin cele 2 cutii + calendarul); matcha (cum o bea) `[DE APROBAT]`.
+- [ ] (Optional) 3-5 comentarii reale la conturi beauty din Romania in zilele cand posteaza (planul IG, actiunea 5).
+
+## Ce urmeaza dupa (05.10 →)
+
+- **Lu 05.10 — #11 Glow Diary** (postarea-poveste; vezi tabelul de mai jos).
+- Reintra in plan, in ordinea propusa: **GoodieBox „Dau note”** (cand are produsele), **5 produse skincare fara diferenta**, **Acelasi concealer, doua fonduri**, **#10 Rutina de seara** (dupa ce trimite pozele produselor), **#8 Portret „wow”**, **5b/5c/5d/5e** din serie, **Retinol**, **SPF**.
+- La aprobarea acestui plan, directorul scrie brief-ul pentru #7 (`outputs/briefuri/2026-10-01-item-7.md` sau data alegerii) si il da agentului de carusel; personala dupa alegerea ei.
+- Dupa #7, #9 si personala: raport la ~48h fiecare (fata pe coperta vs fara, slide-uri vazute, personala vs beauty).
+
+## Reguli noi per item NEPOSTAT (cerut de Andreea, 2026-09-29: „planul... actualizat dupa noile reguli cele NEPOSTATE”)
+
+Regulile 1-9 de mai sus se aplica la **toti** itemii nepostati, nu doar la cei 3 din saptamana asta. Coloana arata **ce se schimba concret** la fiecare (la executie, brief-ul directorului o preia). Abrevieri: **T** = test aprobat (coperta cu fata ei, hook ~8-10 cuvinte, slide 2 max. ~30 cuvinte, re-hook slide 4-5; doar la carusele); **IG** = plan crestere IG (cuvinte-cheie in prima fraza, alt text, fraza de trimitere, randul „Toate notele mele sunt pe IG” in comentariul fixat TikTok doar la „Dau note”); **P** = prompt ChatGPT COMPLET pentru fiecare imagine, fara Canva si fara prompturi de corectura; **F** = bloc fidelitate fete din `identitate_vizuala.md`; **1F** = o singura fata pe imagine cand se poate; **PR** = produse reale din poze. Peste tot: TikTok + IG feed, fara Story/Threads.
+
+| Item | Format | Ce se schimba (reguli noi) |
+|---|---|---|
+| #7 Ten gras, deshidratat | carusel | T (**hook nou, 2026-09-29, ca sa nu repete 23.09 / waterproof B: „Ten gras, dar hidratare 17 din 25. Cum se poate?”**, vezi brief; coperta cu 1F, nu doua jumatati, fara „la pranz”), IG (cuvinte-cheie „ten gras”, „hidratare”), P + F; re-hook „duce lipsa de apa”; fraza de trimitere |
+| #9 Makeup DNA / „Doua AI-uri” | carusel | T, IG, P + F, 1F pe coperta (cele doua analize = capturi reale ca referinta, nu doua fete); re-hook = contradictia; fraza de trimitere |
+| P1 personala 04.10 | postare/carusel | Alege ea; poze reale de la ea folosite direct unde exista (Kong, pijamale), 1F, fara handle-uri/fete straine; IG (cuvinte-cheie + alt text); P + F doar pentru imaginile generate; fraza de trimitere |
+| 5b Ochi | poza | P + F (1F, ea cu ochii machiati), PR (Natasha Denona, NL Beauty, produsele noi), IG (cuvinte-cheie „ochi cazuti”, „fara eyeliner”), fraza de trimitere; nu e carusel → T doar daca devine carusel (hook scurt, fata pe coperta) |
+| 5c Ten (idee) | poza | P + F, PR (primer/fond MUP, concealer, pudra), IG; nu in aceeasi saptamana cu #7 |
+| 5d Obraji | poza | P + F, 1F, PR (contur, blush, iluminator — pudre), IG; hook ~8-10 cuvinte |
+| 5e Buze | poza | P + F (buzele ei ca subiect, variatie la restul), PR (GOSH Lip Liner, ruj, luciu), IG; nu in aceeasi saptamana cu balsamurile (#2) |
+| R Primer („De ce se aduna fondul?”) | carusel | T (coperta cu fata ei), IG (cuvinte-cheie „ten mixt”, „primer”), P + F, PR (primer MUP, Huda Easy Blur), re-hook, sursa publica pentru cauze; nu langa un item despre ten |
+| #10 Rutina de seara | postare | P + F, PR — **cere pozele celor 3 produse** (fara ele nu se poate), IG (cuvinte-cheie „rutina de seara”), fraza de trimitere, 1F sau doar produse |
+| #8 Portret „wow” | poza | P + F, 1F (deja portret), IG (alt text descriptiv, cuvinte-cheie), intrebare + fraza de trimitere; nu in aceeasi saptamana cu #9 |
+| #11 Glow Diary | carusel/postare | T daca e carusel (coperta cu ea, hook ~8-10 cuvinte), IG (cuvinte-cheie „jurnal de beauty”, „fara colaborari platite”), captura reala a site-ului = referinta P, P + F, 1F, PR (Supergoop), re-hook |
+| GoodieBox „Dau note” | carusel („Dau note”) | T (coperta cu ea), IG + ~~randul in comentariul fixat TikTok~~ (anulat 30.09: fara comentarii fixate; trimiterea la IG doar in bio/caption), PR (produsele din cutie, cu poze), P + F; note doar de la ea |
+| „5 produse skincare fara diferenta” | carusel | T (hook specific: „O luna, 5 produse de skincare. Diferenta: zero.”), IG, PR (`skincare-yenges-skincyclopedia-skinsorbet.jpg` ca referinta), P + F, re-hook; fara note; fara randul „Toate notele” (nu e „Dau note”) |
+| „Acelasi concealer, doua fonduri” | carusel/poza | T (hook curiozitate, coperta cu ea), IG, PR (Estee Lauder, MUP, Rare Beauty), P + F, 1F, re-hook |
+| Collab-uri viitoare | carusel Collab | Doua persoane pe coperta = exceptie de la 1F (structura aprobata la C1: coperta cu amandoua), P complet + F pentru ambele fete (referinta separata pentru prietena), IG „Invita un colaborator”, TikTok @prietena in caption; T (hook scurt, slide 2 scurt, re-hook); acord + poza de referinta de la prietena; randul „Toate notele mele sunt pe IG” |
+| Balsamuri buze (#2), „Recumpar” (#1), „Dimineata 8 ore” (#4), Retinol, SPF, „3 fonduri”, „Trusa”, „Dau note skincare” | carusel/poza | La executie: T (carusel), IG, P + F, 1F, PR; randul „Toate notele mele sunt pe IG” doar la cele „Dau note” (#1, #2, „Dau note skincare”); faptele care lipsesc raman `[DE APROBAT]` |
+
+## Facut / publicat (istoric recent)
+
+| Data | # | Ce | Rezultat / urmatorul pas |
+|---|---|---|---|
+| 27.09 | 5a | Poza „Rutina mea pe zone: sprancene” (ABH Brow Freeze + Brow Powder Duo + Brow Wiz) | publicat TikTok (27.09) + IG feed; la ~17h TikTok 355 viz., 0,8% like (`rapoarte/2026-09-29-note-mici-17h.md`). Brief: `outputs/briefuri/2026-09-27-item-5a-sprancene.md` |
+| 28.09 | 6 | Carusel „Note mici ≠ produs prost” („Dau note”) | publicat TikTok + IG 28.09 04:30; la ~27h TikTok 1.283 viz., 0,5% like, 1,5/8 slide-uri; **verificare la ~48h: 30.09 (dupa 04:30)**. Brief: `outputs/briefuri/2026-09-28-item-6-note-mici.md` |
+| 29.09 | — | Postare umor „Am cerut baby pink. Am primit roșu.” (ea + Arm + BbyGPT) | publicat doar TikTok (decizia ei); `outputs/postari/2026-09-29-baby-pink-vs-rosu.md` |
+| 29.09 | C1 | Carusel Collab „Același produs, două note” — YSL cushion, Andreea 9/10 vs Amelia 7/10 | publicat TikTok + IG (Collab cu Amelia); **masurare la ~48h: 01.10**. Brief: `outputs/briefuri/2026-09-29-collab-ysl-cushion.md` |
+
+## Iesite din saptamana asta (raman in „Idei”)
+
+- **5c „Rutina mea pe zone: ten”** — se suprapune cu #7 (ambele ating tenul/fondul/primerul). Brief existent: `outputs/briefuri/2026-09-25-item-5.md`. Rezerva R (primer) ramane in idei, tot nu langa #7.
+- **#10 „Rutina de seara in 3 pasi”** — lipsesc pozele produselor (apa micelara GOSH, Glow Recipe, Tatcha).
+- **#8 Portret „wow”** — iese; portretul cald nu mai are legatura cu #9 in aceeasi saptamana.
+- 5b (ochi), 5d (obraji), 5e (buze) — raman in serie, fara zi.
+
+## Itemi — seria in curs (din planul aprobat 2026-09-22)
+
+| # | Tip | Categorie | Idee | Status | Brief |
+|---|---|---|---|---|---|
+| 5a | poza | Review sincer / rutina | Seria "Rutina mea pe zone: sprancene" | **facut** — publicat TikTok 27.09 (+ IG) | content_agent/outputs/briefuri/2026-09-27-item-5a-sprancene.md |
+| 5b | poza | Review sincer / rutina | "Rutina mea pe zone: ochi" — Natasha Denona 10/10, creion NL Beauty 8/10 + produsele noi; de aflat: mascara, unde pune creionul | idee — dupa ce trimite produsele | — |
+| 5c | poza | Review sincer / rutina | "Rutina mea pe zone: ten" — primer MUP, fond MUP, concealer, pudra de fixare | idee — scos din saptamana 30.09-04.10 (suprapunere cu #7) | content_agent/outputs/briefuri/2026-09-25-item-5.md |
+| 5d | poza | Review sincer / rutina | "Rutina mea pe zone: obraji" — contur, blush, iluminator (pudre) | idee | — |
+| 5e | poza | Review sincer / rutina | "Rutina mea pe zone: buze" — GOSH Lip Liner 9/10, ruj, luciu | idee | — |
+
+### Aprobat pentru saptamana urmatoare (05.10 →) — Glow Diary (Andreea, 2026-09-29)
+
+| Cand | # | Tip | Categorie | Idee | De ce (date) | Ce trebuie de la Andreea | Status | Brief |
+|---|---|---|---|---|---|---|---|---|
+| Acum | — | actiune | — | **Link in bio** catre https://glowdiary.pythonanywhere.com/ pe Instagram si TikTok (bio-ul text ramane conform `brand.md`) | Site-ul are aceeasi pozitionare ca contul ("Nu iau bani ca să spun că-mi place" = "Dau note", 9,3% like) | Sa-l puna ea in setarile profilului | de facut | — |
+| Lu 05.10 (sau primul loc liber) | 11 | carusel sau postare (+ TikTok foto) | Hibrid personal + beauty | **Postarea-poveste Glow Diary:** "Mi-am făcut propriul jurnal de beauty. Nu iau bani ca să spun că-mi place." — ce e site-ul, capturi reale (`knowledge/poze/glowdiary/`), un produs ca exemplu (Supergoop, 5 stele, il recumpara). Se aplica regulile noi (coperta cu ea, o singura fata, prompt complet, alt text, fraza de trimitere) | Formatul hibrid (ea + beauty) + pozitionarea care a mers cel mai bine | Povestea ei: confirmata 2026-09-29 (`despre_mine.md`) | de facut | — |
+
+Se decide separat daca in "Dau note" apare "nota completa e pe Glow Diary" (propus, neaprobat).
+
+### Idei pentru saptamanile urmatoare (fara ordine fixa)
+
+- **Pilonul V — obiecția „E prea scump pentru ce face?”** (aleasă de Andreea din auditul pe piloni, 2026-10-02; zero postări pe obiecții până acum): carusel 5 slide-uri, tip creștere, pilon Valori cu funcție de răspuns la obiecție; unghi propus (de aprobat; v2 după mesajul ei din 02.10: „majoritatea machiajului meu e scump”, deci fără „ieftin vs scump”): „Nu știu dacă e prea scump pentru tine; îți spun ce a rămas la mine și de ce” (cât folosesc, ce observ, recumpăr), din notele ei reale (toner Glow Recipe, Pink Dew, Terre de Mars, fond MUP). **Jo 08.10 — CONFIRMAT de Andreea (02.10).** **Brief v3 FINAL (02.10), fără întrebări deschise, fără prețuri în postare, gata pentru agent-carusel (pozele produselor se cer la programare): `content_agent/outputs/briefuri/2026-10-02-obiectie-prea-scump.md`.**
+- **Idee separată (fapt nou de la Andreea, 2026-10-02): „Costul unei alegeri greșite” — a exfoliat o zi obrajii cu un produs Avant deși eticheta spune că nu se aplică pe obraji; a doua zi mult sebum și ten foarte uscat** (`[DE CONFIRMAT: ce produs Avant, când]`). Pilon Culise/Educație, poziție „la mine a fost așa”, fără sfat medical; unghi „citesc eticheta”, nu frecvența (exfolierea zilnică a fost 22.09), pauză față de 22.09. Fără brief până nu cere ea; detalii în `content_agent/outputs/briefuri/2026-10-02-obiectie-prea-scump.md` (secțiunea „Idee separată”).
+
+- **"Fondul „warm” care mi-a ieșit portocaliu"** (experiența ei reală, 2026-09-29; **Clinique Even Better Refresh, nuanța CN 74 Beige**): fond (numit „warm” de ea; verificat: CN 74 e „cool-neutral”, adâncime medie) care i s-a făcut portocaliu pe piele — **titlul trebuie reformulat fără „warm”** (ex. „Fondul care mi-a ieșit portocaliu”) → legătură cu subtonul neutru și cu „Două AI-uri, două păreri” (#9). Propusă, neaprobată.
+
+- **„Cum ai un ten glow — fără proceduri”** (Andreea, 2026-09-29, după două carusele văzute pe IG, unul cu proceduri de salon, care au avut 10–13 trimiteri): unghi „glow cu ce ai în casă”, nu proceduri. Două variante propuse, **neaprobate, alegere de făcut**: (1) „Glow-ul meu vine din machiaj, nu din skincare” (pornește de la cele 5 produse fără diferență; cere de la ea produsele cu care se vede glow-ul: iluminator, blush, fond Rare Beauty); (2) „Ten gras, dar deshidratat: de ce nu ajunge să te strălucească pielea” (cifrele 17/25, legat de #7). Fără proceduri, fără promisiuni de tratament. Fără brief până nu cere ea.
+- **Format de studiat (Andreea, 2026-09-29):** carusel „Rutina de dimineață vs. rutina de seară — ordinea aplicării produselor” (38 like-uri, 10 trimiteri) → se leagă de #10, doar cu produsele ei reale.
+- **Collab-uri IG** (ex. „Dăm note aceluiași produs”): prima facuta ca C1 (YSL cushion, Amelia, 29.09); alte Collab-uri = de stabilit cu Andreea, fara sponsorizari.
+- **"Același concealer, două fonduri de ten: unul se estompează imediat, altul nu"** (descoperirea ei, 2026-09-29): concealer Estée Lauder peste fond MUP = greu de estompat; peste Rare Beauty = se estompeaza imediat (`produse_incercate.md`). Hook de tip curiozitate/descoperire: „Dacă concealer-ul nu se estompează, verifică mai întâi fondul.”
+- **"5 produse de skincare după care n-am simțit nicio diferență"**: Yenges Barrier Bodyguard + Age Freeze Drops, Skincyclopedia Milky Toner, Skin Sorbet Cherry on Top + Dew Drops; parerea ei: "nu e ceva, nu simt vreo diferență", dupa cam o luna; **fara note**. Poza reala: `knowledge/poze/skincare-yenges-skincyclopedia-skinsorbet.jpg`. Hook specific: „O lună, 5 produse de skincare. Diferența: zero.”
+- **Rezerva R — "De ce se aduna fondul peste primer?"** (+ "chiar ai nevoie de primer?"): ea pune primerul MUP pe toata fata; Huda Easy Blur 7-8/10; cauzele cu sursa publica. Singura intrebare reala din publicul tinta (24.09). Nu in aceeasi zi/langa un item despre ten.
+- **"Dau note GoodieBox"** (propus de orchestrator, 2026-09-29): Welcome primita, inca 2 cutii + calendarul; note doar de la ea. [DE CONFIRMAT: ce produse sunt in Welcome, cand vin urmatoarele 2, cand vine calendarul.]
+- **#10 Rutina de seara in 3 pasi** — apa micelara GOSH → Glow Recipe Watermelon Glow → Tatcha The Dewy Skin Cream (`produse_incercate.md`); Pink Dew NU intra; retinolul nu intra. **Cere pozele celor 3 produse.**
+- **#8 Portret "wow"** — look cald cu nuantele recomandate (Makeup DNA), fard ridicat spre exterior, fara eyeliner, text scurt + intrebare. Portretul = cel mai bun rezultat pe IG (465 viz., 76 spectatori). Revine cand nu mai e langa #9.
+- **Ochi cazuti, fara eyeliner** — unghiul episodului 5b (liner 1/10 + `profil_frumusete.md`); nu imediat dupa #9.
+
+**Aprobate de Andreea 2026-09-27 (raman disponibile):**
+- (#1) "Pe care le-as recumpara fara sa stau pe ganduri" — Glow Recipe toner, Pink Dew, Supergoop, fond MUP, Brow Freeze.
+- (#2) "Dau note balsamurilor mele de buze" — NL Beauty Lip Butter ∞/10, Dr. PAWPAW 10/10; nu in aceeasi saptamana cu 5e.
+- (#4) "Rutina mea de dimineata cu job de 8 ore" — 1-2 min skincare. Atentie: "~20 min imbracat + machiaj" nu apare in `produse_incercate.md` (~30 min dimineata) — de confirmat.
+- (#7 vechi) "Primerul: pe toata fata sau doar pe zone?" — se uneste cu rezerva R.
+- (#8 vechi) "Retinol de 3 ori pe saptamana" — **cere rezultatul ei**.
+- (#9 vechi) "SPF-ul meu s-a terminat — ce folosesc acum" — **cere parerea ei** despre Beauty of Joseon / BB cream "Nuo".
+
+**Propuse de director (neaprobate inca):**
+- ~~"Dau note BelleBox octombrie 2026"~~ **ANULATA (2026-09-29): Andreea a renuntat la BelleBox din octombrie.**
+- "Dau note skincare-ului meu" — doar notele ei (se suprapune partial cu #1; de ales una).
+- "Cele 3 fonduri ale mele comparate" (textura si cat tin) — cere parerea la YSL si Rare Beauty.
+- "Trusa mea de zi cu zi" — recapitulare, dupa serie.
+- Personale, pentru saptamanile urmatoare (dupa alegerea din 04.10): cele ramase din A / B / C, Figma / LuxeGloss, matcha, Săgetător `[DE APROBAT]`, gand in stilul invitatiei la masa (doar daca povestea e a ei).
+
+## Istoric planuri anterioare
+
+(planurile vechi, complet epuizate, se muta aici — pastreaza idei/unghiuri deja folosite, pentru regula de nerepetare, vezi `content_strategy.md`)
+
+### Plan aprobat 2026-09-27 — saptamana 28.09-04.10 (varianta originala, inlocuita de draftul de mai sus pentru 30.09-04.10)
+
+Ritm 4-5 postari/saptamana; 6 postari + personala propuse initial. Facute: #6 (28.09), baby pink vs rosu (29.09, TikTok), 5a (27.09), C1 Collab (29.09). Restul (5c, #10, #8) → „Idei”; #7 si #9 → planul actualizat de mai sus.
+
+| Zi | # | Tip | Idee | Status |
+|---|---|---|---|---|
+| Lu 28.09 | 6 | carusel | "Note mici ≠ produs prost" | facut — publicat 28.09 |
+| Ma 29.09 | 9 | carusel | Makeup DNA | mutat in planul actualizat (Sa 03.10, ca „Două AI-uri, două păreri”) |
+| Mi 30.09 | 5c | poza | Rutina pe zone: ten | scos (suprapunere cu #7), in „Idei” |
+| Jo 01.10 | 7 | carusel | Ten gras, dar deshidratat | in planul actualizat (Jo 01.10) |
+| Vi 02.10 | 10 | postare | Rutina de seara in 3 pasi | scos (lipsesc pozele produselor), in „Idei” |
+| Sa 03.10 | 8 | poza | Portret „wow” | scos, in „Idei” |
+| Du 04.10 | P1 | postare | Personala | in planul actualizat (alegere impreuna) |
+
+### Plan aprobat 2026-09-22 — itemii 1-5 (epuizati; 5 continuat ca seria 5a-5e)
+
+| # | Tip | Categorie | Idee | Status | Brief |
+|---|---|---|---|---|---|
+| 1 | poza | Look/machiaj/transformare | "No-makeup makeup" — glow natural, lumina naturala, stil editorial | facut | — |
+| 2 | carusel | Intrebare frecventa | "De ce se topeste fondul de ten pana la pranz?" — 5 motive + solutii rapide | facut | — |
+| 3 | postare | Sfat practic | Cum alegi nuanta corecta de fond de ten fara sa mergi la magazin | facut | content_agent/outputs/briefuri/2026-09-24-item-3.md |
+| 4 | carusel | Mit demontat | "Machiajul waterproof rezista mereu la transpiratie si lacrimi" — mit demontat | facut — ambele variante (A + B); test A/B inchis 2026-09-27: **B castiga** (`outputs/rapoarte/2026-09-25-waterproof-B.md`) | content_agent/outputs/briefuri/2026-09-25-item-4.md |
+| 5 | poza | Sfat practic | Layout vizual cu produsele + ordinea de aplicare — impartit in seria "Rutina mea pe zone" (5a-5e) | inlocuit de 5a-5e | content_agent/outputs/briefuri/2026-09-25-item-5.md |
+
+- **CORECTURĂ (Andreea, 2026-09-30): „doar sâmbăta e liber.”** Joi 01.10 NU e liber. Săptămâna 30.09–04.10: Mi 30.09 skincare fără nicio diferență · **Jo 01.10 = postare de ales (fără brief până nu cere ea)** · Sa 03.10 liber · Du 04.10 Kong. Opțiuni pentru joi, cu fapte deja date de ea: „Fondul care mi-a ieșit portocaliu” (Clinique CN 74), „Același concealer, două fonduri”, glow fără proceduri (var. 1 sau 2).
+
+- **ORDINE SERIE (Andreea, 2026-09-30): „Nu le luăm în ordine?”** → 5a (făcut) → **5b Ochi (propus pentru Jo 01.10)** → 5c Ten → 5d Obraji → 5e Buze. 5c revine în ordine (suprapunerea cu #7 nu mai contează: #7 e amânat). Pozele produselor se cer la programare.
+
+- **CORECTURĂ ORDINE (Andreea, 2026-09-30): „după sprâncene ce urmează la make up”** → seria urmează rutina ei: 5a Sprâncene (făcut) → **5d Obraji (contur, blush, iluminator) — propus Jo 01.10** → pudră de fixare → 5e Buze. 5b Ochi = doar „uneori”, în afara ordinii. 5c Ten (primer, fond, concealer) e înaintea sprâncenelor în rutină: loc de decis cu ea. Anulează nota „5b urmează” de mai sus.
+
+- **DECIZIE (Andreea, 2026-09-30): Joi 01.10 = „glow” (fără proceduri).** Varianta 1 sau 2 de ales. Atenție: varianta 2 refolosește cifra 17/25, deja pe slide 3 din caruselul de azi (30.09). 5d Obraji rămâne următorul în ordinea rutinei.
+
+- **BRIEF SCRIS (director, 2026-09-30) pentru Jo 01.10 „Ce folosesc ca să am machiaj glowy”: `content_agent/outputs/briefuri/2026-10-01-glow-din-machiaj.md`** (carusel 5 slide-uri; hook propus „Adevărul despre glow-ul meu: vine din machiaj, nu din skincare.”; așteaptă pozele + părerile ei).
+- **DECIZIE (Andreea, 2026-09-30): Joi 01.10 = glow, VARIANTA 1** „Glow-ul meu vine din machiaj, nu din skincare.” Așteptăm pozele produselor + care îi dau glow; apoi brief → agent → verificator → corector → aviz. Haine nefolosite (vezi `haine_folosite.md`); ideea principală ≠ cea de azi (skincare fără diferență), fără cifra 17/25.
+
+- **Glow joi 01.10 (Andreea, 2026-09-30):** pozele produselor le trimite de acasă (acum e la job). Până atunci: brief + texte/caption. Prompturile de imagine cu produsele se finalizează DUPĂ poze (descriere fidelă a ambalajelor); nu se inventează ambalaje.
+
+- **PROPUNERE Andreea (2026-09-30) pentru joi 01.10:** serul (Canopy) → fond de ten → concealer → blush → iluminator, legat de glow + obraji + ten (adică 5c Ten + 5d Obraji într-o singură postare, în ordinea rutinei ei, cu serul ca prim pas). Titlul ei: „Ce folosesc ca să am machiaj glowy”. Hook-ul „glow din machiaj, nu din skincare” NU mai e valabil (serul intră). De stabilit: fondul, concealer-ul și blush-ul exacte + pozele lor; Tilbury Filter și Rodial Lowlighter intră sau nu. Brief-ul din 2026-10-01-glow-din-machiaj.md trebuie rescris după răspunsul ei.
+
+- **APROBAT (Andreea, 2026-09-30): „da glow ok… mie îmi place”** → joi 01.10 = „Ce folosesc ca să am machiaj glowy”: ser → fond → concealer → blush → iluminator (ten + obraji + glow). Brief rescris de director; pozele + fondul/concealer-ul/blush-ul exacte vin de la Andreea, de acasă.
+- **NOTĂ (director, 2026-09-30): postarea de joi 01.10 „Ce folosesc ca să am machiaj glowy” ÎNLOCUIEȘTE 5c „Ten” și 5d „Obraji”** din seria „Rutina mea pe zone” (ten + obraji + glow într-o singură postare; ordine: ser Canopy → fond Rare Beauty → concealer Rodial Banana → blush Rare Beauty → iluminator Rare Beauty; **carusel 4 slide-uri, fără părere per produs — mesaj pe ansamblu, cf. Andreea**; Tilbury Filter NU intră, decizia ei 2026-09-30; iluminator Rare Beauty lichid; fondul, mat natural, nu se prezintă ca dând glow). În serie rămân 5b Ochi (în afara ordinii) și 5e Buze. Brief v2: `content_agent/outputs/briefuri/2026-10-01-glow-din-machiaj.md` (hook FINAL ales de Andreea, 2026-09-30: „Glow-ul meu: de la ser până la iluminator, în ordine.”; blush Rare Beauty „Hope”).
+
+- **Glow joi 01.10 (Andreea, 2026-09-30): Tilbury Filter NU intră.** Produse finale: ser Canopy Borealis Light → fond Rare Beauty 2 Fair Warm → concealer Rodial Banana → blush Rare Beauty → iluminator Rare Beauty (lichid). Tot ce urmează: poze de la ea, acasă.
+
+- **HOOK APROBAT (Andreea, 2026-09-30) pentru joi 01.10:** „Glow-ul meu: de la ser până la iluminator, în ordine.” Următorul pas: pozele produselor → agent-carusel → verificator → corector → aviz.
+- **FĂCUT (draft, 2026-09-30): Jo 01.10 „Glow” (carusel 4 slide-uri)** → `outputs/carusele/2026-10-01-glow.md`, după poza `knowledge/poze/glow/2026-09-30-glow-produse-01.jpg`. Urmează verificator → corector-logica → aviz director.
+
+- **PUBLICAT (Andreea, 2026-09-30): caruselul „5 produse de skincare, o lună: nicio diferență la mine.”** pe TikTok + Instagram. De măsurat la ~48h (02.10): IG (spectatori, % non-urmăritori, urmăriri din postare, vizite profil, distribuiri) și TikTok (fotografii văzute din 5, aprecieri, comentarii reale, salvări, urmăritori noi).
+
+- **GoodieBox (Andreea, 2026-09-30): „vine calendarul”.** Așteptăm poze + data sosirii. Idee în „Idei”: „Dau note GoodieBox” (doar notele ei, fără prețuri; produse din calendar doar după ce le încearcă).
+
+- **IDEE (Andreea, 2026-09-30): postare cu TOATE blush-urile ei / cu TOATE concealer-ele ei** (colecție + comparație, în stilul „Dau note”). Din `produse_incercate.md`: blush-uri = Rare Beauty „Hope” (lichid), Rodial Blush Drops Apricot Sorbet (3/10), MUP, NL Beauty, Make Up For Ever; concealere = Estée Lauder, MUP, Rodial Banana. Doar Rodial Blush Drops și Rodial Banana au părerea ei; restul = `[DE CONFIRMAT]`. De la ea: poze + părere scurtă pe fiecare (fără prețuri). Propunere: blush-uri Vi 02.10, concealere altă zi; nedecis. Fără brief până nu confirmă.
+
+- **IDEE (Andreea, 2026-09-30): „combinații de ruj” din produsele ei de buze** (creion + ruj + gloss/ulei), poze în `knowledge/poze/buze/`. Leagă de seria 5e „Rutina mea pe zone: buze” (ordinea ei: creion → ruj → luciu). De la ea: 3–4 combinații pe care chiar le poartă (ce creion + ce ruj + ce gloss) și părerea scurtă; fără prețuri; mărcile marcate `?` din poze se confirmă. Zi nedecisă (candidat Vi 02.10, alături de blush-uri/concealere). Fără brief până nu confirmă.
+
+- **APROBAT (Andreea, 2026-09-30): Vineri 02.10 = „combinații de buze”** (idei de combinații din trusa ei, nu neapărat ce poartă). Combinațiile păstrate: (1) Caramel: NYX Suede Matte + Gisou Honey Lip Oil; (3) Roz intens: Douglas + Alix Avien Matte Liquid Lipstick; (4) Maro: Sephora Molasses 15 + gloss NL Beauty maro + ruj Anastasia; (5) Trio NUO: creion + ruj + gloss cu SPF NUO. Poza cu NUO vine de la ea imediat (care e rujul/creionul + nuanțe). Seria 5e Buze, în ordinea rutinei (creion → ruj → gloss). Blush-urile/concealerele rămân în Idei.
+- **BRIEF SCRIS (director, 2026-09-30) pentru Vi 02.10 „combinații de buze”: `content_agent/outputs/briefuri/2026-10-02-combinatii-buze.md`** (carusel 5 slide-uri: copertă cu fața ei + 4 combinații, câte una pe slide; hook propus A „Creion, ruj, gloss: 4 combinații din trusa mea.” `[DE APROBAT]`; poze NUO primite; combinații finale: 1 Caramel [idee], 2 Alix Avien [a ei, înlocuiește „roz intens Douglas”], 3 Maro [a ei, o folosește], 4 Trio NUO; rămân [DE CONFIRMAT] doar nuanțele, dacă vrea să le scrie).
+
+- **Calendar Sephora (Andreea, 2026-09-30):** a trimis 16 poze cu produsele din calendar (`produse_incercate.md`, secțiunea „Calendar Sephora”). Idei posibile, doar la cererea ei: „Ce am găsit în calendar” (fără note), apoi „Dau note” pe produsele pe care le încearcă. Nimic notat/testat încă.
+
+- **APROBAT (Andreea, 2026-09-30): Luni 05.10 = „Ce am găsit în calendar”** (Sephora Favorites, cumpărat de ea de cum a apărut; fără note, fără prețuri; produsele din pozele 1–21). Carusel în categorii (ten/skincare, machiaj, păr/corp). Brief: director.
+
+- **FĂCUT (draft, 2026-09-30, agent-carusel): Sâ 03.10 „Relax time”** (idee dată de Andreea, nu item din plan; sâmbăta o folosește ea) → `outputs/carusele/2026-10-03-relax-time.md`, după brief `outputs/briefuri/2026-10-03-relax-time.md` (runda 4, titlu/fir „Cum arată ziua mea de relaxare”; 4 poze în aceeași baie roz: ea singură în cadă, 3 produse de baie pe marginea căzii, 5 de skincare pe raft roz, ambele fără text pe imagine, ea în halat alb pur cu întrebarea „Tu cum te relaxezi după o săptămână cu job?”; slide 2-3 variantele A și B). [x] Urmează verificator → corector-logica → aviz director (alege hook-ul dintre cele 6 propuse).

@@ -1,18 +1,19 @@
 # Reguli pentru imagini — SURSA UNICĂ (curățat 2026-10-04, la cererea Andreei)
 
 > Aici e tot ce contează pentru imaginile generate. Dacă o regulă din alt fișier (`preferinte.md`,
-> fișele agenților) o contrazice pe una de aici, **câștigă fișierul ăsta**.
-> Ordinea de prioritate la conflict e definită o singură dată în `content_agent/CLAUDE.md` (aprobată 06.10); acest fișier e nivelul 3 și are prioritate la imagini. Între reguli de același nivel care se contrazic nu câștigă cea mai nouă: se oprește fluxul și se cere decizia Andreei.
+> `unelte.md`, `identitate_vizuala.md`, prompturile agenților) o contrazice pe una de aici, **câștigă fișierul ăsta**.
+> Ordinea generală de prioritate la orice conflict: **1)** ce spune Andreea acum · **2)** acest fișier (la imagini) ·
+> **3)** `CLAUDE.md` · **4)** `preferinte.md` (intrarea cea mai nouă o înlocuiește pe cea veche).
 
 ## 1. Cine ce face
 - **Echipa** scrie prompturile. **Andreea** le lipește în ChatGPT și generează imaginile. Echipa **nu generează și nu vede**
   imaginea până nu i-o trimite Andreea.
-- Andreea nu face poze noi și nu scoate fotografii „pentru postare": agentul nu presupune că trebuie să facă fotografii noi; dacă e nevoie de una, o întreabă (N5, 06.10). Pozele ei reale de produse există deja în
-  `knowledge/poze/` și servesc **doar ca referință** în ChatGPT. Nu există interdicție absolută asupra fotografiilor reale: fotografii reale cu produse, obiecte, locuri sau postări personale pot fi folosite când le furnizează sau le alege ea; imaginile cu fața ei rămân generate AI (nu se trece la fotografii reale cu ea ca strategie principală).
+- Andreea nu face poze noi și nu scoate fotografii „pentru postare". Pozele ei reale de produse există deja în
+  `knowledge/poze/` și servesc **doar ca referință** în ChatGPT.
 
 ## 2. Metoda standard
 **A. Coperta / portret cu fața ei** — prompt complet într-o conversație NOUĂ, cu poza de referință a feței încărcată:
-blocul de fidelitate a feței (în fișa lui E, `continut-vizual`) + scena + textul exact de pe imagine. Model: `outputs/carusele/2026-10-05-calendar-sephora-prompturi-coperta.md`.
+blocul de fidelitate a feței (`identitate_vizuala.md`) + scena + textul exact de pe imagine. Model: `outputs/carusele/2026-10-05-calendar-sephora-prompturi-coperta.md`.
 
 **B. Slide-uri cu produse (calendare, cutii, flat lay)** — Andreea încarcă poza ei reală ca REFERINȚĂ. Imaginea
 **postată este cea generată**, nu poza reală. Promptul (scurt, în română, un slide = o conversație nouă = o imagine):
@@ -34,7 +35,7 @@ Promptul se scrie **din poza încărcată** (numărul și numele produselor se c
 - Dacă după a doua generare scrisul mare tot e greșit, echipa spune **clar și o dată** ce rămâne greșit, fără bucle de variante noi; decide Andreea.
 - **Nu se propune niciodată poza reală ca rezervă / „plan B"** (Andreea a refuzat explicit, de 3 ori, 2026-10-04). Doar dacă cere ea.
 
-## 5. Verificarea înainte să se zică „bun" (`verificator-imagini`; coordonatorul poate semnala probleme — decizia Andreei 06.10, N6)
+## 5. Verificarea înainte să zic „bun" (orchestratorul)
 Când Andreea trimite imaginile generate:
 1. Pun fiecare imagine **lângă poza reală** a aceluiași slide și compar produs cu produs: număr, ordine, culoare, nume mari, scris mic.
 2. Raportez în **două trepte**: (a) scris mare / nume / număr = trebuie exact; (b) scris mic = listat separat, decide ea.
