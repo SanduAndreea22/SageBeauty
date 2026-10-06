@@ -72,3 +72,4 @@ Etichete: [F] fapt cu sursa · [O] observat in sursa publica, de verificat de An
 - **Prețuri calendare (de la Andreea):** GoodieBox 599 lei; Sephora Advent Favorites 880 lei. (Prețurile Douglas/Rituals din cercetare rămân neverificate.)
 - **Black Friday:** Andreea crede că e pe 30 (nesigură) — [LIPSĂ], de confirmat înainte de orice folosire. Cercetarea dăduse 6.11 la eMAG, tot neconfirmat.
 - **Lansări makeup RO oct–dec:** Andreea nu știe → rămâne [LIPSĂ].
+- **Corectură prețuri (Andreea, 06.10):** Douglas calendar = **440 lei** (nu 175/184 din rezumate); Rituals premium = **755 lei** (nu 1133). Prețurile din cercetare pentru aceste două sunt înlocuite. Neclar dacă „Douglas 440” e calendarul Make-Up Advent sau altul — de precizat doar dacă îl folosim.
