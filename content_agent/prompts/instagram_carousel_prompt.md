@@ -75,7 +75,7 @@ se inteleaga singure.
   mana in actiune) — nu acelasi tip de doua ori la rand.
 - **Descrierea imaginii**, gata de copy-paste intr-un generator AI (in romana) — ce se vede exact,
   unghi, lumina, culori, unde ramane spatiu liber pentru text. La acelasi nivel de detaliu ca
-  exemplul din `instagram_photo_prompt.md`. **Mereu prompt pentru ChatGPT — Andreea nu face poze**
+  exemplul din `instagram_photo_prompt.md`; **la slide-urile cu produse: metoda din `context/reguli_imagini.md` §2B (prompt scurt)**. **Mereu prompt pentru ChatGPT — Andreea nu face poze**
   (vezi `identitate_vizuala.md`, "Toate imaginile = prompturi pentru ChatGPT").
 - **Textul exact de pe imagine** (titlu + max 1-2 randuri) si **unde sta** (ex: treimea de sus,
   peste fundal) — maximum o treime din imagine.
