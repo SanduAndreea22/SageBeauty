@@ -1,4 +1,6 @@
-# Plan 7 zile (07.10–13.10.2026) — DRAFT, doar propunere (C, 06.10)
+# Plan 7 zile (07.10–13.10.2026) — PLAN ACTIV (aprobat de Andreea 06.10: ideile 1–3 și ordinea; #4 flexibilă rămâne deschisă)
+
+> **STATUS ACTUAL (actualizat de coordonator, 06.10):** Andreea a aprobat ideile 1–3 și ordinea lor („1. Da”) la Poarta 1. **#1 Banana (07.10):** verificată de echipă, fișier final gata de generat: `outputs/carusele/2026-10-07-banana-lowlighter-FINAL.md`. **#2 Rare Beauty vs MUP (09.10)** și **#3 Denona (11.10):** aprobate ca idei; urmează fluxul A–H (brief C → hook-uri D → hook ales C → text D → prompturi E → QA F). **#4 flexibilă (13.10):** deschisă (personal sau GoodieBox), decide Andreea. Faptele confirmate de ea la 06.10: `knowledge/produse_incercate.md` (ultimele intrări). Textul de mai jos = propunerea originală a lui C.
 
 > Nicio idee nu e aprobată până la Poarta 1 (Andreea). Nu conține textul postărilor și nu alege hook-ul (se alege după pasul 1 al lui D). Orele = **estimare, nemăsurată** (limita se măsoară la 15.10). Legendă: **[F]** fapt din repo · **[H]** ipoteză · **[E]** estimare.
 
