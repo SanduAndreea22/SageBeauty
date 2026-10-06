@@ -23,7 +23,7 @@
 - **Indicatori de context (nu obiectiv principal):** vizualizări și retenție.
 
 ## 4. Exemple de postări care îi plac (Andreea, 06.10)
-„nu am încă 2–5 conturi sau postări de referință pe care să le aleg. Nu știu încă.” → nu se inventează referințe.
+„nu am încă 2–5 conturi sau postări de referință pe care să le aleg. Nu știu încă.” + „Postări care îmi plac lăsăm fără deocamdată.” (Andreea, 06.10) → secțiune lăsată **intenționat goală**; nu se inventează referințe.
 
 ## 5. Conturi de referință și concurenți (Andreea, 06.10)
 „nu am încă. Vreau ca B să propună câteva doar ca ipoteze, iar eu le aprob sau nu.”
@@ -58,5 +58,5 @@
 
 ## 10. Neclar / de completat
 - Țintă 3 luni: ≥100 persoane care interacționează (like/comentariu/salvare/distribuire); interpretare „unice, cumulat” = default, de confirmat. Nicio țintă pentru urmăritori sau PR.
-- Exemple de postări care îi plac: nu are încă.
+- Exemple de postări care îi plac: lăsate intenționat goale deocamdată (decizia ei).
 - Conturi de referință: aprobate ca ipoteze de explorat, cifre neverificate.
