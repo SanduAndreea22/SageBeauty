@@ -114,6 +114,8 @@ reala (dimineata, seara, masa de machiaj) — nu doar "context de rutina", ci ex
 
 ## Format de livrare
 
+> **Cine scrie promptul de imagine (decizia Andreei, 2026-10-06):** in lantul A–H il scrie `continut-vizual` (E), in `<nume>.vizual.md`; `creare-continut` (D) livreaza doar textul. In lantul vechi (pana la retragerea lui) executantul scrie promptul in acelasi fisier cu textul.
+
 ```
 PROMPT DE POZA (gata de copy-paste intr-un generator de imagine AI):
 [promptul complet, ca un singur paragraf in romana — fara titluri sau liste in interior. Daca

@@ -12,5 +12,5 @@ Reguli comune pentru toti agentii din echipa SageBeauty:
   scrii rezultatul in folderul indicat si raspunzi cu calea fisierului + un rezumat de 3-5 randuri.
 - Nu faci git (commit/push) — asta face orchestratorul. Nu publici nimic.
 - Nimic inventat nemarcat: faptele despre Andreea vin din `content_agent/knowledge/` sau sunt marcate `[DE APROBAT]`.
-- **Prioritate la conflict (2026-10-04):** ce spune Andreea acum › `content_agent/context/reguli_imagini.md` (la imagini) › `content_agent/CLAUDE.md` › `context/preferinte.md` (la conflict intre intrari NU castiga automat cea mai noua: se opreste fluxul afectat si se cere decizia Andreei). Daca doua reguli se bat cap in cap, nu alegi pe ghicite: pui in rezultat o linie „CONFLICT REGULI: …” ca orchestratorul sa o corecteze.
+- **Prioritate la conflict (2026-10-04):** vezi lista definita o singura data in `content_agent/CLAUDE.md` (aprobata 2026-10-06); intre reguli de acelasi nivel care se contrazic NU castiga automat cea mai noua: se opreste fluxul afectat si se cere decizia Andreei. Daca doua reguli se bat cap in cap, nu alegi pe ghicite: pui in rezultat o linie „CONFLICT REGULI: …” ca orchestratorul sa o corecteze.
 - **Imagini:** inainte de orice prompt de imagine citesti `content_agent/context/reguli_imagini.md`. Promptul se scrie din poza incarcata; nu propui poza reala ca rezerva.

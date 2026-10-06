@@ -2,8 +2,7 @@
 
 > Aici e tot ce contează pentru imaginile generate. Dacă o regulă din alt fișier (`preferinte.md`,
 > `unelte.md`, `identitate_vizuala.md`, prompturile agenților) o contrazice pe una de aici, **câștigă fișierul ăsta**.
-> Ordinea generală de prioritate la orice conflict: **1)** ce spune Andreea acum · **2)** acest fișier (la imagini) ·
-> **3)** `CLAUDE.md` · **4)** `preferinte.md` (la conflict între intrări NU câștigă automat cea mai nouă: se oprește fluxul afectat și se cere decizia Andreei).
+> Ordinea de prioritate la conflict e definită o singură dată în `content_agent/CLAUDE.md` (aprobată 06.10); acest fișier e nivelul 3 și are prioritate la imagini. Între reguli de același nivel care se contrazic nu câștigă cea mai nouă: se oprește fluxul și se cere decizia Andreei.
 
 ## 1. Cine ce face
 - **Echipa** scrie prompturile. **Andreea** le lipește în ChatGPT și generează imaginile. Echipa **nu generează și nu vede**

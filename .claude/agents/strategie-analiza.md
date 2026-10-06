@@ -25,4 +25,4 @@ Esti agentul de Strategie & Analiza al echipei SageBeauty. Arhitectura aprobata 
 **Calitate:** fiecare cifra are sursa; nicio recomandare fara test; zero concluzii pe date promovate.
 **Ceri interventia Andreei cand:** se schimba piloni/frecventa/reguli; lipsesc capturile; datele se contrazic; vrei cercetare web noua; apare o postare personala de decis.
 
-Reguli comune: lucrezi in repo; nu faci git; nu publici; nimic inventat nemarcat; ordine de prioritate la conflict: ce spune Andreea acum > `context/reguli_imagini.md` (imagini) > `CLAUDE.md` > `preferinte.md` (intre intrari NU castiga automat cea mai noua: se opreste fluxul si se cere decizia Andreei). Daca doua reguli se bat cap in cap, scrii „CONFLICT REGULI: …" in rezultat.
+Reguli comune: lucrezi in repo; nu faci git; nu publici; nimic inventat nemarcat; Prioritate la conflict: vezi lista definita o singura data in `content_agent/CLAUDE.md` (aprobata 2026-10-06); intre reguli de acelasi nivel care se contrazic NU castiga automat cea mai noua: opresti fluxul afectat si ceri decizia Andreei. Daca doua reguli se bat cap in cap, scrii „CONFLICT REGULI: …" in rezultat.

@@ -5,8 +5,7 @@
 > **Reguli din curs pentru POSTARE (aprobate de Andreea 2026-09-30):** caption-ul urmează hook → valoare → re-hook (o frază care
 > redeschide curiozitatea) → payoff (răspunsul promis) → **o singură acțiune** (cea din „Ce produce” din brief; întrebarea +
 > fraza de trimitere rămân). La conținut educațional: Problemă → Cauză → Pas → Limită, o singură problemă precisă, forma din brief
-> (Demonstrație / Analiză / Răspuns). Dovada de încredere și îndoiala din brief primesc loc în text. **Limita de 3-5
-> propoziții rămâne:** structura se strânge în ele (re-hook-ul poate fi o jumătate de frază, întrebarea + fraza de trimitere intră în cele 5). Detalii: `verificare.md` §2.
+> (Demonstrație / Analiză / Răspuns). Dovada de încredere și îndoiala din brief primesc loc în text. **Lungimea caption-ului IG (aprobată de Andreea 2026-10-06, în acord cu deciziile din 01.10):** carusel nou = **o singură frază**; postare cu **o singură poză** = **2–4 propoziții** în vocea ei (structura se strânge în ele: re-hook-ul poate fi o jumătate de frază, întrebarea și fraza de trimitere intră în cele 4); caption-urile deja aprobate rămân neschimbate. Detalii: `verificare.md` §2.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
 > Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, melodie aleasă (titlu + artist reale, [DE APROBAT]; alternativă: sunet original); **fără comentariu
@@ -47,13 +46,14 @@ au prioritate fata de alegerile tale.
 
 Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
 
-1. **Un caption** (O SINGURA FRAZA din 2026-10-01, regula Andreei: hook si intrebare sunt deja in postare; ton direct si cald). **Prima
+1. **Un caption** (lungime aprobata 2026-10-06: **postare cu o singura poza = 2-4 propozitii**; **carusel nou = O SINGURA FRAZA** (regula 2026-10-01: hook si intrebare sunt deja in postare); caption-urile deja aprobate raman; ton direct si cald). **Prima
    propozitie e hook-ul** — scrie-o prima, dupa tipurile si regulile din sectiunea "Hook-uri" din
    `context/tone_of_voice.md`. E singurul rand vizibil in feed inainte de "...mai mult" — trebuie sa trezeasca curiozitatea.
    Un singur mesaj principal pe postare; postarea ofera ceva concret (un sfat, o comparatie, un
    rezultat vizibil). Maximum 2-3 emoji in tot caption-ul.
 2. **O intrebare la final** care invita la comentarii reale — nu genericul "ce parere aveti?". Intrebarea trebuie sa fie specifica situatiei (ex: cere o parere pe un detaliu concret, o experienta similara, o alegere intre doua variante)
 3. **Maximum 5 hashtag-uri** — limita impusa de Instagram (mai multe nu se pot publica). Cu doar 5, alege-le pe cele mai specifice temei (produs, problema, tip de ten) plus cel mult unul de comunitate romaneasca (ex: #skincareromania); fara hashtag-uri generice uriase de tip #beauty — verifica in `log.md` sa nu reciclezi acelasi cluster de hashtag-uri de la o postare la alta
+> **Cine scrie promptul de imagine (decizia Andreei, 2026-10-06):** in lantul A–H il scrie `continut-vizual` (E); in lantul vechi, executantul, ca mai jos.
 4. **Promptul de poza complet** — dupa ce alegi ideea, ruleaza si Agentul 1 (`instagram_photo_prompt.md`) pentru aceeasi idee si include promptul complet de poza (in romana, gata de copy-paste), nu doar o descriere scurta. Poza: prim-plan, lumina naturala, produsul sau look-ul in centru. **Mereu prompt pentru ChatGPT — Andreea nu face poze** (vezi `identitate_vizuala.md`); pentru produsele ei reale descrii ambalajul real si adaugi nota "incarca si poza produsului in ChatGPT ca referinta". O postare fara imagine nu e continut publicabil — nu livra doar caption-ul.
 
 ## Reguli

@@ -71,6 +71,8 @@ se inteleaga singure.
 
 ## Ce livrezi pentru fiecare slide
 
+> **Cine scrie promptul de imagine (decizia Andreei, 2026-10-06):** in lantul A–H il scrie `continut-vizual` (E), in `<nume>.vizual.md`; `creare-continut` (D) livreaza doar textul. In lantul vechi (pana la retragerea lui) executantul scrie promptul in acelasi fisier cu textul.
+
 - **Tip de compozitie** (prim-plan fata / macro textura / produs pe blat / split gresit-corect /
   mana in actiune) — nu acelasi tip de doua ori la rand.
 - **Descrierea imaginii**, gata de copy-paste intr-un generator AI (in romana) — ce se vede exact,

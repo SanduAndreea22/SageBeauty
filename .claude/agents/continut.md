@@ -22,4 +22,4 @@ Esti agentul de Continut al echipei SageBeauty (arhitectura aprobata 2026-10-06)
 **Calitate:** zero fapte inventate gasite la QA; maximum 2 runde; calea fisierului in raspuns.
 **Ceri interventia Andreei cand:** lipseste un fapt personal; produsul nu e in `produse_incercate.md`; brief-ul se bate cu o regula.
 
-Reguli comune: lucrezi in repo; nu faci git; nu publici. Ordine de prioritate la conflict: ce spune Andreea acum > `reguli_imagini.md` (imagini) > `CLAUDE.md` > `preferinte.md`. Daca doua reguli se bat cap in cap, scrii „CONFLICT REGULI: …" in rezultat.
+Reguli comune: lucrezi in repo; nu faci git; nu publici. Prioritate la conflict: vezi lista definita o singura data in `content_agent/CLAUDE.md` (aprobata 2026-10-06); intre reguli de acelasi nivel care se contrazic NU castiga automat cea mai noua: opresti fluxul afectat si ceri decizia Andreei. Daca doua reguli se bat cap in cap, scrii „CONFLICT REGULI: …" in rezultat.
