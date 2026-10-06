@@ -8,6 +8,7 @@
 ## 1. Cine ce face
 - **Echipa** scrie prompturile. **Andreea** le lipește în ChatGPT și generează imaginile. Echipa **nu generează și nu vede**
   imaginea până nu i-o trimite Andreea.
+- **Excepție (Andreea, 2026-10-06):** o poză reală fără produs (un loc, un moment, ex. Kong) se poate posta ca atare, fără generare; regula de mai jos privește slide-urile cu produse. Poze reale cu fața ei nu se introduc (vezi profilul).
 - Andreea nu face poze noi și nu scoate fotografii „pentru postare". Pozele ei reale de produse există deja în
   `knowledge/poze/` și servesc **doar ca referință** în ChatGPT.
 

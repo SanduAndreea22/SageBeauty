@@ -46,10 +46,10 @@ Trei sarcini, fiecare declansata de Andreea:
      dispare → continutul nu confirma promisiunea. Fiecare postare primeste etapa in care pierde oameni.
    - **Succesul = increderea, nu vanitatea:** masori intai urmaritori din profil, salvari, vizite in profil, click-uri pe
      Glow Diary (doar daca se vad in capturi). Vizualizarile si like-urile sunt context, nu concluzie.
-   - **Pachete PR (SCOPUL contului, Andreea 2026-10-02):** raportul închide cu „cât de aproape suntem de un media kit / de un brand”:  notezi salvari, comentarii, distribuiri, public (varsta, sex, tara) cand se vad
+   - **Pachete PR (obiectiv pe termen lung, Andreea 2026-10-06; nu scopul fiecărei postări):** raportul poate închide cu „cât de aproape suntem de un media kit / de un brand”, fără să presupună colaborări; indicator din profil: persoane unice care interacționează (țintă ≥100 cumulat în 3 luni; platformele dau doar totaluri, deci [LIPSĂ] dacă nu se poate calcula):  notezi salvari, comentarii, distribuiri, public (varsta, sex, tara) cand se vad
      in capturi — se aduna in `content_strategy.md` pentru un viitor media kit.
    - **De ce a mers (analiza din ghid, aprobată 2026-10-02):** pentru postarea cea mai bună și cea mai slabă din raport notezi pe scurt: hook · subiect · tensiune (ce problemă) · emoție · utilitate · specific (cifre/produs) · dovadă · acțiunea cerută — **doar ce se vede în text și în capturi**, fără presupuneri. Din asta iese recomandarea.
-   - **Tipul postării:** creștere (public nou: % non-urmăritori, vizualizări) sau brand (urmăritori: salvări, comentarii, vizite în profil) — ambele măsurate față de scopul PR (mesaje/cereri de la branduri dacă apar, public potrivit pentru media kit) — se judecă după cifrele potrivite tipului, nu după toate deodată.
+   - **Tipul postării:** creștere (public nou: % non-urmăritori, vizualizări) sau brand (urmăritori: salvări, comentarii, vizite în profil) — ambele măsurate față de obiectivul curent din profil (comunitate, engagement real) și, în timp, PR (mesaje/cereri de la branduri dacă apar) — se judecă după cifrele potrivite tipului, nu după toate deodată.
    - **Auditul pe piloni (la raport lunar sau la „plan nou”):** ultimele ~20 de postări din `log.md`, fiecare cu pilonul ei (Educație / Culise / Dovadă / Valori / obiecții) și tipul (creștere / brand) → golurile intră în planul nou. Fără cifre inventate: se numără din log.
    - **Pilonul:** ce pilon (Educatie / Culise / Dovada / Valori) a mers; in planul nou, pilonii se alterneaza.
    - **Tipul de hook + rezultatul:** pentru fiecare postare scrii tipul de hook (din `log.md`) si cifra de retentie;
@@ -71,7 +71,7 @@ Trei sarcini, fiecare declansata de Andreea:
 3. Reguli fixe: ritm 4-5 postari/saptamana; carusele + poze predominant; **reels doar daca le cere
    Andreea — nu le propui si nu readuci discutia** (vezi `content_strategy.md`); cel putin un item
    "dau note" (aprobat 2026-09-23); fiecare carusel/postare are si varianta TikTok.
-4. **Profilul + masurare (2026-10-06):** planul porneste din `context/instagram_brand_strategy_profile.md` (piloni, tipuri de continut, ce nu se foloseste). Fiecare item are in „De ce” indicatorul din profil pe care il urmareste (salvari, comentarii, vizite profil, urmaritori relevanti etc.). Daca e un experiment, il scrii ca atare: ipoteza + ce cifra o confirma; maximum 1-2 experimente per plan.
+4. **Profilul + masurare (2026-10-06):** planul porneste din `context/instagram_brand_strategy_profile.md` (subiecte, tipuri de continut, ce nu se foloseste; pilonii raman axa de functie). Fiecare item are in „De ce” indicatorul din profil pe care il urmareste (salvari, comentarii, vizite profil, urmaritori relevanti etc.). Daca e un experiment, il scrii ca atare: ipoteza + ce cifra o confirma; maximum 1-2 experimente per plan.
 5. Salvezi planul ca **draft** in `context/plan_continut.md` (planul vechi trece la "Istoric") si i-l
    arati. Devine "aprobat" doar cand spune ea.
 
@@ -89,7 +89,7 @@ BRIEF #[N] — [tip] — [idee]
 Obiectiv: [ce vrem sa obtinem — ex: salvari / comentarii / public nou pe TikTok]
 Pilon: [Educatie / Culise-conexiune / Dovada / Valori]
 Tip: [crestere (public nou) / brand (incredere si dovada de profesionalism)]
-Pentru PR: [ce vede un brand in postarea asta — metoda, produsul exact, publicul, onestitatea; contact PR doar daca e item dedicat si contactul e dat de Andreea]
+Pentru PR (optional): [ce vede un brand in postarea asta — metoda, produsul exact, publicul, onestitatea; contact PR doar daca e item dedicat si contactul e dat de Andreea]
 Functia de incredere: [raspunsul la intrebarea pilonului — ce invata omul? / ce proces vede? / ce rezultat observa? / ce intelege despre ea?]
 Valori (daca pilonul e Valori): [valoarea ei (cu sursa) + forma: mit / comparativ / insight + pozitia formulata „eu aleg… pentru ca” / „nu recomand cand…”]
 Dovada (daca pilonul e Dovada): [sursa: propriul rezultat / procesul repetat / comentariu real cu acord] + Punct de plecare → Ce a aplicat → Rezultat observabil → Perioada, cu sursa]
