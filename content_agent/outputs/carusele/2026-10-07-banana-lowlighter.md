@@ -12,7 +12,7 @@
 **Slide 2 — Produsul + ce observă ea (motivul de swipe: săgeata spre slide 3)**
 - Rând 1: **Banana Lowlighter la mine: concealer și iluminator.** (imaginea are 5 produse, deci slide 2 numește produsul; QA F L5)
 - Rând 2: **Acoperire bună, se așază frumos sub ochi. →**
-- („concealer și iluminator ambele”: sursa r.387, vezi tabelul. Atenție, QA F L5 voia produsul numit pe slide 2 fiindcă imaginea are 5 produse; identificarea rămâne în titlul de pe copertă și în alt text.)
+- („concealer și iluminator ambele”: sursa r.387, vezi tabelul. QA F L5: produsul e numit pe slide 2 fiindcă imaginea are 5 produse; numele complet cu marca rămâne pe copertă.)
 
 **Slide 3 — Ce înseamnă pentru ea 9,5 (livrează promisiunea din titlu, fără motiv inventat)**
 - Rând 1: **9,5 la mine = „foarte bun, dar nu perfect”.**
@@ -64,8 +64,8 @@ Două variante, nealese, ambele `[DE APROBAT]` (textul exact la „Slide 4” de
 Slide 1 și 2 descriu imaginile din `.vizual.md` (poza de grup `glow-produse-01.jpg`, cele 5 produse). Banana Lowlighter este unul dintre ele; nu afirmă „mare” sau „singur”.
 1. Prim-plan cu Andreea la o masă, privind spre cameră, iar în fața ei, pe un blat de lemn deschis, cinci produse: trei de la Rare Beauty (un flacon mare și două flacoane mici, unul cu lichid maro, celălalt cu lichid auriu), tubul Rodial Banana Lowlighter și o sticlă CANOPY; în partea de sus, titlul „Rodial Banana Lowlighter: 9,5, nu 10.”.
    - Dacă vine poza doar cu Banana (și imaginea o arată): „…iar în fața ei, pe blat, tubul Rodial Banana Lowlighter, singur în cadru, cu eticheta spre cameră…” `[DE APROBAT]` (conditionat de imaginea finală).
-2. Cinci produse pe un blat de lemn deschis, fotografiate din unghi, cu un perete alb-cald în spate: trei de la Rare Beauty (un flacon mare și două flacoane mici, unul cu lichid maro, celălalt cu lichid auriu), tubul Rodial Banana Lowlighter și o sticlă CANOPY; în partea de sus, mențiunea „La mine: concealer și iluminator.” și o scurtă observație.
-   - Dacă imaginea o arată doar pe Banana (poza doar cu Banana): „Tubul Rodial Banana Lowlighter, singur pe un blat de lemn deschis, fotografiat din unghi, cu un perete alb-cald în spate; în partea de sus, mențiunea „La mine: concealer și iluminator.” și o scurtă observație.” `[DE APROBAT]` (conditionat de imaginea finală).
+2. Cinci produse pe un blat de lemn deschis, fotografiate din unghi, cu un perete alb-cald în spate: trei de la Rare Beauty (un flacon mare și două flacoane mici, unul cu lichid maro, celălalt cu lichid auriu), tubul Rodial Banana Lowlighter și o sticlă CANOPY; în partea de sus, mențiunea „Banana Lowlighter la mine: concealer și iluminator.” și o scurtă observație.
+   - Dacă imaginea o arată doar pe Banana (poza doar cu Banana): „Tubul Rodial Banana Lowlighter, singur pe un blat de lemn deschis, fotografiat din unghi, cu un perete alb-cald în spate; în partea de sus, mențiunea „Banana Lowlighter la mine: concealer și iluminator.” și o scurtă observație.” `[DE APROBAT]` (conditionat de imaginea finală).
 3. Andreea în prim-plan, privind ușor în lateral, gânditoare, cu mâna sub bărbie, pe un fundal alb-cald; în partea de sus, o scurtă frază despre ce înseamnă nota 9,5 pentru ea.
 4. Andreea zâmbește spre cameră și face un semn prietenos cu mâna, pe un fundal alb-cald; în partea de sus, întrebarea pentru cititori.
 
