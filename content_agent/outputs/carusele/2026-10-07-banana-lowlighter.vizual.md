@@ -40,7 +40,7 @@ Creează o singură imagine, nu un colaj sau grid, format vertical 4:5, calitate
 ```
 
 ## SLIDE 2 — Nota + ce observă ea
-**Text pe imagine (exact, text dat de C/coordonator; fișierul lui D nu era încă actualizat la citire, de aliniat cu el):** Rând 1: „Banana Lowlighter la mine: concealer și iluminator.” Rând 2 (mai mic): „Acoperire bună, se așază frumos sub ochi. →” — treimea de sus, aliniat stânga, peste perete (~92 caractere în 2 rânduri; la limită pentru 1/3, mărimea finală o verifică `verificator-imagini`; dacă nu încape, decide D).
+**Text pe imagine (exact, verificat 06.10 pe `2026-10-07-banana-lowlighter.md` al lui D: rândurile 1 și 2 sunt identice cu cele de mai jos; coperta = hook A din `.hook-ales.md`, 6 cuvinte):** Rând 1: „Banana Lowlighter la mine: concealer și iluminator.” Rând 2 (mai mic): „Acoperire bună, se așază frumos sub ochi. →” — treimea de sus, aliniat stânga, peste perete (~92 caractere în 2 rânduri; la limită pentru 1/3, mărimea finală o verifică `verificator-imagini`; dacă nu încape, decide D).
 **Compoziție:** produse pe blat, unghi 45°, aproape de cameră, fără fața ei (diferit de coperta cu față).
 **Coerență:** rândul 1 numește produsul, deși imaginea arată 5 produse; nota 9,5 nu se mai repetă aici (e pe copertă).
 ```

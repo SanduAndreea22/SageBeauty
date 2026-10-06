@@ -1,12 +1,12 @@
 # Carusel 07.10.2026 — Rodial Banana Lowlighter, nota 9,5/10 (PASUL 2, D) — RUNDA 1 de corecturi după QA (F)
 
-> Autor: D (`creare-continut`), 06.10.2026. Hook ales de C prin aviz (06.10): **A — „Banana Lowlighter: 9,5, nu 10.”** (înlocuiește B „De ce Banana Lowlighter n-a primit 10?”; `.hook-ales.md` nu a fost rescris, urmează avizul `.aviz.md`). Brief: `outputs/briefuri/2026-10-07-banana-lowlighter.md` (parțial depășit; faptele din 06.10 din `knowledge/produse_incercate.md` au prioritate). Test E1 (copertă cu produsul + titlu de 7 cuvinte + fața ei). Pilon A, funcția Dovadă. **Status: draft; blocat la Poarta 2 de `[DE APROBAT]` (lista la final).** Prompturile de imagine le scrie E, nu eu (E trebuie să adapteze prompturile slide 2, 3, 4 la textele de mai jos).
+> Autor: D (`creare-continut`), 06.10.2026. Hook ales de C prin aviz (06.10): **A, în forma cu marca: „Rodial Banana Lowlighter: 9,5, nu 10.”** (6 cuvinte; înlocuiește B „De ce Banana Lowlighter n-a primit 10?”; vezi `.hook-ales.md` și `.aviz.md`). Brief: `outputs/briefuri/2026-10-07-banana-lowlighter.md` (parțial depășit; faptele din 06.10 din `knowledge/produse_incercate.md` au prioritate). Test E1 (copertă cu produsul + titlu de 6 cuvinte + fața ei). Pilon A, funcția Dovadă. **Status: draft; blocat la Poarta 2 de `[DE APROBAT]` (lista la final).** Prompturile de imagine le scrie E, nu eu (E trebuie să adapteze prompturile slide 2, 3, 4 la textele de mai jos).
 > Platforme: TikTok photo mode + Instagram feed. Fără Threads/Story/Reel/comentariu fixat. Fără „ilustrație AI” nicăieri.
 
 ## Text exact pe slide-uri (4 slide-uri)
 
 **Slide 1 — Copertă (hook A ales de C prin aviz, 6 cuvinte, E1)**
-- Titlu pe imagine: **Banana Lowlighter: 9,5, nu 10.**
+- Titlu pe imagine: **Rodial Banana Lowlighter: 9,5, nu 10.**
 - Fără text suplimentar pe imagine (fără preț, stele).
 
 **Slide 2 — Produsul + ce observă ea (motivul de swipe: săgeata spre slide 3)**

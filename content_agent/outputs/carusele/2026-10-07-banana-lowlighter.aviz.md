@@ -4,6 +4,10 @@
 > **Citit integral:** `2026-10-07-banana-lowlighter.md` (D, runda 1), `.hook-ales.md`, `.vizual.md` (E), `.qa.md` (F, runda 2), brief `outputs/briefuri/2026-10-07-banana-lowlighter.md`, `content_agent/CLAUDE.md` (ierarhia, încărcat în context). `context/preferinte.md` doar prin Grep (r.126–137, 149); `context/ai_system_manager.md` necitit (fișa mea din prompt).
 > **Citit parțial (Grep, doar liniile relevante):** `context/instagram_brand_strategy_profile.md` (r.47–49, 57), `outputs/rapoarte/2026-10-06-strategia-de-crestere-draft.md` (E1–E5, r.9, 27, 38–49, 56–57, 81). **Necitit:** `outputs/log.md` (mă bazez pe `.hook-ales.md` și brief §15 pentru tipurile de hook), imaginile generate (nu există).
 
+## Actualizare runda 3 (06.10.2026): hook final = „Rodial Banana Lowlighter: 9,5, nu 10.”
+
+F (`.qa.md`, runda 3) a constatat că „Banana Lowlighter: 9,5, nu 10.” are **5** cuvinte (nu 6, cum am scris eu și D), iar E1 cere 6–7. Decizie C: **hook final = „Rodial Banana Lowlighter: 9,5, nu 10.”**; numărare (spațiu = cuvânt; „9,5” și „10” câte unul): Rodial 1 · Banana 2 · Lowlighter: 3 · 9,5, 4 · nu 5 · 10. 6 = **6 cuvinte**. Fapt permis: numele complet din `knowledge/` (brief §8 pct. 1); fără motiv promis. Peste tot unde mai jos apare „Banana Lowlighter: 9,5, nu 10.” / „(6 cuvinte)” se citește hook-ul final de aici (titlu copertă, alt text 1, titlul TikTok). Nota **„E1 parțial”** rămâne valabilă dacă lipsește poza doar cu Banana (pct. 1). Sensul avizului (NU pentru Poarta 3 până la eticheta AI; Poarta 2 la DA după aplicarea modificărilor) nu se schimbă.
+
 ## AVIZ: NU
 
 - **Pentru Poarta 2 (conținut verificat): NU, acum.** Motiv: coperta promite un motiv („De ce … n-a primit 10?”) pe care slide 3 nu îl livrează (F: LOGICA = NECLAR, L1) și nu avem niciun motiv real de la Andreea; promisiunea fără livrare contrazice criteriul „adevărat și livrat”. Se trece la **DA** imediat ce se aplică schimbările de la pct. 2 (mici: titlu, slide 2, caption, titlul TikTok, textul din promptul de copertă), fără alt fapt nou. Restul textului e corect factual (F: FAPTE = CORECT).
