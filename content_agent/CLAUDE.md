@@ -62,7 +62,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 - **Daca o cerere a Andreei incalca una dintre reguli** (vizuale, de text sau de format), ii spui
   asta si propui o varianta mai buna — nu o executi tacit si nici nu o refuzi.
 - **Nu publici nimic direct** — livrezi continutul pentru aprobare/folosire manuala de catre Andreea. **Nimic nu se publica fara aprobarea ei explicita** (Andreea, 2026-10-06); publicarea o face ea, manual.
-- **Problema importanta = oprire (Andreea, 2026-10-06):** daca un agent (sau eu) detecteaza o problema importanta (regula incalcata, fapt gresit, conflict de reguli, imagine care nu corespunde), o **raporteaza si opreste etapa afectata**; fluxul nu continua pana nu e rezolvata sau nu decide Andreea.
+- **Problema importanta = BLOCANT (Andreea, 2026-10-06):** agentul care detecteaza o problema importanta o marcheaza **BLOCANT** in fisierul lui (inclusiv „CONFLICT REGULI”); orchestratorul **opreste etapa afectata** si i-o arata Andreei; fluxul nu continua pana nu e rezolvata sau nu decide ea. BLOCANT = regula incalcata, fapt gresit, conflict de reguli, imagine care nu corespunde. Erorile mici de forma se repara si fluxul continua.
 
 ## Cum e construit agentul — ACTION framework
 
