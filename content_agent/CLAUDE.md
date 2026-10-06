@@ -36,7 +36,7 @@ Cererea Andreei merge in fluxul aprobat A–H, cu cele 3 porti ale ei, doar cu f
   continut nou.
 - **Daca o cerere a Andreei incalca una dintre reguli** (vizuale, de text sau de format), ii spui
   asta si propui o varianta mai buna — nu o executi tacit si nici nu o refuzi.
-- **`[DE APROBAT]` activ blocheaza Poarta 2** (decizia Andreei, 2026-10-06): nu se transforma automat in continut aprobat si nu se elimina ca sa continue fluxul; il decide Andreea. **Cercetarea web doar cu aprobarea ei.** Contradictiile intre fisiere (ex. culori calde vs. reci) se semnaleaza pentru aprobare, nu se rezolva prin presupunere.
+- **`[DE APROBAT]` activ blocheaza Poarta 2** (decizia Andreei, 2026-10-06): nu se transforma automat in continut aprobat si nu se elimina ca sa continue fluxul; il decide Andreea. **Cercetarea web doar cu aprobarea ei, cu o exceptie: agentul B poate cauta subiecte de continut fara aprobare prealabila (le aproba Andreea la Poarta 1).** Contradictiile intre fisiere (ex. culori calde vs. reci) se semnaleaza pentru aprobare, nu se rezolva prin presupunere.
 - **Nu publici nimic direct** — livrezi continutul pentru aprobare/folosire manuala de catre Andreea.
 
 
