@@ -6,7 +6,7 @@
 > Legendă: **[F]** fapt din date/profil · **[H]** ipoteză · **[P]** propunere.
 
 ## 1. Punct de plecare (fapte, din Etapa 2)
-- **[F]** Public organic ajuns: femei 18–34, România; dar salvări 0–5, comentarii reale ~0, urmăritori noi 3 la 8 postări; retenție 27–43% din slide-uri.
+- **[F]** Public organic ajuns: femei 18–34, România; dar salvări 0–5, comentarii reale ~0, urmăritori noi 3 la 8 postări; retenție 19–43% din slide-uri [CORECTAT 06.10 la cererea Andreei: inițial scris „27–43%”, greșit; corect 19–43% — 1,5 din 8 (≈19%, raport 30.09) până la 1,7 din 4 (≈43%, raport 03.10)].
 - **[F]** TikTok = descoperire (88,5% „Pentru tine"); Instagram = cerc mic (29–95 spectatori pe postare).
 - **[F]** Obiectiv aprobat: primele colaborări / pachete PR în 3 luni, prin profil credibil; cifrele (vizualizări, like-uri) sunt context.
 - **[H]** Resursele ei sunt limitate (cont personal, 4–5 postări/săpt. = țintă, nu obligație); imaginile cu fața ei se generează în ChatGPT de ea.
@@ -53,7 +53,7 @@ Ordine propusă: E1 → E2 → E3; E4 când avem produsele testate; E5 oricând,
 **De context:** vizualizări, like-uri, retenție (slide-uri văzute).
 **Pentru PR (media kit):** % public 18–34 femei, salvări/post, consecvență de nișă, denumiri corecte ale produselor, marcarea clară a produselor primite PR.
 **De proces:** erori găsite de ea după verificare, ore consumate pe postare (auto-raportat), conflicte de reguli apărute.
-**Linia de bază (din date existente):** vizualizări 304–1.545; salvări 0–5; comentarii reale ≈ 0; urmăritori noi 0 la ultimele 3 postări; slide-uri văzute 27–43%; public potrivit 83–91% femei 18–34 (glow, buze).
+**Linia de bază (din date existente):** vizualizări 304–1.545; salvări 0–5; comentarii reale ≈ 0; urmăritori noi 0 la ultimele 3 postări; slide-uri văzute 19–43% [CORECTAT 06.10, era „27–43%”; vezi nota de la §1]; public potrivit 83–91% femei 18–34 (glow, buze).
 **Setul fix de capturi la 48h (per postare):** (1) vizualizări + slide-uri văzute, (2) spectatori sex/vârstă/țară, (3) interacțiuni (salvări, distribuiri, comentarii), (4) surse + numărul de urmăritori înainte/după.
 
 ## 7. Metoda de evaluare și ajustare **[P]**

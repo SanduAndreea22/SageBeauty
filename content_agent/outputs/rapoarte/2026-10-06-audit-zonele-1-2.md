@@ -54,7 +54,7 @@ Surse: `2026-09-26-instagram.md`, `2026-09-30-collab-ysl-instagram-prim-semnal.m
 2. **[F]** Publicul care vede postările organice recente e cel căutat: glow 84% femei, 91% 18–34, 90,7% România; buze 83% femei; note mici 77% femei. Urmăritorii contului sunt însă 86,5% bărbați (TikTok) / 84,7% (IG).
 3. **[C]** Urmăritori noi din postări organice: 3 la primele 5 postări (fond 2, waterproof B 1), apoi 0 la note mici, glow și buze (suma pe tabel: 3 la 8 postări).
 4. **[F]** Salvări 0–5 pe postare; comentarii reale practic absente: la fond de ten 4 comentarii în total, dintre care 1 real (restul sunt răspunsurile ei); la waterproof A 1 (neconfirmat dacă e real); 0 reale la celelalte. Singurul comentariu cu o nevoie reală: la fond de ten, o urmăritoare întreabă ce primer să folosească pentru ten mixt/gras.
-5. **[F]** Retenție: în medie 1,5–2,2 fotografii văzute (27–43% dintr-un carusel de 4–8).
+5. **[F]** Retenție: în medie 1,5–2,2 fotografii văzute (19–43% dintr-un carusel de 4–8) [CORECTAT 06.10 la cererea Andreei: inițial scris „27–43%”, greșit; corect 19–43% — 1,5 din 8 (≈19%, raport 30.09) până la 1,7 din 4 (≈43%, raport 03.10)].
 6. **[F]** Cifrele de like ale „Dau note BelleBox” (9,3%, „4–11x") sunt contaminate de promovare; ele nu mai sunt dovadă că formatul e cel mai bun (corectura din 02.10, deja în `content_strategy.md`).
 7. **[F]** Pe Instagram, postările ajung la 29–95 de spectatori; 0 urmăritori noi, 0 salvări și 0 comentarii la toate cele măsurate.
 
