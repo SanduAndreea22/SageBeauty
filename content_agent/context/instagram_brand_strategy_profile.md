@@ -1,6 +1,6 @@
-# Instagram Brand & Strategy Profile — SageBeauty (DRAFT în lucru, 06.10.2026)
+# Instagram Brand & Strategy Profile — SageBeauty (DRAFT pentru aprobare, 06.10.2026)
 
-> Se completează **doar din răspunsurile Andreei** (cuvintele ei = sursa). Ce nu a spus rămâne `[DE CONFIRMAT]`. Devine sursa de referință pentru agenți abia după aprobarea ei explicită. Nu înlocuiește `brand.md`/`audience.md` până atunci.
+> Se completează **doar din răspunsurile Andreei** (cuvintele ei = sursa). Ce nu a spus rămâne `[DE CONFIRMAT]`. **Devine sursa de referință pentru toți agenții abia după aprobarea ei explicită.** Nu înlocuiește `brand.md`/`audience.md` până atunci.
 
 ## 1. Nișa și subiectele principale (Andreea, 06.10)
 - **Nișa:** „Makeup pe primul loc, skincare pe locul doi.”
@@ -25,8 +25,39 @@
 ## 4. Exemple de postări care îi plac (Andreea, 06.10)
 „nu am încă 2–5 conturi sau postări de referință pe care să le aleg. Nu știu încă.” → nu se inventează referințe.
 
-## 5–8. Conturi de referință · Ton · Identitate vizuală · Tipuri de conținut
-`[DE COMPLETAT]` pe măsură ce Andreea răspunde.
+## 5. Conturi de referință și concurenți (Andreea, 06.10)
+„nu am încă. Vreau ca B să propună câteva doar ca ipoteze, iar eu le aprob sau nu.”
+- Regulă: candidații propuși sunt **ipoteze**, nu referințe și nu concurenți, până îi aprobă ea. Lista aprobată: `[DE COMPLETAT]`.
 
-## 9. Ce nu vrea să semene cu postările ei (Andreea, 06.10; lista completă, la final)
-„nu vreau conținut care pare reclamă, ton corporatist, texte artificiale sau experiențe inventate. Vreau să pară personal, sincer și natural.”
+## 6. Ton și personalitate (Andreea, 06.10)
+- „sincer, entuziast, personal, natural și prietenos.”
+- Se adresează cu **„tu”**.
+- „umor natural și emoji-uri, dar fără să fie exagerate. 2–3 emoji-uri sunt suficiente când se potrivesc.” (plafon, nu obligație)
+
+## 7. Identitate vizuală (Andreea, 06.10)
+- „naturală, curată, luminoasă, premium, dar să nu arate ca reclamă.”
+- Direcții (nu paletă obligatorie): „warm nude, powder pink, peach și terracotta”.
+- **Imaginile AI cu fața ei rămân în strategie**; nu face tranziția la fotografii reale cu ea.
+
+## 8. Tipuri de conținut (Andreea, 06.10)
+- carusele foto pentru TikTok și Instagram;
+- poze individuale cu text scurt;
+- review-uri și note de produse;
+- comparații;
+- calendare și box-uri;
+- postări personale.
+- **Reels:** doar dacă cere ea. **Stories:** nu fac parte principală din strategie.
+
+## 9. Ce nu vrea (Andreea, 06.10)
+- conținut care pare reclamă; ton corporatist;
+- experiențe sau rezultate inventate (și texte artificiale);
+- postări făcute doar pentru algoritm;
+- before/after senzaționalist;
+- afirmații medicale fără bază.
+- Ce vrea în schimb: „să pară personal, sincer și natural.”
+
+## 10. Neclar / de completat
+- Ținte numerice pentru primele 3 luni: nespecificate.
+- Exemple de postări care îi plac: nu are încă.
+- Conturi de referință: ipoteze propuse de B, de aprobat.
+- Aprobarea acestui profil ca sursă de referință: `[DE APROBAT]`.
