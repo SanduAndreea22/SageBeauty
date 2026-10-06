@@ -1,4 +1,4 @@
-> **[PAUZA SCOASA — Andreea, 06.10.2026: „hai planul acum”]** Se lucreaza la planul nou (draft, neaprobat pana spune ea). Textul pauzei de dimineata: „Lasă pe pauză puțin calendarul”.
+> **[PAUZA SCOASA — Andreea, 06.10.2026: „hai planul acum”]** Se lucreaza la planul nou (v2 APROBAT 06.10: „planul e perfect babu”). Textul pauzei de dimineata: „Lasă pe pauză puțin calendarul”.
 
 # Plan de conținut — SageBeauty
 
@@ -9,7 +9,7 @@ Regula pe scurt: cand Andreea cere continut fara sa dea o idee explicita, agentu
 item cu status "de facut" din tabelul de mai jos, in ordine — nu mai alege liber. Planul devine
 activ abia dupa ce Andreea il aproba explicit (status trece din "draft" in "aprobat").
 
-## PLAN 07.10–13.10.2026 — v2 DRAFT (director, 2026-10-06 seara, după „hai planul acum”; NEAPROBAT — nimic de mai jos nu se execută până spune Andreea „aprob”)
+## PLAN 07.10–13.10.2026 — v2 APROBAT (Andreea, 2026-10-06: „planul e perfect babu”; director, după „hai planul acum”). Itemii se executa in ordine; detaliile care cer date de la ea (produse 07.10, varianta 11.10, parerea pentru 09.10 si 12.10) se cer inainte de brief-ul fiecarui item. Cele 3 ajustari din revizia (N) NU sunt aprobate (nu au primit raspuns).
 
 **Pornit din:** profilul strategic (makeup primul, skincare al doilea; public 18–34 RO/MD; țintă ≥100 persoane unice care interacționează în 3 luni; fără colaborări/PR presupuse) + `rapoarte/2026-10-06-concluzie-analiza-6-zone.md` (perioada de referință). Etichete: [F] fapt din raport/captură · [H] ipoteză · [R] recomandare · [LIPSĂ] date lipsă. Doar organic; „Dau note BelleBox” și fondul promovat nu intră în nicio concluzie.
 
