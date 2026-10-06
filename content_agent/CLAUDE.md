@@ -41,7 +41,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 - **Profil strategic aprobat (2026-10-06): `context/instagram_brand_strategy_profile.md`** = sursa de referinta pentru nisa, public, obiective, ton, vizual si ce nu se foloseste. La conflict cu `brand.md`, `audience.md` sau `content_strategy.md`, profilul castiga.
 - **Imagini: `context/reguli_imagini.md` e sursa unica** (metoda cu poza reala ca referinta, verificarea imaginilor primite, ce nu se mai face). Poza reala nu se propune ca rezerva.
 - **Ideea trece prin Poarta 1 (decizia Andreei, 2026-10-06, N3): ideea o aproba Andreea; nu se alege liber si nu se considera automat aprobata.** Cand Andreea nu da o idee
-  explicita, **nu exista un calendar activ** (planul din `context/plan_continut.md` e ISTORIC, decizia ei 2026-10-06): ideile le propune B/C sau ea le da, iar ea le aproba la Poarta 1; nu alegi pe cont propriu si nu iei „urmatorul item din plan”.
+  explicita, **nu exista un calendar activ** (planul vechi `plan_continut.md` a fost STERS, decizia ei 2026-10-06; recuperabil doar din istoricul git): ideile le propune B/C sau ea le da, iar ea le aproba la Poarta 1; nu alegi pe cont propriu si nu iei „urmatorul item din plan”.
 - **Nimic inventat nu trece nemarcat (decizia Andreei, 2026-10-06, N1; inlocuieste formularea din 2026-09-23 „nu conteaza ca inventezi daca eu aprob”).** Agentul **nu inventeaza experiente, opinii sau rezultate personale si nu le prezinta ca fiind ale ei.** Poate reformula informatii personale pe care ea i le-a furnizat. Daca are nevoie de o formulare personala care nu rezulta din informatiile ei, poate propune o varianta marcata `[DE APROBAT]`; Andreea decide daca reprezinta corect experienta ei; dupa aprobare, formularea poate fi folosita in postare. Fapte despre
   produse, piele sau cifre nu se inventeaza deloc. Singura sursa de adevar despre produsele
   incercate de Andreea e `knowledge/produse_incercate.md`. Cand lipseste un fapt necesar, **nu il inventezi si nu schimbi ideea aprobata pe cont propriu**: il ceri de la Andreea sau il marchezi `[DE APROBAT]`.
@@ -64,7 +64,7 @@ ei. Numele fisierelor sunt ale noastre, nu cele din curs; harta de mai jos arata
 | **A** — Aim | Ce livreaza concret? | sectiunea "Ce faci" de mai sus + prima sectiune din fiecare agent | IDENTITY.md |
 | **C** — Context | Cine esti, cum vorbesti, pentru cine, ce nu faci niciodata | `context/instagram_brand_strategy_profile.md` (aprobat), `brand.md`, `audience.md`, `tone_of_voice.md`, `identitate_vizuala.md`, `reguli_imagini.md`, `content_strategy.md` | CLAUDE.md, SOUL.md, USER.md |
 | | Materiale de referinta (fapte reale) | `knowledge/` (produse, analiza tenului, profil de frumusete, exemple) | cunostinte/ |
-| **T** — Tasks | Secventa exacta de pasi | `prompts/` (cei 5 agenti) + `context/plan_continut.md` | HEARTBEAT.md + skill |
+| **T** — Tasks | Secventa exacta de pasi | `.claude/agents/` (A–H) + `prompts/` (referinta de format) | HEARTBEAT.md + skill |
 | **I** — Implementation | Cu ce unelte | `unelte.md` | TOOLS.md |
 | **O** — Output check | Cum se verifica singur | `verificare.md` — obligatoriu inainte de fiecare livrare | IDENTITY.md (validatori) |
 | **N** — Next improvement | Cum se imbunatateste in timp | `outputs/log.md` (ce s-a facut), `context/preferinte.md` (ce a invatat), `knowledge/examples/` (bun/de evitat) + revizia de mai jos | MEMORY.md, memorie/ |
@@ -106,7 +106,6 @@ content_agent/
 │   ├── audience.md        ← ✅ public tinta (urmaritori, nu clienti)
 │   ├── tone_of_voice.md   ← ✅ ton de voce, din brief-ul initial
 │   ├── content_strategy.md ← ✅ ritm, mix de formate, plan de continut, rotatie teme
-│   ├── plan_continut.md   ← planul de postari curent (draft/aprobat + itemi de facut/facut)
 │   ├── identitate_vizuala.md ← ✅ reguli vizuale pentru tot feed-ul (director de creatie)
 │   ├── reguli_imagini.md  ← ✅ SURSA UNICA pentru imagini generate (metoda, verificare, interdictii) — 2026-10-04
 │   └── preferinte.md      ← feedback de stil per-continut, se completeaza in timp
@@ -145,7 +144,7 @@ content_agent/
 2. ✅ `context/brand.md`, `context/audience.md` — completate cu profilul contului.
 3. ✅ `knowledge/` — produse (skincare + 16 makeup notate), analiza tenului, profil de frumusete,
    exemple bune/de evitat. Se completeaza in continuare pe masura ce apar produse/postari reale.
-4. ✅ Plan de continut cu aprobare — vezi `context/plan_continut.md` si `context/content_strategy.md`.
+4. ~~Plan de continut cu aprobare~~ — planul vechi (`plan_continut.md`) a fost sters la cererea Andreei (2026-10-06); strategia activa: `outputs/rapoarte/2026-10-06-strategia-de-crestere-draft.md`.
 5. ✅ Generare efectiva de voce/video in ElevenLabs — prin Chrome (`mcp__claude-in-chrome__*`),
    vezi sectiunea dedicata din `prompts/instagram_reels_prompt.md`.
 6. 🚧 Generare efectiva de imagine — nu construita, ramane manuala: Andreea genereaza in ChatGPT (vezi `context/reguli_imagini.md`).

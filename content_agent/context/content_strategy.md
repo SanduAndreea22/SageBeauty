@@ -52,8 +52,10 @@ formatele de baza pe termen nedeterminat.
 
 ## Plan de continut — sursa de idei implicita
 
+> **[DECIZIE ANDREEA 06.10: `plan_continut.md` a fost STERS; planul/calendarul vechi nu mai exista. Mecanismul „plan de continut” de mai jos nu se mai aplica; ideile trec prin Poarta 1.]**
+
 **Ideile nu se mai aleg ad-hoc la fiecare cerere individuala — vin dintr-un plan aprobat de Andreea
-in avans.** Fisierul `content_agent/context/plan_continut.md` tine planul curent (status draft/aprobat
+in avans.** *(ISTORIC)* Fisierul `content_agent/context/plan_continut.md` tinea planul curent (status draft/aprobat
 si un tabel de itemi in ordine, cu status de facut/facut).
 
 Cand Andreea cere continut (poza/postare/carusel/reel) **fara sa dea o idee explicita**:

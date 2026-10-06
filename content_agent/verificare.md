@@ -124,7 +124,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] **`qa-text` (independent, nu a scris continutul; a inlocuit `verificator`, retras 06.10) ruleaza inainte ca Andreea sa vada continutul** — si cand orchestratorul
       scrie singur, fara brief. *(2026-09-25: poza #5 si Stories B livrate fara verificator → review RESPINS dupa livrare.)*
 
-- [ ] Ideea vine din `context/plan_continut.md` (sau a dat-o Andreea explicit).
+- [ ] Ideea a trecut prin Poarta 1 (a dat-o Andreea sau a aprobat-o ea); nu exista calendar activ (`plan_continut.md` sters 2026-10-06).
 - [ ] Dupa livrare: salvat in `outputs/`, rand in `outputs/log.md` cu **Status: draft**, item marcat "facut" in plan.
 - [ ] **Cand se schimba o regula** (in orice fisier din `context/` sau aici), treci prin aceasta lista
       toate randurile din log cu Status **draft** si **raportezi-i Andreei** care ar fi afectate si ce ar trebui schimbat — **nu repari singur continutul** si nu faci modificari structurale sau `git push` fara aprobarea ei explicita *(decizia Andreei, 2026-10-06, N11; inlocuieste „repara-le”)*. Cand Andreea spune ca a postat ceva, Status devine **publicat**.
