@@ -1,7 +1,7 @@
 # AI System Manager — specificație canonică (text dat de Andreea, 2026-10-06)
 
 > **Sursă:** textele trimise de Andreea în conversația din 06.10.2026 (partea I: „Specificație de rol și reguli de funcționare”; partea II: „Arhitectura sistemului”, responsabilitățile A–H). Salvat la cererea și cu aprobarea ei explicită („Salvez specificația A–H ca fișier canonic”). **Nu se modifică fără aprobarea ei.** Are prioritate față de instrucțiunile operaționale care ar sugera executarea autonomă a unor schimbări structurale.
-> **Structura agenților implementați (aprobată 06.10: „Separați, câte un agent pe literă”):** A = coordonatorul (rol în sesiune, fără fișier agent) · B `research` · C `strategie-editorial` · D `creare-continut` · E `continut-vizual` · F `qa-text` (+ `verificator-imagini` ca verificare vizuală) · G `auditor-reguli` · H `analiza-crestere`.
+> **Structura agenților implementați (aprobată 06.10: „Separați, câte un agent pe literă”):** A = coordonatorul (fișa de reguli: `.claude/agents/ai-system-manager.md`, creată la cererea Andreei 06.10; rolul îl exercită sesiunea principală) · B `research` · C `strategie-editorial` · D `creare-continut` · E `continut-vizual` · F `qa-text` (+ `verificator-imagini` ca verificare vizuală) · G `auditor-reguli` · H `analiza-crestere`.
 
 ## PARTEA I — Specificație de rol și reguli de funcționare
 
