@@ -1,90 +1,112 @@
-# Carusel 07.10.2026 — Rodial Banana Lowlighter, nota 9,5/10 (PASUL 2, D)
+# Carusel 07.10.2026 — Rodial Banana Lowlighter, nota 9,5/10 (PASUL 2, D) — RUNDA 1 de corecturi după QA (F)
 
-> Autor: D (`creare-continut`), 06.10.2026. Hook ales de C: **B — „De ce Banana Lowlighter n-a primit 10?”** (rezervă A, neutilizată). Brief: `outputs/briefuri/2026-10-07-banana-lowlighter.md` (parțial depășit; faptele din 06.10 din `knowledge/produse_incercate.md` au prioritate). Test E1 (copertă cu produsul mare + titlu de 7 cuvinte + fața ei). Pilon A, funcția Dovadă. **Status: draft; blocat la Poarta 2 de `[DE APROBAT]` (lista la final).** Prompturile de imagine le scrie E, nu eu.
+> Autor: D (`creare-continut`), 06.10.2026. Hook ales de C: **B — „De ce Banana Lowlighter n-a primit 10?”** (rezervă A, neutilizată; hook-ul rămâne neschimbat). Brief: `outputs/briefuri/2026-10-07-banana-lowlighter.md` (parțial depășit; faptele din 06.10 din `knowledge/produse_incercate.md` au prioritate). Test E1 (copertă cu produsul + titlu de 7 cuvinte + fața ei). Pilon A, funcția Dovadă. **Status: draft; blocat la Poarta 2 de `[DE APROBAT]` (lista la final).** Prompturile de imagine le scrie E, nu eu (E trebuie să adapteze prompturile slide 2, 3, 4 la textele de mai jos).
 > Platforme: TikTok photo mode + Instagram feed. Fără Threads/Story/Reel/comentariu fixat. Fără „ilustrație AI” nicăieri.
 
 ## Text exact pe slide-uri (4 slide-uri)
 
 **Slide 1 — Copertă (hook = titlu, 7 cuvinte, E1)**
 - Titlu pe imagine: **De ce Banana Lowlighter n-a primit 10?**
-- Fără alt text pe imagine (nu se adaugă preț, stele, notă). Produsul Rodial Banana Lowlighter mare, etichetă spre cameră, + fața ei (E).
+- Fără text suplimentar pe imagine (fără preț, stele, notă).
 
-**Slide 2 — Nota + ce observă ea (fără răspunsul la „de ce nu 10”, care vine pe slide 3 = motivul de swipe)**
-- Rând 1: **Rodial Banana Lowlighter, concealer și iluminator: 9,5/10 la mine.**
+**Slide 2 — Nota + ce observă ea (motivul de swipe: săgeata spre slide 3)**
+- Rând 1: **9,5/10 la mine.**
 - Rând 2: **Acoperire bună, se așază frumos sub ochi. →**
+- (~59 de caractere în total; numele complet al produsului și „concealer și iluminator” rămân în caption, ca să încapă în o treime din imagine. Numele vine de pe coperta de dinainte.)
 
-**Slide 3 — Motivul notei (livrează promisiunea din titlu)**
-- Rând 1: **De ce nu 10? 9,5 transmite „foarte bun, dar nu perfect”.** `[DE APROBAT]` (citatul)
-- Rând 2: **Îmi place rezultatul final.**
+**Slide 3 — Ce înseamnă pentru ea 9,5 (livrează promisiunea din titlu, fără motiv inventat)**
+- Rând 1: **9,5 la mine = „foarte bun, dar nu perfect”.**
+- Rând 2: **Uniformizează zona fără să pară încărcat.**
+- Sursa ambelor rânduri: formulările ei din 06.10 (`produse_incercate.md` r.386); acord pentru citate: r.389. Ea nu a numit un defect concret al produsului, deci slide-ul spune doar ce înseamnă 9,5 pentru ea, nu „motivul” unei lipse (vezi „Ce nu am putut rezolva”).
+- Opțional, doar dacă vrea Andreea (`[DE APROBAT]`): rândul 2 poate fi înlocuit cu **„Îl folosesc, dar nu mereu.”** (fapt confirmat, r.385; atenție: pe slide ar putea fi citit ca motiv pentru lipsa lui 10, ceea ce ea nu a spus).
 
-**Slide 4 — Întrebarea (un singur pas: comentariu)**
-- Rând 1: **Ce produs pentru zona de sub ochi ar primi 10 de la tine?** `[DE APROBAT]`
-- Rând 2: **Scrie-mi numele.**
+**Slide 4 — Întrebarea (un singur pas: comentariu).** Două variante, **nealese**; decide Andreea:
+- **Varianta 1 (inițială)** `[DE APROBAT]`:
+  - Rând 1: **Ce produs pentru zona de sub ochi ar primi 10 de la tine?**
+  - Rând 2: **Scrie-mi numele.**
+  - Observație: Andreea are deja două 10 (MAC, Estée), iar postarea nu o spune; cititorul poate crede că nu are un 10 pentru zona asta.
+- **Varianta 2 (contrastul 9,5 vs 10-urile ei)** `[DE APROBAT]`:
+  - Rând 1: **La mine, MAC și Estée au 10, Banana 9,5.**
+  - Rând 2: **Tu ce ai pune pe 10 pentru sub ochi? Scrie-mi numele.**
+  - Sursă: „Mac are 10 și Estée are 10” (Andreea, 06.10, `produse_incercate.md` r.390). Numele exact al produsului MAC e încă `[DE CONFIRMAT]`; varianta scrie doar brandul, ca ea. Reia firul „9,5 / 10” pe ultimul slide.
 
 Note de structură (pentru C/F):
-- 4 slide-uri, fiecare cu rol diferit (brief §3: se scade, nu se umple). Slide-ul „rezumat pentru salvare” și „gresit vs corect” nu există: nu avem material real pentru ele și nu le inventez. Acțiunea principală a postării e comentariul, nu salvarea (brief §4).
-- Cuvântul-fir: „Banana Lowlighter” / „9,5” pe toate slide-urile.
-- **Abatere de la fișă, de decis:** fișa cere întrebarea și pe copertă sau slide 2. Coperta e rezervată titlului de 7 cuvinte (E1), iar slide 2 are deja nota + observația în maximum 2 rânduri; întrebarea sta doar pe slide 4. Dacă C/Andreea vor întrebarea și pe slide 2, scurtez rândul 2 la „Acoperire bună sub ochi” + întrebarea scurtă; nu am făcut-o din oficiu ca să nu depășesc 2 rânduri.
-- Hook-ul (de ce nu 10) și ultimul rând (cine ar primi 10) vorbesc despre același lucru: nota 10.
+- 4 slide-uri, fiecare cu rol diferit (brief §3: se scade, nu se umple). Slide-ul „rezumat pentru salvare” și „greșit vs corect” nu există: nu avem material real pentru ele și nu le inventez. Acțiunea principală a postării e comentariul, nu salvarea (brief §4).
+- **Cuvântul-fir (corectat):** firul real este **nota: „10” pe coperta (n-a primit 10), „9,5/10” pe slide 2, „9,5” pe slide 3, „10” pe slide 4 (varianta 2 are și „9,5”)**. „Banana Lowlighter” apare pe copertă (și în varianta 2 pe slide 4), nu pe toate slide-urile; pe slide 2 și 3 produsul nu e numit, ca textul să încapă în o treime.
+- **Abatere de la fișă, de decis (R4/R5 din QA, nerezolvate de mine):** fișa cere întrebarea și pe copertă sau slide 2, plus „câte slide-uri” pe copertă și un rezumat; coperta e rezervată titlului de 7 cuvinte (E1) și slide 2 e scurtat ca să încapă. Dacă C/Andreea vor întrebarea și pe slide 2, se poate înlocui rândul 2 cu o întrebare scurtă, dar nu o fac din oficiu.
+- Hook-ul (de ce nu 10) și ultimul rând (cine/ce ar primi 10) vorbesc despre același lucru: nota 10.
 - Diacritice cu virgulă (ș, ț). Ortografie: „n-a” cu cratimă pe copertă.
 
 ## Caption IG (o singură frază)
-Rodial Banana Lowlighter, concealer și iluminator ambele, are 9,5/10 la mine, iar motivul pentru care nu primește 10 e pe slide-ul 3.
+Rodial Banana Lowlighter, concealer și iluminator ambele, are 9,5/10 la mine, iar ce înseamnă pentru mine 9,5 în loc de 10 e pe slide-ul 3.
 
-(Fără preț, fără cum l-a obținut, fără întrebare în caption: întrebarea e pe imagini. Fraza de trimitere IG: nu o scriu, brief §4 o permite doar dacă o aprobă Andreea.)
+(Fără preț, fără cum l-a obținut, fără întrebare în caption: întrebarea e pe imagini. Fraza de trimitere IG: nu o scriu, brief §4 o permite doar dacă o aprobă Andreea. Am scos „motivul pentru care nu primește 10”, ca să nu promită un motiv concret nelivrat.)
 
 ## Întrebarea de final (pe slide 4)
-„Ce produs pentru zona de sub ochi ar primi 10 de la tine? Scrie-mi numele.” `[DE APROBAT]` (propunerea din brief §12; alternativa „9,5 sau 10?” e legată de formularea categoriei și nu o folosesc).
+Două variante, nealese, ambele `[DE APROBAT]` (textul exact la „Slide 4” de mai sus):
+1. „Ce produs pentru zona de sub ochi ar primi 10 de la tine? Scrie-mi numele.”
+2. „La mine, MAC și Estée au 10, Banana 9,5. Tu ce ai pune pe 10 pentru sub ochi? Scrie-mi numele.”
 
 ## Hashtag-uri IG (5)
 #RodialBananaLowlighter #Rodial #ConcealerSubOchi #ReviewMakeup #MakeupRomania
 
 ## Varianta TikTok (photo mode, aceleași imagini)
 - **Titlu:** De ce Banana Lowlighter n-a primit 10? (38 caractere, fără emoji)
-- **Caption (2 propoziții + întrebarea):** Rodial Banana Lowlighter, din cutia BelleBox: 9,5/10 la mine, iar motivul e pe slide-ul 3. Ce produs pentru zona de sub ochi ar primi 10 de la tine? `[DE APROBAT]` („din cutia BelleBox”; întrebarea)
-  - Dacă Andreea nu aprobă „din cutia BelleBox”: „Rodial Banana Lowlighter: 9,5/10 la mine, iar motivul e pe slide-ul 3. Ce produs pentru zona de sub ochi ar primi 10 de la tine?”
+- **Caption (2 propoziții, cu întrebarea ca a doua; întrebarea = varianta aleasă de Andreea):**
+  - Cu varianta 1: Rodial Banana Lowlighter, din cutia BelleBox din septembrie: 9,5/10 la mine, iar ce înseamnă 9,5 pentru mine e pe slide-ul 3. Ce produs pentru zona de sub ochi ar primi 10 de la tine? `[DE APROBAT]` (întrebarea)
+  - Cu varianta 2: Rodial Banana Lowlighter, din cutia BelleBox din septembrie: 9,5/10 la mine, iar ce înseamnă 9,5 pentru mine e pe slide-ul 3. La mine, MAC și Estée au 10; tu ce ai pune pe 10 pentru sub ochi? `[DE APROBAT]` (întrebarea)
+  - „din cutia BelleBox din septembrie” = aprobat de Andreea (06.10, `produse_incercate.md` r.389); fără preț, fără „cu banii mei” la produs.
 - **Hashtag-uri (4):** #RodialBananaLowlighter #Rodial #ReviewMakeup #MakeupRomania
-- **Melodie:** „Put Your Records On” – Corinne Bailey Rae `[DE APROBAT]` (aprobată de Andreea la 03.10 pentru alt carusel, atestată în `preferinte.md`; nu e aprobată special pentru acest carusel). Alternativă: sunet original.
+- **Melodie:** „Put Your Records On” – Corinne Bailey Rae `[DE APROBAT]` (aprobată de Andreea la 03.10 pentru alt carusel, atestată în `preferinte.md`; nu e aprobată special pentru acest carusel și repetă sunetul din 03.10). Alternativă: sunet original.
 - Fără comentariu fixat. Trimiterea la IG doar în bio.
 
-## Alt text (propus; E îl ajustează la compoziția finală)
-1. Prim-plan cu fața Andreei și tubul Rodial Banana Lowlighter mare în cadru, cu eticheta spre cameră, și titlul „De ce Banana Lowlighter n-a primit 10?”.
-2. Rodial Banana Lowlighter pe un fundal simplu, cu textul „Rodial Banana Lowlighter, concealer și iluminator: 9,5/10 la mine. Acoperire bună, se așază frumos sub ochi.”
-3. Slide cu textul „De ce nu 10? 9,5 transmite «foarte bun, dar nu perfect». Îmi place rezultatul final.”
-4. Slide cu întrebarea „Ce produs pentru zona de sub ochi ar primi 10 de la tine? Scrie-mi numele.”
+## Alt text (propus; descrie ce se vede; E îl ajustează la compoziția finală)
+Slide 1 și 2 depind de poza folosită (`[DE APROBAT]`, poza doar cu Banana încă nu există). Versiunile de mai jos sunt neutre și se potrivesc ambelor cazuri; nu afirmă „mare” sau „singur”.
+1. Prim-plan cu Andreea la o masă, privind spre cameră, iar în fața ei, pe blat, tubul Rodial Banana Lowlighter; în partea de sus, titlul „De ce Banana Lowlighter n-a primit 10?”.
+   - Dacă vine poza doar cu Banana (și imaginea o arată): „…iar în fața ei, pe blat, tubul Rodial Banana Lowlighter, singur în cadru, cu eticheta spre cameră…” `[DE APROBAT]` (conditionat de imaginea finală).
+2. Tubul Rodial Banana Lowlighter pe un blat de lemn deschis, fotografiat din unghi, cu un perete alb-cald în spate; în partea de sus, nota 9,5/10 și o scurtă observație.
+   - Dacă imaginea păstrează și celelalte produse din poză, se spune „printre alte produse de machiaj”. `[DE APROBAT]` (conditionat de imaginea finală).
+3. Andreea în prim-plan, privind ușor în lateral, gânditoare, cu mâna sub bărbie, pe un fundal alb-cald; în partea de sus, o scurtă frază despre ce înseamnă nota 9,5 pentru ea.
+4. Andreea zâmbește spre cameră și face un semn prietenos cu mâna, pe un fundal alb-cald; în partea de sus, întrebarea pentru cititori.
+
+(Alt text 3 și 4 descriu ce se vede, bazat pe compozițiile lui E din `.vizual.md`; dacă E schimbă poza, se adaptează.)
 
 ## Lista frazelor la persoana I / afirmațiilor personale, cu sursă
 | Fraza din postare | Sursă (`knowledge/produse_incercate.md`) |
 |---|---|
-| Nota 9,5/10 „la mine” | Tabel „Makeup notat” (23.09) + mesaj direct 06.10 („rămâne valabilă”) |
-| „concealer și iluminator” (ambele) | Mesaj direct 06.10: „E concealer și iluminator ambele.” |
-| „Acoperire bună, se așază frumos sub ochi” | Mesaj direct 06.10 (motivul notei) |
-| „9,5 transmite «foarte bun, dar nu perfect»” | Mesaj direct 06.10 — **`[DE APROBAT]` acordul ei că apare în postare** (brief §18 pct. 4) |
-| „Îmi place rezultatul final” | Mesaj direct 06.10 |
-| „din cutia BelleBox” (doar TikTok) | Mesaj direct 06.10 („dintr-o cutie BelleBox de 110 lei”; prețul NU apare) — **`[DE APROBAT]`**; luna cutiei necunoscută, nu se scrie |
-| Întrebarea finală | Fără sursă, e propunerea din brief §12 — **`[DE APROBAT]`** |
-| Aprecierile sunt scrise ca ale ei („la mine”, „îmi place”), nu ca adevăr universal | — |
+| Nota „9,5/10 la mine” | Tabel „Makeup notat” (23.09) + mesaj direct 06.10 (r.385: „rămâne valabilă”) |
+| „concealer și iluminator” (ambele) | Mesaj direct 06.10 (r.387): „E concealer și iluminator ambele.” |
+| „Acoperire bună, se așază frumos sub ochi” | Mesaj direct 06.10 (r.386) |
+| „9,5 la mine = «foarte bun, dar nu perfect»” | Mesaj direct 06.10 (r.386); **acord pentru citat dat de Andreea** (r.389) |
+| „Uniformizează zona fără să pară încărcat” | Mesaj direct 06.10 (r.386), formularea ei |
+| „din cutia BelleBox din septembrie” (TikTok) | Mesaj direct 06.10 (r.385: cutie BelleBox; r.389: cutia din septembrie); **aprobat de Andreea**. Prețul NU apare |
+| „La mine, MAC și Estée au 10” (doar varianta 2) | Mesaj direct 06.10 (r.390): „Mac are 10 și Estée are 10.” Nume exact MAC `[DE CONFIRMAT]` |
+| Întrebarea finală (varianta 1 sau 2) | Fără sursă personală pentru varianta 1 (propunere din brief §12); varianta 2 are sursă pentru partea cu MAC/Estée — **`[DE APROBAT]`** |
+| (opțional) „Îl folosesc, dar nu mereu” | Mesaj direct 06.10 (r.385) — doar dacă o vrea pe slide 3, `[DE APROBAT]` |
+| Aprecierile sunt scrise ca ale ei („la mine”, „pentru mine”), nu ca adevăr universal | — |
 
 ## Ce NU apare (conform instrucțiunii)
-Preț (nici 110 lei, nici Douglas), „cumpărat separat”/„cu banii mei”, „preferat/zilnic/mereu”, cum îl aplică, de cât timp îl folosește, ingrediente, „ascunde cearcănele”, nota veche/data notei, „îl folosesc, dar nu mereu” (e fapt confirmat, dar nu l-am pus pe slide-uri ca să nu apară ca afirmație despre frecvență; dacă Andreea vrea, poate intra pe slide 3).
+Preț (nici 110 lei, nici Douglas), „cumpărat separat”/„cu banii mei”, „preferat/zilnic/mereu”, cum îl aplică, de cât timp îl folosește, ingrediente, „ascunde cearcănele”, nota veche/data notei, un defect sau motiv concret pentru lipsa lui 10 (ea nu l-a dat).
 
 ## `[DE APROBAT]` rămase (blochează Poarta 2)
-1. Citatul „9,5 transmite «foarte bun, dar nu perfect»” (slide 3).
-2. „din cutia BelleBox” (TikTok caption; fără el, varianta alternativă de mai sus).
-3. Întrebarea finală (slide 4 + caption TikTok).
-4. Melodia TikTok „Put Your Records On” – Corinne Bailey Rae (sau sunet original).
-5. (pentru E, nu text) Poza doar cu Banana Lowlighter, etichetă spre cameră, pentru coperta cu produsul mare (brief §13, `[DE CONFIRMAT]`).
+1. Întrebarea finală: varianta 1 sau varianta 2 (slide 4 + caption TikTok); nu am ales.
+2. Melodia TikTok „Put Your Records On” – Corinne Bailey Rae (sau sunet original); aceeași melodie ca 03.10.
+3. Poza doar cu Banana Lowlighter, etichetă spre cameră (brief §13; pentru E), cu variantele condiționate de alt text 1 și 2.
+4. (opțional) „Îl folosesc, dar nu mereu.” pe slide 3, dacă Andreea îl vrea.
+5. (nume exact MAC `[DE CONFIRMAT]`, doar dacă se alege varianta 2 și se vrea numele produsului, nu doar brandul.)
 
-## Contradicții / observații
-- Fișa cere întrebarea și pe copertă/slide 2; aici doar pe slide 4 (vezi „Abatere de la fișă”).
-- Brief §7 interzicea „iluminator/concealer” până la răspunsul ei; răspunsul a venit 06.10 („concealer și iluminator ambele”), deci categoria apare, ca în instrucțiune. Douglas îl listează doar „Iluminator”; nu e contradicție, e jumătate din descriere.
-- „Preferat” (23.09) vs „nu mereu” (06.10): niciuna nu e folosită.
-- Citatul din cererea de azi „l-aș folosi din nou” diferă de cuvintele din fișier („încât să-l folosesc din nou”); nu l-am folosit, ca să nu apară o formulare nesursată.
+Rezolvate (aprobate de Andreea, 06.10): citatul „foarte bun, dar nu perfect”; „din cutia BelleBox din septembrie”.
+
+## Ce nu am putut rezolva (de decis de Andreea/C)
+- Slide 3: nu avem un motiv concret pentru lipsa lui 10 (ea a spus doar „foarte bun, dar nu perfect” și ce îi place). Slide-ul spune ce înseamnă 9,5 pentru ea; dacă vrea un motiv concret („ce lipsește”), trebuie să-l dea ea.
+- Întrebarea pe copertă sau slide 2 și „câte slide-uri”/rezumat (R4/R5 din QA): reguli care se bat, nu le-am rezolvat.
+- Culoarea machiajului (calde vs. neutru-rece) și poza doar cu Banana țin de E/Andreea.
 
 Verifică după postare că descrierea a apărut pe fiecare platformă.
 
 ---
-## Decizii Andreea 06.10 (inregistrate de coordonator; textul de mai sus nu a fost modificat)
-- **Rezolvat:** cutia BelleBox = **septembrie** (se poate scrie „din cutia BelleBox din septembrie”); **acord pentru citate**, inclusiv „foarte bun, dar nu perfect” (slide 3); **„preferat” ramane scos**.
-- **Nou, de reconciliat:** Andreea: „Mac are 10 și Estée are 10” (anticearcăn roz MAC și concealer Estée Double Wear = 10/10). Intrebarea finala de pe slide 4 („Ce produs pentru zona de sub ochi ar primi 10 de la tine?”) ramane `[DE APROBAT]`; de decis de ea daca ramane, se reformuleaza sau slide 4 compara cu cele 10 ale ei.
-- **Inca deschise (blocheaza Poarta 2):** intrebarea finala; melodia TikTok („Put Your Records On” – Corinne Bailey Rae sau sunet original); poza doar cu Banana Lowlighter.
+## Decizii Andreea 06.10 (înregistrate de coordonator; actualizat de D în runda 1)
+- **Rezolvat și aplicat în text:** cutia BelleBox = **septembrie** („din cutia BelleBox din septembrie”, doar în caption TikTok); **acord pentru citate**, inclusiv „foarte bun, dar nu perfect” (slide 3); **„preferat” rămâne scos**. Marcajele `[DE APROBAT]` pentru acestea au fost eliminate.
+- **Nou, reconciliat în text:** Andreea: „Mac are 10 și Estée are 10” (anticearcăn roz MAC și concealer Estée Double Wear = 10/10). Slide 4 oferă acum **două variante de întrebare, nealese**: (1) inițială, (2) cu contrastul 9,5 vs 10-urile ei. Ambele `[DE APROBAT]`.
+- **Încă deschise (blochează Poarta 2):** întrebarea finală (varianta 1 sau 2); melodia TikTok („Put Your Records On” – Corinne Bailey Rae sau sunet original); poza doar cu Banana Lowlighter (și alt text 1 și 2 condiționate de ea).
+- **Corecturi runda 1 (după QA F):** slide 2 scurtat (~59 caractere); slide 3 fără promisiunea „de ce nu 10”, cu material real; cuvântul-fir corectat (nota 10 / 9,5); alt text 1–4 neutru/descriptiv; caption IG fără „motivul”.
