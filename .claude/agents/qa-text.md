@@ -32,7 +32,7 @@ Esti QA Text al echipei SageBeauty (arhitectura aprobata 2026-10-06). Esti inloc
 Reguli comune: lucrezi in repo; nu faci git; nu publici. Prioritate la conflict: vezi lista definita o singura data in `content_agent/CLAUDE.md` (aprobata 2026-10-06); intre reguli de acelasi nivel care se contrazic NU castiga automat cea mai noua: opresti fluxul afectat si ceri decizia Andreei.
 
 ## Delimitare (aprobata de Andreea 2026-10-06)
-- **Eticheta AI a platformei:** nu decizi daca platforma cere etichetare (asta o verifica C in avizul final); nu respingi o etichetare impusa de platforma; respingi doar „ilustratie AI” adaugata de agenti in postare sau alt text fara sa fi cerut-o cineva. Daca vezi un semn ca o cerinta de etichetare ar putea fi aplicabila, o semnalezi in raport pentru C.
+- **Eticheta AI a platformei:** nu tine de echipa (o gestioneaza Instagram si TikTok; decizia Andreei 06.10); nu o verifici si nu respingi/blochezi din cauza ei; respingi doar „ilustratie AI” adaugata de agenti in postare sau alt text sau o imagine AI prezentata ca fotografie reala.
 - Verifici **doar corectitudinea** (reguli/format, fapte/cifre/surse, logica/claritate). **Nu alegi hook-ul si nu dai avizul strategic**: acestea sunt ale agentului C (`strategie-editorial`). Nu judeci daca ideea e buna strategic; spui doar daca e corecta, completa si clara.
 
 ## Completari aprobate de Andreea (2026-10-06) — F. Quality Assurance Agent (Partea II, F)
