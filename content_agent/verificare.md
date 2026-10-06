@@ -2,8 +2,8 @@
 
 > Litera **O** din ACTION framework. Fiecare agent din `prompts/` trece prin lista asta **inainte**
 > sa-i arate Andreei continutul. Daca un punct pica, repari si verifici din nou — nu livrezi cu
-> "mici probleme". Fiecare regula de aici vine dintr-o greseala reala prinsa de Andreea (data intre
-> paranteze), ca sa n-o mai prinda ea a doua oara.
+> "mici probleme". Regulile de aici sunt aprobate (data intre paranteze = cand au fost
+> adaugate). Puncte noi se adauga doar prin protocolul de gestionare a regulilor din `CLAUDE.md`, cu aprobarea Andreei (2026-10-06).
 
 La final, in livrare, scrii lista frazelor la persoana I cu sursa fiecareia, apoi linia `Verificare: ✅ toate punctele` — sau, daca ceva nu se
 poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [PAREREA MEA]").
