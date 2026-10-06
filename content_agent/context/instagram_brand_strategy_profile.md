@@ -18,7 +18,7 @@
 ## 3. Obiective și indicatori (în lucru)
 - **Obiectiv general (Andreea, 06.10):** „Obiectivul meu este să construiesc o comunitate relevantă, să dezvolt un stil recognoscibil și, în timp, să devin un creator de conținut care poate atrage colaborări și produse PR de la branduri beauty.”
 - **Etapa curentă (Andreea, 06.10):** „Sunt în etapa de creștere a contului. Nu presupune că am deja colaborări sau că primesc produse PR.” → agenții nu scriu și nu sugerează că are colaborări sau produse PR și nu prezintă un produs ca „primit PR” dacă ea nu a spus-o explicit.
-- **Progres în primele 3 luni (Andreea, 06.10):** „vreau să îmi cresc contul și să am mai mult engagement real, în special like-uri și comentarii. În plus, vreau să ajung la primele colaborări și pachete PR.” Ținte numerice: nespecificate (`[DE CONFIRMAT]`).
+- **Progres în primele 3 luni (Andreea, 06.10):** „vreau să îmi cresc contul și să am mai mult engagement real, în special like-uri și comentarii. În plus, vreau să ajung la primele colaborări și pachete PR.” **Țintă numerică (Andreea, 06.10):** „Pentru primele 3 luni, vreau să ajung la cel puțin 100 de persoane care interacționează cu postările mele, prin like-uri, comentarii, salvări sau distribuiri. În plus, vreau să îmi cresc contul și să încep să atrag colaborări sau pachete PR.” → citită ca **persoane unice care au interacționat, cumulat în 3 luni** (default; `[DE CONFIRMAT]` dacă e per postare). Fără țintă numerică pentru urmăritori sau PR.
 - **Indicatori principali (Andreea, 06.10):** urmăritori relevanți, salvări, distribuiri, comentarii reale, vizite pe profil și conversia vizită → follow.
 - **Indicatori de context (nu obiectiv principal):** vizualizări și retenție.
 
@@ -57,6 +57,6 @@
 - Ce vrea în schimb: „să pară personal, sincer și natural.”
 
 ## 10. Neclar / de completat
-- Ținte numerice pentru primele 3 luni: nespecificate.
+- Țintă 3 luni: ≥100 persoane care interacționează (like/comentariu/salvare/distribuire); interpretare „unice, cumulat” = default, de confirmat. Nicio țintă pentru urmăritori sau PR.
 - Exemple de postări care îi plac: nu are încă.
 - Conturi de referință: aprobate ca ipoteze de explorat, cifre neverificate.
