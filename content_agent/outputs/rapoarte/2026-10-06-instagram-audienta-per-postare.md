@@ -15,7 +15,7 @@ Etichete: [F] citit din captură · [H] ipoteză · [R] recomandare · [LIPSĂ] 
 | Kong (cocktailuri) | 5 | 96,4 / 3,6 | [LIPSĂ] | [LIPSĂ] |
 | Waterproof B | 7 | 59,6 / 40,4 | 71,2 / 28,8 | 26,0 / 64,9 / **90,9** |
 | Note mici | 6 | 55,3 / 44,7 | [LIPSĂ] | [LIPSĂ] |
-| Poză profil (cămașă verde, fundal gri) — nu e în log | 17 | 90,3 / 9,7 | [LIPSĂ] | [LIPSĂ] |
+| Prima postare a contului (cămașă verde, fundal gri; confirmat de Andreea 06.10) — anterioară logului | 17 | 90,3 / 9,7 | [LIPSĂ] | [LIPSĂ] |
 | **Reel** „TOTAL ~1.504 LEI” (YSL, Tarte…) — nu e în log | 4 | 32,6 / 67,4 | 33,6 / **66,4** | 13–17: 6,2 · 33,5 / 41,0 / **74,5** · 35–44: 12,3 |
 
 ## Ce se vede [F]
@@ -29,7 +29,7 @@ Etichete: [F] citit din captură · [H] ipoteză · [R] recomandare · [LIPSĂ] 
 - Reel-ul ar putea ajunge la femei noi. Un singur punct de date, context necunoscut (dacă a fost promovat, când a fost postat).
 
 ## Rămâne [LIPSĂ]
-- Ce este reel-ul „TOTAL ~1.504 LEI” (dată, promovat sau nu); poza de profil din log nu există.
+- Ce este reel-ul „TOTAL ~1.504 LEI” (dată, promovat sau nu); reel-ul nu e în log.
 - Vizualizări/reach per postare din aceste capturi (doar fila Audiență).
 
 ## Comentarii / mesaje
