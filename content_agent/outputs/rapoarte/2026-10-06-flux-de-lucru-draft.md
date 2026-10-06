@@ -1,6 +1,6 @@
 # Etapa 5 — Fluxul de lucru — DRAFT pentru aprobare (2026-10-06)
 
-> **STATUS: DRAFT / PROPUNERE.** Nu s-a modificat niciun fișier de reguli, niciun agent și niciun flux activ. Publicarea rămâne **manuală, doar de Andreea**, până decidem explicit altfel. Orice integrare externă = propunere separată, cu aprobare.
+> **STATUS: APROBAT de Andreea la 2026-10-06:** fluxul în 11 etape cu cele 3 porți ale ei (aprobarea ideii, aprobarea conținutului verificat, aprobarea finală înainte de publicare); **nivel L1** (ea generează imaginile în ChatGPT, aprobă și publică manual; fără automatizare de publicare în această etapă). **Fără memento la 48h** (își gestionează singură capturile). Tipurile de cont (Instagram/TikTok) le verifică ea în aplicații și le comunică; nu schimbă nimic în setări pentru testare. Orice integrare externă = propunere separată, cu aprobare.
 > Legendă: **[F]** fapt verificat în repo/conversație · **[O]** observat în surse publice (rezumate de căutare; **de verificat pe documentația oficială înainte de orice integrare**) · **[H]** ipoteză · **[P]** propunere. Niveluri de disponibilitate: **DISPONIBIL ACUM** · **NECESITĂ INTEGRARE** · **IDEE DE VALIDAT**.
 
 ## 1. Accesul real la platforme (ce știm și ce nu)
