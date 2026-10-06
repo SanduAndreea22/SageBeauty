@@ -64,7 +64,7 @@
 |---|---|---|
 | `context/brand.md` | „accent pe skincare, makeup în mix" | makeup primul, skincare al doilea |
 | `context/content_strategy.md` | personal = o postare din 4–5, „nu două la rând" | proporție orientativă, nu regulă rigidă |
-| `context/tone_of_voice.md`, `verificare.md` | „maximum 2–3 emoji" | emoji natural, fără număr fix |
+| `context/tone_of_voice.md`, `verificare.md` | „maximum 2–3 emoji" | emoji natural, **plafon maxim 2–3, nu obligație** *(corectat 06.10 la cererea Andreei, pentru a elimina contradicția cu §6/L41)* |
 | `context/identitate_vizuala.md` | reguli vizuale „obligatorii", paletă fixă | direcții flexibile; consistență a imaginilor AI |
 | `context/audience.md` | România | România + Republica Moldova |
 | `context/brand.md` | „Fără sponsorizări" (bio TikTok) vs „Fără colaborări plătite" (bio IG) | de decis de ea; cu obiectivul PR, formularea trebuie să fie aceeași pe ambele |

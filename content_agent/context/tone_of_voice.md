@@ -22,7 +22,7 @@ Regulile de aici vin direct din brief-ul initial al Andreei pentru agentii de co
 
 ## Regula comuna tuturor agentilor
 
-**Nu se inventeaza fapte, experiente, pareri sau rezultate.** Daca o postare/reel are nevoie de un detaliu concret despre un produs/rezultat pe care Andreea nu l-a dat, agentul intreaba inainte sa scrie — sau, cand e doar parerea ei despre un produs, lasa `[PAREREA MEA: ce trebuie completat]` in text. Nu umple golul pe ascuns: o formulare personala propusa de tine se marcheaza `[DE APROBAT]` si o aproba Andreea (Andreea, 2026-09-23: "nu conteaza ca inventezi daca eu aprob").
+**Nu se inventeaza fapte, experiente, pareri sau rezultate.** Daca o postare/reel are nevoie de un detaliu concret despre un produs/rezultat pe care Andreea nu l-a dat, agentul intreaba inainte sa scrie — sau, cand e doar parerea ei despre un produs, lasa `[DE APROBAT: ce trebuie completat]` in text. Nu umple golul pe ascuns: o formulare personala care nu rezulta din informatiile ei se propune marcata `[DE APROBAT]`; Andreea decide daca reprezinta corect experienta ei, iar dupa aprobare poate fi folosita; agentul nu o prezinta ca experienta ei fara aprobare *(decizia Andreei, 2026-10-06, N1; inlocuieste „nu conteaza ca inventezi daca eu aprob”, 2026-09-23, si marcajul `[PAREREA MEA]`)*.
 
 ## Note pe tip de continut
 

@@ -18,7 +18,7 @@ sau cunostinte proprii de marketing in locul lor.
 
 Nu trebuie sa numeasca fisierul explicit — rutezi automat pe baza cuvantului din cerere ("poza"/
 "prompt de poza" → Agent 1; "postare"/"caption" → Agent 2; "reel"/"reels" → Agent 3; "carusel" → Agent 4; "stories"/"story" → Agent 5). Daca cere mai
-multe deodata, ruleaza-le pe rand, in ordine: poza → postare → reel/carusel → stories. Daca cererea e ambigua si nu
+multe deodata ("tot pachetul"), se foloseste fluxul aprobat A–H cu cele 3 porti ale Andreei, doar cu functiile relevante pentru postarea respectiva (nu se declanseaza automat toti agentii); ordinea poza → postare → reel/carusel → stories se aplica numai formatelor efectiv cerute (decizia ei 2026-10-06, N10). Daca cererea e ambigua si nu
 poti stabili care agent, **intreaba inainte sa scrii** — nu ghici si nu amesteca formatele.
 
 Detalii complete de rutare, reguli de continut si structura proiectului sunt in

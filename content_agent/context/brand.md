@@ -9,20 +9,20 @@
 - **De ce fac acest cont:** documentez ce incerc si impartasesc pareri sincere, din experienta mea reala.
 - **Ce ma diferentiaza de alte conturi de beauty:** nu am colaborari platite — produsele vin din cutii de abonament (Goodiebox, BelleBox) si din cumparaturi proprii (Sephora etc.). Parerile sunt 100% ale mele, nesponsorizate.
 - **SCOPUL contului (Andreea, 2026-10-02: „vreau sa primesc pachete PR… de asta imi fac postarile… asta e scopul”):** sa primeasca **pachete PR** de la branduri. Tot continutul serveste asta; cresterea si increderea sunt mijloacele. Regulile: `content_strategy.md` → „Pachete PR”.
-- **Obiectiv de lucru:** crestere (mai multi urmaritori) — continutul trebuie sa fie gandit sa opreasca scroll-ul si sa fie usor de distribuit/comentat, nu doar jurnal personal.
+- **Obiectiv de lucru (CLARIFICAT 06.10, N17):** profil de beauty credibil, care atrage publicul potrivit si poate duce la primele colaborari/pachete PR; cresterea numarului de urmaritori e un **indicator**, nu scopul final separat — continutul trebuie sa fie gandit sa opreasca scroll-ul si sa fie usor de distribuit/comentat, nu doar jurnal personal.
 - **Pachete PR (Andreea, 2026-09-30, confirmat 2026-10-02 ca scop principal):** sa ajunga sa primeasca **pachete PR de makeup** de la branduri. „Conversia” la ea
   = urmaritori + incredere **si** un cont pe care un brand vrea sa-l contacteze. Regulile: `content_strategy.md` → „Pachete PR”.
 - **Instrumente folosite:**
   - Poze: generare AI cu ChatGPT / DALL·E.
   - Reels: avatar si voce generate cu ElevenLabs, avatarul e creat pe baza fetei mele — nu filmez fizic produsul/mainile/fata pentru reels, tot procesul e prin avatarul digital.
 - **Glow Diary:** https://glowdiary.pythonanywhere.com — site propriu cu recenzii complete de produse, scrise de Andreea. Link permanent in bio. Il mentionez explicit intr-o postare doar cand aceea se leaga direct de o recenzie completa de acolo — nu la fiecare postare. Recenziile reale de acolo sunt preluate in `knowledge/produse_incercate.md` — cand apar recenzii noi pe site, se pot importa la fel.
-- **Stil vizual poze:** mix, ales in functie de idee (vezi logica din `prompts/instagram_photo_prompt.md`), nu un stil fix. Paleta de culori e flexibila — roz pudrat/nude cald, terracotta, alb/neutru minimalist sau culori mai indraznete, dupa ce se potriveste ideii — nu o singura paleta fixa in afara caruselelor (acelea au paleta lor fixa, vezi `identitate_vizuala.md`).
+- **Stil vizual poze:** mix, ales in functie de idee (vezi logica din `prompts/instagram_photo_prompt.md`), nu un stil fix. Paleta de culori e flexibila — roz pudrat/nude cald, terracotta, alb/neutru minimalist sau culori mai indraznete, dupa ce se potriveste ideii — nu o singura paleta fixa, nici la carusele (paleta = directie, nu regula fixa — profil 06.10; vezi `identitate_vizuala.md`).
 
 ## E contul personal al Andreei (reamintit de ea, 2026-09-25)
 
 - Pe acelasi cont posteaza si lucruri personale care nu sunt beauty (calatorii, momente din viata ei
   etc.). **Actualizat 2026-09-29 (Andreea: "ma gandeam sa le faca tot agentul"):** si postarile
-  personale le face echipa — directorul le pune in plan (1 pe saptamana, vezi `content_strategy.md`),
+  personale le face echipa — directorul le pune in plan (frecventa orientativa, fara tinta fixa — N2, 06.10; vezi `content_strategy.md`),
   agentul de postare le scrie, trec prin verificator + corector-logica + aviz director, ca orice postare.
   **Se decide impreuna:** directorul vine cu 2-3 idei si o intreaba ce vrea; alege ea (sau vine cu a ei).
   **Faptele vin doar de la ea:** unde a fost, ce a simtit/gandit, pozele ei reale (referinta pentru

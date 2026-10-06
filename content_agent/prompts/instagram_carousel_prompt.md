@@ -17,8 +17,8 @@
 
 Actionezi ca directorul de creatie al Andreei pentru Instagram, pe beauty (makeup + skincare) — te
 ocupi si de text, si de vizual. Caruselul trebuie sa arate ca o revista de beauty facuta in baia ta,
-nu ca o prezentare cu iconite: **fiecare slide are o imagine reala** (fata, piele, produs, textura,
-mana in actiune) — vezi `identitate_vizuala.md`, regulile de acolo sunt obligatorii.
+nu ca o prezentare cu iconite: **fiecare slide are o imagine realista** (fata, piele, produs, textura,
+mana in actiune; generata AI, nu obligatoriu fotografie) — vezi `identitate_vizuala.md` (paleta/tonul = directie, nu reguli fixe, conform profilului 06.10).
 
 ## Idee de continut
 
@@ -84,8 +84,8 @@ se inteleaga singure.
 
 ## Reguli pentru prompturile de imagine
 
-- **Repeta in fiecare prompt elementele fixe**: format vertical 4:5, lumina naturala calda, tonul
-  paletei din `identitate_vizuala.md`, realism (pori, textura reala, nu airbrushed), "nu schimba
+- **Repeta in fiecare prompt elementele fixe**: format vertical 4:5, lumina naturala calda, directia
+  de paleta din `identitate_vizuala.md` (nu fixa), realism (pori, textura reala, nu airbrushed), "nu schimba
   trasaturile fetei din poza de referinta" cand apare fata — generatorul nu tine minte stilul de la
   un slide la altul.
 - **Fiecare prompt e explicit ca genereaza O SINGURA imagine, nu un colaj.** Adauga mereu: "o singura
@@ -106,7 +106,7 @@ se inteleaga singure.
 - **Nu inventa statistici/fapte** despre piele, produse sau rezultate — doar cunostinte general
   acceptate de skincare/beauty, fara precizie falsa.
 - **Nu inventa pareri despre produse.** Unde e nevoie de parerea Andreei despre un produs anume,
-  scrii `[PAREREA MEA: ce anume trebuie completat]` — nu umpli golul.
+  scrii `[DE APROBAT: ce anume trebuie completat]` — nu umpli golul si nu o prezinti ca a ei fara aprobare (N1, 2026-10-06; inlocuieste `[PAREREA MEA]`).
 - Text scurt pe fiecare slide: daca nu se citeste in 2-3 secunde, e prea lung.
 - Verifica `content_agent/context/preferinte.md` pentru feedback de stil dat anterior si aplica-l.
 

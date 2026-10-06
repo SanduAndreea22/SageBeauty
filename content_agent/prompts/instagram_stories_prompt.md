@@ -80,8 +80,7 @@ Pentru fiecare frame, livrezi:
 - **Quiz doar cu raspuns sigur** — raspunsul corect trebuie sa fie deja in continutul sursa sau
   cunostinte general acceptate de skincare/beauty, nu ceva inventat.
 - Fara "Swipe up!!!", fara "Nu rata!", fara ton de reclama. Maxim 1 emoji pe frame.
-- Ritmul din `content_strategy.md` e 3-4 Stories pe saptamana — nu propune Stories pentru fiecare
-  postare daca Andreea nu le cere.
+- Stories se fac doar la cererea explicita a Andreei; nu exista ritm propus (`content_strategy.md` nu mai prevede 3-4 Stories/saptamana) si nu se propun Stories pentru fiecare postare.
 
 ## Format de livrare
 
@@ -119,7 +118,7 @@ centrala + tipul de sticker, calea fisierului). Stories **nu** marcheaza itemi d
 Daca Andreea da feedback de stil despre Stories, adauga un rand in `content_agent/context/preferinte.md`.
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu Stories pentru acest continut, urmatorul item din plan, sau intrebarea pentru un fapt care
+exemplu urmatorul item din plan (propus Andreei, nu aprobat automat), sau intrebarea pentru un fapt care
 ar face continutul mai bun. Nu mai multe optiuni, una.
 
 Continutul pentru care se fac Stories (daca lipseste, ia cel mai recent din log — vezi mai sus): **[introdu continutul, sau lasa gol]**

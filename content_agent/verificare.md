@@ -16,14 +16,14 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] Fiecare experienta, parere, nota sau rezultat al Andreei exista in `knowledge/` (produse,
       analiza tenului, profil) sau a fost spus de ea in conversatie — **sau e marcat clar
       `[DE APROBAT]`** ca propunere de-a ta. Problema nu e sa propui, e sa propui pe ascuns. *(2026-09-22: "am exfoliat zilnic o vara intreaga" — inventat.)*
-- [ ] Unde lipseste parerea ei → `[PAREREA MEA: ...]`, nu o fraza completata.
+- [ ] Unde lipseste parerea ei → `[DE APROBAT]` (nu o fraza completata si prezentata ca a ei) *(N1, 2026-10-06; inlocuieste `[PAREREA MEA: ...]`)*.
 - [ ] Nicio statistica sau cifra falsa despre piele/produse; sfaturile sunt cunostinte general acceptate.
 - [ ] **Expertiza = ce a testat ea**, nu un titlu: fără „ca makeup artist / specialist / dermatolog” sau autoritate profesională pe care n-o are. (curs 30.09, regulă aprobată: „fă reguli din toate”)
 - [ ] Parerile ei sunt formulate ca ale ei ("pentru mine"), nu ca adevar universal.
 - [ ] **Sursa pentru fiecare fraza la persoana I.** Listeaza in verificare fiecare fraza cu "eu /
       pentru mine / imi / am / folosesc / m-a" si sursa ei (ex: "nu m-a iritat → produse_incercate.md,
-      Glow Recipe"; "am ten mixt → brand.md"). **Fraza fara sursa poate ramane, dar marcata
-      `[DE APROBAT]` in lista** — Andreea decide daca o pastreaza (Andreea, 2026-09-23: "nu conteaza ca inventezi daca eu aprob"). Nu se strecoara
+      Glow Recipe"; "am ten mixt → brand.md"). **Fraza fara sursa se propune doar marcata
+      `[DE APROBAT]` in lista** — agentul nu inventeaza experiente/opinii/rezultate si nu le prezinta ca ale ei; Andreea decide daca formularea reprezinta corect experienta ei, iar dupa aprobare poate fi folosita *(decizia Andreei, 2026-10-06, N1; inlocuieste „nu conteaza ca inventezi daca eu aprob”, 2026-09-23)*. Nu se strecoara
       niciodata nemarcata. *(Next improvement 2026-09-23: de 3 ori o afirmatie despre Andreea a fost
       inventata — exfolierea zilnica, "fara exceptii" la rutina, "cel mai mult conteaza pasul 3".)*
 
@@ -62,7 +62,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] **Retentie (2026-09-24):** slide-ul 2 da un raspuns util complet + un motiv de swipe; intrebarea
       pentru comentarii apare si pe coperta sau pe slide-ul 2. *(Raport: 2.1 / 8 slide-uri vazute pe
       TikTok, 0 comentarii.)*
-- [ ] Fiecare slide are o imagine reala (fata, piele, produs, textura, mana) — niciun slide cu
+- [ ] Fiecare slide are o imagine realista (fata, piele, produs, textura, mana; poate fi generata AI, nu e obligatoriu fotografie reala — N5, 2026-10-06) — niciun slide cu
       iconita pe fundal plat. *(2026-09-23: v1 "nu e asa wow".)*
 - [ ] **Re-hook** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): un slide din mijloc (sau rândul lui de swipe) redeschide curiozitatea cu un fapt real livrat mai departe; ultimul slide spune următorul pas (o acțiune).
 - [ ] Compozitii diferite, nu acelasi tip de doua ori la rand; minimum un slide gresit vs corect.
@@ -113,7 +113,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 
 ## 6. Plan si evidenta
 
-- [ ] **Citirea orchestratorului ca un om care vede postarea prima oara** (Andreea, 2026-09-30): slide cu slide; constatarile ii sunt spuse Andreei la livrare; firul nu se leaga → inapoi la agent.
+- [ ] **Citirea coordonatorului ca un om care vede postarea prima oara** (Andreea, 2026-09-30; **verificare interna a coordonatorului, nu etapa obligatorie separata** — N13, 2026-10-06): slide cu slide; constatarile (claritate, logica, naturalete) ii sunt spuse Andreei la livrare.
 
 - [ ] **`qa-text` a raspuns CLAR la trecerea de logica** (a inlocuit `corector-logica`, retras 06.10) inainte de livrare — textele se inteleg
       din prima si fiecare punct spune ceva nou. *(2026-09-26, cerut de Andreea dupa waterproof A si B.)*
@@ -127,9 +127,8 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] Ideea vine din `context/plan_continut.md` (sau a dat-o Andreea explicit).
 - [ ] Dupa livrare: salvat in `outputs/`, rand in `outputs/log.md` cu **Status: draft**, item marcat "facut" in plan.
 - [ ] **Cand se schimba o regula** (in orice fisier din `context/` sau aici), treci prin aceasta lista
-      toate randurile din log cu Status **draft** si repara-le — continutul nepublicat nu ramane pe
-      reguli vechi. Cand Andreea spune ca a postat ceva, Status devine **publicat**.
+      toate randurile din log cu Status **draft** si **raportezi-i Andreei** care ar fi afectate si ce ar trebui schimbat — **nu repari singur continutul** si nu faci modificari structurale sau `git push` fara aprobarea ei explicita *(decizia Andreei, 2026-10-06, N11; inlocuieste „repara-le”)*. Cand Andreea spune ca a postat ceva, Status devine **publicat**.
 
 ## Imagini generate (regulile complete: `context/reguli_imagini.md`)
 - [ ] Prompturile de imagine respecta metoda standard (`reguli_imagini.md` §2): produse din poza incarcata, aceeasi suprafata pe tot setul, „niciun alt cod/text pe ambalaje”.
-- [ ] Imaginile primite de la Andreea sunt comparate cu poza reala, produs cu produs, in doua trepte (scris mare / scris mic) INAINTE sa spun „bun” (§5). Poza reala nu se propune ca rezerva.
+- [ ] Imaginile primite de la Andreea sunt verificate formal de `verificator-imagini` (nu de coordonator; dupa generare, inainte de Poarta 3) — comparate cu poza reala, produs cu produs, in doua trepte (scris mare / scris mic) INAINTE sa se spuna „bun” (§5). Coordonatorul poate semnala probleme *(N6, 2026-10-06)*. Poza reala nu se propune ca rezerva.

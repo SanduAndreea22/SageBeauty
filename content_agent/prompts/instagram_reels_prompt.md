@@ -61,7 +61,7 @@ SCENARIU CADRU CU CADRU:
 ...
 final — Se vede: [...] — Se spune: [CTA] — Text pe ecran: [...]
 
-CAPTION: [3-5 propozitii, incepe cu hook, se termina cu o intrebare, 2-3 emoji maxim]
+CAPTION: [in functie de brief (N9, 06.10: „3-5 propozitii” nu e regula universala activa; Reels doar la cererea ei), incepe cu hook, se termina cu o intrebare, 2-3 emoji maxim]
 HASHTAG-URI: [max 5 — limita Instagram; alege cele mai specifice temei, nu generale]
 ```
 
@@ -97,7 +97,7 @@ Salveaza scriptul in `content_agent/outputs/reels/AAAA-LL-ZZ-titlu-scurt.md` si 
 Daca Andreea da feedback de stil/ton despre reel-ul asta, adauga un rand in `content_agent/context/preferinte.md`.
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu Stories pentru acest continut, urmatorul item din plan, sau intrebarea pentru un fapt care
+exemplu urmatorul item din plan (propus Andreei, nu aprobat automat), sau intrebarea pentru un fapt care
 ar face continutul mai bun. Nu mai multe optiuni, una.
 
 Ideea de continut a Andreei (daca lipseste, alege-o singur — vezi sectiunea "Idee de continut" de mai sus): **[introdu ideea, sau lasa gol]**

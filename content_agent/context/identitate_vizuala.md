@@ -5,14 +5,14 @@
 > Reguli vizuale pentru **tot** continutul de feed (carusele, postari cu poza) — din brief-ul de
 > director de creatie dat de Andreea pe 2026-09-23. Inlocuieste stilul vechi de carusel (iconite
 > line-art pe fundal plat), pe care Andreea l-a gasit "nu asa wow": curat, dar plat, nu oprea
-> scroll-ul. [DE AJUSTAT de Andreea] — agentul respecta ce e scris aici.
+> scroll-ul. [DE AJUSTAT de Andreea] — agentul respecta ce e scris aici, **cu exceptia a ce contrazice profilul aprobat 06.10 (§7): paleta, tonul si tipografia sunt DIRECTIE, nu reguli fixe** (decizia Andreei, N4).
 
 ## Regula de baza
 
 **Fara slide-uri/poze cu doar iconite si text pe fundal simplu.** Fiecare imagine are un element
 vizual real: fata, piele, produs, textura sau o mana care aplica ceva.
 
-## Reguli vizuale (obligatorii)
+## Reguli vizuale (obligatorii doar unde nu contrazic profilul aprobat 06.10 — paleta/tonul/tipografia sunt directie)
 
 1. **Aproape, nu de departe.** Pielea si produsul se vad de aproape: textura fondului de ten,
    stralucirea, porii, rezultatul pe ten. Macro si prim-planuri, nu cadre largi goale.
@@ -39,7 +39,7 @@ vizual real: fata, piele, produs, textura sau o mana care aplica ceva.
 > **Actualizat 2026-10-06 (Andreea, profil aprobat):** paleta de mai jos = **directie, nu regula fixa**; imaginile nu trebuie sa arate toate aproape identic. Directia: natural, apropiat, feminin, curat si luminos, produsul si pielea bine vizibile, senzatie de beauty premium fara aer de reclama. Imaginile AI cu fata ei raman in strategie; accentul e pe **consistenta si calitatea** lor.
 
 Paleta nu mai e "fundalul cardului" — e **tonul general al imaginilor si culoarea textului
-suprapus**, pastrate la fel pe toate slide-urile ca postarea sa se recunoasca in feed:
+suprapus**, folosite ca directie coerenta (nu identic) pe slide-urile unui set, ca postarea sa se recunoasca in feed:
 
 - **Ton general al imaginii:** cald — nude, roz pudrat, piersica, lumina aurie; fundaluri reale in
   aceste nuante (prosop, blat, perete, lenjerie) acolo unde se poate
@@ -53,6 +53,8 @@ suprapus**, pastrate la fel pe toate slide-urile ca postarea sa se recunoasca in
 > **Andreea nu face poze. Fiecare imagine se livreaza ca prompt complet pentru ChatGPT, gata de
 > copy-paste — fara exceptie.** ("vreau prompturi pentru ChatGPT pentru poze, nu fac eu nimic".)
 > Inlocuieste decizia din 2026-09-23 ("mix", cu `[POZA MEA]`) — `[POZA MEA]` nu se mai foloseste.
+>
+> **CLARIFICAT 06.10 (Andreea, N5/N8):** regula se aplica imaginilor generate; fotografiile reale (produse, obiecte, locuri, postari personale) pot fi folosite cand le furnizeaza sau le alege ea (nu e interdictie absoluta); imaginile cu fata ei raman AI; agentul nu presupune ca ea face poze noi — daca e nevoie de una, o intreaba. „Nu fac eu nimic” nu inseamna ca nu are timp de lucru: generarea si regenerarea imaginilor in ChatGPT, aprobarile si publicarea intra in cele 3–5 ore/saptamana ale ei.
 
 - **Fata, look-uri, piele** → prompt AI; Andreea incarca in ChatGPT poza ei de referinta.
 - **Produse reale ale Andreei** (din `knowledge/produse_incercate.md`) → tot prompt AI, cu poza ei reala incarcata ca

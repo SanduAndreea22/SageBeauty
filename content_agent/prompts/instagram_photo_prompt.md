@@ -83,7 +83,7 @@ fara sa ceara ea explicit), respectand mereu:
   editorial ramane valabil pentru portretele "wow" cu Andreea — **etalonul e poza "no-makeup
   makeup" din `knowledge/examples/good_posts.md`**: citeste-o inainte sa scrii un portret si
   atinge acelasi nivel de realism si detaliu (fara sa copiezi haina, fundalul sau machiajul).
-- **poza nu trebuie sa para generata de AI** — fata cat mai aproape de realitate. Include mereu explicit
+- **calitate vizuala si realism** (nu ascunderea faptului ca imaginea e generata AI: o imagine AI nu se prezinta ca fotografie reala; fara mentiune „ilustratie AI” adaugata automat; daca platforma impune etichetare, se trateaza separat si nu se ignora — N12, 06.10) — fata cat mai aproape de realitate. Include mereu explicit
   textura reala a pielii (pori vizibili, mici imperfectiuni naturale, asimetrie usoara a fetei),
   evita descrieri de tip "piele perfecta/impecabila" fara nuanta de realism si evita aspectul
   supra-neted/plastic/airbrushed tipic imaginilor AI. Realismul asta se aplica indiferent de stilul
@@ -138,7 +138,7 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 Salveaza promptul in `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md` si adauga un rand in `content_agent/outputs/log.md` (Status: draft; tip: poza, categoria din `content_strategy.md`, ideea centrala, calea fisierului). Daca ideea a venit din `plan_continut.md`, marcheaza itemul respectiv "facut" acolo.
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu Stories pentru acest continut, urmatorul item din plan, sau intrebarea pentru un fapt care
+exemplu urmatorul item din plan (propus Andreei, nu aprobat automat), sau intrebarea pentru un fapt care
 ar face continutul mai bun. Nu mai multe optiuni, una.
 
 Ideea de continut a Andreei (daca lipseste, alege-o singur — vezi mai sus): **[introdu ideea, sau lasa gol]**

@@ -7,8 +7,8 @@
 ## 1. Cine ce face
 - **Echipa** scrie prompturile. **Andreea** le lipește în ChatGPT și generează imaginile. Echipa **nu generează și nu vede**
   imaginea până nu i-o trimite Andreea.
-- Andreea nu face poze noi și nu scoate fotografii „pentru postare". Pozele ei reale de produse există deja în
-  `knowledge/poze/` și servesc **doar ca referință** în ChatGPT.
+- Andreea nu face poze noi și nu scoate fotografii „pentru postare": agentul nu presupune că trebuie să facă fotografii noi; dacă e nevoie de una, o întreabă (N5, 06.10). Pozele ei reale de produse există deja în
+  `knowledge/poze/` și servesc **doar ca referință** în ChatGPT. Nu există interdicție absolută asupra fotografiilor reale: fotografii reale cu produse, obiecte, locuri sau postări personale pot fi folosite când le furnizează sau le alege ea; imaginile cu fața ei rămân generate AI (nu se trece la fotografii reale cu ea ca strategie principală).
 
 ## 2. Metoda standard
 **A. Coperta / portret cu fața ei** — prompt complet într-o conversație NOUĂ, cu poza de referință a feței încărcată:
@@ -34,7 +34,7 @@ Promptul se scrie **din poza încărcată** (numărul și numele produselor se c
 - Dacă după a doua generare scrisul mare tot e greșit, echipa spune **clar și o dată** ce rămâne greșit, fără bucle de variante noi; decide Andreea.
 - **Nu se propune niciodată poza reală ca rezervă / „plan B"** (Andreea a refuzat explicit, de 3 ori, 2026-10-04). Doar dacă cere ea.
 
-## 5. Verificarea înainte să zic „bun" (orchestratorul)
+## 5. Verificarea înainte să se zică „bun" (`verificator-imagini`; coordonatorul poate semnala probleme — decizia Andreei 06.10, N6)
 Când Andreea trimite imaginile generate:
 1. Pun fiecare imagine **lângă poza reală** a aceluiași slide și compar produs cu produs: număr, ordine, culoare, nume mari, scris mic.
 2. Raportez în **două trepte**: (a) scris mare / nume / număr = trebuie exact; (b) scris mic = listat separat, decide ea.

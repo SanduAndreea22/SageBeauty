@@ -33,13 +33,13 @@ formatele de baza pe termen nedeterminat.
 - **STRATEGIA DE CREȘTERE APROBATĂ (Andreea, 2026-10-06) — direcție testabilă, nu reguli definitive; modificările importante se discută și se aprobă întâi.** Piloni: A. Note și review-uri · B. Makeup nou și comparații · C. Cutii și calendare · D. Skincare pe probleme reale (secundar) · E. Personal (orientativ). Timp: ~3–5 h/săptămână; bază 3 postări beauty + 1 flexibilă, **minim 2 fără să fie eșec**, 4–5 = țintă. Experimente unul pe rând, fără concluzii după o postare: E1 copertă cu produs mare + titlu 6–7 cuvinte → E2 problemă + cuvinte căutate vs. listă → E3 întrebare de final specifică (E4/E5 neaprobate încă). Set fix de 4 capturi la 48h; evaluări 15.10 și ~29.10, apoi lunar; ținte numerice abia după linia de bază. Detalii: `outputs/rapoarte/2026-10-06-strategia-de-crestere-draft.md` și secțiunea corespunzătoare din `plan_continut.md`.
 - **Postarea personală = conținut de conexiune** (curs 30.09, regulă aprobată: „fă reguli din toate”): are un sens, nu doar „cafea și laptop” — o frază de context
   (de ce contează locul/momentul pentru ea), **doar din ce spune ea**; dacă nu are ce spune, rămâne simplă, nu se inventează.
-- **Postare cu O POZA + câteva fraze (regulă Andreea, 2026-10-01): cel puțin 1 pe săptămână** (din cele 4-5 postări, nu în plus). Format: o singură imagine (fotografie reală sau AI de atmosferă, fără mențiune „ilustrație AI”), caption **2-4 propoziții** în vocea ei, ca postarea din 22.09 („Pentru mine, cel mai frumos machiaj e cel care abia se vede…”, 486 vizualizări la 01.10). **Excepție de la regula „caption = o singură frază”** (care rămâne pentru carusele). Directorul alege ziua și ideea; nimic inventat, doar ce a spus ea; fără liste de produse în caption.
+- **Postare cu O POZA + câteva fraze (regulă Andreea, 2026-10-01): cel puțin 1 pe săptămână** **[ÎNLOCUIT 06.10, N2: nu mai e regulă fermă; formatul rămâne disponibil, când decide ea]** (din cele 4-5 postări, nu în plus). Format: o singură imagine (fotografie reală sau AI de atmosferă, fără mențiune „ilustrație AI”), caption **2-4 propoziții** în vocea ei, ca postarea din 22.09 („Pentru mine, cel mai frumos machiaj e cel care abia se vede…”, 486 vizualizări la 01.10). **Excepție de la regula „caption = o singură frază”** (care rămâne pentru carusele). Directorul alege ziua și ideea; nimic inventat, doar ce a spus ea; fără liste de produse în caption.
 - **Mix beauty / personal (regula aprobata de Andreea, 2026-09-29; ACTUALIZAT 2026-10-06: proportia e doar ORIENTATIVA, nu regula rigida; beauty ramane clar tema principala):** ~80% beauty, ~20% personal —
-  din 4-5 postari pe saptamana, **una e personala** (drumuri, ganduri). Motiv (date TikTok): beauty
+  din 4-5 postari pe saptamana, **una e personala** **[ÎNLOCUIT 06.10, N2: nu mai e regulă fermă]** (drumuri, ganduri). Motiv (date TikTok): beauty
   900-1.500 vizualizari/postare, personale 200-550. Si postarile personale le face echipa (actualizat
   2026-09-29, la cererea ei): directorul le pune in plan, agentul de postare le scrie, pe baza
   materialului ei (locul, momentul, gandul, pozele reale) — nimic inventat. **Se decide impreuna:**
-  directorul vine cu 2-3 idei si o intreaba ce vrea sa faca; **nu doua personale la rand**. Beauty-ul se face de preferinta **cu ea in el**
+  directorul vine cu 2-3 idei si o intreaba ce vrea sa faca; **nu doua personale la rand** **[ÎNLOCUIT 06.10, N2: nu mai e regulă fermă]**. Beauty-ul se face de preferinta **cu ea in el**
   (format hibrid, ex. "baby pink vs rosu" 2026-09-29). Punct de control: se compara postarea
   personala cu cele beauty la aceeasi varsta (~48h); daca merge bine, se poate creste la 2/saptamana.
 - **Mix de formate:** accent pe **carusele educationale** si **poze "wow"** (impact vizual puternic) —
@@ -217,7 +217,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
 - **Funcția de încredere a fiecărei postări** (curs 30.09, regulă aprobată: „fă reguli din toate”) — directorul o scrie în brief ca o întrebare cu răspuns:
   Educație → *ce învață omul?* · Culise → *ce proces vede?* · Dovadă → *ce rezultat observă?* · Valori → *ce înțelege
   despre ea?* Dacă întrebarea nu are răspuns clar, postarea nu e gata.
-- **Structura săptămânii (pentru planurile noi)** (curs 30.09, regulă aprobată: „fă reguli din toate”) — cursul are 7 zile; la ea sunt 4-5 postări, așa că planul
+- **Structura săptămânii (pentru planurile noi)** (curs 30.09, regulă aprobată: „fă reguli din toate”) — cursul are 7 zile; la ea baza e 3+1, minim 2, 4-5 țintă (strategia 06.10), așa că planul
   acoperă rolurile, nu zilele fixe: **autoritate** (Educație/Dovadă) · **conexiune** (Culise sau postarea personală) ·
   **schimbarea perspectivei** (mit / insight — pilon Valori) · **interactiv** (o alegere: „natural sau definit?”) ·
   **valori**. „Conversie” la ea = acțiunea de încredere (urmărește / salvează / Glow Diary), nu vânzare. Planul aprobat
@@ -255,11 +255,11 @@ cerere individuala de continut — vezi sectiunea de mai sus):
 2. Prefera implicit categoriile marcate *(liber)* — nu au nevoie de fapte pe care Andreea nu le-a dat.
 3. Pentru fiecare item, alege un unghi concret in acea categorie (nu genericul categoriei — un tips anume, un mit anume), si un tip de continut (poza/postare/carusel/reel) respectand mixul din "Ritm si mix de continut" (carusele + poze predominant, reels rar).
 4. Categoriile *(au nevoie de fapte)* se folosesc doar cand exista date reale disponibile (in `produse_incercate.md`) — altfel se sar la generarea planului.
-5. Un plan tipic acopera aproximativ o saptamana-doua din ritmul stabilit (4-5 postari/saptamana) — nu genera zeci de itemi deodata, ca sa ramana usor de revizuit si aprobat.
+5. Un plan tipic acopera aproximativ o saptamana-doua din ritmul aprobat (baza 3+1, minim 2, 4-5 tinta — strategia 06.10) — nu genera zeci de itemi deodata, ca sa ramana usor de revizuit si aprobat.
 
 ## Regula de nerepetare
 
-Inainte sa generezi continut nou, verifica `content_agent/outputs/log.md` — nu repeta aceeasi categorie sau acelasi unghi ca in ultimele 2-3 postari/reels-uri de pe acelasi tip de continut.
+Inainte sa generezi continut nou, verifica `content_agent/outputs/log.md` — nu repeta aceeasi categorie sau acelasi unghi ca in ultimele 2-3 postari/reels-uri de pe acelasi tip de continut **[ORIENTATIV, nu prag fix de repetari — N17, 06.10]**.
 
 ## Cand Andreea da o tema explicita
 

@@ -13,12 +13,12 @@
 | Voce + avatar pentru reels | ElevenLabs, prin Chrome (`mcp__claude-in-chrome__*`) | agentul, cu acordul ei la fiecare generare | vezi `prompts/instagram_reels_prompt.md`; consuma credite |
 | Publicare Instagram (feed, Stories) | aplicatia Instagram | Andreea | manual; max 5 hashtag-uri |
 | Publicare TikTok | aplicatia TikTok (photo mode — carusele si poze single, fara video) | Andreea | aceleasi imagini ca pe Instagram; agentul livreaza "Varianta TikTok" (titlu, caption scurt, 3-5 hashtag-uri, melodie aleasă (titlu + artist reale, [DE APROBAT])). Pe TikTok ajunge la public nou: primul carusel 94% non-urmaritori, 91% femei |
-| Salvare si istoric | `outputs/`, `outputs/log.md`, git (push pe `main`) | agentul | |
+| Salvare si istoric | `outputs/`, `outputs/log.md`, git (commit local; **`git push` doar cu aprobarea explicita a Andreei pentru modificari structurale** — N11, 2026-10-06) | coordonatorul | |
 
 > **Din 2026-09-27 Andreea publica pe TikTok + Instagram feed** — fara Threads si fara Story Instagram (randurile despre ele raman ca istoric).
 
 ## Ce NU poate face agentul
 
-- Nu genereaza imagini singur si nu vede rezultatul pana nu i-l trimite Andreea; cand i-l trimite, il compara cu poza reala inainte sa spuna „bun” (`context/reguli_imagini.md` §5).
+- Nu genereaza imagini singur si nu vede rezultatul pana nu i-l trimite Andreea; cand i-l trimite, verificarea formala o face `verificator-imagini` (compara cu poza reala, `context/reguli_imagini.md` §5); coordonatorul poate semnala probleme, dar nu spune „bun” in locul verificatorului (N6, 2026-10-06).
 - Nu publica si nu programeaza postari.
 - Nu vede statisticile contului — le primeste doar ca screenshot-uri de la Andreea.
