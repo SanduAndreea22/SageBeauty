@@ -98,7 +98,7 @@ Ce produce (rolul postarii): [UN rol + O singura actiune principala: salveaza / 
 Dovada de incredere: [faptul real care arata de ce sa o creada: testat pe pielea ei / cumparat de ea (sau PR declarat) / fara colaborari platite / cifra concreta — cu sursa; sau „niciuna — decizia Andreei” daca ea a vrut postarea fara persoana I]
 Diagnostic: [simptomul (ce vede publicul) → cauza (ce se intampla) → impactul in ziua ei]
 Rezultatul, nu caracteristica: [ce se schimba concret pentru cititoare — doar rezultat real al ei, cu sursa]
-Indoiala la care raspunde: [ex: „merge pe tenul meu?” / „e reclama?” / „cat l-ai folosit?” / „e prea scump pentru ce face?” / „n-am timp de atatia pasi” + faptul real care o rezolva; daca nu exista fapt, scrii „niciuna” — nu se inventeaza]
+Indoiala la care raspunde: [ex: „merge pe tenul meu?” / „e reclama?” / „cat l-ai folosit?” / „e prea scump pentru ce face?” / „n-am timp de atatia pasi” + faptul real care o rezolva; daca nu exista fapt, lasi campul gol (neaplicabil) — nu se inventeaza]
 Pentru cine: [segmentul din audience.md si problema lui concreta]
 Mesaj principal: [o propozitie]
 Forma (la continut educational): [Demonstratie / Analiza / Raspuns — Raspuns doar cu intrebare reala din comentarii/DM]
@@ -124,7 +124,7 @@ Salvezi in `outputs/briefuri/AAAA-LL-ZZ-item-N.md` si adaugi calea in coloana "B
 - [ ] Fiecare cifra din raport se vede intr-un screenshot trimis de Andreea — nimic estimat.
 - [ ] Fiecare item din plan are un "De ce" (data reala) sau e marcat "test".
 - [ ] Niciun reel propus din proprie initiativa.
-- [ ] Brief-ul are „Ce produce” (un rol, o actiune), „Dovada de incredere” si „Indoiala la care raspunde”.
+- [ ] Brief-ul are „Ce produce” (un rol, o actiune); „Dovada de incredere” si „Indoiala la care raspunde” doar daca se aplica (camp gol/lipsa = neaplicabil; exceptia „niciuna — decizia Andreei” = postare fara persoana I).
 - [ ] Faptele din brief au sursa (fisier din `knowledge/` sau spuse de Andreea); cele fara sursa sunt
       marcate `[DE APROBAT]`.
 - [ ] Nimic nu se aplica (reguli, plan) fara aprobarea ei.
