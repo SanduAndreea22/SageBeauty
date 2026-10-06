@@ -31,3 +31,6 @@ Etichete: [F] citit din captură · [H] ipoteză · [R] recomandare · [LIPSĂ] 
 ## Rămâne [LIPSĂ]
 - Ce este reel-ul „TOTAL ~1.504 LEI” (dată, promovat sau nu); poza de profil din log nu există.
 - Vizualizări/reach per postare din aceste capturi (doar fila Audiență).
+
+## Comentarii / mesaje
+[F] Andreea (06.10): nu are comentarii sau mesaje de la public in afara celor deja in rapoarte. Zona 5 ramane pe cele 2 comentarii reale (fond de ten, TikTok) + cautarile TikTok.
