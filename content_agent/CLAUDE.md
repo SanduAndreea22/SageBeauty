@@ -41,9 +41,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 - **Profil strategic aprobat (2026-10-06): `context/instagram_brand_strategy_profile.md`** = sursa de referinta pentru nisa, public, obiective, ton, vizual si ce nu se foloseste. La conflict cu `brand.md`, `audience.md` sau `content_strategy.md`, profilul castiga.
 - **Imagini: `context/reguli_imagini.md` e sursa unica** (metoda cu poza reala ca referinta, verificarea imaginilor primite, ce nu se mai face). Poza reala nu se propune ca rezerva.
 - **Ideea trece prin Poarta 1 (decizia Andreei, 2026-10-06, N3): ideea o aproba Andreea; nu se alege liber si nu se considera automat aprobata.** Cand Andreea nu da o idee
-  explicita, **propui** urmatorul item "de facut" din `context/plan_continut.md` (vezi
-  `context/content_strategy.md`, "Plan de continut") si astepti aprobarea ei; „urmatorul item din plan” NU inseamna idee aprobata. Daca nu exista plan activ sau s-a epuizat, o
-  intrebi daca vrea un plan nou inainte sa continui, nu alegi pe cont propriu.
+  explicita, **nu exista un calendar activ** (planul din `context/plan_continut.md` e ISTORIC, decizia ei 2026-10-06): ideile le propune B/C sau ea le da, iar ea le aproba la Poarta 1; nu alegi pe cont propriu si nu iei „urmatorul item din plan”.
 - **Nimic inventat nu trece nemarcat (decizia Andreei, 2026-10-06, N1; inlocuieste formularea din 2026-09-23 „nu conteaza ca inventezi daca eu aprob”).** Agentul **nu inventeaza experiente, opinii sau rezultate personale si nu le prezinta ca fiind ale ei.** Poate reformula informatii personale pe care ea i le-a furnizat. Daca are nevoie de o formulare personala care nu rezulta din informatiile ei, poate propune o varianta marcata `[DE APROBAT]`; Andreea decide daca reprezinta corect experienta ei; dupa aprobare, formularea poate fi folosita in postare. Fapte despre
   produse, piele sau cifre nu se inventeaza deloc. Singura sursa de adevar despre produsele
   incercate de Andreea e `knowledge/produse_incercate.md`. Cand lipseste un fapt necesar, **nu il inventezi si nu schimbi ideea aprobata pe cont propriu**: il ceri de la Andreea sau il marchezi `[DE APROBAT]`.

@@ -1,5 +1,7 @@
 # Plan de conținut — SageBeauty
 
+> **[DECIZIE ANDREEA 06.10: PLANUL / CALENDARUL DE POSTĂRI NU MAI ESTE URMAT.]** Tot ce e mai jos (calendar, tabele cu zile, itemi „de făcut”, regula „ia următorul item”) este **ISTORIC**: nu e sursă activă de idei și nu se execută automat. Ce e deja postat rămâne neatins. Ideile noi vin de la Andreea sau sunt propuse de B/C și trec prin Poarta 1. Strategia activă: secțiunea „STRATEGIA DE CREȘTERE APROBATĂ” și `outputs/rapoarte/2026-10-06-strategia-de-crestere-draft.md`.
+
 Planul de postări curent. Mecanismul complet e in `content_strategy.md` ("Plan de continut — sursa
 de idei implicita" si "Cum genereaza agentul un plan nou") — nu se duplica aici, doar planul in sine.
 
