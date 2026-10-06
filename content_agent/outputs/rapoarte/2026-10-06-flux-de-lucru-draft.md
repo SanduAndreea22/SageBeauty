@@ -34,6 +34,8 @@ Flux per postare; **P** = pas al tău; **C** = coordonator; agenții din arhitec
 | 11 | **Îmbunătățire** | Strategie & Analiză → **P** | seria de rapoarte, rezultate test | propuneri (ce continuăm / schimbăm / oprim) | nicio schimbare de piloni/frecvență/reguli fără **Aprob** | DISPONIBIL ACUM; evaluări 15.10 și ~29.10 |
 | — | **Integritatea regulilor** | Integritatea regulilor (la cerere) | fișierele de reguli | CURAT / CONFLICTE | după orice schimbare aprobată de regulă | DISPONIBIL ACUM |
 
+**Completare aprobată 06.10 (după retragerea directorului):** după pasul 4 (creare), **C alege hook-ul** dintre cele ≥5 variante ale lui D; după pasul 5 (verificare), **C dă avizul strategic final** înainte de poarta 2. QA verifică doar corectitudinea.
+
 **Reguli de oprire pentru toți agenții:** problemă gravă (fapt inventat, produs nepotrivit, conflict de reguli nerezolvabil, lipsă de date) → agentul **oprește etapa și raportează**, nu continuă și nu „repară pe ascuns". Niciun agent nu își acordă permisiuni noi.
 
 ## 3. Ritm de lucru (propunere; fără durate inventate)
