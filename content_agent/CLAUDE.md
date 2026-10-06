@@ -31,7 +31,7 @@ Cinci tipuri de continut, fiecare cu propriul agent in `prompts/`:
 
 Daca cererea Andreei numeste explicit unul dintre cele cinci ("prompt de poza", "postare", "reel",
 "carusel", "stories"/"story"), foloseste direct agentul corespunzator. Daca cere mai multe deodata ("vreau tot pachetul
-pentru X"), ruleaza-le pe toate cele cerute, in ordine: **poza → postare → reel/carusel → stories** (postarea
+pentru X"), ruleaza-le pe toate cele cerute (**"pachet" = poza + postare/carusel; reel si stories doar daca sunt numite explicit**, profil + decizia 2026-09-27), in ordine: **poza → postare → reel/carusel → stories** (postarea
 se poate referi la poza generata la primul pas; stories se fac mereu ultimele, din continutul deja
 generat). Daca cererea e ambigua (ex: doar "fa-mi ceva pentru
 Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si nu amesteca formatele.
@@ -39,7 +39,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 ## Reguli de continut (obligatoriu, pentru toti agentii)
 - **Profil strategic aprobat (2026-10-06): `context/instagram_brand_strategy_profile.md`** = sursa de referinta pentru nisa, public, obiective, ton, vizual, tipuri de continut si ce nu se foloseste. La conflict cu `brand.md`, `audience.md`, `content_strategy.md`, `identitate_vizuala.md`, `tone_of_voice.md` sau sabloanele din `prompts/`, profilul castiga. Toti agentii il citesc inainte de orice sarcina.
 
-- **Prioritate la conflict (2026-10-04):** ce spune Andreea acum › `context/reguli_imagini.md` (la imagini) › acest fisier › `context/preferinte.md` (intrarea cea mai noua o inlocuieste pe cea veche).
+- **Prioritate la conflict (2026-10-04, actualizat 2026-10-06):** ce spune Andreea acum › profilul `context/instagram_brand_strategy_profile.md` (nisa, public, obiectiv, ton, ce nu vrea) › `context/reguli_imagini.md` (la imagini) › acest fisier › `context/preferinte.md` (intrarea cea mai noua o inlocuieste pe cea veche).
 - **Imagini: `context/reguli_imagini.md` e sursa unica** (metoda cu poza reala ca referinta, verificarea imaginilor primite, ce nu se mai face). Poza reala nu se propune ca rezerva.
 - **Ideea vine din planul aprobat, nu se alege liber la fiecare cerere.** Cand Andreea nu da o idee
   explicita, iei urmatorul item "de facut" din `context/plan_continut.md` — vezi
@@ -53,6 +53,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
   categorie ar avea nevoie de un fapt lipsa, **alege alta categorie** in loc sa blocheze cu o
   intrebare. Intrebi doar cand Andreea insasi a cerut explicit ceva ce are nevoie de un fapt
   concret (ex: "un review despre produsul X") si nu ti-a dat destule detalii.
+- **Experienta vs fapt (clarificare 2026-10-06):** experienta/parerea/preferinta ei = propunere `[DE APROBAT]` (agentul poate propune, ea aproba). Caracteristicile produsului, ingredientele, cifrele si rezultatele masurate = niciodata inventate, nici cu aprobare.
 - **Vocea e a Andreei, nu a unui brand corporatist** — vezi `context/tone_of_voice.md`.
 - **Trasaturile fetei din poza de referinta nu se schimba niciodata**, indiferent de stilul ales
   pentru prompt-ul de poza.

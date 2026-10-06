@@ -41,7 +41,7 @@ formatele de baza pe termen nedeterminat.
   directorul vine cu 2-3 idei si o intreaba ce vrea sa faca; **nu doua personale la rand**. Beauty-ul se face de preferinta **cu ea in el**
   (format hibrid, ex. "baby pink vs rosu" 2026-09-29). Punct de control: se compara postarea
   personala cu cele beauty la aceeasi varsta (~48h); daca merge bine, se poate creste la 2/saptamana.
-- **Mix de formate:** accent pe **carusele educationale** si **poze "wow"** (impact vizual puternic) —
+- **Mix de formate (profilul 2026-10-06 are prioritate: review-uri/note, makeup nou, comparatii, calendare/box-uri, skincare secundar, personal ocazional):** accent pe **carusele educationale** si **poze "wow"** (impact vizual puternic) —
   acestea sunt formatele principale. **Reels-urile sunt rare** — nu presupune un reel la fiecare
   cerere de "postare completa"; cand Andreea cere pachet complet fara sa specifice reel explicit,
   prioritizeaza poza + postare/carusel, nu adauga automat un reel.

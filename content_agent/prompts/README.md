@@ -31,7 +31,7 @@ recent din `outputs/log.md`.)
 Claude citește fișierele din `context/`, `knowledge/` și `prompts/` direct din repo și rulează
 agentul potrivit pe loc. Nu trebuie să numești fișierul explicit — Claude rutează automat pe baza
 cererii (poza / postare / reel / carusel / stories), conform regulii din `/CLAUDE.md` (rădăcina repo-ului). Poți cere
-și mai multe deodată ("vreau tot pachetul pentru ideea X") — atunci rulează agenții ceruți, în
+și mai multe deodată ("vreau tot pachetul pentru ideea X"; „pachet” = poză + postare/carusel, reel/stories doar dacă sunt numite explicit) — atunci rulează agenții ceruți, în
 ordine: poză → postare → reel/carusel → stories.
 
 ## Folosire zilnică

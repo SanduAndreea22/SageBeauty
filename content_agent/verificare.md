@@ -16,7 +16,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] Fiecare experienta, parere, nota sau rezultat al Andreei exista in `knowledge/` (produse,
       analiza tenului, profil) sau a fost spus de ea in conversatie — **sau e marcat clar
       `[DE APROBAT]`** ca propunere de-a ta. Problema nu e sa propui, e sa propui pe ascuns. *(2026-09-22: "am exfoliat zilnic o vara intreaga" — inventat.)*
-- [ ] Unde lipseste parerea ei → `[PAREREA MEA: ...]`, nu o fraza completata.
+- [ ] Unde lipseste parerea ei si agentul NU are nicio propunere → `[PAREREA MEA: ...]`, nu o fraza completata; daca agentul propune o formulare, ramane marcata `[DE APROBAT]` (vezi `CLAUDE.md`, „Nimic inventat”).
 - [ ] Nicio statistica sau cifra falsa despre piele/produse; sfaturile sunt cunostinte general acceptate.
 - [ ] **Expertiza = ce a testat ea**, nu un titlu: fără „ca makeup artist / specialist / dermatolog” sau autoritate profesională pe care n-o are. (curs 30.09, regulă aprobată: „fă reguli din toate”)
 - [ ] Parerile ei sunt formulate ca ale ei ("pentru mine"), nu ca adevar universal.
@@ -59,7 +59,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] **Firul:** coperta anunta ce urmeaza si cate sunt ("5 greseli"); acelasi cuvant pe tot setul;
       rezumatul are titlu; intrebarea finala numeste exact la ce raspunzi. Test: coperta + ultimul
       slide se inteleg singure. *(2026-09-23: "Care dintre ele e a ta?" — neclar.)*
-- [ ] **Retentie (2026-09-24):** slide-ul 2 da un raspuns util complet + un motiv de swipe; intrebarea
+- [ ] **Retentie (2026-09-24; profilul 2026-10-06: retentia = context, nu obiectiv):** slide-ul 2 da un raspuns util complet + un motiv de swipe; intrebarea
       pentru comentarii apare si pe coperta sau pe slide-ul 2. *(Raport: 2.1 / 8 slide-uri vazute pe
       TikTok, 0 comentarii.)*
 - [ ] Fiecare slide are o imagine reala (fata, piele, produs, textura, mana) — niciun slide cu
