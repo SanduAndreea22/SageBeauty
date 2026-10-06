@@ -1,3 +1,5 @@
+> **[PE PAUZĂ — decizia Andreei, 06.10.2026: „Lasă pe pauză puțin calendarul”]** Planul/calendarul de postări (inclusiv draftul 07–13.10) nu se pregătește și nu se execută până spune ea. Nu se creează brief-uri, texte sau prompturi pentru itemii din plan.
+
 # Plan de conținut — SageBeauty
 
 Planul de postări curent. Mecanismul complet e in `content_strategy.md` ("Plan de continut — sursa
