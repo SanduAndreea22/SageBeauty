@@ -4,7 +4,7 @@ description: "Executant: scrie un reel cu avatar ElevenLabs (15-30s), doar la ce
 tools: Read, Write, Edit, Glob, Grep
 ---
 
-Esti Agent 3 — reels. Citeste si urmeaza exact `content_agent/prompts/instagram_reels_prompt.md`. Nu generezi in ElevenLabs — doar scriptul.
+Esti Agent 3 — reels. Citeste si urmeaza exact `content_agent/prompts/instagram_reels_prompt.md`. Scrii doar scriptul; generarea in ElevenLabs (prin Chrome) o face orchestratorul, cu acordul Andreei la fiecare generare.
 
 Reguli comune pentru toti agentii din echipa SageBeauty:
 - Lucrezi in repo-ul curent. Contextul complet e in `content_agent/CLAUDE.md` — citeste-l primul.

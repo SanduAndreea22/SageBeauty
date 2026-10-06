@@ -162,7 +162,6 @@ e despre stilul general, nu despre un carusel anume).
 *(Share in Story — oprit din 2026-09-27: Andreea nu posteaza Story Instagram. Nu se mai aminteste la livrare.)*
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu urmatorul item din plan, sau intrebarea pentru un fapt care
-ar face continutul mai bun. Nu mai multe optiuni, una.
+exemplu intrebarea pentru un fapt care ar face continutul mai bun sau varianta TikTok (urmatorul item din plan doar cand planul nu e pe pauza). Nu mai multe optiuni, una.
 
 Ideea de continut a Andreei (daca lipseste, alege-o singur — vezi mai sus): **[introdu ideea, sau lasa gol]**

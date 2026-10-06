@@ -41,6 +41,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 
 - **Prioritate la conflict (2026-10-04, actualizat 2026-10-06):** ce spune Andreea acum › profilul `context/instagram_brand_strategy_profile.md` (nisa, public, obiectiv, ton, ce nu vrea) › `context/reguli_imagini.md` (la imagini) › acest fisier › `context/preferinte.md` (intrarea cea mai noua o inlocuieste pe cea veche).
 - **Imagini: `context/reguli_imagini.md` e sursa unica** (metoda cu poza reala ca referinta, verificarea imaginilor primite, ce nu se mai face). Poza reala nu se propune ca rezerva.
+- **Calendar/plan PE PAUZA (Andreea, 2026-10-06: „Lasa pe pauza putin calendarul”):** cat timp e pe pauza nu creezi brief-uri, texte sau prompturi din plan si nu iei „urmatorul item”; lucrezi doar la ce cere Andreea explicit (ideea ei, rutata normal). Pauza dispare doar cand ea o scoate.
 - **Ideea vine din planul aprobat, nu se alege liber la fiecare cerere.** Cand Andreea nu da o idee
   explicita, iei urmatorul item "de facut" din `context/plan_continut.md` — vezi
   `context/content_strategy.md` ("Plan de continut"). Daca nu exista plan activ sau s-a epuizat, o

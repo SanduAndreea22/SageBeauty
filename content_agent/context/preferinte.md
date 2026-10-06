@@ -197,3 +197,4 @@ Pentru slide-urile cu produse, Andreea vrea imagini GENERATE, cu fundal nou; poz
 - [2026-10-06] [audit, grupa 1 pct.4] — Andreea a aprobat: antetul verificare.md = reguli aprobate, puncte noi doar prin protocol.
 - [2026-10-06] [audit, grupa 1 pct.5] — Andreea a aprobat: lista agentilor din CLAUDE.md completata cu research; parantez mutata la corector-logica; precizat ca doar director/executanti trimit la prompts/.
 - [2026-10-06] [audit, grupa 1 pct.6] — Andreea a aprobat: research = la cererea orchestratorului (directorul cere prin brief); rand in unelte.md; legenda comuna de etichete; [F] cu URL din research = sursa valida pentru fapte generale (verificator-fapte.md, verificare.md), nu pentru experienta/parerea ei.
+- [2026-10-06] [audit, grupa 1 pct.7] — Andreea a aprobat: scos „3-4 Stories/saptamana” si Stories din „Pasul urmator” (5 prompturi); pauza calendarului notata in CLAUDE.md; agent-reels: generarea o face orchestratorul cu acordul ei.
