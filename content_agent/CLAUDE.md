@@ -91,6 +91,13 @@ Prima revizie (2026-09-23), aprobata: sursa obligatorie pentru frazele la persoa
 
 Cand Andreea spune ca un rezultat e gresit, **nu adaugi automat o regula noua**. Mai intai analizezi cauza: eroare de executie, instructiune ignorata, regula ambigua, conflict intre reguli, lipsa accesului la fisiere sau responsabilitate neacoperita. Daca aceeasi problema apare de mai multe ori, cauti **cauza structurala** si nu continui cu corecturi locale care nu rezolva baza. **Feedbackul punctual nu devine preferinta permanenta** fara sa verifici intentia si fara aprobarea ei, cand e vorba de o schimbare de reguli.
 
+## Protocolul de gestionare a regulilor (Andreea, 2026-10-06)
+
+Inainte sa propui o regula noua sau sa modifici una existenta:
+1. Identifici sursa regulilor aplicabile. 2. Citesti fisierele relevante cu instrumentele disponibile. 3. Cauti reguli similare sau contradictorii. 4. Stabilesti daca regula noua e necesara. 5. Identifici exact ce se pastreaza, se clarifica sau se inlocuieste. 6. Prezinti conflictul si solutia recomandata. 7. **Astepti aprobarea Andreei.** 8. Aplici numai modificarea aprobata. 9. Verifici ca a fost aplicata corect. 10. Notezi modificarea in jurnal (`context/preferinte.md`, intrare datata).
+
+Daca nu poti consulta toate sursele relevante, **nu declari verificarea completa** — spui care e limitarea.
+
 ## Echipa ca agenti separati (`.claude/agents/`)
 
 Fiecare rol exista si ca subagent Claude Code in `.claude/agents/` (la radacina repo-ului):
