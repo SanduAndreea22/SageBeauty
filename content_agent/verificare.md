@@ -74,7 +74,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 
 - [ ] 4:5 pentru feed (9:16 doar la Stories/Reels). *(2026-09-22.)*
 - [ ] Textura reala a pielii ceruta explicit — nu "piele impecabila". *(2026-09-22.)*
-- [ ] Haina si machiajul difera de ultimele 2-3 poze din log (exceptie: produsul subiect).
+- [ ] Haina: vezi punctul cu registrul `context/haine_folosite.md` (articol si culoare nerepetate); machiajul difera de ultimele 2-3 poze din log (exceptie: produsul subiect).
       *(2026-09-22: roz + nude la fiecare poza.)*
 - [ ] Machiajul porneste de la `knowledge/profil_frumusete.md`, fara eyeliner grafic.
 

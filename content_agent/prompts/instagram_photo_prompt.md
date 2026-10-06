@@ -41,8 +41,8 @@ cadru diferit, poate si lumina diferita), nu variatii ale aceleiasi scene.
 
 **Regula explicita: nu implica automat imbracaminte roz sau machiaj nude.** Astea erau doar
 alegerile din exemplul de mai jos, nu un implicit al agentului — Andreea a semnalat ca s-au repetat
-in aproape toate pozele. Inainte sa scrii, alege in mod deliberat o culoare de imbracaminte si un
-stil de machiaj diferite de ultimele 2-3 poze din `outputs/log.md` / `outputs/poze/`. Variaza real:
+in aproape toate pozele. Inainte sa scrii, alege in mod deliberat o haina (articol si culoare) care nu apare in `context/haine_folosite.md` (registrul, regula Andreei 2026-09-30) si un
+stil de machiaj diferit de ultimele 2-3 poze din `outputs/log.md` / `outputs/poze/`. Variaza real:
 culori de imbracaminte (alb, negru, bej, verde inchis, albastru, bordo, etc., nu doar roz), stiluri
 de machiaj (nude, dar si smokey, colorat, glossy, minimalist etc., dupa ce se potriveste ideii) —
 alegerea trebuie motivata de ideea postarii, nu implicita.
