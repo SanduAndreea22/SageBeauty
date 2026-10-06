@@ -1,6 +1,7 @@
 # Etapa 4 — Arhitectura sistemului multi-agent — DRAFT pentru aprobare (2026-10-06)
 
-> **STATUS: DRAFT / PROPUNERE.** Nu s-a creat, modificat sau eliminat niciun agent. Nimic nu se implementează fără „Aprob" (ANALIZĂ → PROPUNERE → APROBARE → IMPLEMENTARE → TESTARE → RAPORTARE). Bază: profil aprobat, strategie aprobată (06.10), regula că ipotezele nu sunt fapte.
+> **REVIZUIT 06.10 (decizia Andreei): „câte un agent pe literă” A–H, în locul arhitecturii unite din 5 agenți** — vezi `context/ai_system_manager.md` și `CLAUDE.md`. Documentul de mai jos rămâne ca istoric al analizei (funcțiile reunite se justifică doar pentru varianta aprobată inițial).
+> **STATUS (inițial): DRAFT / PROPUNERE.** Nu s-a creat, modificat sau eliminat niciun agent. Nimic nu se implementează fără „Aprob" (ANALIZĂ → PROPUNERE → APROBARE → IMPLEMENTARE → TESTARE → RAPORTARE). Bază: profil aprobat, strategie aprobată (06.10), regula că ipotezele nu sunt fapte.
 > Legendă: **[F]** fapt verificat în repo/conversație · **[H]** ipoteză · **[P]** propunere.
 
 ## 1. Situația de plecare **[F]**

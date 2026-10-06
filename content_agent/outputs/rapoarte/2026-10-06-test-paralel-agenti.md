@@ -1,5 +1,6 @@
 # Test în paralel — agenții noi vs. lanțul vechi (aprobat de Andreea, 2026-10-06)
 
+> **REVIZUIT 06.10 (după „câte un agent pe literă”):** agenții noi sunt acum `research` (B), `strategie-editorial` (C), `creare-continut` (D), `continut-vizual` (E), `qa-text` (F) + `verificator-imagini`, `auditor-reguli` (G), `analiza-crestere` (H); fuziunile `strategie-analiza` și `continut` sunt supersedate. Protocolul de comparație de mai jos rămâne valabil (în locul numelor `strategie-analiza`/`continut` se citesc agenții separați corespunzători).
 > Agenții vechi rămân **intacți** până vedem rezultatele; nimic nu se retrage fără aprobarea ei. Agenții noi: `strategie-analiza`, `continut`, `qa-text` (+ `verificator-imagini`, `auditor-reguli` păstrați). Nu s-au rulat încă; primul test = următoarele postări reale (07.10 „Tested by Deea", 08.10, încă una).
 
 ## Cum se rulează
