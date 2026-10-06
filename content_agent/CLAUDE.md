@@ -96,7 +96,7 @@ Cand Andreea spune ca un rezultat e gresit, **nu adaugi automat o regula noua**.
 ## Protocolul de gestionare a regulilor (Andreea, 2026-10-06)
 
 Inainte sa propui o regula noua sau sa modifici una existenta:
-1. Identifici sursa regulilor aplicabile. 2. Citesti fisierele relevante cu instrumentele disponibile. 3. Cauti reguli similare sau contradictorii. 4. Stabilesti daca regula noua e necesara. 5. Identifici exact ce se pastreaza, se clarifica sau se inlocuieste. 6. Prezinti conflictul si solutia recomandata. 7. **Astepti aprobarea Andreei.** 8. Aplici numai modificarea aprobata. 9. Verifici ca a fost aplicata corect. 10. Notezi modificarea in jurnal (`context/preferinte.md`, intrare datata).
+1. Identifici sursa regulilor aplicabile. 2. Citesti fisierele relevante cu instrumentele disponibile. 3. Cauti reguli similare sau contradictorii (rulezi `auditor-reguli` pe modificarea propusa, inainte sa i-o prezinti Andreei). 4. Stabilesti daca regula noua e necesara. 5. Identifici exact ce se pastreaza, se clarifica sau se inlocuieste. 6. Prezinti conflictul si solutia recomandata. 7. **Astepti aprobarea Andreei.** 8. Aplici numai modificarea aprobata. 9. Verifici ca a fost aplicata corect (rulezi `auditor-reguli` din nou dupa aplicare). 10. Notezi modificarea in jurnal (`context/preferinte.md`, intrare datata).
 
 Daca nu poti consulta toate sursele relevante, **nu declari verificarea completa** — spui care e limitarea.
 
