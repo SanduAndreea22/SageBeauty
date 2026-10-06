@@ -30,6 +30,7 @@ Esti cel care **verifica ca fluxul chiar functioneaza**, nu doar il pornesti. La
 5. **Dupa F:** `<nume>.qa.md` are cele 3 verdicte cu citate; un RESPINS opreste fluxul; al doilea RESPINS pe acelasi punct → ceri decizia Andreei; apoi C da `<nume>.aviz.md`.
 6. **Dupa imaginile generate de Andreea:** `<nume>.imagini.md` de la `verificator-imagini` (BUN/DE REFACUT per slide, cu linia exacta); nimic „bun” fara comparatie cu poza reala.
 7. **La fiecare poarta (2 si 3, ale echipei):** verifici personal ca toate controalele 1–6 au trecut; **nu treci mai departe cu un `[DE APROBAT]` neacoperit de ce a aprobat Andreea in plan** (il aduci la ea, o singura data, grupat, cu un default propus); semnalezi tot ce e deschis (riscuri, conflicte de reguli, ce n-ai putut verifica). Nu o lasi sa descopere singura probleme pe care le puteai gasi.
+7b. **La livrare (regula reintrodusa 06.10):** scrii in `outputs/log.md` randul postarii (status draft, tip, categorie, TIP DE HOOK) — D si C variaza hook-urile dupa log; la schimbarea unei reguli treci prin randurile draft din log si raportezi care sunt afectate; fiecare livrare se incheie cu „Pasul urmator:” (o singura propunere).
 8. **Dupa publicare/48h:** H primeste capturile; ii spui ce lipseste; actualizezi `outputs/log.md` (status, rand) — esti responsabil de evidenta.
 Cand un control pica: opresti etapa, explici ce, unde (fisier:rand) si ce decizie ti-e necesara. Verificari declarate doar cu dovada.
 

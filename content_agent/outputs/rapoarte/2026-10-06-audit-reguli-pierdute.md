@@ -1,0 +1,49 @@
+# Audit G: reguli vechi pierdute / partial acoperite (2026-10-06, fbf7370)
+Citit integral: toate fisierele vechi din lista + fisele actuale + CLAUDE.md, preferinte.md, reguli_imagini.md, profil. NU citit: `prompts/instagram_reels_prompt.md`, `instagram_stories_prompt.md`, agentii vechi agent-postare/poza/stories/reels (nu erau in lista), `ai_system_manager.md`, strategia draft, `knowledge/curs/*`. Verificarea nu e completa pentru reels/stories. Nu am modificat nimic. Sigle: F = qa-text, D = creare-continut, C = strategie-editorial, E = continut-vizual, H = analiza-crestere, A = ai-system-manager.
+
+## A. PIERDUTE sau DOAR PARTIAL (regula | sursa veche | cine ar trebui s-o poarte, unde | conflict?)
+**1. Logica si claritatea (cerinta Andreei)**
+1. Pronume/referinte clare ("Frecatul il rupe": ce rupe?) | agent_corector-logica #5 | F, trecerea LOGICA | LIPSA, fara conflict.
+2. Semne si termeni care se citesc gresit (=, →, ✗; "Waterproof = apa"); motivul real al rolului (incidentul waterproof A/B) | corector #1 | F LOGICA | PARTIAL (a ramas doar "se inteleg din prima").
+3. Cauza → efect corect ("de-asta", "deci"), nicio contradictie de logica intre slide/caption/TikTok | corector #4 | F LOGICA | LIPSA (F verifica doar coerenta de fapte).
+4. Swipe-urile duc la ce anunta ("→ slide 3", "Încă 3 categorii →"); coperta promite exact ce livreaza ("3 lucruri" = 3 diferite); rezumatul spune exact ce s-a spus | corector #3, verificare §3, agent_carusel "Firul" | F LOGICA + D Carusel | PARTIAL: azi doar in `CLAUDE.md` rd.56 ("Citirea orchestratorului"), facultativa si a coordonatorului (N13). F nu o are.
+5. Testul "coperta + ultimul slide se inteleg singure" | verificare §3, carusel | F LOGICA (D il are in Carusel) | PARTIAL. Acoperite deja: acelasi cuvant-fir, rezumat cu titlu, intrebarea finala numeste exact la ce raspunzi (D + F REGULI).
+6. Imaginea si textul nu se contrazic (ce se vede vs ce scrie) | corector #6 | F LOGICA | PARTIAL (F compara doar textele din `.vizual.md`; E se auto-verifica, nu e independent).
+7. Romana naturala, nu a traducere; ordinea citirii (coperta → slide-uri → ultimul → caption → TikTok) | corector #8 | F LOGICA | LIPSA (D are vocea, nimeni n-o verifica).
+8. BRIEFUL: nici vechiul corector nu verifica brief-ul (citea doar continutul) → regula NOUA, nu pierduta. Azi nimeni nu verifica claritatea brief-ului (mesaj in o propozitie, intrebare precisa, functia de incredere cu raspuns). Candidat: C (auto-verificare inainte de trimitere) sau F pas 0. | CONFLICT intern in C: rd.17 "fara hook in brief" vs rd.26 "briefurile includ… hook-ul ales".
+**2. Voce, hook, caruzel, caption**
+9. Fara majuscule strigate / "SOCANT" / "NIMENI NU-TI SPUNE" | tone_of_voice, Reguli | D Voce | LIPSA, fara conflict.
+10. Conditiile per tip de hook (Cele trei greseli = doar greseli facute de ea, fiecare cu alternativa; De la zero = doar produse folosite; Sistemul = rutina ei reala; Ce n-as mai cumpara = din produse_incercate; Toata lumea spune = explici si cand merge; Opreste-te/Aud mereu = doar daca e real) + exemple | tone_of_voice, tabel | D Hook | PARTIAL (lista celor 19 tipuri e completa; conditiile nu).
+11. Alegerea hook-ului: lipsesc relevant ACUM (sezon), detaliu concret, curiozitatea nu ascunde sensul si primeste raspuns, fara cuvinte inutile, variantele nu incep toate cu "Cum sa", "atrage persoana potrivita, nu cea mai dramatica" | tone_of_voice rd.73-74, Hook Lab | C "Alegi hook-ul" (are ~6 din ~11) | PARTIAL.
+12. Hook-ul si ultimul rand promit acelasi lucru | verificare §2 | F REGULI (D o are) | PARTIAL.
+13. Hook ~8–10 cuvinte + slide 2 max ~25–30 cuvinte (test aprobat 29.09, "devine regula daca merge", preferinte rd.54) | tone_of_voice rd.79, agent_carusel | D Hook/Carusel | LIPSA. SE BATE cu E1 (titlu 6–7 cuvinte, C/D). Statutul testului nu e inchis nicaieri → decizia Andreei.
+14. Minim un slide "gresit vs corect" (obligatoriu) | verificare §3, agent_carusel | D Carusel, F REGULI | SLABIT: D "unde se potriveste", F nu-l verifica; nicio decizie inregistrata.
+15. Fraza de trimitere ("Trimite-i-o prietenei cu ten gras"), plan IG aprobat 29.09 | post prompt, verificare 5b-IG | D Caption | LIPSA (grep: zero mentiuni in fise). Andreea a scos-o doar la Kong (preferinte rd.162), nu general → decizie ei.
+16. Melodie TikTok: D cere "[DE APROBAT]" + doar piese atestate in `knowledge/`; preferinte rd.210: "melodia aleasa de agent, fara pas separat de aprobare" | verificare 5b | D TikTok | CONFLICT REGULI: `[DE APROBAT]` blocheaza Poarta 2 (CLAUDE.md rd.39). Restrictia "doar atestate" nu are decizie in spate. Lipseste motivul "sunet original cand vrea sa promoveze".
+17. Glow Diary: link permanent in bio, pomenit explicit doar cand se leaga de o recenzie completa, nu la fiecare postare | brand.md | C/D | LIPSA (zero mentiuni in fise); risc de a incalca "o singura actiune".
+18. Coperta cu fata ei are prioritate pe IG | verificare 5b-IG | C/E | LIPSA; tensiune cu E1 (produs mare, "fata ramane").
+19. D nu citeste `knowledge/examples/good_posts.md` (calibrare voce) si `bad_posts.md` ("De evitat" din brief); fisierele exista | agent_postare, director | D Intrari | LIPSA.
+**3. Fapte si produse**
+20. Date: zile, data postarii, draft vs publicat vs `log.md` | verificator-fapte #6 | F FAPTE | LIPSA (doar C calculeaza zilele, la calendar). `profilul_meu.md` lipseste din intrarile F (verificator-fapte il citea) | PARTIAL.
+**4. Proces si evidenta**
+21. Rand in `outputs/log.md` la livrare (Status draft, tip, categorie, TIP DE HOOK) | agentii vechi "Dupa livrare" | A §2c.8 | PARTIAL: A scrie logul doar "dupa publicare/48h", dar D si C se bazeaza pe log pentru variatia hook-urilor → nimeni nu-l scrie la livrare. Important.
+22. La schimbarea unei reguli: treci prin randurile draft din log si raportezi care sunt afectate (N11) | verificare §6 | A §7 / G | LIPSA.
+23. "Pasul urmator: o singura propunere" la finalul fiecarei livrari | toti agentii vechi | D/C/E | LIPSA (minor).
+**5. Strategie / raportare**
+24. Campuri de brief pierdute: Tip crestere/brand, "Pentru PR", Retentie (carusel), "De evitat", "Ce crede publicul acum → ce aratam diferit", campurile conditionale Valori/Dovada/Culise/Diagnostic | director Sarcina 3 | C Rezultat | PARTIAL (lista "UNICA" scurta pare intentionata; de confirmat). "NU REPETA HOOK-URI" (preferinte rd.12: nici formularea, verifica si postarile publicate, brief-ul listeaza hook-urile folosite) e mai strict decat D/F ("tip variat", orientativ N17) → PARTIAL.
+25. Reels: motivul personal (rusine fata de avatar), "nu se readuce ca tradeoff, nu se sugereaza mai multe"; postarile personale nu sunt abateri de la strategie; recomandarile = sugestii, fara presiune cand n-are timp | content_strategy, brand.md | C + H Limite | PARTIAL: profil §8 si C permit "propunere argumentata"; motivul si interdictia de presiune lipsesc → decizie ea.
+26. H: "De ce a mers" (hook/subiect/tensiune/emotie/utilitate/specific/dovada/actiune), cifre potrivite tipului crestere vs brand, concluzie pe tip de hook, audit pe piloni (~20 postari), metrici media kit, raport scurt (3 observatii + 1 recomandare), la promovare TikTok: public setat (femei, RO, 18–34; doar intervale) INAINTE de confirmare | director Sarcina 1 | H Responsabilitati | PARTIAL. "Unde se pierde urmaritorul" = istoric explicit (N7), NU se readuce.
+27. Raspuns la comentariu/DM cu obiectie (ascultă → o intrebare → fapt → invitatie), doar la cererea ei | content_strategy | D | LIPSA. Contact PR: "item dedicat din cand in cand", fara tarife/livrabile promise | C | PARTIAL.
+
+## B. Deja acoperite (titluri)
+Nimic inventat / `[DE APROBAT]` / persoana I cu sursa; expertiza = ce a testat; PR marcat, "cu banii mei"; hook 1 propozitie + situatie reala + <2 s + formule cu experienta doar cu fapte; formula hook; toate cele 19 tipuri de hook; caption 1 fraza / 2–4 propozitii; max 5 hashtag-uri, 2–3 emoji; clisee; diacritice; o singura actiune; educational P→C→P→L; Ziua 3; functia de incredere; Valori, Dovada, Culise; re-hook, slide 2 + swipe, intrebarea si devreme; fir si rezumat cu titlu; TikTok (titlu, caption, 3–5 hashtag-uri); alt text; fara comentariu fixat; verificare dupa postare; haine/idee nerepetate; toate regulile vizuale/prompt/imagini (E + reguli_imagini); verificare imagini (verificator-imagini); numere care se aduna, coerenta intre texte; reels/stories in D; unelte in A §2b.
+
+## C. Invechite / inlocuite explicit (NU se readuc)
+Threads, Story, comentariu fixat, Canva, poza reala ca rezerva, `[POZA MEA]`, `[PAREREA MEA]` (N1); `plan_continut.md`/"urmatorul item" (N3); 80/20, "nu doua personale la rand", "1 poza/saptamana" (N2); 4–5/saptamana ca ritm fix (3+1, minim 2); carusel 6–10 slide-uri (4–7, strategia); "directorul alege hook-ul" (C); grila "unde se pierde urmaritorul" (N7); "dau note" ca dovada (promovat platit); fotografii reale cu text in editor (respinse 04.10); `corector-logica`/`verificator`/`verificator-fapte` (→ F); "tot pachetul" automat (N10); 3 portile Andreei (acum doar calendarul).
+
+## Concluzie
+1. Substanta de continut (voce, hook-uri, caruzel, caption, fapte, imagini) s-a mutat aproape integral in fise; pierderea reala e mica si concentrata.
+2. Cea mai mare lacuna: verificarea logicii. Din 8 puncte ale corectorului, F are clar 3; lipsesc referinte, cauza→efect, romana naturala; swipe-urile sunt doar in CLAUDE.md, facultativ. Brief-ul nu e verificat de nimeni.
+3. Alte pierderi importante: randul de log la livrare (rupe verificarea variatiei hook-urilor), data/status in F, "gresit vs corect" slabit, Glow Diary, fraza de trimitere.
+4. Conflicte cu decizie necesara (nu le aleg eu): #13 (8–10 cuvinte/25–30 cuvinte vs E1 6–7), #16 (melodie `[DE APROBAT]` vs "fara aprobare"), #15, #25, brief cu/fara hook in C (#8).
+5. Raspuns la "de ce ati sters": regulile au fost mutate in fise, dar nu toate cu aceeasi finete; ce lipseste mai sus trebuie readus de la caz la caz, nu in bloc.
