@@ -37,7 +37,7 @@ Capturi și poze originale păstrate integral, fără politică de arhivare; fi�
 | **2.4** | restul de 25 de poze Sephora din 30.09 (după 1.1) | înlocuite pentru TikTok de pozele din 02.10; pot fi sursă pentru faptele despre produse | **Arhivează**, nu șterge |
 | **2.5 — APROBAT de Andreea („Poți să ștergi și 2.5”) și APLICAT ca ȘTERGERE, nu arhivare; recuperabil din istoricul git. Referințele active din `CLAUDE.md` și din protocolul testului au fost actualizate.** | agenții supersedați `strategie-analiza.md` și `continut.md` | înlocuiți de agenții separați | **Arhivează** (propun după testul în paralel) |
 
-### 3. DE DECIS DE TINE (nu propun ștergere)
+### 3. DE DECIS DE TINE — **APROBAT 06.10 de Andreea: „Mută-le în arhivă” (3.1–3.4 mutate în `content_agent/arhiva/`, cu `INDEX.md`; nimic șters)**
 | # | Ce | De ce contează | Opțiuni |
 |---|---|---|---|
 | **3.1** | `knowledge/curs/` — 65 de slide-uri JPG, 304 MB | sursa regulilor din curs; conținutul e deja în notițele `.md` | păstrez / **mut slide-urile în arhivă** / le comprim (redimensionare) |
