@@ -16,7 +16,7 @@
 | Publicare TikTok | aplicatia TikTok (photo mode — carusele si poze single, fara video) | Andreea | aceleasi imagini ca pe Instagram; agentul livreaza "Varianta TikTok" (titlu, caption scurt, 3-5 hashtag-uri, melodie aleasă (titlu + artist reale, [DE APROBAT])). Pe TikTok ajunge la public nou: primul carusel 94% non-urmaritori, 91% femei |
 | Salvare si istoric | `outputs/`, `outputs/log.md`, git (push pe `main`) | orchestratorul | |
 
-> **Din 2026-09-27 Andreea publica pe TikTok + Instagram feed** — fara Threads si fara Story Instagram (randurile despre ele raman ca istoric).
+> **Din 2026-09-27 Andreea publica pe TikTok + Instagram feed** — fara Threads si fara Story Instagram (randurile despre ele au fost scoase).
 
 ## Ce NU poate face agentul
 

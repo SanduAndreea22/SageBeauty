@@ -55,7 +55,9 @@ formatele de baza pe termen nedeterminat.
 in avans.** Fisierul `content_agent/context/plan_continut.md` tine planul curent (status draft/aprobat
 si un tabel de itemi in ordine, cu status de facut/facut).
 
-Cand Andreea cere continut (poza/postare/carusel/reel) **fara sa dea o idee explicita**:
+> **PAUZA (Andreea, 2026-10-06):** cat timp calendarul e pe pauza, pasii de mai jos nu se aplica; fara idee explicita o intrebi ce vrea (vezi `CLAUDE.md`).
+
+Cand Andreea cere continut (poza/postare/carusel/reel) **fara sa dea o idee explicita** (si planul nu e pe pauza):
 
 1. Deschide `plan_continut.md`.
 2. Daca exista un plan cu status **aprobat** si cu cel putin un item **de facut** → ia **urmatorul**

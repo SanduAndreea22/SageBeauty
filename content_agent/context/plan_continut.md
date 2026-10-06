@@ -77,7 +77,7 @@ activ abia dupa ce Andreea il aproba explicit (status trece din "draft" in "apro
 ## Reguli noi, aplicate la fiecare item de mai jos (aprobate de Andreea, 2026-09-29)
 
 1. **Testul aprobat (carusel):** coperta cu fata ei (ref. `knowledge/poze/andreea-referinta-fata.jpg`), hook ~8-10 cuvinte, slide 2 max. ~25-30 cuvinte, **re-hook la mijloc** (slide 4-5, doar cu fapte reale). Tinta: >2/8 slide-uri vazute si >~4 s pe vizualizare (TikTok).
-2. **Planul de crestere IG (aprobat):** cuvinte-cheie in prima fraza a caption-ului IG; text alternativ (alt text) la fiecare imagine/slide; fraza de trimitere in caption („Trimite-i-o prietenei...”, nu „da like”); 3 postari fixate pe profilul IG; randul „Toate notele mele sunt pe IG” in comentariul fixat TikTok, doar la „Dau note”; hashtag-uri max. 5.
+2. **Planul de crestere IG (aprobat):** cuvinte-cheie in prima fraza a caption-ului IG; text alternativ (alt text) la fiecare imagine/slide; fraza de trimitere in caption („Trimite-i-o prietenei...”, nu „da like”); 3 postari fixate pe profilul IG; [ISTORIC: „comentariul fixat” nu se mai scrie, 2026-09-30] randul „Toate notele mele sunt pe IG” in comentariul fixat TikTok, doar la „Dau note”; hashtag-uri max. 5.
 3. **Imagini = DOAR prompt ChatGPT COMPLET**, gata de lipit intr-o conversatie NOUA (fidelitatea fetei + scena + produsul + textul + etichetele, tot in prompt). **Fara Canva**, fara prompturi de „corectura”/„editare”/„pastreaza imaginea”.
 4. **Bloc de fidelitate a fetei** din `context/identitate_vizuala.md` in fiecare prompt cu fata ei.
 5. **O singura fata pe imagine** cand se poate (generatorul deformeaza doua fete).

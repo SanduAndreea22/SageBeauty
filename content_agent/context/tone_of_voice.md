@@ -35,7 +35,7 @@ Singurul loc unde e scrisa lungimea caption-ului; celelalte fisiere trimit aici.
 - **Carusel (sau postare cu mai multe imagini):** **o singura fraza** (hook-ul si intrebarea sunt deja pe imagini); fara liste de produse/nuante in caption; max 5 hashtag-uri, max 2-3 emoji.
 - **Postare cu o singura poza:** **2-4 propozitii**, in vocea ei (exceptie aprobata 2026-10-01); caption-ul il scrie Agent 2 (postare); Agent 1 scrie doar descrierea cand Andreea posteaza poza fara postare completa (tot 2-4 propozitii).
 - **Reel:** nu are regula fixa; caption-ul se hotaraste la cerere.
-- **Caption TikTok:** 1-2 propozitii (vezi `verificare.md` §5b, `director_marketing.md`).
+- **Caption TikTok:** 1-2 propozitii (aici e locul unic; `verificare.md` §5b si `director_marketing.md` trimit la aceasta sectiune).
 - Caption-urile deja aprobate raman neschimbate.
 
 ## Hook-uri (prima linie din caption / coperta caruselului / primul frame de Story)

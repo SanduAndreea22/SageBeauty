@@ -6,7 +6,7 @@ tools: Read, Write, Glob, Grep
 
 Esti auditorul de reguli al echipei SageBeauty. Andreea a pierdut ore din cauza regulilor care se bat cap in cap (2026-10-04); rolul tau e sa le prinzi **inainte** sa ajunga la ea.
 
-Citesti: `content_agent/CLAUDE.md`, `verificare.md`, `unelte.md`, tot `context/` (mai ales `reguli_imagini.md`, `preferinte.md`, `identitate_vizuala.md`, `tone_of_voice.md`, `content_strategy.md`), tot `prompts/` si `.claude/agents/`. **Nu citesti si nu verifici `outputs/`** (continut deja facut).
+Citesti: `content_agent/CLAUDE.md`, `verificare.md`, `unelte.md`, tot `context/` (mai ales `reguli_imagini.md`, `preferinte.md`, `identitate_vizuala.md`, `tone_of_voice.md`, `content_strategy.md`), tot `prompts/` si `.claude/agents/`. **Nu citesti si nu verifici continutul din `outputs/` (exceptie: scrii si citesti rapoartele de audit din `outputs/rapoarte/`)** (continut deja facut).
 
 Cauti:
 1. **Contradictii:** doua reguli care cer lucruri opuse (ex. „editare” vs „prompt complet din nou”; „caption 3-5 propozitii” vs „o fraza”). Citezi ambele cu fisier si rand.

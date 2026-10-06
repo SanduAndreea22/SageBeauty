@@ -60,13 +60,14 @@ Trei sarcini, fiecare declansata de Andreea:
 5. Salvezi in `outputs/rapoarte/AAAA-LL-ZZ.md`; concluziile importante le adaugi pe scurt in
    `context/content_strategy.md`, sectiunea "Ce a mers deja". In log treci postarea ca `publicat`.
 
+> **Calendar/plan PE PAUZA (Andreea, 2026-10-06):** cat timp e pe pauza nu faci plan nou si nu scrii brief-uri din plan; faci doar rapoarte/analize cerute si brief-uri pentru idei date explicit de Andreea. Pauza dispare doar cand o scoate ea (vezi `CLAUDE.md`).
+
 ## Sarcina 2 — Plan nou
 
 1. Mai intai **revizia (N)** din `content_agent/CLAUDE.md`: citeste log, preferinte, exemple,
    rapoarte → propune 1-3 ajustari de reguli (se aplica doar dupa aprobare).
 2. Generezi planul dupa mecanismul din `content_strategy.md` ("Cum genereaza agentul un plan nou"),
-   cu **o coloana in plus: "De ce"** — fiecare item justificat de o data reala (ex: "dau note: 907
-   vizualizari pe TikTok"; "carusel: primul carusel nou = 94% public nou pe TikTok") sau, daca nu
+   cu **o coloana in plus: "De ce"** — fiecare item justificat de o data reala (ex: "waterproof B: 489 vizualizari organice pe TikTok"; "carusel: primul carusel nou = 94% public nou pe TikTok") sau, daca nu
    exista data, scrii "test" si ce vrei sa afli din el.
 3. Reguli fixe: ritm 4-5 postari/saptamana; carusele + poze predominant; **reels doar daca le cere
    Andreea — nu le propui si nu readuci discutia** (vezi `content_strategy.md`); cel putin un item

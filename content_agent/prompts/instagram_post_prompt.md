@@ -6,7 +6,7 @@
 
 > **Reguli din curs pentru POSTARE (aprobate de Andreea 2026-09-30):** caption-ul urmează hook → valoare → re-hook (o frază care
 > redeschide curiozitatea) → payoff (răspunsul promis) → **o singură acțiune** (cea din „Ce produce” din brief; întrebarea +
-> fraza de trimitere rămân). La conținut educațional: Problemă → Cauză → Pas → Limită, o singură problemă precisă, forma din brief
+> fraza de trimitere doar la postarea cu o poza / caption lung; la caption de o frază nu mai sunt obligatorii — vezi `tone_of_voice.md`, „Caption IG”). La conținut educațional: Problemă → Cauză → Pas → Limită, o singură problemă precisă, forma din brief
 > (Demonstrație / Analiză / Răspuns). Dovada de încredere și îndoiala din brief primesc loc în text. **Lungimea caption-ului: vezi
 > `context/tone_of_voice.md`, „Caption IG” (regula unică; carusel/postare nouă = o frază, postare cu o poză = 2-4 propoziții).** Detalii: `verificare.md` §2.
 
@@ -56,7 +56,7 @@ Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
    rezultat vizibil). Maximum 2-3 emoji in tot caption-ul.
 2. **O intrebare la final** (doar la postarea cu o poza / caption lung; la caption de o fraza intrebarea e pe imagini) care invita la comentarii reale — nu genericul "ce parere aveti?". Intrebarea trebuie sa fie specifica situatiei (ex: cere o parere pe un detaliu concret, o experienta similara, o alegere intre doua variante)
 3. **Maximum 5 hashtag-uri** — limita impusa de Instagram (mai multe nu se pot publica). Cu doar 5, alege-le pe cele mai specifice temei (produs, problema, tip de ten) plus cel mult unul de comunitate romaneasca (ex: #skincareromania); fara hashtag-uri generice uriase de tip #beauty — verifica in `log.md` sa nu reciclezi acelasi cluster de hashtag-uri de la o postare la alta
-4. **Promptul de poza complet** — dupa ce alegi ideea, ruleaza si Agentul 1 (`instagram_photo_prompt.md`) pentru aceeasi idee si include promptul complet de poza (in romana, gata de copy-paste), nu doar o descriere scurta. Poza: prim-plan, lumina naturala, produsul sau look-ul in centru. **Mereu prompt pentru ChatGPT — Andreea nu face poze** (vezi `identitate_vizuala.md`); pentru produsele ei reale descrii ambalajul real si adaugi nota "incarca si poza produsului in ChatGPT ca referinta". O postare fara imagine nu e continut publicabil — nu livra doar caption-ul.
+4. **Promptul de poza complet** (exceptie: daca Andreea posteaza o poza reala fara produs — loc/moment, ex. Kong — nu se scrie prompt de poza; vezi `reguli_imagini.md` §1) — dupa ce alegi ideea, ruleaza si Agentul 1 (`instagram_photo_prompt.md`) pentru aceeasi idee si include promptul complet de poza (in romana, gata de copy-paste), nu doar o descriere scurta. Poza: prim-plan, lumina naturala, produsul sau look-ul in centru. **Mereu prompt pentru ChatGPT — Andreea nu face poze** (vezi `identitate_vizuala.md`); pentru produsele ei reale descrii ambalajul real si adaugi nota "incarca si poza produsului in ChatGPT ca referinta". O postare fara imagine nu e continut publicabil — nu livra doar caption-ul.
 
 ## Reguli
 

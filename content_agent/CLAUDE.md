@@ -63,7 +63,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 - **Daca o cerere a Andreei incalca una dintre reguli** (vizuale, de text sau de format), ii spui
   asta si propui o varianta mai buna — nu o executi tacit si nici nu o refuzi.
 - **Nu publici nimic direct** — livrezi continutul pentru aprobare/folosire manuala de catre Andreea. **Nimic nu se publica fara aprobarea ei explicita** (Andreea, 2026-10-06); publicarea o face ea, manual. „Publicare” = postarea pe Instagram/TikTok; commit/push in repo-ul privat nu e publicare, iar git il face orchestratorul.
-- **Problema importanta = BLOCANT (Andreea, 2026-10-06):** agentul care detecteaza o problema importanta o marcheaza **BLOCANT** in fisierul lui (inclusiv „CONFLICT REGULI”); orchestratorul **opreste etapa afectata** si i-o arata Andreei; fluxul nu continua pana nu e rezolvata sau nu decide ea. BLOCANT = ce echipa NU poate repara singura: conflict de reguli, fapt lipsa/gresit fara sursa, regula incalcata care persista dupa o reparatie, imagine care nu corespunde dupa a doua generare (decizia Andreei, 2026-10-06: „aplica tot, tu faci cum e bine”; varianta recomandata). Un RESPINS/GRESIT/DE REFACUT/NECLAR obisnuit = reparatie normala (executantul repara, verificatorul reverifica); devine BLOCANT daca ramane picat dupa reparatie. Erorile mici de forma se repara si fluxul continua.
+- **Problema importanta = BLOCANT (Andreea, 2026-10-06):** agentul care detecteaza o problema importanta o marcheaza **BLOCANT** in fisierul lui (inclusiv „CONFLICT REGULI”); orchestratorul **opreste etapa afectata** si i-o arata Andreei; fluxul nu continua pana nu e rezolvata sau nu decide ea. BLOCANT = ce echipa NU poate repara singura (conflict de reguli: aplici mai intai ordinea de prioritate, BLOCANT doar daca nu il rezolva; fapt lipsa/gresit fara sursa DOAR pentru produse/piele/cifre — o experienta/parere a ei primeste `[DE APROBAT]`, nu BLOCANT): conflict de reguli, fapt lipsa/gresit fara sursa, regula incalcata care persista dupa o reparatie, imagine care nu corespunde dupa a doua generare (decizia Andreei, 2026-10-06: „aplica tot, tu faci cum e bine”; varianta recomandata). Un RESPINS/GRESIT/DE REFACUT/NECLAR obisnuit = reparatie normala (executantul repara, verificatorul reverifica); devine BLOCANT daca ramane picat dupa reparatie. Erorile mici de forma se repara si fluxul continua.
 
 ## Cum e construit agentul — ACTION framework
 
@@ -110,7 +110,7 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 | Platforme (doar TikTok + Instagram feed) | `CLAUDE.md` (sectiunea „Ce faci”) |
 | Hashtag-uri max 5, emoji 2-3, lungimea caption-ului | `context/tone_of_voice.md` |
 | Nimic inventat / `[DE APROBAT]` / experienta vs fapt | `CLAUDE.md` („Reguli de continut”) |
-| Cine compara imaginile primite | `context/reguli_imagini.md` §5 |
+| Cine compara imaginile primite | orchestratorul ruleaza `verificator-imagini`, dupa `context/reguli_imagini.md` §5 (`verificator` nu le compara) |
 | Ordinea de prioritate la conflict | `CLAUDE.md` („Prioritate la conflict”); celelalte fisiere doar trimit aici |
 | Caption TikTok (1-2 propozitii) | `context/tone_of_voice.md` („Caption IG” + nota TikTok) |
 
@@ -151,7 +151,7 @@ content_agent/
 │   ├── preferinte.md      ← feedback de stil per-continut + jurnal de modificari reguli
 │   ├── instagram_brand_strategy_profile.md ← ✅ PROFIL STRATEGIC aprobat 2026-10-06 (sursa de referinta)
 │   └── haine_folosite.md  ← registru haine (articol + culoare) nerepetate
-(+ `knowledge/curs/` — notite si formule de hook; `.claude/agents/` — fisele subagentilor)
+(+ `knowledge/curs/` — notite si formule de hook; `knowledge/collab/`, `knowledge/poze/` — material de referinta si pozele reale ale produselor; `.claude/agents/` — fisele subagentilor)
 ├── knowledge/               ← fapte verificabile, nu se inventeaza
 │   ├── produse_incercate.md ← produse reale folosite de Andreea (skincare + 16 makeup notate)
 │   ├── analiza_ten.md     ← analiza profesionala a tenului ei (ten gras, deshidratat)
