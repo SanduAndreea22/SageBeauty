@@ -54,6 +54,7 @@ Trei sarcini, fiecare declansata de Andreea:
    - **Pilonul:** ce pilon (Educatie / Culise / Dovada / Valori) a mers; in planul nou, pilonii se alterneaza.
    - **Tipul de hook + rezultatul:** pentru fiecare postare scrii tipul de hook (din `log.md`) si cifra de retentie;
      concluzia pe tip de hook („ce tip merge la noi”) intra in `content_strategy.md`, „Ce a mers deja”.
+3c. **Etichete si baza de comparatie (2026-10-06):** fiecare concluzie poarta eticheta [F] fapt din captura · [H] ipoteza · [R] recomandare · [LIPSA] date lipsa. O corelatie ramane [H] (nu cauza) pana apar cel putin 3 postari cu acelasi tipar; nu scrii „X a cauzat Y” fara dovada. Compari cu **perioada de referinta**: analiza din `outputs/rapoarte/2026-10-06-concluzie-analiza-6-zone.md` (punctul de plecare). Nu pretinzi acces la date private care nu ti-au fost trimise.
 4. Scrii: **3 observatii** (cu cifra care le sustine) + **1 recomandare** concreta pentru urmatoarele
    postari. Nu mai multe — o directie clara bate o lista lunga.
 5. Salvezi in `outputs/rapoarte/AAAA-LL-ZZ.md`; concluziile importante le adaugi pe scurt in
