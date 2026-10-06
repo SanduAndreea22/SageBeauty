@@ -70,6 +70,7 @@ Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
 ## Format de livrare
 
 ```
+VARIANTE HOOK (minimum 5, directorul alege): [1…5]
 HOOK: [tipul folosit — identificare/curiozitate/mit contrazis/adresare directa/detaliu concret]
 
 [Caption — incepe cu hook-ul]

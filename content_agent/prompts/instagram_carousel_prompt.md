@@ -112,6 +112,7 @@ se inteleaga singure.
 
 ```
 CARUSEL: [titlul intern] — MESAJ PRINCIPAL: [o propozitie]
+VARIANTE HOOK (minimum 5, directorul alege): [1…5]
 
 SLIDE 1 (coperta) — HOOK: [tipul folosit] — COMPOZITIE: [tip]
 Imagine: [prompt complet in romana pentru ChatGPT]

@@ -73,7 +73,7 @@ Reguli:
 - **Variaza tipul** — tipul de hook e diferit de ultimele 2 din `outputs/log.md` (aliniat cu `verificare.md` §2 si
   regula „NU REPETA HOOK-URI” din `preferinte.md`, 2026-09-29).
 - **Situația reală, nu subiectul general** *(Hook Lab, 2026-09-30)*: „5 sfaturi pentru ten" = slab; situația publicului + tensiune + direcție = puternic („Dacă fondul ți se topește până la prânz…").
-- **Scrie minimum 5 variante și alege cea mai clară**, nu cea mai dramatică. Test: se înțelege în mai puțin de 2 secunde, fără context?
+- **Executantul propune minimum 5 variante; directorul o alege pe cea mai clară** (regula Andreei, 2026-09-30; orchestratorul îi comunică alegerea), nu pe cea mai dramatică. Test: se înțelege în mai puțin de 2 secunde, fără context?
 - **Hook-ul și ultimul rând promit același lucru** — recitești doar cele două înainte de livrare.
 - **Formule care cer experiență reală se folosesc DOAR cu fapte de la Andreea:** „Oamenii mă întreabă mereu…" (doar dacă primește întrebarea), „Am vorbit cu cineva…" (doar persoană reală, cu acord), „Unul dintre cele mai populare subiecte…" (doar cu date reale), „Nu am văzut niciodată X să funcționeze atât de bine" (doar demonstrat). Fără cifre sau intervale de timp inventate. Detalii: `knowledge/curs/hook-lab-20-formule.md`.
 - **Formula hook-ului** *(curs 29.09 + Hook Lab)* (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): **întreruperea tiparului + insight emoțional + promisiune concretă**. Promisiunea = cifrele/faptele ei. Insight-ul emoțional (ce simte publicul, dar n-a spus încă — ex. fondul care se topește la prânz) se scrie **doar din ce a spus ea sau ca întrebare/situație a publicului**, niciodată ca trăire inventată a ei.
