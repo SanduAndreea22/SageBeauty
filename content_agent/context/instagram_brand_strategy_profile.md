@@ -18,7 +18,8 @@
 ## 3. Obiective și indicatori (în lucru)
 - **Obiectiv general (Andreea, 06.10):** „Obiectivul meu este să construiesc o comunitate relevantă, să dezvolt un stil recognoscibil și, în timp, să devin un creator de conținut care poate atrage colaborări și produse PR de la branduri beauty.”
 - **Etapa curentă (Andreea, 06.10):** „Sunt în etapa de creștere a contului. Nu presupune că am deja colaborări sau că primesc produse PR.” → agenții nu scriu și nu sugerează că are colaborări sau produse PR și nu prezintă un produs ca „primit PR” dacă ea nu a spus-o explicit.
-- **Indicatori și ținte:** `[DE COMPLETAT]`.
+- **Progres în primele 3 luni (Andreea, 06.10):** „vreau să îmi cresc contul și să am mai mult engagement real, în special like-uri și comentarii. În plus, vreau să ajung la primele colaborări și pachete PR.” Ținte numerice: nespecificate (`[DE CONFIRMAT]`).
+- **Indicatori urmăriți:** `[DE COMPLETAT]` (like-uri și comentarii reale, menționate de ea; restul nealeși încă).
 
 ## 4–9. Exemple de postări · Conturi de referință · Ton · Identitate vizuală · Tipuri de conținut · Ce nu se folosește
 `[DE COMPLETAT]` pe măsură ce Andreea răspunde.
