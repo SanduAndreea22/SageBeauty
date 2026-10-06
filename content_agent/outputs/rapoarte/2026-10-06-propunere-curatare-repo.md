@@ -35,7 +35,7 @@ Capturi și poze originale păstrate integral, fără politică de arhivare; fi�
 | **2.2 — APROBAT de Andreea („Poți să ștergi și 2.2”) și APLICAT ca ȘTERGERE, nu arhivare; recuperabil din istoricul git. Notă: propunerea recomanda ștergerea după rularea noii verificări pe fișierul rescris; aceea NU s-a rulat încă.** | `…calendar-sephora-EN-tiktok.review.md`, `.logica.md`, `.aviz.md` (runda veche; textul a fost rescris la 04.10) | descriu versiunea veche a fișierului | **Arhivează** (după ce se rulează noua verificare pe fișierul rescris) |
 | **2.3** | `outputs/stories/` (3 fișiere) | Stories oprite din 27.09 | **Arhivează** |
 | **2.4** | restul de 25 de poze Sephora din 30.09 (după 1.1) | înlocuite pentru TikTok de pozele din 02.10; pot fi sursă pentru faptele despre produse | **Arhivează**, nu șterge |
-| **2.5** | agenții supersedați `strategie-analiza.md` și `continut.md` | înlocuiți de agenții separați | **Arhivează** (propun după testul în paralel) |
+| **2.5 — APROBAT de Andreea („Poți să ștergi și 2.5”) și APLICAT ca ȘTERGERE, nu arhivare; recuperabil din istoricul git. Referințele active din `CLAUDE.md` și din protocolul testului au fost actualizate.** | agenții supersedați `strategie-analiza.md` și `continut.md` | înlocuiți de agenții separați | **Arhivează** (propun după testul în paralel) |
 
 ### 3. DE DECIS DE TINE (nu propun ștergere)
 | # | Ce | De ce contează | Opțiuni |
