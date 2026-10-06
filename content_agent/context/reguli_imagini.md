@@ -1,7 +1,7 @@
 # Reguli pentru imagini — SURSA UNICĂ (curățat 2026-10-04, la cererea Andreei)
 
 > Aici e tot ce contează pentru imaginile generate. Dacă o regulă din alt fișier (`preferinte.md`,
-> `unelte.md`, `identitate_vizuala.md`, prompturile agenților) o contrazice pe una de aici, **câștigă fișierul ăsta**.
+> fișele agenților) o contrazice pe una de aici, **câștigă fișierul ăsta**.
 > Ordinea de prioritate la conflict e definită o singură dată în `content_agent/CLAUDE.md` (aprobată 06.10); acest fișier e nivelul 3 și are prioritate la imagini. Între reguli de același nivel care se contrazic nu câștigă cea mai nouă: se oprește fluxul și se cere decizia Andreei.
 
 ## 1. Cine ce face
@@ -12,7 +12,7 @@
 
 ## 2. Metoda standard
 **A. Coperta / portret cu fața ei** — prompt complet într-o conversație NOUĂ, cu poza de referință a feței încărcată:
-blocul de fidelitate a feței (`identitate_vizuala.md`) + scena + textul exact de pe imagine. Model: `outputs/carusele/2026-10-05-calendar-sephora-prompturi-coperta.md`.
+blocul de fidelitate a feței (în fișa lui E, `continut-vizual`) + scena + textul exact de pe imagine. Model: `outputs/carusele/2026-10-05-calendar-sephora-prompturi-coperta.md`.
 
 **B. Slide-uri cu produse (calendare, cutii, flat lay)** — Andreea încarcă poza ei reală ca REFERINȚĂ. Imaginea
 **postată este cea generată**, nu poza reală. Promptul (scurt, în română, un slide = o conversație nouă = o imagine):
