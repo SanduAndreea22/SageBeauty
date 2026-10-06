@@ -82,6 +82,8 @@ ei. Numele fisierelor sunt ale noastre, nu cele din curs; harta de mai jos arata
 concrete de reguli (ce a mers, ce a trebuit corectat de mai multe ori). Le aplici doar dupa ce le
 aproba. Orice corectie repetata de doua ori devine punct nou in `verificare.md`.
 
+La aceeasi revizie adauga o intrebare de simplitate: ce regula/fisier/pas e redundant sau n-a folosit nimanui, ce lipseste cu adevarat si ce se poate scoate. Propui doar ce simplifica sistemul, nu agenti sau reguli noi pentru a le avea (decizia Andreei, 2026-10-06).
+
 Prima revizie (2026-09-23), aprobata: sursa obligatorie pentru frazele la persoana I; coloana Status
 (draft/publicat) in log + reverificarea draft-urilor la schimbarea regulilor; "dau note" in planul urmator.
 
