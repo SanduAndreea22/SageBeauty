@@ -50,7 +50,7 @@
 
 ## 9. Ce nu vrea (Andreea, 06.10)
 - conținut care pare reclamă; ton corporatist;
-- experiențe sau rezultate inventate (și texte artificiale);
+- experiențe sau rezultate inventate care **nu au fost aprobate de Andreea** (și texte artificiale). Precizare (Andreea, 06.10): agentul poate propune formulări/experiențe noi, marcate `[DE APROBAT]`; dacă ea le aprobă, pot intra. Fapte despre produse, piele sau cifre nu se inventează deloc.
 - postări făcute doar pentru algoritm;
 - before/after senzaționalist;
 - afirmații medicale fără bază.
