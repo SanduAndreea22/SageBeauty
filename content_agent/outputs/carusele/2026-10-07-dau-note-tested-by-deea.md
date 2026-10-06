@@ -5,7 +5,7 @@
 
 CARUSEL: „Dau note — Tested by Deea” (5 slide-uri) — MESAJ PRINCIPAL: Trei produse de makeup din trusa mea au luat note mari de la mine, și iată motivul fiecăreia. *(mesajul e al brief-ului; „iată” nu apare în niciun text publicat)*
 
-**Cuvânt-fir:** „notă/note” (copertă: „10 din 10”; slide 2–4: „— 10/10”, „— 10/10”, „— 9,5/10”; caption: „note mari”).
+**Cuvânt-fir:** „notă/note” (copertă: „notate”; slide 2–4: „— 10/10”, „— 10/10”, „— 9,5/10”; caption: „note mari”).
 **Ordinea:** Dr. PAWPAW (10) → Natasha Denona (10) → Rodial Banana Lowlighter (9,5), ca în brief (nota scade; „9,5” = motiv de swipe; Banana a mai apărut pe 01.10 și nu deschide seria).
 
 ---
@@ -16,14 +16,23 @@ Verificate față de lista „nu se repetă / nu se folosesc” din brief (făr�
 
 | | Hook | Tip | Cuvinte | Notă |
 |---|---|---|---|---|
-| **V1 — RECOMANDARE BRIEF (direcția 2)** | „Ce a luat 10 din 10?” | Curiozitate (întrebare cu răspuns livrat la swipe) | 6 (20 caractere) | Tip diferit de 05.10 (Detaliu concret) și 06.10 (Contraintuitiv); răspunsul vine pe slide 2 și 3. Am scos „la mine” față de formularea din brief (8 cuvinte → peste 6–7); „la mine” rămâne implicit prin seria „Tested by Deea” + fața ei. **Limită:** 2 din 3 produse au 10; al treilea e 9,5 (slide 4 o spune direct: „9,5/10”). Nu e fals (și alte produse ale ei au 10 sau mai mult, dar întrebarea e despre acest carusel). |
+| **V1 — RECOMANDARE BRIEF (direcția 2); respinsă de director (copertă promite „10 din 10”, al treilea e 9,5; nu spune „makeup”)** | „Ce a luat 10 din 10?” | Curiozitate (întrebare cu răspuns livrat la swipe) | 6 (20 caractere) | Tip diferit de 05.10 (Detaliu concret) și 06.10 (Contraintuitiv); răspunsul vine pe slide 2 și 3. Am scos „la mine” față de formularea din brief (8 cuvinte → peste 6–7); „la mine” rămâne implicit prin seria „Tested by Deea” + fața ei. **Limită:** 2 din 3 produse au 10; al treilea e 9,5 (slide 4 o spune direct: „9,5/10”). Nu e fals (și alte produse ale ei au 10 sau mai mult, dar întrebarea e despre acest carusel). |
 | V2 | „10, 10 și 9,5: notele mele mari.” | Detaliu concret / Specific | 7 (cifrele se numără; 32 caractere) | Notele chiar în titlu (direcția 1 din brief); spune de la început că al treilea nu e 10. **Aproape de tipul din 05.10** (Detaliu concret) — semnalat, cum cere brief-ul. Mai puțină curiozitate: răspunsul e deja pe copertă. |
 | V3 | „Trei note mari, trei motive ale mele.” | Specific + promisiune de motiv | 7 (37 caractere) | Acoperă toate cele 3 produse (nu doar cele cu 10) și anunță numărul → firul „note” se vede de pe copertă. „Motive ale mele” = citatele ei. Rezerva mea dacă V1 e considerat prea îngust. |
 | V4 | „Acum notele mari, nu cele mici.” | Contrast cu „Note mici” (28.09) | 6 (31 caractere) | Direcția 3 din brief. **Slabă pentru cine n-a văzut „Note mici”**: „cele mici” nu se înțelege fără contextul postării din 28.09 (test „se înțelege în <2 secunde fără context” = pică). Păstrată doar ca variantă de contrast. |
 | V5 | „Ce produs a luat 9,5 la mine?” | Curiozitate / Specific (nota neobișnuită) | 7 (30 caractere) | O notă „ciudată” (nu 10) face curiozitate; răspunsul e la slide 4. Dezavantaj: coperta anunță un singur produs din 3, iar 2 produse cu 10 rămân neanunțate. |
-| V6 | „Trei produse de makeup, notate cu motiv.” | Adresare directă / Specific (ce vei primi) | 7 (40 caractere) | Clară și căutabilă („makeup”, „notate”), dar fără tensiune; fără notă pe copertă. Bună ca rezervă pentru IG dacă directorul vrea cuvânt-cheie în titlu. |
+| **V6 — ALES DE DIRECTOR** | „Trei produse de makeup, notate cu motiv.” | Adresare directă / Specific (ce vei primi) | 7 (40 caractere) | Clară și căutabilă („makeup”, „notate”), dar fără tensiune; fără notă pe copertă. Bună ca rezervă pentru IG dacă directorul vrea cuvânt-cheie în titlu. |
 
-**ALES de mine, propunere pentru director: V1** (recomandarea brief-ului, direcția 2), cu **V3 ca rezervă**. Titlul ales = identic pe copertă, în titlul TikTok, în alt text 1 și (ca idee) în caption. Alegerea finală = directorul; Andreea nu mai alege hook-ul.
+*(Propunerea executantului: V1, cu V3 ca rezervă. Alegerea finală e a directorului, mai jos.)*
+
+### HOOK ALES DE DIRECTOR (2026-10-06): **V6 — „Trei produse de makeup, notate cu motiv.”** (7 cuvinte, o singură propoziție)
+
+**Aviz director (hook):**
+- **Se înțelege în <2 secunde fără context:** spune „makeup”, „trei”, „notate”, „cu motiv”. V1 („Ce a luat 10 din 10?”) nu spune nici ce fel de produs e, nici că e despre makeup; V3 și V2 folosesc „note” fără să spună la ce (cine n-a văzut seria poate înțelege muzică sau școală); V4 pică testul de context.
+- **Atrage persoana potrivită:** „makeup” + „notate” = femeia 18–34 care caută păreri cu notă înainte de cumpărare (profil: dovadă, utilitate).
+- **Nu promite ceva ce nu dă:** V1 anunță „10 din 10”, dar al treilea produs are 9,5; chiar dacă slide 4 e onest, coperta promite mai mult decât livrează. V6 promite exact ce urmează: 3 produse, fiecare cu notă și motiv (citatul ei).
+- **Slăbiciune asumată:** tensiune mai mică decât V1. O compensează cuvântul „motiv” (curiozitate: ce motiv?) și re-hook-urile adevărate de pe slide 2 și 3 („Încă o notă de 10 →”, „Ultima notă: 9,5 →”), unde apar cifrele. Cifrele „10” și „9,5” rămân ca motiv de swipe, nu ca promisiune de copertă.
+- **Rezervă:** V3. Titlul ales e identic pe copertă, în titlul TikTok și în alt text 1. Caption IG rămâne (începe deja cu „Trei produse de makeup cu note mari”, consecvent). Alegerea e comunicată Andreei, nu o alege ea.
 
 ---
 
@@ -36,7 +45,7 @@ Verificate față de lista „nu se repetă / nu se folosesc” din brief (făr�
 
 ---
 
-## SLIDE 1 (copertă) — HOOK: V1 — COMPOZIȚIE: portret cu produsele mari în prim-plan (fața în mijloc, 3 produse pe masă, jos)
+## SLIDE 1 (copertă) — HOOK: V6 (ales de director) — COMPOZIȚIE: portret cu produsele mari în prim-plan (fața în mijloc, 3 produse pe masă, jos)
 
 **Haină nouă:** tricou cu mâneci lungi din jerseu, **gri-albăstrui**, decolteu rotund (culoare nefolosită în `haine_folosite.md`; adăugat în registru ca draft 07.10 `[DE APROBAT]`). **Fundal nou:** perete piersică foarte pal (aproape alb-roz), față de peretele gri-albăstrui (05.10) și alb-cald + cutie (06.10); masă din lemn de stejar deschis, ca la 06.10, dar cu produsele mari, în prim-plan. **Produsele sunt mai mari decât în postările anterioare:** ocupă treimea de jos a cadrului, aproape de fața ei.
 
@@ -47,9 +56,9 @@ Cele 3 produse, exact ca în fotografii, cu aceleași forme, culori, proporții 
 O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, cu fire individuale vizibile, stă în spatele unei mese din lemn de stejar deschis, fotografiată de la piept în sus, în mijlocul cadrului, cu capul ușor înclinat și privirea directă spre obiectiv, expresie relaxată, cu un zâmbet mic, complice. Poartă un tricou cu mâneci lungi din jerseu, gri-albăstrui, cu decolteu rotund; textura țesăturii se vede. Mâinile nu apar în cadru și nu ține nimic în mână. Machiaj natural: fără eyeliner, gene curbate cu puțină mascara, sprâncene aranjate natural, un strop de blush piersică pal pe pomeți; buzele sunt naturale, în culoarea lor, fără ruj, fără gloss și fără nicio culoare adăugată; niciun produs nu e aplicat pe față. Piele reală: pori vizibili pe nas și pe obraji, mici imperfecțiuni, nuanțe naturale, ușoară asimetrie, fără aspect airbrushed sau plastic.
 În prim-plan, pe masă, în treimea de jos a cadrului, cele trei produse sunt mari, aproape de camera foto, cu etichetele spre cameră, fiecare ocupând aproximativ o cincime din lățimea cadrului, fără să acopere fața: de la stânga la dreapta, flaconul Rodial Banana Lowlighter în picioare, tubul Dr. PAWPAW în picioare, iar în dreapta paleta Natasha Denona, în picioare pe latura ei scurtă, sprijinită ușor înclinat de un mic bloc de lemn deschis, cu cele 5 nuanțe în coloană spre cameră. Fiecare produs apare exact o dată, fără dubluri, fără alte produse, fără swatch-uri sau urme de produs pe masă, fără nimic în aer.
 Lumină naturală caldă de fereastră, din stânga, umbre moi. Fundal: un perete piersică foarte pal (aproape alb-roz), neted, ușor estompat, fără alte obiecte vizibile. Tonuri: piersică pal, gri-albăstrui, lemn deschis, accent terracotta; aspect de viață reală, nu de reclamă. Treimea de sus e perete liniștit, liber pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virguliță, nu cu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis, pe două rânduri (o singură propoziție): „Ce a luat” și, dedesubt, „10 din 10?”, cu „10 din 10” într-un terracotta închis. Deasupra, mic, aliniat la stânga, maro-roșcat închis, cu litere subțiri: „Tested by Deea”. Nu scrie niciun alt cuvânt, cifră, logo sau semn în imagine. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virguliță, nu cu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis, pe două rânduri (o singură propoziție): „Trei produse de makeup,” și, dedesubt, „notate cu motiv.”, cu „notate cu motiv” într-un terracotta închis. Deasupra, mic, aliniat la stânga, maro-roșcat închis, cu litere subțiri: „Tested by Deea”. Nu scrie niciun alt cuvânt, cifră, logo sau semn în imagine. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
 
-**Text pe imagine:** „Ce a luat 10 din 10?” (HOOK V1; 6 cuvinte) — poziție: treimea de sus, pe două rânduri; + sigiliul mic „Tested by Deea” `[DE APROBAT]` (da/nu, brief; numele seriei e aprobat de Andreea 04.10; dacă răspunde „nu”, se scoate rândul din prompt) — poziție: deasupra titlului, mic. Fără alt text pe copertă.
+**Text pe imagine:** „Trei produse de makeup, notate cu motiv.” (HOOK V6, ales de director; 7 cuvinte) — poziție: treimea de sus, pe două rânduri; + sigiliul mic „Tested by Deea” `[DE APROBAT]` (da/nu, brief; numele seriei e aprobat de Andreea 04.10; dacă răspunde „nu”, se scoate rândul din prompt) — poziție: deasupra titlului, mic. Fără alt text pe copertă.
 
 ---
 
@@ -128,7 +137,7 @@ HASHTAG-URI (5): #testedbydeea #makeupromania #recenziemakeup #beautyromania #na
 
 ## VARIANTA TIKTOK (aceleași imagini, photo mode; în română)
 
-Titlu: Ce a luat 10 din 10? *(HOOK V1, identic cu coperta; 20 de caractere, fără emoji)*
+Titlu: Trei produse de makeup, notate cu motiv. *(HOOK V6, identic cu coperta; 7 cuvinte, 40 de caractere, fără emoji)*
 Caption: Trei produse de makeup din trusa mea, cu nota și motivul meu pentru fiecare. Care dintre cele 3 ți-ar plăcea să îl încerci? *(2 propoziții; a doua = întrebarea; formularea = `[DE APROBAT]`)*
 Hashtag-uri (5): #testedbydeea #makeupromania #recenziemakeup #drpawpaw #nataschadenona
 Sunet: **„Dreams” – Fleetwood Mac** `[DE APROBAT]`, volum mic (diferită de „Golden” – Harry Styles, „Sunday Best” – Surfaces, „Siempre me quedará” – Bebe, „Put Your Records On” – Corinne Bailey Rae, „Good Days” – SZA; disponibilitatea în biblioteca TikTok o verifică Andreea la postare); alternativă: sunet original dacă vrea să promoveze.
@@ -140,7 +149,7 @@ Prima frază din caption: „Trei produse de makeup cu note mari, din seria Test
 Fraza de trimitere: vezi mai sus, recomandată OMISĂ (brief).
 
 **Alt text** (Setări avansate → Scrie textul alternativ, câte unul pe imagine; fără „ilustrație AI”; nume întregi + citate complete):
-1. Dau note, seria „Tested by Deea”: Andreea, cu părul blond ondulat și un tricou gri-albăstrui cu mâneci lungi, privește direct în cameră, cu un zâmbet mic, pe un perete piersică pal; pe masa din fața ei stau trei produse de makeup: flaconul Rodial Banana Lowlighter, tubul Dr. PAWPAW Tinted Peach Pink Balm și paleta Natasha Denona Mini Eyeshadow Palette; deasupra scrie „Tested by Deea” și „Ce a luat 10 din 10?”.
+1. Dau note, seria „Tested by Deea”: Andreea, cu părul blond ondulat și un tricou gri-albăstrui cu mâneci lungi, privește direct în cameră, cu un zâmbet mic, pe un perete piersică pal; pe masa din fața ei stau trei produse de makeup: flaconul Rodial Banana Lowlighter, tubul Dr. PAWPAW Tinted Peach Pink Balm și paleta Natasha Denona Mini Eyeshadow Palette; deasupra scrie „Tested by Deea” și „Trei produse de makeup, notate cu motiv.”.
 2. Tubul corai-portocaliu Dr. PAWPAW Tinted Peach Pink Balm, văzut de sus pe o suprafață bej-roz; deasupra scrie „Dr. PAWPAW — 10/10” și citatul ei: „Preferatul meu! Hidratează extraordinar, lasă buzele moi și catifelate și oferă o nuanță foarte frumoasă. Îl folosesc zilnic și chiar face diferența. Un produs mic, dar cu un efect mare.”, iar în colț „Încă o notă de 10 →”.
 3. Paleta Natasha Denona Mini Eyeshadow Palette, albă translucidă, cu cinci nuanțe pe verticală (auriu cu sclipici, galben-muștar mat, șampanie-bej cu sclipici, bronz-auriu cu sclipici, mov-maro mat), văzută de sus; deasupra scrie „Natasha Denona — 10/10” și citatul ei: „Una dintre paletele mele preferate! Pigmentare excelentă, culori superbe, se blenduiește foarte ușor și oferă atât look-uri naturale, cât și mai intense. O folosesc mereu și obțin de fiecare dată un rezultat elegant.”, iar în colț „Ultima notă: 9,5 →”.
 4. Flaconul Rodial Banana Lowlighter, de sticlă mată crem-bej, cu capac argintiu, așezat în diagonală pe o suprafață bej-roz; deasupra scrie „Rodial Banana Lowlighter — 9,5/10” și citatul ei: „Un produs excelent! Luminează sub ochi, are o textură foarte cremoasă și se aplică ușor. Îmi place mult efectul natural, face tenul să arate mai fresh și odihnit. Unul dintre produsele mele preferate!”, iar în colț „O întrebare pentru tine →”.
@@ -160,7 +169,7 @@ Fraza de trimitere: vezi mai sus, recomandată OMISĂ (brief).
 
 **Puncte verificate:**
 - **Adevăr:** citate exacte, note exacte; fără prețuri, „recumpăr”, „cel mai bun”, comparații, ordine de „top”, efecte noi, „ingredient/vegan/fragrance free” ca promisiune; fără mențiune cumpărat/primit/BelleBox/PR; fără „makeup artist”; Banana nu e numită „concealer/anticearcăn” (doar numele + citatul ei). „Roz/somon” nu apare despre PAWPAW (în prompt scrie „NU roz și NU somon”; „PINK” apare doar ca parte din numele „TINTED PEACH PINK BALM” de pe tub).
-- **Hook:** 6 variante (V1–V6), tipuri diferite, nerepetate; V1 = 6 cuvinte, o singură propoziție, identic pe copertă / titlu TikTok / alt text 1; tip diferit de ultimele 2 din log (Detaliu concret 05.10, Contraintuitiv 06.10; log: 08.10 = „Înainte să faci X”). Test copertă + slide 5: „Ce a luat 10 din 10?” + „Care dintre cele 3 ți-ar plăcea să îl încerci?” se înțeleg împreună (3 produse pe copertă, 3 slide-uri cu note).
+- **Hook:** 6 variante (V1–V6), tipuri diferite, nerepetate; V6 (ales de director) = 7 cuvinte, o singură propoziție, identic pe copertă / titlu TikTok / alt text 1; tipul lui = Adresare directă / Specific (diferit de 05.10 și 06.10); tip diferit de ultimele 2 din log (Detaliu concret 05.10, Contraintuitiv 06.10; log: 08.10 = „Înainte să faci X”). Test copertă + slide 5: „Trei produse de makeup, notate cu motiv.” + „Care dintre cele 3 ți-ar plăcea să îl încerci?” se înțeleg împreună (3 produse pe copertă, 3 slide-uri cu note).
 - **Fir:** „notă/note” peste tot; slide 2 = răspuns complet pentru primul produs + swipe adevărat; slide 3 = re-hook adevărat (9,5 urmează); slide 4 duce la întrebare; slide 5 = întrebare + Glow Diary.
 - **Retenție:** 5 slide-uri, nu 8 (lecția 1,5/8); fiecare slide are imagine reală cu produs sau fața ei.
 - **Vizual:** haină nouă (gri-albăstrui) adăugată în `haine_folosite.md`; fundal nou; 3 produse mari pe copertă; slide 2–4 pe aceeași suprafață (ceramică bej-roz), produs mare, fără mâini/față/swatch-uri; compoziții diferite la rând (flat lay diagonal → paletă verticală apropiată → unghi 45° → portret); fiecare prompt: „o singură imagine, nu un colaj”, 4:5, lumină caldă, realism, „nu schimba trăsăturile” unde apare fața, interdicția de coduri/texte inventate pe ambalaj; text ≤ 1/3 din imagine, cu diacritice cu virguliță; metoda din `reguli_imagini.md` §2A (copertă) și §2B (produse), promptul scris din pozele încărcate.
@@ -170,14 +179,14 @@ Fraza de trimitere: vezi mai sus, recomandată OMISĂ (brief).
 
 **Abateri / observații semnalate (nu ascunse):**
 1. **Structura standard de carusel** (6–10 slide-uri, „înainte/după” sau „greșit vs corect”, rezumat salvabil, întrebare pe copertă/slide 2) nu se aplică: scutire din brief (5 slide-uri, fără split, fără slide-rezumat). **Salvările** (singura acțiune cerută) rămân deci doar din valoarea de „listă de note de ținut minte”; nu am adăugat un „salvează” explicit pe imagini (ar fi a treia cerere peste întrebare + Glow Diary). Dacă directorul vrea un indemn discret, propun înlocuirea rândului Glow Diary, nu adăugarea lui.
-2. **Hook V1 vs 9,5:** coperta anunță „10 din 10”, iar al treilea produs are 9,5 (spus clar pe slide 3 „Ultima notă: 9,5 →” și slide 4). Dacă directorul consideră că induce în eroare, V3 acoperă toate cele 3.
+2. **Hook V1 vs 9,5:** rezolvat de director: V1 respins, ales V6 (coperta nu mai promite „10 din 10”).
 3. **Caption IG:** brief-ul cere întrebarea „și în caption IG”, iar locul unic (`tone_of_voice.md`) cere o singură frază; le-am împăcat punând întrebarea în aceeași propoziție (19 cuvinte). Directorul confirmă.
 4. **Pe paleta Natasha Denona, scrisul „NATASHA DENONA” stă peste nuanțe și se citește rotit** (tăiat parțial în poză la marginea de jos): risc de nume deformat; în prompt e cerut „exact ca în fotografie”. **Scrisul mic de pe PAWPAW** (Baume teinté…, 99% NATURAL, fragrance free and vegan, net.wt) și de pe Banana („lit from within”, „complexion enhancer”) nu poate fi reprodus exact de ChatGPT: listat separat, decide Andreea (`reguli_imagini.md` §3).
 5. **Compoziția coperții** (paleta în picioare, sprijinită de un bloc de lemn mic) e o alegere a mea ca să se vadă cele 5 nuanțe și eticheta; blocul de lemn e accesoriu fără brand. Dacă ChatGPT o rezolvă prost, se regenerează cu același prompt.
 6. **Slide 5** cu fața ei (nu „doar fundal liniștit”): brief-ul spune „fără produse noi”, nu interzice fața; semnalat pentru director.
 
 **De confirmat / de aprobat (pentru Andreea, prin director):**
-1. Hook-ul ales (V1 propus), întrebarea finală (și alternativa), melodia.
+1. Hook-ul ales de director (V6; informativ, nu mai alege Andreea), întrebarea finală (și alternativa), melodia.
 2. Rândul „Nota completă: Glow Diary (link în bio)” + **[DE CONFIRMAT]** că cele 3 note există pe site (altfel: „Toate notele mele: Glow Diary (link în bio)” sau se scoate).
 3. Ordinea PAWPAW → Denona → Banana; sigiliul „Tested by Deea” pe copertă (da/nu).
 4. Haina de pe copertă: tricou cu mâneci lungi, jerseu gri-albăstrui.
@@ -187,4 +196,4 @@ Fraza de trimitere: vezi mai sus, recomandată OMISĂ (brief).
 
 Verificare: ✅ adevăr (citate exacte, nicio experiență inventată; formulările noi marcate `[DE APROBAT]`), hook (6 variante), fir, retenție (cu scutirile din brief), vizual, imagini (metoda §2A/§2B), TikTok/IG, alt text pe 5 imagini. Rămân doar `[DE APROBAT]` / `[DE CONFIRMAT]` de mai sus.
 
-**Pasul următor:** directorul alege hook-ul (propunere V1) și îl trimite la verificator + corector-logică + verificator-fapte; apoi Andreea generează cele 5 imagini în ChatGPT (câte o conversație nouă) și le arată, pentru comparația cu pozele reale (`verificator-imagini`).
+**Pasul următor:** hook ales de director (V6, vezi mai sus); se trimite la verificator + corector-logică + verificator-fapte; apoi Andreea generează cele 5 imagini în ChatGPT (câte o conversație nouă) și le arată, pentru comparația cu pozele reale (`verificator-imagini`).
