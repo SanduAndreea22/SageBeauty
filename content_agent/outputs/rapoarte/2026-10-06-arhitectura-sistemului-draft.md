@@ -7,7 +7,7 @@
 - **11 agenți** în `.claude/agents/`: director, 5 executanți pe format (carusel, postare, poză, reels, stories), `verificator`, `corector-logica`, `verificator-fapte`, `verificator-imagini`, `auditor-reguli` (ultimii 3, creați 04.10, **neîncercați în practică**; două rulări au picat din cauza limitei săptămânale de API la 06.10).
 - Un flux per postare: brief director → executant → verificator → corector → verificator-fapte → aviz director = **~6 apeluri de agent**, plus runde de refăcut.
 - Probleme dovedite în sesiunile de până acum: reguli contradictorii între fișiere (rezolvate 04.10), imagini cu etichete greșite pe care verificarea nu le prinsese înainte să vadă Andreea, și afirmații de „bun/curat" fără verificare. **Cauza principală a orelor pierdute nu a fost numărul de agenți**, ci regulile contradictorii și lipsa verificării imaginilor față de poza reală.
-- Resursa Andreei: **~3–5 ore/săptămână**. Agenții nu consumă timpul ei decât la aprobări și la verificarea imaginilor.
+- Resursa Andreei: **~3–5 ore/săptămână de lucru împreună cu asistentul** (clarificare 06.10: postările le face asistentul; ea le publică și discută subiectele; nu crede că durează atât). Partea ei: discuția de subiecte, aprobări, generarea imaginilor în ChatGPT, publicarea, capturile la 48h. Durata reală nu e măsurată încă. **Argumentele pentru consolidare nu stau pe timpul ei**, ci pe reguli duplicate, apeluri de agent/limita de utilizare și predări între agenți.
 - **[F] Limită tehnică:** nu avem acces la API-uri Instagram/TikTok; datele vin din capturi. Agenții nu văd imaginile generate până nu le trimite ea.
 
 ## 2. Analiza pe funcții: agent separat sau nu?
