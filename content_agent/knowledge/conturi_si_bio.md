@@ -35,3 +35,6 @@ TikTok: "Machiaj, drumuri și gânduri 💄 Viața mea, fără filtru" — descr
 
 **Link in bio (aprobat 2026-09-29):** https://glowdiary.pythonanywhere.com/ — Glow Diary, site-ul ei de
 review-uri (vezi `knowledge/despre_mine.md`). E site-ul ei personal, nu un magazin — nu contrazice "nu vinzi nimic".
+
+## Tip de cont (Andreea, 2026-10-06)
+- Răspuns la întrebarea despre tipul contului (Personal / Creator / Business): **„E creator.”** Mesajul nu specifică platforma (întrebarea era despre Instagram și TikTok); de confirmat pentru fiecare. Nu schimbă nimic acum (nivel L1, fără automatizare); orice integrare API rămâne propunere separată, cu aprobarea ei.
