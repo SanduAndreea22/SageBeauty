@@ -61,7 +61,7 @@ SCENARIU CADRU CU CADRU:
 ...
 final — Se vede: [...] — Se spune: [CTA] — Text pe ecran: [...]
 
-CAPTION: [3-5 propozitii, incepe cu hook, se termina cu o intrebare, 2-3 emoji maxim]
+CAPTION: [lungimea se hotaraste la cerere (vezi `tone_of_voice.md`, „Caption IG”); incepe cu hook, 2-3 emoji maxim]
 HASHTAG-URI: [max 5 — limita Instagram; alege cele mai specifice temei, nu generale]
 ```
 

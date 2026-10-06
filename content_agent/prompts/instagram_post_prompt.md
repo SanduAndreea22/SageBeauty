@@ -5,8 +5,8 @@
 > **Reguli din curs pentru POSTARE (aprobate de Andreea 2026-09-30):** caption-ul urmează hook → valoare → re-hook (o frază care
 > redeschide curiozitatea) → payoff (răspunsul promis) → **o singură acțiune** (cea din „Ce produce” din brief; întrebarea +
 > fraza de trimitere rămân). La conținut educațional: Problemă → Cauză → Pas → Limită, o singură problemă precisă, forma din brief
-> (Demonstrație / Analiză / Răspuns). Dovada de încredere și îndoiala din brief primesc loc în text. **Limita de 3-5
-> propoziții rămâne:** structura se strânge în ele (re-hook-ul poate fi o jumătate de frază, întrebarea + fraza de trimitere intră în cele 5). Detalii: `verificare.md` §2.
+> (Demonstrație / Analiză / Răspuns). Dovada de încredere și îndoiala din brief primesc loc în text. **Lungimea caption-ului: vezi
+> `context/tone_of_voice.md`, „Caption IG” (regula unică; carusel/postare nouă = o frază, postare cu o poză = 2-4 propoziții).** Detalii: `verificare.md` §2.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
 > Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, melodie aleasă (titlu + artist reale, [DE APROBAT]; alternativă: sunet original); **fără comentariu
@@ -47,7 +47,7 @@ au prioritate fata de alegerile tale.
 
 Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
 
-1. **Un caption** (O SINGURA FRAZA din 2026-10-01, regula Andreei: hook si intrebare sunt deja in postare; ton direct si cald). **Prima
+1. **Un caption** (lungime: `tone_of_voice.md`, „Caption IG”; O SINGURA FRAZA din 2026-10-01, regula Andreei: hook si intrebare sunt deja in postare; ton direct si cald). **Prima
    propozitie e hook-ul** — scrie-o prima, dupa tipurile si regulile din sectiunea "Hook-uri" din
    `context/tone_of_voice.md`. E singurul rand vizibil in feed inainte de "...mai mult" — trebuie sa trezeasca curiozitatea.
    Un singur mesaj principal pe postare; postarea ofera ceva concret (un sfat, o comparatie, un

@@ -30,6 +30,13 @@ Regulile de aici vin direct din brief-ul initial al Andreei pentru agentii de co
 - **Postare:** intrebarea de final trebuie sa fie specifica situatiei, nu genericul "ce parere aveti?".
 - **Reels:** scriptul de voiceover trebuie sa sune natural rostit cu voce tare (ritm de vorbire reala), nu ca un text scris pentru citit din ochi.
 
+## Caption IG — regula unica (Andreea, 2026-10-01; reunita 2026-10-06)
+Singurul loc unde e scrisa lungimea caption-ului; celelalte fisiere trimit aici.
+- **Carusel / postare noua:** **o singura fraza** (hook-ul si intrebarea sunt deja pe imagini); fara liste de produse/nuante in caption; max 5 hashtag-uri, max 2-3 emoji.
+- **Postare cu o singura poza:** **2-4 propozitii**, in vocea ei (exceptie aprobata 2026-10-01).
+- **Reel:** nu are regula fixa; caption-ul se hotaraste la cerere.
+- Caption-urile deja aprobate raman neschimbate.
+
 ## Hook-uri (prima linie din caption / coperta caruselului / primul frame de Story)
 
 Primul rand decide daca cineva se opreste din scroll. Se scrie **primul**, nu la final, si se
