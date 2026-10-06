@@ -51,6 +51,9 @@ Autenticitate, potrivire cu brandul, engagement și încredere în comunitate, n
 - **[H]** Sursele spun că salvările, comentariile și vizitele pe profil sunt semnalele care contează la carusele; la tine sunt tocmai cele care lipsesc. De urmărit, nu de concluzionat.
 - **[H]** Calendarele (Sephora 05.10, GoodieBox 06.10) sunt în sezon; nu știu încă dacă vor performa (lipsesc cifrele).
 
+## DECIZIA ANDREEI (06.10)
+R1 (verificarea manuală a candidaților) = **în așteptare**: nu urmărește creatori de beauty și nu alege referințe doar fiindcă apar în cercetare; se revine dacă apare o nevoie clară sau un candidat foarte relevant. Candidații rămân **ipoteze**, nu referințe sau concurenți. Cercetarea zonelor 3–4 = suficientă pentru acum.
+
 ## RECOMANDĂRI (propuneri; nimic aplicat până aprobi)
 1. **R1 — verificare manuală a 5–6 candidați** (Melissa Terciu, Stefania Olariu, Andreea Chelmagan, RaLu, Anhelina, Tiru Gabriela): tu deschizi profilurile și îmi trimiți 3–5 capturi de postări + numărul de urmăritori, iar eu le analizez (format, ton, cum dau note, marcarea PR). Eu nu pot deschide profilurile de aici.
 2. **R2 — criterii pentru „referință aprobată"**: makeup + review sincer (cu note negative), produse premium, conținut personal, scală micro (sub ~100K). Cine nu le îndeplinește rămâne doar „exemplu de ton".
