@@ -1,6 +1,6 @@
 # Propunere de curățare a repo-ului — DRAFT pentru aprobare (2026-10-06)
 
-> **STATUS: PROPUNERE.** Nu s-a șters, mutat sau modificat nimic. Fiecare punct de mai jos se aprobă **separat** („Aprob 1.1, 2.1…"); aprobarea unuia nu o acoperă pe celelalte. Nu ating `outputs/postari/`, `outputs/reels/`, `outputs/carusele/` (postările) și rapoartele, cum ai cerut, decât unde scrie explicit mai jos și doar dacă aprobi.
+> **STATUS (actualizat 06.10): punctele 1.1 și 1.2 APROBATE de Andreea („Aprob tot de la 1”) și APLICATE** (9 dubluri șterse, verificate identice byte cu byte și nereferite). **Restul (2.x, 3.x, 5) rămân propuneri neaprobate.** Fiecare punct de mai jos se aprobă **separat** („Aprob 1.1, 2.1…"); aprobarea unuia nu o acoperă pe celelalte. Nu ating `outputs/postari/`, `outputs/reels/`, `outputs/carusele/` (postările) și rapoartele, cum ai cerut, decât unde scrie explicit mai jos și doar dacă aprobi.
 > Legendă: **[F]** fapt verificat în repo · **[H]** ipoteză · **[P]** propunere. Limită: „nereferit" înseamnă că numele fișierului nu apare în niciun `.md`; **nu înseamnă „nefolosit"** (multe imagini sunt referite doar prin folder).
 
 ## PROBLEMA
