@@ -74,3 +74,4 @@ Etichete: [F] fapt cu sursa · [O] observat in sursa publica, de verificat de An
 - **Lansări makeup RO oct–dec:** Andreea nu știe → rămâne [LIPSĂ].
 - **Corectură prețuri (Andreea, 06.10):** Douglas calendar = **440 lei** (nu 175/184 din rezumate); Rituals premium = **755 lei** (nu 1133). Prețurile din cercetare pentru aceste două sunt înlocuite. Neclar dacă „Douglas 440” e calendarul Make-Up Advent sau altul — de precizat doar dacă îl folosim.
 - **Black Friday la Sephora (Andreea, 06.10):** s-a uitat pe site; începe „cam pe 30” (luna nespecificată în mesaj; „cam” = aproximativ). Înlocuiește data eMAG 6.11 ca reper pentru Sephora. Dată exactă neconfirmată → [LIPSĂ] până la precizare.
+- **Black Friday Sephora — dată confirmată (Andreea, 06.10):** **28 noiembrie 2026** (înlocuiește „cam 30” și 6.11 eMAG ca reper pentru Sephora).
