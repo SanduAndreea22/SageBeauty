@@ -1,3 +1,3 @@
 # SageBeauty
 
-Angajatul de Instagram al Andreei pentru SageBeauty — vezi [content_agent/prompts/README.md](content_agent/prompts/README.md) pentru folosire zilnica.
+Angajatul de Instagram al Andreei pentru SageBeauty — regulile sunt in fisele agentilor din `.claude/agents/` (A–H) si in `content_agent/CLAUDE.md`.

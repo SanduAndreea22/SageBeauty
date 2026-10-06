@@ -1,6 +1,6 @@
 # Log de conținut — SageBeauty
 
-Evidenta a ce s-a generat deja, ca regula de nerepetare din `context/content_strategy.md` sa functioneze si intre sesiuni diferite de conversatie (nu doar in conversatia curenta). Un rand nou dupa fiecare continut generat si aprobat de Andreea. **Status:** `draft` (nepublicat — se reverifica la orice schimbare de reguli), `publicat`, sau `de confirmat` (nu stim inca daca a fost postat — intreab-o).
+Evidenta a ce s-a generat deja, ca regula de nerepetare (fisa C `strategie-editorial` / fisa D `creare-continut`) sa functioneze si intre sesiuni diferite de conversatie (nu doar in conversatia curenta). Un rand nou dupa fiecare continut generat si aprobat de Andreea. **Status:** `draft` (nepublicat — se reverifica la orice schimbare de reguli), `publicat`, sau `de confirmat` (nu stim inca daca a fost postat — intreab-o).
 
 | Data | Tip (poza/postare/carusel/reel/stories) | Categorie | Idee centrala | Fisier | Status |
 |---|---|---|---|---|---|

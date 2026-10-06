@@ -71,7 +71,7 @@
 
 ## 11. De decis / lipsă
 1. ~~Limita de emoji~~ — decis: se păstrează (plafon 2–3).
-2. ~~Bio TikTok~~ — decis: aliniat cu IG (text în `brand.md`; Andreea îl pune în aplicație).
+2. ~~Bio TikTok~~ — decis: aliniat cu IG (text în `knowledge/conturi_si_bio.md`; Andreea îl pune în aplicație).
 3. Linkuri/capturi cu conținutul de beauty pe care îl salvează (referințe).
 4. Capturi la 48h (05–06.10), fila Audiență Instagram, numărul curent de urmăritori.
 5. Acces la date: doar capturi, sau și API-uri (TikTok / Instagram Graph)?
