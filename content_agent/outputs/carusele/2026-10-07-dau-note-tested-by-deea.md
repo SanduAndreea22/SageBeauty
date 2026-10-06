@@ -182,11 +182,12 @@ Fraza de trimitere: vezi mai sus, recomandată OMISĂ (brief).
 **Cuvinte pe slide (renumărate în runda 2; cifrele se numără, săgeata nu):** copertă **7** (+ „Tested by Deea”, 3, sigiliu) · slide 2 = **25** (4 + 16 + 5) · slide 3 = **22** (6 + 13 + 3; „Ultima notă: 9,5” = 3) · slide 4 = **38** (7 + 20 + 7 + 4; rândul „De ce 9,5: …” = 7) · slide 5 = **8**. Titlurile cu categorie adaugă 1–4 cuvinte; slide 3 și 5 sub ținta ≈ 25–30, slide 4 peste (titlul lung + motivul, runda 3; tot textul stă în treimea de sus, în prompt); citatele ei nu se scurtează mai mult.
 
 **Abateri / observații semnalate (nu ascunse):**
-1. **Structura standard de carusel** (6–10 slide-uri, „înainte/după” sau „greșit vs corect”, rezumat salvabil, întrebare pe copertă/slide 2) nu se aplică: scutire din brief (5 slide-uri, fără split, fără slide-rezumat). **Salvările** (singura acțiune cerută) rămân deci doar din valoarea de „listă de note de ținut minte”; nu am adăugat un „salvează” explicit pe imagini (ar fi a treia cerere peste întrebare + Glow Diary). Dacă directorul vrea un indemn discret, ar fi a doua cerere peste întrebare; recomand să nu intre.
+1. **Structura standard de carusel** (6–10 slide-uri, „înainte/după” sau „greșit vs corect”, rezumat salvabil, întrebare pe copertă/slide 2) nu se aplică: scutire din brief (5 slide-uri, fără split, fără slide-rezumat). **Salvările** (singura acțiune cerută) rămân deci doar din valoarea de „listă de note de ținut minte”; nu am adăugat un „salvează” explicit pe imagini (ar fi o a doua cerere peste întrebare). Dacă directorul vrea un indemn discret, ar fi a doua cerere peste întrebare; recomand să nu intre.
 2. **Hook V1 vs 9,5:** rezolvat de director: V1 respins, ales V6 (coperta nu mai promite „10 din 10”).
 3. **Caption IG:** brief-ul cere întrebarea „și în caption IG”, iar locul unic (`tone_of_voice.md`) cere o singură frază; le-am împăcat punând întrebarea în aceeași propoziție (19 cuvinte cu „3”, runda 2; runda 1 avea 21, numărat greșit). Directorul confirmă.
 7. **Retenție:** întrebarea nu apare pe copertă sau pe slide 2 (cum cere „Retenție”, context nu obiectiv): brief-ul interzice text suplimentar pe copertă și nu o cere pe slide 2. Abatere declarată.
-8. **Slide 4, motivul pentru 9,5:** lipsă în `knowledge/`; `[DE CONFIRMAT cu Andreea: de ce 9,5 și nu 10]`, nu inventat.
+8. **Slide 4, motivul pentru 9,5:** rezolvat runda 3 (Andreea 06.10: „se blenduiește mai greu”, în `knowledge/`); slide 4 are 38 de cuvinte, peste ținta ≈ 25–30 (semnalat).
+10. **Slide 5, Glow Diary:** scos complet în runda 3 (Andreea 06.10: notele sunt doar pe TikTok). Slide 5 are 8 cuvinte (sub țintă, fața + întrebarea).
 9. **Hook V6:** fără tensiune mare și fără „situație a publicului” (§2); formularea cu „motivul meu” (9 cuvinte) depășește limita brief-ului de 6–7, deci nu intră.
 4. **Pe paleta Natasha Denona, scrisul „NATASHA DENONA” stă peste nuanțe și se citește rotit** (tăiat parțial în poză la marginea de jos): risc de nume deformat; în prompt e cerut „exact ca în fotografie”. **Scrisul mic de pe PAWPAW** (Baume teinté…, 99% NATURAL, fragrance free and vegan, net.wt) și de pe Banana („lit from within”, „complexion enhancer”) nu poate fi reprodus exact de ChatGPT: listat separat, decide Andreea (`reguli_imagini.md` §3).
 5. **Compoziția coperții** (paleta în picioare, sprijinită de un bloc de lemn mic) e o alegere a mea ca să se vadă cele 5 nuanțe și eticheta; blocul de lemn e accesoriu fără brand. Dacă ChatGPT o rezolvă prost, se regenerează cu același prompt.
@@ -194,14 +195,14 @@ Fraza de trimitere: vezi mai sus, recomandată OMISĂ (brief).
 
 **De confirmat / de aprobat (pentru Andreea, prin director):**
 1. Hook-ul ales de director (V6 reformulat; informativ, nu mai alege Andreea), întrebarea finală „Pe care dintre cele 3 l-ai încerca primul?”, melodia.
-2. Rândul „Recenzia completă: Glow Diary (link în bio)” + **`[DE CONFIRMAT]`** că cele 3 recenzii există pe site (altfel: „Toate notele mele: Glow Diary (link în bio)” sau fără rând); slide 5 nu se generează înainte.
-2b. **`[DE CONFIRMAT cu Andreea: de ce 9,5 și nu 10]`** (slide 4).
+2. *(Rezolvat runda 3: rândul Glow Diary scos, motivul 9,5 primit de la Andreea; nu mai e nimic de confirmat aici.)*
 3. Ordinea PAWPAW → Denona → Banana; sigiliul „Tested by Deea” pe copertă (da/nu).
 4. Haina de pe copertă: tricou cu mâneci lungi, jerseu gri-albăstrui.
 5. Formulările noi din lista de mai sus (swipe-uri, caption IG/TikTok).
 
 **Verifică după postare** că descrierea a apărut și pe TikTok, și pe Instagram. Măsurare la 48h = 09.10 seara, doar organic, din capturi (ipoteza [H] a experimentului 1: ≥3 salvări și ≥38% din slide-uri văzute).
 
-Verificare (runda 2): ✅ adevăr (citate exacte, nicio experiență inventată; formulările noi marcate `[DE APROBAT]`), hook (6 variante; V6 reclasificat onest), fir, retenție (cu scutirile din brief), vizual (poziții din pozele reale, aceeași suprafață pe 2–4, ordine coperta = slide-uri), imagini (metoda §2A/§2B), numărători corectate, TikTok/IG, alt text pe 5 imagini = text real de pe imagini. Rezolvate: cele 6 puncte din `.verificare.md`, 8 din `.logica.md` (9,5 și Glow Diary rămân de confirmat, nu inventate), 5 din `.fapte.md` (Glow Diary rămâne de confirmat). Rămân doar `[DE APROBAT]` / `[DE CONFIRMAT]` de mai sus. Fără BLOCANT.
+Verificare (runda 3, după deciziile Andreei 06.10): ✅ motivul 9,5 pe slide 4 = citatul ei; ✅ nicio mențiune Glow Diary rămasă în slide 5, alt text, prompt, caption, TikTok, verificare și abateri (rămâne doar în istoricul rundelor 1–2 din log); ✅ numărători și alt text actualizate; restul neschimbat (hook V6, ordine, marcaje `[DE APROBAT]`). Fără BLOCANT.
+Verificare (runda 2): ✅ adevăr (citate exacte, nicio experiență inventată; formulările noi marcate `[DE APROBAT]`), hook (6 variante; V6 reclasificat onest), fir, retenție (cu scutirile din brief), vizual (poziții din pozele reale, aceeași suprafață pe 2–4, ordine coperta = slide-uri), imagini (metoda §2A/§2B), numărători corectate, TikTok/IG, alt text pe 5 imagini = text real de pe imagini. Rezolvate: cele 6 puncte din `.verificare.md`, 8 din `.logica.md`, 5 din `.fapte.md` (9,5 și Glow Diary: rezolvate în runda 3). Rămân doar `[DE APROBAT]` de mai sus. Fără BLOCANT.
 
 **Pasul următor:** hook ales de director (V6, reformulat); se retrimite la verificator + corector-logică + verificator-fapte (reverificare); apoi Andreea generează cele 5 imagini în ChatGPT (câte o conversație nouă) și le arată, pentru comparația cu pozele reale (`verificator-imagini`).
