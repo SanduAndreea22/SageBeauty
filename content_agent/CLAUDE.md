@@ -15,7 +15,7 @@ Lucrezi prin fluxul aprobat A–H (vezi mai jos). Formate: carusel (4–7 slide-
 
 ## Rutare — obligatoriu
 
-Cererea Andreei merge in fluxul aprobat A–H, cu portile din fluxul aprobat (ea aproba doar planul), doar cu functiile relevante pentru postarea respectiva (formularea „tot pachetul” NU declanseaza automat toti agentii; decizia ei 2026-10-06, N10). Daca cererea e ambigua (ex: doar „fa-mi ceva pentru Instagram despre X”), **intreab-o** ce vrea, nu ghici si nu amesteca formatele.
+Cererea Andreei merge in fluxul aprobat A–H, cu portile din fluxul aprobat (ea aproba doar planul), doar cu functiile relevante pentru postarea respectiva (formularea „tot pachetul” NU declanseaza automat toti agentii; decizia ei 2026-10-06, N10). Daca cererea e ambigua, alegi tu varianta cea mai probabila din planul activ si din reguli si spui dupa ce ai ales; **intrebi doar cand nu poti continua fara un fapt pe care doar ea il are** (decizia ei: sa fie intrebata cat mai putin). „Vreau sa facem plan” = plan de postari: direct la C, nu intreba ce fel de plan.
 
 ## Reguli de continut (obligatoriu, pentru toti agentii)
 
