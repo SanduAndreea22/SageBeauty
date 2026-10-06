@@ -77,3 +77,4 @@ Etichete: [F] fapt cu sursa · [O] observat in sursa publica, de verificat de An
 - **Black Friday Sephora — dată confirmată (Andreea, 06.10):** **28 noiembrie 2026** (înlocuiește „cam 30” și 6.11 eMAG ca reper pentru Sephora).
 - **Verificat de Andreea (06.10):** data Black Friday Sephora 28.11.2026 e verificată de ea pe site.
 - **Douglas „Beauty Highlights” (Andreea, 06.10):** 414 lei pe site. Atenție: mai devreme a zis Douglas 440 lei — două prețuri, probabil calendare/momente diferite; de precizat care e care înainte de folosire.
+- **Corectură finală Douglas (Andreea, 06.10):** nu există un al doilea calendar Douglas la 440 lei → **se șterge 440**. Rămâne **Douglas Beauty Highlights = 414 lei (pe site)**. Valabil în locul tuturor mențiunilor anterioare Douglas (175/184/440).
