@@ -34,3 +34,7 @@ Etichete: [F] citit din captură · [H] ipoteză · [R] recomandare · [LIPSĂ] 
 
 ## Comentarii / mesaje
 [F] Andreea (06.10): nu are comentarii sau mesaje de la public in afara celor deja in rapoarte. Zona 5 ramane pe cele 2 comentarii reale (fond de ten, TikTok) + cautarile TikTok.
+
+## Reel „TOTAL ~1.504 LEI” — context (Andreea, 06.10)
+[F] Din captura feed-ului (23:02): postat „acum 1 zi” (~05.10), **229 vizualizări**, hashtag-uri #makeuphaul #beautytok #makeupcollection #luxurymakeup. [F] Andreea: **nu l-a promovat** → cifrele lui sunt organice. Nu e în log (făcut în afara sistemului). Clipul video atașat nu a fost analizat (fără acces la conținutul video).
+[H] Audiență feminină și non-urmăritori 67% la 229 vizualizări: un singur reel, vârstă de o zi; nu e concluzie, doar semnal de urmărit.
