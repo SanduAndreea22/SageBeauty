@@ -10,7 +10,7 @@
 - Fără text suplimentar pe imagine (fără preț, stele).
 
 **Slide 2 — Produsul + ce observă ea (motivul de swipe: săgeata spre slide 3)**
-- Rând 1: **La mine: concealer și iluminator.** (numele complet e deja în titlul copertei, nu îl repet pe slide 2)
+- Rând 1: **Banana Lowlighter la mine: concealer și iluminator.** (imaginea are 5 produse, deci slide 2 numește produsul; QA F L5)
 - Rând 2: **Acoperire bună, se așază frumos sub ochi. →**
 - („concealer și iluminator ambele”: sursa r.387, vezi tabelul. Atenție, QA F L5 voia produsul numit pe slide 2 fiindcă imaginea are 5 produse; identificarea rămâne în titlul de pe copertă și în alt text.)
 
@@ -53,8 +53,8 @@ Două variante, nealese, ambele `[DE APROBAT]` (textul exact la „Slide 4” de
 ## Varianta TikTok (photo mode, aceleași imagini)
 - **Titlu:** Rodial Banana Lowlighter: 9,5, nu 10. (37 de caractere cu spații și punctuație, fără emoji)
 - **Caption (2 propoziții, cu întrebarea ca a doua; întrebarea = varianta aleasă de Andreea):**
-  - Cu varianta 1: Rodial Banana Lowlighter, din cutia BelleBox din septembrie: 9,5/10 la mine, iar ce înseamnă 9,5 pentru mine e pe slide-ul 3. Ce produs pentru zona de sub ochi ar primi 10 de la tine? `[DE APROBAT]` (întrebarea)
-  - Cu varianta 2: Rodial Banana Lowlighter, din cutia BelleBox din septembrie: 9,5/10 la mine, iar ce înseamnă 9,5 pentru mine e pe slide-ul 3. La mine, anticearcănul roz MAC și concealerul Estée Double Wear au 10; tu ce ai pune pe 10 pentru sub ochi? `[DE APROBAT]` (întrebarea; produsele MAC/Estée apar doar dacă Andreea alege varianta 2)
+  - Cu varianta 1: Din cutia BelleBox din septembrie: 9,5/10 la mine, iar ce înseamnă 9,5 pentru mine e pe slide-ul 3. Ce produs pentru zona de sub ochi ar primi 10 de la tine? `[DE APROBAT]` (întrebarea)
+  - Cu varianta 2: Din cutia BelleBox din septembrie: 9,5/10 la mine, iar ce înseamnă 9,5 pentru mine e pe slide-ul 3. La mine, anticearcănul roz MAC și concealerul Estée Double Wear au 10; tu ce ai pune pe 10 pentru sub ochi? `[DE APROBAT]` (întrebarea; produsele MAC/Estée apar doar dacă Andreea alege varianta 2)
   - „din cutia BelleBox din septembrie” = aprobat de Andreea (06.10, `produse_incercate.md` r.389); fără preț, fără „cu banii mei” la produs.
 - **Hashtag-uri (4):** #RodialBananaLowlighter #Rodial #ReviewMakeup #MakeupRomania
 - **Melodie:** **sunet original** (default, propunerea lui C: „Put Your Records On” a fost aprobată pentru 03.10 și s-ar repeta). Alternativă, doar dacă o vrea Andreea: „Put Your Records On” – Corinne Bailey Rae `[DE APROBAT]` (atestată în `preferinte.md`; nu e aprobată special pentru acest carusel).
@@ -62,10 +62,10 @@ Două variante, nealese, ambele `[DE APROBAT]` (textul exact la „Slide 4” de
 
 ## Alt text (propus; descrie ce se vede; E îl ajustează la compoziția finală)
 Slide 1 și 2 descriu imaginile din `.vizual.md` (poza de grup `glow-produse-01.jpg`, cele 5 produse). Banana Lowlighter este unul dintre ele; nu afirmă „mare” sau „singur”.
-1. Prim-plan cu Andreea la o masă, privind spre cameră, iar în fața ei, pe un blat de lemn deschis, cinci produse: trei de la Rare Beauty (un flacon mare și două flacoane mici, unul cu lichid maro, celălalt cu lichid auriu), tubul Rodial Banana Lowlighter și o sticlă CANOPY; în partea de sus, titlul „Banana Lowlighter: 9,5, nu 10.”.
+1. Prim-plan cu Andreea la o masă, privind spre cameră, iar în fața ei, pe un blat de lemn deschis, cinci produse: trei de la Rare Beauty (un flacon mare și două flacoane mici, unul cu lichid maro, celălalt cu lichid auriu), tubul Rodial Banana Lowlighter și o sticlă CANOPY; în partea de sus, titlul „Rodial Banana Lowlighter: 9,5, nu 10.”.
    - Dacă vine poza doar cu Banana (și imaginea o arată): „…iar în fața ei, pe blat, tubul Rodial Banana Lowlighter, singur în cadru, cu eticheta spre cameră…” `[DE APROBAT]` (conditionat de imaginea finală).
-2. Cinci produse pe un blat de lemn deschis, fotografiate din unghi, cu un perete alb-cald în spate: trei de la Rare Beauty (un flacon mare și două flacoane mici, unul cu lichid maro, celălalt cu lichid auriu), tubul Rodial Banana Lowlighter și o sticlă CANOPY; în partea de sus, numele produsului cu mențiunea „concealer și iluminator” și o scurtă observație.
-   - Dacă imaginea o arată doar pe Banana (poza doar cu Banana): „Tubul Rodial Banana Lowlighter, singur pe un blat de lemn deschis, fotografiat din unghi, cu un perete alb-cald în spate; în partea de sus, numele produsului cu mențiunea „concealer și iluminator” și o scurtă observație.” `[DE APROBAT]` (conditionat de imaginea finală).
+2. Cinci produse pe un blat de lemn deschis, fotografiate din unghi, cu un perete alb-cald în spate: trei de la Rare Beauty (un flacon mare și două flacoane mici, unul cu lichid maro, celălalt cu lichid auriu), tubul Rodial Banana Lowlighter și o sticlă CANOPY; în partea de sus, mențiunea „La mine: concealer și iluminator.” și o scurtă observație.
+   - Dacă imaginea o arată doar pe Banana (poza doar cu Banana): „Tubul Rodial Banana Lowlighter, singur pe un blat de lemn deschis, fotografiat din unghi, cu un perete alb-cald în spate; în partea de sus, mențiunea „La mine: concealer și iluminator.” și o scurtă observație.” `[DE APROBAT]` (conditionat de imaginea finală).
 3. Andreea în prim-plan, privind ușor în lateral, gânditoare, cu mâna sub bărbie, pe un fundal alb-cald; în partea de sus, o scurtă frază despre ce înseamnă nota 9,5 pentru ea.
 4. Andreea zâmbește spre cameră și face un semn prietenos cu mâna, pe un fundal alb-cald; în partea de sus, întrebarea pentru cititori.
 
@@ -99,7 +99,7 @@ Rezolvate (aprobate de Andreea, 06.10): citatul „foarte bun, dar nu perfect”
 
 ## Ce nu am putut rezolva (de decis de Andreea/C)
 - Slide 3: nu avem un motiv concret pentru lipsa lui 10 (ea a spus doar „foarte bun, dar nu perfect” și ce îi place). Slide-ul spune ce înseamnă 9,5 pentru ea; dacă vrea un motiv concret („ce lipsește”), trebuie să-l dea ea.
-- Întrebarea pe copertă sau slide 2 și „câte slide-uri”/rezumat (R4/R5 din QA): reguli care se bat, nu le-am rezolvat.
+- Întrebarea pe copertă sau slide 2 și „câte slide-uri”/rezumat (R4/R5 din QA): reguli care se bat (fișa vs. E1 cu titlu de 6 cuvinte), nu le-am rezolvat.
 - Culoarea machiajului (calde vs. neutru-rece) și poza doar cu Banana țin de E/Andreea.
 
 Verifică după postare că descrierea a apărut pe fiecare platformă.
@@ -111,5 +111,5 @@ Verifică după postare că descrierea a apărut pe fiecare platformă.
 - **Încă deschise (blochează Poarta 2):** întrebarea finală (varianta 1 sau 2); melodia TikTok („Put Your Records On” – Corinne Bailey Rae sau sunet original); poza doar cu Banana Lowlighter (și alt text 1 și 2 condiționate de ea).
 - **Sursa pentru „din cutia BelleBox din septembrie” și acordul pentru citate:** mesajul direct al Andreei din 06.10.
 - **Corecturi runda 2 (QA F):** L5 slide 2 rândul 1 numește produsul; F6 alt text 1 și 2 descriu fidel flacoanele mici Rare Beauty (unul cu lichid maro, celălalt auriu, confirmat pe `glow-produse-01.jpg`); F7 „MAC și Estée au 10” = produse ale ei doar dacă se alege varianta 2 (ambele variante rămân `[DE APROBAT]`).
-- **L1 rezolvat de C (aviz 06.10):** hook A „Banana Lowlighter: 9,5, nu 10.”, fără promisiune de motiv. Aplicat: titlu coperță, slide 2 rând 1, caption IG, titlu + caption TikTok, alt text 1–2, sunet original ca default, fără „Îl folosesc, dar nu mereu” pe slide 3. Slide 4: ambele variante rămân `[DE APROBAT]`; varianta 2 = propunerea lui C (doar brandurile MAC și Estée pe imagine). Opțional pentru Andreea: dacă lipsește ceva concret la cele 0,5 puncte, spune-l și se revine la hook B. Cu aviz C încă în așteptare: poza doar cu Banana (E1 complet/parțial), excepțiile E1/4 slide-uri și eticheta AI (Poarta 3).
+- **L1 rezolvat de C (aviz 06.10):** hook A, fără promisiune de motiv; titlul final cu marca: „Rodial Banana Lowlighter: 9,5, nu 10.”. Aplicat: titlu coperță, slide 2 rând 1 („La mine: concealer și iluminator.”), caption IG, titlu + caption TikTok, alt text 1–2, sunet original ca default, fără „Îl folosesc, dar nu mereu” pe slide 3. Slide 4: ambele variante rămân `[DE APROBAT]`; varianta 2 = propunerea lui C (doar brandurile MAC și Estée pe imagine). Opțional pentru Andreea: dacă lipsește ceva concret la cele 0,5 puncte, spune-l și se revine la hook B. Cu aviz C încă în așteptare: poza doar cu Banana (E1 complet/parțial), excepțiile E1/4 slide-uri și eticheta AI (Poarta 3).
 - **Corecturi runda 1 (după QA F):** slide 2 scurtat (~59 caractere); slide 3 fără promisiunea „de ce nu 10”, cu material real; cuvântul-fir corectat (nota 10 / 9,5); alt text 1–4 neutru/descriptiv; caption IG fără „motivul”.
