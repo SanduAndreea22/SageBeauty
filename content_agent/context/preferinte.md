@@ -204,3 +204,4 @@ Pentru slide-urile cu produse, Andreea vrea imagini GENERATE, cu fundal nou; poz
 - [2026-10-06] [audit, grupa 2 pct.3] — Andreea a aprobat: camp neaplicabil in brief = gol/lipsa (nu „niciuna”); exceptia „niciuna — decizia Andreei” (postare fara persoana I) ramane. Aliniat in director_marketing.md (sablon + checklist) si verificare.md.
 - [2026-10-06] [audit, grupa 2 pct.4] — Andreea a aprobat: haine = registrul `haine_folosite.md` (articol si culoare nerepetate); standardul „ultimele 2-3 poze” ramane doar pentru machiaj (verificare.md, instagram_photo_prompt.md).
 - [2026-10-06] [audit, grupa 2 pct.5] — Andreea a aprobat: clarificat „nu se editeaza” (reguli_imagini.md §4); /lifestyleshot = exceptie in unelte.md; prompt carusel: slide-uri cu produse = §2B prompt scurt.
+- [2026-10-06] [audit, grupa 2 pct.6] — Andreea a aprobat: punct „nu doar pentru algoritm” in verificare.md (sfarsitul §2) si in checklistul directorului.

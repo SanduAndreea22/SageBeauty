@@ -54,6 +54,8 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] Fara clisee goale ("glow up", "self-care", "in lumea de azi"), fara ton de reclama.
 - [ ] Diacritice corecte in tot textul care apare pe imagini.
 
+- [ ] **Nu doar pentru algoritm (profil sec.9, 2026-10-06):** postarea are un motiv pentru public sau pentru obiectivul din profil; nu urmareste doar o tendinta.
+
 ## 3. Carusel (in plus fata de 1-2)
 
 - [ ] **Firul:** coperta anunta ce urmeaza si cate sunt ("5 greseli"); acelasi cuvant pe tot setul;

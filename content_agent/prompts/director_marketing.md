@@ -124,6 +124,7 @@ Salvezi in `outputs/briefuri/AAAA-LL-ZZ-item-N.md` si adaugi calea in coloana "B
 - [ ] Fiecare cifra din raport se vede intr-un screenshot trimis de Andreea — nimic estimat.
 - [ ] Fiecare item din plan are un "De ce" (data reala) sau e marcat "test".
 - [ ] Niciun reel propus din proprie initiativa.
+- [ ] Fiecare postare propusa are un motiv pentru public sau pentru obiectivul din profil, nu doar urmareste o tendinta (profil sec.9).
 - [ ] Brief-ul are „Ce produce” (un rol, o actiune); „Dovada de incredere” si „Indoiala la care raspunde” doar daca se aplica (camp gol/lipsa = neaplicabil; exceptia „niciuna — decizia Andreei” = postare fara persoana I).
 - [ ] Faptele din brief au sursa (fisier din `knowledge/` sau spuse de Andreea); cele fara sursa sunt
       marcate `[DE APROBAT]`.
