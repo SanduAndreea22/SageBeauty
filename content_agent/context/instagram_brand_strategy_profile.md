@@ -1,6 +1,6 @@
 # Instagram Brand & Strategy Profile — SageBeauty (@andreea.sandu22)
 
-> **STATUS: DRAFT — așteaptă confirmarea Andreei (2026-10-06).** Nu e încă sursă de referință pentru agenți și nu a modificat niciun alt fișier. Devine sursă de referință doar după „Aprob".
+> **STATUS: APROBAT de Andreea la 2026-10-06** („Aprob fișierul cu brandul”). Sursă de referință pentru agenți (vezi `CLAUDE.md`). Corecturile din §10 au fost aplicate; neschimbate: `tone_of_voice.md` și `verificare.md` (limita maximă de emoji rămâne). Devine sursă de referință doar după „Aprob".
 > **Legendă:** **[A]** = spus de Andreea în interviul din 06.10 (decizie). **[F]** = fapt verificat în repo/capturi (cu fișierul). **[H]** = ipoteză / de verificat. Nimic nu e completat din inițiativa mea.
 > Etapa 1 din „AI Instagram Growth System". Următoarea etapă (audit + cercetare) nu începe fără aprobare.
 
@@ -38,7 +38,7 @@
 - **[A]** Prietenă care povestește despre produse; propoziții simple, naturale, persoana I; fără ton de reclamă sau corporatist. Trei cuvinte: **sincer, entuziast, personal**.
 - **[A]** „Beauty fără filtru" = spune și când un produs nu i-a plăcut, dă note reale cu motivul, nu laudă un produs pentru că e scump sau cunoscut.
 - **[A]** Păstrăm umorul și reacțiile ei naturale; fără expresii „de brand" inventate și fără formulări de departament de marketing.
-- **[A]** Emoji: apar natural, când se potrivesc; nu e obligatoriu un număr fix. *(De confirmat: se păstrează sau nu o limită maximă — vezi §11.)*
+- **[A]** Emoji: apar natural, când se potrivesc; nu e obligatoriu un număr fix. **Limita maximă de 2–3 emoji se păstrează** (Andreea, 06.10: „Da păstrăm limita”) — e plafon, nu obligație.
 - **[A]** Limbă: română. Engleza = test doar pe TikTok (calendarul Sephora); nu e regulă permanentă; decizia după test.
 
 ## 7. Identitate vizuală
@@ -59,7 +59,7 @@
 - **[A]** Colaborări: nu are mărci pe care le refuză; nu se stabilesc acum tipuri de colaborări refuzate (se decide când apare o situație concretă).
 - **[A]** Produse primite PR: **menționate clar „primit PR / cadou"**; produsele cumpărate de ea se separă clar de cele primite.
 
-## 10. Contradicții între acest profil și fișierele existente (se corectează doar după aprobare)
+## 10. Contradicții între profil și fișierele existente — APLICATE la 06.10 (exceptând emoji: rămâne limita)
 | Fișier | Acum scrie | Profilul (Andreea) |
 |---|---|---|
 | `context/brand.md` | „accent pe skincare, makeup în mix" | makeup primul, skincare al doilea |
@@ -70,8 +70,8 @@
 | `context/brand.md` | „Fără sponsorizări" (bio TikTok) vs „Fără colaborări plătite" (bio IG) | de decis de ea; cu obiectivul PR, formularea trebuie să fie aceeași pe ambele |
 
 ## 11. De decis / lipsă
-1. Limita maximă de emoji: se păstrează sau nu?
-2. Bio TikTok: aliniat cu cel de Instagram sau rămâne?
+1. ~~Limita de emoji~~ — decis: se păstrează (plafon 2–3).
+2. ~~Bio TikTok~~ — decis: aliniat cu IG (text în `brand.md`; Andreea îl pune în aplicație).
 3. Linkuri/capturi cu conținutul de beauty pe care îl salvează (referințe).
 4. Capturi la 48h (05–06.10), fila Audiență Instagram, numărul curent de urmăritori.
 5. Acces la date: doar capturi, sau și API-uri (TikTok / Instagram Graph)?

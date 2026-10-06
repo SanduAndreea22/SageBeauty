@@ -4,7 +4,7 @@
 
 ## Ce e SageBeauty
 
-- **Domeniu:** skincare si makeup, din viata de zi cu zi — accent pe skincare, dar cu makeup in mix.
+- **Domeniu:** makeup si skincare, din viata de zi cu zi — **makeup pe primul loc, skincare pe al doilea** (Andreea, 2026-10-06; nu 50/50). Profilul complet aprobat: `context/instagram_brand_strategy_profile.md`.
 - **Cine sunt eu:** Andreea (Deea). Ten mixt — variaza intre uscat, gras si sensibil, in functie de zona fetei si de perioada. O analiza profesionala a tenului (sept. 2025) arata mai precis: **ten gras, dar deshidratat** — mult sebum pe zona T, obraji carora le lipseste apa; detalii in `knowledge/analiza_ten.md`. Prefer atat texturi usoare gel-cream cat si texturi bogate, cremoase, in functie de nevoie — si formule minimaliste, cu putine ingrediente. Nu evit nimic anume (fara ingrediente sau tipuri de produs interzise) — sunt deschisa la orice.
 - **De ce fac acest cont:** documentez ce incerc si impartasesc pareri sincere, din experienta mea reala.
 - **Ce ma diferentiaza de alte conturi de beauty:** nu am colaborari platite — produsele vin din cutii de abonament (Goodiebox, BelleBox) si din cumparaturi proprii (Sephora etc.). Parerile sunt 100% ale mele, nesponsorizate.
@@ -69,8 +69,8 @@ Nespecificat — nu e relevant pentru continut deocamdata.
   arată brandurilor că pot scrie. Recomandat și butonul de contact (email) din setările profilului.
   *(Versiunea anterioară, 29.09: „…cu banii mei…” / „Fără sponsorizări, doar păreri reale”.)*
 - **TikTok (@andreea.sandu22)** — bio (link-urile nu sunt inca disponibile pe TikTok):
-  > Machiaj testat pe bune, fără sponsorizări 💄 Drumuri și gânduri
-  > IG: andreea.sandu22
+  > Machiaj testat pe bune, fără colaborări plătite 💄 IG: andreea.sandu22
+  *(Aliniat cu bio-ul IG, aprobat de Andreea 2026-10-06: „fără sponsorizări” → „fără colaborări plătite”; scoase „Drumuri și gânduri” ca să încapă în limita de ~80 de caractere a bio-ului TikTok — de verificat în aplicație. Versiunea anterioară: „Machiaj testat pe bune, fără sponsorizări 💄 Drumuri și gânduri / IG: andreea.sandu22”.)*
 - **Repere Instagram:** ~~Note · Despre mine · Cutii · Glow Diary~~ — reperele se fac din Story-uri, iar ea nu posteaza Story; **inlocuite de 3 postari fixate** (plan crestere IG aprobat 2026-09-29), daca ea nu decide altfel.
 
 ## Biografie (aleasa de Andreea, 2026-09-25) — inlocuita de bio-ul de mai sus

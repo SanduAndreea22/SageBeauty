@@ -39,6 +39,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 ## Reguli de continut (obligatoriu, pentru toti agentii)
 
 - **Prioritate la conflict (2026-10-04):** ce spune Andreea acum › `context/reguli_imagini.md` (la imagini) › acest fisier › `context/preferinte.md` (intrarea cea mai noua o inlocuieste pe cea veche).
+- **Profil strategic aprobat (2026-10-06): `context/instagram_brand_strategy_profile.md`** = sursa de referinta pentru nisa, public, obiective, ton, vizual si ce nu se foloseste. La conflict cu `brand.md`, `audience.md` sau `content_strategy.md`, profilul castiga.
 - **Imagini: `context/reguli_imagini.md` e sursa unica** (metoda cu poza reala ca referinta, verificarea imaginilor primite, ce nu se mai face). Poza reala nu se propune ca rezerva.
 - **Ideea vine din planul aprobat, nu se alege liber la fiecare cerere.** Cand Andreea nu da o idee
   explicita, iei urmatorul item "de facut" din `context/plan_continut.md` — vezi
@@ -69,7 +70,7 @@ ei. Numele fisierelor sunt ale noastre, nu cele din curs; harta de mai jos arata
 | Litera | Intrebarea | Unde e la noi | Echivalent in curs |
 |---|---|---|---|
 | **A** — Aim | Ce livreaza concret? | sectiunea "Ce faci" de mai sus + prima sectiune din fiecare agent | IDENTITY.md |
-| **C** — Context | Cine esti, cum vorbesti, pentru cine, ce nu faci niciodata | `context/brand.md`, `audience.md`, `tone_of_voice.md`, `identitate_vizuala.md`, `reguli_imagini.md`, `content_strategy.md` | CLAUDE.md, SOUL.md, USER.md |
+| **C** — Context | Cine esti, cum vorbesti, pentru cine, ce nu faci niciodata | `context/instagram_brand_strategy_profile.md` (aprobat), `brand.md`, `audience.md`, `tone_of_voice.md`, `identitate_vizuala.md`, `reguli_imagini.md`, `content_strategy.md` | CLAUDE.md, SOUL.md, USER.md |
 | | Materiale de referinta (fapte reale) | `knowledge/` (produse, analiza tenului, profil de frumusete, exemple) | cunostinte/ |
 | **T** — Tasks | Secventa exacta de pasi | `prompts/` (cei 5 agenti) + `context/plan_continut.md` | HEARTBEAT.md + skill |
 | **I** — Implementation | Cu ce unelte | `unelte.md` | TOOLS.md |

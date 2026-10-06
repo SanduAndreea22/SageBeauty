@@ -36,6 +36,8 @@ vizual real: fata, piele, produs, textura sau o mana care aplica ceva.
 
 ## Paletă — ce leaga postarile in feed
 
+> **Actualizat 2026-10-06 (Andreea, profil aprobat):** paleta de mai jos = **directie, nu regula fixa**; imaginile nu trebuie sa arate toate aproape identic. Directia: natural, apropiat, feminin, curat si luminos, produsul si pielea bine vizibile, senzatie de beauty premium fara aer de reclama. Imaginile AI cu fata ei raman in strategie; accentul e pe **consistenta si calitatea** lor.
+
 Paleta nu mai e "fundalul cardului" — e **tonul general al imaginilor si culoarea textului
 suprapus**, pastrate la fel pe toate slide-urile ca postarea sa se recunoasca in feed:
 
