@@ -80,7 +80,7 @@ folosesti direct, fara sa consumi un item din el (vezi "Cand Andreea da o tema e
 
 Pe TikTok-ul Andreei, cele mai vazute doua postari sunt de makeup, cu produsele ei reale: haul
 "Ia si tu 150 lei sa iti iei make up" (1.120 vizualizari) si "Dau note produselor de makeup primite
-in BelleBox" (907) — peste travel/fotbal/motivatie (~200-550). Formatul **"dau note" (produs real +
+in BelleBox" (907) **[PLATIT — nu e organic: postarea a fost promovata; vezi CORECTURA 2026-10-02 de mai jos]** — peste travel/fotbal/motivatie (~200-550). Formatul **"dau note" (produs real +
 nota 1-10 + parere sincera)** e candidat puternic pentru planurile viitoare (categoria *Review
 sincer*, cu fapte din `knowledge/produse_incercate.md`). **Aprobat de Andreea (2026-09-23): planul
 urmator include cel putin un item "dau note"** — produse si note doar din `produse_incercate.md`.
@@ -139,13 +139,13 @@ ritmul constant conteaza mai mult decat o postare "perfecta". Vs Instagram la ~2
 postari din serie: 23-76 spectatori fiecare (280 in total), 20 like, 0 comentarii, **0 urmariri**. Pe primul loc,
 portretul no-makeup (465 viz., 76 spectatori, 6 like). Concluzie: dupa o luna de beauty, baza IG e aceeasi
 (84,8% → 84,7% barbati) si postarile nu ies din cercul existent. **TikTok = crestere, Instagram = vitrina +
-cercul apropiat.** Recomandarea (link IG in profilul de TikTok) asteapta aprobarea Andreei.
+cercul apropiat.** Recomandarea (link IG in profilul de TikTok) asteapta aprobarea Andreei. **[RESPINS 2026-09-29 (Andreea); trimiterea la IG aprobata ulterior, 2026-10-01 — vezi `preferinte.md`; formularea „TikTok = crestere, IG = vitrina” nu mai e regula]**
 
 **TikTok pe 28 de zile (1-28 sep, capturi 2026-09-29, 19:52 — raport `outputs/rapoarte/2026-09-29-tiktok-28zile.md`):**
 5,3K vizualizari (+407,6%), 3,4K spectatori (toti noi), 170 like, 9 comentarii, 4 distribuiri, 65 vizualizari de profil.
 Trafic: **Pentru tine 88,5%**, Profil 8,4%, Cautare 3,0%, Urmaresti 0,1%. Graficul: doua varfuri (~4-5 sep si ~24 sep),
 aproape 0 intre ~7 si ~22 sep, cand nu s-a postat. Concluzie: **vizualizarile vin doar din postari noi** (ritmul
-conteaza). ~51% din like-uri (87 / 170, calcul) vin dintr-o singura postare, "Dau note BelleBox". **4 din primele 5
+conteaza). ~51% din like-uri (87 / 170, calcul) vin dintr-o singura postare, "Dau note BelleBox" **[PLATIT — nu e organic: postarea a fost promovata; vezi CORECTURA 2026-10-02 de mai jos]**. **4 din primele 5
 cautari sunt "bellebox"** (inclusiv "bellebox octombrie 2026 romania"). Idee propusa: "Dau note BelleBox octombrie 2026"
 (in `plan_continut.md`, neaprobata).
 
