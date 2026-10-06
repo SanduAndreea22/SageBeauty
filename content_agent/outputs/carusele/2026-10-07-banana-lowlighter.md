@@ -82,3 +82,9 @@ Preț (nici 110 lei, nici Douglas), „cumpărat separat”/„cu banii mei”, 
 - Citatul din cererea de azi „l-aș folosi din nou” diferă de cuvintele din fișier („încât să-l folosesc din nou”); nu l-am folosit, ca să nu apară o formulare nesursată.
 
 Verifică după postare că descrierea a apărut pe fiecare platformă.
+
+---
+## Decizii Andreea 06.10 (inregistrate de coordonator; textul de mai sus nu a fost modificat)
+- **Rezolvat:** cutia BelleBox = **septembrie** (se poate scrie „din cutia BelleBox din septembrie”); **acord pentru citate**, inclusiv „foarte bun, dar nu perfect” (slide 3); **„preferat” ramane scos**.
+- **Nou, de reconciliat:** Andreea: „Mac are 10 și Estée are 10” (anticearcăn roz MAC și concealer Estée Double Wear = 10/10). Intrebarea finala de pe slide 4 („Ce produs pentru zona de sub ochi ar primi 10 de la tine?”) ramane `[DE APROBAT]`; de decis de ea daca ramane, se reformuleaza sau slide 4 compara cu cele 10 ale ei.
+- **Inca deschise (blocheaza Poarta 2):** intrebarea finala; melodia TikTok („Put Your Records On” – Corinne Bailey Rae sau sunet original); poza doar cu Banana Lowlighter.
