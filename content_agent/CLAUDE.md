@@ -104,7 +104,7 @@ Daca nu poti consulta toate sursele relevante, **nu declari verificarea completa
 
 Fiecare rol exista si ca subagent Claude Code in `.claude/agents/` (la radacina repo-ului):
 `director-marketing`, `agent-postare`, `agent-carusel`, `agent-poza`, `agent-stories`, `agent-reels`,
-`verificator`, `corector-logica`, `verificator-fapte`, `verificator-imagini`, `auditor-reguli` (din 2026-09-26, la cererea Andreei: logica si claritatea textelor). Fiecare fisa trimite la fisierul lui din `prompts/` (sursa unica a regulilor).
+`verificator`, `corector-logica` (din 2026-09-26, la cererea Andreei: logica si claritatea textelor), `verificator-fapte`, `verificator-imagini`, `auditor-reguli`, `research` (din 2026-10-06: cautare pe web, fapte/ipoteze cu surse; la cererea orchestratorului). Directorul si executantii trimit la fisierul lor din `prompts/` (sursa unica a regulilor); verificatorii, corectorul, auditorul si `research` au regulile direct in fisa din `.claude/agents/` (+ `verificare.md`, `reguli_imagini.md` unde se aplica).
 
 Fluxul (sesiunea principala = orchestrator): **director** scrie brief-ul in `outputs/briefuri/` →
 **executantul** scrie continutul in `outputs/` → **verificatorul** (independent, nu a scris continutul)
@@ -113,7 +113,7 @@ usor, fiecare punct spune ceva nou?) raspunde CLAR/NECLAR → **verificatorul de
 orchestratorul repara ce e cazul, face git si i-l arata Andreei.
 **Hook-ul (2026-09-30, Andreea):** executantul propune minimum 5 variante, **directorul o alege pe cea mai buna** (Andreea nu mai alege hook-ul; i se comunica alegerea).
 **Citirea orchestratorului (regulă Andreea, 2026-09-30):** înainte să-i dea Andreei un carusel/postare, orchestratorul îl citește **ca un om care vede postarea pentru prima dată**, slide cu slide, și îi spune **ce constată** (ce înțelege, ce nu se leagă, ce întreabă un cititor). Întrebări: coperta se înțelege singură? fiecare swipe duce la slide-ul următor? titlurile slide-urilor repetă cuvântul-fir? întrebarea finală răspunde la ce s-a văzut? există un „și ce?” (de ce m-ar interesa)? Dacă firul nu se leagă, trimite înapoi la agent înainte de livrare. Constatările intră în mesajul către Andreea, pe scurt.
-**Dupa ce Andreea genereaza imaginile:** orchestratorul le copiaza langa continut si ruleaza `verificator-imagini` (compara cu pozele reale, `context/reguli_imagini.md` §5) inainte sa spuna „bun”. **`auditor-reguli`** ruleaza dupa orice schimbare de regula (cauta contradictii, nu modifica). Agentii noi (2026-10-04): `verificator-imagini`, `verificator-fapte`, `auditor-reguli`.
+**Dupa ce Andreea genereaza imaginile:** orchestratorul le copiaza langa continut si ruleaza `verificator-imagini` (compara cu pozele reale, `context/reguli_imagini.md` §5) inainte sa spuna „bun”. **`auditor-reguli`** ruleaza dupa orice schimbare de regula (cauta contradictii, nu modifica). Agentii noi: `verificator-imagini`, `verificator-fapte`, `auditor-reguli` (2026-10-04), `research` (2026-10-06).
 Agentii nu vorbesc direct intre ei — comunica prin fisiere. Itemi independenti (ex: #4 si #5) pot rula
 in paralel. Testat prima data pe itemul #3 (2026-09-24).
 

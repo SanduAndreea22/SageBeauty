@@ -195,3 +195,4 @@ Pentru slide-urile cu produse, Andreea vrea imagini GENERATE, cu fundal nou; poz
 - [2026-10-06] [audit, grupa 1 pct.2] — Andreea a aprobat: auditor-reguli ruleaza pe modificarea propusa (protocol pasul 3) si dupa aplicare (pasul 9); orchestratorul corecteaza doar dupa aprobarea ei (CLAUDE.md, auditor-reguli.md).
 - [2026-10-06] [audit, grupa 1 pct.3] — Andreea a aprobat: „publicare” = postarea pe Instagram/TikTok; commit/push in repo nu e publicare; git il face orchestratorul (CLAUDE.md, unelte.md).
 - [2026-10-06] [audit, grupa 1 pct.4] — Andreea a aprobat: antetul verificare.md = reguli aprobate, puncte noi doar prin protocol.
+- [2026-10-06] [audit, grupa 1 pct.5] — Andreea a aprobat: lista agentilor din CLAUDE.md completata cu research; parantez mutata la corector-logica; precizat ca doar director/executanti trimit la prompts/.
