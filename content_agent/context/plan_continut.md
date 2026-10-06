@@ -1,4 +1,4 @@
-> **[PE PAUZĂ — decizia Andreei, 06.10.2026: „Lasă pe pauză puțin calendarul”]** Planul/calendarul de postări (inclusiv draftul 07–13.10) nu se pregătește și nu se execută până spune ea. Nu se creează brief-uri, texte sau prompturi pentru itemii din plan.
+> **[PAUZA SCOASA — Andreea, 06.10.2026: „hai planul acum”]** Se lucreaza la planul nou (draft, neaprobat pana spune ea). Textul pauzei de dimineata: „Lasă pe pauză puțin calendarul”.
 
 # Plan de conținut — SageBeauty
 
