@@ -10,9 +10,9 @@
 - Fără text suplimentar pe imagine (fără preț, stele, notă).
 
 **Slide 2 — Nota + ce observă ea (motivul de swipe: săgeata spre slide 3)**
-- Rând 1: **9,5/10 la mine.**
+- Rând 1: **Banana Lowlighter: 9,5/10 la mine.**
 - Rând 2: **Acoperire bună, se așază frumos sub ochi. →**
-- (~59 de caractere în total; numele complet al produsului și „concealer și iluminator” rămân în caption, ca să încapă în o treime din imagine. Numele vine de pe coperta de dinainte.)
+- (Rândul 1 numește produsul, fiindca imaginea are 5 produse (QA F, runda 2, L5). „Rodial” și „concealer și iluminator” rămân în caption.)
 
 **Slide 3 — Ce înseamnă pentru ea 9,5 (livrează promisiunea din titlu, fără motiv inventat)**
 - Rând 1: **9,5 la mine = „foarte bun, dar nu perfect”.**
@@ -54,7 +54,7 @@ Două variante, nealese, ambele `[DE APROBAT]` (textul exact la „Slide 4” de
 - **Titlu:** De ce Banana Lowlighter n-a primit 10? (38 caractere, fără emoji)
 - **Caption (2 propoziții, cu întrebarea ca a doua; întrebarea = varianta aleasă de Andreea):**
   - Cu varianta 1: Rodial Banana Lowlighter, din cutia BelleBox din septembrie: 9,5/10 la mine, iar ce înseamnă 9,5 pentru mine e pe slide-ul 3. Ce produs pentru zona de sub ochi ar primi 10 de la tine? `[DE APROBAT]` (întrebarea)
-  - Cu varianta 2: Rodial Banana Lowlighter, din cutia BelleBox din septembrie: 9,5/10 la mine, iar ce înseamnă 9,5 pentru mine e pe slide-ul 3. La mine, MAC și Estée au 10; tu ce ai pune pe 10 pentru sub ochi? `[DE APROBAT]` (întrebarea)
+  - Cu varianta 2: Rodial Banana Lowlighter, din cutia BelleBox din septembrie: 9,5/10 la mine, iar ce înseamnă 9,5 pentru mine e pe slide-ul 3. La mine, anticearcănul roz MAC și concealerul Estée Double Wear au 10; tu ce ai pune pe 10 pentru sub ochi? `[DE APROBAT]` (întrebarea; produsele MAC/Estée apar doar dacă Andreea alege varianta 2)
   - „din cutia BelleBox din septembrie” = aprobat de Andreea (06.10, `produse_incercate.md` r.389); fără preț, fără „cu banii mei” la produs.
 - **Hashtag-uri (4):** #RodialBananaLowlighter #Rodial #ReviewMakeup #MakeupRomania
 - **Melodie:** „Put Your Records On” – Corinne Bailey Rae `[DE APROBAT]` (aprobată de Andreea la 03.10 pentru alt carusel, atestată în `preferinte.md`; nu e aprobată special pentru acest carusel și repetă sunetul din 03.10). Alternativă: sunet original.
@@ -62,9 +62,9 @@ Două variante, nealese, ambele `[DE APROBAT]` (textul exact la „Slide 4” de
 
 ## Alt text (propus; descrie ce se vede; E îl ajustează la compoziția finală)
 Slide 1 și 2 descriu imaginile din `.vizual.md` (poza de grup `glow-produse-01.jpg`, cele 5 produse). Banana Lowlighter este unul dintre ele; nu afirmă „mare” sau „singur”.
-1. Prim-plan cu Andreea la o masă, privind spre cameră, iar în fața ei, pe un blat de lemn deschis, cinci produse: trei de la Rare Beauty (un flacon mare și două flacoane mici cu lichid maro-auriu), tubul Rodial Banana Lowlighter și o sticlă CANOPY; în partea de sus, titlul „De ce Banana Lowlighter n-a primit 10?”.
+1. Prim-plan cu Andreea la o masă, privind spre cameră, iar în fața ei, pe un blat de lemn deschis, cinci produse: trei de la Rare Beauty (un flacon mare și două flacoane mici, unul cu lichid maro, celălalt cu lichid auriu), tubul Rodial Banana Lowlighter și o sticlă CANOPY; în partea de sus, titlul „De ce Banana Lowlighter n-a primit 10?”.
    - Dacă vine poza doar cu Banana (și imaginea o arată): „…iar în fața ei, pe blat, tubul Rodial Banana Lowlighter, singur în cadru, cu eticheta spre cameră…” `[DE APROBAT]` (conditionat de imaginea finală).
-2. Cinci produse pe un blat de lemn deschis, fotografiate din unghi, cu un perete alb-cald în spate: trei de la Rare Beauty (un flacon mare și două flacoane mici cu lichid maro-auriu), tubul Rodial Banana Lowlighter și o sticlă CANOPY; în partea de sus, nota 9,5/10 și o scurtă observație.
+2. Cinci produse pe un blat de lemn deschis, fotografiate din unghi, cu un perete alb-cald în spate: trei de la Rare Beauty (un flacon mare și două flacoane mici, unul cu lichid maro, celălalt cu lichid auriu), tubul Rodial Banana Lowlighter și o sticlă CANOPY; în partea de sus, numele produsului cu nota 9,5/10 și o scurtă observație.
    - Dacă imaginea o arată doar pe Banana (poza doar cu Banana): „Tubul Rodial Banana Lowlighter, singur pe un blat de lemn deschis, fotografiat din unghi, cu un perete alb-cald în spate; în partea de sus, nota 9,5/10 și o scurtă observație.” `[DE APROBAT]` (conditionat de imaginea finală).
 3. Andreea în prim-plan, privind ușor în lateral, gânditoare, cu mâna sub bărbie, pe un fundal alb-cald; în partea de sus, o scurtă frază despre ce înseamnă nota 9,5 pentru ea.
 4. Andreea zâmbește spre cameră și face un semn prietenos cu mâna, pe un fundal alb-cald; în partea de sus, întrebarea pentru cititori.
@@ -80,7 +80,7 @@ Slide 1 și 2 descriu imaginile din `.vizual.md` (poza de grup `glow-produse-01.
 | „9,5 la mine = «foarte bun, dar nu perfect»” | Mesaj direct 06.10 (r.386); **acord pentru citat dat de Andreea** (r.389) |
 | „Uniformizează zona fără să pară încărcat” | Mesaj direct 06.10 (r.386), formularea ei |
 | „din cutia BelleBox din septembrie” (TikTok) | Mesaj direct 06.10 (r.385: cutie BelleBox; r.389: cutia din septembrie); **aprobat de Andreea**. Prețul NU apare |
-| „La mine, MAC și Estée au 10” (doar varianta 2) | Mesaj direct 06.10 (r.390): „Mac are 10 și Estée are 10.” Nume exact MAC `[DE CONFIRMAT]` |
+| „La mine, MAC și Estée au 10” (doar varianta 2; produse ale ei: anticearcănul roz MAC / concealerul Estée Double Wear, scrise ca atare doar dacă ea alege varianta 2) | Mesaj direct 06.10 (r.390): „Mac are 10 și Estée are 10.” Nume exact MAC `[DE CONFIRMAT]` |
 | Întrebarea finală (varianta 1 sau 2) | Fără sursă personală pentru varianta 1 (propunere din brief §12); varianta 2 are sursă pentru partea cu MAC/Estée — **`[DE APROBAT]`** |
 | (opțional) „Îl folosesc, dar nu mereu” | Mesaj direct 06.10 (r.385) — doar dacă o vrea pe slide 3, `[DE APROBAT]` |
 | Aprecierile sunt scrise ca ale ei („la mine”, „pentru mine”), nu ca adevăr universal | — |
@@ -109,4 +109,7 @@ Verifică după postare că descrierea a apărut pe fiecare platformă.
 - **Rezolvat și aplicat în text:** cutia BelleBox = **septembrie** („din cutia BelleBox din septembrie”, doar în caption TikTok); **acord pentru citate**, inclusiv „foarte bun, dar nu perfect” (slide 3); **„preferat” rămâne scos**. Marcajele `[DE APROBAT]` pentru acestea au fost eliminate.
 - **Nou, reconciliat în text:** Andreea: „Mac are 10 și Estée are 10” (anticearcăn roz MAC și concealer Estée Double Wear = 10/10). Slide 4 oferă acum **două variante de întrebare, nealese**: (1) inițială, (2) cu contrastul 9,5 vs 10-urile ei. Ambele `[DE APROBAT]`.
 - **Încă deschise (blochează Poarta 2):** întrebarea finală (varianta 1 sau 2); melodia TikTok („Put Your Records On” – Corinne Bailey Rae sau sunet original); poza doar cu Banana Lowlighter (și alt text 1 și 2 condiționate de ea).
+- **Sursa pentru „din cutia BelleBox din septembrie” și acordul pentru citate:** mesajul direct al Andreei din 06.10.
+- **Corecturi runda 2 (QA F):** L5 slide 2 rândul 1 numește produsul; F6 alt text 1 și 2 descriu fidel flacoanele mici Rare Beauty (unul cu lichid maro, celălalt auriu, confirmat pe `glow-produse-01.jpg`); F7 „MAC și Estée au 10” = produse ale ei doar dacă se alege varianta 2 (ambele variante rămân `[DE APROBAT]`).
+- **DECIZIE PENTRU C/ANDREEA (L1, nerezolvat de D):** titlul „De ce Banana Lowlighter n-a primit 10?” promite un motiv, iar slide 3 nu are unul concret (Andreea nu a dat un defect). De decis: păstrăm hook-ul așa, sau Andreea dă un motiv real, sau C alege alt hook. Nu am modificat hook-ul.
 - **Corecturi runda 1 (după QA F):** slide 2 scurtat (~59 caractere); slide 3 fără promisiunea „de ce nu 10”, cu material real; cuvântul-fir corectat (nota 10 / 9,5); alt text 1–4 neutru/descriptiv; caption IG fără „motivul”.
