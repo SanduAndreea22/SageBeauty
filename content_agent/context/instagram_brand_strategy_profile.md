@@ -27,7 +27,7 @@
 
 ## 5. Conturi de referință și concurenți (Andreea, 06.10)
 „nu am încă. Vreau ca B să propună câteva doar ca ipoteze, iar eu le aprob sau nu.”
-- **Aprobat de Andreea (06.10, „Aprob tot”) ca referințe de explorat, neverificate:** Melissa Terciu (@melissater15), RaLu (one.girl.from.bucharest), Cristina Aneta, Claudia Preduca, Ioana Manu, Petra Mocanu, Mihaela Musteata (@michellemusteata). Sursa: `outputs/rapoarte/2026-10-06-conturi-referinta-ipoteze.md` (din rezumate de căutare; **fără cifre verificate**, fără confirmare de țară/activitate). Rămân referințe de stil/ipoteze: nu se citează cifre sau afirmații despre ele până nu sunt verificate pe profilurile publice.
+- **Aprobat de Andreea (06.10, „Aprob tot”); profilurile publice verificate de ea, „sunt ok” (06.10):** Melissa Terciu (@melissater15), RaLu (one.girl.from.bucharest), Cristina Aneta, Claudia Preduca, Ioana Manu, Petra Mocanu, Mihaela Musteata (@michellemusteata). Sursa: `outputs/rapoarte/2026-10-06-conturi-referinta-ipoteze.md` (din rezumate de căutare; **fără cifre verificate**, fără confirmare de țară/activitate). Rămân referințe de stil/ipoteze: nu se citează cifre sau afirmații despre ele până nu sunt verificate pe profilurile publice.
 
 ## 6. Ton și personalitate (Andreea, 06.10)
 - „sincer, entuziast, personal, natural și prietenos.”
@@ -59,4 +59,4 @@
 ## 10. Neclar / de completat
 - Țintă 3 luni: ≥100 persoane care interacționează (like/comentariu/salvare/distribuire); interpretare „unice, cumulat în 3 luni” confirmată de ea. Nicio țintă pentru urmăritori sau PR.
 - Exemple de postări care îi plac: lăsate intenționat goale deocamdată (decizia ei).
-- Conturi de referință: aprobate ca ipoteze de explorat, cifre neverificate.
+- Conturi de referință: aprobate; profilurile verificate de Andreea (06.10); cifrele din rezumate rămân neverificate.

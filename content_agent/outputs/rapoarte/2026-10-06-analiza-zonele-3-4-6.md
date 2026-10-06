@@ -66,3 +66,9 @@ Etichete: [F] fapt cu sursa · [O] observat in sursa publica, de verificat de An
 - Ce lansari makeup apar in RO octombrie–decembrie (nu am gasit nicio sursa).
 - Daca vrea sa testeze ipotezele 1, 2, 5 din Zona 6 (propuneri, nu in plan).
 - Pentru verificari viitoare: agent/persoana cu acces la collabstr, modash, favikon, douglas.ro (blocate aici).
+
+## Răspunsurile Andreei (06.10.2026)
+- **Cele 7 profiluri:** verificate de Andreea pe profilurile publice — „sunt ok”. Rămân toate 7 ca referințe de explorat (figurile din rezumate rămân neverificate).
+- **Prețuri calendare (de la Andreea):** GoodieBox 599 lei; Sephora Advent Favorites 880 lei. (Prețurile Douglas/Rituals din cercetare rămân neverificate.)
+- **Black Friday:** Andreea crede că e pe 30 (nesigură) — [LIPSĂ], de confirmat înainte de orice folosire. Cercetarea dăduse 6.11 la eMAG, tot neconfirmat.
+- **Lansări makeup RO oct–dec:** Andreea nu știe → rămâne [LIPSĂ].
