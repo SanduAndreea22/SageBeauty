@@ -61,11 +61,11 @@ Două variante, nealese, ambele `[DE APROBAT]` (textul exact la „Slide 4” de
 - Fără comentariu fixat. Trimiterea la IG doar în bio.
 
 ## Alt text (propus; descrie ce se vede; E îl ajustează la compoziția finală)
-Slide 1 și 2 depind de poza folosită (`[DE APROBAT]`, poza doar cu Banana încă nu există). Versiunile de mai jos sunt neutre și se potrivesc ambelor cazuri; nu afirmă „mare” sau „singur”.
-1. Prim-plan cu Andreea la o masă, privind spre cameră, iar în fața ei, pe blat, tubul Rodial Banana Lowlighter; în partea de sus, titlul „De ce Banana Lowlighter n-a primit 10?”.
+Slide 1 și 2 descriu imaginile din `.vizual.md` (poza de grup `glow-produse-01.jpg`, cele 5 produse). Banana Lowlighter este unul dintre ele; nu afirmă „mare” sau „singur”.
+1. Prim-plan cu Andreea la o masă, privind spre cameră, iar în fața ei, pe un blat de lemn deschis, cinci produse: trei de la Rare Beauty (un flacon mare și două flacoane mici cu lichid maro-auriu), tubul Rodial Banana Lowlighter și o sticlă CANOPY; în partea de sus, titlul „De ce Banana Lowlighter n-a primit 10?”.
    - Dacă vine poza doar cu Banana (și imaginea o arată): „…iar în fața ei, pe blat, tubul Rodial Banana Lowlighter, singur în cadru, cu eticheta spre cameră…” `[DE APROBAT]` (conditionat de imaginea finală).
-2. Tubul Rodial Banana Lowlighter pe un blat de lemn deschis, fotografiat din unghi, cu un perete alb-cald în spate; în partea de sus, nota 9,5/10 și o scurtă observație.
-   - Dacă imaginea păstrează și celelalte produse din poză, se spune „printre alte produse de machiaj”. `[DE APROBAT]` (conditionat de imaginea finală).
+2. Cinci produse pe un blat de lemn deschis, fotografiate din unghi, cu un perete alb-cald în spate: trei de la Rare Beauty (un flacon mare și două flacoane mici cu lichid maro-auriu), tubul Rodial Banana Lowlighter și o sticlă CANOPY; în partea de sus, nota 9,5/10 și o scurtă observație.
+   - Dacă imaginea o arată doar pe Banana (poza doar cu Banana): „Tubul Rodial Banana Lowlighter, singur pe un blat de lemn deschis, fotografiat din unghi, cu un perete alb-cald în spate; în partea de sus, nota 9,5/10 și o scurtă observație.” `[DE APROBAT]` (conditionat de imaginea finală).
 3. Andreea în prim-plan, privind ușor în lateral, gânditoare, cu mâna sub bărbie, pe un fundal alb-cald; în partea de sus, o scurtă frază despre ce înseamnă nota 9,5 pentru ea.
 4. Andreea zâmbește spre cameră și face un semn prietenos cu mâna, pe un fundal alb-cald; în partea de sus, întrebarea pentru cititori.
 
