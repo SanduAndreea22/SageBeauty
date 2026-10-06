@@ -17,7 +17,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
       analiza tenului, profil) sau a fost spus de ea in conversatie — **sau e marcat clar
       `[DE APROBAT]`** ca propunere de-a ta. Problema nu e sa propui, e sa propui pe ascuns. *(2026-09-22: "am exfoliat zilnic o vara intreaga" — inventat.)*
 - [ ] Unde lipseste parerea ei si agentul NU are nicio propunere → `[PAREREA MEA: ...]`, nu o fraza completata; daca agentul propune o formulare, ramane marcata `[DE APROBAT]` (vezi `CLAUDE.md`, „Nimic inventat”).
-- [ ] Nicio statistica sau cifra falsa despre piele/produse; sfaturile sunt cunostinte general acceptate.
+- [ ] Nicio statistica sau cifra falsa despre piele/produse; sfaturile sunt cunostinte general acceptate sau un [F] cu URL din raportul `research` (sursa valida pentru fapte generale, nu pentru experienta/parerea Andreei).
 - [ ] **Expertiza = ce a testat ea**, nu un titlu: fără „ca makeup artist / specialist / dermatolog” sau autoritate profesională pe care n-o are. (curs 30.09, regulă aprobată: „fă reguli din toate”)
 - [ ] Parerile ei sunt formulate ca ale ei ("pentru mine"), nu ca adevar universal.
 - [ ] **Sursa pentru fiecare fraza la persoana I.** Listeaza in verificare fiecare fraza cu "eu /

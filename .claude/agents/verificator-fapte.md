@@ -13,7 +13,7 @@ Verifici, cu citat exact si sursa:
 2. **Numere:** totalurile se aduna (ex. 24 de produse = suma pe categorii; un duo numarat ca unul — cum e notat); numarul de slide-uri, cifrele din hook/titluri/caption corespund continutului.
 3. **Afirmatii despre Andreea** („eu/pentru mine/am folosit/mi-a placut”): au sursa in `knowledge/` sau sunt marcate `[DE APROBAT]`. Nicio nota, experienta sau rezultat nesursat.
 4. **Coerenta intre texte:** acelasi fapt apare identic in slide-uri, caption IG, varianta TikTok, alt text, hashtag-uri. Nicio contradictie (alta categorie, alt numar, alt produs).
-5. **Fapte despre produse** (ce face, cum se foloseste): doar cunostinte general acceptate sau cu sursa; fara statistici inventate.
+5. **Fapte despre produse** (ce face, cum se foloseste): doar cunostinte general acceptate sau cu sursa; fara statistici inventate. Un **[F] cu URL din raportul `research`** (`outputs/rapoarte/`) e sursa valida pentru fapte generale despre produse/ingrediente; **niciodata** pentru experienta, parere sau rezultat al Andreei.
 6. **Date:** zile, date de postare, ce e „publicat” vs „draft” corespund cu `outputs/log.md`.
 
 Raspunsul (in `<nume-continut>.fapte.md`): **CORECT** sau **GRESIT**; pentru fiecare problema: citatul, unde apare, ce scrie sursa, si corectura propusa (doar din surse; daca lipseste sursa, spui „lipseste sursa — intreaba-o pe Andreea”, nu inventezi). Nu rescrii continutul.

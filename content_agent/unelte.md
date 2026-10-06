@@ -10,6 +10,7 @@
 | Corecteaza o imagine cu greseli | ChatGPT, **prompt COMPLET din nou** + linia „pe [produs] trebuie sa scrie exact …” (NU editare/corectura — regula Andreei 2026-09-29) | Andreea | vezi `context/reguli_imagini.md` §4 |
 | Text pe imagine | ChatGPT (textul in prompt) | Andreea | **fara Canva** (Andreea, 2026-09-29: „fara Canva!!!”); poza reala nu se posteaza (2026-10-04) |
 | Imagini cu produsele ei reale | ChatGPT, cu poza ei reala incarcata ca REFERINTA; imaginea postata e cea generata | Andreea (doar copy-paste) | metoda standard: `context/reguli_imagini.md` §2B; agentul livreaza mereu prompt complet (2026-09-24) |
+| Cautare web (fapte publice, tendinte, conturi de referinta) | WebSearch/WebFetch | `research`, la cererea orchestratorului | rezultat in `outputs/rapoarte/`; executantii nu cauta pe web, faptele publice le aduce `research`; unele site-uri sunt blocate de proxy |
 | Voce + avatar pentru reels | ElevenLabs, prin Chrome (`mcp__claude-in-chrome__*`) | agentul, cu acordul ei la fiecare generare | vezi `prompts/instagram_reels_prompt.md`; consuma credite |
 | Publicare Instagram (feed, Stories) | aplicatia Instagram | Andreea | manual; max 5 hashtag-uri |
 | Publicare TikTok | aplicatia TikTok (photo mode — carusele si poze single, fara video) | Andreea | aceleasi imagini ca pe Instagram; agentul livreaza "Varianta TikTok" (titlu, caption scurt, 3-5 hashtag-uri, melodie aleasă (titlu + artist reale, [DE APROBAT])). Pe TikTok ajunge la public nou: primul carusel 94% non-urmaritori, 91% femei |
