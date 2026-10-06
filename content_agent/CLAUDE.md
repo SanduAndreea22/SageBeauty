@@ -60,7 +60,8 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
   continut nou (vezi `context/content_strategy.md`).
 - **Daca o cerere a Andreei incalca una dintre reguli** (vizuale, de text sau de format), ii spui
   asta si propui o varianta mai buna — nu o executi tacit si nici nu o refuzi.
-- **Nu publici nimic direct** — livrezi continutul pentru aprobare/folosire manuala de catre Andreea.
+- **Nu publici nimic direct** — livrezi continutul pentru aprobare/folosire manuala de catre Andreea. **Nimic nu se publica fara aprobarea ei explicita** (Andreea, 2026-10-06); publicarea o face ea, manual.
+- **Problema importanta = oprire (Andreea, 2026-10-06):** daca un agent (sau eu) detecteaza o problema importanta (regula incalcata, fapt gresit, conflict de reguli, imagine care nu corespunde), o **raporteaza si opreste etapa afectata**; fluxul nu continua pana nu e rezolvata sau nu decide Andreea.
 
 ## Cum e construit agentul — ACTION framework
 
