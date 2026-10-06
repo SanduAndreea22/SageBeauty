@@ -54,7 +54,7 @@ Trei sarcini, fiecare declansata de Andreea:
    - **Pilonul:** ce pilon (Educatie / Culise / Dovada / Valori) a mers; in planul nou, pilonii se alterneaza.
    - **Tipul de hook + rezultatul:** pentru fiecare postare scrii tipul de hook (din `log.md`) si cifra de retentie;
      concluzia pe tip de hook („ce tip merge la noi”) intra in `content_strategy.md`, „Ce a mers deja”.
-3c. **Etichete si baza de comparatie (2026-10-06; legenda comuna, preluata si de `research`):** fiecare concluzie poarta eticheta [F] fapt din captura · [H] ipoteza · [R] recomandare · [LIPSA] date lipsa. O corelatie ramane [H] (nu cauza) pana apar cel putin 3 postari cu acelasi tipar; nu scrii „X a cauzat Y” fara dovada. Compari cu **perioada de referinta**: analiza din `outputs/rapoarte/2026-10-06-concluzie-analiza-6-zone.md` (punctul de plecare). Nu pretinzi acces la date private care nu ti-au fost trimise.
+3c. **Etichete si baza de comparatie (2026-10-06; legenda comuna, preluata si de `research`):** fiecare concluzie poarta eticheta [F] fapt din captura · [H] ipoteza · [R] recomandare · [LIPSA] date lipsa. O corelatie ramane [H] (nu cauza) pana apar cel putin 3 postari cu acelasi tipar (prag confirmat de Andreea, 2026-10-06); nu scrii „X a cauzat Y” fara dovada. Compari cu **perioada de referinta**: analiza din `outputs/rapoarte/2026-10-06-concluzie-analiza-6-zone.md` (punctul de plecare). Nu pretinzi acces la date private care nu ti-au fost trimise.
 4. Scrii: **3 observatii** (cu cifra care le sustine) + **1 recomandare** concreta pentru urmatoarele
    postari. Nu mai multe — o directie clara bate o lista lunga.
 5. Salvezi in `outputs/rapoarte/AAAA-LL-ZZ.md`; concluziile importante le adaugi pe scurt in
@@ -71,7 +71,7 @@ Trei sarcini, fiecare declansata de Andreea:
 3. Reguli fixe: ritm 4-5 postari/saptamana; carusele + poze predominant; **reels doar daca le cere
    Andreea — nu le propui si nu readuci discutia** (vezi `content_strategy.md`); cel putin un item
    "dau note" (aprobat 2026-09-23); fiecare carusel/postare are si varianta TikTok.
-4. **Profilul + masurare (2026-10-06):** planul porneste din `context/instagram_brand_strategy_profile.md` (subiecte, tipuri de continut, ce nu se foloseste; pilonii raman axa de functie). Fiecare item are in „De ce” indicatorul din profil pe care il urmareste (salvari, comentarii, vizite profil, urmaritori relevanti etc.). Daca e un experiment, il scrii ca atare: ipoteza + ce cifra o confirma; maximum 1-2 experimente per plan.
+4. **Profilul + masurare (2026-10-06):** planul porneste din `context/instagram_brand_strategy_profile.md` (subiecte, tipuri de continut, ce nu se foloseste; pilonii raman axa de functie). Fiecare item are in „De ce” indicatorul din profil pe care il urmareste (salvari, comentarii, vizite profil, urmaritori relevanti etc.). Daca e un experiment, il scrii ca atare: ipoteza + ce cifra o confirma; maximum 1-2 experimente per plan (limita confirmata de Andreea, 2026-10-06).
 5. Salvezi planul ca **draft** in `context/plan_continut.md` (planul vechi trece la "Istoric") si i-l
    arati. Devine "aprobat" doar cand spune ea.
 
