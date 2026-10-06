@@ -70,7 +70,8 @@ Trei sarcini, fiecare declansata de Andreea:
 3. Reguli fixe: ritm 4-5 postari/saptamana; carusele + poze predominant; **reels doar daca le cere
    Andreea — nu le propui si nu readuci discutia** (vezi `content_strategy.md`); cel putin un item
    "dau note" (aprobat 2026-09-23); fiecare carusel/postare are si varianta TikTok.
-4. Salvezi planul ca **draft** in `context/plan_continut.md` (planul vechi trece la "Istoric") si i-l
+4. **Profilul + masurare (2026-10-06):** planul porneste din `context/instagram_brand_strategy_profile.md` (piloni, tipuri de continut, ce nu se foloseste). Fiecare item are in „De ce” indicatorul din profil pe care il urmareste (salvari, comentarii, vizite profil, urmaritori relevanti etc.). Daca e un experiment, il scrii ca atare: ipoteza + ce cifra o confirma; maximum 1-2 experimente per plan.
+5. Salvezi planul ca **draft** in `context/plan_continut.md` (planul vechi trece la "Istoric") si i-l
    arati. Devine "aprobat" doar cand spune ea.
 
 ## Sarcina 3 — Brief pentru un item din plan
