@@ -28,3 +28,4 @@ verde smarald închis (apropiat de verdele din 22.09), gri-albăstrui. *(Luat î
 ## Ideea principală — nu se repetă
 - Verifici în `outputs/log.md`: aceeași idee/mesaj principal nu revine în 2 postări la rând *(orientativ, nu prag fix de repetări — N17, 06.10)* și nu se reia ca subiect fără unghi nou.
 - Cifrele/faptele folosite ca argument central (ex. **17/25 hidratare**, folosit pe 30.09) nu se repetă ca ideea principală a altei postări imediat după.
+| 07.10 | Rodial Banana Lowlighter 9,5/10 (draft) | top tricotat fin gri-albăstrui, guler rotund (slide 1, 3, 4) |
