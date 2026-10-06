@@ -74,3 +74,23 @@ Nu modific fișele; excepțiile se notează în `log.md` la publicare, la linia 
 **Întrebarea 3 (eticheta AI, pct. 4):** ce îți oferă IG și TikTok la publicare (comutator „conținut AI”)? Îl bifezi? Fără răspunsul tău, Poarta 3 rămâne închisă.
 
 Dacă răspunde „da” la 1–2: D/E aplică pct. 2 (fără alt fapt nou), F re-verifică ce s-a schimbat, apoi emit AVIZ: DA pentru Poarta 2. Poarta 3 depinde doar de întrebarea 3 și de verificarea imaginilor de către `verificator-imagini`.
+
+---
+
+## Stare după control A (06.10)
+
+> Autor: C, 06.10.2026. După `2026-10-07-banana-lowlighter.control-A.md` (STOP). **Nu este avizul final DA/NU pe FINAL:** F nu a verificat încă `…-FINAL.md`. Secțiunile de mai sus rămân ca istoric; ce urmează le actualizează.
+
+**Condiții din aviz depășite**
+1. **Eticheta AI (pct. 4, rândul „Poarta 3 = NU” de sus, întrebarea 3, ultima propoziție):** depășite de `preferinte.md` rd.208 (06.10, ulterioară): nu ține de echipă, nu blochează nicio poartă și nu intră în aviz. Rămân doar: fără „ilustrație AI” în text/alt text; nicio imagine AI prezentată ca fotografie reală.
+2. **Întrebările 1–3 către Andreea (pct. 5):** depășite de rd.210: ea aprobă doar calendarul; defaulturile (slide 4 var. 2, excepții E1/4 slide-uri, machiaj/haină, „E1 parțial”) le decide echipa; nu se mai așteaptă „da” de la ea. Atenție: formularea din FINAL r.3 „Andreea a aprobat pachetul (06.10: «da»)” nu are sursă (control A, P5): se scoate, nu se invocă.
+3. **Melodia (pct. 5 nr. 4, „sunet original”):** depășită; piesă reală aleasă de C în `2026-10-07-banana-lowlighter.sunet.md` („Sunset Lover” – Petit Biscuit).
+4. **L1 (hook):** aplicat deja în FINAL (titlu „Rodial Banana Lowlighter: 9,5, nu 10.”, 6 cuvinte, slide 2 fără dublură, caption/titlu TikTok); nu mai blochează Poarta 2. Brief r.126 („eticheta AI o verific”) este depășit.
+
+**Ce așteaptă înainte de AVIZ: DA pe FINAL**
+- **D (+ E pentru format):** în FINAL — linia de sunet din `.sunet.md` (rd.33); refacerea în formatul modelului 23.09 (P4: mesaj principal, „tip hook + compoziție” per slide, „Text pe imagine: … — poziție”, fără note de echipă în față, fără cererea de la r.65); scoaterea formulării „Andreea a aprobat…” și a „A (controale)” (P5, P6); „Pasul următor:” (P9).
+- **F:** `.qa.md` runda 5 **pe FINAL** (nu pe `.md`): caption TikTok r.31 (diferit de varianta verificată), linia de sunet, formatul; verdicte APROBAT / CORECT / CLAR cu citate.
+- **`registru-continut`:** rând 07.10 din `melodii_folosite.md` și rândul de haină în tabel (P8, haină).
+- **A:** re-control după cele de mai sus.
+- **Rămâne din avizul meu (nu blochează):** testul se notează „E1 parțial: titlu 6–7 cuvinte + față, fără produs mare” (5 produse în cadru, Banana = 1 din 5), cu factorii perturbatori de la pct. 1 + sunetul; fără concluzii după o singură postare; repetarea 11.10 rămâne cea comparabilă. Riscul de claritate semnalat de A (nu se vede care produs e Banana) este asumat, nu se scot produse din poză fără ea.
+- **AVIZ final (DA/NU) îl emit abia după F runda 5 pe FINAL.** Nu cer nimic Andreei.
