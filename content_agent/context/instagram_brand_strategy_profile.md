@@ -1,6 +1,6 @@
-# Instagram Brand & Strategy Profile — SageBeauty (DRAFT pentru aprobare, 06.10.2026)
+# Instagram Brand & Strategy Profile — SageBeauty (APROBAT de Andreea, 06.10.2026: „Aprob tot”)
 
-> Se completează **doar din răspunsurile Andreei** (cuvintele ei = sursa). Ce nu a spus rămâne `[DE CONFIRMAT]`. **Devine sursa de referință pentru toți agenții abia după aprobarea ei explicită.** Nu înlocuiește `brand.md`/`audience.md` până atunci.
+> Se completează **doar din răspunsurile Andreei** (cuvintele ei = sursa). Ce nu a spus rămâne `[DE CONFIRMAT]`. **SURSĂ DE REFERINȚĂ pentru toți agenții (aprobat de Andreea, 06.10.2026). La conflict cu `brand.md`, `audience.md`, `content_strategy.md`, `identitate_vizuala.md`, `tone_of_voice.md` sau șabloanele din `prompts/`, câștigă acest profil.** Nu înlocuiește `brand.md`/`audience.md` până atunci.
 
 ## 1. Nișa și subiectele principale (Andreea, 06.10)
 - **Nișa:** „Makeup pe primul loc, skincare pe locul doi.”
@@ -27,7 +27,7 @@
 
 ## 5. Conturi de referință și concurenți (Andreea, 06.10)
 „nu am încă. Vreau ca B să propună câteva doar ca ipoteze, iar eu le aprob sau nu.”
-- Regulă: candidații propuși sunt **ipoteze**, nu referințe și nu concurenți, până îi aprobă ea. Lista aprobată: `[DE COMPLETAT]`.
+- **Aprobat de Andreea (06.10, „Aprob tot”) ca referințe de explorat, neverificate:** Melissa Terciu (@melissater15), RaLu (one.girl.from.bucharest), Cristina Aneta, Claudia Preduca, Ioana Manu, Petra Mocanu, Mihaela Musteata (@michellemusteata). Sursa: `outputs/rapoarte/2026-10-06-conturi-referinta-ipoteze.md` (din rezumate de căutare; **fără cifre verificate**, fără confirmare de țară/activitate). Rămân referințe de stil/ipoteze: nu se citează cifre sau afirmații despre ele până nu sunt verificate pe profilurile publice.
 
 ## 6. Ton și personalitate (Andreea, 06.10)
 - „sincer, entuziast, personal, natural și prietenos.”
@@ -59,5 +59,4 @@
 ## 10. Neclar / de completat
 - Ținte numerice pentru primele 3 luni: nespecificate.
 - Exemple de postări care îi plac: nu are încă.
-- Conturi de referință: ipoteze propuse de B, de aprobat.
-- Aprobarea acestui profil ca sursă de referință: `[DE APROBAT]`.
+- Conturi de referință: aprobate ca ipoteze de explorat, cifre neverificate.

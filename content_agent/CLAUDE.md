@@ -37,6 +37,7 @@ generat). Daca cererea e ambigua (ex: doar "fa-mi ceva pentru
 Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si nu amesteca formatele.
 
 ## Reguli de continut (obligatoriu, pentru toti agentii)
+- **Profil strategic aprobat (2026-10-06): `context/instagram_brand_strategy_profile.md`** = sursa de referinta pentru nisa, public, obiective, ton, vizual, tipuri de continut si ce nu se foloseste. La conflict cu `brand.md`, `audience.md`, `content_strategy.md`, `identitate_vizuala.md`, `tone_of_voice.md` sau sabloanele din `prompts/`, profilul castiga. Toti agentii il citesc inainte de orice sarcina.
 
 - **Prioritate la conflict (2026-10-04):** ce spune Andreea acum › `context/reguli_imagini.md` (la imagini) › acest fisier › `context/preferinte.md` (intrarea cea mai noua o inlocuieste pe cea veche).
 - **Imagini: `context/reguli_imagini.md` e sursa unica** (metoda cu poza reala ca referinta, verificarea imaginilor primite, ce nu se mai face). Poza reala nu se propune ca rezerva.
