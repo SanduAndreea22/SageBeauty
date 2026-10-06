@@ -104,7 +104,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] Fraza de trimitere: pentru postarile cu caption deja aprobat (02.10, 03.10, 05.10) ramane la final; pentru postarile noi (de la 01.10) caption-ul e o singura fraza, deci fraza de trimitere nu mai e obligatorie in caption (poate fi pe imagine daca vrea Andreea).
 - [ ] Exista alt text pentru fiecare imagine/slide.
 - [ ] **Niciun comentariu fixat** pe TikTok *(Andreea, 2026-09-30: „nu vreau comentarii de fixat”)*; trimiterea la IG doar în bio și caption.
-- [ ] Coperta cu fata ei are prioritate la ce se posteaza pe IG.
+- [ ] *(test in curs, nu regula confirmata — profil/Andreea 2026-10-06; recomandare, nu motiv de respingere)* Coperta cu fata ei are prioritate la ce se posteaza pe IG. Devine regula doar cand exista date si decide Andreea.
 
 ## 5c. (scos 2026-09-30 — Threads oprit din 2026-09-27)
 
