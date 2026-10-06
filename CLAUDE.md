@@ -16,6 +16,8 @@ sau cunostinte proprii de marketing in locul lor.
 - Stories → `content_agent/prompts/instagram_stories_prompt.md`
 - Raport / plan nou / brief / statistici → `content_agent/prompts/director_marketing.md` (directorul de marketing)
 
+**Baza sistemului = agentii A–H din `.claude/agents/` (decizia Andreei, 2026-10-06): fisele lor castiga fata de `prompts/*`, care raman doar referinta de format; rutarea de mai jos nu ocoleste fluxul A–H si cele 3 porti.**
+
 Nu trebuie sa numeasca fisierul explicit — rutezi automat pe baza cuvantului din cerere ("poza"/
 "prompt de poza" → Agent 1; "postare"/"caption" → Agent 2; "reel"/"reels" → Agent 3; "carusel" → Agent 4; "stories"/"story" → Agent 5). Daca cere mai
 multe deodata ("tot pachetul"), se foloseste fluxul aprobat A–H cu cele 3 porti ale Andreei, doar cu functiile relevante pentru postarea respectiva (nu se declanseaza automat toti agentii); ordinea poza → postare → reel/carusel → stories se aplica numai formatelor efectiv cerute (decizia ei 2026-10-06, N10). Daca cererea e ambigua si nu
