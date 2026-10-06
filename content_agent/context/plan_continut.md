@@ -7,6 +7,16 @@ Regula pe scurt: cand Andreea cere continut fara sa dea o idee explicita, agentu
 item cu status "de facut" din tabelul de mai jos, in ordine — nu mai alege liber. Planul devine
 activ abia dupa ce Andreea il aproba explicit (status trece din "draft" in "aprobat").
 
+## STRATEGIA DE CREȘTERE APROBATĂ (Andreea, 2026-10-06) — direcție de lucru testabilă, nu set definitiv de reguli
+
+> Sursa: `outputs/rapoarte/2026-10-06-strategia-de-crestere-draft.md` (aprobat ca direcție). **Orice modificare importantă de piloni, frecvență sau reguli se discută și se aprobă înainte să fie aplicată.** Itemii și istoricul de mai jos rămân neschimbați; ce e în această secțiune are prioritate la conflict cu „Reguli noi” de mai jos (de ex. ritmul).
+- **Piloni (aprobați):** A. Note și review-uri („Tested by Deea”) · B. Makeup nou și comparații · C. Cutii și calendare · D. Skincare pe probleme reale (temă secundară) · E. Personal (orientativ). Pilonii din curs (Educație / Culise / Dovadă / Valori / Obiecții) rămân doar grilă pentru funcția de încredere din brief. *(Maparea itemilor existenți nu îi schimbă: „prea scump” 08.10 → D; calendarele → C; „Tested by Deea” 07.10 → A.)*
+- **Timp și frecvență:** Andreea are ~**3–5 ore/săptămână** pentru conținut și administrarea profilului. Bază propusă: **3 postări beauty + 1 flexibilă**; **minimum 2 într-o săptămână aglomerată, fără să se considere eșec**; 4–5 rămâne țintă, nu obligație. Frecvența se reevaluează la 15.10, pe orele reale.
+- **Experimente, unul pe rând; nicio concluzie după o singură postare (se repetă înainte de decizie):** E1 copertă cu produs mare + titlu de 6–7 cuvinte, cu fața ei (07.10) → E2 problemă + cuvinte căutate vs. listă → E3 întrebare de final specifică. *(E4 verdict după testare și E5 „Nota completă pe Glow Diary” sunt propuse, **neaprobate încă**.)*
+- **Set fix de 4 capturi la 48h per postare:** (1) vizualizări + slide-uri văzute, (2) spectatori sex/vârstă/țară, (3) interacțiuni (salvări, distribuiri, comentarii), (4) surse + urmăritori înainte/după. Comentariile se marchează „real / ale ei / prietene”; postările promovate se citesc separat.
+- **Evaluări:** **15.10** și **~29.10**, apoi lunar; rezumat FAPTE / IPOTEZE / RECOMANDĂRI. Țintele numerice se stabilesc abia după linia de bază, nu acum. Capturile de la 05–06.10 se adaugă în analiză când sunt disponibile.
+- **Indicatori principali:** urmăritori relevanți (femei 18–34, RO/MD), salvări, distribuiri, vizite pe profil, conversia vizită → urmăritor, comentarii reale. Context: vizualizări, like-uri, retenție.
+
 ## Status plan
 
 - **PLAN ACTUALIZAT 2026-09-29 (director) — APROBAT de Andreea (2026-09-29: „Aprob planul de mai sus”) pentru cele 3 postari si zilele lor. **Postarea personala de duminica 04.10: ALEASA de Andreea (2026-09-29) = KONG.** Ramane DESCHIS: „cald sau rece” la Makeup DNA.** Cerut de ea: „hai sa actualizam tot planul... ce a mai ramas de facut”, cu **3 postari** pentru restul saptamanii 30.09–04.10, dupa noile reguli. Pana aproba, ramane in vigoare planul aprobat din 2026-09-27 pentru itemii deja publicati; cei 3 itemi noi de mai jos NU se executa inainte de "aprob".
@@ -22,7 +32,7 @@ activ abia dupa ce Andreea il aproba explicit (status trece din "draft" in "apro
 5. **O singura fata pe imagine** cand se poate (generatorul deformeaza doua fete).
 6. **Produse reale din poze** (`knowledge/poze/`), nu produse generice.
 7. **Platforme: TikTok + Instagram feed.** Fara Story, fara Threads. Reels doar daca le cere ea.
-8. **Ritm:** 4-5 postari/saptamana ca tinta generala; **saptamana asta 3** (alegerea ei). Mix ~80% beauty / ~20% personal; niciodata doua personale la rand; beauty de preferinta cu ea in el.
+8. **Ritm:** 4-5 postari/saptamana ca tinta generala *(ACTUALIZAT 2026-10-06: baza 3+1, minim 2, ~3–5 h/saptamana — vezi „Strategia de creștere aprobată”)*; **saptamana asta 3** (alegerea ei). Mix ~80% beauty / ~20% personal; niciodata doua personale la rand; beauty de preferinta cu ea in el.
 9. Nimic inventat: orice fraza personala noua = `[DE APROBAT]`. Ascult exact ce cere ea (banner `preferinte.md`): o intrebare scurta cand nu e clar, apoi execut.
 
 ## Plan actualizat — APROBAT 2026-09-29 (saptamana 30.09-04.10, 3 postari)

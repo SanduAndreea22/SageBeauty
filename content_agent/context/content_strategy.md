@@ -29,7 +29,8 @@ formatele de baza pe termen nedeterminat.
 
 ## Ritm si mix de continut
 
-- **Ritm:** 4-5 postari pe saptamana (fara Story Instagram, decizia Andreei 2026-09-27).
+- **Ritm:** 4-5 postari pe saptamana = **tinta**, nu obligatie (fara Story Instagram, decizia Andreei 2026-09-27). *(ACTUALIZAT 2026-10-06: baza 3+1, minim 2, ~3–5 h/saptamana.)*
+- **STRATEGIA DE CREȘTERE APROBATĂ (Andreea, 2026-10-06) — direcție testabilă, nu reguli definitive; modificările importante se discută și se aprobă întâi.** Piloni: A. Note și review-uri · B. Makeup nou și comparații · C. Cutii și calendare · D. Skincare pe probleme reale (secundar) · E. Personal (orientativ). Timp: ~3–5 h/săptămână; bază 3 postări beauty + 1 flexibilă, **minim 2 fără să fie eșec**, 4–5 = țintă. Experimente unul pe rând, fără concluzii după o postare: E1 copertă cu produs mare + titlu 6–7 cuvinte → E2 problemă + cuvinte căutate vs. listă → E3 întrebare de final specifică (E4/E5 neaprobate încă). Set fix de 4 capturi la 48h; evaluări 15.10 și ~29.10, apoi lunar; ținte numerice abia după linia de bază. Detalii: `outputs/rapoarte/2026-10-06-strategia-de-crestere-draft.md` și secțiunea corespunzătoare din `plan_continut.md`.
 - **Postarea personală = conținut de conexiune** (curs 30.09, regulă aprobată: „fă reguli din toate”): are un sens, nu doar „cafea și laptop” — o frază de context
   (de ce contează locul/momentul pentru ea), **doar din ce spune ea**; dacă nu are ce spune, rămâne simplă, nu se inventează.
 - **Postare cu O POZA + câteva fraze (regulă Andreea, 2026-10-01): cel puțin 1 pe săptămână** (din cele 4-5 postări, nu în plus). Format: o singură imagine (fotografie reală sau AI de atmosferă, fără mențiune „ilustrație AI”), caption **2-4 propoziții** în vocea ei, ca postarea din 22.09 („Pentru mine, cel mai frumos machiaj e cel care abia se vede…”, 486 vizualizări la 01.10). **Excepție de la regula „caption = o singură frază”** (care rămâne pentru carusele). Directorul alege ziua și ideea; nimic inventat, doar ce a spus ea; fără liste de produse în caption.
@@ -184,7 +185,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   urmărește: știe înainte să cumpere). **Mereu cu context** — nu „machiajul de dimineață”, ci „de ce îmi iau 20 de minute
   dimineața pentru fond” (doar cu cifre/fapte reale). Ce merită arătat: pregătirea, deciziile nevăzute, standardul
   nenegociabil (fără colaborări plătite, cu banii ei / PR declarat), corecțiile/greșelile reale și lecția lor.
-- **Pilonii de conținut (curs, Ziua 2):** Educație → Culise/conexiune → Dovadă → Valori. Fiecare item din plan are pilonul
+- **Pilonii de conținut (curs, Ziua 2):** Educație → Culise/conexiune → Dovadă → Valori. *(Din 2026-10-06 strategia de creștere lucrează cu pilonii A–E de mai sus; cei din curs rămân grilă pentru „funcția de încredere”.)* Fiecare item din plan are pilonul
   lui; planul nu stă doar pe Educație — conexiunea (culise + postările personale) construiește încrederea în ea ca persoană.
   Toți cei 4 piloni au reguli mai jos (Culise în categoria Rutina/culise).
 - **Pachete PR — SCOPUL contului (Andreea, 2026-09-30; confirmat 2026-10-02: „de asta îmi fac postările… ăsta e scopul”)** — fiecare postare trebuie să o apropie de pachete PR: brandul se uită la nișă, consecvență, calitatea review-urilor, public și onestitate. Ce caută un brand și cum lucrăm spre asta:

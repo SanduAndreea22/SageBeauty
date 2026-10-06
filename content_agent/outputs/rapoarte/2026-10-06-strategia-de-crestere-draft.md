@@ -1,6 +1,6 @@
 # Strategia de creștere — Etapa 3 — DRAFT pentru aprobare (2026-10-06)
 
-> **STATUS: DRAFT.** Nimic de aici nu e activ și nu a schimbat vreun fișier existent (planul curent, `content_strategy.md`, agenții). Totul e **propunere** până spune Andreea „Aprob".
+> **STATUS: APROBAT de Andreea la 2026-10-06 ca direcție de lucru testabilă (nu set definitiv de reguli).** Aprobat: cei 5 piloni; ordinea E1 → E2 → E3 (cu repetări înainte de decizie); setul de 4 capturi la 48h; evaluările 15.10 și ~29.10; timp ~3–5 h/săpt., minim 2 postări fără „eșec". **Neaprobate încă:** E4, E5. Orice modificare importantă de piloni, frecvență sau reguli se discută și se aprobă înainte. Aplicat strict în `plan_continut.md` și `content_strategy.md`; agenții și celelalte fișiere neschimbate.
 > Bază: profilul aprobat (`context/instagram_brand_strategy_profile.md`) + sinteza Etapei 2 (aprobată 06.10; zonele 1–6 în `outputs/rapoarte/2026-10-06-audit-zonele-*.md`). Capturile de la 05–06.10 se adaugă când sunt disponibile.
 > **Nu promit creșteri.** Strategia e un set de teste evaluabile pe datele ei reale. Fără ținte numerice artificiale (decizia ei); țintele se stabilesc după două săptămâni de linie de bază.
 > Legendă: **[F]** fapt din date/profil · **[H]** ipoteză · **[P]** propunere.
