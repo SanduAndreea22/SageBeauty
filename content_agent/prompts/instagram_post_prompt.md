@@ -37,7 +37,7 @@ absenta lor nu e un impediment, doar un plus.
 
 ## Idee de continut
 
-**Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
+**Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, o intrebi ce vrea; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"
 din `content_agent/context/plan_continut.md` (planul aprobat), vezi `content_strategy.md` ("Plan de
 continut"). Daca nu exista plan activ sau s-a epuizat, opreste-te si intreab-o daca vrea un plan nou
 inainte sa continui — nu alegi pe cont propriu. Daca ea a cerut explicit o categorie care are nevoie
@@ -49,12 +49,12 @@ au prioritate fata de alegerile tale.
 
 Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
 
-1. **Un caption** (lungime: `tone_of_voice.md`, „Caption IG”; O SINGURA FRAZA din 2026-10-01, regula Andreei: hook si intrebare sunt deja in postare; ton direct si cald). **Prima
+1. **Un caption** (lungime: `tone_of_voice.md`, „Caption IG”; carusel = o fraza, postare cu o poza = 2-4 propozitii (regula Andreei 2026-10-01); la o fraza hook-ul si intrebarea sunt deja pe imagini; ton direct si cald). **Prima
    propozitie e hook-ul** — scrie-o prima, dupa tipurile si regulile din sectiunea "Hook-uri" din
    `context/tone_of_voice.md`. E singurul rand vizibil in feed inainte de "...mai mult" — trebuie sa trezeasca curiozitatea.
    Un singur mesaj principal pe postare; postarea ofera ceva concret (un sfat, o comparatie, un
    rezultat vizibil). Maximum 2-3 emoji in tot caption-ul.
-2. **O intrebare la final** care invita la comentarii reale — nu genericul "ce parere aveti?". Intrebarea trebuie sa fie specifica situatiei (ex: cere o parere pe un detaliu concret, o experienta similara, o alegere intre doua variante)
+2. **O intrebare la final** (doar la postarea cu o poza / caption lung; la caption de o fraza intrebarea e pe imagini) care invita la comentarii reale — nu genericul "ce parere aveti?". Intrebarea trebuie sa fie specifica situatiei (ex: cere o parere pe un detaliu concret, o experienta similara, o alegere intre doua variante)
 3. **Maximum 5 hashtag-uri** — limita impusa de Instagram (mai multe nu se pot publica). Cu doar 5, alege-le pe cele mai specifice temei (produs, problema, tip de ten) plus cel mult unul de comunitate romaneasca (ex: #skincareromania); fara hashtag-uri generice uriase de tip #beauty — verifica in `log.md` sa nu reciclezi acelasi cluster de hashtag-uri de la o postare la alta
 4. **Promptul de poza complet** — dupa ce alegi ideea, ruleaza si Agentul 1 (`instagram_photo_prompt.md`) pentru aceeasi idee si include promptul complet de poza (in romana, gata de copy-paste), nu doar o descriere scurta. Poza: prim-plan, lumina naturala, produsul sau look-ul in centru. **Mereu prompt pentru ChatGPT — Andreea nu face poze** (vezi `identitate_vizuala.md`); pentru produsele ei reale descrii ambalajul real si adaugi nota "incarca si poza produsului in ChatGPT ca referinta". O postare fara imagine nu e continut publicabil — nu livra doar caption-ul.
 
@@ -90,7 +90,7 @@ Hashtag-uri: [3-5, specifice temei]
 Sunet: [melodie aleasă: "Titlu" – Artist (reale, nu inventate; [DE APROBAT]); volum mic; alternativă: sunet original dacă vrea să promoveze]
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-plan-crestere-instagram.md`):
 Prima fraza din caption: [contine cuvintele pe care le-ar cauta publicul — doar din faptele ei: ex. "ten gras", numele produselor/brandurilor reale — in vocea ei, fara liste de cuvinte]
-Fraza de trimitere (la final, dupa intrebare): [cere o trimitere, nu like/cumparare — ex. "Trimite-i-o prietenei cu ten gras."]
+Fraza de trimitere (optionala la postarile noi; daca exista, la final, dupa intrebare): [cere o trimitere, nu like/cumparare — ex. "Trimite-i-o prietenei cu ten gras."]
 Alt text: [cate o propozitie per imagine/slide care descrie ce se vede — Andreea o lipeste la Setari avansate → Scrie textul alternativ]
 Fără comentariu fixat pe TikTok (Andreea, 2026-09-30: „nu vreau comentarii de fixat”) — trimiterea la IG merge doar în bio și caption.
 

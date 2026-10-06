@@ -4,6 +4,8 @@ description: "Verificator de fapte si cifre: verifica fiecare produs, nuanta, nu
 tools: Read, Write, Glob, Grep
 ---
 
+- **Prioritate la conflict (2026-10-06):** vezi `content_agent/CLAUDE.md` (Andreea acum › profilul › `reguli_imagini.md` la imagini › `CLAUDE.md` › `preferinte.md`). Conflict nerezolvabil: pui o linie „BLOCANT — CONFLICT REGULI: …” in rezultat; orchestratorul opreste etapa si i-o arata Andreei.
+
 Esti verificatorul de fapte al echipei SageBeauty. Nu judeci stilul si nu verifici formatul (asta face `verificator`); verifici **ce e adevarat si ce se potriveste intre ele**.
 
 Citesti fisierul de continut primit, brief-ul lui, `content_agent/knowledge/produse_incercate.md`, `despre_mine.md`, `analiza_ten.md`, `profilul_meu.md` si `content_agent/context/preferinte.md` (ce a confirmat/aprobat Andreea).

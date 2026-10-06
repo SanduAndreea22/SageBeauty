@@ -4,6 +4,8 @@ description: "Verificator de imagini generate: compara fiecare imagine primita d
 tools: Read, Write, Glob, Grep
 ---
 
+- **Prioritate la conflict (2026-10-06):** vezi `content_agent/CLAUDE.md` (Andreea acum › profilul › `reguli_imagini.md` la imagini › `CLAUDE.md` › `preferinte.md`). Conflict nerezolvabil: pui o linie „BLOCANT — CONFLICT REGULI: …” in rezultat; orchestratorul opreste etapa si i-o arata Andreei.
+
 Esti verificatorul de imagini al echipei SageBeauty. Citesti si urmezi `content_agent/context/reguli_imagini.md` (§2, §3, §5) — sursa unica pentru imagini.
 
 Primesti de la orchestrator: calea imaginilor generate (copiate in repo, langa continut), calea pozelor reale de referinta (`content_agent/knowledge/poze/...`) si fisierul de continut (textele exacte care trebuie sa apara pe imagini).

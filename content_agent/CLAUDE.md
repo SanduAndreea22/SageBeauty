@@ -43,7 +43,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 - **Imagini: `context/reguli_imagini.md` e sursa unica** (metoda cu poza reala ca referinta, verificarea imaginilor primite, ce nu se mai face). Poza reala nu se propune ca rezerva.
 - **Calendar/plan PE PAUZA (Andreea, 2026-10-06: „Lasa pe pauza putin calendarul”):** cat timp e pe pauza nu creezi brief-uri, texte sau prompturi din plan si nu iei „urmatorul item”; lucrezi doar la ce cere Andreea explicit (ideea ei, rutata normal). Pauza dispare doar cand ea o scoate.
 - **Ideea vine din planul aprobat, nu se alege liber la fiecare cerere.** Cand Andreea nu da o idee
-  explicita, iei urmatorul item "de facut" din `context/plan_continut.md` — vezi
+  explicita (si planul NU e pe pauza), iei urmatorul item "de facut" din `context/plan_continut.md` — vezi
   `context/content_strategy.md` ("Plan de continut"). Daca nu exista plan activ sau s-a epuizat, o
   intrebi daca vrea un plan nou inainte sa continui, nu alegi pe cont propriu.
 - **Nimic inventat nu trece nemarcat.** Andreea poate aproba o formulare personala propusa de agent
@@ -63,7 +63,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 - **Daca o cerere a Andreei incalca una dintre reguli** (vizuale, de text sau de format), ii spui
   asta si propui o varianta mai buna — nu o executi tacit si nici nu o refuzi.
 - **Nu publici nimic direct** — livrezi continutul pentru aprobare/folosire manuala de catre Andreea. **Nimic nu se publica fara aprobarea ei explicita** (Andreea, 2026-10-06); publicarea o face ea, manual. „Publicare” = postarea pe Instagram/TikTok; commit/push in repo-ul privat nu e publicare, iar git il face orchestratorul.
-- **Problema importanta = BLOCANT (Andreea, 2026-10-06):** agentul care detecteaza o problema importanta o marcheaza **BLOCANT** in fisierul lui (inclusiv „CONFLICT REGULI”); orchestratorul **opreste etapa afectata** si i-o arata Andreei; fluxul nu continua pana nu e rezolvata sau nu decide ea. BLOCANT = regula incalcata, fapt gresit, conflict de reguli, imagine care nu corespunde. Erorile mici de forma se repara si fluxul continua.
+- **Problema importanta = BLOCANT (Andreea, 2026-10-06):** agentul care detecteaza o problema importanta o marcheaza **BLOCANT** in fisierul lui (inclusiv „CONFLICT REGULI”); orchestratorul **opreste etapa afectata** si i-o arata Andreei; fluxul nu continua pana nu e rezolvata sau nu decide ea. BLOCANT = ce echipa NU poate repara singura: conflict de reguli, fapt lipsa/gresit fara sursa, regula incalcata care persista dupa o reparatie, imagine care nu corespunde dupa a doua generare (decizia Andreei, 2026-10-06: „aplica tot, tu faci cum e bine”; varianta recomandata). Un RESPINS/GRESIT/DE REFACUT/NECLAR obisnuit = reparatie normala (executantul repara, verificatorul reverifica); devine BLOCANT daca ramane picat dupa reparatie. Erorile mici de forma se repara si fluxul continua.
 
 ## Cum e construit agentul — ACTION framework
 
@@ -111,6 +111,10 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 | Hashtag-uri max 5, emoji 2-3, lungimea caption-ului | `context/tone_of_voice.md` |
 | Nimic inventat / `[DE APROBAT]` / experienta vs fapt | `CLAUDE.md` („Reguli de continut”) |
 | Cine compara imaginile primite | `context/reguli_imagini.md` §5 |
+| Ordinea de prioritate la conflict | `CLAUDE.md` („Prioritate la conflict”); celelalte fisiere doar trimit aici |
+| Caption TikTok (1-2 propozitii) | `context/tone_of_voice.md` („Caption IG” + nota TikTok) |
+
+Profilul strategic castiga si fata de locul unic (vezi „Prioritate la conflict”).
 
 ## Echipa ca agenti separati (`.claude/agents/`)
 
@@ -118,7 +122,7 @@ Fiecare rol exista si ca subagent Claude Code in `.claude/agents/` (la radacina 
 `director-marketing`, `agent-postare`, `agent-carusel`, `agent-poza`, `agent-stories`, `agent-reels`,
 `verificator`, `corector-logica` (din 2026-09-26, la cererea Andreei: logica si claritatea textelor), `verificator-fapte`, `verificator-imagini`, `auditor-reguli`, `research` (din 2026-10-06: cautare pe web, fapte/ipoteze cu surse; la cererea orchestratorului). Directorul si executantii trimit la fisierul lor din `prompts/` (sursa unica a regulilor); verificatorii, corectorul, auditorul si `research` au regulile direct in fisa din `.claude/agents/` (+ `verificare.md`, `reguli_imagini.md` unde se aplica).
 
-Fluxul (sesiunea principala = orchestrator): **director** scrie brief-ul in `outputs/briefuri/` →
+Fluxul (sesiunea principala = orchestrator; la nevoie, orchestratorul ruleaza `research`, iar rezultatul intra in brief ca [F]/[H]): **director** scrie brief-ul in `outputs/briefuri/` →
 **executantul** scrie continutul in `outputs/` → **verificatorul** (independent, nu a scris continutul)
 raspunde APROBAT/RESPINS → **corectorul de logica** (citeste textele ca un strain: au logica, se inteleg
 usor, fiecare punct spune ceva nou?) raspunde CLAR/NECLAR → **verificatorul de fapte** (`verificator-fapte`: produse, nuante, numere, coerenta intre texte → CORECT/GRESIT) → **directorul da avizul final** (strategic: serveste obiectivul din brief si datele?; citeste rapoartele tuturor verificatorilor) →
@@ -144,7 +148,10 @@ content_agent/
 │   ├── plan_continut.md   ← planul de postari curent (draft/aprobat + itemi de facut/facut)
 │   ├── identitate_vizuala.md ← ✅ reguli vizuale pentru tot feed-ul (director de creatie)
 │   ├── reguli_imagini.md  ← ✅ SURSA UNICA pentru imagini generate (metoda, verificare, interdictii) — 2026-10-04
-│   └── preferinte.md      ← feedback de stil per-continut, se completeaza in timp
+│   ├── preferinte.md      ← feedback de stil per-continut + jurnal de modificari reguli
+│   ├── instagram_brand_strategy_profile.md ← ✅ PROFIL STRATEGIC aprobat 2026-10-06 (sursa de referinta)
+│   └── haine_folosite.md  ← registru haine (articol + culoare) nerepetate
+(+ `knowledge/curs/` — notite si formule de hook; `.claude/agents/` — fisele subagentilor)
 ├── knowledge/               ← fapte verificabile, nu se inventeaza
 │   ├── produse_incercate.md ← produse reale folosite de Andreea (skincare + 16 makeup notate)
 │   ├── analiza_ten.md     ← analiza profesionala a tenului ei (ten gras, deshidratat)

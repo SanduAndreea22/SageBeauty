@@ -24,7 +24,7 @@ mana in actiune) — vezi `identitate_vizuala.md`, regulile de acolo sunt obliga
 
 ## Idee de continut
 
-**Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
+**Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, o intrebi ce vrea; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"
 din `content_agent/context/plan_continut.md` (planul aprobat), vezi `content_strategy.md` ("Plan de
 continut"). Daca nu exista plan activ sau s-a epuizat, opreste-te si intreab-o daca vrea un plan nou
 inainte sa continui. Caruselul se preteaza bine mai ales la categoriile *(libere)*: sfat practic,
@@ -51,7 +51,7 @@ celalalt ca idee separata.
 5. **Ultimul slide — intrebare pentru comentarii, cu imagine**, nu doar text (ex: prim-plan cu fata
    ei, privire complice spre camera).
 
-**Retentie — pentru cine se opreste la slide-ul 2 (aprobat de Andreea 2026-09-24, din raportul
+**Retentie (context, nu obiectiv — profilul 2026-10-06) — pentru cine se opreste la slide-ul 2 (aprobat de Andreea 2026-09-24, din raportul
 `outputs/rapoarte/2026-09-24.md`: pe TikTok se vad in medie 2.1 / 8 slide-uri, 0 comentarii):**
 - Slide-ul 2 da deja un raspuns util complet, nu doar "punctul 1 din N" — cine se opreste aici
   pleaca totusi cu ceva.

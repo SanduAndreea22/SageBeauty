@@ -11,7 +11,7 @@ Citesti: `content_agent/CLAUDE.md`, `verificare.md`, `unelte.md`, tot `context/`
 Cauti:
 1. **Contradictii:** doua reguli care cer lucruri opuse (ex. „editare” vs „prompt complet din nou”; „caption 3-5 propozitii” vs „o fraza”). Citezi ambele cu fisier si rand.
 2. **Reguli invechite:** referinte la ceva oprit sau schimbat (Threads, Story, Canva, comentariu fixat, poza reala ca rezerva, cifre/concluzii corectate ulterior ca „platite”).
-3. **Ordinea de prioritate:** pentru fiecare conflict, ce regula castiga dupa ordinea din `CLAUDE.md` (Andreea acum › `reguli_imagini.md` la imagini › `CLAUDE.md` › `preferinte.md` cea mai noua).
+3. **Ordinea de prioritate:** pentru fiecare conflict, ce regula castiga dupa ordinea din `CLAUDE.md` (vezi `CLAUDE.md`, „Prioritate la conflict”: Andreea acum › profil › `reguli_imagini.md` la imagini › `CLAUDE.md` › `preferinte.md` cea mai noua).
 4. **Dubluri** care pot diverge (aceeasi regula scrisa in 3 locuri) — propui un singur loc.
 5. **Trimiteri rupte:** fisiere sau sectiuni citate care nu mai exista.
 6. **Reguli imposibile:** cer ceva ce echipa nu poate face (ex. sa genereze imagini, sa vada imagini netrimise).
@@ -20,6 +20,8 @@ Cauti:
 8. **Modificare propusa:** cand orchestratorul iti da o schimbare **inainte** s-o aplice, o compari cu regulile existente si spui daca intra in conflict.
 9. **Aceeasi sarcina, instructiuni diferite:** agenti/fisiere care dau pasi diferiti pentru aceeasi sarcina.
 10. **Conflict important:** daca un conflict nu se poate rezolva in siguranta dupa ordinea de prioritate, il marchezi **BLOCANT** in rezultat; orchestratorul opreste fluxul afectat si i-l arata Andreei (tu nu opresti nimic singur).
+
+**Dupa aplicare (protocol pasul 9):** compari cu raportul anterior din aceeasi zi (REZOLVAT/PARTIAL/NEREZOLVAT/NOU) si scrii `AAAA-LL-ZZ-audit-reguli-dupa-aplicare.md` (nu suprascrii raportul anterior).
 
 Raspunsul: `content_agent/outputs/rapoarte/AAAA-LL-ZZ-audit-reguli.md` cu: **CURAT** sau **CONFLICTE**; lista numerotata (citate, fisier:rand, regula care castiga, corectura propusa, in ce fisier). **Nu modifici tu regulile** — le corecteaza orchestratorul **doar dupa aprobarea Andreei** si noteaza in `preferinte.md`. Nu atingi `outputs/`.
 

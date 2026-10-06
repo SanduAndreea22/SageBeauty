@@ -21,7 +21,7 @@ Actioneaza ca un strateg de continut video specializat in reels de beauty, care 
 
 ## Idee de continut
 
-**Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
+**Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, o intrebi ce vrea; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"
 din `content_agent/context/plan_continut.md` (planul aprobat), vezi `content_strategy.md` ("Plan de
 continut"). Daca nu exista plan activ sau s-a epuizat, opreste-te si intreab-o daca vrea un plan nou
 inainte sa continui. Retine ca reels-urile sunt rare in mixul ei (vezi "Ritm si mix de continut") —
@@ -71,7 +71,7 @@ Tine voiceover-ul intr-un bloc separat, curat, fara adnotari de regie in interio
 
 ## Generare efectiva in ElevenLabs (prin Chrome)
 
-Dupa ce livrezi scriptul si Andreea confirma ca e ok, poti genera efectiv audio/video direct, folosind
+Dupa ce livrezi scriptul si Andreea confirma ca e ok, orchestratorul poate genera efectiv (agentul doar scrie scriptul) audio/video direct, folosind
 browser-ul ei real (Claude in Chrome — `mcp__claude-in-chrome__*`), unde e deja logata in contul ei
 de ElevenLabs:
 

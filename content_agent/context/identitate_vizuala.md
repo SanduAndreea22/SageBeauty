@@ -51,13 +51,12 @@ suprapus**, pastrate la fel pe toate slide-urile ca postarea sa se recunoasca in
 ## Toate imaginile = prompturi pentru ChatGPT (decizia Andreei, 2026-09-24)
 
 > **Andreea nu face poze. Fiecare imagine se livreaza ca prompt complet pentru ChatGPT, gata de
-> copy-paste — fara exceptie.** ("vreau prompturi pentru ChatGPT pentru poze, nu fac eu nimic".)
+> copy-paste — fara exceptie la slide-urile cu produse** (exceptie 2026-10-06: poza reala fara produs, loc/moment, se poate posta ca atare — `reguli_imagini.md` §1). ("vreau prompturi pentru ChatGPT pentru poze, nu fac eu nimic".)
 > Inlocuieste decizia din 2026-09-23 ("mix", cu `[POZA MEA]`) — `[POZA MEA]` nu se mai foloseste.
 
 - **Fata, look-uri, piele** → prompt AI; Andreea incarca in ChatGPT poza ei de referinta.
 - **Produse reale ale Andreei** (din `knowledge/produse_incercate.md`) → tot prompt AI, cu poza ei reala incarcata ca
-  REFERINTA (nu se posteaza); metoda exacta in `context/reguli_imagini.md` §2B. Daca nu exista poza, promptul descrie
-  ambalajul real cat mai exact (forma, culoare, material, numele brandului si al nuantei).
+  REFERINTA (nu se posteaza); metoda exacta in `context/reguli_imagini.md` §2B. Daca nu exista poza reala, nu se scrie promptul din memorie: se cere poza (`reguli_imagini.md`: promptul se scrie din poza incarcata) (forma, culoare, material, numele brandului si al nuantei).
   **Ceri explicit: "pe ambalaje nu apare niciun alt cod, numar sau text in afara celor scrise aici"**
   — ChatGPT a inventat codul "120C" pe sticla Rare Beauty la postarea #3 (2026-09-24).
 - **Produse reale, nu generice (decizia Andreei, 2026-09-25: "vreau sa fie produsele reale").**

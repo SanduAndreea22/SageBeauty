@@ -39,13 +39,13 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
       („oamenii mă întreabă", „am vorbit cu cineva", „cel mai popular subiect") nu apar fără fapt real.
       *(Hook Lab, Andreea 2026-09-30)*
 - [ ] **Rolul postării** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): postarea cere **o singură acțiune principală**, cea din „Ce produce” din brief. Întrebarea de final și fraza de trimitere (§5b-IG) rămân, dar nu se adaugă alte cereri peste ele (salvează + urmărește + intră pe link în aceeași postare = pică).
-- [ ] **Încredere:** există cel puțin o dovadă reală (testat pe pielea ei, cumpărat de ea sau PR declarat, fără colaborări plătite, cifră concretă) — cu sursă. Excepție: postările pe care Andreea le-a vrut explicit fără persoana I (ex. calendar 05.10, buze 02.10) — brief „niciuna — decizia Andreei”.
+- [ ] **Încredere (dacă brief-ul are câmpul „Dovada de încredere”):** există cel puțin o dovadă reală (testat pe pielea ei, cumpărat de ea sau PR declarat, fără colaborări plătite, cifră concretă) — cu sursă. Excepție: postările pe care Andreea le-a vrut explicit fără persoana I (ex. calendar 05.10, buze 02.10) — brief „niciuna — decizia Andreei”.
 - [ ] **Îndoiala** din brief („merge pe tenul meu?” / „e reclamă?” / „cât l-ai folosit?”) primește răspuns în text, cu fapt real. Camp gol/lipsa in brief → punct neaplicabil.
 - [ ] **Conținut educațional** (curs 30.09, regulă aprobată: „fă reguli din toate”): o singură problemă, precisă (nu „sfaturi pentru…”); are Problema → Cauza → Pasul → Limita; pasul e o acțiune pe care cititoarea o face fără să ghicească ce urmează; limita spune când nu se aplică.
 - [ ] **Alegerea hook-ului** (Hook Lab, regulă aprobată 30.09: „fă reguli din toate”): relevant acum, detaliu concret, curiozitate care nu ascunde sensul, sună ca ea, fără cuvinte inutile, fără certitudini absolute acolo unde rezultatul depinde de tipul de ten.
 - [ ] **Produse și PR** (obiectiv Andreea 2026-09-30): numele produselor/mărcilor exacte; un produs primit PR e marcat clar („primit PR / cadou”), iar „cu banii mei” apare doar la produse cumpărate de ea.
 - [ ] **Ziua 3** (curs Ziua 3, 01.10 — aprobat de Andreea, 2026-10-01): simptomul e separat de cauză; se spune rezultatul concret (real), nu doar caracteristica; finalul invită fără presiune („acum sau niciodată”, frică = pică); costul inacțiunii, dacă apare, e real și fără ton de frică.
-- [ ] **Funcția de încredere** (curs 30.09, regulă aprobată: „fă reguli din toate”): întrebarea pilonului din brief (ce învață / ce proces vede / ce rezultat observă / ce înțelege despre ea) are răspuns clar în conținut.
+- [ ] **Funcția de încredere** (doar dacă brief-ul o are; curs 30.09, regulă aprobată: „fă reguli din toate”): întrebarea pilonului din brief (ce învață / ce proces vede / ce rezultat observă / ce înțelege despre ea) are răspuns clar în conținut.
 - [ ] **Valori** (curs 30.09, regulă aprobată: „fă reguli din toate”): poziție, nu atac (fără „cine face asta greșește”, fără atac la mărci/creatoare); opinia e a ei, cu sursă, altfel `[PAREREA MEA]`; comparativul nu rușinează publicul.
 - [ ] **Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”): are punct de plecare, ce a aplicat, rezultat observabil și perioadă — toate reale, cu sursă; fără laude vagi („recomand cu drag”, „mi-a plăcut foarte mult”) în locul faptelor; **nu se prezintă poze false drept dovadă/rezultat real** (înainte/după, „pielea mea după o lună”, rezultate de vânzări, recenzii/testimoniale de la clienți inventate sau poze false cu ele) — clarificat de Andreea 30.09: regula din curs privește dovada falsă, NU imaginile AI de stil/atmosferă cu ea (acelea sunt ok, **fără mențiune „ilustrație AI”** în postare sau alt text); rezultatul altcuiva doar din mesaj real, cu acord.
 - [ ] **Culise** (curs 30.09, regulă aprobată: „fă reguli din toate”): are context (nu „cafea și laptop”); Momentul → Decizia → Criteriul → Legătura; momentul și decizia sunt reale, cu sursă. Postarea personală are sens doar din cuvintele ei.
@@ -85,7 +85,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
       *(2026-09-24: "120C" inventat de ChatGPT pe Rare Beauty.)*
 - [ ] **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`, cu poza
       de referinta) — niciun produs cosmetic generic fara brand; lipseste unul → intrebi. *(2026-09-25.)*
-- [ ] **Fiecare imagine e un prompt complet pentru ChatGPT** — niciun `[POZA MEA]`, nicio cerere ca
+- [ ] **Fiecare imagine cu produse e un prompt complet pentru ChatGPT** (exceptie: poza reala fara produs, loc/moment, ex. Kong — `reguli_imagini.md` §1) — niciun `[POZA MEA]`, nicio cerere ca
       Andreea sa fotografieze ceva. *(2026-09-24: "vreau prompturi pentru ChatGPT, nu fac eu nimic".)*
       *(Varianta B — poze reale cu text în editorul nativ — a fost cerută 30.09, apoi respinsă de Andreea 04.10: poza reală nu se mai propune. Metoda curentă: `context/reguli_imagini.md`.)*
 
@@ -127,7 +127,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] **Verificatorul independent ruleaza inainte ca Andreea sa vada continutul** — si cand orchestratorul
       scrie singur, fara brief. *(2026-09-25: poza #5 si Stories B livrate fara verificator → review RESPINS dupa livrare.)*
 
-- [ ] Ideea vine din `context/plan_continut.md` (sau a dat-o Andreea explicit).
+- [ ] Ideea vine din `context/plan_continut.md` (sau a dat-o Andreea explicit; cat timp calendarul e pe pauza, ideea vine doar de la ea).
 - [ ] Dupa livrare: salvat in `outputs/`, rand in `outputs/log.md` cu **Status: draft**, item marcat "facut" in plan.
 - [ ] **Cand se schimba o regula** (in orice fisier din `context/` sau aici), treci prin aceasta lista
       toate randurile din log cu Status **draft** si repara-le — continutul nepublicat nu ramane pe
@@ -135,4 +135,4 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 
 ## Imagini generate (regulile complete: `context/reguli_imagini.md`)
 - [ ] Prompturile de imagine respecta metoda standard (`reguli_imagini.md` §2): produse din poza incarcata, aceeasi suprafata pe tot setul, „niciun alt cod/text pe ambalaje”.
-- [ ] Imaginile primite de la Andreea sunt comparate cu poza reala, produs cu produs, in doua trepte (scris mare / scris mic) INAINTE sa spun „bun” (§5). Poza reala nu se propune ca rezerva.
+- [ ] Imaginile primite de la Andreea sunt comparate cu poza reala, produs cu produs, in doua trepte (scris mare / scris mic) INAINTE sa spun „bun” (§5). Poza reala nu se propune ca rezerva la slide-urile cu produse (poza reala fara produs: exceptie, `reguli_imagini.md` §1).

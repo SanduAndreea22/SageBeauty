@@ -2,8 +2,7 @@
 
 > Aici e tot ce contează pentru imaginile generate. Dacă o regulă din alt fișier (`preferinte.md`,
 > `unelte.md`, `identitate_vizuala.md`, prompturile agenților) o contrazice pe una de aici, **câștigă fișierul ăsta**.
-> Ordinea generală de prioritate la orice conflict: **1)** ce spune Andreea acum · **2)** acest fișier (la imagini) ·
-> **3)** `CLAUDE.md` · **4)** `preferinte.md` (intrarea cea mai nouă o înlocuiește pe cea veche).
+> Ordinea generală de prioritate la orice conflict: vezi `CLAUDE.md` („Prioritate la conflict”); la imagini, acest fișier castigă imediat după ce spune Andreea și după profil.
 
 ## 1. Cine ce face
 - **Echipa** scrie prompturile. **Andreea** le lipește în ChatGPT și generează imaginile. Echipa **nu generează și nu vede**

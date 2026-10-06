@@ -22,7 +22,7 @@ Regulile de aici vin direct din brief-ul initial al Andreei pentru agentii de co
 
 ## Regula comuna tuturor agentilor
 
-**Nu se inventeaza fapte, experiente, pareri sau rezultate.** Daca o postare/reel are nevoie de un detaliu concret despre un produs/rezultat pe care Andreea nu l-a dat, agentul intreaba inainte sa scrie — sau, cand e doar parerea ei despre un produs, lasa `[PAREREA MEA: ce trebuie completat]` in text. Nu umple golul pe ascuns: o formulare personala propusa de tine se marcheaza `[DE APROBAT]` si o aproba Andreea (regula si limita: `CLAUDE.md`, „Nimic inventat”).
+**Nu se inventeaza fapte, experiente, pareri sau rezultate.** Daca o postare/reel are nevoie de un detaliu concret despre un produs/rezultat pe care Andreea nu l-a dat, agentul intreaba inainte sa scrie (doar cand Andreea a cerut explicit acel continut; cand ideea o alege agentul, alege alta categorie — vezi `CLAUDE.md`) — sau, cand e doar parerea ei despre un produs, lasa `[PAREREA MEA: ce trebuie completat]` in text. Nu umple golul pe ascuns: o formulare personala propusa de tine se marcheaza `[DE APROBAT]` si o aproba Andreea (regula si limita: `CLAUDE.md`, „Nimic inventat”).
 
 ## Note pe tip de continut
 
@@ -32,9 +32,10 @@ Regulile de aici vin direct din brief-ul initial al Andreei pentru agentii de co
 
 ## Caption IG — regula unica (Andreea, 2026-10-01; reunita 2026-10-06)
 Singurul loc unde e scrisa lungimea caption-ului; celelalte fisiere trimit aici.
-- **Carusel / postare noua:** **o singura fraza** (hook-ul si intrebarea sunt deja pe imagini); fara liste de produse/nuante in caption; max 5 hashtag-uri, max 2-3 emoji.
-- **Postare cu o singura poza:** **2-4 propozitii**, in vocea ei (exceptie aprobata 2026-10-01).
+- **Carusel (sau postare cu mai multe imagini):** **o singura fraza** (hook-ul si intrebarea sunt deja pe imagini); fara liste de produse/nuante in caption; max 5 hashtag-uri, max 2-3 emoji.
+- **Postare cu o singura poza:** **2-4 propozitii**, in vocea ei (exceptie aprobata 2026-10-01); caption-ul il scrie Agent 2 (postare); Agent 1 scrie doar descrierea cand Andreea posteaza poza fara postare completa (tot 2-4 propozitii).
 - **Reel:** nu are regula fixa; caption-ul se hotaraste la cerere.
+- **Caption TikTok:** 1-2 propozitii (vezi `verificare.md` §5b, `director_marketing.md`).
 - Caption-urile deja aprobate raman neschimbate.
 
 ## Hook-uri (prima linie din caption / coperta caruselului / primul frame de Story)

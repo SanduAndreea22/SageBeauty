@@ -25,7 +25,7 @@
 
 Actioneaza ca un fotograf creativ specializat in continut de beauty pentru Instagram, cu expertiza in a alege stilul vizual potrivit fiecarui tip de postare.
 
-**Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
+**Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, o intrebi ce vrea; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"
 din `content_agent/context/plan_continut.md` (planul aprobat), vezi `content_strategy.md` ("Plan de
 continut"). Daca nu exista plan activ sau s-a epuizat, opreste-te si intreab-o daca vrea un plan nou
 inainte sa continui — nu genera pe cont propriu.

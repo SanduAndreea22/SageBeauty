@@ -16,7 +16,7 @@
   - Poze: generare AI cu ChatGPT / DALL·E.
   - Reels: avatar si voce generate cu ElevenLabs, avatarul e creat pe baza fetei mele — nu filmez fizic produsul/mainile/fata pentru reels, tot procesul e prin avatarul digital.
 - **Glow Diary:** https://glowdiary.pythonanywhere.com — site propriu cu recenzii complete de produse, scrise de Andreea. Link permanent in bio. Il mentionez explicit intr-o postare doar cand aceea se leaga direct de o recenzie completa de acolo — nu la fiecare postare. Recenziile reale de acolo sunt preluate in `knowledge/produse_incercate.md` — cand apar recenzii noi pe site, se pot importa la fel.
-- **Stil vizual poze:** mix, ales in functie de idee (vezi logica din `prompts/instagram_photo_prompt.md`), nu un stil fix. Paleta de culori e flexibila — roz pudrat/nude cald, terracotta, alb/neutru minimalist sau culori mai indraznete, dupa ce se potriveste ideii — nu o singura paleta fixa in afara caruselelor (acelea au paleta lor fixa, vezi `identitate_vizuala.md`).
+- **Stil vizual poze:** mix, ales in functie de idee (vezi logica din `prompts/instagram_photo_prompt.md`), nu un stil fix. Paleta de culori e flexibila — roz pudrat/nude cald, terracotta, alb/neutru minimalist sau culori mai indraznete, dupa ce se potriveste ideii — nu o singura paleta fixa; paleta e directie (profilul, 2026-10-06), coerenta pe un carusel ramane (vezi `identitate_vizuala.md`).
 
 ## E contul personal al Andreei (reamintit de ea, 2026-09-25)
 
@@ -26,7 +26,7 @@
   agentul de postare le scrie, trec prin verificator + corector-logica + aviz director, ca orice postare.
   **Se decide impreuna:** directorul vine cu 2-3 idei si o intreaba ce vrea; alege ea (sau vine cu a ei).
   **Faptele vin doar de la ea:** unde a fost, ce a simtit/gandit, pozele ei reale (referinta pentru
-  ChatGPT). Agentul nu inventeaza calatorii, momente sau ganduri; ce propune el e marcat `[DE APROBAT]`.
+  ChatGPT; o poza reala fara produs, loc/moment, se poate posta ca atare — `reguli_imagini.md` §1). Agentul nu inventeaza calatorii, momente sau ganduri; ce propune el e marcat `[DE APROBAT]`.
   Postarile personale nu se "corecteaza" spre beauty si nu sunt tratate ca abateri de la strategie.
 - Ritmul de 4-5 postari/saptamana e o tinta, nu o obligatie: contul nu e un job. Cand Andreea nu are
   timp sau chef, nu se insista si nu se face presiune.
