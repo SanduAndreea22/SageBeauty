@@ -21,9 +21,10 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 05.10 | Ce am găsit în calendar (draft, **aprobată de Andreea 01.10**) | pulover fin tricotat roșu-cărămiziu, guler scurt ridicat (doar coperta) |
 | 06.10 | Calendar GoodieBox (draft, **aprobată de Andreea 01.10**) | cămașă din denim albastru mediu, mâneci suflecate, primul nasture desfăcut (doar coperta) |
 | 08.10 | „E prea scump pentru ce face?” (draft, runda 4) | bluză din bumbac corai-somon, mâneci ușor bufante, decolteu rotund (copertă + slide 6) |
+| 07.10 | „Dau note” Tested by Deea (draft, runda 1, `[DE APROBAT]`) | tricou cu mâneci lungi din jerseu, gri-albăstrui, decolteu rotund (copertă + slide 5) |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
-verde smarald închis (apropiat de verdele din 22.09), gri-albăstrui. *(Luat în draftul 08.10: corai-somon.)* *(Luat în draftul 06.10: denim albastru mediu.)* *(Luate pe 01.10: lila-lavandă pudrat, albastru-cer, negru simplu; luate în drafturile 02.10 / 05.10: kaki/măsliniu, roșu-cărămiziu.)* (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
+verde smarald închis (apropiat de verdele din 22.09). *(Luat în draftul 07.10: gri-albăstrui.)* *(Luat în draftul 08.10: corai-somon.)* *(Luat în draftul 06.10: denim albastru mediu.)* *(Luate pe 01.10: lila-lavandă pudrat, albastru-cer, negru simplu; luate în drafturile 02.10 / 05.10: kaki/măsliniu, roșu-cărămiziu.)* (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
 
 ## Ideea principală — nu se repetă
 - Verifici în `outputs/log.md` și în `plan_continut.md`: aceeași idee/mesaj principal nu revine în 2 postări la rând și nu se reia ca subiect fără unghi nou.

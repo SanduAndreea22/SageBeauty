@@ -1,0 +1,190 @@
+> Item: Mi 07.10.2026, „Dau note” (seria „Tested by Deea”), după brief-ul `outputs/briefuri/2026-10-07-dau-note-tested-by-deea.md` (citit integral). Agent 4 (carusel), `prompts/instagram_carousel_prompt.md`, `context/reguli_imagini.md` (metoda A pe copertă, metoda B pe slide-urile cu produse), `context/instagram_brand_strategy_profile.md`, `verificare.md`, `knowledge/produse_incercate.md` (rândurile Natasha Denona, Rodial Banana, Dr. PAWPAW + intrările 06.10 cu pozele reale). Cele 3 poze reale au fost deschise și citite produs cu produs (vezi „Ce se vede în poze”). Design-urile din `outputs/carusele/2026-10-07-dau-note-referinte/` ignorate, cum cere brief-ul.
+> **Platforme: TikTok (photo mode) + Instagram feed.** Fără Threads, Story, reel, Canva, comentariu fixat, „ilustrație AI”.
+> **Status: draft, runda 1** (urmează verificator → corector-logică → verificator-fapte → aviz director).
+> **Nu se scrie:** „recumpăr”, „cel mai bun”, prețuri, cum au ajuns produsele la ea (cumpărat/primit/BelleBox), comparații, „roz/somon” despre tubul PAWPAW, „concealer/anticearcăn” despre Banana, efecte noi. Citatele sunt cuvânt cu cuvânt din `produse_incercate.md` (doar diacritice adăugate; omisiunile marcate cu „…”).
+
+CARUSEL: „Dau note — Tested by Deea” (5 slide-uri) — MESAJ PRINCIPAL: Trei produse de makeup din trusa mea au luat note mari de la mine, și iată motivul fiecăreia. *(mesajul e al brief-ului; „iată” nu apare în niciun text publicat)*
+
+**Cuvânt-fir:** „notă/note” (copertă: „10 din 10”; slide 2–4: „— 10/10”, „— 10/10”, „— 9,5/10”; caption: „note mari”).
+**Ordinea:** Dr. PAWPAW (10) → Natasha Denona (10) → Rodial Banana Lowlighter (9,5), ca în brief (nota scade; „9,5” = motiv de swipe; Banana a mai apărut pe 01.10 și nu deschide seria).
+
+---
+
+## VARIANTE HOOK (min. 5; directorul alege; titlu de copertă = 6–7 cuvinte, o singură propoziție; „Tested by Deea” = sigiliu mic, nu intră în numărătoare)
+
+Verificate față de lista „nu se repetă / nu se folosesc” din brief (fără „iată”, „nicio diferență”, „ce e înăuntru”, „nu e doar”, „glow”, „Înainte să…”, „cele mai bune”, „recumpăr”, fără „oamenii mă întreabă”): niciuna nu conține cuvinte interzise. Fiecare e adevărată pentru cele 3 produse în ansamblu, pe baza notelor din `produse_incercate.md`.
+
+| | Hook | Tip | Cuvinte | Notă |
+|---|---|---|---|---|
+| **V1 — RECOMANDARE BRIEF (direcția 2)** | „Ce a luat 10 din 10?” | Curiozitate (întrebare cu răspuns livrat la swipe) | 6 (20 caractere) | Tip diferit de 05.10 (Detaliu concret) și 06.10 (Contraintuitiv); răspunsul vine pe slide 2 și 3. Am scos „la mine” față de formularea din brief (8 cuvinte → peste 6–7); „la mine” rămâne implicit prin seria „Tested by Deea” + fața ei. **Limită:** 2 din 3 produse au 10; al treilea e 9,5 (slide 4 o spune direct: „9,5/10”). Nu e fals (și alte produse ale ei au 10 sau mai mult, dar întrebarea e despre acest carusel). |
+| V2 | „10, 10 și 9,5: notele mele mari.” | Detaliu concret / Specific | 7 (cifrele se numără; 32 caractere) | Notele chiar în titlu (direcția 1 din brief); spune de la început că al treilea nu e 10. **Aproape de tipul din 05.10** (Detaliu concret) — semnalat, cum cere brief-ul. Mai puțină curiozitate: răspunsul e deja pe copertă. |
+| V3 | „Trei note mari, trei motive ale mele.” | Specific + promisiune de motiv | 7 (37 caractere) | Acoperă toate cele 3 produse (nu doar cele cu 10) și anunță numărul → firul „note” se vede de pe copertă. „Motive ale mele” = citatele ei. Rezerva mea dacă V1 e considerat prea îngust. |
+| V4 | „Acum notele mari, nu cele mici.” | Contrast cu „Note mici” (28.09) | 6 (31 caractere) | Direcția 3 din brief. **Slabă pentru cine n-a văzut „Note mici”**: „cele mici” nu se înțelege fără contextul postării din 28.09 (test „se înțelege în <2 secunde fără context” = pică). Păstrată doar ca variantă de contrast. |
+| V5 | „Ce produs a luat 9,5 la mine?” | Curiozitate / Specific (nota neobișnuită) | 7 (30 caractere) | O notă „ciudată” (nu 10) face curiozitate; răspunsul e la slide 4. Dezavantaj: coperta anunță un singur produs din 3, iar 2 produse cu 10 rămân neanunțate. |
+| V6 | „Trei produse de makeup, notate cu motiv.” | Adresare directă / Specific (ce vei primi) | 7 (40 caractere) | Clară și căutabilă („makeup”, „notate”), dar fără tensiune; fără notă pe copertă. Bună ca rezervă pentru IG dacă directorul vrea cuvânt-cheie în titlu. |
+
+**ALES de mine, propunere pentru director: V1** (recomandarea brief-ului, direcția 2), cu **V3 ca rezervă**. Titlul ales = identic pe copertă, în titlul TikTok, în alt text 1 și (ca idee) în caption. Alegerea finală = directorul; Andreea nu mai alege hook-ul.
+
+---
+
+## Ce se vede în poze (citite produs cu produs; prompturile se scriu din ele)
+
+- **`dr-pawpaw-tinted-peach-pink-balm.jpg`:** tub mic (10 ml) **corai-portocaliu** (spre portocaliu/teracotă, nu roz), capac striat de aceeași culoare, **bandă neagră** la mijloc; scris negru: „Dr. PAWPAW” (mare), „TINTED PEACH PINK BALM”, „Baume teinté rose Pêche” (mic), „with natural PAWPAW”, „multi-use moisturising and smoothing”, „99% NATURAL”, „fragrance free and vegan”, linie mică cu „net.wt 0.33 fl.oz / 10ml”; un mic desen cu o fructă (papaya) deasupra numelui. Fundal: material cu triunghiuri verzi și bej (se înlocuiește).
+- **`natasha-denona-mini-eyeshadow-palette.jpg`:** paletă dreptunghiulară îngustă, alb translucid, **5 nuanțe pătrate în coloană**, sus→jos: (1) auriu cu sclipici, (2) galben-muștar mat, (3) șampanie-bej cu sclipici, (4) bronz-auriu cu sclipici, (5) mov-maro mat; „NATASHA DENONA” scris alb, pe vertical, **peste nuanțele din mijloc** (se citește rotit); pe dreapta o margine transparentă cu un cleme mic.
+- **`rodial-banana-lowlighter.jpg`:** flacon mic de **sticlă mată crem-bej**, **capac argintiu lucios** cu pompiță; „BANANA LOWLIGHTER” negru, vertical, mare; „lit from within” și „complexion enhancer” mici, negru; „Rodial” alb, vertical, mare; proporții: flacon scurt (capac ≈ o treime din lungime), nu mai înalt decât în poză.
+- **Scris mic (treapta b, `reguli_imagini.md` §3), nu se promite exact:** PAWPAW = „Baume teinté rose Pêche”, „with natural PAWPAW”, „multi-use moisturising and smoothing”, „99% NATURAL”, „fragrance free and vegan”, „net.wt …”; Banana = „lit from within”, „complexion enhancer”.
+
+---
+
+## SLIDE 1 (copertă) — HOOK: V1 — COMPOZIȚIE: portret cu produsele mari în prim-plan (fața în mijloc, 3 produse pe masă, jos)
+
+**Haină nouă:** tricou cu mâneci lungi din jerseu, **gri-albăstrui**, decolteu rotund (culoare nefolosită în `haine_folosite.md`; adăugat în registru ca draft 07.10 `[DE APROBAT]`). **Fundal nou:** perete piersică foarte pal (aproape alb-roz), față de peretele gri-albăstrui (05.10) și alb-cald + cutie (06.10); masă din lemn de stejar deschis, ca la 06.10, dar cu produsele mari, în prim-plan. **Produsele sunt mai mari decât în postările anterioare:** ocupă treimea de jos a cadrului, aproape de fața ei.
+
+**Imagine — prompt complet pentru ChatGPT (conversație NOUĂ; încarci în ordine: 1) `knowledge/poze/andreea-referinta-fata.jpg` = fața ei; 2) `knowledge/poze/dr-pawpaw-tinted-peach-pink-balm.jpg`; 3) `knowledge/poze/natasha-denona-mini-eyeshadow-palette.jpg`; 4) `knowledge/poze/rodial-banana-lowlighter.jpg`):**
+
+Păstrează exact trăsăturile femeii din prima fotografie de referință încărcată (poza cu fața). Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din prima poză DOAR fața și părul; ignoră hainele și fundalul din ea. Fotografiile 2, 3 și 4 sunt referință DOAR pentru cele trei produse: copiază doar produsele, nu și materialul cu triunghiuri verzi și bej din fundalul lor.
+Cele 3 produse, exact ca în fotografii, cu aceleași forme, culori, proporții și același scris pe ambalaj, fără să adaugi, să scoți sau să schimbi nimic la ele: (2) Dr. PAWPAW: un tub mic de balsam, corai-portocaliu (spre portocaliu, NU roz și NU somon), cu capac striat de aceeași culoare și o bandă neagră la mijloc, cu scris negru „Dr. PAWPAW” mare și dedesubt „TINTED PEACH PINK BALM”; (3) Natasha Denona: o paletă dreptunghiulară îngustă, din plastic alb translucid, cu exact 5 nuanțe pătrate una sub alta, de sus în jos: auriu cu sclipici, galben-muștar mat, șampanie-bej cu sclipici, bronz-auriu cu sclipici, mov-maro mat, cu „NATASHA DENONA” scris alb, vertical, peste nuanțe; (4) Rodial: un flacon mic de sticlă mată crem-bej, cu capac argintiu lucios și pompiță, cu „BANANA LOWLIGHTER” negru, vertical, mare, și „Rodial” alb, vertical. Pe ambalaje nu apare niciun alt cod, număr sau text în afara celor din fotografii; unde scrisul mic nu se poate reda, lasă suprafața simplă.
+O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, cu fire individuale vizibile, stă în spatele unei mese din lemn de stejar deschis, fotografiată de la piept în sus, în mijlocul cadrului, cu capul ușor înclinat și privirea directă spre obiectiv, expresie relaxată, cu un zâmbet mic, complice. Poartă un tricou cu mâneci lungi din jerseu, gri-albăstrui, cu decolteu rotund; textura țesăturii se vede. Mâinile nu apar în cadru și nu ține nimic în mână. Machiaj natural: fără eyeliner, gene curbate cu puțină mascara, sprâncene aranjate natural, un strop de blush piersică pal pe pomeți; buzele sunt naturale, în culoarea lor, fără ruj, fără gloss și fără nicio culoare adăugată; niciun produs nu e aplicat pe față. Piele reală: pori vizibili pe nas și pe obraji, mici imperfecțiuni, nuanțe naturale, ușoară asimetrie, fără aspect airbrushed sau plastic.
+În prim-plan, pe masă, în treimea de jos a cadrului, cele trei produse sunt mari, aproape de camera foto, cu etichetele spre cameră, fiecare ocupând aproximativ o cincime din lățimea cadrului, fără să acopere fața: de la stânga la dreapta, flaconul Rodial Banana Lowlighter în picioare, tubul Dr. PAWPAW în picioare, iar în dreapta paleta Natasha Denona, în picioare pe latura ei scurtă, sprijinită ușor înclinat de un mic bloc de lemn deschis, cu cele 5 nuanțe în coloană spre cameră. Fiecare produs apare exact o dată, fără dubluri, fără alte produse, fără swatch-uri sau urme de produs pe masă, fără nimic în aer.
+Lumină naturală caldă de fereastră, din stânga, umbre moi. Fundal: un perete piersică foarte pal (aproape alb-roz), neted, ușor estompat, fără alte obiecte vizibile. Tonuri: piersică pal, gri-albăstrui, lemn deschis, accent terracotta; aspect de viață reală, nu de reclamă. Treimea de sus e perete liniștit, liber pentru text.
+Text în imagine, exact, cu diacritice (ș și ț cu virguliță, nu cu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis, pe două rânduri (o singură propoziție): „Ce a luat” și, dedesubt, „10 din 10?”, cu „10 din 10” într-un terracotta închis. Deasupra, mic, aliniat la stânga, maro-roșcat închis, cu litere subțiri: „Tested by Deea”. Nu scrie niciun alt cuvânt, cifră, logo sau semn în imagine. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
+
+**Text pe imagine:** „Ce a luat 10 din 10?” (HOOK V1; 6 cuvinte) — poziție: treimea de sus, pe două rânduri; + sigiliul mic „Tested by Deea” `[DE APROBAT]` (da/nu, brief; numele seriei e aprobat de Andreea 04.10; dacă răspunde „nu”, se scoate rândul din prompt) — poziție: deasupra titlului, mic. Fără alt text pe copertă.
+
+---
+
+## SLIDE 2 — Dr. PAWPAW 10/10 — COMPOZIȚIE: produs pe blat, flat lay de sus, tubul în diagonală, mare, în partea de jos
+
+Slide-ul 2 dă singur răspunsul util (o notă 10 + motivul ei) și motivul de swipe, adevărat și livrat pe slide 3 (Natasha Denona = 10/10).
+
+**Imagine — prompt complet pentru ChatGPT (conversație NOUĂ; încarci doar `knowledge/poze/dr-pawpaw-tinted-peach-pink-balm.jpg`):**
+
+Păstrează EXACT produsul din fotografie, un tub mic de balsam, cu aceeași formă, aceeași culoare corai-portocalie a tubului și a capacului striat (nu roz, nu somon), aceeași bandă neagră de la mijloc, aceeași poziție în diagonală și același scris pe ambalaj („Dr. PAWPAW”, „TINTED PEACH PINK BALM”), fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate materialul cu triunghiuri verzi și bej și așază tubul pe o suprafață de ceramică mată bej-roz pudrat, fără model și fără pete, cu lumină caldă de fereastră, laterală, umbre moi. Mărește produsul: tubul ocupă aproximativ jumătate din înălțimea cadrului și stă în partea de jos, cu eticheta spre cameră. Fotografie ultrarealistă, format vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Fără mâini, fără față, fără alte obiecte, fără swatch-uri, fără nimic în aer. Adaugă în treimea de sus, aliniat la stânga, maro-roșcat închis, font sans-serif, cu diacritice (ș și ț cu virguliță): titlul îngroșat, mare, „Dr. PAWPAW — 10/10” (cu „10/10” în terracotta închis) și dedesubt, mic, subțire: „Preferatul meu! Hidratează extraordinar, lasă buzele moi și catifelate… Îl folosesc zilnic și chiar face diferența.” În colțul din dreapta jos, mic, îngroșat, terracotta: „Încă o notă de 10 →”. Fără alt text. Textul ocupă maximum o treime din imagine și nu acoperă produsul. Pe ambalaj nu apare niciun alt cod, număr sau text în afara celor din fotografie; unde scrisul mic nu se poate reda, lasă suprafața simplă.
+
+**Text pe imagine:** „Dr. PAWPAW — 10/10” / „Preferatul meu! Hidratează extraordinar, lasă buzele moi și catifelate… Îl folosesc zilnic și chiar face diferența.” / „Încă o notă de 10 →” — poziție: titlu + citat în treimea de sus, swipe în colțul din dreapta jos. *(3 + 16 + 5 = 24 de cuvinte; cifrele se numără, săgeata nu.)* Numele întreg „Tinted Peach Pink Balm” e scris pe tub și în alt text.
+
+---
+
+## SLIDE 3 — Natasha Denona 10/10 — COMPOZIȚIE: macro / produs apropiat, flat lay de sus, paleta pe verticală, centrată, simetric
+
+Re-hook mic: „Ultima notă: 9,5 →” (adevărat: slide 4 e 9,5/10).
+
+**Imagine — prompt complet pentru ChatGPT (conversație NOUĂ; încarci doar `knowledge/poze/natasha-denona-mini-eyeshadow-palette.jpg`):**
+
+Păstrează EXACT produsul din fotografie, o paletă dreptunghiulară îngustă din plastic alb translucid, cu exact 5 nuanțe pătrate una sub alta, cu aceleași forme, culori, în aceeași ordine de sus în jos (auriu cu sclipici, galben-muștar mat, șampanie-bej cu sclipici, bronz-auriu cu sclipici, mov-maro mat), aceeași poziție verticală și același scris pe ambalaj („NATASHA DENONA”, alb, vertical, peste nuanțe), fără să adaugi, să scoți sau să schimbi nimic la ea. Schimbă DOAR fundalul: scoate materialul cu triunghiuri verzi și bej și așază paleta pe aceeași suprafață de ceramică mată bej-roz pudrat, fără model și fără pete, cu lumină caldă de fereastră, laterală, umbre moi. Mărește produsul: paleta e centrată și ocupă aproximativ două treimi din înălțimea cadrului, în partea de jos, cu nuanțele clar vizibile, mai apropiată decât ar fi într-un flat lay obișnuit. Fotografie ultrarealistă, format vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Fără mâini, fără față, fără pensule, fără alte obiecte, fără swatch-uri sau pudră împrăștiată pe suprafață, fără nimic în aer. Adaugă în treimea de sus, aliniat la stânga, maro-roșcat închis, font sans-serif, cu diacritice (ș și ț cu virguliță): titlul îngroșat, mare, „Natasha Denona — 10/10” (cu „10/10” în terracotta închis) și dedesubt, mic, subțire: „Una dintre paletele mele preferate! Pigmentare excelentă, culori superbe, se blenduiește foarte ușor…”. În colțul din dreapta jos, mic, îngroșat, terracotta: „Ultima notă: 9,5 →”. Fără alt text. Textul ocupă maximum o treime din imagine și nu acoperă paleta. Pe ambalaj nu apare niciun alt cod, număr sau text în afara celor din fotografie; unde scrisul mic nu se poate reda, lasă suprafața simplă.
+
+**Text pe imagine:** „Natasha Denona — 10/10” / „Una dintre paletele mele preferate! Pigmentare excelentă, culori superbe, se blenduiește foarte ușor…” / „Ultima notă: 9,5 →” — poziție: titlu + citat în treimea de sus, swipe în colțul din dreapta jos. *(3 + 13 + 4 = 20 de cuvinte.)* „Mini Eyeshadow Palette” e în alt text (nu e scris pe paletă în poză).
+
+---
+
+## SLIDE 4 — Rodial Banana Lowlighter 9,5/10 — COMPOZIȚIE: produs la unghi de ~45°, flaconul culcat în diagonală, apropiat
+
+**Imagine — prompt complet pentru ChatGPT (conversație NOUĂ; încarci doar `knowledge/poze/rodial-banana-lowlighter.jpg`):**
+
+Păstrează EXACT produsul din fotografie, un flacon mic de sticlă mată crem-bej, cu capac argintiu lucios și pompiță, cu aceeași formă, aceleași proporții (flaconul scurt, nu mai înalt decât în fotografie), aceeași poziție culcată în diagonală și același scris pe ambalaj („BANANA LOWLIGHTER” negru, vertical, mare, „lit from within” și „complexion enhancer” mici, „Rodial” alb, vertical), fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate materialul cu triunghiuri verzi și bej și așază flaconul pe aceeași suprafață de ceramică mată bej-roz pudrat, fără model și fără pete, cu lumină caldă de fereastră, laterală, umbre moi, fotografiat dintr-un unghi de aproximativ 45°, cu un perete bej-roz pudrat foarte estompat în spate. Mărește produsul: flaconul ocupă aproximativ o treime din înălțimea cadrului, cu eticheta spre cameră. Fotografie ultrarealistă, format vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Fără mâini, fără față, fără alte obiecte, fără swatch-uri sau urme de produs pe suprafață, fără nimic în aer. Adaugă în treimea de sus, aliniat la stânga, maro-roșcat închis, font sans-serif, cu diacritice (ș și ț cu virguliță): titlul îngroșat, mare, „Rodial Banana Lowlighter — 9,5/10” (cu „9,5/10” în terracotta închis) și dedesubt, mic, subțire: „Un produs excelent! Luminează sub ochi, are o textură foarte cremoasă și se aplică ușor. Îmi place mult efectul natural…”. În colțul din dreapta jos, mic, îngroșat, terracotta: „O întrebare pentru tine →”. Fără alt text. Textul ocupă maximum o treime din imagine și nu acoperă produsul. Pe ambalaj nu apare niciun alt cod, număr sau text în afara celor din fotografie; unde scrisul mic nu se poate reda, lasă suprafața simplă.
+
+**Text pe imagine:** „Rodial Banana Lowlighter — 9,5/10” / „Un produs excelent! Luminează sub ochi, are o textură foarte cremoasă și se aplică ușor. Îmi place mult efectul natural…” / „O întrebare pentru tine →” — poziție: titlu + citat în treimea de sus, swipe în colțul din dreapta jos. *(4 + 20 + 4 = 28 de cuvinte.)* Swipe-ul „O întrebare pentru tine →” = formulare nouă `[DE APROBAT]`.
+
+---
+
+## SLIDE 5 — ÎNTREBAREA FINALĂ — COMPOZIȚIE: prim-plan față, privire complice spre cameră, fără produse
+
+Brief: „fundal liniștit, fără produse noi; text în treimea de sus”. Am ales prim-plan cu fața ei (ultimul slide cu imagine și privire spre cameră, `instagram_carousel_prompt.md`), cu aceeași haină și același perete ca pe copertă, **fără niciun produs**.
+
+**Imagine — prompt complet pentru ChatGPT (conversație NOUĂ; încarci doar `knowledge/poze/andreea-referinta-fata.jpg`):**
+
+Păstrează exact trăsăturile femeii din fotografia de referință încărcată. Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din poză DOAR fața și părul; ignoră hainele și fundalul din ea.
+O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Prim-plan de la umeri în sus cu aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, cu fire individuale vizibile, ușor aplecată spre cameră, cu privirea directă spre obiectiv, cu o expresie complice și un zâmbet mic. Poartă un tricou cu mâneci lungi din jerseu, gri-albăstrui, cu decolteu rotund. Mâinile nu apar în cadru. Fără produse, fără obiecte, fără nimic în mână. Machiaj natural: fără eyeliner, gene curbate cu puțină mascara, sprâncene aranjate natural, un strop de blush piersică pal pe pomeți; buzele sunt naturale, în culoarea lor, fără ruj, fără gloss. Piele reală: pori vizibili pe nas și pe obraji, mici imperfecțiuni, nuanțe naturale, ușoară asimetrie, fără aspect airbrushed sau plastic. Lumină naturală caldă de fereastră, din stânga, umbre moi. Fundal: perete piersică foarte pal (aproape alb-roz), neted, ușor estompat, fără alte obiecte. Tonuri: piersică pal, gri-albăstrui, accent terracotta. Fața ocupă jumătatea de jos a cadrului; treimea de sus e perete liniștit, liber pentru text.
+Text în imagine, exact, cu diacritice (ș și ț cu virguliță, nu cu sedilă), font sans-serif: în treimea de sus, peste perete, aliniat la stânga, maro-roșcat închis, îngroșat, mare: „Care dintre cele 3 ți-ar plăcea să îl încerci?”; dedesubt, mic, subțire: „Nota completă: Glow Diary (link în bio)”. Nu scrie niciun alt cuvânt, cifră, logo sau semn în imagine. Textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
+
+**Text pe imagine:** „Care dintre cele 3 ți-ar plăcea să îl încerci?” (întrebarea din brief, `[DE APROBAT]`; alternativă: „Care dintre cele 3 ai încerca prima?”) / „Nota completă: Glow Diary (link în bio)” (`[DE APROBAT]` pentru rând; **`[DE CONFIRMAT]`:** notele acestor 3 produse există pe Glow Diary? Dacă nu: „Toate notele mele: Glow Diary (link în bio)” sau se scoate rândul, decide Andreea) — poziție: treimea de sus. *(9 + 7 = 16 cuvinte.)*
+
+---
+
+## Ce încarci în ChatGPT (câte o conversație NOUĂ pe imagine; un prompt, o imagine)
+
+| Slide | Încarci ca referință |
+|---|---|
+| 1 (copertă) | `andreea-referinta-fata.jpg` + `dr-pawpaw-tinted-peach-pink-balm.jpg` + `natasha-denona-mini-eyeshadow-palette.jpg` + `rodial-banana-lowlighter.jpg` (în această ordine) |
+| 2 | `dr-pawpaw-tinted-peach-pink-balm.jpg` |
+| 3 | `natasha-denona-mini-eyeshadow-palette.jpg` |
+| 4 | `rodial-banana-lowlighter.jpg` |
+| 5 | `andreea-referinta-fata.jpg` |
+
+Toate din `knowledge/poze/`. Suprafața fixă pe 2–4: ceramică mată bej-roz pudrat (`reguli_imagini.md` §2C). Dacă iese greșit: se trimite promptul COMPLET din nou într-o conversație nouă, plus linia „pe [produs] trebuie să scrie exact [text din poză]” (`reguli_imagini.md` §4); fără prompturi de corectură, fără Canva, fără poza reală ca rezervă.
+
+---
+
+## CAPTION INSTAGRAM (o singură propoziție, regula 01.10; `tone_of_voice.md` „Caption IG”)
+
+```
+Trei produse de makeup cu note mari, din seria Tested by Deea: care dintre cele 3 ți-ar plăcea să îl încerci?
+```
+*(1 propoziție, 19 cuvinte, fără emoji; cuvinte-cheie reale în prima parte: „makeup”, „note”, „Tested by Deea”; fără listă de produse în caption, numele sunt pe slide-uri și în alt text. Brief-ul cere întrebarea și în caption: am pus-o în aceeași propoziție, ca să respect „o singură frază”. Formularea = `[DE APROBAT]`.)*
+
+HASHTAG-URI (5): #testedbydeea #makeupromania #recenziemakeup #beautyromania #nataschadenona
+
+**Fraza de trimitere `[DE APROBAT]` (NU e în caption, nu încape în aceeași propoziție):** „Trimite postarea prietenei care caută un produs de makeup nou.” **Atenție:** adaugă o a treia cerere peste întrebare și Glow Diary; brief-ul spune „fără alte cereri peste ele”, deci recomand să NU intre, decizia o ia directorul/Andreea.
+
+## VARIANTA TIKTOK (aceleași imagini, photo mode; în română)
+
+Titlu: Ce a luat 10 din 10? *(HOOK V1, identic cu coperta; 20 de caractere, fără emoji)*
+Caption: Trei produse de makeup din trusa mea, cu nota și motivul meu pentru fiecare. Care dintre cele 3 ți-ar plăcea să îl încerci? *(2 propoziții; a doua = întrebarea; formularea = `[DE APROBAT]`)*
+Hashtag-uri (5): #testedbydeea #makeupromania #recenziemakeup #drpawpaw #nataschadenona
+Sunet: **„Dreams” – Fleetwood Mac** `[DE APROBAT]`, volum mic (diferită de „Golden” – Harry Styles, „Sunday Best” – Surfaces, „Siempre me quedará” – Bebe, „Put Your Records On” – Corinne Bailey Rae, „Good Days” – SZA; disponibilitatea în biblioteca TikTok o verifică Andreea la postare); alternativă: sunet original dacă vrea să promoveze.
+Comentariu fixat: NU (Andreea, 30.09).
+
+## INSTAGRAM — CREȘTERE
+
+Prima frază din caption: „Trei produse de makeup cu note mari, din seria Tested by Deea” (cuvinte-cheie reale: „makeup”, „note”, „Tested by Deea”).
+Fraza de trimitere: vezi mai sus, recomandată OMISĂ (brief).
+
+**Alt text** (Setări avansate → Scrie textul alternativ, câte unul pe imagine; fără „ilustrație AI”; nume întregi + citate complete):
+1. Dau note, seria „Tested by Deea”: Andreea, cu părul blond ondulat și un tricou gri-albăstrui cu mâneci lungi, privește direct în cameră, cu un zâmbet mic, pe un perete piersică pal; pe masa din fața ei stau trei produse de makeup: flaconul Rodial Banana Lowlighter, tubul Dr. PAWPAW Tinted Peach Pink Balm și paleta Natasha Denona Mini Eyeshadow Palette; deasupra scrie „Tested by Deea” și „Ce a luat 10 din 10?”.
+2. Tubul corai-portocaliu Dr. PAWPAW Tinted Peach Pink Balm, văzut de sus pe o suprafață bej-roz; deasupra scrie „Dr. PAWPAW — 10/10” și citatul ei: „Preferatul meu! Hidratează extraordinar, lasă buzele moi și catifelate și oferă o nuanță foarte frumoasă. Îl folosesc zilnic și chiar face diferența. Un produs mic, dar cu un efect mare.”, iar în colț „Încă o notă de 10 →”.
+3. Paleta Natasha Denona Mini Eyeshadow Palette, albă translucidă, cu cinci nuanțe pe verticală (auriu cu sclipici, galben-muștar mat, șampanie-bej cu sclipici, bronz-auriu cu sclipici, mov-maro mat), văzută de sus; deasupra scrie „Natasha Denona — 10/10” și citatul ei: „Una dintre paletele mele preferate! Pigmentare excelentă, culori superbe, se blenduiește foarte ușor și oferă atât look-uri naturale, cât și mai intense. O folosesc mereu și obțin de fiecare dată un rezultat elegant.”, iar în colț „Ultima notă: 9,5 →”.
+4. Flaconul Rodial Banana Lowlighter, de sticlă mată crem-bej, cu capac argintiu, așezat în diagonală pe o suprafață bej-roz; deasupra scrie „Rodial Banana Lowlighter — 9,5/10” și citatul ei: „Un produs excelent! Luminează sub ochi, are o textură foarte cremoasă și se aplică ușor. Îmi place mult efectul natural, face tenul să arate mai fresh și odihnit. Unul dintre produsele mele preferate!”, iar în colț „O întrebare pentru tine →”.
+5. Andreea, în prim-plan, cu părul blond ondulat, privește complice spre cameră, pe un perete piersică pal; deasupra scrie „Care dintre cele 3 ți-ar plăcea să îl încerci?” și „Nota completă: Glow Diary (link în bio)”.
+
+---
+
+## Verificare (`verificare.md`: §1 adevăr, §2 text, §3 carusel, §4 imagini, §5b TikTok, §5b-IG, imagini generate)
+
+**Fraze la persoana I / afirmații despre Andreea, cu sursă:**
+- „Preferatul meu! Hidratează extraordinar, lasă buzele moi și catifelate… Îl folosesc zilnic și chiar face diferența.” → `produse_incercate.md`, rândul Dr. PAWPAW (cuvânt cu cuvânt; „Hidrateaza/Il/diferenta” cu diacritice; „…” = omis „și oferă o nuanță foarte frumoasă.” din mijloc).
+- „Una dintre paletele mele preferate! Pigmentare excelentă, culori superbe, se blenduiește foarte ușor…” → rândul Natasha Denona (contiguu, fără omisiuni la mijloc).
+- „Un produs excelent! Luminează sub ochi, are o textură foarte cremoasă și se aplică ușor. Îmi place mult efectul natural…” → rândul Rodial Banana Lowlighter (contiguu).
+- Notele 10, 10, 9,5 → aceleași rânduri (9.5 scris „9,5”, ca în română).
+- Hook V2 „notele mele mari”, V3 „motive ale mele”: notele și motivele sunt ale ei (aceleași rânduri); nicio experiență nouă. „Din trusa mea” (TikTok caption) → brief („produse din trusa ei”, `produse_incercate.md`). Nicio frază despre cum le-a obținut, cât timp le folosește (în afară de „zilnic” din citatul PAWPAW), recumpărare, preț.
+- **Formulări noi, fără sursă în `knowledge/` = `[DE APROBAT]`:** „Ce a luat 10 din 10?” (și restul variantelor hook), „Care dintre cele 3 ți-ar plăcea să îl încerci?”, „Încă o notă de 10 →”, „Ultima notă: 9,5 →”, „O întrebare pentru tine →”, „Nota completă: Glow Diary (link în bio)” (aprobat 01.10 în plan creștere IG, dar `[DE CONFIRMAT]` că notele există pe site), caption IG, caption TikTok, sigiliul „Tested by Deea” pe copertă, melodia.
+
+**Puncte verificate:**
+- **Adevăr:** citate exacte, note exacte; fără prețuri, „recumpăr”, „cel mai bun”, comparații, ordine de „top”, efecte noi, „ingredient/vegan/fragrance free” ca promisiune; fără mențiune cumpărat/primit/BelleBox/PR; fără „makeup artist”; Banana nu e numită „concealer/anticearcăn” (doar numele + citatul ei). „Roz/somon” nu apare despre PAWPAW (în prompt scrie „NU roz și NU somon”; „PINK” apare doar ca parte din numele „TINTED PEACH PINK BALM” de pe tub).
+- **Hook:** 6 variante (V1–V6), tipuri diferite, nerepetate; V1 = 6 cuvinte, o singură propoziție, identic pe copertă / titlu TikTok / alt text 1; tip diferit de ultimele 2 din log (Detaliu concret 05.10, Contraintuitiv 06.10; log: 08.10 = „Înainte să faci X”). Test copertă + slide 5: „Ce a luat 10 din 10?” + „Care dintre cele 3 ți-ar plăcea să îl încerci?” se înțeleg împreună (3 produse pe copertă, 3 slide-uri cu note).
+- **Fir:** „notă/note” peste tot; slide 2 = răspuns complet pentru primul produs + swipe adevărat; slide 3 = re-hook adevărat (9,5 urmează); slide 4 duce la întrebare; slide 5 = întrebare + Glow Diary.
+- **Retenție:** 5 slide-uri, nu 8 (lecția 1,5/8); fiecare slide are imagine reală cu produs sau fața ei.
+- **Vizual:** haină nouă (gri-albăstrui) adăugată în `haine_folosite.md`; fundal nou; 3 produse mari pe copertă; slide 2–4 pe aceeași suprafață (ceramică bej-roz), produs mare, fără mâini/față/swatch-uri; compoziții diferite la rând (flat lay diagonal → paletă verticală apropiată → unghi 45° → portret); fiecare prompt: „o singură imagine, nu un colaj”, 4:5, lumină caldă, realism, „nu schimba trăsăturile” unde apare fața, interdicția de coduri/texte inventate pe ambalaj; text ≤ 1/3 din imagine, cu diacritice cu virguliță; metoda din `reguli_imagini.md` §2A (copertă) și §2B (produse), promptul scris din pozele încărcate.
+- **TikTok/IG:** caption IG = 1 propoziție + 5 hashtag-uri (fără emoji); TikTok titlu = hook, caption 2 propoziții, 5 hashtag-uri, melodie reală nefolosită + alternativă; alt text pe 5 imagini; fără comentariu fixat; fără „ilustrație AI”.
+
+**Cuvinte pe slide:** copertă 6 (+ „Tested by Deea”, 3, sigiliu) · slide 2 = **24** · slide 3 = **20** · slide 4 = **28** · slide 5 = **16** (ținta ≈ 25–30 respectată).
+
+**Abateri / observații semnalate (nu ascunse):**
+1. **Structura standard de carusel** (6–10 slide-uri, „înainte/după” sau „greșit vs corect”, rezumat salvabil, întrebare pe copertă/slide 2) nu se aplică: scutire din brief (5 slide-uri, fără split, fără slide-rezumat). **Salvările** (singura acțiune cerută) rămân deci doar din valoarea de „listă de note de ținut minte”; nu am adăugat un „salvează” explicit pe imagini (ar fi a treia cerere peste întrebare + Glow Diary). Dacă directorul vrea un indemn discret, propun înlocuirea rândului Glow Diary, nu adăugarea lui.
+2. **Hook V1 vs 9,5:** coperta anunță „10 din 10”, iar al treilea produs are 9,5 (spus clar pe slide 3 „Ultima notă: 9,5 →” și slide 4). Dacă directorul consideră că induce în eroare, V3 acoperă toate cele 3.
+3. **Caption IG:** brief-ul cere întrebarea „și în caption IG”, iar locul unic (`tone_of_voice.md`) cere o singură frază; le-am împăcat punând întrebarea în aceeași propoziție (19 cuvinte). Directorul confirmă.
+4. **Pe paleta Natasha Denona, scrisul „NATASHA DENONA” stă peste nuanțe și se citește rotit** (tăiat parțial în poză la marginea de jos): risc de nume deformat; în prompt e cerut „exact ca în fotografie”. **Scrisul mic de pe PAWPAW** (Baume teinté…, 99% NATURAL, fragrance free and vegan, net.wt) și de pe Banana („lit from within”, „complexion enhancer”) nu poate fi reprodus exact de ChatGPT: listat separat, decide Andreea (`reguli_imagini.md` §3).
+5. **Compoziția coperții** (paleta în picioare, sprijinită de un bloc de lemn mic) e o alegere a mea ca să se vadă cele 5 nuanțe și eticheta; blocul de lemn e accesoriu fără brand. Dacă ChatGPT o rezolvă prost, se regenerează cu același prompt.
+6. **Slide 5** cu fața ei (nu „doar fundal liniștit”): brief-ul spune „fără produse noi”, nu interzice fața; semnalat pentru director.
+
+**De confirmat / de aprobat (pentru Andreea, prin director):**
+1. Hook-ul ales (V1 propus), întrebarea finală (și alternativa), melodia.
+2. Rândul „Nota completă: Glow Diary (link în bio)” + **[DE CONFIRMAT]** că cele 3 note există pe site (altfel: „Toate notele mele: Glow Diary (link în bio)” sau se scoate).
+3. Ordinea PAWPAW → Denona → Banana; sigiliul „Tested by Deea” pe copertă (da/nu).
+4. Haina de pe copertă: tricou cu mâneci lungi, jerseu gri-albăstrui.
+5. Formulările noi din lista de mai sus (swipe-uri, caption IG/TikTok).
+
+**Verifică după postare** că descrierea a apărut și pe TikTok, și pe Instagram. Măsurare la 48h = 09.10 seara, doar organic, din capturi (ipoteza [H] a experimentului 1: ≥3 salvări și ≥38% din slide-uri văzute).
+
+Verificare: ✅ adevăr (citate exacte, nicio experiență inventată; formulările noi marcate `[DE APROBAT]`), hook (6 variante), fir, retenție (cu scutirile din brief), vizual, imagini (metoda §2A/§2B), TikTok/IG, alt text pe 5 imagini. Rămân doar `[DE APROBAT]` / `[DE CONFIRMAT]` de mai sus.
+
+**Pasul următor:** directorul alege hook-ul (propunere V1) și îl trimite la verificator + corector-logică + verificator-fapte; apoi Andreea generează cele 5 imagini în ChatGPT (câte o conversație nouă) și le arată, pentru comparația cu pozele reale (`verificator-imagini`).
