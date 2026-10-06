@@ -27,6 +27,8 @@ Glow 01.10 · Combinații buze 02.10 · Relax time 03.10 (în citire finală) ·
 - **Pachete PR — decizie 02.10:** contactul în bio și postarea „Cum lucrez cu un brand” se amână până are audiență; scopul contului rămâne PR (vezi `context/brand.md`).
 - **Ghidul „un milion de euro”:** adaptat și aplicat (tip creștere/brand, analiza „de ce a mers”, audit pe piloni, prompturi 4/5/6/10/11); auditul pe piloni propune 1 item/săptămână pentru creștere.
 
+- **YSL cushion vs Rare Beauty — „ce se întâmplă dacă pui puțin prea mult” (idee Andreea, 06.10; NU e în plan):** Andreea a observat azi că la YSL LN1, dacă pune din greșeală puțin mai mult produs, culoarea nu iese prea deschisă, față de Rare Beauty (și că YSL „acoperă chiar mult”). Fapte doar din `knowledge/produse_incercate.md` (intrările din 06.10); afirmația „dacă pui mai mult, rezistă și acoperă mai mult” e FALSĂ, nu se folosește. Format posibil: carusel de comparație A vs B sau postare cu o poză; părerea ei = `[DE APROBAT]`. Se poate lega de „Cele 3 fonduri la căldură” (MUP vs Rare Beauty vs YSL). Intră în plan doar când spune ea.
+
 ## Făcut 02.10 (sesiunea de azi)
 Ziua 4 aprobată (4 abilități, Pilonul V, invitație) · ghidul adaptat · scopul contului = pachete PR · brief „prea scump” v3 + carusel 08.10 în runde de verificare (MUP revine la cererea ei) · poze noi salvate: concealer Estée Double Wear, MUP Liquid Waterproof Foundation · fapte noi în `knowledge/produse_incercate.md` (recumpără YSL / Rare Beauty / Estée, Tatcha; frecvența de folosire).
 
