@@ -10,9 +10,9 @@
 - Fără text suplimentar pe imagine (fără preț, stele).
 
 **Slide 2 — Produsul + ce observă ea (motivul de swipe: săgeata spre slide 3)**
-- Rând 1: **Banana Lowlighter la mine: concealer și iluminator.** (~51 caractere, încape pe 1–2 rânduri; nu repetă nota din titlu, dar numește produsul, fiindcă imaginea are 5 produse, QA F L5)
+- Rând 1: **La mine: concealer și iluminator.** (numele complet e deja în titlul copertei, nu îl repet pe slide 2)
 - Rând 2: **Acoperire bună, se așază frumos sub ochi. →**
-- („concealer și iluminator ambele”: sursa r.387, vezi tabelul. „Rodial” rămâne în caption.)
+- („concealer și iluminator ambele”: sursa r.387, vezi tabelul. Atenție, QA F L5 voia produsul numit pe slide 2 fiindcă imaginea are 5 produse; identificarea rămâne în titlul de pe copertă și în alt text.)
 
 **Slide 3 — Ce înseamnă pentru ea 9,5 (livrează promisiunea din titlu, fără motiv inventat)**
 - Rând 1: **9,5 la mine = „foarte bun, dar nu perfect”.**
@@ -32,9 +32,9 @@
 
 Note de structură (pentru C/F):
 - 4 slide-uri, fiecare cu rol diferit (brief §3: se scade, nu se umple). Slide-ul „rezumat pentru salvare” și „greșit vs corect” nu există: nu avem material real pentru ele și nu le inventez. Acțiunea principală a postării e comentariul, nu salvarea (brief §4).
-- **Cuvântul-fir (corectat):** firul real este **nota: „10” pe coperta (n-a primit 10), „9,5/10” pe slide 2, „9,5” pe slide 3, „10” pe slide 4 (varianta 2 are și „9,5”)**. „Banana Lowlighter” apare pe copertă (și în varianta 2 pe slide 4), nu pe toate slide-urile; pe slide 2 și 3 produsul nu e numit, ca textul să încapă în o treime.
-- **Abatere de la fișă, de decis (R4/R5 din QA, nerezolvate de mine):** fișa cere întrebarea și pe copertă sau slide 2, plus „câte slide-uri” pe copertă și un rezumat; coperta e rezervată titlului de 7 cuvinte (E1) și slide 2 e scurtat ca să încapă. Dacă C/Andreea vor întrebarea și pe slide 2, se poate înlocui rândul 2 cu o întrebare scurtă, dar nu o fac din oficiu.
-- Hook-ul (de ce nu 10) și ultimul rând (cine/ce ar primi 10) vorbesc despre același lucru: nota 10.
+- **Cuvântul-fir (corectat):** firul real este **nota: „9,5, nu 10” pe copertă, „9,5” pe slide 3, „10” pe slide 4 (varianta 2 are și „9,5”)**; slide 2 nu repetă nota, doar spune ce e produsul. Numele produsului apare pe copertă (și în varianta 2 pe slide 4), nu pe slide 2 și 3, ca textul să încapă în o treime.
+- **Abatere de la fișă, de decis (R4/R5 din QA, nerezolvate de mine):** fișa cere întrebarea și pe copertă sau slide 2, plus „câte slide-uri” pe copertă și un rezumat; coperta e rezervată titlului de 6 cuvinte (E1) și slide 2 e scurtat ca să încapă. Dacă C/Andreea vor întrebarea și pe slide 2, se poate înlocui rândul 2 cu o întrebare scurtă, dar nu o fac din oficiu.
+- Hook-ul (9,5, nu 10) și ultimul rând (cine/ce ar primi 10) vorbesc despre același lucru: nota 10.
 - Diacritice cu virgulă (ș, ț). Ortografie: „n-a” cu cratimă pe copertă.
 
 ## Caption IG (o singură frază)
@@ -51,7 +51,7 @@ Două variante, nealese, ambele `[DE APROBAT]` (textul exact la „Slide 4” de
 #RodialBananaLowlighter #Rodial #ConcealerSubOchi #ReviewMakeup #MakeupRomania
 
 ## Varianta TikTok (photo mode, aceleași imagini)
-- **Titlu:** Banana Lowlighter: 9,5, nu 10. (30 caractere, fără emoji)
+- **Titlu:** Rodial Banana Lowlighter: 9,5, nu 10. (37 de caractere cu spații și punctuație, fără emoji)
 - **Caption (2 propoziții, cu întrebarea ca a doua; întrebarea = varianta aleasă de Andreea):**
   - Cu varianta 1: Rodial Banana Lowlighter, din cutia BelleBox din septembrie: 9,5/10 la mine, iar ce înseamnă 9,5 pentru mine e pe slide-ul 3. Ce produs pentru zona de sub ochi ar primi 10 de la tine? `[DE APROBAT]` (întrebarea)
   - Cu varianta 2: Rodial Banana Lowlighter, din cutia BelleBox din septembrie: 9,5/10 la mine, iar ce înseamnă 9,5 pentru mine e pe slide-ul 3. La mine, anticearcănul roz MAC și concealerul Estée Double Wear au 10; tu ce ai pune pe 10 pentru sub ochi? `[DE APROBAT]` (întrebarea; produsele MAC/Estée apar doar dacă Andreea alege varianta 2)
