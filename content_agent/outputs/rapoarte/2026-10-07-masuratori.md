@@ -20,3 +20,6 @@ Capturi: `2026-10-07-sephora-en-tiktok-prezentare-generala.jpg`, `...-spectatori
 - [H] Subiectul calendar/box + varianta in engleza a ajuns aproape exclusiv la persoane din afara cercului (99%), foarte feminin (90%), dar cu o coada de varsta >45 de 20% si cu public din afara Romaniei (~31%, probabil din cauza englezei). Un singur punct de date; nu e cauza stabilita.
 - [H] Reach nou fara urmaritori noi (0) la a patra postare organica la rand: tiparul din concluzia 06.10 se mentine ([F] pe 0 urmaritori; explicatia = [H]).
 - [LIPSA] Varianta RO pe Instagram (Sephora 05.10); daca postarea a fost promovata (nu s-a spus, presupus nu); fila „Interactiune”.
+
+## Corectura 07.10 (Andreea)
+Sephora RO (varianta pentru Instagram) **nu a fost postata pe Instagram** („Pe instagram nu am pus”). Doar varianta EN pe TikTok (05.10, 10:10) are statistici. Statutul „publicat” scris la 06.10 pentru Sephora RO era gresit pentru Instagram; log corectat. Neclar: daca varianta RO a fost postata pe TikTok.
