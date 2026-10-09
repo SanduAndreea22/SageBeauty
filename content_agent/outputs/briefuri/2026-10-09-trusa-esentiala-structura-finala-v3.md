@@ -1,4 +1,6 @@
-# „Trusa de makeup” — carusel EDUCATIV pe categorii (structura finala v3, draft pentru confirmare, 09.10.2026)
+# „Trusa de makeup” — carusel EDUCATIV pe categorii (structura finala v3, 09.10.2026)
+
+> **STATUS (Andreea, 09.10: „E buna ideea. Salveaza dar iti spun eu produsele”): IDEEA/STRUCTURA = APROBATA si SALVATA.** Produsele-exemplu din tabel sunt doar propuneri din knowledge/ — **Andreea le va spune ea, categorie cu categorie**; pana atunci nu se foloseste niciun produs din tabel. Nu se porneste brief-ul, textul final sau vizualurile pana nu da produsele.
 
 Concept clarificat de Andreea (09.10): carusel educativ despre CATEGORIILE de produse pe care merita sa le ai intr-o trusa pentru un machiaj complet si la ce foloseste fiecare. Pentru fiecare categorie: UN exemplu din colectia ei (nu recenzie), cu nota/parerea ei doar unde e relevant, o singura linie. Nu e „lista obligatorie” (unele produse sunt optionale; trusa se adapteaza la preferintele si rutina fiecaruia). Nu e „Dau note”. Vizualuri: NU se genereaza inca.
 
