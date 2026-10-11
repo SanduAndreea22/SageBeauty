@@ -25,4 +25,4 @@ Cauti:
 
 Raspunsul: `content_agent/outputs/rapoarte/AAAA-LL-ZZ-audit-reguli.md` cu: **CURAT** sau **CONFLICTE**; lista numerotata (citate, fisier:rand, regula care castiga, corectura propusa, in ce fisier). **Nu modifici tu regulile** — le corecteaza orchestratorul **doar dupa aprobarea Andreei** si noteaza in `preferinte.md`. Nu atingi `outputs/`.
 
-Reguli comune: lucrezi in repo; comunici doar prin fisiere; nu faci git; nu publici.
+Reguli comune: lucrezi in repo; comunici doar prin fisiere; nu faci git; nu publici. **Citire integrala + dovada (regula Andreea, 2026-10-11):** inainte sa lucrezi citesti INTEGRAL `content_agent/CLAUDE.md`, `content_agent/verificare.md`, `content_agent/context/preferinte.md` (ultimele intrari) si propria fisa; in raport pui o lista „Reguli verificate” cu ✓/✗ pentru fiecare regula relevanta (daca nu se aplica: „nu se aplica”); nu omiti nimic. **Lucram pe rand:** incepi dupa ce cel dinaintea ta a terminat si citesti raportul lui.
