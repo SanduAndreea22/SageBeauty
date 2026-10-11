@@ -5,7 +5,7 @@
 > **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) citeste si `knowledge/curs/notite.md` (+ promptul de hook-uri `knowledge/curs/prompt_hookuri.md`). Regula „nimic inventat” ramane mai presus de orice formula.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, melodie aleasă (titlu + artist reale, [DE APROBAT]; alternativă: sunet original); **fără comentariu
+> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, melodie aleasă (titlu + artist reale; alternativă: sunet original); **fără comentariu
 > fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
@@ -54,21 +54,13 @@ celalalt ca idee separata.
 5. **Ultimul slide — intrebare pentru comentarii, cu imagine**, nu doar text (ex: prim-plan cu fata
    ei, privire complice spre camera).
 
-**Retentie (context, nu obiectiv — profilul 2026-10-06) — pentru cine se opreste la slide-ul 2 (aprobat de Andreea 2026-09-24, din raportul
-`outputs/rapoarte/2026-09-24.md`: pe TikTok se vad in medie 2.1 / 8 slide-uri, 0 comentarii):**
-- Slide-ul 2 da deja un raspuns util complet, nu doar "punctul 1 din N" — cine se opreste aici
-  pleaca totusi cu ceva.
-- Tot pe slide-ul 2 exista un motiv clar de swipe (ex: "greseala pe care o fac cele mai multe e la
-  slide 4 →"), adevarat si livrat mai departe in carusel.
-- Intrebarea pentru comentarii apare **si pe coperta sau pe slide-ul 2** (scurt), nu doar pe ultimul slide.
+**Retentie (regula Andreea, 2026-10-11):** caruselul trebuie sa fie atat de interesant incat o persoana sa vrea sa vada toate pozele. Interesul vine din continut: subiect, fapte/experiente, o poveste care se leaga de la un slide la altul. **Fara anunturi scrise pe imagine de tip „Urmeaza…” si fara „intrebarea apare si pe coperta”.** Slide-ul 2 da deja un raspuns util complet.
 
 **Structura din curs: hook → valoare → re-hook → payoff → încheiere** (payoff = răspunsul pentru care a rămas, dat clar înainte de întrebarea finală). Structura stă pe **slide-uri**; caption-ul IG pentru carusele noi = **o singură frază** (Andreea, 2026-10-01; înlocuiește „3-5 propoziții” din 30.09); până acum era doar test la #9/#7:
-- **Re-hook la mijloc:** un slide din mijloc (sau rândul lui de swipe) **redeschide curiozitatea** cu un fapt real
-  care vine mai departe (ex.: „Surpriza: tenul meu gras duce lipsă de apă.”, „Încă 2 categorii →”). Nu promite ce nu livrează.
+- **Re-hook la mijloc:** un slide din mijloc **redeschide curiozitatea** prin continut (o surpriza, un contrast, o schimbare de directie), nu printr-un anunt scris pe imagine. Nu promite ce nu livreaza.
 - **Încheierea spune următorul pas** — o singură acțiune (vezi „Rolul postării” din brief).
 
-**Firul caruselului (obligatoriu):** coperta anunta explicit ce urmeaza si cate sunt ("5 greseli",
-"3 mituri") ca slide-urile numerotate sa aiba sens; toate slide-urile folosesc acelasi cuvant pentru
+**Firul caruselului (obligatoriu):** slide-urile se leaga intre ele prin continut; daca sunt numerotate ("5 greseli"), coperta spune cate sunt; toate slide-urile folosesc acelasi cuvant pentru
 punctele lor (greseli / pasi / mituri — nu amestecat); rezumatul are un titlu; intrebarea finala
 numeste exact lucrul la care raspunzi ("Tu pe care greseala o faci? Scrie-mi numarul, 1-5"), nu
 pronume vagi ("Care dintre ele e a ta?"). Test: citeste doar coperta + ultimul slide — trebuie sa
@@ -82,8 +74,7 @@ se inteleaga singure.
   unghi, lumina, culori, unde ramane spatiu liber pentru text. La acelasi nivel de detaliu ca
   exemplul din `instagram_photo_prompt.md`; **la slide-urile cu produse: metoda din `context/reguli_imagini.md` §2B (prompt scurt)**. **Mereu prompt pentru ChatGPT — Andreea nu face poze**
   (vezi `identitate_vizuala.md`, "Toate imaginile = prompturi pentru ChatGPT").
-- **Textul exact de pe imagine** (titlu + max 1-2 randuri) si **unde sta** (ex: treimea de sus,
-  peste fundal) — maximum o treime din imagine.
+- **Textul exact de pe imagine** si **unde sta** (ex: treimea de sus, peste fundal). **Fara limita de cuvinte** (Andreea, 2026-10-11): logica are prioritate; textul ramane lizibil pe telefon.
 
 ## Reguli pentru prompturile de imagine
 
@@ -98,7 +89,7 @@ se inteleaga singure.
   (ChatGPT l-a redat corect, cu diacritice, la caruselul din 2026-09-23). Daca iese gresit, se da un
   prompt nou complet (fara Canva — Andreea, 2026-09-29); prompturile descriu si zona libera pentru text.
 - **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`), metoda din `context/reguli_imagini.md` (poza reala incarcata ca referinta, imaginea postata e cea generata) si fara coduri inventate — nu produse generice fara brand
-  (Andreea, 2026-09-25). Lipseste produsul potrivit → intrebi. Accesoriile simple (discuri, hartie
+  (Andreea, 2026-09-25). Lipseste produsul potrivit → alegi alt produs sau alt unghi; nu o intrebi. Accesoriile simple (discuri, hartie
   matifianta, servetele) pot ramane fara brand.
 - **Textele mici de pe obiectele din fundal** (citate pe cana, bilețele, titluri de carti) sunt ok —
   Andreea le-a pastrat intentionat pe coperta din 2026-09-23 si ii plac, dau viata cadrului. Nu le
@@ -106,11 +97,9 @@ se inteleaga singure.
 
 ## Reguli de continut
 
-- **Nu inventa statistici/fapte** despre piele, produse sau rezultate — doar cunostinte general
-  acceptate de skincare/beauty, fara precizie falsa.
-- **Nu inventa pareri despre produse.** Unde e nevoie de parerea Andreei despre un produs anume,
-  scrii `[PAREREA MEA: ce anume trebuie completat]` — nu umpli golul.
-- Text scurt pe fiecare slide: daca nu se citeste in 2-3 secunde, e prea lung.
+- **Nu inventa statistici/fapte** despre produse, ingrediente, cifre sau preturi — doar cunostinte general acceptate de skincare/beauty, fara precizie falsa.
+- **Experiente, pareri si formulari: le poti inventa** (Andreea, 2026-10-11: „puteti inventa”), in vocea ei, fara sa le marchezi si fara sa o intrebi. **Nu inventezi** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate.
+- Text pe slide: fara limita de cuvinte (Andreea, 2026-10-11); se taie doar repetarile. Se citeste ca o prietena care povesteste.
 - Verifica `content_agent/context/preferinte.md` pentru feedback de stil dat anterior si aplica-l.
 
 ## Format de livrare
@@ -167,7 +156,6 @@ e despre stilul general, nu despre un carusel anume).
 
 *(Share in Story — oprit din 2026-09-27: Andreea nu posteaza Story Instagram. Nu se mai aminteste la livrare.)*
 
-**Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu intrebarea pentru un fapt care ar face continutul mai bun sau varianta TikTok (urmatorul item din plan doar cand planul nu e pe pauza). Nu mai multe optiuni, una.
+**La final:** spui scurt ce ai livrat si unde e. Nu pui intrebari de fapt Andreei (ea doar aprobă ideile si genereaza pozele).
 
 Ideea de continut a Andreei (daca lipseste, alege-o singur — vezi mai sus): **[introdu ideea, sau lasa gol]**

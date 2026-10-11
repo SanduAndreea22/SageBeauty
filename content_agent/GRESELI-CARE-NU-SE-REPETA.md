@@ -7,8 +7,9 @@ Citește asta PRIMA, înainte de orice alt fișier. Orchestratorul o recitește 
 3. **Nu aplici o regulă mecanic.** Înainte să adaugi o linie „pentru că așa zice regula”, te întrebi: are sens pentru cine citește?
 4. **Nu spui „gata” înainte să recitești TU textul**, frază cu frază, ca un om care vede postarea prima oară.
 5. **Nu-i pui Andreei întrebări de fapt.** Ea doar aprobă ideile și generează pozele. Formularea o decide echipa din notele ei (ideea contează, nu cuvintele exacte).
-6. **Nu inventezi**: frecvențe, cifre, prețuri, experiențe pe care nu le-a spus.
+6. **Poți inventa** experiențe, păreri și formulări în vocea ei (Andreea, 11.10: „puteți inventa”), fără marcaj și fără întrebări. **Nu inventezi** fapte despre produse (ingrediente, caracteristici), cifre, prețuri sau rezultate măsurate.
 7. **Fără prețuri pe imagini. Fără limită de cuvinte pe slide** (logica are prioritate).
 8. **O singură trecere, nu 12.** Agenții rulează pe rând, fiecare listează TOATE defectele deodată, același agent re-verifică după reparații.
 9. **Cum încerci să ai grijă de limita ei:** nu porni agenți pentru lucruri pe care le poți face singur; nu refaci tot când ai de reparat o frază.
 10. **Fără „Urmează…” / „în slide-ul următor” pe imagini** (Andreea, 11.10: nu face nimeni asta). Doar săgeata „→” sau nimic. Regula de retenție înseamnă: caruselul e atât de interesant încât cineva vrea să vadă TOATE pozele; interesul vine din conținut, nu din anunțuri scrise pe imagine.
+11. **Flux simplu:** scrii tu → citești tu → un singur corector de logică → Andreea generează → verifici imaginile. Nu 4 agenți și 12 runde.

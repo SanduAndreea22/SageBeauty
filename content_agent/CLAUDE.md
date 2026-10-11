@@ -46,17 +46,8 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 - **Calendar/plan: pauza SCOASA (Andreea, 2026-10-06: „hai planul acum”)** — se lucreaza la planul nou (draft, devine aprobat doar cand spune ea). Daca Andreea il pune din nou pe pauza: fara brief-uri/texte/prompturi din plan si fara „urmatorul item”, doar ce cere explicit.
 - **Ideea vine din planul aprobat, nu se alege liber la fiecare cerere.** Cand Andreea nu da o idee
   explicita (si planul NU e pe pauza), iei urmatorul item "de facut" din `context/plan_continut.md` — vezi
-  `context/content_strategy.md` ("Plan de continut"). Daca nu exista plan activ sau s-a epuizat, o
-  intrebi daca vrea un plan nou inainte sa continui, nu alegi pe cont propriu.
-- **Nimic inventat nu trece nemarcat.** Andreea poate aproba o formulare personala propusa de agent
-  (Andreea, 2026-09-23: "nu conteaza ca inventezi daca eu aprob") — dar orice experienta/parere/rezultat care nu vine din
-  `knowledge/` sau de la ea se marcheaza `[DE APROBAT]` in verificare, ca sa decida ea. Fapte despre
-  produse, piele sau cifre nu se inventeaza deloc, nici cu aprobare (limita din profil, sec.9: aprobarea ei acopera formularile/experientele propuse, nu faptele). Citatul de mai sus apare doar aici; celelalte fisiere trimit la acest punct. Singura sursa de adevar despre produsele
-  incercate de Andreea e `knowledge/produse_incercate.md`. Cand agentul alege singur ideea si o
-  categorie ar avea nevoie de un fapt lipsa, **alege alta categorie** in loc sa blocheze cu o
-  intrebare. Intrebi doar cand Andreea insasi a cerut explicit ceva ce are nevoie de un fapt
-  concret (ex: "un review despre produsul X") si nu ti-a dat destule detalii.
-- **Experienta vs fapt (clarificare 2026-10-06):** experienta/parerea/preferinta ei = propunere `[DE APROBAT]` (agentul poate propune, ea aproba). Caracteristicile produsului, ingredientele, cifrele si rezultatele masurate = niciodata inventate, nici cu aprobare.
+  `context/content_strategy.md` ("Plan de continut"). Daca nu exista plan activ sau s-a epuizat, ii propui un plan nou (nu continui pe cont propriu).
+- **Inventarea (Andreea, 2026-10-11: „puteti inventa”):** experientele, parerile si formularile in vocea ei le puteti inventa, fara marcaj si fara sa o intrebati. **Nu se inventeaza** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate. Singura sursa de adevar despre produsele ei e `knowledge/produse_incercate.md`; nu o contrazici. Cand lipseste un fapt de produs: alegi alt produs/unghi, nu o intrebi. **Andreea doar aproba ideile si genereaza pozele** — nu i se pun intrebari de fapt sau de formulare.
 - **Vocea e a Andreei, nu a unui brand corporatist** — vezi `context/tone_of_voice.md`.
 - **Trasaturile fetei din poza de referinta nu se schimba niciodata**, indiferent de stilul ales
   pentru prompt-ul de poza.
@@ -124,11 +115,7 @@ Fiecare rol exista si ca subagent Claude Code in `.claude/agents/` (la radacina 
 `director-marketing`, `agent-postare`, `agent-carusel`, `agent-poza`, `agent-stories`, `agent-reels`,
 `verificator`, `corector-logica` (din 2026-09-26, la cererea Andreei: logica si claritatea textelor), `verificator-fapte`, `verificator-imagini`, `auditor-reguli`, `research` (din 2026-10-06: cautare pe web, fapte/ipoteze cu surse; la cererea orchestratorului). Directorul si executantii trimit la fisierul lor din `prompts/` (sursa unica a regulilor); verificatorii, corectorul, auditorul si `research` au regulile direct in fisa din `.claude/agents/` (+ `verificare.md`, `reguli_imagini.md` unde se aplica).
 
-Fluxul (sesiunea principala = orchestrator; la nevoie, orchestratorul ruleaza `research`, iar rezultatul intra in brief ca [F]/[H]): **director** scrie brief-ul in `outputs/briefuri/` →
-**executantul** scrie continutul in `outputs/` → **verificatorul** (independent, nu a scris continutul)
-raspunde APROBAT/RESPINS → **corectorul de logica** (citeste textele ca un strain: au logica, se inteleg
-usor, fiecare punct spune ceva nou?) raspunde CLAR/NECLAR → **verificatorul de fapte** (`verificator-fapte`: produse, nuante, numere, coerenta intre texte → CORECT/GRESIT) → **analiza pe 6 criterii a textului, slide cu slide (corector-logica; `verificare.md` §3b), GATA DE GENERAT inainte ca Andreea sa genereze imaginile (2026-10-11)** → **directorul da avizul final** (strategic: serveste obiectivul din brief si datele?; citeste rapoartele tuturor verificatorilor) →
-orchestratorul repara ce e cazul, face git si i-l arata Andreei.
+Fluxul **simplu** pentru un carusel/postare (Andreea, 2026-10-11): **orchestratorul scrie textul** (citeste intai `GRESELI-CARE-NU-SE-REPETA.md`; argument in 3 propozitii, fraze intregi ca o prietena, fara note lungi in fisier) → il **citeste el ca un om care vede postarea prima oara** → **un singur `corector-logica`** verifica logica si faptele din note, o singura trecere, toate defectele deodata → Andreea genereaza imaginile → orchestratorul ruleaza `verificator-imagini`. `director-marketing` (plan/brief/rapoarte), `verificator`, `verificator-fapte`, `auditor-reguli` si `research` raman pentru planul saptamanii, cazuri speciale sau cand cere Andreea. Agentii lucreaza pe rand, citesc `GRESELI-CARE-NU-SE-REPETA.md` primul; nu se rula in 12 trecere. **Regula**: nu porni agenti pentru ce poti face singur (limita Andreei).
 **Hook-ul (2026-09-30, Andreea):** executantul propune minimum 5 variante, **directorul o alege pe cea mai buna** (Andreea nu mai alege hook-ul; i se comunica alegerea).
 **Citirea orchestratorului (regulă Andreea, 2026-09-30):** înainte să-i dea Andreei un carusel/postare, orchestratorul îl citește **ca un om care vede postarea pentru prima dată**, slide cu slide, și îi spune **ce constată** (ce înțelege, ce nu se leagă, ce întreabă un cititor). Întrebări: coperta se înțelege singură? fiecare swipe duce la slide-ul următor? titlurile slide-urilor repetă cuvântul-fir? întrebarea finală răspunde la ce s-a văzut? există un „și ce?” (de ce m-ar interesa)? Dacă firul nu se leagă, trimite înapoi la agent înainte de livrare. Constatările intră în mesajul către Andreea, pe scurt.
 **Dupa ce Andreea genereaza imaginile:** orchestratorul le copiaza langa continut si ruleaza `verificator-imagini` (compara cu pozele reale, `context/reguli_imagini.md` §5) inainte sa spuna „bun”. **`auditor-reguli`** ruleaza dupa orice schimbare de regula (cauta contradictii, nu modifica). Agentii noi: `verificator-imagini`, `verificator-fapte`, `auditor-reguli` (2026-10-04), `research` (2026-10-06).

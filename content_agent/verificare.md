@@ -15,20 +15,11 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 
 > **Fidelitate = ideea, nu cuvintele (Andreea, 2026-10-11):** textul nu trebuie sa foloseasca exact cuvintele ei, dar trebuie sa transmita cam aceeasi idee. Se accepta reformulari (ex. „gras” → „lucios”, cu aceeasi idee); NU se accepta fapte noi, frecvente sau cifre nedeclarate, nici o idee schimbata.
 
-- [ ] Fiecare experienta, parere, nota sau rezultat al Andreei exista in `knowledge/` (produse,
-      analiza tenului, profil) sau a fost spus de ea in conversatie — **sau e marcat clar
-      `[DE APROBAT]`** ca propunere de-a ta. Problema nu e sa propui, e sa propui pe ascuns. *(2026-09-22: "am exfoliat zilnic o vara intreaga" — inventat.)*
-- [ ] **Aprobare notata:** o formulare aprobata de Andreea devine sursa doar daca aprobarea e notata in `context/preferinte.md`, cu data; pentru cele deja aprobate, orchestratorul noteaza aprobarea cand o primeste (2026-10-06).
-- [ ] Unde lipseste parerea ei si agentul NU are nicio propunere → `[PAREREA MEA: ...]`, nu o fraza completata; daca agentul propune o formulare, ramane marcata `[DE APROBAT]` (vezi `CLAUDE.md`, „Nimic inventat”).
-- [ ] Nicio statistica sau cifra falsa despre piele/produse; sfaturile sunt cunostinte general acceptate sau un [F] cu URL din raportul `research` (sursa valida pentru fapte generale, nu pentru experienta/parerea Andreei).
+- [ ] **Inventarea (Andreea, 2026-10-11: „puteti inventa”):** experientele, parerile si formularile in vocea ei se pot inventa, fara marcaj `[DE APROBAT]` si fara sa fie intrebata. **Nu se inventeaza** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate. Daca exista deja un fapt in `knowledge/`, nu il contrazici.
+- [ ] Nicio statistica, cifra, pret sau caracteristica de produs inventata; sfaturile sunt cunostinte general acceptate sau un [F] cu URL din raportul `research` (sursa valida pentru fapte generale, nu pentru experienta/parerea Andreei).
 - [ ] **Expertiza = ce a testat ea**, nu un titlu: fără „ca makeup artist / specialist / dermatolog” sau autoritate profesională pe care n-o are. (curs 30.09, regulă aprobată: „fă reguli din toate”)
 - [ ] Parerile ei sunt formulate ca ale ei ("pentru mine"), nu ca adevar universal.
-- [ ] **Sursa pentru fiecare fraza la persoana I.** Listeaza in verificare fiecare fraza cu "eu /
-      pentru mine / imi / am / folosesc / m-a" si sursa ei (ex: "nu m-a iritat → produse_incercate.md,
-      Glow Recipe"; "am ten mixt → brand.md"). **Fraza fara sursa poate ramane, dar marcata
-      `[DE APROBAT]` in lista** — Andreea decide daca o pastreaza (regula: `CLAUDE.md`, „Nimic inventat”; fapte despre produse/piele/cifre nu se inventeaza niciodata). Nu se strecoara
-      niciodata nemarcata. *(Next improvement 2026-09-23: de 3 ori o afirmatie despre Andreea a fost
-      inventata — exfolierea zilnica, "fara exceptii" la rutina, "cel mai mult conteaza pasul 3".)*
+- [ ] Frazele despre produse, cifre si preturi au sursa in `knowledge/`; experientele/parerile inventate nu contrazic `knowledge/`.
 
 ## 2. Text
 
@@ -56,6 +47,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] **Maximum 5 hashtag-uri** *(limita Instagram, 2026-09-23)* si **maximum 2-3 emoji**.
 - [ ] Fara clisee goale ("glow up", "self-care", "in lumea de azi"), fara ton de reclama.
 - [ ] Diacritice corecte in tot textul care apare pe imagini.
+- [ ] **Suna ca o prietena care povesteste** si are sens citit de un om care nu o cunoaste (Andreea, 2026-10-11; `GRESELI-CARE-NU-SE-REPETA.md`).
 
 - [ ] **Nu doar pentru algoritm (profil sec.9, 2026-10-06):** postarea are un motiv pentru public sau pentru obiectivul din profil; nu urmareste doar o tendinta.
 
@@ -64,13 +56,10 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] **Firul:** coperta anunta ce urmeaza si cate sunt ("5 greseli"); acelasi cuvant pe tot setul;
       rezumatul are titlu; intrebarea finala numeste exact la ce raspunzi. Test: coperta + ultimul
       slide se inteleg singure. *(2026-09-23: "Care dintre ele e a ta?" — neclar.)*
-- [ ] **Retentie (2026-09-24; profilul 2026-10-06: retentia = context, nu obiectiv):** slide-ul 2 da un raspuns util complet + un motiv de swipe; intrebarea
-      **Sensul regulii (Andreea, 2026-10-11): caruselul trebuie sa fie atat de interesant incat o persoana sa vrea sa vada toate pozele.** Interesul vine din continut (subiect, fapte reale, o poveste care se leaga de la un slide la altul), NU din anunturi scrise pe imagine de tip „Urmeaza…”.
-      pentru comentarii apare si pe coperta sau pe slide-ul 2 **doar daca se leaga natural de continut** (Andreea, 2026-10-11: un „la final te intreb…” pe coperta a fost redundant si a creat o intrebare in plus; nu se adauga mecanic); altfel ramane pe ultimul slide si in caption. *(Raport: 2.1 / 8 slide-uri vazute pe
-      TikTok, 0 comentarii.)*
+- [ ] **Retentie (Andreea, 2026-10-11):** caruselul e atat de interesant (prin continut) incat cineva vrea sa vada toate pozele; slide-ul 2 da un raspuns util complet. **Fara „Urmeaza…” pe imagini si fara intrebarea pentru comentarii mutata pe coperta.**
 - [ ] Fiecare slide are o imagine reala (fata, piele, produs, textura, mana) — niciun slide cu
       iconita pe fundal plat. *(2026-09-23: v1 "nu e asa wow".)*
-- [ ] **Re-hook** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): un slide din mijloc (sau rândul lui de swipe) redeschide curiozitatea cu un fapt real livrat mai departe; ultimul slide spune următorul pas (o acțiune).
+- [ ] **Re-hook** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): un slide din mijloc redeschide curiozitatea prin conținut (surpriză, contrast), nu prin anunț scris; ultimul slide spune următorul pas (o acțiune).
 - [ ] Compozitii diferite, nu acelasi tip de doua ori la rand; minimum un slide gresit vs corect.
 - [ ] Obiectele-subiect au forme diferite (nu doua "picaturi"). *(2026-09-23.)*
 - [ ] Fiecare prompt de imagine: "o singura imagine, nu colaj", 4:5, realism, "nu schimba
@@ -112,7 +101,7 @@ Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa t
 ## 5b. Varianta TikTok (carusel / postare)
 
 - [ ] Exista sectiunea "Varianta TikTok": titlu = hook scurt, caption 1-2 propozitii, 3-5 hashtag-uri,
-      melodie aleasă (titlu + artist reale, nu inventate, marcată `[DE APROBAT]`; alternativă: sunet original) — Andreea, 2026-09-30: „vreau și melodie”. Imaginile sunt aceleasi.
+      melodie aleasă (titlu + artist reale, nu inventate; alternativă: sunet original) — Andreea, 2026-09-30: „vreau și melodie”. Imaginile sunt aceleasi.
 
 ## 5b-IG. Crestere pe Instagram (plan aprobat 2026-09-29)
 
