@@ -19,7 +19,7 @@ Sursa: `2026-10-08-obiectie-prea-scump.md` (prompturile și textele de pe imagin
 
 **Singurul preț de pe imagini:** „350 lei” pe imaginea 2 (prețul plătit de tine pentru YSL, 11.10). Nu pune alt preț.
 
-**Cuvinte pe imagine (numărate în R10; „—” și „→” nu se numără):** 1 = 23, 2 = 27, 3 = 24, 4 = 25, 5 = 27, 6 = 30, 7 = 24, 8 = 20.
+**Cuvinte pe imagine (numărate în R10; „—” și „→” nu se numără):** 1 = 23, 2 = 30, 3 = 24, 4 = 28, 5 = 26, 6 = 30, 7 = 24, 8 = 20.
 
 **Cum folosești:**
 1. Pentru fiecare imagine deschizi o conversație NOUĂ în ChatGPT.
@@ -60,7 +60,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă; verif
 Păstrează EXACT produsul din fotografie: cushion-ul YSL deschis, cu baza aurie, capacul negru cu pufuleț și bandă neagră cu logo auriu „YSL”, oglinda cu ramă aurie și buretele bej-auriu într-un inel negru, cu aceleași forme, culori, poziție (unghi 3/4, ca în poză) și același scris, fără să adaugi sau să schimbi nimic (niciun capac roz, nimic roz). Schimbă DOAR fundalul: scoate marmura gri și discul alb și așază produsul pe un blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat și lumină caldă de fereastră. O singură imagine, nu un colaj, vertical 4:5, realism, fără mâini, fără alte produse, fără alte coduri sau texte pe ambalaj. Adaugă în treimea de sus, în română, cu diacritice (ș și ț cu virgulă, nu sedilă; verifică în „deși” și „duș”), sans-serif, maro-roșcat închis, aliniat la stânga: "YSL Skin Affair cushion — 350 lei" îngroșat, tot titlul în același font; dedesubt, mai subțire, două propoziții pe rânduri separate: "Îl folosesc ocazional, când vreau un machiaj mai sofisticat." și "Chiar și așa, pe față finisul e luminos, dar nu pare gras, deci îl recumpăr." (în a doua propoziție, doar "deci îl recumpăr." în terracotta); ultimul rând îngroșat, terracotta: "→". Fără alt text, altă cifră în afară de „350”, notă sau stea. Textul nu acoperă produsul și ocupă maximum o treime din imagine.
 ```
 
-**Text pe imagine (27 de cuvinte):** „YSL Skin Affair cushion — 350 lei" / „Îl folosesc ocazional, când vreau un machiaj mai sofisticat." / „Chiar și așa, pe față finisul e luminos, dar nu pare gras, deci îl recumpăr." / „→"
+**Text pe imagine (30 de cuvinte):** „YSL Skin Affair cushion — 350 lei" / „Îl folosesc ocazional, când vreau un machiaj mai sofisticat." / „Chiar și așa, pe față finisul e luminos, dar nu pare gras, deci îl recumpăr." / „→"
 
 **După generare verifică:** cushion-ul deschis, interior negru-auriu, nimic roz și niciun capac roz; logo „YSL” corect, fără alte texte pe ambalaj; titlul într-un singur font; „350 lei” scris exact.
 
@@ -92,7 +92,7 @@ Păstrează EXACT un singur produs din fotografie: fondul Rare Beauty, sticla î
 Păstrează EXACT produsul din fotografie: concealerul Estée Lauder Double Wear, tub transparent dreptunghiular cu capac plat auriu-șampanie lucios, produs crem foarte deschis vizibil prin corp și scrisul „ESTĒE LAUDER”, „Double Wear”, „Stay-in-Place Concealer”, „Correcteur anti-cernes”, cu aceeași formă, culori, poziție (în diagonală, văzut de sus) și același scris, fără să adaugi sau să schimbi nimic. Schimbă DOAR fundalul: scoate prosopul gri și așază concealerul pe un blat de lemn de tei foarte deschis, mat, cu lumină caldă de fereastră. O singură imagine, nu un colaj, vertical 4:5, realism, fără mâini, fără alte produse, fără urme de produs pe blat, fără nuanță, cod sau număr pe ambalaj (nu scrie „1N”). Adaugă în treimea de sus, în română, cu diacritice (ș și ț cu virgulă, nu sedilă; verifică în „deși” și „duș”), sans-serif, maro-roșcat închis, aliniat la stânga: "Concealer Estée Lauder — din cele scumpe" îngroșat, tot titlul în același font; dedesubt, mai subțire, două propoziții pe rânduri separate: "Nu îl folosesc mereu." și "Chiar și așa, pe față cu el nu apare sebum, deci îl recumpăr." (în a doua propoziție, doar "deci îl recumpăr." în terracotta); ultimul rând îngroșat, terracotta: "Urmează un fond mai accesibil →". Fără alt text, cifră, notă, stea sau preț. Textul nu acoperă produsul, maximum o treime din imagine.
 ```
 
-**Text pe imagine (25 de cuvinte):** „Concealer Estée Lauder — din cele scumpe" / „Nu îl folosesc mereu." / „Chiar și așa, pe față cu el nu apare sebum, deci îl recumpăr." / „Urmează un fond mai accesibil →"
+**Text pe imagine (28 de cuvinte):** „Concealer Estée Lauder — din cele scumpe" / „Nu îl folosesc mereu." / „Chiar și așa, pe față cu el nu apare sebum, deci îl recumpăr." / „Urmează un fond mai accesibil →"
 
 **După generare verifică:** scrisul de pe ambalaj („ESTĒE LAUDER", „Double Wear") corect și fără „1N" sau alt cod; fără prosop gri, fără urme pe blat.
 
@@ -108,7 +108,7 @@ Păstrează EXACT produsul din fotografie: concealerul Estée Lauder Double Wear
 Păstrează EXACT produsul din fotografie: fondul de ten MUP Liquid Waterproof Foundation, flacon cu pompă neagră, corp transparent prin care se vede fondul bej-auriu, logo „MUP”, „LIQUID WATER PROOF FOUNDATION”, bază neagră cu „PROFESSIONAL SERIES” și „30ml”, cu aceleași forme, culori, același scris și aceeași poziție verticală, pompa în sus, fără să adaugi sau să schimbi nimic. Schimbă DOAR fundalul: scoate mâna, marmura, obiectele și pijamaua și așază flaconul, singur, pe un blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat și lumină caldă de fereastră. O singură imagine, nu un colaj, vertical 4:5, realism, fără mâini, fără alte produse, fără nuanță, cod sau număr pe ambalaj (nu scrie „2 NBW”). Adaugă în treimea de sus, pe toată lățimea (ca la celelalte slide-uri, nu o coloană îngustă în dreapta, ca să nu se rupă rândurile), în română, cu diacritice (ș și ț cu virgulă, nu sedilă; verifică în „deși” și „duș”), sans-serif, maro-roșcat închis, aliniat la stânga: "Fond MUP — din cele mai accesibile" îngroșat, tot titlul în același font; dedesubt, mai subțire, două propoziții pe rânduri separate: "Îl alternez cu Rare Beauty." și "La căldură apare sebum, dar când e frig rezistă, deci îl recumpăr pentru zilele reci." (în a doua propoziție, doar "deci îl recumpăr." în terracotta); ultimul rând îngroșat, terracotta: "→". Fără alt text, cifră, notă, stea sau preț. Pe corpul flaconului, sub logo, linia mică „MAKE-UP …” rămâne neprecizată (nu cere un text anume). Textul nu acoperă produsul, maximum o treime din imagine.
 ```
 
-**Text pe imagine (27 de cuvinte):** „Fond MUP — din cele mai accesibile" / „Îl alternez cu Rare Beauty." / „La căldură apare sebum, dar când e frig rezistă, deci îl recumpăr pentru zilele reci." / „→"
+**Text pe imagine (26 de cuvinte):** „Fond MUP — din cele mai accesibile" / „Îl alternez cu Rare Beauty." / „La căldură apare sebum, dar când e frig rezistă, deci îl recumpăr pentru zilele reci." / „→"
 
 **După generare verifică:** flaconul vertical, pompa în sus, fără mână; scrisul de pe ambalaj („MUP", „PROFESSIONAL SERIES", „30ml") corect și fără „2 NBW"; linia mică „MAKE-UP …" de sub logo poate fi imperfectă (scris mic, acceptabil, decizi tu).
 

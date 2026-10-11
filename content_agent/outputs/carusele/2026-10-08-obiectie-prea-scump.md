@@ -6,7 +6,7 @@
 > 3. **YSL: 350 lei în titlu** (singurul preț cunoscut, plătit de ea, 11.10, `produse_incercate.md`). Celelalte: fără sume; „din cele scumpe” (premisa ei, r. 380). Terre de Mars: fără preț, nu e numit scump.
 > 4. Slide 7 = concluzia ca argument: prețul spune doar cât costă; cât folosesc și ce observ decid dacă recumpăr.
 > 5. Slide 8: linia de limită „Am observat toate astea pe tenul meu: gras, deshidratat.” (nu „sunt pentru tenul meu”), pusă ÎNAINTE de „Scrie-mi în comentarii.” ca ultimul lucru citit să fie CTA-ul.
-> **De regenerat: TOATE cele 8 (1-8).** Surse: `logica-r9`, `logica-r10`, `analiza-6-criterii`; fapte doar din `knowledge/produse_incercate.md` (r. 25, 66, 380-383, nota YSL 29.09, preț 350 lei 11.10), fără fapte noi. **Cuvinte pe imagine (numărate din nou în R10; „—” și „→” nu se numără; cuvintele cu cratimă = unul; „350” se numără): copertă 23, slide 2 = 27, 3 = 24, 4 = 25, 5 = 27, 6 = 30, 7 = 24, 8 = 20.**
+> **De regenerat: TOATE cele 8 (1-8).** Surse: `logica-r9`, `logica-r10`, `analiza-6-criterii`; fapte doar din `knowledge/produse_incercate.md` (r. 25, 66, 380-383, nota YSL 29.09, preț 350 lei 11.10), fără fapte noi. **Cuvinte pe imagine (numărate din nou în R10; „—” și „→” nu se numără; cuvintele cu cratimă = unul; „350” se numără): copertă 23, slide 2 = 30, 3 = 24, 4 = 28, 5 = 26, 6 = 30, 7 = 24, 8 = 20.**
 > **Status: gata de regenerat imagini (runda 10); re-verificarea rundei 10 e a verificatorilor (nu o declar eu).**
 
 CARUSEL: „E prea scump pentru ce face?” (8 slide-uri) — MESAJ PRINCIPAL — DECIS DE ECHIPA (delegat de Andreea, 11.10): teza rămâne (teza e a echipei, nu a Andreei): prețul spune doar cât costă un produs; cât îl folosesc și ce observ pe față îmi spun dacă îl recumpăr.
@@ -210,3 +210,8 @@ Verificare: punctele obligatorii respectate; nimic nou despre Andreea în afara 
 **După publicare — măsurare la ~48h de la postarea REALĂ** (data se stabilește când postează Andreea): comentarii, salvări, % non-urmăritori (IG), **slide-uri văzute din 8: prag realist ~33–38%** `[H]` (aviz R6; reper Sephora EN, 6 imagini: 35%; sub ~30% = problemă de ritm/densitate), >~4 s/vizualizare (TikTok). Judecata se face pe TikTok; pe IG, fila Audiență. Nu se declară „obiecțiile funcționează/nu funcționează” după o singură postare.
 
 **Pasul următor (unul singur):** orchestratorul rulează verificatorii (`verificator`, `corector-logica`, `verificator-fapte`) pe runda 10; apoi Andreea generează cele 8 imagini cu `2026-10-08-obiectie-prea-scump.PACHET-GENERARE.md`.
+
+## Rezerve fapte (verificator-fapte r10, 11.10) — DECIS DE ECHIPA (delegat de Andreea, 11.10)
+- „Ocazional” (YSL, slide 2): rezumat al formulării ei din 29.09 („când vreau ca machiajul să arate mai sofisticat”); nu e o frecvență declarată.
+- „Pentru zilele reci” (MUP, slide 5): legătura „rezistă la frig” → „îl recumpăr” e interpretarea echipei (sursa r. 66: „l-ar recumpăra”); nu înseamnă „doar iarna”.
+- Slide 6 „mirosul și spuma fină”: sursa le leagă de duș; nu se afirmă nimic despre piele dincolo de „nu observ un rezultat vizibil”.
