@@ -10,7 +10,7 @@ Sursa: `2026-10-08-obiectie-prea-scump.md` (prompturile și textele de pe imagin
 | 2 | DE REGENERAT | fără „1./2./Verdict”; titlu cu „350 lei”; două propoziții întregi: „Îl folosesc ocazional, când vreau un machiaj mai sofisticat.” + „Când îl pun, pe piele arată luminos, dar nu pare gras, deci îl recumpăr.” |
 | 3 | DE REGENERAT | două propoziții: „Îl alternez cu fondul MUP.” + „Pe tenul meu gras nu crapă și e hidratant, așa că îl recumpăr.” |
 | 4 | DE REGENERAT | „Nu îl folosesc mereu: nu se potrivește cu fondul MUP.” + „Altfel e hidratant, nu apare sebum, deci îl recumpăr.”; teaserul „Urmează un fond mai accesibil →” rămâne |
-| 5 | DE REGENERAT | „Îl alternez cu Rare Beauty.” + „La căldură apare sebum, dar când e frig rezistă, deci îl recumpăr pentru zilele reci.” |
+| 5 | DE REGENERAT | „Textură mai subțire decât Rare Beauty: îl port când vreau ceva mai lejer.” + „La căldură apare sebum, dar rezistă la frig, deci l-aș recumpăra.” |
 | 6 | DE REGENERAT | „Îl folosesc mai ales pentru experiența senzorială.” + „Pe piele nu observ un rezultat, îmi plac doar mirosul și spuma, deci nu l-aș recumpăra neapărat.” |
 | 7 | DE REGENERAT (text schimbat) | concluzia ca argument: „Scump sau accesibil, prețul spune doar cât costă.” / „Eu pun două întrebări: cât folosesc un produs și ce observ pe piele.” / „Întrebările astea decid dacă recumpăr, nu prețul.”; scena rămâne aceeași (blat gol, două jumătăți) |
 | 8 | DE REGENERAT | linia mică: „Am observat toate astea pe tenul meu: gras, deshidratat.”, acum ÎNAINTE de „Scrie-mi în comentarii.” |
@@ -19,7 +19,7 @@ Sursa: `2026-10-08-obiectie-prea-scump.md` (prompturile și textele de pe imagin
 
 **Singurul preț de pe imagini:** „350 lei” pe imaginea 2 (prețul plătit de tine pentru YSL, 11.10). Nu pune alt preț.
 
-**Cuvinte pe imagine (numărate în R10; „—” și „→” nu se numără):** 1 = 23, 2 = 29, 3 = 24, 4 = 29, 5 = 26, 6 = 30, 7 = 28, 8 = 20.
+**Cuvinte pe imagine (numărate în R10; „—” și „→” nu se numără):** 1 = 23, 2 = 29, 3 = 24, 4 = 29, 5 = 30, 6 = 30, 7 = 28, 8 = 20.
 
 **Cum folosești:**
 1. Pentru fiecare imagine deschizi o conversație NOUĂ în ChatGPT.
@@ -105,10 +105,10 @@ Păstrează EXACT produsul din fotografie: concealerul Estée Lauder Double Wear
 **Prompt:**
 
 ```
-Păstrează EXACT produsul din fotografie: fondul de ten MUP Liquid Waterproof Foundation, flacon cu pompă neagră, corp transparent prin care se vede fondul bej-auriu, logo „MUP”, „LIQUID WATER PROOF FOUNDATION”, bază neagră cu „PROFESSIONAL SERIES” și „30ml”, cu aceleași forme, culori, același scris și aceeași poziție verticală, pompa în sus, fără să adaugi sau să schimbi nimic. Schimbă DOAR fundalul: scoate mâna, marmura, obiectele și pijamaua și așază flaconul, singur, pe un blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat și lumină caldă de fereastră. O singură imagine, nu un colaj, vertical 4:5, realism, fără mâini, fără alte produse, fără nuanță, cod sau număr pe ambalaj (nu scrie „2 NBW”). Adaugă în treimea de sus, pe toată lățimea (ca la celelalte slide-uri, nu o coloană îngustă în dreapta, ca să nu se rupă rândurile), în română, cu diacritice (ș și ț cu virgulă, nu sedilă; verifică în „deși” și „duș”), sans-serif, maro-roșcat închis, aliniat la stânga: "Fond MUP — din cele mai accesibile" îngroșat, tot titlul în același font; dedesubt, mai subțire, două propoziții pe rânduri separate: "Îl alternez cu Rare Beauty." și "La căldură apare sebum, dar când e frig rezistă, deci îl recumpăr pentru zilele reci." (în a doua propoziție, doar "deci îl recumpăr." în terracotta); ultimul rând îngroșat, terracotta: "→". Fără alt text, cifră, notă, stea sau preț. Pe corpul flaconului, sub logo, linia mică „MAKE-UP …” rămâne neprecizată (nu cere un text anume). Textul nu acoperă produsul, maximum o treime din imagine.
+Păstrează EXACT produsul din fotografie: fondul de ten MUP Liquid Waterproof Foundation, flacon cu pompă neagră, corp transparent prin care se vede fondul bej-auriu, logo „MUP”, „LIQUID WATER PROOF FOUNDATION”, bază neagră cu „PROFESSIONAL SERIES” și „30ml”, cu aceleași forme, culori, același scris și aceeași poziție verticală, pompa în sus, fără să adaugi sau să schimbi nimic. Schimbă DOAR fundalul: scoate mâna, marmura, obiectele și pijamaua și așază flaconul, singur, pe un blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat și lumină caldă de fereastră. O singură imagine, nu un colaj, vertical 4:5, realism, fără mâini, fără alte produse, fără nuanță, cod sau număr pe ambalaj (nu scrie „2 NBW”). Adaugă în treimea de sus, pe toată lățimea (ca la celelalte slide-uri, nu o coloană îngustă în dreapta, ca să nu se rupă rândurile), în română, cu diacritice (ș și ț cu virgulă, nu sedilă; verifică în „deși” și „duș”), sans-serif, maro-roșcat închis, aliniat la stânga: "Fond MUP — din cele mai accesibile" îngroșat, tot titlul în același font; dedesubt, mai subțire, două propoziții pe rânduri separate: "Textură mai subțire decât Rare Beauty: îl port când vreau ceva mai lejer." și "La căldură apare sebum, dar rezistă la frig, deci l-aș recumpăra." (în a doua propoziție, doar "deci îl recumpăr." în terracotta); ultimul rând îngroșat, terracotta: "→". Fără alt text, cifră, notă, stea sau preț. Pe corpul flaconului, sub logo, linia mică „MAKE-UP …” rămâne neprecizată (nu cere un text anume). Textul nu acoperă produsul, maximum o treime din imagine.
 ```
 
-**Text pe imagine (26 de cuvinte):** „Fond MUP — din cele mai accesibile" / „Îl alternez cu Rare Beauty." / „La căldură apare sebum, dar când e frig rezistă, deci îl recumpăr pentru zilele reci." / „→"
+**Text pe imagine (30 de cuvinte):** „Fond MUP — din cele mai accesibile" / „Textură mai subțire decât Rare Beauty: îl port când vreau ceva mai lejer." / „La căldură apare sebum, dar rezistă la frig, deci l-aș recumpăra." / „→"
 
 **După generare verifică:** flaconul vertical, pompa în sus, fără mână; scrisul de pe ambalaj („MUP", „PROFESSIONAL SERIES", „30ml") corect și fără „2 NBW"; linia mică „MAKE-UP …" de sub logo poate fi imperfectă (scris mic, acceptabil, decizi tu).
 
