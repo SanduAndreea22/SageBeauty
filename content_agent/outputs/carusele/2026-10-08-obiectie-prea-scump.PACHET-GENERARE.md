@@ -8,7 +8,7 @@ Sursa: `2026-10-08-obiectie-prea-scump.md` (prompturile și textele de pe imagin
 |---|---|---|
 | 1 | DE REGENERAT | banda de jos: „Întrebările mele: cât folosesc un produs? Ce observ pe piele?” / „La final te întreb ce ai recumpărat tu de mai multe ori.” (criteriul ei „Cât” revine) |
 | 2 | DE REGENERAT | fără „1./2./Verdict”; titlu „din cele scumpe”, teaser de swipe; două propoziții întregi: „Îl folosesc când vreau un machiaj mai sofisticat.” + „Atunci pe piele arată luminos, dar nu pare lucios, iar asta e motivul pentru care îl recumpăr.” |
-| 3 | DE REGENERAT | două propoziții: „Îl alternez cu fondul MUP.” + „Pe tenul meu gras nu crapă și e hidratant, spre deosebire de MUP, la care apare sebum la căldură. De-asta îl recumpăr.” |
+| 3 | DE REGENERAT | trei propoziții: „Îl alternez cu fondul MUP.” + „Pe tenul meu gras nu crapă și e hidratant, spre deosebire de MUP, la care apare sebum la căldură.” + „De-asta îl recumpăr.” |
 | 4 | DE REGENERAT | „Nu îl folosesc mereu: nu se potrivește cu fondul MUP.” + „Altfel e hidratant și nu apare sebum, așa că îl recumpăr.”; teaserul „Urmează un fond mai accesibil →” rămâne |
 | 5 | DE REGENERAT | „Textură mai subțire decât Rare Beauty: îl port când vreau ceva mai lejer.” + „La căldură apare sebum, dar rezistă la frig, deci l-aș recumpăra.” |
 | 6 | DE REGENERAT | „Îl folosesc mai ales pentru experiența senzorială.” + „Pe piele nu observ un rezultat, îmi plac mirosul și spuma, deci nu l-aș recumpăra neapărat.” |
@@ -136,7 +136,7 @@ Păstrează EXACT un singur produs din fotografie: tubul alb Terre de Mars (stâ
 **Prompt:**
 
 ```
-O singură imagine verticală 4:5, impartită vertical în două jumătăți egale (nu un colaj cu mai multe casete, ci o singură fotografie cu o linie fină la mijloc). Fotografie ultrarealistă, nu generată vizibil de AI. Același blat de lemn de tei foarte deschis, mat, văzut ușor de sus, gol, fără produse, fără mâini, fără obiecte, cu perete crem-bej cald estompat în fundal. Jumătatea stângă: lumină neutră, mai rece, plată; jumătatea dreaptă: aceeași scenă cu lumină naturală caldă de fereastră, umbre moi. Jumătatea de sus a fiecărei părți rămâne liberă pentru text.
+O singură imagine verticală 4:5, împărțită vertical în două jumătăți egale (nu un colaj cu mai multe casete, ci o singură fotografie cu o linie fină la mijloc). Fotografie ultrarealistă, nu generată vizibil de AI. Același blat de lemn de tei foarte deschis, mat, văzut ușor de sus, gol, fără produse, fără mâini, fără obiecte, cu perete crem-bej cald estompat în fundal. Jumătatea stângă: lumină neutră, mai rece, plată; jumătatea dreaptă: aceeași scenă cu lumină naturală caldă de fereastră, umbre moi. Jumătatea de sus a fiecărei părți rămâne liberă pentru text.
 Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă; verifică în „deși” și „duș”), font sans-serif, maro-roșcat închis: sus pe stânga, îngroșat: "Scump sau accesibil, prețul spune doar" și dedesubt, mai subțire: "cât costă."; sus pe dreapta, îngroșat, terracotta: "Eu pun două întrebări:" și dedesubt, mai subțire: "cât folosesc un produs și ce observ pe piele."; jos, peste ambele jumătăți, mic, într-o bandă îngustă semitransparentă crem: "Întrebările astea decid dacă recumpăr, nu prețul." Fără alt text, cifră, logo, preț sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
