@@ -184,7 +184,8 @@ Verificare: punctele obligatorii respectate; nimic nou despre Andreea în afara 
 
 ## Corecturi runda 11 (11.10) — DECIS DE ECHIPA (delegat de Andreea)
 - **Preț:** „350 lei” NU apare pe imagine (brand.md: fără prețuri în conținut; `produse_incercate.md` r. 225). Rămâne în knowledge ca sursă pentru „din cele scumpe”. Dacă Andreea vrea prețuri pe imagini, decide ea.
-- **Slide 2:** „Îl folosesc când vreau un machiaj mai sofisticat” (fără „ocazional”, nedeclarat de ea); teaser de swipe „Urmează un fond pe care îl alternez →”. „Nu pare lucios” = reformulare a sursei „nu pare gras” (aceeași idee; evită dubla folosire a lui „gras”, care apare și la „tenul meu gras”, slide 3). 66 + r. 382). **Slide 4:** „nu se potrivește cu fondul MUP” (02.10, r. 202). **Slide 5:** textură mai subțire (r. 66), „l-aș recumpăra” (condițional în sursă). **Slide 6:** fără „doar”: „îmi plac mirosul și spuma”.
+- **Slide 2:** „Îl folosesc când vreau un machiaj mai sofisticat” (fără „ocazional”, nedeclarat de ea); teaser de swipe „Urmează un fond pe care îl alternez →”. „Nu pare lucios” = reformulare a sursei „nu pare gras” (aceeași idee; evită dubla folosire a lui „gras”, care apare și la „tenul meu gras”, slide 3).
+- **Slide 3:** „spre deosebire de MUP, la care apare sebum la căldură” (r. 66 + r. 382). **Slide 4:** „nu se potrivește cu fondul MUP” (02.10, r. 202). **Slide 5:** textură mai subțire (r. 66), „l-aș recumpăra” (condițional în sursă). **Slide 6:** fără „doar”: „îmi plac mirosul și spuma”.
 - **Copertă:** întrebarea pentru comentarii apare și aici („La final te întreb ce ai recumpărat tu de mai multe ori.”).
 - Fără limită de cuvinte pe slide (Andreea, 11.10); numărătorile au fost scoase. Notele de mai sus au fost aliniate la textul curent (fără „finisul”, „ocazional”, „doar”, preț).
 - După postare: verifică că descrierea a apărut pe fiecare platformă. La copy-paste se scot adnotările din paranteze/asterisc din caption.
