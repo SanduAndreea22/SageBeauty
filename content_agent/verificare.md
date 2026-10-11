@@ -13,6 +13,8 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 
 ## 1. Adevar (pentru orice tip de continut)
 
+> **Fidelitate = ideea, nu cuvintele (Andreea, 2026-10-11):** textul nu trebuie sa foloseasca exact cuvintele ei, dar trebuie sa transmita cam aceeasi idee. Se accepta reformulari (ex. „gras” → „lucios”, cu aceeasi idee); NU se accepta fapte noi, frecvente sau cifre nedeclarate, nici o idee schimbata.
+
 - [ ] Fiecare experienta, parere, nota sau rezultat al Andreei exista in `knowledge/` (produse,
       analiza tenului, profil) sau a fost spus de ea in conversatie — **sau e marcat clar
       `[DE APROBAT]`** ca propunere de-a ta. Problema nu e sa propui, e sa propui pe ascuns. *(2026-09-22: "am exfoliat zilnic o vara intreaga" — inventat.)*
