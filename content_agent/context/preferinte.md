@@ -247,3 +247,4 @@ Pentru slide-urile cu produse, Andreea vrea imagini GENERATE, cu fundal nou; poz
 
 ## 2026-10-11 — Text verificat pe 6 criterii ÎNAINTE de generarea imaginilor (Andreea)
 Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook, coerență/cifre, afirmații verificabile/absolute, CTA, lungimea textului pe slide… înainte să generez eu pozele… pune regulile astea unde trebuie”. Aplicat în: `.claude/agents/corector-logica.md` (analiza pe 6 criterii), `verificare.md` §3b, `CLAUDE.md` (fluxul). Limită cuvinte/slide: ~30. Fără „GATA DE GENERAT” nu se dau prompturi de imagine.
+2026-10-11 — Prea scump runda 9: „Cât îl folosesc?” → „Cum îl folosesc?”; verdicte YSL („când vreau un machiaj mai sofisticat”) și MUP („când e frig”) = DECIS DE ECHIPA (delegat 11.10). Verificat: fapte CORECT, logică GATA DE GENERAT. Toate cele 8 imagini se regenerează.
