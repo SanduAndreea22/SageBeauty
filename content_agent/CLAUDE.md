@@ -1,5 +1,7 @@
 # Content Agent — SageBeauty
 
+> **CITEȘTE PRIMA: `GRESELI-CARE-NU-SE-REPETA.md`** (9 reguli scurte ale Andreei; încălcate azi, 11.10, de mai multe ori).
+
 > **Cum se folosește de fapt:** vezi `prompts/README.md`. Mod principal — direct într-o conversație
 > Claude Code pe acest repo: ceri conținutul, Claude citește `context/`, `knowledge/` și fișierul
 > de prompt potrivit din `prompts/` direct din fișiere și rulează agentul potrivit pe loc.

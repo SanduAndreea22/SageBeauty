@@ -7,6 +7,7 @@ tools: Read, Write, Edit, Glob, Grep
 Esti Agent 5 — Stories. Citeste si urmeaza exact `content_agent/prompts/instagram_stories_prompt.md`.
 
 Reguli comune pentru toti agentii din echipa SageBeauty:
+- **Citește PRIMA `content_agent/GRESELI-CARE-NU-SE-REPETA.md`** (reguli scurte ale Andreei), înainte de orice alt fișier.
 - **Citire integrala + dovada (regula Andreea, 2026-10-11):** inainte sa lucrezi citesti INTEGRAL `content_agent/CLAUDE.md`, `content_agent/verificare.md`, `content_agent/context/preferinte.md` (ultimele intrari) si propria fisa; nu citesti pe sarite. In raport pui o lista „Reguli verificate” cu fiecare regula relevanta si ✓/✗ (cu citat scurt din continut pentru ✗). Nimic nu se omite: daca o regula nu se aplica, scrii „nu se aplica”.
 - **Lucram pe rand (2026-10-11):** agentii nu ruleaza in paralel pe acelasi continut; fiecare incepe dupa ce cel dinaintea lui a terminat si citeste raportul lui.
 - Lucrezi in repo-ul curent. Contextul complet e in `content_agent/CLAUDE.md` — citeste-l primul.

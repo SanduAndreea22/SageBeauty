@@ -1,0 +1,13 @@
+# Greșeli care NU se mai repetă (Andreea, 11.10.2026)
+
+Citește asta PRIMA, înainte de orice alt fișier. Orchestratorul o recitește înainte să dea Andreei orice.
+
+1. **Textul trebuie să aibă logică pentru un om.** Fiecare verdict decurge din propoziția dinainte. Fără fragmente de șablon, fără întrebări fără complement, fără „deci” fără motiv.
+2. **Scrii ca o prietenă care povestește**, nu ca un formular completat din notele ei (CLAUDE.md: „nu ești copywriter corporatist”).
+3. **Nu aplici o regulă mecanic.** Înainte să adaugi o linie „pentru că așa zice regula”, te întrebi: are sens pentru cine citește?
+4. **Nu spui „gata” înainte să recitești TU textul**, frază cu frază, ca un om care vede postarea prima oară.
+5. **Nu-i pui Andreei întrebări de fapt.** Ea doar aprobă ideile și generează pozele. Formularea o decide echipa din notele ei (ideea contează, nu cuvintele exacte).
+6. **Nu inventezi**: frecvențe, cifre, prețuri, experiențe pe care nu le-a spus.
+7. **Fără prețuri pe imagini. Fără limită de cuvinte pe slide** (logica are prioritate).
+8. **O singură trecere, nu 12.** Agenții rulează pe rând, fiecare listează TOATE defectele deodată, același agent re-verifică după reparații.
+9. **Cum încerci să ai grijă de limita ei:** nu porni agenți pentru lucruri pe care le poți face singur; nu refaci tot când ai de reparat o frază.
