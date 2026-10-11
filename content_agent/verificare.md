@@ -83,7 +83,7 @@ Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa t
 - [ ] **Verificabil:** nicio promisiune absoluta („garantat”, „cel mai bun”, „mereu”) fara sustinere in `knowledge/`; nimic exagerat.
 - [ ] **CTA:** ultimul slide are un CTA clar, potrivit cu ce a promis caruselul.
 - [ ] **Argumentul se ține (2026-10-11):** fiecare verdict decurge din propoziții anterioare; fraze întregi, în română vorbită, fără fragmente de șablon, fără întrebări fără complement, fără sensuri duble. Rolul echipei = creatori de conținut, nu generatori de text.
-- [ ] **Lungime:** maximum ~30 de cuvinte pe slide (test: citibil in 2-3 secunde); peste = se taie. Numaratoarea se verifica si in fisier (cifrele din continut = cele reale).
+- [ ] **Lungime (2026-10-11, Andreea):** NU mai exista limita de cuvinte pe slide. Logica are prioritate: textul e cat are nevoie ca motivul sa se vada. Se taie doar ce nu adauga nimic (repetari), nu ca sa intre intr-un numar; slide-ul ramane lizibil pe telefon.
 
 ## 4. Poza / portret
 
