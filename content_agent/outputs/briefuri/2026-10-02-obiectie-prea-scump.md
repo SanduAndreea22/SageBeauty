@@ -1,3 +1,5 @@
+> **[ÎNLOCUIT / ISTORIC — 2026-10-11]** Acest brief (v3) descrie varianta veche (5 slide-uri, toner/Pink Dew, Terre de Mars ca re-hook). Versiunea curentă a caruselului e în `outputs/carusele/2026-10-08-obiectie-prea-scump.md` (runda 6, 8 slide-uri), cu hook-ul ales de director H1 și deciziile din 11.10 (MUP rămâne, Terre de Mars = „nu neapărat”, „prea scump” iese primul). Pentru conținut urmează fișierul caruselului, nu acest brief.
+
 # Brief: „E prea scump pentru ce face?” (Pilonul V, obiecții) — 2026-10-02 (v3 final, după toate răspunsurile Andreei din 02.10)
 
 > Flux: **director → executant (Agent 4, carusel, `prompts/instagram_carousel_prompt.md`) → verificator → corector-logica → aviz final director**.
