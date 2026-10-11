@@ -174,7 +174,7 @@ Alt text (câte unul pe imagine):
 - MUP: „accesibil” → 30.09; „Alternez cu Rare Beauty” → 02.10; „La mine, la căldură apare sebum” → 25.09 (r. 66).
 - Teza („Prețul spune: cât costă / Eu pun două întrebări: …”, „Apoi decid dacă îl recumpăr”), caption-urile → **teza echipei, DECIS DE ECHIPA (delegat de Andreea, 11.10)**.
 - Hook (H1), „Cu exemple din produsele mele”, întrebarea „Ce machiaj ai recumpărat de mai multe ori?”, „Scrie-mi în comentarii”, limita de ten pe slide 8, melodia, haina corai-somon → DECIS DE ECHIPA (delegat de Andreea, 11.10).
-- Neconfirmat și lăsat nemarcat pe imagine: „din cele scumpe” la YSL nu are preț în knowledge (premisa ei, 02.10: machiajul ei e în mare parte scump); fără sumă pe imagine.
+- Neconfirmat și lăsat nemarcat pe imagine: „din cele scumpe” la YSL: ACUM SURSAT — Andreea, 11.10: a plătit 350 lei (knowledge/produse_incercate.md); fără sumă pe imagine.
 
 **Numărători runda 9 (cuvinte pe imagine; „1.”, „2.”, „—” și „→” nu se numără; cuvintele cu cratimă = unul):** slide 1 = 8+5+7 = 20; slide 2 = 7+4+7+9 = 27; slide 3 = 6+7+8+3 = 24; slide 4 = 6+5+9+3+5 = 28; slide 5 = 6+7+8+6 = 27; slide 6 = 6+5+11+5 = 27; slide 7 = 2+2+4+6+5 = 19; slide 8 = 8+3+8 = 19.
 

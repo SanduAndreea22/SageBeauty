@@ -222,6 +222,8 @@ Terre de Mars (review deja scris mai sus si pe Glow Diary).
 
 ## YSL Skin Affair Soft Glow Cushion Foundation, LN1 — parerea completa (Andreea, 2026-09-29)
 
+- **Preț plătit (Andreea, 2026-10-11): 350 lei** pentru YSL Skin Affair cushion. [F] Sursă: mesajul ei. Susține „din cele scumpe”; pe imagine nu apare suma (nu s-a cerut).
+
 Poze: `knowledge/poze/ysl-skin-affair-cushion-capac.jpg` (capacul roz matlasat cu logo auriu),
 `knowledge/poze/ysl-skin-affair-cushion-eticheta-ln1.jpg` (eticheta: „YSL Skin Affair Soft Glow Cushion Foundation LN1”).
 
