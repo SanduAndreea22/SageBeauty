@@ -11,4 +11,4 @@ Citește asta PRIMA, înainte de orice alt fișier. Orchestratorul o recitește 
 7. **Fără prețuri pe imagini. Fără limită de cuvinte pe slide** (logica are prioritate).
 8. **O singură trecere, nu 12.** Agenții rulează pe rând, fiecare listează TOATE defectele deodată, același agent re-verifică după reparații.
 9. **Cum încerci să ai grijă de limita ei:** nu porni agenți pentru lucruri pe care le poți face singur; nu refaci tot când ai de reparat o frază.
-10. **Fără „Urmează…” / „în slide-ul următor” pe imagini** (Andreea, 11.10: nu face nimeni asta). Doar săgeata „→” sau nimic. Motivul de swipe vine din conținut, nu dintr-un anunț.
+10. **Fără „Urmează…” / „în slide-ul următor” pe imagini** (Andreea, 11.10: nu face nimeni asta). Doar săgeata „→” sau nimic. Regula de retenție înseamnă: caruselul e atât de interesant încât cineva vrea să vadă TOATE pozele; interesul vine din conținut, nu din anunțuri scrise pe imagine.
