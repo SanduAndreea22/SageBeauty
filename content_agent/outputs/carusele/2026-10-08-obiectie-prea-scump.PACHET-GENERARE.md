@@ -9,7 +9,7 @@ Sursa: `2026-10-08-obiectie-prea-scump.md` (prompturile și textele de pe imagin
 | 1 | DE REGENERAT | banda de jos: „Întrebările mele: cât folosesc un produs? Ce observ pe piele?” (criteriul ei „Cât” revine) |
 | 2 | DE REGENERAT | fără „1./2./Verdict”; titlu cu „350 lei”; două propoziții întregi: „Îl folosesc ocazional, când vreau un machiaj mai sofisticat.” + „Când îl pun, pe piele arată luminos, dar nu pare gras, deci îl recumpăr.” |
 | 3 | DE REGENERAT | două propoziții: „Îl alternez cu fondul MUP.” + „Pe tenul meu gras nu crapă și e hidratant, așa că îl recumpăr.” |
-| 4 | DE REGENERAT | „Nu îl folosesc mereu, mai des alte concealere.” + „Când îl pun, pe piele nu apare sebum, deci îl recumpăr.”; teaserul „Urmează un fond mai accesibil →” rămâne |
+| 4 | DE REGENERAT | „Nu îl folosesc mereu: nu se potrivește cu fondul MUP.” + „Altfel e hidratant, nu apare sebum, deci îl recumpăr.”; teaserul „Urmează un fond mai accesibil →” rămâne |
 | 5 | DE REGENERAT | „Îl alternez cu Rare Beauty.” + „La căldură apare sebum, dar când e frig rezistă, deci îl recumpăr pentru zilele reci.” |
 | 6 | DE REGENERAT | „Îl folosesc mai ales pentru experiența senzorială.” + „Pe piele nu observ un rezultat, îmi plac doar mirosul și spuma, deci nu l-aș recumpăra neapărat.” |
 | 7 | DE REGENERAT (text schimbat) | concluzia ca argument: „Scump sau accesibil, prețul spune doar cât costă.” / „Eu pun două întrebări: cât folosesc un produs și ce observ pe piele.” / „Întrebările astea decid dacă recumpăr, nu prețul.”; scena rămâne aceeași (blat gol, două jumătăți) |
@@ -19,7 +19,7 @@ Sursa: `2026-10-08-obiectie-prea-scump.md` (prompturile și textele de pe imagin
 
 **Singurul preț de pe imagini:** „350 lei” pe imaginea 2 (prețul plătit de tine pentru YSL, 11.10). Nu pune alt preț.
 
-**Cuvinte pe imagine (numărate în R10; „—” și „→” nu se numără):** 1 = 23, 2 = 29, 3 = 24, 4 = 30, 5 = 26, 6 = 30, 7 = 28, 8 = 20.
+**Cuvinte pe imagine (numărate în R10; „—” și „→” nu se numără):** 1 = 23, 2 = 29, 3 = 24, 4 = 29, 5 = 26, 6 = 30, 7 = 28, 8 = 20.
 
 **Cum folosești:**
 1. Pentru fiecare imagine deschizi o conversație NOUĂ în ChatGPT.
@@ -89,10 +89,10 @@ Păstrează EXACT un singur produs din fotografie: fondul Rare Beauty, sticla î
 **Prompt:**
 
 ```
-Păstrează EXACT produsul din fotografie: concealerul Estée Lauder Double Wear, tub transparent dreptunghiular cu capac plat auriu-șampanie lucios, produs crem foarte deschis vizibil prin corp și scrisul „ESTĒE LAUDER”, „Double Wear”, „Stay-in-Place Concealer”, „Correcteur anti-cernes”, cu aceeași formă, culori, poziție (în diagonală, văzut de sus) și același scris, fără să adaugi sau să schimbi nimic. Schimbă DOAR fundalul: scoate prosopul gri și așază concealerul pe un blat de lemn de tei foarte deschis, mat, cu lumină caldă de fereastră. O singură imagine, nu un colaj, vertical 4:5, realism, fără mâini, fără alte produse, fără urme de produs pe blat, fără nuanță, cod sau număr pe ambalaj (nu scrie „1N”). Adaugă în treimea de sus, în română, cu diacritice (ș și ț cu virgulă, nu sedilă; verifică în „deși” și „duș”), sans-serif, maro-roșcat închis, aliniat la stânga: "Concealer Estée Lauder — din cele scumpe" îngroșat, tot titlul în același font; dedesubt, mai subțire, două propoziții pe rânduri separate: "Nu îl folosesc mereu, mai des alte concealere." și "Când îl pun, pe piele nu apare sebum, deci îl recumpăr." (în a doua propoziție, doar "deci îl recumpăr." în terracotta); ultimul rând îngroșat, terracotta: "Urmează un fond mai accesibil →". Fără alt text, cifră, notă, stea sau preț. Textul nu acoperă produsul, maximum o treime din imagine.
+Păstrează EXACT produsul din fotografie: concealerul Estée Lauder Double Wear, tub transparent dreptunghiular cu capac plat auriu-șampanie lucios, produs crem foarte deschis vizibil prin corp și scrisul „ESTĒE LAUDER”, „Double Wear”, „Stay-in-Place Concealer”, „Correcteur anti-cernes”, cu aceeași formă, culori, poziție (în diagonală, văzut de sus) și același scris, fără să adaugi sau să schimbi nimic. Schimbă DOAR fundalul: scoate prosopul gri și așază concealerul pe un blat de lemn de tei foarte deschis, mat, cu lumină caldă de fereastră. O singură imagine, nu un colaj, vertical 4:5, realism, fără mâini, fără alte produse, fără urme de produs pe blat, fără nuanță, cod sau număr pe ambalaj (nu scrie „1N”). Adaugă în treimea de sus, în română, cu diacritice (ș și ț cu virgulă, nu sedilă; verifică în „deși” și „duș”), sans-serif, maro-roșcat închis, aliniat la stânga: "Concealer Estée Lauder — din cele scumpe" îngroșat, tot titlul în același font; dedesubt, mai subțire, două propoziții pe rânduri separate: "Nu îl folosesc mereu: nu se potrivește cu fondul MUP." și "Altfel e hidratant, nu apare sebum, deci îl recumpăr." (în a doua propoziție, doar "deci îl recumpăr." în terracotta); ultimul rând îngroșat, terracotta: "Urmează un fond mai accesibil →". Fără alt text, cifră, notă, stea sau preț. Textul nu acoperă produsul, maximum o treime din imagine.
 ```
 
-**Text pe imagine (30 de cuvinte):** „Concealer Estée Lauder — din cele scumpe" / „Nu îl folosesc mereu, mai des alte concealere." / „Când îl pun, pe piele nu apare sebum, deci îl recumpăr." / „Urmează un fond mai accesibil →"
+**Text pe imagine (29 de cuvinte):** „Concealer Estée Lauder — din cele scumpe" / „Nu îl folosesc mereu: nu se potrivește cu fondul MUP." / „Altfel e hidratant, nu apare sebum, deci îl recumpăr." / „Urmează un fond mai accesibil →"
 
 **După generare verifică:** scrisul de pe ambalaj („ESTĒE LAUDER", „Double Wear") corect și fără „1N" sau alt cod; fără prosop gri, fără urme pe blat.
 
