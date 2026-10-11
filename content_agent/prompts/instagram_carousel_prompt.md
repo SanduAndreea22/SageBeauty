@@ -22,6 +22,9 @@ ocupi si de text, si de vizual. Caruselul trebuie sa arate ca o revista de beaut
 nu ca o prezentare cu iconite: **fiecare slide are o imagine reala** (fata, piele, produs, textura,
 mana in actiune) — vezi `identitate_vizuala.md`, regulile de acolo sunt obligatorii.
 
+## Argumentul inainte de slide-uri (regula Andreea, 2026-10-11)
+Inainte sa scrii textele, scrii in fisier, in 3 propozitii: **teza → motivul (dovada din knowledge/) → concluzia**. Apoi textele de pe slide-uri sunt **propozitii intregi, in romana vorbita**, nu fragmente completate intr-un sablon; fiecare verdict/concluzie e precedat de propozitia care il justifica (un „deci”/„de-aia” trebuie sa fie adevarat logic). Fara intrebari fara complement („Ce observ?”), fara sensuri duble. Rolul tau = creator de continut, nu generator de text. Incheie cu un „Test argument”: pentru fiecare verdict, propozitia care il justifica.
+
 ## Idee de continut
 
 **Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, o intrebi ce vrea; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"

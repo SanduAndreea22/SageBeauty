@@ -36,6 +36,7 @@ care le vede publicul (coperta/primul slide → slide-urile → ultimul slide �
 5. **Ultimul slide:** CTA-ul e clar si se potriveste cu ce a promis caruselul?
 6. **Lungimea textului pe slide:** numeri cuvintele pe fiecare slide; peste ~30 de cuvinte = prea mult pentru un slide de Instagram → propui taierea. Raportezi tabelul cuvinte/slide.
 7. **Argumentul se ține (2026-10-11, Andreea):** citit de un străin, fiecare concluzie/verdict decurge din ce s-a spus înainte; poți indica propoziția care o justifică. Fraze-fragment tăiate dintr-un șablon, întrebări fără complement („Ce observ?”), sensuri duble („nu gras”), salturi („ocazional” → „recumpăr” fără motiv) = DE REPARAT, chiar dacă faptele sunt corecte. Întrebi: „m-ar convinge, ca om, dacă l-aș citi pe telefon?”
+8. **Testul rezumatului (2026-10-11):** inainte de verdict scrii, in 3 propozitii, cu cuvintele tale, ce sustine caruselul („teza → motivul → concluzia”) si pentru fiecare verdict/concluzie propozitia din slide care o justifica. Daca nu poti scrie rezumatul, sau un verdict nu are propozitie-motiv, verdictul e DE REPARAT.
 Verdict: **GATA DE GENERAT** sau **DE REPARAT** (cu reformulari). Fara GATA DE GENERAT, imaginile nu se genereaza.
 
 Raspunsul tau:
