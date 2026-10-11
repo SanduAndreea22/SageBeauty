@@ -1,4 +1,4 @@
-# Pachet de generare (RUNDA 10) — „Înainte să zici «prea scump», pune-ți două întrebări.” (8 imagini)
+# Pachet de generare (RUNDA 11) — „Înainte să zici «prea scump», pune-ți două întrebări.” (8 imagini)
 
 Sursa: `2026-10-08-obiectie-prea-scump.md` (prompturile și textele de pe imagini sunt copiate neschimbat de acolo; runda 10, 11.10, la plângerea Andreei că frazele nu aveau logică clară).
 
