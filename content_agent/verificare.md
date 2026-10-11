@@ -65,7 +65,7 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
       rezumatul are titlu; intrebarea finala numeste exact la ce raspunzi. Test: coperta + ultimul
       slide se inteleg singure. *(2026-09-23: "Care dintre ele e a ta?" — neclar.)*
 - [ ] **Retentie (2026-09-24; profilul 2026-10-06: retentia = context, nu obiectiv):** slide-ul 2 da un raspuns util complet + un motiv de swipe; intrebarea
-      pentru comentarii apare si pe coperta sau pe slide-ul 2. *(Raport: 2.1 / 8 slide-uri vazute pe
+      pentru comentarii apare si pe coperta sau pe slide-ul 2 **doar daca se leaga natural de continut** (Andreea, 2026-10-11: un „la final te intreb…” pe coperta a fost redundant si a creat o intrebare in plus; nu se adauga mecanic); altfel ramane pe ultimul slide si in caption. *(Raport: 2.1 / 8 slide-uri vazute pe
       TikTok, 0 comentarii.)*
 - [ ] Fiecare slide are o imagine reala (fata, piele, produs, textura, mana) — niciun slide cu
       iconita pe fundal plat. *(2026-09-23: v1 "nu e asa wow".)*
