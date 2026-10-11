@@ -73,6 +73,17 @@ poate respecta, ce anume si de ce (ex: "nu am parerea ta despre X → am lasat [
 - [ ] Fiecare prompt de imagine: "o singura imagine, nu colaj", 4:5, realism, "nu schimba
       trasaturile fetei" cand apare fata.
 
+## 3b. Textul caruselului, inainte de generarea imaginilor (cerere Andreea, 2026-10-11)
+
+Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa timp; textul se repara ieftin). Analiza o face `corector-logica` pe 6 criterii, slide cu slide (fisa lui), verdict GATA DE GENERAT / DE REPARAT:
+
+- [ ] **Flux:** fiecare slide continua ideea anterioara; fara salturi, repetari sau informatii lipsa.
+- [ ] **Hook:** promisiunea din primul slide e sustinuta de restul caruselului.
+- [ ] **Coerenta:** fara contradictii sau cifre care nu se potrivesc (slide, caption, TikTok, alt text).
+- [ ] **Verificabil:** nicio promisiune absoluta („garantat”, „cel mai bun”, „mereu”) fara sustinere in `knowledge/`; nimic exagerat.
+- [ ] **CTA:** ultimul slide are un CTA clar, potrivit cu ce a promis caruselul.
+- [ ] **Lungime:** maximum ~30 de cuvinte pe slide (test: citibil in 2-3 secunde); peste = se taie. Numaratoarea se verifica si in fisier (cifrele din continut = cele reale).
+
 ## 4. Poza / portret
 
 - [ ] 4:5 pentru feed (9:16 doar la Stories/Reels). *(2026-09-22.)*
