@@ -1,0 +1,145 @@
+# Pachet de generare — „Înainte să zici «prea scump», pune-ți două întrebări.” (8 imagini)
+
+Sursa: `2026-10-08-obiectie-prea-scump.md` (prompturile sunt copiate neschimbat de acolo).
+
+**Cum folosești:**
+1. Pentru fiecare imagine deschizi o conversație NOUĂ în ChatGPT.
+2. Încarci poza indicată (la imaginea 7 nu încarci nimic).
+3. Copiezi promptul din bloc, un prompt, o imagine.
+4. Trimite-mi imaginile în ordine (1 până la 8).
+5. Dacă iese greșit, trimite-mi-o și îți dau linia de corecție.
+
+Poze din `content_agent/knowledge/poze/`.
+
+---
+
+## IMAGINEA 1 (copertă)
+
+**Încarci:** `andreea-referinta-fata.jpg` (doar fața și părul)
+
+**Prompt:**
+
+```
+Păstrează exact trăsăturile femeii din fotografia de referință încărcată. Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din poză DOAR fața și părul; ignoră bluza și fundalul din poză.
+O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Prim-plan de la piept în sus cu aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, cu fire individuale vizibile. Stă ușor în lateral față de cameră, cu privirea directă spre obiectiv, o sprânceană foarte ușor ridicată, un zâmbet mic, ca și cum cântărește o întrebare. Poartă o bluză din bumbac corai-somon, cu mâneci ușor bufante și decolteu rotund. Machiaj discret, natural, fără eyeliner, gene cu puțină mascara, sprâncene aranjate natural, buze în culoarea lor naturală. Piele reală: pori vizibili pe nas și pe obraji, mici imperfecțiuni, nuanțe naturale, ușoară asimetrie, fără aspect airbrushed sau plastic. Nu ține nimic în mână, niciun produs în cadru. Lumină naturală caldă de fereastră, din stânga, umbre moi. Fundal: perete neted, crem-bej cald, mat, fără obiecte. Tonuri: crem-bej, corai-somon, piersică pal doar în nuanța naturală a pielii, accent terracotta la text; aspect de viață reală, nu de reclamă. Fața ocupă jumătatea de jos a cadrului; treimea de sus e perete liniștit, liber pentru text.
+Text în imagine, exact, cu diacritice (ș și ț cu virguliță, nu cu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis, pe două rânduri (o singură propoziție): "Înainte să zici „prea scump”," și "pune-ți două întrebări." Cuvintele "prea scump" sunt în terracotta. Imediat sub el, mai subțire, maro-roșcat închis: "Cu exemple din machiajul meu." În partea de jos, mic, într-o bandă îngustă semitransparentă crem, cu text maro-roșcat închis: "Ce machiaj ai recumpărat de mai multe ori?". Nu scrie niciun alt cuvânt, cifră, logo sau semn în imagine. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
+```
+
+**Text pe imagine:** „Înainte să zici «prea scump», pune-ți două întrebări." / „Cu exemple din machiajul meu." / (jos, în bandă) „Ce machiaj ai recumpărat de mai multe ori?"
+
+**După generare verifică:** o singură față (a ta), bluza corai-somon, nimic în mână; scrisul exact, cu ș/ț cu virguliță, fără alte cuvinte.
+
+---
+
+## IMAGINEA 2 (YSL cushion)
+
+**Încarci:** `ysl-skin-affair-cushion-deschis-curat.webp`
+
+**Prompt:**
+
+```
+Păstrează EXACT produsul din fotografie: cushion-ul YSL deschis, cu baza aurie, capacul negru cu pufuleț și bandă neagră cu logo auriu „YSL”, oglinda cu ramă aurie și buretele bej-auriu într-un inel negru, cu aceleași forme, culori, poziție (unghi 3/4, ca în poză) și același scris, fără să adaugi sau să schimbi nimic (niciun capac roz, nimic roz). Schimbă DOAR fundalul: scoate marmura gri și discul alb și așază produsul pe un blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat și lumină caldă de fereastră. O singură imagine, nu un colaj, vertical 4:5, realism, fără mâini, fără alte produse, fără alte coduri sau texte pe ambalaj. Adaugă în treimea de sus, în română, cu diacritice (ș, ț cu virguliță), sans-serif, maro-roșcat închis, aliniat la stânga: "YSL Skin Affair cushion, scump" îngroșat; dedesubt, mai subțire: "Cât îl folosesc? Ocazional.", "Ce observ? Luminos, nu gras, la mine.", "Verdict: îl recumpăr, pentru ocazii." (verdictul în terracotta); ultimul rând îngroșat, terracotta: "Urmează fondul Rare Beauty →". Fără alt text, cifră, notă, stea sau preț. Textul nu acoperă produsul și ocupă maximum o treime din imagine.
+```
+
+**Text pe imagine:** „YSL Skin Affair cushion, scump" / „Cât îl folosesc? Ocazional." / „Ce observ? Luminos, nu gras, la mine." / „Verdict: îl recumpăr, pentru ocazii." / „Urmează fondul Rare Beauty →"
+
+**După generare verifică:** cushion-ul deschis, interior negru-auriu, nimic roz și niciun capac roz; logo „YSL” corect, fără alte texte pe ambalaj.
+
+---
+
+## IMAGINEA 3 (fond Rare Beauty)
+
+**Încarci:** `glow/2026-09-30-glow-produse-01.jpg` (DOAR fondul Rare Beauty, sticla înaltă din stânga)
+
+**Prompt:**
+
+```
+Păstrează EXACT un singur produs din fotografie: fondul Rare Beauty, sticla înaltă din stânga, cu corp mat înghețat bej-gri deschis, pompă cu capac crem-bej și „Rare Beauty” pe verticală pe corp, cu aceleași forme, culori, poziție (în picioare, frontal, ca în poză) și același scris, fără să adaugi sau să schimbi nimic. Schimbă DOAR fundalul: scoate celelalte patru produse, fața de masă cu triunghiuri verzi și peretele mov și așază fondul, singur, pe un blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat și lumină caldă de fereastră. O singură imagine, nu un colaj, vertical 4:5, realism, fără mâini, fără alte coduri sau texte pe ambalaj. Adaugă în treimea de sus, în română, cu diacritice, sans-serif, maro-roșcat închis, aliniat la stânga: "Fond Rare Beauty, scump" îngroșat; dedesubt: "Cât îl folosesc? Alternez cu alt fond.", "Ce observ? La mine: nu crapă, e hidratant.", "Verdict: îl recumpăr." (terracotta); ultimul rând îngroșat, terracotta: "Urmează concealerul →". Fără alt text, cifră, notă, stea sau preț. Textul nu acoperă produsul, maximum o treime din imagine.
+```
+
+**Text pe imagine:** „Fond Rare Beauty, scump" / „Cât îl folosesc? Alternez cu alt fond." / „Ce observ? La mine: nu crapă, e hidratant." / „Verdict: îl recumpăr." / „Urmează concealerul →"
+
+**După generare verifică:** un singur produs (nu apar celelalte patru); „Rare Beauty" scris corect pe verticală pe corp.
+
+---
+
+## IMAGINEA 4 (concealer Estée Lauder Double Wear)
+
+**Încarci:** `2026-10-02-estee-double-wear-concealer.jpg` (concealer-ul; nu prosopul gri)
+
+**Prompt:**
+
+```
+Păstrează EXACT produsul din fotografie: concealerul Estée Lauder Double Wear, tub transparent dreptunghiular cu capac plat auriu-șampanie lucios, produs crem foarte deschis vizibil prin corp și scrisul „ESTĒE LAUDER”, „Double Wear”, „Stay-in-Place Concealer”, „Correcteur anti-cernes”, cu aceeași formă, culori, poziție (în diagonală, văzut de sus) și același scris, fără să adaugi sau să schimbi nimic. Schimbă DOAR fundalul: scoate prosopul gri și așază concealerul pe un blat de lemn de tei foarte deschis, mat, cu lumină caldă de fereastră. O singură imagine, nu un colaj, vertical 4:5, realism, fără mâini, fără alte produse, fără urme de produs pe blat, fără nuanță, cod sau număr pe ambalaj (nu scrie „1N”). Adaugă în treimea de sus, în română, cu diacritice, sans-serif, maro-roșcat închis, aliniat la stânga: "Concealer Estée Lauder, scump" îngroșat; dedesubt: "Cât îl folosesc? Nu mereu.", "Ce observ? La mine, cu el nu apare sebum.", "Verdict: îl recumpăr, deși nu mereu." (terracotta); ultimul rând îngroșat, terracotta: "Urmează un fond mai accesibil →". Fără alt text, cifră, notă, stea sau preț. Textul nu acoperă produsul, maximum o treime din imagine.
+```
+
+**Text pe imagine:** „Concealer Estée Lauder, scump" / „Cât îl folosesc? Nu mereu." / „Ce observ? La mine, cu el nu apare sebum." / „Verdict: îl recumpăr, deși nu mereu." / „Urmează un fond mai accesibil →"
+
+**După generare verifică:** scrisul de pe ambalaj („ESTĒE LAUDER", „Double Wear") corect și fără „1N" sau alt cod; fără prosop gri, fără urme pe blat.
+
+---
+
+## IMAGINEA 5 (fond MUP)
+
+**Încarci:** `2026-10-02-mup-liquid-waterproof-foundation.jpg` (DOAR flaconul MUP; nu mâna, nu fundalul)
+
+**Prompt:**
+
+```
+Păstrează EXACT produsul din fotografie: fondul de ten MUP Liquid Waterproof Foundation, flacon cu pompă neagră, corp transparent prin care se vede fondul bej-auriu, logo „MUP”, „LIQUID WATER PROOF FOUNDATION”, bază neagră cu „PROFESSIONAL SERIES” și „30ml”, cu aceleași forme, culori, același scris și aceeași poziție verticală, pompa în sus, fără să adaugi sau să schimbi nimic. Schimbă DOAR fundalul: scoate mâna, marmura, obiectele și pijamaua și așază flaconul, singur, pe un blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat și lumină caldă de fereastră. O singură imagine, nu un colaj, vertical 4:5, realism, fără mâini, fără alte produse, fără nuanță, cod sau număr pe ambalaj (nu scrie „2 NBW”). Adaugă în treimea de sus și în dreapta, în română, cu diacritice, sans-serif, maro-roșcat închis, aliniat la stânga: "Fond MUP, accesibil" îngroșat; dedesubt: "Cât îl folosesc? Alternez cu Rare Beauty.", "Ce observ? La mine, la căldură apare sebum.", "Verdict: îl recumpăr." (terracotta); ultimul rând îngroșat, terracotta: "Urmează unul care nu e machiaj →". Fără alt text, cifră, notă, stea sau preț. Textul nu acoperă produsul, maximum o treime din imagine.
+```
+
+**Text pe imagine:** „Fond MUP, accesibil" / „Cât îl folosesc? Alternez cu Rare Beauty." / „Ce observ? La mine, la căldură apare sebum." / „Verdict: îl recumpăr." / „Urmează unul care nu e machiaj →"
+
+**După generare verifică:** flaconul vertical, pompa în sus, fără mână; scrisul de pe ambalaj („MUP", „PROFESSIONAL SERIES", „30ml") corect și fără „2 NBW".
+
+---
+
+## IMAGINEA 6 (gel de duș Terre de Mars)
+
+**Încarci:** `relax/2026-09-30-baie-produse-corp.jpg` (DOAR tubul alb Terre de Mars, stânga în poză)
+
+**Prompt:**
+
+```
+Păstrează EXACT un singur produs din fotografie: tubul alb Terre de Mars (stânga în poză), cu capac negru, scrisul „TERRE DE MARS”, „008”, „GEL NETTOYANT CORPOREL REDDITION / BODY CLEANSER”, sigla COSMOS ORGANIC și „150 ML”, cu aceleași forme, culori, același scris și aceeași poziție (culcat pe blat, văzut de sus, capacul negru în jos), fără să adaugi sau să schimbi nimic. Schimbă DOAR fundalul: scoate punga Frank Body, tubul Summer Fridays, sticlele, chiuveta și podeaua și lasă tubul, singur, pe un blat de lemn de tei foarte deschis, mat, cu lumină caldă de fereastră. O singură imagine, nu un colaj, vertical 4:5, realism, fără mâini, fără alte produse, fără alte coduri sau texte pe ambalaj. Adaugă în treimea de sus, în română, cu diacritice, sans-serif, maro-roșcat închis, aliniat la stânga: "Terre de Mars, gel de duș" îngroșat; dedesubt: "Cât îl folosesc? Cu plăcere.", "Ce observ? Nu rezultat vizibil, ci experiență senzorială.", "Verdict: nu neapărat îl recumpăr." (terracotta). Fără alt text, cifră, notă, stea sau preț. Textul nu acoperă produsul, maximum o treime din imagine.
+```
+
+**Text pe imagine:** „Terre de Mars, gel de duș" / „Cât îl folosesc? Cu plăcere." / „Ce observ? Nu rezultat vizibil, ci experiență senzorială." / „Verdict: nu neapărat îl recumpăr."
+
+**După generare verifică:** doar tubul alb Terre de Mars, culcat pe blat, văzut de sus (nu în picioare); scrisul de pe ambalaj corect, fără alte produse.
+
+---
+
+## IMAGINEA 7 (Prețul spune / Eu pun două întrebări)
+
+**Încarci:** nimic (scenă fără produse și fără față)
+
+**Prompt:**
+
+```
+O singură imagine verticală 4:5, impartită vertical în două jumătăți egale (nu un colaj cu mai multe casete, ci o singură fotografie cu o linie fină la mijloc). Fotografie ultrarealistă, nu generată vizibil de AI. Același blat de lemn de tei foarte deschis, mat, văzut ușor de sus, gol, fără produse, fără mâini, fără obiecte, cu perete crem-bej cald estompat în fundal. Jumătatea stângă: lumină neutră, mai rece, plată; jumătatea dreaptă: aceeași scenă cu lumină naturală caldă de fereastră, umbre moi. Jumătatea de sus a fiecărei părți rămâne liberă pentru text.
+Text în imagine, exact, cu diacritice (ș, ț cu virguliță), font sans-serif, maro-roșcat închis: sus pe stânga, îngroșat: "Prețul spune:" și dedesubt, mai subțire: "cât costă."; sus pe dreapta, îngroșat, terracotta: "Eu pun două întrebări:" și dedesubt, mai subțire: "cât îl folosesc și ce observ."; jos, peste ambele jumătăți, mic, într-o bandă îngustă semitransparentă crem: "Apoi decid dacă îl recumpăr." Fără alt text, cifră, logo, preț sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+```
+
+**Text pe imagine:** stânga „Prețul spune:" / „cât costă." — dreapta „Eu pun două întrebări:" / „cât îl folosesc și ce observ." — jos, în bandă „Apoi decid dacă îl recumpăr."
+
+**După generare verifică:** blat gol, fără produse sau mâini, o singură imagine împărțită în două (nu două casete); textul exact, fără preț.
+
+---
+
+## IMAGINEA 8 (întrebarea finală)
+
+**Încarci:** `andreea-referinta-fata.jpg` (doar fața și părul)
+
+**Prompt:**
+
+```
+Păstrează exact trăsăturile femeii din fotografia de referință încărcată. Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din poză DOAR fața și părul; ignoră bluza și fundalul din poză.
+O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Cadru mediu, de la talie în sus: aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, așezată relaxat pe canapea, cu capul ușor înclinat, privind spre cameră cu un zâmbet cald, complice. Poartă aceeași bluză din bumbac corai-somon, cu mâneci ușor bufante. Mâinile rămân în afara cadrului, nimic în mână, niciun produs. Machiaj discret, natural, fără eyeliner, buze naturale. Piele reală: pori vizibili, mici imperfecțiuni, ușoară asimetrie, fără aspect airbrushed sau plastic. Lumină naturală caldă de după-amiază, dintr-o fereastră mare din dreapta, umbre moi. Fundal: perete crem-bej cald și o draperie albă transparentă, foarte estompate, fără obiecte clare. Tonuri: crem-bej, corai-somon, piersică pal doar în nuanța naturală a pielii, accent terracotta la text; aspect de viață reală, nu de reclamă. Femeia ocupă partea din dreapta și mijlocul cadrului; treimea de sus, din stânga, e perete liniștit, liber pentru text.
+Text în imagine, exact, cu diacritice (ș și ț cu virguliță, nu cu sedilă), font sans-serif, în treimea de sus, peste perete, maro-roșcat închis: întrebarea îngroșată, mare, pe două rânduri: "Ce machiaj ai recumpărat" și "de mai multe ori?" ("recumpărat" în terracotta); dedesubt, mai subțire: "Scrie-mi în comentarii."; dedesubt, mic: "Ce spun e valabil pentru tenul meu: gras, deshidratat." Nu scrie niciun alt cuvânt, cifră, notă, stea sau preț în imagine. Textul nu acoperă fața. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+```
+
+**Text pe imagine:** „Ce machiaj ai recumpărat de mai multe ori?" (două rânduri) / „Scrie-mi în comentarii." / „Ce spun e valabil pentru tenul meu: gras, deshidratat."
+
+**După generare verifică:** o singură față (a ta), aceeași bluză corai-somon ca la imaginea 1, mâini și produse în afara cadrului; textul exact, cu ș/ț cu virguliță.
