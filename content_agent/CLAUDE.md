@@ -102,7 +102,7 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 |---|---|
 | Platforme (doar TikTok + Instagram feed) | `CLAUDE.md` (sectiunea „Ce faci”) |
 | Hashtag-uri max 5, emoji 2-3, lungimea caption-ului | `context/tone_of_voice.md` |
-| Nimic inventat / `[DE APROBAT]` / experienta vs fapt | `CLAUDE.md` („Reguli de continut”) |
+| Inventarea (experiente/pareri da; fapte de produs/cifre/preturi nu) | `CLAUDE.md` („Reguli de continut”) |
 | Cine compara imaginile primite | orchestratorul ruleaza `verificator-imagini`, dupa `context/reguli_imagini.md` §5 (`verificator` nu le compara) |
 | Ordinea de prioritate la conflict | `CLAUDE.md` („Prioritate la conflict”); celelalte fisiere doar trimit aici |
 | Caption TikTok (1-2 propozitii) | `context/tone_of_voice.md` („Caption IG” + nota TikTok) |

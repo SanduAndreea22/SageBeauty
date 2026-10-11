@@ -22,7 +22,7 @@ Regulile de aici vin direct din brief-ul initial al Andreei pentru agentii de co
 
 ## Regula comuna tuturor agentilor
 
-**Nu se inventeaza fapte, experiente, pareri sau rezultate.** Daca o postare/reel are nevoie de un detaliu concret despre un produs/rezultat pe care Andreea nu l-a dat, agentul intreaba inainte sa scrie (doar cand Andreea a cerut explicit acel continut; cand ideea o alege agentul, alege alta categorie — vezi `CLAUDE.md`) — sau, cand e doar parerea ei despre un produs, lasa `[PAREREA MEA: ce trebuie completat]` in text. Nu umple golul pe ascuns: o formulare personala propusa de tine se marcheaza `[DE APROBAT]` si o aproba Andreea (regula si limita: `CLAUDE.md`, „Nimic inventat”).
+**Inventarea (Andreea, 2026-10-11: „puteti inventa”):** experientele, parerile si formularile in vocea ei se pot inventa, fara marcaj si fara sa o intrebi. **Nu se inventeaza** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate.
 
 ## Note pe tip de continut
 

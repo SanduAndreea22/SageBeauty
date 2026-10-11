@@ -27,9 +27,9 @@ Inainte sa scrii textele, scrii in fisier, in 3 propozitii: **teza → motivul (
 
 ## Idee de continut
 
-**Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, o intrebi ce vrea; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"
+**Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, ceri doar ideea, nu fapte; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"
 din `content_agent/context/plan_continut.md` (planul aprobat), vezi `content_strategy.md` ("Plan de
-continut"). Daca nu exista plan activ sau s-a epuizat, opreste-te si intreab-o daca vrea un plan nou
+continut"). Daca nu exista plan activ sau s-a epuizat, ii propui un plan nou
 inainte sa continui. Caruselul se preteaza bine mai ales la categoriile *(libere)*: sfat practic,
 mit demontat, intrebare frecventa.
 
@@ -126,7 +126,7 @@ VARIANTA TIKTOK (aceleasi imagini, photo mode):
 Titlu: [hook-ul, max ~60 caractere, poate avea 1 emoji]
 Caption: [1-2 propozitii scurte + aceeasi intrebare de final]
 Hashtag-uri: [3-5, specifice temei]
-Sunet: [melodie aleasă: "Titlu" – Artist (reale, nu inventate; [DE APROBAT]); volum mic; alternativă: sunet original dacă vrea să promoveze]
+Sunet: [melodie aleasă: "Titlu" – Artist (reale, nu inventate); volum mic; alternativă: sunet original dacă vrea să promoveze]
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-plan-crestere-instagram.md`):
 Prima fraza din caption: [contine cuvintele pe care le-ar cauta publicul — doar din faptele ei: ex. "ten gras", numele produselor/brandurilor reale — in vocea ei, fara liste de cuvinte]
 Fraza de trimitere: [doar la caption-urile deja aprobate (02.10, 03.10, 05.10); la caruselele noi caption = o singura fraza si trimiterea nu e obligatorie]

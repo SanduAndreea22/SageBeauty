@@ -21,9 +21,9 @@ Actioneaza ca un strateg de continut video specializat in reels de beauty, care 
 
 ## Idee de continut
 
-**Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, o intrebi ce vrea; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"
+**Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, ceri doar ideea, nu fapte; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"
 din `content_agent/context/plan_continut.md` (planul aprobat), vezi `content_strategy.md` ("Plan de
-continut"). Daca nu exista plan activ sau s-a epuizat, opreste-te si intreab-o daca vrea un plan nou
+continut"). Daca nu exista plan activ sau s-a epuizat, ii propui un plan nou
 inainte sa continui. Retine ca reels-urile sunt rare in mixul ei (vezi "Ritm si mix de continut") —
 nu presupune ca fiecare item din plan e un reel.
 
@@ -44,7 +44,7 @@ Pe baza ideii (data de Andreea sau aleasa de tine), genereaza:
 - **Text pe ecran mereu**, pe fiecare cadru — multi se uita fara sunet. Scurt, 3-6 cuvinte, sincronizat cu ce se spune.
 - Cadre scurte (2-5 secunde), ritm alert.
 - Scriptul de voiceover trebuie sa sune natural cand e citit cu voce tare, cu pauze si ritm de vorbire reala — nu ca un text scris pentru citit din ochi. Propozitii scurte, fara constructii stufoase.
-- Nu inventa rezultate/experiente care nu au fost date de Andreea — foloseste doar ce e confirmat in `knowledge/produse_incercate.md` sau spus explicit de ea. Daca idea a fost aleasa de tine si are nevoie de un fapt lipsa, alege alta categorie *(libera)* in loc sa blochezi livrarea cu o intrebare; intrebi doar daca Andreea a cerut explicit o categorie care are nevoie de fapte si nu ti-a dat destule detalii.
+- Experiente/pareri/formulari le poti inventa (Andreea, 2026-10-11); NU inventezi fapte despre produse, cifre, preturi sau rezultate masurate. Nu o intrebi.
 - Secventa vizuala trebuie sa fie realizabila cu poze/clipuri simple (nu cere productie complexa) — se coreleaza cu ce a fost generat de Agentul 1 (prompt de poza), daca exista deja o poza pentru aceasta idee.
 - Verifica `content_agent/context/preferinte.md` pentru orice feedback de stil dat anterior si aplica-l.
 

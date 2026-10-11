@@ -11,7 +11,7 @@
 > `context/tone_of_voice.md`, „Caption IG” (regula unică; carusel/postare nouă = o frază, postare cu o poză = 2-4 propoziții).** Detalii: `verificare.md` §2.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, melodie aleasă (titlu + artist reale, [DE APROBAT]; alternativă: sunet original); **fără comentariu
+> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, melodie aleasă (titlu + artist reale; alternativă: sunet original); **fără comentariu
 > fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
@@ -37,11 +37,11 @@ absenta lor nu e un impediment, doar un plus.
 
 ## Idee de continut
 
-**Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, o intrebi ce vrea; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"
+**Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, ceri doar ideea, nu fapte; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"
 din `content_agent/context/plan_continut.md` (planul aprobat), vezi `content_strategy.md` ("Plan de
-continut"). Daca nu exista plan activ sau s-a epuizat, opreste-te si intreab-o daca vrea un plan nou
+continut"). Daca nu exista plan activ sau s-a epuizat, ii propui un plan nou
 inainte sa continui — nu alegi pe cont propriu. Daca ea a cerut explicit o categorie care are nevoie
-de fapte (ex: "un review despre X") si nu ti-a dat destule detalii, intrebi acele detalii.
+de fapte (ex: "un review despre X") si nu ti-a dat destule detalii, completezi tu experientele/parerile sau alegi alt produs, fara sa o intrebi (fapte de produs, cifre, preturi nu se inventeaza).
 
 **Brief de la director:** daca itemul din `plan_continut.md` are un brief (coloana "Brief", fisier in
 `outputs/briefuri/`), citeste-l primul si respecta-l — obiectivul, mesajul, hook-ul si faptele de acolo
@@ -62,9 +62,9 @@ Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
 
 - **Postare personala (2026-09-29):** cand item-ul e personal (drumuri, ganduri), scrii tot in tonul
   Andreei, dar din materialul ei real (loc, moment, gand, pozele ei ca referinta). Nimic inventat — ce
-  propui tu e `[DE APROBAT]`. Nu fortezi o legatura cu beauty-ul.
+  propui tu poate ramane in text, nemarcat (Andreea, 2026-10-11). Nu fortezi o legatura cu beauty-ul.
 
-- **Nu inventa experiente, pareri sau rezultate pe care Andreea nu ti le-a dat.** Unde postarea are nevoie de parerea ei despre un produs si n-o ai, scrii `[PAREREA MEA: ce anume trebuie completat]` in loc sa inventezi. Foloseste doar ce iti spune ea despre produs/situatie, sau ce e confirmat in `knowledge/produse_incercate.md`. Daca ideea implica un fapt concret pe care nu-l ai, nu bloca livrarea intrebandu-l — daca idea a fost aleasa de tine, alege alta categorie *(libera)* in loc; daca idea a fost data explicit de Andreea si chiar are nevoie de detaliul lipsa, atunci si numai atunci intrebi.
+- **Experiente, pareri si formulari le poti inventa** (Andreea, 2026-10-11: „puteti inventa”), in vocea ei, fara marcaj si fara sa o intrebi. **Nu inventezi** fapte despre produse, cifre, preturi sau rezultate masurate; nu contrazici `knowledge/produse_incercate.md`.
 - Evita clisee de tip "self-care", "glow up", "treat yourself" folosite fara continut real in spate — daca apar, trebuie sa fie ancorate intr-un detaliu concret al ei, nu generice.
 - Propozitiile scurte, la persoana intai, ca un mesaj scris rapid unei prietene — nu paragrafe lungi, nu ton de reclama.
 - Verifica `content_agent/context/preferinte.md` pentru orice feedback de stil dat anterior si aplica-l.
@@ -87,7 +87,7 @@ VARIANTA TIKTOK (aceleasi imagini, photo mode):
 Titlu: [hook-ul, max ~60 caractere, poate avea 1 emoji]
 Caption: [1-2 propozitii scurte + aceeasi intrebare de final]
 Hashtag-uri: [3-5, specifice temei]
-Sunet: [melodie aleasă: "Titlu" – Artist (reale, nu inventate; [DE APROBAT]); volum mic; alternativă: sunet original dacă vrea să promoveze]
+Sunet: [melodie aleasă: "Titlu" – Artist (reale, nu inventate); volum mic; alternativă: sunet original dacă vrea să promoveze]
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-plan-crestere-instagram.md`):
 Prima fraza din caption: [contine cuvintele pe care le-ar cauta publicul — doar din faptele ei: ex. "ten gras", numele produselor/brandurilor reale — in vocea ei, fara liste de cuvinte]
 Fraza de trimitere (optionala la postarile noi; daca exista, la final, dupa intrebare): [cere o trimitere, nu like/cumparare — ex. "Trimite-i-o prietenei cu ten gras."]

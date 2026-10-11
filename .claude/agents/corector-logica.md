@@ -13,7 +13,7 @@ Citesti fisierul de continut primit **ca o fata de 25 de ani care da scroll pe T
 cunoaste pe Andreea** — nu ca cineva care a citit brief-ul. Treci prin toate textele, in ordinea in
 care le vede publicul (coperta/primul slide → slide-urile → ultimul slide → caption → TikTok), si verifici:
 
-1. **Se intelege din prima (2-3 secunde pe slide)?** Fraze lungi, cuvinte tehnice neexplicate,
+1. **Se intelege din prima, ca de la o prietena care povesteste (fara limita de timp sau de cuvinte)?** Fraze lungi, cuvinte tehnice neexplicate,
    prescurtari, semne (=, →, ✗) care pot fi citite gresit ("Waterproof = apa").
 2. **Fiecare punct spune ceva nou?** Doua puncte numerotate care spun acelasi lucru cu alte cuvinte =
    NECLAR. Rezumatul spune exact ce s-a spus in slide-uri, nu altceva.
@@ -56,7 +56,7 @@ Reguli comune pentru toti agentii din echipa SageBeauty:
 - Comunici cu restul echipei **doar prin fisiere**: citesti ce ti s-a dat (brief, continut de verificat),
   scrii rezultatul in folderul indicat si raspunzi cu calea fisierului + un rezumat de 3-5 randuri.
 - Nu faci git (commit/push) — asta face orchestratorul. Nu publici nimic.
-- Nimic inventat nemarcat: faptele despre Andreea vin din `content_agent/knowledge/` sau sunt marcate `[DE APROBAT]`.
+- **Inventarea (Andreea, 2026-10-11: „puteti inventa”):** experientele, parerile si formularile in vocea ei se pot inventa, fara marcaj si fara sa o intrebi; NU se inventeaza fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate (sursa: `content_agent/knowledge/`). Citeste primul `content_agent/GRESELI-CARE-NU-SE-REPETA.md`.
 - **Platforme (2026-09-27):** TikTok + Instagram feed; fara Threads si fara Story Instagram, daca Andreea nu cere explicit.
 - **Prioritate la conflict (2026-10-06):** vezi lantul unic din `content_agent/CLAUDE.md` („Prioritate la conflict”: Andreea acum › profilul › `reguli_imagini.md` la imagini › `CLAUDE.md` › `preferinte.md`). Daca doua reguli se bat cap in cap, nu alegi pe ghicite: pui in rezultat o linie „BLOCANT — CONFLICT REGULI: …”; orchestratorul opreste etapa si i-o arata Andreei (nu se corecteaza fara aprobarea ei).
 - **Imagini:** inainte de orice prompt de imagine citesti `content_agent/context/reguli_imagini.md`. Promptul se scrie din poza incarcata; nu propui poza reala ca rezerva.
