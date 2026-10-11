@@ -82,6 +82,7 @@ Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa t
 - [ ] **Coerenta:** fara contradictii sau cifre care nu se potrivesc (slide, caption, TikTok, alt text).
 - [ ] **Verificabil:** nicio promisiune absoluta („garantat”, „cel mai bun”, „mereu”) fara sustinere in `knowledge/`; nimic exagerat.
 - [ ] **CTA:** ultimul slide are un CTA clar, potrivit cu ce a promis caruselul.
+- [ ] **Argumentul se ține (2026-10-11):** fiecare verdict decurge din propoziții anterioare; fraze întregi, în română vorbită, fără fragmente de șablon, fără întrebări fără complement, fără sensuri duble. Rolul echipei = creatori de conținut, nu generatori de text.
 - [ ] **Lungime:** maximum ~30 de cuvinte pe slide (test: citibil in 2-3 secunde); peste = se taie. Numaratoarea se verifica si in fisier (cifrele din continut = cele reale).
 
 ## 4. Poza / portret
