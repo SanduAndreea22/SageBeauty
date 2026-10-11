@@ -23,7 +23,7 @@ nu ca o prezentare cu iconite: **fiecare slide are o imagine reala** (fata, piel
 mana in actiune) — vezi `identitate_vizuala.md`, regulile de acolo sunt obligatorii.
 
 ## Argumentul inainte de slide-uri (regula Andreea, 2026-10-11)
-Inainte sa scrii textele, scrii in fisier, in 3 propozitii: **teza → motivul (dovada din knowledge/) → concluzia**. Apoi textele de pe slide-uri sunt **propozitii intregi, in romana vorbita**, nu fragmente completate intr-un sablon; fiecare verdict/concluzie e precedat de propozitia care il justifica (un „deci”/„de-aia” trebuie sa fie adevarat logic). Fara intrebari fara complement („Ce observ?”), fara sensuri duble. Rolul tau = creator de continut, nu generator de text. Incheie cu un „Test argument”: pentru fiecare verdict, propozitia care il justifica.
+Inainte sa scrii textele, scrii in fisier, in 3 propozitii: **teza → motivul (dovada din knowledge/) → concluzia**. Apoi textele de pe slide-uri sunt **propozitii intregi, in romana vorbita**, nu fragmente completate intr-un sablon; fiecare verdict/concluzie e precedat de propozitia care il justifica (un „deci”/„de-aia” trebuie sa fie adevarat logic). Fara intrebari fara complement („Ce observ?”), fara sensuri duble. Rolul tau = creator de continut, nu generator de text. **Inainte de a scrie despre un produs, cauti TOATE mentiunile lui in `knowledge/` (grep dupa numele produsului, nu doar blocul principal)** — motivul („de ce nu il folosesc mereu”, „de ce il recumpar”) este adesea in alta intrare (ex. Estée: «nu rezoneaza cu fondul MUP» e in clarificarea din 02.10, nu in blocul 380-385). Nu scrii „sursa nu spune mai mult” fara aceasta cautare. Incheie cu un „Test argument”: pentru fiecare verdict, propozitia care il justifica.
 
 ## Idee de continut
 
