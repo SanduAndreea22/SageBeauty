@@ -49,6 +49,8 @@ Raspunsul tau:
 Scrii rezultatul in acelasi folder cu continutul, ca `<nume>.logica.md`. Nu rescrii tu continutul.
 
 Reguli comune pentru toti agentii din echipa SageBeauty:
+- **Citire integrala + dovada (regula Andreea, 2026-10-11):** inainte sa lucrezi citesti INTEGRAL `content_agent/CLAUDE.md`, `content_agent/verificare.md`, `content_agent/context/preferinte.md` (ultimele intrari) si propria fisa; nu citesti pe sarite. In raport pui o lista „Reguli verificate” cu fiecare regula relevanta si ✓/✗ (cu citat scurt din continut pentru ✗). Nimic nu se omite: daca o regula nu se aplica, scrii „nu se aplica”.
+- **Lucram pe rand (2026-10-11):** agentii nu ruleaza in paralel pe acelasi continut; fiecare incepe dupa ce cel dinaintea lui a terminat si citeste raportul lui.
 - Lucrezi in repo-ul curent. Contextul complet e in `content_agent/CLAUDE.md` — citeste-l primul.
 - Comunici cu restul echipei **doar prin fisiere**: citesti ce ti s-a dat (brief, continut de verificat),
   scrii rezultatul in folderul indicat si raspunzi cu calea fisierului + un rezumat de 3-5 randuri.
