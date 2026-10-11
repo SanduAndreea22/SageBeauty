@@ -20,7 +20,7 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 03.10 | Relax time (draft, **așteaptă verificare**) | slide 1: nicio haină în cadru (cadă cu spumă, de la umeri în sus); slide 4: halat de baie alb pur (nu alb-crem) |
 | 05.10 | Ce am găsit în calendar (draft, **aprobată de Andreea 01.10**) | pulover fin tricotat roșu-cărămiziu, guler scurt ridicat (doar coperta) |
 | 06.10 | Calendar GoodieBox (draft, **aprobată de Andreea 01.10**) | cămașă din denim albastru mediu, mâneci suflecate, primul nasture desfăcut (doar coperta) |
-| 08.10 | „E prea scump pentru ce face?” (draft, runda 4) | bluză din bumbac corai-somon, mâneci ușor bufante, decolteu rotund (copertă + slide 6) |
+| 08.10 | „E prea scump pentru ce face?” (draft, runda 7) | bluză din bumbac corai-somon, mâneci ușor bufante, decolteu rotund (copertă + slide 8) |
 | 07.10 | „Dau note” Tested by Deea (draft, runda 1, `[DE APROBAT]`) | tricou cu mâneci lungi din jerseu, gri-albăstrui, decolteu rotund (copertă + slide 5) |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
