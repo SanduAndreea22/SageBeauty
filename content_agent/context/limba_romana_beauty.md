@@ -2,23 +2,27 @@
 
 Citește asta înainte să scrii orice text pentru public. Scop: texte pe care o româncă le-ar scrie firesc, nu traduceri din engleză.
 
+## Testul final: citit cu voce tare, sună firesc? (Andreea, 2026-10-12)
+Nu explici cum poate fi interpretată o propoziție. Dacă nu sună natural citită cu voce tare, o rescrii. Contextul din text trebuie să fie suficient ca textul să se înțeleagă fără explicații.
+
 ## Procesul (obligatoriu)
 1. **Sens înainte de frază.** Pentru fiecare propoziție scrii mai întâi, într-o linie simplă, **ce trebuie să înțeleagă cititoarea** („concealer-ul se amestecă ușor peste fondul Rare Beauty, greu peste MUP”). Abia apoi scrii fraza **din acest sens**, nu din cuvintele notei sursă. Notele Andreei sunt prescurtări și argou; nu se copiază în slide.
 2. **Referințe explicite.** Prima dată când apare un produs: categoria + numele („fondul de ten Rare Beauty”, „concealer-ul Estée Lauder”). Niciodată „peste X”, „cu el”, „pe ăsta” fără să se știe la ce se referă.
 3. **Cum vorbești:** ca unei prietene, propoziții scurte, verbe românești obișnuite. Dacă o expresie nu o spui cu voce tare unei prietene, nu o scrii.
 4. **Nu ghici sensul.** Dacă o formulare din notă are două sensuri posibile, nu alegi tu: o reformulezi fără acea informație sau o marchezi `[SENS NECLAR]` și orchestratorul o întreabă pe Andreea (o singură dată, grupat).
-5. **Test orb.** `evaluator-romana` citește textul fără note și îl parafrazează; dacă parafraza ≠ sensul intenționat, se reface.
+5. **Test orb.** `evaluator-romana` citește textul fără note, cu voce tare; ce nu sună firesc se rescrie, păstrând sensul.
 
 ## Calcuri și formulări de evitat (se completează cu Andreea)
 | Evită | Problema | Mai firesc (de confirmat cu Andreea) |
 |---|---|---|
-| „se întinde imediat” / „se estompează imediat” (despre concealer) | ambiguu: se întinde? dispare? | „se îmbină imediat cu fondul” / „se topește în piele” / „se blendează ușor” — **Andreea alege** |
+| „se întinde imediat”, „se unește cu pielea” (despre concealer) | calc/metaforă | „Aplic concealerul peste fondul de ten. Se estompează ușor peste Rare Beauty, dar mai greu peste MUP.” **(formulare aprobată de Andreea, 12.10)** |
+| „pe Rare Beauty”, „pe MUP” (fără să spui că e fondul de ten) | construcție eliptică | „peste fondul de ten Rare Beauty”; după ce a fost numit, „peste Rare Beauty” e ok |
 | „merge perfect” | ambiguu (funcționează? se potrivește?) | „se potrivește foarte bine cu…” |
 | „recumpăr” | rar, formal | „îl cumpăr din nou” / „îl mai cumpăr” |
 | „treabă clară”, „la ce mă ajută” (despre produs) | calc din engleză | „ce face pentru mine”, „la ce îmi folosește” |
 | „fondul face sebum” | sebumul îl produce pielea | „îmi apare sebum cu el” / „mă lucește pe zona T” |
 | „ține bine pe piele” | vag | „rezistă bine pe piele” |
-| „nu crapă” (despre concealer, fără context) | cititoarea nu știe ce înseamnă | „nu mi se crapă / nu se adună în linii” — **Andreea alege** |
+| „nu crapă” | nenatural | „nu se crapă” |
 | „e valabil pentru tenul meu” | formulă rigidă | „la mine e așa, la tine poate fi altfel” |
 | „trasă” (despre piele) | nu se înțelege | „trage” / „e strânsă” |
 
