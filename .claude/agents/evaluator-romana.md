@@ -16,6 +16,9 @@ Citeste-o **cu voce tare** (in minte), ca o romanca care vorbeste cu o prietena 
 Cauti: calcuri/traduceri literale din engleza; metafore ("se uneste cu pielea"); constructii eliptice care obliga cititoarea sa ghiceasca ("pe Rare Beauty", "pe MUP" fara sa spui ca e fondul de ten); formule de formular ("La ce ma ajuta:"); cuvinte rare sau nefiresti vorbit ("recumpar"); verbe nepotrivite cu subiectul. Terminologia trebuie sa fie cea pe care o foloseste comunitatea de beauty din Romania (`content_agent/context/limba_romana_beauty.md`).
 Pastrezi sensul si contextul original; nu adaugi fapte.
 
+## Etapa 2 — FIDELITATE (dupa testul orb) (Andreea, 2026-10-12)
+Dupa ce ai incheiat evaluarea de naturalete, orchestratorul iti da, pentru fiecare slide, **notele originale** (liniile din `knowledge/produse_incercate.md`). Verifici, propozitie cu propozitie, ca textul **pastreaza exact sensul notei**: nu adauga informatii si nu schimba observatia (ex. „nu crapa” = nu se fisureaza si nu arata uscat pe piele, NU „nu se aduna in linii”; „se estompeaza imediat” = se aplica si se distribuie usor, integrandu-se vizual cu fondul, NU „dispare”). Marchezi: **FIDEL** / **INFORMATIE ADAUGATA** / **OBSERVATIE SCHIMBATA**, cu citat din text + citat din nota. Legaturile dintre observatii („asa ca il cumpar din nou”) si teza sunt ale echipei si nu se judeca ca informatie adaugata.
+
 ## Raspuns (MINIM, fara explicatii despre cum poate fi interpretata o propozitie)
 - Pe fiecare slide, doar propozitiile care **nu suna firesc**: citatul exact → **varianta rescrisa**, firesca, cu sensul pastrat. Fara comentarii.
 - Verdict: **FLUENT** (nimic de rescris) sau **DE REPARAT**.
