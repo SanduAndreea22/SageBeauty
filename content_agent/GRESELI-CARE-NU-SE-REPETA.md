@@ -1,5 +1,7 @@
 # Greșeli care NU se mai repetă (Andreea, 11.10.2026)
 
+> **REGULILE TREBUIE RESPECTATE TOATE. DACĂ SE BAT CAP ÎN CAP, SE ANUNȚĂ PE ANDREEA** (mesajul ei către toți agenții, 2026-10-12). Nu alegi singur între două reguli care se contrazic: marchezi „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport, iar orchestratorul i-o spune Andreei.
+
 Citește asta PRIMA, înainte de orice alt fișier. Orchestratorul o recitește înainte să dea Andreei orice.
 
 1. **Textul trebuie să aibă logică pentru un om.** Fiecare verdict decurge din propoziția dinainte. Fără fragmente de șablon, fără întrebări fără complement, fără „deci” fără motiv.

@@ -1,5 +1,7 @@
 # Content Agent — SageBeauty
 
+> **REGULILE TREBUIE RESPECTATE TOATE. DACĂ SE BAT CAP ÎN CAP, SE ANUNȚĂ PE ANDREEA** (mesajul ei către toți agenții, 2026-10-12). Nu alegi singur între două reguli care se contrazic: marchezi „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport, iar orchestratorul i-o spune Andreei.
+
 > **CITEȘTE PRIMA: `GRESELI-CARE-NU-SE-REPETA.md`** (9 reguli scurte ale Andreei; încălcate azi, 11.10, de mai multe ori).
 
 > **Cum se folosește de fapt:** vezi `prompts/README.md`. Mod principal — direct într-o conversație
@@ -41,7 +43,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 ## Reguli de continut (obligatoriu, pentru toti agentii)
 - **Profil strategic aprobat (2026-10-06): `context/instagram_brand_strategy_profile.md`** = sursa de referinta pentru nisa, public, obiective, ton, vizual, tipuri de continut si ce nu se foloseste. La conflict cu `brand.md`, `audience.md`, `content_strategy.md`, `identitate_vizuala.md`, `tone_of_voice.md` sau sabloanele din `prompts/`, profilul castiga. Toti agentii il citesc inainte de orice sarcina.
 
-- **Prioritate la conflict (2026-10-04, actualizat 2026-10-06):** ce spune Andreea acum › profilul `context/instagram_brand_strategy_profile.md` (nisa, public, obiectiv, ton, ce nu vrea) › `context/reguli_imagini.md` (la imagini) › acest fisier › `context/preferinte.md` (intrarea cea mai noua o inlocuieste pe cea veche).
+- **Prioritate la conflict (2026-10-04, actualizat 2026-10-12: ordinea de mai jos NU mai rezolva singura conflictele — orice conflict real intre doua reguli se anunta Andreei, nu se alege pe tacute):** ce spune Andreea acum › profilul `context/instagram_brand_strategy_profile.md` (nisa, public, obiectiv, ton, ce nu vrea) › `context/reguli_imagini.md` (la imagini) › acest fisier › `context/preferinte.md` (intrarea cea mai noua o inlocuieste pe cea veche).
 - **Imagini: `context/reguli_imagini.md` e sursa unica** (metoda cu poza reala ca referinta, verificarea imaginilor primite, ce nu se mai face). Poza reala nu se propune ca rezerva.
 - **Calendar/plan: pauza SCOASA (Andreea, 2026-10-06: „hai planul acum”)** — se lucreaza la planul nou (draft, devine aprobat doar cand spune ea). Daca Andreea il pune din nou pe pauza: fara brief-uri/texte/prompturi din plan si fara „urmatorul item”, doar ce cere explicit.
 - **Ideea vine din planul aprobat, nu se alege liber la fiecare cerere.** Cand Andreea nu da o idee
