@@ -13,3 +13,4 @@ Citește asta PRIMA, înainte de orice alt fișier. Orchestratorul o recitește 
 9. **Cum încerci să ai grijă de limita ei:** nu porni agenți pentru lucruri pe care le poți face singur; nu refaci tot când ai de reparat o frază.
 10. **Fără „Urmează…” / „în slide-ul următor” pe imagini** (Andreea, 11.10: nu face nimeni asta). Doar săgeata „→” sau nimic. Regula de retenție înseamnă: caruselul e atât de interesant încât cineva vrea să vadă TOATE pozele; interesul vine din conținut, nu din anunțuri scrise pe imagine.
 11. **Flux simplu:** scrii tu → citești tu → un singur corector de logică → Andreea generează → verifici imaginile. Nu 4 agenți și 12 runde.
+12. **Inainte sa-i dai Andreei orice, rulezi `paznic-reguli`** (o singura trecere). Nu trimiti nimic cu ✗ nerezolvat. El verifica si mesajul tau catre ea.
