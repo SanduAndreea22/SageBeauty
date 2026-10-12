@@ -40,3 +40,26 @@ Andreea dă observații scurte, uneori incomplete sau informale. Rolul tău e s�
 Exemplu: din „în rest e super” poți construi o opinie mai fluentă. Nu poți concluziona automat „îl recumpăr pentru că se potrivește perfect cu fondul X” dacă ea nu a spus asta.
 
 **Criteriul final:** sună natural în română, e ușor de înțeles, păstrează fidel ce a vrut să transmită.
+
+## Exemple concrete de raționament (Andreea, 2026-10-12)
+Sunt **modele de raționament, nu șabloane de copiat**. Pentru fiecare produs: (1) identifici sensul notei originale; (2) formulezi o opinie naturală; (3) verifici că textul păstrează exact experiența ei. Dacă o reformulare introduce o informație nouă, nu o folosești fără confirmare — păstrezi formularea neutră.
+
+**1. Fondul de ten (observații separate, clare)**
+- Problematic: „Pe tenul meu gras nu se crapă, nu-mi apare sebum și e hidratant.” (comportament, sebum și hidratare amestecate într-o construcție ambiguă)
+- Mai natural: „Pe tenul meu gras, fondul de ten nu se crapă și nu capătă un aspect lucios din cauza sebumului. În același timp, îmi menține pielea hidratată.”
+- Atenție: „nu-mi apare sebum” devine „nu capătă un aspect lucios” **doar dacă** nota susține acest sens (în notele ei, „sebum” = pielea se lucește prin fond; contrast cu MUP, la care apare sebumul la căldură).
+
+**2. Pielea după duș (senzație exprimată complet)**
+- Problematic: „După duș pielea e ok: nu trage și nu e nici prea hidratată.” („nu trage” e incomplet)
+- Mai natural: „După duș, pielea nu mă strânge și nici nu rămâne cu o senzație exagerată de hidratare.” (se păstrează „ok, nu extraordinar”)
+- Nu adaugi senzații pe care nu le-a menționat. Dacă nota e ambiguă, păstrezi sensul confirmat.
+
+**3. Concealerul (comportament la aplicare, termeni firești)**
+- Problematic: „Peste Rare Beauty se unește imediat cu pielea.” (metaforă; ce se unește? peste ce?)
+- Mai natural: „Concealerul se estompează ușor peste fondul de ten Rare Beauty.”
+- „Se estompează” = se aplică și se distribuie ușor, integrându-se vizual cu fondul (nu dispare).
+
+**4. Concluzia caruselului (eficiență vs. plăcere, fără devalorizare)**
+- Problematic: „Dacă văd un rezultat, îl cumpăr din nou. Dacă e doar o plăcere, nu neapărat.” (sugerează că plăcerea valorează mai puțin)
+- Mai coerent: „Unele produse mă conving prin rezultatele pe care le oferă. Pe altele le apreciez pentru experiența plăcută, chiar dacă nu le-aș cumpăra neapărat din nou.”
+- Plăcerea poate fi ea însăși un motiv de cumpărare; nu presupui că e un motiv mai puțin valoros.

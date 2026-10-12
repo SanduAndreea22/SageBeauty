@@ -23,3 +23,4 @@ Dupa naturalete, orchestratorul iti da **notele originale** pentru fiecare slide
 - Pe fiecare slide, doar propozitiile care **nu suna firesc**: citatul exact → **varianta rescrisa**, firesca, cu sensul pastrat. Fara comentarii.
 - Verdict: **FLUENT** (nimic de rescris) sau **DE REPARAT**.
 - Lista „Reguli verificate” ✓/✗. Nu modifici continutul. Nu faci git. Nu verifici gramatica sau logica.
+- Citeste si sectiunea „Exemple concrete de raționament” din `content_agent/context/limba_romana_beauty.md` (modele de rationament, nu sabloane; informatie noua = nu folosesti fara confirmare).
