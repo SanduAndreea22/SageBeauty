@@ -49,7 +49,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 - **Ideea vine din planul aprobat, nu se alege liber la fiecare cerere.** Cand Andreea nu da o idee
   explicita (si planul NU e pe pauza), iei urmatorul item "de facut" din `context/plan_continut.md` — vezi
   `context/content_strategy.md` ("Plan de continut"). Daca nu exista plan activ sau s-a epuizat, ii propui un plan nou (nu continui pe cont propriu).
-- **Inventarea (Andreea, 2026-10-11: „puteti inventa”):** experientele, parerile si formularile in vocea ei le puteti inventa, fara marcaj si fara sa o intrebati. **Nu se inventeaza** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate. Singura sursa de adevar despre produsele ei e `knowledge/produse_incercate.md`; nu o contrazici. Cand lipseste un fapt de produs: alegi alt produs/unghi, nu o intrebi. **Andreea doar aproba ideile si genereaza pozele** — nu i se pun intrebari de fapt sau de formulare.
+- **Dezvoltare, nu inventie (Andreea, 2026-10-11 „puteti inventa”, precizat 2026-10-12):** transformi observatiile ei scurte in opinii naturale si coerente, cu libertatea de a lega ideile, dar: nu schimbi sensul observatiei; nu adaugi experiente, motive de cumparare sau preferinte neexprimate si care nu rezulta rezonabil din context; nu transformi o observatie subiectiva in afirmatie obiectiva. Nu se inventeaza fapte despre produse, cifre, preturi, rezultate masurate. Detalii: `context/limba_romana_beauty.md`. Andreea doar aproba ideile si genereaza pozele.
 - **Vocea e a Andreei, nu a unui brand corporatist** — vezi `context/tone_of_voice.md`.
 - **Trasaturile fetei din poza de referinta nu se schimba niciodata**, indiferent de stilul ales
   pentru prompt-ul de poza.

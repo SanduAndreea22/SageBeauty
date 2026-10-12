@@ -29,5 +29,14 @@ Nu explici cum poate fi interpretată o propoziție. Dacă nu sună natural citi
 ## Cuvinte ale Andreei (sursă de voce reală — din mesajele ei)
 „nu rezonează cu fondul de ten MUP”, „în rest e super”, „ador”, „NORMAL”, „se estompa imediat”, „nu mă face să renunț la altceva”, „e verificată”. Când un cuvânt de aici apare în notă, ai voie să-l folosești, dar numai dacă sensul e limpede pentru cititoare.
 
-## Fidelitate (Andreea, 2026-10-12)
-Textul păstrează **exact sensul notei**: nu adaugă informații și nu schimbă observația. Observațiile despre comportamentul produselor (cum arată, cum se aplică, ce se întâmplă pe piele) sunt **fidele notelor**; doar legăturile dintre ele („așa că îl cumpăr din nou”, teza de pe slide 7) sunt ale echipei. Fraze ca „arată exact cum îmi doresc” sau „merge perfect” sunt informații adăugate și nu se scriu.
+## Rolul agentului: dezvolți, nu copiezi (Andreea, 2026-10-12)
+Andreea dă observații scurte, uneori incomplete sau informale. Rolul tău e să le transformi în **opinii bine formulate, naturale și coerente**, potrivite pentru conținutul de beauty. Ai libertatea să dezvolți exprimarea, să legi ideile și să formulezi concluzii care rezultă firesc din observațiile ei. Nu copiezi notele și nu elimini tot ce nu apare literal în ele. Opiniile rezultate trebuie să fie **ale ei**, nu inventate de agent.
+
+**Trei limite:**
+1. **Nu schimbi sensul observației originale.**
+2. **Nu adaugi experiențe personale, motive de cumpărare sau preferințe** pe care nu le-a exprimat și care nu rezultă în mod rezonabil din context.
+3. **Nu transformi o observație subiectivă într-o afirmație obiectivă despre produs** („pe pielea mea arată luminos”, nu „produsul e luminos”).
+
+Exemplu: din „în rest e super” poți construi o opinie mai fluentă. Nu poți concluziona automat „îl recumpăr pentru că se potrivește perfect cu fondul X” dacă ea nu a spus asta.
+
+**Criteriul final:** sună natural în română, e ușor de înțeles, păstrează fidel ce a vrut să transmită.
