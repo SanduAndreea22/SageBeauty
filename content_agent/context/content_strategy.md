@@ -29,12 +29,12 @@ formatele de baza pe termen nedeterminat.
 
 ## Ritm si mix de continut
 
-- **Ritm:** 4-5 postari pe saptamana (fara Story Instagram, decizia Andreei 2026-09-27).
+- **Ritm (LOC UNIC pentru ritm; celelalte fisiere trimit aici):** 7 postari pe saptamana, tinta, nu obligatie (Andreea, 2026-10-13: ritmul ei real din 28.09-04.10; inlocuieste «4-5»). Sambata: vezi conflictul A2 (nedecis). Fara Story Instagram (decizia Andreei 2026-09-27).
 - **Postarea personală = conținut de conexiune** (curs 30.09, regulă aprobată: „fă reguli din toate”): are un sens, nu doar „cafea și laptop” — o frază de context
   (de ce contează locul/momentul pentru ea), **doar din ce spune ea**; dacă nu are ce spune, rămâne simplă, nu se inventează.
-- **Postare cu O POZA + câteva fraze (regulă Andreea, 2026-10-01): cel puțin 1 pe săptămână** (din cele 4-5 postări, nu în plus). Format: o singură imagine (fotografie reală sau AI de atmosferă, fără mențiune „ilustrație AI”), caption **2-4 propoziții** în vocea ei, ca postarea din 22.09 („Pentru mine, cel mai frumos machiaj e cel care abia se vede…”, 486 vizualizări la 01.10). **Excepție de la regula „caption = o singură frază”** (care rămâne pentru carusele). Directorul alege ziua și ideea; nimic inventat, doar ce a spus ea; fără liste de produse în caption.
+- **Postare cu O POZA + câteva fraze (regulă Andreea, 2026-10-01): cel puțin 1 pe săptămână** (din postările săptămânii, nu în plus). Format: o singură imagine (fotografie reală sau AI de atmosferă, fără mențiune „ilustrație AI”), caption **2-4 propoziții** în vocea ei, ca postarea din 22.09 („Pentru mine, cel mai frumos machiaj e cel care abia se vede…”, 486 vizualizări la 01.10). **Excepție de la regula „caption = o singură frază”** (care rămâne pentru carusele). Directorul alege ziua și ideea; nimic inventat, doar ce a spus ea; fără liste de produse în caption.
 - **Mix beauty / personal (regula aprobata de Andreea, 2026-09-29):** ~80% beauty, ~20% personal —
-  din 4-5 postari pe saptamana, **una e personala** (drumuri, ganduri). Motiv (date TikTok): beauty
+  din postarile unei saptamani (ritmul de la «Ritm»), **una e personala** (drumuri, ganduri). Motiv (date TikTok): beauty
   900-1.500 vizualizari/postare, personale 200-550. Si postarile personale le face echipa (actualizat
   2026-09-29, la cererea ei): directorul le pune in plan, agentul de postare le scrie, pe baza
   materialului ei (locul, momentul, gandul, pozele reale) — nimic inventat. **Se decide impreuna:**
@@ -219,7 +219,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
 - **Funcția de încredere a fiecărei postări** (curs 30.09, regulă aprobată: „fă reguli din toate”) — directorul o scrie în brief ca o întrebare cu răspuns:
   Educație → *ce învață omul?* · Culise → *ce proces vede?* · Dovadă → *ce rezultat observă?* · Valori → *ce înțelege
   despre ea?* Dacă întrebarea nu are răspuns clar, postarea nu e gata.
-- **Structura săptămânii (pentru planurile noi)** (curs 30.09, regulă aprobată: „fă reguli din toate”) — cursul are 7 zile; la ea sunt 4-5 postări, așa că planul
+- **Structura săptămânii (pentru planurile noi)** (curs 30.09, regulă aprobată: „fă reguli din toate”) — cursul are 7 zile; la ea ritmul e de 7 postări pe săptămână (vezi «Ritm»), așa că planul
   acoperă rolurile, nu zilele fixe: **autoritate** (Educație/Dovadă) · **conexiune** (Culise sau postarea personală) ·
   **schimbarea perspectivei** (mit / insight — pilon Valori) · **interactiv** (o alegere: „natural sau definit?”) ·
   **valori**. „Conversie” la ea = acțiunea de încredere (urmărește / salvează / Glow Diary), nu vânzare. Planul aprobat
@@ -257,7 +257,7 @@ cerere individuala de continut — vezi sectiunea de mai sus):
 2. Prefera implicit categoriile marcate *(liber)* — nu au nevoie de fapte pe care Andreea nu le-a dat — dar subiectele din profil (review-uri/note, makeup nou, comparatii, calendare/box-uri) au prioritate cand exista fapte; profilul castiga la conflict (2026-10-06).
 3. Pentru fiecare item, alege un unghi concret in acea categorie (nu genericul categoriei — un tips anume, un mit anume), si un tip de continut (poza/postare/carusel/reel) respectand mixul din "Ritm si mix de continut" (carusele + poze predominant, reels rar).
 4. Categoriile *(au nevoie de fapte)* se folosesc doar cand exista date reale disponibile (in `produse_incercate.md`) — altfel se sar la generarea planului.
-5. Un plan tipic acopera aproximativ o saptamana-doua din ritmul stabilit (4-5 postari/saptamana) — nu genera zeci de itemi deodata, ca sa ramana usor de revizuit si aprobat.
+5. Un plan tipic acopera aproximativ o saptamana-doua din ritmul stabilit (vezi «Ritm») — nu genera zeci de itemi deodata, ca sa ramana usor de revizuit si aprobat.
 
 ## Regula de nerepetare
 

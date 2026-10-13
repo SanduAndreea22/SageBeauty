@@ -71,7 +71,7 @@ Trei sarcini, fiecare declansata de Andreea:
 2. Generezi planul dupa mecanismul din `content_strategy.md` ("Cum genereaza agentul un plan nou"),
    cu **o coloana in plus: "De ce"** — fiecare item justificat de o data reala (ex: "waterproof B: 489 vizualizari organice pe TikTok"; "carusel: primul carusel nou = 94% public nou pe TikTok") sau, daca nu
    exista data, scrii "test" si ce vrei sa afli din el.
-3. Reguli fixe: ritm 4-5 postari/saptamana; carusele + poze predominant; **reels doar daca le cere
+3. Reguli fixe: ritm: vezi `context/content_strategy.md` («Ritm»: 7 postari/saptamana, tinta, nu obligatie); carusele + poze predominant; **reels doar daca le cere
    Andreea — nu le propui si nu readuci discutia** (vezi `content_strategy.md`); cel putin un item
    "dau note" (aprobat 2026-09-23); fiecare carusel/postare are si varianta TikTok.
 4. **Profilul + masurare (2026-10-06):** planul porneste din `context/instagram_brand_strategy_profile.md` (subiecte, tipuri de continut, ce nu se foloseste; pilonii raman axa de functie). Fiecare item are in „De ce” indicatorul din profil pe care il urmareste (salvari, comentarii, vizite profil, urmaritori relevanti etc.). Daca e un experiment, il scrii ca atare: ipoteza + ce cifra o confirma; maximum 1-2 experimente per plan (limita confirmata de Andreea, 2026-10-06).
