@@ -16,6 +16,8 @@
 
 # Preferințe de stil — SageBeauty
 
+**Rolul fisierului (13.10, Andreea):** jurnalul datat al cuvintelor ei; NU se citeste la fiecare cerere — agentii citesc `GRESELI` si `CLAUDE.md`, iar acest fisier se deschide (in bucati, pana la capat) doar cand cauti de unde vine o decizie sau cand o regula pare contradictorie. Nu se scurteaza si nu se muta nimic din el.
+
 Memorie de feedback per-continut, diferita de reguli fixe (acelea sunt in `tone_of_voice.md` si `content_strategy.md`). Aici se adauga observatii concrete date de Andreea despre o poza/postare/reel anume, ca sa nu se repete aceeasi corectie de fiecare data.
 
 ## Format unei intrari
@@ -346,3 +348,4 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 
 2026-10-13 — Andreea: „fișierul ăsta cu preferințe cuprinde tot ce am zis eu… nu e ok să fie [un alt] fișier”. DECIZIE: `preferinte.md` rămâne ÎNTREG, singurul loc cu cuvintele ei, nemutat și nescurtat; NU există rezumat/„decizii în vigoare”/arhivă a lui. Draftul `preferinte_DECIZII-IN-VIGOARE_DRAFT.md` a fost ȘTERS (era neaprobat; recuperabil din istoricul git dacă e nevoie). Agenții îl citesc integral, în bucăți (offset/limit) până la capăt, conform clauzei „Citire integrală + dovadă”. Pasul (3) din intrarea de arhivare de mai sus („draftul se scrie și se arată”) este ANULAT.
 
+2026-10-13 — Andreea („da”): rolul lui `preferinte.md` clarificat într-o propoziție (la începutul fișierului): jurnalul datat al cuvintelor ei; NU se mai citește obligatoriu la fiecare cerere. Clauza „Citire integrală + dovadă” din 12 fișe de agenți (`.claude/agents/`) modificată: `preferinte.md` se deschide doar când cauți de unde vine o decizie sau când o regulă pare contradictorie. EXCEPȚIE: `auditor-reguli` îl citește integral (verifică deciziile recente). Fișierul rămâne întreg, nemutat. Arborele din `CLAUDE.md` actualizat. Verificat cu grep; lotul se auditează după.

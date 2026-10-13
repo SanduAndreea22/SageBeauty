@@ -156,7 +156,7 @@ content_agent/
 │   ├── limba_romana_beauty.md ← ghidul de romana naturala (citit la orice text)
 │   ├── identitate_vizuala.md ← ✅ reguli vizuale pentru tot feed-ul (director de creatie)
 │   ├── reguli_imagini.md  ← ✅ SURSA UNICA pentru imagini generate (metoda, verificare, interdictii) — 2026-10-04
-│   ├── preferinte.md      ← feedback de stil per-continut + jurnal de modificari reguli
+│   ├── preferinte.md      ← JURNALUL datat al cuvintelor ei (nu se citeste la fiecare cerere; se deschide doar cand cauti de unde vine o decizie)
 │   ├── instagram_brand_strategy_profile.md ← ✅ PROFIL STRATEGIC aprobat 2026-10-06 (sursa de referinta)
 │   └── haine_folosite.md  ← registru haine (articol + culoare) nerepetate
 (+ `knowledge/curs/` — notite si formule de hook; `knowledge/collab/`, `knowledge/poze/` — material de referinta si pozele reale ale produselor; `.claude/agents/` — fisele subagentilor)
