@@ -15,7 +15,7 @@
 > `context/tone_of_voice.md`, „Caption IG” (regula unică; carusel/postare nouă = o frază, postare cu o poză = 2-4 propoziții).** Detalii: `verificare.md` §2.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, melodie aleasă (titlu + artist reale; alternativă: sunet original); **fără comentariu
+> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
 > fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
@@ -60,7 +60,7 @@ Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
    rezultat vizibil). Maximum 2-3 emoji in tot caption-ul.
 2. **O intrebare la final** (doar la postarea cu o poza / caption lung; la caption de o fraza intrebarea e pe imagini) care invita la comentarii reale — nu genericul "ce parere aveti?". Intrebarea trebuie sa fie specifica situatiei (ex: cere o parere pe un detaliu concret, o experienta similara, o alegere intre doua variante)
 3. **Maximum 5 hashtag-uri** — limita impusa de Instagram (mai multe nu se pot publica). Cu doar 5, alege-le pe cele mai specifice temei (produs, problema, tip de ten) plus cel mult unul de comunitate romaneasca (ex: #skincareromania); fara hashtag-uri generice uriase de tip #beauty — verifica in `log.md` sa nu reciclezi acelasi cluster de hashtag-uri de la o postare la alta
-4. **Promptul de poza complet** (exceptie: daca Andreea posteaza o poza reala fara produs — loc/moment, ex. Kong — nu se scrie prompt de poza; vezi `reguli_imagini.md` §1) — dupa ce alegi ideea, ruleaza si Agentul 1 (`instagram_photo_prompt.md`) pentru aceeasi idee si include promptul complet de poza (in romana, gata de copy-paste), nu doar o descriere scurta. Poza: prim-plan, lumina naturala, produsul sau look-ul in centru. **Mereu prompt pentru ChatGPT — Andreea nu face poze** (vezi `identitate_vizuala.md`); pentru produsele ei reale descrii ambalajul real si adaugi nota "incarca si poza produsului in ChatGPT ca referinta". O postare fara imagine nu e continut publicabil — nu livra doar caption-ul.
+4. **Promptul de poza complet** (exceptie: daca Andreea posteaza o poza reala fara produs — loc/moment, ex. Kong — nu se scrie prompt de poza; vezi `reguli_imagini.md` §1) — dupa ce alegi ideea, citeste `instagram_photo_prompt.md` si scrie TU promptul complet de poza pentru aceeasi idee, dupa regulile de acolo (nu pornesti alt agent; A10/F4, 2026-10-13), si include-l (in romana, gata de copy-paste), nu doar o descriere scurta. Poza: prim-plan, lumina naturala, produsul sau look-ul in centru. **Mereu prompt pentru ChatGPT — Andreea nu face poze** (vezi `identitate_vizuala.md`); pentru produsele ei reale descrii ambalajul real si adaugi nota "incarca si poza produsului in ChatGPT ca referinta". O postare fara imagine nu e continut publicabil — nu livra doar caption-ul.
 
 ## Reguli
 
@@ -91,7 +91,7 @@ VARIANTA TIKTOK (aceleasi imagini, photo mode):
 Titlu: [hook-ul, max ~60 caractere, poate avea 1 emoji]
 Caption: [1-2 propozitii scurte + aceeasi intrebare de final]
 Hashtag-uri: [3-5, specifice temei]
-Sunet: [melodie aleasă: "Titlu" – Artist (reale, nu inventate); volum mic; alternativă: sunet original dacă vrea să promoveze]
+Sunet: [melodie propusă `[DE APROBAT]`: "Titlu" – Artist (existența o verifică Andreea în aplicație); volum mic; alternativă: sunet original dacă vrea să promoveze]
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-plan-crestere-instagram.md`):
 Prima fraza din caption: [contine cuvintele pe care le-ar cauta publicul — doar din faptele ei: ex. "ten gras", numele produselor/brandurilor reale — in vocea ei, fara liste de cuvinte]
 Fraza de trimitere (optionala la postarile noi; daca exista, la final, dupa intrebare): [cere o trimitere, nu like/cumparare — ex. "Trimite-i-o prietenei cu ten gras."]
