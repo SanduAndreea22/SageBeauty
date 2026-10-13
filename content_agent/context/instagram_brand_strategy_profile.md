@@ -50,7 +50,7 @@
 
 ## 9. Ce nu vrea (Andreea, 06.10)
 - conținut care pare reclamă; ton corporatist;
-- experiențe sau rezultate inventate care **nu au fost aprobate de Andreea** (și texte artificiale). Precizare (Andreea, 06.10): (actualizat Andreea, 13.10) opiniile dezvoltate din notele ei merg fără marcaj; experiențele noi pe care nu le-a spus nu intră niciodată, nici marcate. Fapte despre produse, piele sau cifre nu se inventează deloc.
+- experiențe sau rezultate inventate care **nu au fost aprobate de Andreea** (și texte artificiale). Precizare (Andreea, 06.10; actualizată 13.10): opiniile dezvoltate din notele ei merg fără marcaj; experiențele noi pe care nu le-a spus nu intră niciodată, nici marcate. Fapte despre produse, piele sau cifre nu se inventează deloc.
 - postări făcute doar pentru algoritm;
 - before/after senzaționalist;
 - afirmații medicale fără bază.

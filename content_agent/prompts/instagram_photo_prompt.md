@@ -101,7 +101,7 @@ nu generic — in functie de stilul ales mai sus si de ideea data.
 ## Exemplu de referinta (nivel de detaliu, nu sablon de copiat)
 
 Acesta e tonul si nivelul de detaliu de urmarit la fiecare prompt — dat de Andreea ca etalon de
-precizie, pentru stilul editorial:
+precizie, pentru stilul editorial (etalon doar pentru nivelul de detaliu; «piele impecabila» din exemplu nu se reia fara nuanta de realism):
 
 > Nu schimba trăsăturile feței. Portret foarte stilizat al aceleiași fete ca în imagine — cu trăsături clare ale feței, piele impecabilă, stând încrezătoare, ușor din profil, pe un fundal de un alb intens. Machiajul — nude elegant. Ca îmbrăcăminte — doar un sacou roz cu volane uriașe, foarte voluminos, de o formă neobișnuită, materialul arată foarte natural și autentic. Iluminarea — un blitz foarte puternic, care face fotografia contrastantă, accentuând și creând atmosfera unei reviste de modă glossy. Stil ultrarealist, foarte detaliat, de ședință foto editorială. Rezoluție 4K, minimum de elemente în fundal. Părul drept, lung și neted. 4:5.
 

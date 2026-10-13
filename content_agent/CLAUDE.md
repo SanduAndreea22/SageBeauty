@@ -181,18 +181,12 @@ content_agent/
     └── briefuri/          ← brief-urile directorului pentru echipa
 ```
 
-## Roadmap real (ce urmeaza, nu construit inca)
+## Roadmap real (ce ramane de facut)
 
-1. ✅ Cei 5 agenti — prompt-uri complete (inclusiv Stories si reguli comune de hook-uri in
-   `context/tone_of_voice.md`).
-2. ✅ `context/brand.md`, `context/audience.md` — completate cu profilul contului.
-3. ✅ `knowledge/` — produse (skincare + 16 makeup notate), analiza tenului, profil de frumusete,
-   exemple bune/de evitat. Se completeaza in continuare pe masura ce apar produse/postari reale.
-4. ✅ Plan de continut cu aprobare — vezi `context/plan_continut.md` si `context/content_strategy.md`.
-5. ✅ Generare efectiva de voce/video in ElevenLabs — prin Chrome (`mcp__claude-in-chrome__*`),
-   vezi sectiunea dedicata din `prompts/instagram_reels_prompt.md`.
-6. 🚧 Generare efectiva de imagine — nu construita, ramane manuala: Andreea genereaza in ChatGPT (vezi `context/reguli_imagini.md`).
-7. 🚧 Publicare directa pe Instagram — nu construita.
+- 🚧 Generare efectiva de imagine — nu construita, ramane manuala: Andreea genereaza in ChatGPT (vezi `context/reguli_imagini.md`).
+- 🚧 Publicare directa pe Instagram — nu construita (publica Andreea, manual).
+
+(Facute: cei 5 agenti, brand/audience, `knowledge/`, planul cu aprobare, generarea de voce/video in ElevenLabs prin Chrome.)
 
 ## Fișiere active adăugate recent
 - `GRESELI-CARE-NU-SE-REPETA.md` — regulile scurte ale Andreei (se citesc primele).

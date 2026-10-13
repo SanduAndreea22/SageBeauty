@@ -50,7 +50,7 @@ alege un singur tip din lista de mai jos, potrivit ideii:
 | **Curiozitate** | promite un raspuns fara sa-l dea din prima | "Motivul real nu e produsul. E ce faci inainte de el." |
 | **Mit contrazis** | contrazice direct o credinta comuna | "Waterproof nu inseamna ce crezi." |
 | **Adresare directa** | numeste exact cui ii vorbeste | "Pentru fetele cu ten mixt care au renuntat la fond de ten:" |
-| **Detaliu concret** | incepe cu un detaliu senzorial/practic real, nu cu o introducere | "Textura asta se intinde ca apa si dispare in 10 secunde." (doar daca faptul e confirmat in `knowledge/produse_incercate.md`) |
+| **Detaliu concret** | incepe cu un detaliu senzorial/practic real, nu cu o introducere | "Textura asta e foarte fluida si se absoarbe in 10 secunde." (doar daca faptul e confirmat in `knowledge/produse_incercate.md`) |
 | **Confesiv** *(adăugat 2026-09-30, folosit la carusel 30.09)* | recunoaște deschis ceva neașteptat din experiența ei | „5 produse de skincare, o lună: nicio diferență la mine." |
 | **Oprește-te din X dacă vrei Y** *(Hook Lab)* | intervenție directă + contrast; explici când sfatul comun nu merge | „Oprește-te din a pune fondul peste primer, dacă ți se adună." (doar dacă faptul e real) |
 | **Adevărul despre X** *(Hook Lab)* | sinceritate, perspectiva ei, nu revelație absolută | „Adevărul despre glow-ul din poze." |
