@@ -46,7 +46,7 @@ Pe baza ideii (data de Andreea sau aleasa de tine), genereaza:
 - **Text pe ecran mereu**, pe fiecare cadru — multi se uita fara sunet. Scurt, 3-6 cuvinte, sincronizat cu ce se spune.
 - Cadre scurte (2-5 secunde), ritm alert.
 - Scriptul de voiceover trebuie sa sune natural cand e citit cu voce tare, cu pauze si ritm de vorbire reala — nu ca un text scris pentru citit din ochi. Propozitii scurte, fara constructii stufoase.
-- Experiente/pareri/formulari le poti inventa (Andreea, 2026-10-11); NU inventezi fapte despre produse, cifre, preturi sau rezultate masurate. Nu o intrebi. **Se aplică DOAR la tipul EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv). La EDUCAȚIONAL nu se aplică.**
+- Experiente/pareri/formulari le poti inventa (Andreea, 2026-10-11); NU inventezi fapte despre produse, cifre, preturi sau rezultate masurate. Nu o intrebi. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
 - Secventa vizuala trebuie sa fie realizabila cu poze/clipuri simple (nu cere productie complexa) — se coreleaza cu ce a fost generat de Agentul 1 (prompt de poza), daca exista deja o poza pentru aceasta idee.
 - Verifica `content_agent/context/preferinte.md` pentru orice feedback de stil dat anterior si aplica-l.
 
@@ -101,6 +101,6 @@ Salveaza scriptul in `content_agent/outputs/reels/AAAA-LL-ZZ-titlu-scurt.md` si 
 Daca Andreea da feedback de stil/ton despre reel-ul asta, adauga un rand in `content_agent/context/preferinte.md`.
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu varianta TikTok / intrebarea pentru un fapt care ar face continutul mai bun (Stories doar daca le cere Andreea; urmatorul item din plan doar cand planul nu e pe pauza). Nu mai multe optiuni, una.
+exemplu varianta TikTok / un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan doar cand planul nu e pe pauza). Nu mai multe optiuni, una.
 
 Ideea de continut a Andreei (daca lipseste, alege-o singur — vezi sectiunea "Idee de continut" de mai sus): **[introdu ideea, sau lasa gol]**

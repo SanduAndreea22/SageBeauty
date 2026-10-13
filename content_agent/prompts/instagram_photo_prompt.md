@@ -140,6 +140,6 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 Salveaza promptul in `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md` si adauga un rand in `content_agent/outputs/log.md` (Status: draft; tip: poza, categoria din `content_strategy.md`, ideea centrala, calea fisierului). Daca ideea a venit din `plan_continut.md`, marcheaza itemul respectiv "facut" acolo.
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu varianta TikTok / intrebarea pentru un fapt care ar face continutul mai bun (Stories doar daca le cere Andreea; urmatorul item din plan doar cand planul nu e pe pauza). Nu mai multe optiuni, una.
+exemplu varianta TikTok / un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan doar cand planul nu e pe pauza). Nu mai multe optiuni, una.
 
 Ideea de continut a Andreei (daca lipseste, alege-o singur — vezi mai sus): **[introdu ideea, sau lasa gol]**

@@ -92,7 +92,7 @@ se inteleaga singure.
 - **Textul de pe slide se cere direct in prompt**, intre ghilimele, cu pozitia si stilul lui
   (ChatGPT l-a redat corect, cu diacritice, la caruselul din 2026-09-23). Daca iese gresit, se da un
   prompt nou complet (fara Canva — Andreea, 2026-09-29); prompturile descriu si zona libera pentru text.
-- **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`), metoda din `context/reguli_imagini.md` (poza reala incarcata ca referinta, imaginea postata e cea generata) si fara coduri inventate — nu produse generice fara brand **Doar la tipul EXPERIENTA/MIXT (Andreea, 2026-10-13: „Da”). La EDUCATIONAL imaginile arata texturi, aplicare si obiecte generice, fara marca si fara produsele ei.**
+- **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`), metoda din `context/reguli_imagini.md` (poza reala incarcata ca referinta, imaginea postata e cea generata) si fara coduri inventate — nu produse generice fara brand (**doar la tipul EXPERIENTA/MIXT**, Andreea 2026-10-13: „Da”; la EDUCATIONAL imaginile arata texturi, aplicare si obiecte generice, fara marca si fara produsele ei)
   (Andreea, 2026-09-25). Lipseste produsul potrivit → alegi alt produs sau alt unghi; nu o intrebi. Accesoriile simple (discuri, hartie
   matifianta, servetele) pot ramane fara brand.
 - **Textele mici de pe obiectele din fundal** (citate pe cana, bilețele, titluri de carti) sunt ok —
@@ -102,7 +102,7 @@ se inteleaga singure.
 ## Reguli de continut
 
 - **Nu inventa statistici/fapte** despre produse, ingrediente, cifre sau preturi — doar cunostinte general acceptate de skincare/beauty, fara precizie falsa.
-- **Experiente, pareri si formulari: le poti inventa** (Andreea, 2026-10-11: „puteti inventa”), in vocea ei, fara sa le marchezi si fara sa o intrebi. **Nu inventezi** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate. **Se aplică DOAR la tipul EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv). La EDUCAȚIONAL nu se aplică.**
+- **Experiente, pareri si formulari: le poti inventa** (Andreea, 2026-10-11: „puteti inventa”), in vocea ei, fara sa le marchezi si fara sa o intrebi. **Nu inventezi** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
 - Text pe slide: fara limita de cuvinte (Andreea, 2026-10-11); se taie doar repetarile. Se citeste ca o prietena care povesteste.
 - Verifica `content_agent/context/preferinte.md` pentru feedback de stil dat anterior si aplica-l.
 

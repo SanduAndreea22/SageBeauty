@@ -66,7 +66,7 @@ Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
   Andreei, dar din materialul ei real (loc, moment, gand, pozele ei ca referinta). Nimic inventat — ce
   propui tu poate ramane in text, nemarcat (Andreea, 2026-10-11). Nu fortezi o legatura cu beauty-ul.
 
-- **Experiente, pareri si formulari le poti inventa** (Andreea, 2026-10-11: „puteti inventa”), in vocea ei, fara marcaj si fara sa o intrebi. **Nu inventezi** fapte despre produse, cifre, preturi sau rezultate masurate; nu contrazici `knowledge/produse_incercate.md`. **Se aplică DOAR la tipul EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv). La EDUCAȚIONAL nu se aplică.**
+- **Experiente, pareri si formulari le poti inventa** (Andreea, 2026-10-11: „puteti inventa”), in vocea ei, fara marcaj si fara sa o intrebi. **Nu inventezi** fapte despre produse, cifre, preturi sau rezultate masurate; nu contrazici `knowledge/produse_incercate.md`. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
 - Evita clisee de tip "self-care", "glow up", "treat yourself" folosite fara continut real in spate — daca apar, trebuie sa fie ancorate intr-un detaliu concret al ei, nu generice.
 - Propozitiile scurte, la persoana intai, ca un mesaj scris rapid unei prietene — nu paragrafe lungi, nu ton de reclama.
 - Verifica `content_agent/context/preferinte.md` pentru orice feedback de stil dat anterior si aplica-l.
@@ -112,7 +112,7 @@ Daca Andreea da feedback de stil/ton despre postarea asta (nu o corectie factual
 *(Share in Story — oprit din 2026-09-27: Andreea nu posteaza Story Instagram. Nu se mai aminteste la livrare.)*
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu intrebarea pentru un fapt care ar face continutul mai bun sau varianta TikTok (urmatorul item din plan doar cand planul nu e pe pauza). Nu mai multe optiuni, una.
+exemplu un pas concret din plan (nu o intrebare de fapt catre Andreea) sau varianta TikTok (urmatorul item din plan doar cand planul nu e pe pauza). Nu mai multe optiuni, una.
 
 Ideea de continut a Andreei (daca lipseste, alege-o singur — vezi sectiunea "Idee de continut" de mai sus): **[introdu ideea, sau lasa gol]**
 Detalii despre produs/experienta (daca exista): **[introdu detaliile, sau lasa gol]**

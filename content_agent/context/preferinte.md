@@ -279,3 +279,5 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 2026-10-13 — Conflict rezolvat după paznic: identitate_vizuala r.66-67 («îl întrebi ce folosește») aliniat la verificare r.99 și GRESELI 5: produs lipsă → alt produs/alt unghi, fără întrebare.
 
 2026-10-13 — Reguli curățate (Andreea: «repară regulile»): GRESELI 5 (excepția: tip neclar) și 6 rescrise lizibil; banner plan_continut r.143 aliniat.
+
+2026-10-13 — Audit reguli (Andreea: «repară regulile»): clauza „doar EXPERIENȚĂ/MIXT” refăcută ca să privească doar formularea experiențelor (interdicția faptelor inventate ține la toate tipurile); orice conflict se anunță (CLAUDE r.68); „întrebare pentru un fapt” scoasă din prompturi. Rămân la decizia Andreei: BLOCANT 1 (marcaj [DE APROBAT]) și 2 (postări personale). Raport: outputs/rapoarte/2026-10-13-audit-reguli.md.
