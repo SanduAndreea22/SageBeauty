@@ -42,7 +42,7 @@ Când Andreea trimite imaginile generate:
 3. Nu declar „bun" sau „curat" fără comparația asta. Dacă n-am avut poza reală la îndemână, spun asta.
 
 ## 5b. La EDUCAȚIONAL (Andreea, 13.10)
-Imaginile sunt generice: texturi, aplicare, obiecte fără marcă, fără poza de referință. Produsele ei reale (și compararea cu poza lor) doar la EXPERIENȚĂ/MIXT.
+Imaginile cu produse/obiecte sunt generice: texturi, aplicare, obiecte fără marcă, fără poză de referință de produs. Produsele ei reale (și compararea cu poza lor) doar la EXPERIENȚĂ/MIXT. **Fața Andreei poate apărea sau nu: decide echipa după idee (A7, 2026-10-13); când apare, se folosește poza ei de referință și blocul de fidelitate din `identitate_vizuala.md`.**
 
 ## 6. Ce NU se mai face
 - Canva (nicăieri). Imagini AI cu mențiunea „ilustrație AI". Prompturi scrise pentru altă poză decât cea încărcată.
