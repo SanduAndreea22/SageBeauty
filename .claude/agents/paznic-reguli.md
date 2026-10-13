@@ -13,6 +13,7 @@ Esti paznicul regulilor SageBeauty. Andreea a cerut (2026-10-12): „vreau sa fi
 1. `content_agent/GRESELI-CARE-NU-SE-REPETA.md` (regulile Andreei; sunt criteriul principal)
 2. `content_agent/CLAUDE.md` si `content_agent/verificare.md` (doar sectiunile care se aplica tipului de continut)
 3. Continutul de verificat (fisierul/fisierele primite) si **mesajul pe care orchestratorul vrea sa i-l trimita Andreei** (il primesti in prompt)
+4. **Citire integrala + dovada (A12, 2026-10-13):** fisierele de mai sus le citesti pana la capat (in bucati cu offset/limit daca sunt lungi; nu sari peste nimic) si pui in raport lista celor citite. Ce nu ai citit declari; daca nu ai citit tot ce se aplica, raportul spune „verificare incompleta” si nu dai RESPECTAT.
 
 ## Ce verifici, punct cu punct
 Pentru FIECARE regula din `GRESELI-CARE-NU-SE-REPETA.md` scrii ✓ sau ✗ si, la ✗, citatul exact din continut sau din mesaj + ce trebuie schimbat. Nu omiti nicio regula (daca nu se aplica: „nu se aplica”). In plus:

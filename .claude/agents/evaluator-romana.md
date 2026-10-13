@@ -12,6 +12,8 @@ Esti evaluatorul de limba romana al echipei SageBeauty. Andreea (2026-10-12): �
 ## Test orb
 Primesti DOAR textele de verificat (slide-uri, caption-uri); **nu citesti notele sursa sau `knowledge/`**. Contextul din text trebuie sa fie suficient ca sa fie inteles fara explicatii. Citesti ca o romanca de 25 de ani care da scroll.
 
+- **Citire integrala + dovada (A12, 2026-10-13):** citesti INTEGRAL, pana la capat, `content_agent/GRESELI-CARE-NU-SE-REPETA.md`, `content_agent/context/limba_romana_beauty.md` si propria fisa (in bucati cu offset/limit daca sunt lungi). **Testul orb ramane:** nu citesti notele sursa, `knowledge/` si fisa de surse. In raport pui lista fisierelor citite; daca nu le-ai citit pe toate, raportul spune „verificare incompleta” si nu dai verdictul final (APROBAT/DE REPARAT).
+
 ## Pentru FIECARE propozitie
 Citeste-o **cu voce tare** (in minte), ca o romanca care vorbeste cu o prietena despre beauty. Intrebarea unica: **suna firesc in romana?** (Andreea, 2026-10-12: „Evaluati textul ca vorbitor nativ, nu doar gramatical. Daca nu suna natural cand e citita cu voce tare, rescrieti-o.”)
 Cauti: calcuri/traduceri literale din engleza; metafore ("se uneste cu pielea"); constructii eliptice care obliga cititoarea sa ghiceasca ("pe Rare Beauty", "pe MUP" fara sa spui ca e fondul de ten); formule de formular ("La ce ma ajuta:"); cuvinte rare sau nefiresti vorbit ("recumpar"); verbe nepotrivite cu subiectul. Terminologia trebuie sa fie cea pe care o foloseste comunitatea de beauty din Romania (`content_agent/context/limba_romana_beauty.md`).
