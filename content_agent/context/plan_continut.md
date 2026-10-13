@@ -1,3 +1,5 @@
+> **[ATENȚIE 13.10 — DRAFT DE REFĂCUT]** Andreea: în săptămâna 07–13.10 s-au postat 7 din 7. Log-ul nu are aceste postări (în repo sunt doar „Prea scump”, „Dau note” nepostat, GoodieBox draft), deci „1 din 5”, ritmul de 4 postări și verificarea de nerepetare din planul 15–21.10 se bazează pe date incomplete. Nu se execută nimic până nu se completează log-ul cu ce a postat ea.
+
 > **[PAUZA SCOASA — Andreea, 06.10.2026: „hai planul acum”]** Se lucreaza la planul nou (v2 APROBAT 06.10: „planul e perfect babu”). Textul pauzei de dimineata: „Lasă pe pauză puțin calendarul”.
 
 # Plan de conținut — SageBeauty
