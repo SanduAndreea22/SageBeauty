@@ -68,7 +68,7 @@ poate respecta, ce anume si de ce (ex: „am inventat parerea ta despre X in voc
 - [ ] Fiecare slide are o imagine reala (fata, piele, produs, textura, mana) — niciun slide cu
       iconita pe fundal plat. *(2026-09-23: v1 "nu e asa wow".)*
 - [ ] **Re-hook** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): un slide din mijloc redeschide curiozitatea prin conținut (surpriză, contrast), nu prin anunț scris; ultimul slide spune următorul pas (o acțiune).
-- [ ] Compozitii diferite, nu acelasi tip de doua ori la rand; minimum un slide gresit vs corect.
+- [ ] Compozitii diferite, nu acelasi tip de doua ori la rand; un slide gresit vs corect doar unde se potriveste ideii (A5, 2026-10-13).
 - [ ] Obiectele-subiect au forme diferite (nu doua "picaturi"). *(2026-09-23.)*
 - [ ] Fiecare prompt de imagine: "o singura imagine, nu colaj", 4:5, realism, "nu schimba
       trasaturile fetei" cand apare fata.

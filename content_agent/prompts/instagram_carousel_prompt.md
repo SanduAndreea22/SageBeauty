@@ -53,9 +53,9 @@ celalalt ca idee separata.
    `tone_of_voice.md`).
 2. **Slide-urile din mijloc:** cate un sfat/punct pe slide, fiecare cu o imagine care **arata exact
    sfatul de pe el** (nu o imagine generica de beauty pusa langa text).
-3. **Minimum un slide "inainte si dupa" sau "gresit vs corect"** — imagine impartita in doua, cu
+3. **Un slide "inainte si dupa" sau "gresit vs corect", UNDE SE POTRIVESTE ideii** (nu obligatoriu; A5, 2026-10-13) — imagine impartita in doua, cu
    eticheta clara pe fiecare parte.
-4. **Penultimul slide — rezumat rapid, facut sa fie salvat:** toate punctele intr-o lista scurta,
+4. **Penultimul slide — rezumat rapid, facut sa fie salvat; DOAR la carusele de 6+ slide-uri** (la 4-5 slide-uri nu se pune, ar repeta ce s-a vazut; A5, 2026-10-13): toate punctele intr-o lista scurta,
    peste o imagine linistita (ex: blat cu produsele, lumina calda), cu indemn discret la salvare.
 5. **Ultimul slide — intrebare pentru comentarii, cu imagine**, nu doar text (ex: prim-plan cu fata
    ei, privire complice spre camera).
