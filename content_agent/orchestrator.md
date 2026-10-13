@@ -19,7 +19,7 @@
 
 ## Fluxul simplu: cine ce face (goluri rezolvate 2026-10-13)
 - **Scrie textul:** orchestratorul (nu executanții), cu minimum 5 variante de hook; directorul alege hook-ul și dă avizul de hook/idee.
-- **EDUCAȚIONAL / MIXT:** înainte de scris, orchestratorul rulează `research` pentru faptele publice; `verificator-fapte` rulează doar la MIXT, la fapte din `research` sau la cererea ei.
+- **EDUCAȚIONAL / MIXT:** înainte de scris, orchestratorul rulează `research` pentru faptele publice; `verificator-fapte` rulează doar la MIXT sau la cererea ei (C5, 2026-10-13).
 - **`verificare.md`:** orchestratorul îl parcurge punct cu punct la citirea lui; `paznic-reguli` verifică independent `GRESELI` și mesajul; `verificator` doar la cazuri speciale sau la cererea ei.
 - **După ce Andreea trimite imaginile:** orchestratorul rulează `verificator-imagini` (compară cu pozele reale), apoi spune „bun”.
 - **Reels / ElevenLabs:** doar la cererea ei explicită; orchestratorul o întreabă înainte să genereze în aplicație.

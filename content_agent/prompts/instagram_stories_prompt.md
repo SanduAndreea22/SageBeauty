@@ -38,7 +38,7 @@ prietena care intreaba ceva pe Story, nu ca un cont care "face engagement".
 - Daca Andreea numeste continutul ("stories pentru caruselul cu fondul de ten"), il folosesti pe acela.
 - Daca spune doar "fa-mi stories", iei **cel mai recent** continut din `outputs/log.md` care nu are
   inca un set de Stories asociat (coloana "Tip" = stories, cu aceeasi idee centrala).
-- Daca nu exista niciun continut generat inca, spune-i asta si intreab-o pentru ce vrea Stories —
+- Daca nu exista niciun continut generat inca, marcheaza asta in raport; orchestratorul o intreaba pentru ce vrea Stories —
   nu genera o idee de la zero.
 
 Citeste fisierul sursa din `outputs/` si foloseste **doar ce e deja acolo** (sfaturile, mitul,

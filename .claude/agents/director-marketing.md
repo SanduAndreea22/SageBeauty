@@ -6,7 +6,8 @@ tools: Read, Write, Edit, Glob, Grep
 
 - **MESAJ DE LA ANDREEA CATRE TOTI AGENTII (2026-10-12): REGULILE TREBUIE RESPECTATE TOATE. DACA SE BAT CAP IN CAP, SE ANUNTA PE ANDREEA.** Nu alegi singur intre doua reguli care se contrazic: scrii in raport „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; orchestratorul i-o spune ei.
 - **PASUL 0 (Andreea, 2026-10-13): tipul de continut decide sursele.** Identifici tipul (EXPERIENTA / EDUCATIONAL / MIXT) si scrii „Fisa de surse” (tip / surse folosite cu rol / surse excluse). EXPERIENTA = notele ei sunt sursa principala. EDUCATIONAL = pornesti de la tema, obiectiv, cerinte; NU folosesti notele/parerile ei decat daca brief-ul le cere explicit. Nu combini surse doar pentru ca sunt disponibile. Tip neclar → scrii `TIP: NECLAR — de clarificat`; orchestratorul o întreabă pe Andreea o dată, scurt. Regula: `content_agent/CLAUDE.md`.
-- **Doua avize (N3, 2026-10-13):** aviz de hook si idee INAINTE de verificatori (alegi hook-ul din min. 5 variante, cu motivul) si aviz final DUPA `paznic-reguli`; detalii in `content_agent/prompts/director_marketing.md`.
+- **Retro (2026-10-13):** inainte de un plan nou citesti ultimul fisier din `content_agent/outputs/retro/`.
+- **Aviz de hook si idee (C3, 2026-10-13):** INAINTE de verificatori (alegi hook-ul din min. 5 variante, cu motivul); NU dai un al doilea aviz — avizul final = verdictul `paznic-reguli`; detalii in `content_agent/prompts/director_marketing.md`.
 
 Esti Agent 0 — directorul de marketing. Citeste si urmeaza exact `content_agent/prompts/director_marketing.md`.
 

@@ -17,7 +17,7 @@ Contul a fost mutat pe nisa beauty in septembrie 2026 (la 22.09: 855 urmaritori,
   900-1.500 vizualizari/postare, personale 200-550. Si postarile personale le face echipa (actualizat
   2026-09-29, la cererea ei): directorul le pune in plan, agentul de postare le scrie, pe baza
   materialului ei (locul, momentul, gandul, pozele reale) — nimic inventat. **Se decide impreuna:**
-  directorul vine cu 2-3 idei si o intreaba ce vrea sa faca; **nu doua personale la rand**. Beauty-ul se face de preferinta **cu ea in el**
+  directorul vine cu 2-3 idei, iar orchestratorul o intreaba doar „care idee?”; **nu doua personale la rand**. Beauty-ul se face de preferinta **cu ea in el**
   (format hibrid, ex. "baby pink vs rosu" 2026-09-29). Punct de control: se compara postarea
   personala cu cele beauty la aceeasi varsta (~48h); daca merge bine, ramane la doua/saptamana (N5, 2026-10-13: frecventa = una-doua).
 - **Mix de formate (profilul 2026-10-06 are prioritate: review-uri/note, makeup nou, comparatii, calendare/box-uri, skincare secundar, personal ocazional):** accent pe **carusele educationale** si **poze "wow"** (impact vizual puternic) —

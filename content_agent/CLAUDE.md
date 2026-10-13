@@ -46,7 +46,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 - **SELECȚIA INFORMAȚIILOR DUPĂ TIPUL DE CONȚINUT (Andreea, 2026-10-13) — obligatoriu, înaintea oricărei redactări.** **Pasul 0:** identifici TIPUL conținutului și scrii la începutul fișierului de livrare o „Fișă de surse”: `TIP: …` / `SURSE FOLOSITE (și rolul fiecăreia): …` / `SURSE EXCLUSE: …`. Dacă tipul nu e clar, agentul scrie în Fișă `TIP: NECLAR — de clarificat`, iar **orchestratorul o întreabă pe Andreea o dată, scurt** (excepție de la „fără întrebări”; agenții comunică doar prin fișiere); nu presupui.
   1. **EXPERIENȚĂ** (recenzie, „dau note”, comparație de produse ale ei, rutină, culise, postare personală): notele ei sunt sursa principală; le dezvolți în opinii naturale și coerente, fără concluzii sau experiențe neexprimate de ea (limitele din `GRESELI-CARE-NU-SE-REPETA.md`, regula 16).
   2. **EDUCAȚIONAL** (explicație, sfat, „cum alegi”, mit contrazis, „răspuns” la o întrebare): pornești de la **tema, obiectivul și cerințele materialului**; folosești informații relevante pentru explicarea subiectului (cunoștințe generale acceptate sau fapte cu sursă din `research`). **Nu preiei automat notele sau părerile ei** doar pentru că sunt disponibile în context.
-  3. **Experiența ei într-un material educațional** intră doar dacă ea o cere explicit sau dacă cerința/brief-ul o include clar („include exemple din produsele ei”). Faptul că are o părere despre un primer nu înseamnă că acea părere se folosește pentru a construi explicația despre primer.
+  3. **Experiența ei într-un material educațional** intră doar dacă ea o cere explicit („include exemple din produsele ei”); brief-ul o poate include doar dacă ea a cerut-o (C2, 2026-10-13; profilul strategic §8). Faptul că are o părere despre un primer nu înseamnă că acea părere se folosește pentru a construi explicația despre primer.
   4. **Nu combini informații din surse sau contexte diferite** doar pentru că sunt disponibile. Fiecare informație are un rol clar în sarcina curentă (scris în Fișa de surse).
   5. **MIXT** = brief-ul precizează ce parte e experiență și ce parte e subiect. Fișierele `knowledge/produse_incercate.md`, `analiza_ten.md`, `despre_mine.md`, `profilul_meu.md` se citesc la tipurile EXPERIENȚĂ/MIXT, nu la EDUCAȚIONAL (decât dacă brief-ul le cere).
 
@@ -101,7 +101,7 @@ Cand Andreea spune ca un rezultat e gresit, **nu adaugi automat o regula noua**.
 ## Protocolul de gestionare a regulilor (Andreea, 2026-10-06)
 
 Inainte sa propui o regula noua sau sa modifici una existenta:
-1. Identifici sursa regulilor aplicabile. 2. Citesti fisierele relevante cu instrumentele disponibile. 3. Cauti reguli similare sau contradictorii (rulezi `auditor-reguli` pe modificarea propusa, inainte sa i-o prezinti Andreei). 4. Stabilesti daca regula noua e necesara. 5. Identifici exact ce se pastreaza, se clarifica sau se inlocuieste. 6. Prezinti conflictul si solutia recomandata. 7. **Astepti aprobarea Andreei.** 8. Aplici numai modificarea aprobata. 9. Verifici ca a fost aplicata corect (rulezi `auditor-reguli` din nou dupa aplicare). 10. Notezi modificarea in jurnal (`context/preferinte.md`, intrare datata).
+1. Identifici sursa regulilor aplicabile. 2. Citesti fisierele relevante cu instrumentele disponibile. 3. Cauti reguli similare sau contradictorii (rulezi `auditor-reguli` pe LOT — la sfarsitul unei serii de modificari aprobate, cu lista fisierelor atinse, nu pe fiecare modificare; Andreea, 2026-10-13). 4. Stabilesti daca regula noua e necesara. 5. Identifici exact ce se pastreaza, se clarifica sau se inlocuieste. 6. Prezinti conflictul si solutia recomandata. 7. **Astepti aprobarea Andreei.** 8. Aplici numai modificarea aprobata. 9. Verifici ca a fost aplicata corect (rulezi `auditor-reguli` pe lot, dupa aplicarea seriei, cu lista fisierelor atinse). 10. Notezi modificarea in jurnal (`context/preferinte.md`, intrare datata).
 
 Daca nu poti consulta toate sursele relevante, **nu declari verificarea completa** — spui care e limitarea.
 
@@ -153,6 +153,7 @@ content_agent/
 │   ├── tone_of_voice.md   ← ✅ ton de voce, din brief-ul initial
 │   ├── content_strategy.md ← ✅ ritm, mix de formate, plan de continut, rotatie teme
 │   ├── plan_continut.md   ← planul de postari curent (draft/aprobat + itemi de facut/facut)
+│   ├── limba_romana_beauty.md ← ghidul de romana naturala (citit la orice text)
 │   ├── identitate_vizuala.md ← ✅ reguli vizuale pentru tot feed-ul (director de creatie)
 │   ├── reguli_imagini.md  ← ✅ SURSA UNICA pentru imagini generate (metoda, verificare, interdictii) — 2026-10-04
 │   ├── preferinte.md      ← feedback de stil per-continut + jurnal de modificari reguli
@@ -184,6 +185,7 @@ content_agent/
     ├── reels/
     ├── stories/
     ├── rapoarte/          ← rapoartele directorului din statistici
+    ├── retro/             ← sedinta scrisa dupa fiecare plan (cauze, nu reguli automate) — 2026-10-13
     ├── planuri/           ← ARHIVA planurilor (un fisier pe plan + INDEX.md); planul ACTIV e in context/plan_continut.md
     └── briefuri/          ← brief-urile directorului pentru echipa
 ```

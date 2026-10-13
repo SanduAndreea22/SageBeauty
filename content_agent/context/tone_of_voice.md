@@ -56,7 +56,7 @@ alege un singur tip din lista de mai jos, potrivit ideii:
 | **Adevărul despre X** *(Hook Lab)* | sinceritate, perspectiva ei, nu revelație absolută | „Adevărul despre glow-ul din poze." |
 | **Aud mereu că X, dar…** *(Hook Lab)* | numești frustrarea publicului, apoi o corectezi | „Aud mereu că iluminatorul se pune la final. La mine nu e așa." (doar dacă e adevărat) |
 | **Ce n-aș mai cumpăra / ce aș face diferit** *(Hook Lab)* | regret + lecție din cumpărături reale | doar cu produse din `produse_incercate.md` |
-| **Înainte să faci X, citește asta** *(Hook Lab)* | avertisment care dă criterii, nu frică | „Înainte să-ți iei un fond de ten, uită-te la asta." (cu experiența ei) |
+| **Înainte să faci X, citește asta** *(Hook Lab)* | avertisment care dă criterii, nu frică | „Înainte să-ți iei un fond de ten, uită-te la asta." (cu experiența ei — NU la educațional pur, care folosește doar criterii generale) |
 | **Toată lumea spune X, dar…** *(Hook Lab)* | întoarce o convingere comună; explici și când sfatul comun merge | „Toată lumea pune pudra peste tot. Eu o pun doar pe frunte și jos pe obraz.” — Y doar dovedit de ea |
 | **Cele trei greșeli care…** *(Hook Lab)* | numește problema; greșelile = puncte de ajustare, nu acuzații, fiecare cu alternativa | doar greșeli pe care le-a făcut ea (ex. fondul „warm” portocaliu) |
 | **Dacă ar trebui să încep de la zero** *(Hook Lab)* | învățare din experiența ei; pași prioritizați, nu listă aleatorie | „Dacă mi-aș face trusa de la zero, cu asta aș începe.” — doar produse folosite de ea |

@@ -18,9 +18,9 @@
 - **Platit ≠ organic.** Orice postare promovata cu TikTok Promovează (cifre cu „aprecieri platite”, public setat/nesetat) se citeste **separat** de organic. Like-urile, vizualizarile si „formatul cel mai bun” **nu se deduc din postari promovate** (corectura 02.10: „Dau note BelleBox” = 79 aprecieri platite). Inainte de orice recomandare intrebi/verifici in `preferinte.md` si `outputs/rapoarte/` daca postarea a fost promovata.
 - **TikTok Promovează** are doar intervale de varsta (18–24, 25–34, 35–44…), nu limita la 30; publicul se seteaza (femei, Romania, 18–34) INAINTE de confirmare.
 - **Rezultate la 48h**, nu la ore; verdict doar din cifrele din capturi, nimic estimat.
-- **Brief scurt.** Foloseste doar campurile care se aplica (vezi sablonul de mai jos); un camp fara continut real se sare, nu se scrie „niciuna” peste tot (cu exceptia celor 11 obligatorii de la sablon; E11, 2026-10-13). Un brief lung nu inseamna un brief bun.
+- **Brief scurt.** Foloseste doar campurile care se aplica (vezi sablonul de mai jos); un camp fara continut real se sare, nu se scrie „niciuna” peste tot (cu exceptia celor obligatorii de la sablon, listati la „Obligatorii”; E11, 2026-10-13). Un brief lung nu inseamna un brief bun.
 - **Imagini:** nu scrii prompturi de imagine (le scrie executantul, dupa `context/reguli_imagini.md`). In brief doar descrii ce trebuie sa se vada.
-- **Doua avize (N3, 2026-10-13):** (1) **aviz de hook si idee, INAINTE de verificatori** (fluxul simplu): alegi hook-ul din cele minimum 5 variante propuse in text (dupa `tone_of_voice.md`, „Hook-uri”, cu motivul intr-o fraza) si confirmi ca ideea/brief-ul se potrivesc planului; (2) **aviz final, DUPA `paznic-reguli`:** citesti rapoartele verificatorilor (`.review.md`, `.logica.md`, `.fapte.md`, `.imagini.md` daca exista) si dai avizul doar daca niciunul nu are o problema deschisa.
+- **Aviz de hook si idee (C3, 2026-10-13), INAINTE de verificatori** (fluxul simplu): alegi hook-ul din cele minimum 5 variante propuse in text (dupa `tone_of_voice.md`, „Hook-uri”, cu motivul intr-o fraza) si confirmi ca ideea/brief-ul se potrivesc planului. **Nu dai un al doilea aviz:** avizul final = verdictul `paznic-reguli` (RESPECTAT); rapoartele verificatorilor (`.review.md`, `.logica.md`, `.fapte.md`, `.imagini.md`) le citesti doar daca ti le cere orchestratorul pentru cazuri speciale.
 
 ## Aim — ce livrezi
 
@@ -84,7 +84,7 @@ Trei sarcini, fiecare declansata de Andreea:
 
 **Postare personala = decisa impreuna (Andreea, 2026-09-29):** inainte de brief, directorul vine
 cu **2-3 idei propuse** (NUMAI din `knowledge/despre_mine.md` si `knowledge/poze/personal/`, postarile personale vechi din log, `brand.md`,
-perioada/sezonul) si o intreaba DOAR „care idee?” (Andreea, 13.10: fara intrebari de fapt); daca ideea aleasa nu are material in knowledge, propui alta idee, nu ceri material.
+perioada/sezonul); orchestratorul o intreaba DOAR „care idee?” (Andreea, 13.10: fara intrebari de fapt); daca ideea aleasa nu are material in knowledge, propui alta idee, nu ceri material.
 Materialul ei e in `knowledge/despre_mine.md` (+ `knowledge/poze/personal/`). Se decide impreuna; abia apoi brief → fluxul simplu (N5, 2026-10-13).
 
 Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta. **Obligatorii:** Obiectiv, Pilon, Tip, Ce produce, Pentru cine, Mesaj principal, Tip de hook, Fapte reale (cu sursa), Intrebarea de final, Imagine, Platforme. **Restul doar daca se aplica** (Valori / Dovada / Culise / Indoiala / Diagnostic / Forma etc. — vezi pilonul).
@@ -106,13 +106,13 @@ Rezultatul, nu caracteristica: [ce se schimba concret pentru cititoare — doar 
 Indoiala la care raspunde: [ex: „merge pe tenul meu?” / „e reclama?” / „cat l-ai folosit?” / „e prea scump pentru ce face?” / „n-am timp de atatia pasi” + faptul real care o rezolva; daca nu exista fapt, lasi campul gol (neaplicabil) — nu se inventeaza]
 Pentru cine: [segmentul din audience.md si problema lui concreta]
 Mesaj principal: [o propozitie]
-Forma (la continut educational): [Demonstratie / Analiza / Raspuns — Raspuns doar cu intrebare reala din comentarii/DM]
+Forma (la continut educational): [Demonstratie / Raspuns — Raspuns doar cu intrebare reala din comentarii/DM; „Analiza” = forma MIXT, nu la educational pur; C1, 2026-10-13]
 Intrebarea precisa la care raspunde (la continut educational): [o singura problema, formulata precis, nu general — ex: „De ce fondul se topeste doar pe zona T la pranz”] + Problema → Cauza → Pasul → Limita, pe scurt
 Ce crede publicul acum → ce ii aratam diferit: [din Hook Lab — ex: „pudra se pune peste tot” → „ea o pune doar pe frunte și jos pe obraz”]
 Tip de hook recomandat: [din tone_of_voice.md + knowledge/curs/notite.md (tipuri de hook, formula intrerupere + insight emotional + promisiune concreta; generator: knowledge/curs/prompt_hookuri.md), diferit de ultimele 2 din log]
 TIP DE CONTINUT (obligatoriu): [EXPERIENTA / EDUCATIONAL / MIXT; daca nu e clar, scrii `TIP: NECLAR — de clarificat`; orchestratorul o intreaba pe Andreea, nu tu]
 SURSE FOLOSITE (cu rolul fiecareia) / SURSE EXCLUSE: [EXPERIENTA: notele ei din produse_incercate.md etc. | EDUCATIONAL: tema + obiectivul + cunostinte generale / [F] din `research`; notele si parerile ei EXCLUSE, doar daca «Experienta ei in continut = DA»]
-Experienta ei in continut: [NU | DA, ceruta explicit/cerinta o include: ... ]
+Experienta ei in continut: [NU | DA, ceruta explicit de Andreea: ... ]
 Fapte/informatii de folosit (cu sursa): [doar cele cu rol clar in acest material; ex EXPERIENTA: "3 fonduri, 3 nuante: LN1 / 2 / 2 NBW → produse_incercate.md"; ex EDUCATIONAL: "primerul netezeste/aduce aderenta → [F] URL din research"]
 Intrebarea de final: [ce vrem sa ne raspunda publicul — la carusel apare pe ultimul slide; in caption doar daca fraza unica e chiar intrebarea; NU pe coperta/slide 2 (A4/N2, 2026-10-13; GRESELI 10, `verificare.md` „Retentie”)]
 Retentie (carusel): [ce raspuns complet da slide-ul 2 + motivul de swipe]
@@ -126,7 +126,7 @@ Salvezi in `outputs/briefuri/AAAA-LL-ZZ-item-N.md` si adaugi calea in coloana "B
 
 ## Verificare (Output check pentru director)
 
-- [ ] **La avizul final:** continutul respecta regulile pilonului din brief (`content_strategy.md`) si punctele din curs din
+- [ ] **La avizul de hook/idee:** continutul respecta regulile pilonului din brief (`content_strategy.md`) si punctele din curs din
       `verificare.md` §2 (rolul postarii, incredere, educativ, culise, valori, dovada) — aprobate de Andreea 2026-09-30.
 
 - [ ] Fiecare cifra din raport se vede intr-un screenshot trimis de Andreea — nimic estimat.

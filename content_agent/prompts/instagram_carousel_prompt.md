@@ -56,7 +56,7 @@ celalalt ca idee separata.
 3. **Un slide "inainte si dupa" sau "gresit vs corect", UNDE SE POTRIVESTE ideii** (nu obligatoriu; A5, 2026-10-13) — imagine impartita in doua, cu
    eticheta clara pe fiecare parte.
 4. **Penultimul slide — rezumat rapid, facut sa fie salvat; DOAR la carusele de 6+ slide-uri** (la 4-5 slide-uri nu se pune, ar repeta ce s-a vazut; A5, 2026-10-13): toate punctele intr-o lista scurta,
-   peste o imagine linistita (ex: blat cu produsele, lumina calda), cu indemn discret la salvare.
+   peste o imagine linistita (ex: blat cu produsele, lumina calda), fara alta cerere peste intrebare; salvarea apare doar daca e actiunea principala din brief (o singura actiune; `verificare.md`).
 5. **Ultimul slide — intrebare pentru comentarii, cu imagine**, nu doar text (ex: prim-plan cu fata
    ei, privire complice spre camera).
 
