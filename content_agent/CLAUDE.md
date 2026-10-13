@@ -113,10 +113,17 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 |---|---|
 | Platforme (doar TikTok + Instagram feed) | `CLAUDE.md` (sectiunea „Ce faci”) |
 | Hashtag-uri max 5, emoji 2-3, lungimea caption-ului | `context/tone_of_voice.md` |
-| Inventarea (experiente/pareri da; fapte de produs/cifre/preturi nu) | `CLAUDE.md` („Reguli de continut”) |
+| Dezvoltarea observatiilor (EXPERIENTA/MIXT: dezvolti din notele ei, nu inventezi experiente noi; fapte de produs/cifre/preturi niciodata) | `CLAUDE.md` („Reguli de continut”, «Dezvoltare, nu inventie»); limitele: GRESELI 16 |
 | Cine compara imaginile primite | orchestratorul ruleaza `verificator-imagini`, dupa `context/reguli_imagini.md` §5 (`verificator` nu le compara) |
 | Ordinea de prioritate la conflict | `CLAUDE.md` („Prioritate la conflict”); celelalte fisiere doar trimit aici |
-| Caption TikTok (1-2 propozitii) | `context/tone_of_voice.md` („Caption IG” + nota TikTok) |
+| Caption TikTok (1-2 propozitii, intrebarea finala intra in ele) | `context/tone_of_voice.md` („Caption IG” + nota TikTok) |
+| Pasul 0 / Fisa de surse (SURSE FOLOSITE / SURSE EXCLUSE) | `CLAUDE.md` („Selectia informatiilor dupa tipul de continut”) |
+| „Citire integrala + dovada” | `CLAUDE.md` (sectiunea „Echipa ca agenti separati”) si clauza din `.claude/agents/`; textul e identic in cele 14 fise |
+| Imagini cu produse reale doar la EXPERIENTA/MIXT | `context/reguli_imagini.md` |
+| Structura educationala / piloni (Valori, Dovada, Culise) | `context/content_strategy.md` |
+| Alegerea hook-ului (tipuri, cine alege) | `context/tone_of_voice.md` („Hook-uri”); cine alege: `CLAUDE.md` („Hook-ul”) |
+| Rutarea pe tip de cerere + „pachet” | `content_agent/CLAUDE.md` („Rutare”); `/CLAUDE.md` din radacina si `prompts/README.md` doar trimit aici |
+| Intrebarea finala + fraza de trimitere | `context/tone_of_voice.md` („Caption IG”) |
 
 Profilul strategic castiga si fata de locul unic (vezi „Prioritate la conflict”).
 

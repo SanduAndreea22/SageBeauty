@@ -15,7 +15,7 @@
 > `context/tone_of_voice.md`, „Caption IG” (regula unică; carusel/postare nouă = o frază, postare cu o poză = 2-4 propoziții).** Detalii: `verificare.md` §2.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
+> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea finala intra in ele), 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
 > fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
@@ -89,7 +89,7 @@ HOOK: [tipul folosit — identificare/curiozitate/mit contrazis/adresare directa
 
 VARIANTA TIKTOK (aceleasi imagini, photo mode):
 Titlu: [hook-ul, max ~60 caractere, poate avea 1 emoji]
-Caption: [1-2 propozitii scurte + aceeasi intrebare de final]
+Caption: [1-2 propozitii scurte; intrebarea de final intra in ele]
 Hashtag-uri: [3-5, specifice temei]
 Sunet: [melodie propusă `[DE APROBAT]`: "Titlu" – Artist (existența o verifică Andreea în aplicație); volum mic; alternativă: sunet original dacă vrea să promoveze]
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-plan-crestere-instagram.md`):
