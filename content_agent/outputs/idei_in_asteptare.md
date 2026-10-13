@@ -7,6 +7,7 @@ Glow 01.10 · Combinații buze 02.10 · Relax time 03.10 (în citire finală) ·
 
 ## Idei (fără termen)
 - **„Nu e vorba doar de culoare” — după 1 oră, după 6 ore** (idee a Andreei, 03.10): carusel/postare despre ce contează la un fond sau un blush dincolo de nuanță: cât rezistă, cum se poartă pe ten, cum arată după 1h și 6h. Doar cu produse încercate de ea și cu observațiile ei reale (din `produse_incercate.md`, ex. MUP: după ~jumătate de zi apare sebumul); nimic inventat; poze „după 1h / 6h” doar dacă le face ea real. Se leagă de caruselul fondului de ten (cel mai bun organic).
+- **„Dau note — Tested by Deea” (carusel scris 07.10, `outputs/carusele/2026-10-07-dau-note-tested-by-deea.md`):** amânat de Andreea (07.10, 11.10); 13.10: nu i se pare interesant ca subiect acum → nu intră în planul 15–21.10. Rămâne scris, neatins; nu se execută până nu cere ea.
 - Postare cu toate blush-urile și toate corectoarele ei (Merit Flush Balm poate intra la blush-uri).
 - GoodieBox / calendar „Dau note” — după ce testează ea.
 - **Calendar GoodieBox — carusel „ce e înăuntru”, același format ca la Sephora, 24 de produse, țintă marți 06.10** (decizia Andreei, 01.10; pozele cu produsele până luni seara): o listă pe categorii, fără note și fără prețuri; ea îl ridică 01.10 și trimite pozele. Poate fi altă postare decât „Dau note” (care vine după ce testează). Conținutul = `[DE CONFIRMAT]` din poze. Format de reluat: `outputs/carusele/2026-10-05-calendar-sephora.md`.
