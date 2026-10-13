@@ -11,6 +11,14 @@ poate respecta, ce anume si de ce (ex: „am inventat parerea ta despre X in voc
 > **Din 2026-09-27: TikTok + Instagram feed** (decizia Andreei). §5c (Threads) si orice Story Instagram (share
 > sau set) **nu se mai aplica**; §5d = "verifica dupa postare ca descrierea a aparut pe TikTok si pe Instagram".
 
+## 0. Tip de conținut și surse (Andreea, 2026-10-13) — se verifică PRIMUL
+
+- [ ] Există „Fișa de surse” la începutul fișierului: `TIP` / `SURSE FOLOSITE (cu rol)` / `SURSE EXCLUSE`.
+- [ ] Tipul e corect pentru cerere (EXPERIENȚĂ / EDUCAȚIONAL / MIXT); dacă era neclar, s-a cerut clarificare.
+- [ ] **Recenzie / experiență:** sursa principală = notele ei; opiniile sunt dezvoltate din ele, fără concluzii sau experiențe inventate.
+- [ ] **Educațional:** conținutul pornește de la temă, obiectiv și cerințe; informațiile sunt cunoștințe generale acceptate sau [F] cu sursă (`research`). **Nu apar notele/părerile ei** (produse, note, păreri, „eu folosesc…”) decât dacă brief-ul le cere explicit.
+- [ ] Fiecare informație folosită are un rol clar în sarcina curentă; nu s-au combinat surse sau contexte diferite doar pentru că erau disponibile.
+
 ## 1. Adevar (pentru orice tip de continut)
 
 > **Fidelitate = ideea, nu cuvintele (Andreea, 2026-10-11):** textul nu trebuie sa foloseasca exact cuvintele ei, dar trebuie sa transmita cam aceeasi idee. Se accepta reformulari (ex. „gras” → „lucios”, cu aceeasi idee); NU se accepta fapte noi, frecvente sau cifre nedeclarate, nici o idee schimbata.
@@ -19,7 +27,7 @@ poate respecta, ce anume si de ce (ex: „am inventat parerea ta despre X in voc
 - [ ] Nicio statistica, cifra, pret sau caracteristica de produs inventata; sfaturile sunt cunostinte general acceptate sau un [F] cu URL din raportul `research` (sursa valida pentru fapte generale, nu pentru experienta/parerea Andreei).
 - [ ] **Expertiza = ce a testat ea**, nu un titlu: fără „ca makeup artist / specialist / dermatolog” sau autoritate profesională pe care n-o are. (curs 30.09, regulă aprobată: „fă reguli din toate”)
 - [ ] Parerile ei sunt formulate ca ale ei ("pentru mine"), nu ca adevar universal.
-- [ ] Frazele despre produse, cifre si preturi au sursa in `knowledge/`; experientele/parerile inventate nu contrazic `knowledge/`.
+- [ ] Frazele despre produse, cifre si preturi au sursa in `knowledge/`; experientele/parerile inventate nu contrazic `knowledge/`. **(Doar la continut de tip EXPERIENTA/MIXT; la EDUCATIONAL vezi §0: fara note/pareri ale ei, fapte cu sursa.)**
 
 ## 2. Text
 

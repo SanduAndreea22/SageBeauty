@@ -108,7 +108,10 @@ Forma (la continut educational): [Demonstratie / Analiza / Raspuns — Raspuns d
 Intrebarea precisa la care raspunde (la continut educational): [o singura problema, formulata precis, nu general — ex: „De ce fondul se topeste doar pe zona T la pranz”] + Problema → Cauza → Pasul → Limita, pe scurt
 Ce crede publicul acum → ce ii aratam diferit: [din Hook Lab — ex: „pudra se pune peste tot” → „ea o pune doar pe frunte și jos pe obraz”]
 Tip de hook recomandat: [din tone_of_voice.md + knowledge/curs/notite.md (tipuri de hook, formula intrerupere + insight emotional + promisiune concreta; generator: knowledge/curs/prompt_hookuri.md), diferit de ultimele 2 din log]
-Fapte reale de folosit (cu sursa): [ex: "3 fonduri, 3 nuante: LN1 / 2 / 2 NBW → produse_incercate.md"]
+TIP DE CONTINUT (obligatoriu): [EXPERIENTA / EDUCATIONAL / MIXT; daca nu e clar, il intrebi pe Andreea inainte de brief]
+Surse permise (cu rolul fiecareia) / Surse excluse: [EXPERIENTA: notele ei din produse_incercate.md etc. | EDUCATIONAL: tema + obiectivul + cunostinte generale / [F] din `research`; notele si parerile ei EXCLUSE, doar daca «Experienta ei in continut = DA»]
+Experienta ei in continut: [NU | DA, ceruta explicit/cerinta o include: ... ]
+Fapte/informatii de folosit (cu sursa): [doar cele cu rol clar in acest material; ex EXPERIENTA: "3 fonduri, 3 nuante: LN1 / 2 / 2 NBW → produse_incercate.md"; ex EDUCATIONAL: "primerul netezeste/aduce aderenta → [F] URL din research"]
 Intrebarea de final: [ce vrem sa ne raspunda publicul — la carusel apare si pe coperta/slide 2]
 Retentie (carusel): [ce raspuns complet da slide-ul 2 + motivul de swipe]
 De evitat: [din bad_posts.md / preferinte.md, relevant pentru item]

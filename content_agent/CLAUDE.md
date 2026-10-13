@@ -41,6 +41,13 @@ generat). Daca cererea e ambigua (ex: doar "fa-mi ceva pentru
 Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si nu amesteca formatele.
 
 ## Reguli de continut (obligatoriu, pentru toti agentii)
+- **SELECȚIA INFORMAȚIILOR DUPĂ TIPUL DE CONȚINUT (Andreea, 2026-10-13) — obligatoriu, înaintea oricărei redactări.** **Pasul 0:** identifici TIPUL conținutului și scrii la începutul fișierului de livrare o „Fișă de surse”: `TIP: …` / `SURSE FOLOSITE (și rolul fiecăreia): …` / `SURSE EXCLUSE: …`. Dacă tipul nu e clar, **ceri clarificare** (excepție de la „fără întrebări”); nu presupui.
+  1. **EXPERIENȚĂ** (recenzie, „dau note”, comparație de produse ale ei, rutină, culise, postare personală): notele ei sunt sursa principală; le dezvolți în opinii naturale și coerente, fără concluzii sau experiențe inventate (limitele din `GRESELI-CARE-NU-SE-REPETA.md`, regula 16).
+  2. **EDUCAȚIONAL** (explicație, sfat, „cum alegi”, mit contrazis, „răspuns” la o întrebare): pornești de la **tema, obiectivul și cerințele materialului**; folosești informații relevante pentru explicarea subiectului (cunoștințe generale acceptate sau fapte cu sursă din `research`). **Nu preiei automat notele sau părerile ei** doar pentru că sunt disponibile în context.
+  3. **Experiența ei într-un material educațional** intră doar dacă ea o cere explicit sau dacă cerința/brief-ul o include clar („include exemple din produsele ei”). Faptul că are o părere despre un primer nu înseamnă că acea părere se folosește pentru a construi explicația despre primer.
+  4. **Nu combini informații din surse sau contexte diferite** doar pentru că sunt disponibile. Fiecare informație are un rol clar în sarcina curentă (scris în Fișa de surse).
+  5. **MIXT** = brief-ul precizează ce parte e experiență și ce parte e subiect. Fișierele `knowledge/produse_incercate.md`, `analiza_ten.md`, `despre_mine.md`, `profilul_meu.md` se citesc la tipurile EXPERIENȚĂ/MIXT, nu la EDUCAȚIONAL (decât dacă brief-ul le cere).
+
 - **Profil strategic aprobat (2026-10-06): `context/instagram_brand_strategy_profile.md`** = sursa de referinta pentru nisa, public, obiective, ton, vizual, tipuri de continut si ce nu se foloseste. La conflict cu `brand.md`, `audience.md`, `content_strategy.md`, `identitate_vizuala.md`, `tone_of_voice.md` sau sabloanele din `prompts/`, profilul castiga. Toti agentii il citesc inainte de orice sarcina.
 
 - **Prioritate la conflict (2026-10-04, actualizat 2026-10-12: ordinea de mai jos NU mai rezolva singura conflictele — orice conflict real intre doua reguli se anunta Andreei, nu se alege pe tacute):** ce spune Andreea acum › profilul `context/instagram_brand_strategy_profile.md` (nisa, public, obiectiv, ton, ce nu vrea) › `context/reguli_imagini.md` (la imagini) › acest fisier › `context/preferinte.md` (intrarea cea mai noua o inlocuieste pe cea veche).
@@ -147,7 +154,7 @@ content_agent/
 │   ├── analiza_ten.md     ← analiza profesionala a tenului ei (ten gras, deshidratat)
 │   ├── profil_frumusete.md ← trasaturi + nuante recomandate (Makeup DNA)
 │   ├── despre_mine.md     ← material pentru postarile personale (matcha, Kong, poze) — 2026-09-29
-│   ├── profilul_meu.md    ← rezumatul pe o pagina: cine e Andreea (citeste-l primul) — 2026-09-29
+│   ├── profilul_meu.md    ← rezumatul pe o pagina: cine e Andreea (citeste-l la recenzii/postari personale; NU la materiale educationale) — 2026-09-29
 │   └── examples/
 │       ├── good_posts.md   ← exemple de calitate, se completeaza in timp
 │       └── bad_posts.md    ← ce se evita, se completeaza in timp

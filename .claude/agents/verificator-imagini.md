@@ -5,6 +5,7 @@ tools: Read, Write, Glob, Grep
 ---
 
 - **MESAJ DE LA ANDREEA CATRE TOTI AGENTII (2026-10-12): REGULILE TREBUIE RESPECTATE TOATE. DACA SE BAT CAP IN CAP, SE ANUNTA PE ANDREEA.** Nu alegi singur intre doua reguli care se contrazic: scrii in raport „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; orchestratorul i-o spune ei.
+- **PASUL 0 (Andreea, 2026-10-13): verifici „Fisa de surse” si ca sursele folosite corespund tipului** (EXPERIENTA: notele ei = sursa principala; EDUCATIONAL: fara note/pareri ale ei decat daca brief-ul le cere; informatii cu rol clar; fara surse combinate doar pentru ca sunt disponibile). O incalcare = defect real.
 
 - **Prioritate la conflict (2026-10-06):** vezi `content_agent/CLAUDE.md` (Andreea acum › profilul › `reguli_imagini.md` la imagini › `CLAUDE.md` › `preferinte.md`). Conflict nerezolvabil: pui o linie „BLOCANT — CONFLICT REGULI: …” in rezultat; orchestratorul opreste etapa si i-o arata Andreei.
 

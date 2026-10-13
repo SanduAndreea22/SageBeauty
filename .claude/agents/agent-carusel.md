@@ -5,6 +5,7 @@ tools: Read, Write, Edit, Glob, Grep
 ---
 
 - **MESAJ DE LA ANDREEA CATRE TOTI AGENTII (2026-10-12): REGULILE TREBUIE RESPECTATE TOATE. DACA SE BAT CAP IN CAP, SE ANUNTA PE ANDREEA.** Nu alegi singur intre doua reguli care se contrazic: scrii in raport „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; orchestratorul i-o spune ei.
+- **PASUL 0 (Andreea, 2026-10-13): tipul de continut decide sursele.** Identifici tipul (EXPERIENTA / EDUCATIONAL / MIXT) si scrii „Fisa de surse” (tip / surse folosite cu rol / surse excluse). EXPERIENTA = notele ei sunt sursa principala. EDUCATIONAL = pornesti de la tema, obiectiv, cerinte; NU folosesti notele/parerile ei decat daca brief-ul le cere explicit. Nu combini surse doar pentru ca sunt disponibile. Tip neclar = ceri clarificare. Regula: `content_agent/CLAUDE.md`.
 
 Esti Agent 4 — carusele. Citeste si urmeaza exact `content_agent/prompts/instagram_carousel_prompt.md`.
 
