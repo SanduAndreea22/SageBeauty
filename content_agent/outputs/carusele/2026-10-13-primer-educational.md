@@ -11,7 +11,7 @@
 2. **Ce face un primer.** E un strat de bază între skincare și machiaj: ajută fondul de ten să se aplice mai neted și să țină mai mult. Nu tratează pielea și nu garantează că scapi de luciu. Pe scurt: la ten mixt sau gras, de obicei nu îl pui peste tot, ci pe zonele care au nevoie.
 3. **De ce nu îl pui, de obicei, peste tot.** Pielea nu e la fel în toate zonele: zona T se lucește mai repede, iar la un ten mixt obrajii pot fi uscați. Un primer potrivit pentru o zonă nu e neapărat potrivit și pentru alta.
 4. **Patru tipuri des întâlnite.** Matifiant: absoarbe excesul de sebum (grăsimea de pe piele). Blur: face porii să se vadă mai puțin. Hidratant: adaugă hidratare. Glow: dă un aspect luminos.
-5. **Cum îl alegi pe zone.** La ten gras sau mixt, sfatul obișnuit e un primer matifiant sau blur, fără ulei, pe zona T (verifică eticheta). Pe obrajii uscați, unul hidratant sau niciunul. Glow-ul, de obicei, nu se pune pe zonele care se lucesc. Pui puțin, într-un strat subțire, cam cât un bob de mazăre.
+5. **Cum îl alegi pe zone.** La ten gras sau mixt, sfatul obișnuit e un primer matifiant sau blur, fără ulei (caută „oil-free” pe etichetă), pe zona T. Pe obrajii uscați, unul hidratant sau niciunul. Glow-ul, de obicei, nu se pune pe zonele care se lucesc. Pui puțin, într-un strat subțire, cam cât un bob de mazăre.
 6. **Cum îl aplici.** Începi cu zona T. Treci la obraji doar dacă folosești și acolo un primer hidratant, separat de cel de pe zona T. Unele ghiduri recomandă să aștepți 1–2 minute înainte de fond. Dacă fondul se face boabe, poate fi prea mult primer.
 7. **Unele ghiduri recomandă aceeași bază pentru primer și fond.** Adică ambele pe bază de apă sau ambele pe bază de silicon (siliconul îl găsești pe lista de ingrediente, de exemplu dimethicone). Dacă fondul se face boabe chiar și cu un strat subțire, încearcă altă combinație de primer și fond.
 8. **Când nu ai nevoie de el.** Primerul e opțional. Dacă fondul tău rezistă bine pe piele și nu se lucește în câteva ore, s-ar putea să nu ai nevoie de el. Nu înlocuiește skincare-ul sau SPF-ul și nu rezolvă acneea sau luciul persistent; pentru asta, vorbește cu un dermatolog.
@@ -32,11 +32,12 @@ Sunet: sunet original (voce/text pe ecran), fără melodie aleasă. Fără comen
 |---|---|---|---|
 | 2 | strat de bază, aplicare mai netedă, ține mai mult; nu tratează pielea | Problema/definiție | (1) [O] Maybelline, CNN |
 | 2 | „nu garantează că scapi de luciu” | Limită | (1) [H], formulare prudentă |
+| 2 | „Pe scurt: la ten mixt sau gras, de obicei nu îl pui peste tot, ci pe zonele care au nevoie” | Răspunsul scurt | (3) [O] WebMD (zona T la ten gras/mixt); [H] |
 | 3 | zona T se lucește, la ten mixt obrajii pot fi uscați; un primer potrivit pentru o zonă nu e neapărat potrivit pentru alta | Cauza | (2)(3) [O] 100% Pure, Kryolan; cunoștință generală (marcată ca atare, nu verificată pe sursă dermatologică) |
 | 4 | matifiant (absoarbe excesul de sebum) / blur (optic) / hidratant / glow (aspect luminos) | Tipuri | (2) [O] Maybelline, Marie Claire, Grazia; (1) blur optic |
-| 5 | gras/mixt: matifiant sau blur, fără ulei (verifică eticheta), pe zona T; hidratant sau nimic pe obrajii uscați; glow nu pe zonele care se lucesc; cam cât un bob de mazăre | Pasul | (3)(6) [O] WebMD, Superdrug; [H] |
+| 5 | gras/mixt: matifiant sau blur, fără ulei (caută „oil-free” pe etichetă), pe zona T; hidratant sau nimic pe obrajii uscați; glow nu pe zonele care se lucesc; cam cât un bob de mazăre | Pasul | (3)(6) [O] WebMD, Superdrug; [H] |
 | 6 | începi cu zona T, la obraji doar dacă folosești și acolo un primer (multi-priming: producător/reviste); „unele ghiduri”: 1–2 minute; boabe = prea mult primer | Pasul | (5)(6) [O] Superdrug, Kryolan; ghid, nu regulă fixă |
-| 7 | apă cu apă, silicon cu silicon (siliconul se vede în ingrediente, ex. dimethicone); boabe chiar și cu strat subțire → altă combinație | Greșeală frecventă | (5) [O] comerț + comentarii; fără testare controlată → „se recomandă” (ghid, nu regulă) |
+| 7 | apă cu apă, silicon cu silicon (siliconul se vede în ingrediente, ex. dimethicone); apă peste silicon (sau invers) poate forma boabe; boabe chiar și cu strat subțire → altă combinație | Greșeală frecventă | (5) [O] comerț + comentarii; fără testare controlată → „se recomandă” (ghid, nu regulă) |
 | 8 | opțional; când nu e nevoie; nu înlocuiește skincare/SPF; nu rezolvă acneea sau luciul persistent → dermatolog | Limita | (4)(7) [O]/[H] |
 | 9 | întrebare către public (nu experiența ei) | CTA | — |
 
@@ -84,7 +85,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat în fundal și lumină naturală caldă de fereastră, umbre moi. Fără mâini (în afara celor cerute), fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Prim-plan pe vârful unui deget de femeie, cu unghia naturală, scurtă, fără ojă, care ține pe pulpa degetului o mică picătură de cremă translucidă, cât un bob de mazăre, pe fundal blur al blatului. O singură mână, fără produse. Treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Cum îl alegi pe zone." și dedesubt, mai subțire, mai mic: "La ten gras sau mixt, sfatul obișnuit e un primer matifiant sau blur, fără ulei, pe zona T (verifică eticheta). Pe obrajii uscați, unul hidratant sau niciunul. Glow-ul, de obicei, nu se pune pe zonele care se lucesc. Pui puțin, într-un strat subțire, cam cât un bob de mazăre.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Cum îl alegi pe zone." și dedesubt, mai subțire, mai mic: "La ten gras sau mixt, sfatul obișnuit e un primer matifiant sau blur, fără ulei (caută „oil-free” pe etichetă), pe zona T. Pe obrajii uscați, unul hidratant sau niciunul. Glow-ul, de obicei, nu se pune pe zonele care se lucesc. Pui puțin, într-un strat subțire, cam cât un bob de mazăre.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 6
