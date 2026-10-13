@@ -14,7 +14,7 @@
 5. **Ce poți face.** Pe zona T, un primer fără ulei (matifiant sau blur). Pe obrajii uscați, unul hidratant sau niciunul. Strat subțir, cât un bob de mazăre.
 6. **Cum îl aplici.** Pornești din zona T spre exterior. Aștepți 1–2 minute înainte de fond. Dacă fondul începe să se rostogolească, ai pus prea mult.
 7. **Un detaliu de compatibilitate.** De multe ori se recomandă aceeași bază: apă cu apă, silicon cu silicon. Dacă apar „boabe”, încearcă un strat mai subțire sau altă pereche primer–fond.
-8. **Când nu ai nevoie de el.** Primerul e opțional. Dacă fondul tău ține bine și nu se lucește în câteva ore, s-ar putea să nu îl ai nevoie. Nu înlocuiește skincare-ul sau SPF-ul; pentru probleme persistente ale pielii, vorbește cu un dermatolog.
+8. **Când nu ai nevoie de el.** Primerul e opțional. Dacă fondul tău ține bine și nu se lucește în câteva ore, s-ar putea să nu ai nevoie de el. Nu înlocuiește skincare-ul sau SPF-ul; pentru probleme persistente ale pielii, vorbește cu un dermatolog.
 9. Tu cum îl pui: pe toată fața sau doar pe zone? Scrie-mi în comentarii.
 
 ## Instagram
