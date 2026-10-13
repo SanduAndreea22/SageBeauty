@@ -13,7 +13,7 @@
 > - Restul e neschimbat fata de runda 4.
 
 > Item #5a din `context/plan_continut.md`. Rescris complet dupa **runda 2 a brief-ului**
-> (`outputs/briefuri/2026-09-27-item-5a-sprancene.md`), in urma schimbarii de directie a Andreei ("o
+> (`outputs/arhiva/briefuri/2026-09-27-item-5a-sprancene.md`), in urma schimbarii de directie a Andreei ("o
 > rutina corecta, nu neaparat ce folosesc eu", cu Brow Wiz inclus), si dupa
 > `prompts/instagram_photo_prompt.md`.
 > Pasii sunt din ghidurile oficiale ABH (`produse_incercate.md`, "Rutina corecta de sprancene cu

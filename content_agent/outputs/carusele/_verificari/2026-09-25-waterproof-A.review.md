@@ -1,6 +1,6 @@
 # Review verificator: 2026-09-25-waterproof-A.md (item #4, UNGHI A)
 
-Data: 2026-09-25. Verificat contra `verificare.md` (sect. 1, 2, 3, 4, 5b, 6) si a brief-ului `outputs/briefuri/2026-09-25-item-4.md` (campuri comune + UNGHI A).
+Data: 2026-09-25. Verificat contra `verificare.md` (sect. 1, 2, 3, 4, 5b, 6) si a brief-ului `outputs/arhiva/briefuri/2026-09-25-item-4.md` (campuri comune + UNGHI A).
 Nemarcarea in plan/log e intentionata si nu se considera greseala.
 
 ## Rezultat: RESPINS (4 puncte picate, toate se repara usor)

@@ -1,7 +1,7 @@
 # Review verificator — poza #5a "Rutina mea pe zone · sprâncene" (2026-09-27), runda 6
 
 Fisier verificat: `content_agent/outputs/poze/2026-09-27-rutina-zone-sprancene.md`
-Contra: `verificare.md` (§1, §2, §4, §5b, §5c, §5d, §6), brief `outputs/briefuri/2026-09-27-item-5a-sprancene.md` (runda 2),
+Contra: `verificare.md` (§1, §2, §4, §5b, §5c, §5d, §6), brief `outputs/arhiva/briefuri/2026-09-27-item-5a-sprancene.md` (runda 2),
 `knowledge/produse_incercate.md`, `knowledge/poze/` (cele 5 poze), `context/tone_of_voice.md`, `context/identitate_vizuala.md`,
 `outputs/log.md`. Neverificat aici (la cererea orchestratorului): punctul corector-logica.
 

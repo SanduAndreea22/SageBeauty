@@ -1,7 +1,7 @@
 # Verificare independentă: 2026-09-25-waterproof-B.md (item #4, UNGHI B)
 
 Verificator: independent (nu a scris conținutul). Data: 2026-09-25.
-Surse: `verificare.md` (1, 2, 3, 4, 5b, 6), brief `outputs/briefuri/2026-09-25-item-4.md` (câmpuri comune + UNGHI B),
+Surse: `verificare.md` (1, 2, 3, 4, 5b, 6), brief `outputs/arhiva/briefuri/2026-09-25-item-4.md` (câmpuri comune + UNGHI B),
 `knowledge/analiza_ten.md`, `knowledge/produse_incercate.md`, `knowledge/profil_frumusete.md`, `context/tone_of_voice.md`,
 `context/identitate_vizuala.md`, `context/preferinte.md`, `prompts/instagram_carousel_prompt.md`, `outputs/log.md`,
 caruselul `2026-09-23-fond-de-ten-se-topeste.md`.

@@ -1,4 +1,4 @@
-> Item din `context/plan_continut.md` („Plan actualizat”, Mi 30.09), după brief-ul `outputs/briefuri/2026-09-30-skincare-fara-diferenta.md` (inclusiv actualizările din 29.09: produsele vin din **abonamentul BelleBox**, „Mă așteptam să simt ceva.” e **confirmată**).
+> Item din `context/plan_continut.md` („Plan actualizat”, Mi 30.09), după brief-ul `outputs/arhiva/briefuri/2026-09-30-skincare-fara-diferenta.md` (inclusiv actualizările din 29.09: produsele vin din **abonamentul BelleBox**, „Mă așteptam să simt ceva.” e **confirmată**).
 > **Platforme: TikTok (photo mode) + Instagram feed.** Fără Threads, fără Story, fără reel. **Fără Canva:** toate imaginile = prompt ChatGPT.
 > **Status: draft, runda 4** (verificatorul a dat APROBAT pe runda 3; runda 4 aplică doar cele două puncte mici ale corectorului de logică). Fapte doar din `knowledge/produse_incercate.md`, `knowledge/analiza_ten.md` (cifre aprobate pentru public) și `knowledge/despre_mine.md`. Fără note, fără prețuri, fără promisiuni de tratament.
 

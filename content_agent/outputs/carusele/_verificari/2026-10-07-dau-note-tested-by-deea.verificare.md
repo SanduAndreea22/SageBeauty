@@ -1,6 +1,6 @@
 # Verificare — carusel „Dau note” (Tested by Deea), 07.10, runda 1, hook V6
 
-Verificator: independent. Sursă verificată: `2026-10-07-dau-note-tested-by-deea.md`. Brief: `outputs/briefuri/2026-10-07-dau-note-tested-by-deea.md`. Reguli: `verificare.md` (§1, §2, §3, §4, §5b, §5b-IG), profil, `CLAUDE.md`, `tone_of_voice.md`, `reguli_imagini.md`. Cele 3 poze reale au fost deschise și comparate cu descrierile din prompturi.
+Verificator: independent. Sursă verificată: `2026-10-07-dau-note-tested-by-deea.md`. Brief: `outputs/arhiva/briefuri/2026-10-07-dau-note-tested-by-deea.md`. Reguli: `verificare.md` (§1, §2, §3, §4, §5b, §5b-IG), profil, `CLAUDE.md`, `tone_of_voice.md`, `reguli_imagini.md`. Cele 3 poze reale au fost deschise și comparate cu descrierile din prompturi.
 
 ## VERDICT: RESPINS (reparații mici, fără BLOCANT)
 

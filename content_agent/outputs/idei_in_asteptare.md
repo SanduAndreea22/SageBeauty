@@ -25,8 +25,8 @@ Glow 01.10 · Combinații buze 02.10 · Relax time 03.10 (în citire finală) ·
 - Story făcut de Andreea (01.10, 01:00): poză cu Balance Me Super Firming Body Oil la apus + sondaj „Tu ce preferi după duș? Body oil / Body lotion”. Instagram a afișat automat eticheta „Conținut AI” sub numele ei (eticheta vine de la Instagram, nu de la echipă). Idee: când are rezultatele sondajului, postare „Body oil sau body lotion?” cu rezultatul ei real (doar cifre din capturile ei).
 
 ## Idei noi din 02.10 (Andreea + director)
-- **Avant exfoliant cu acizi — „costul unei alegeri greșite”:** a exfoliat o zi obrajii cu un produs Avant „cu acizi”, deși eticheta spune că nu se aplică pe obraji; a doua zi sebum mult și ten foarte uscat. `[DE CONFIRMAT]`: numele produsului și când. Atenție la regula de nerepetare față de postarea cu exfolierea din 22.09 (alt unghi: eticheta, nu frecvența). Brief parțial în `outputs/briefuri/2026-10-02-obiectie-prea-scump.md` (secțiunea „Idee separată”).
-- **Pilonul V, restul obiecțiilor** (zero postări până acum, vezi `rapoarte/2026-10-02-audit-piloni.md`): „n-am timp de atâția pași” (rutina ei de dimineață) și „pe tenul meu nu merge” (analiza tenului).
+- **Avant exfoliant cu acizi — „costul unei alegeri greșite”:** a exfoliat o zi obrajii cu un produs Avant „cu acizi”, deși eticheta spune că nu se aplică pe obraji; a doua zi sebum mult și ten foarte uscat. `[DE CONFIRMAT]`: numele produsului și când. Atenție la regula de nerepetare față de postarea cu exfolierea din 22.09 (alt unghi: eticheta, nu frecvența). Brief parțial în `outputs/arhiva/briefuri/2026-10-02-obiectie-prea-scump.md` (secțiunea „Idee separată”).
+- **Pilonul V, restul obiecțiilor** (zero postări până acum, vezi `arhiva/rapoarte/2026-10-02-audit-piloni.md`): „n-am timp de atâția pași” (rutina ei de dimineață) și „pe tenul meu nu merge” (analiza tenului).
 - **„Ce folosesc de fapt” — anticorectoarele ei:** Estée Double Wear îl recumpără, dar mai des folosește un anticearcăn roz MAC (nume exact `[DE CONFIRMAT]`) sau Rodial Banana. Se leagă de ideea veche „toate corectoarele ei”.
 - **Cele 3 fonduri la căldură** (MUP vs Rare Beauty vs YSL): poza MUP e acum în repo (`knowledge/poze/2026-10-02-mup-liquid-waterproof-foundation.jpg`); Rare Beauty îl alternează cu MUP.
 - **Pachete PR — decizie 02.10:** contactul în bio și postarea „Cum lucrez cu un brand” se amână până are audiență; scopul contului rămâne PR (vezi `context/brand.md`).
@@ -52,7 +52,7 @@ Să ia **un business real (sau tip de business)** și să construiască **toate 
 
 ## Iesite din saptamana asta (raman in „Idei”)
 
-- **5c „Rutina mea pe zone: ten”** — se suprapune cu #7 (ambele ating tenul/fondul/primerul). Brief existent: `outputs/briefuri/2026-09-25-item-5.md`. Rezerva R (primer) ramane in idei, tot nu langa #7.
+- **5c „Rutina mea pe zone: ten”** — se suprapune cu #7 (ambele ating tenul/fondul/primerul). Brief existent: `outputs/arhiva/briefuri/2026-09-25-item-5.md`. Rezerva R (primer) ramane in idei, tot nu langa #7.
 - **#10 „Rutina de seara in 3 pasi”** — lipsesc pozele produselor (apa micelara GOSH, Glow Recipe, Tatcha).
 - **#8 Portret „wow”** — iese; portretul cald nu mai are legatura cu #9 in aceeasi saptamana.
 - 5b (ochi), 5d (obraji), 5e (buze) — raman in serie, fara zi.
@@ -61,9 +61,9 @@ Să ia **un business real (sau tip de business)** și să construiască **toate 
 
 | # | Tip | Categorie | Idee | Status | Brief |
 |---|---|---|---|---|---|
-| 5a | poza | Review sincer / rutina | Seria "Rutina mea pe zone: sprancene" | **facut** — publicat TikTok 27.09 (+ IG) | content_agent/outputs/briefuri/2026-09-27-item-5a-sprancene.md |
+| 5a | poza | Review sincer / rutina | Seria "Rutina mea pe zone: sprancene" | **facut** — publicat TikTok 27.09 (+ IG) | content_agent/outputs/arhiva/briefuri/2026-09-27-item-5a-sprancene.md |
 | 5b | poza | Review sincer / rutina | "Rutina mea pe zone: ochi" — Natasha Denona 10/10, creion NL Beauty 8/10 + produsele noi; de aflat: mascara, unde pune creionul | idee — dupa ce trimite produsele | — |
-| 5c | poza | Review sincer / rutina | "Rutina mea pe zone: ten" — primer MUP, fond MUP, concealer, pudra de fixare | idee — scos din saptamana 30.09-04.10 (suprapunere cu #7) | content_agent/outputs/briefuri/2026-09-25-item-5.md |
+| 5c | poza | Review sincer / rutina | "Rutina mea pe zone: ten" — primer MUP, fond MUP, concealer, pudra de fixare | idee — scos din saptamana 30.09-04.10 (suprapunere cu #7) | content_agent/outputs/arhiva/briefuri/2026-09-25-item-5.md |
 | 5d | poza | Review sincer / rutina | "Rutina mea pe zone: obraji" — contur, blush, iluminator (pudre) | idee | — |
 | 5e | poza | Review sincer / rutina | "Rutina mea pe zone: buze" — GOSH Lip Liner 9/10, ruj, luciu | idee | — |
 
@@ -78,8 +78,8 @@ Se decide separat daca in "Dau note" apare "nota completa e pe Glow Diary" (prop
 
 ### Idei pentru saptamanile urmatoare (fara ordine fixa)
 
-- **Pilonul V — obiecția „E prea scump pentru ce face?”** (aleasă de Andreea din auditul pe piloni, 2026-10-02; zero postări pe obiecții până acum): carusel 5 slide-uri, tip creștere, pilon Valori cu funcție de răspuns la obiecție; unghi propus (de aprobat; v2 după mesajul ei din 02.10: „majoritatea machiajului meu e scump”, deci fără „ieftin vs scump”): „Nu știu dacă e prea scump pentru tine; îți spun ce a rămas la mine și de ce” (cât folosesc, ce observ, recumpăr), din notele ei reale (toner Glow Recipe, Pink Dew, Terre de Mars, fond MUP). **Jo 08.10 — CONFIRMAT de Andreea (02.10).** **Brief v3 FINAL (02.10), fără întrebări deschise, fără prețuri în postare, gata pentru agent-carusel (pozele produselor se cer la programare): `content_agent/outputs/briefuri/2026-10-02-obiectie-prea-scump.md`.**
-- **Idee separată (fapt nou de la Andreea, 2026-10-02): „Costul unei alegeri greșite” — a exfoliat o zi obrajii cu un produs Avant deși eticheta spune că nu se aplică pe obraji; a doua zi mult sebum și ten foarte uscat** (`[DE CONFIRMAT: ce produs Avant, când]`). Pilon Culise/Educație, poziție „la mine a fost așa”, fără sfat medical; unghi „citesc eticheta”, nu frecvența (exfolierea zilnică a fost 22.09), pauză față de 22.09. Fără brief până nu cere ea; detalii în `content_agent/outputs/briefuri/2026-10-02-obiectie-prea-scump.md` (secțiunea „Idee separată”).
+- **Pilonul V — obiecția „E prea scump pentru ce face?”** (aleasă de Andreea din auditul pe piloni, 2026-10-02; zero postări pe obiecții până acum): carusel 5 slide-uri, tip creștere, pilon Valori cu funcție de răspuns la obiecție; unghi propus (de aprobat; v2 după mesajul ei din 02.10: „majoritatea machiajului meu e scump”, deci fără „ieftin vs scump”): „Nu știu dacă e prea scump pentru tine; îți spun ce a rămas la mine și de ce” (cât folosesc, ce observ, recumpăr), din notele ei reale (toner Glow Recipe, Pink Dew, Terre de Mars, fond MUP). **Jo 08.10 — CONFIRMAT de Andreea (02.10).** **Brief v3 FINAL (02.10), fără întrebări deschise, fără prețuri în postare, gata pentru agent-carusel (pozele produselor se cer la programare): `content_agent/outputs/arhiva/briefuri/2026-10-02-obiectie-prea-scump.md`.**
+- **Idee separată (fapt nou de la Andreea, 2026-10-02): „Costul unei alegeri greșite” — a exfoliat o zi obrajii cu un produs Avant deși eticheta spune că nu se aplică pe obraji; a doua zi mult sebum și ten foarte uscat** (`[DE CONFIRMAT: ce produs Avant, când]`). Pilon Culise/Educație, poziție „la mine a fost așa”, fără sfat medical; unghi „citesc eticheta”, nu frecvența (exfolierea zilnică a fost 22.09), pauză față de 22.09. Fără brief până nu cere ea; detalii în `content_agent/outputs/arhiva/briefuri/2026-10-02-obiectie-prea-scump.md` (secțiunea „Idee separată”).
 
 - **"Fondul „warm” care mi-a ieșit portocaliu"** (experiența ei reală, 2026-09-29; **Clinique Even Better Refresh, nuanța CN 74 Beige**): fond (numit „warm” de ea; verificat: CN 74 e „cool-neutral”, adâncime medie) care i s-a făcut portocaliu pe piele — **titlul trebuie reformulat fără „warm”** (ex. „Fondul care mi-a ieșit portocaliu”) → legătură cu subtonul neutru și cu „Două AI-uri, două păreri” (#9). Propusă, neaprobată.
 

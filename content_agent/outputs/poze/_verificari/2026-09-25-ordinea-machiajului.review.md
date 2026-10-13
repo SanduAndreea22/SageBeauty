@@ -2,7 +2,7 @@
 
 **Verdict: APROBAT**
 
-Verificator independent, 2026-09-26. Am verificat cu `verificare.md` (§1, §2, §4, §5b, §5c, §5d, §6; punctul despre corector-logica nu intra aici, ruleaza separat), cu brief-ul `outputs/briefuri/2026-09-25-item-5.md` (runda 2), cu `knowledge/produse_incercate.md`, `knowledge/analiza_ten.md`, `context/tone_of_voice.md` si `outputs/log.md`.
+Verificator independent, 2026-09-26. Am verificat cu `verificare.md` (§1, §2, §4, §5b, §5c, §5d, §6; punctul despre corector-logica nu intra aici, ruleaza separat), cu brief-ul `outputs/arhiva/briefuri/2026-09-25-item-5.md` (runda 2), cu `knowledge/produse_incercate.md`, `knowledge/analiza_ten.md`, `context/tone_of_voice.md` si `outputs/log.md`.
 
 ## Punctul picat din runda 5: rezolvat
 - Propunerea e acum „O pun pe frunte pentru că acolo lucesc.”, fara "cel mai repede", deci nu mai face nicio comparatie.

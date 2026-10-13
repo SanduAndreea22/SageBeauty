@@ -1,6 +1,6 @@
 # Aviz final strategic (director de marketing) — carusel „5 produse de skincare, nicio diferență” (runda 4)
 
-Data: 2026-09-30 · Fișier: `outputs/carusele/2026-09-30-skincare-fara-diferenta.md` · Brief: `outputs/briefuri/2026-09-30-skincare-fara-diferenta.md`
+Data: 2026-09-30 · Fișier: `outputs/carusele/2026-09-30-skincare-fara-diferenta.md` · Brief: `outputs/arhiva/briefuri/2026-09-30-skincare-fara-diferenta.md`
 
 ## AVIZ: DA (cu 3 decizii ale Andreei și 2 ajustări mici recomandate, niciuna nu blochează)
 

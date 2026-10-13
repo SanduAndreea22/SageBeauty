@@ -156,7 +156,7 @@ Reverificat integral contra runda 1 (P1-P3, m1-m5), `verificare.md` și brief. P
 # RUNDA 1 (istoric): RESPINS
 
 Fișier verificat: `outputs/carusele/2026-09-29-collab-ysl-cushion.md`
-Contra: `verificare.md` (§1, §2, §3, §4, §5b, §5b-IG, §5d, §6), brief `outputs/briefuri/2026-09-29-collab-ysl-cushion.md`.
+Contra: `verificare.md` (§1, §2, §3, §4, §5b, §5b-IG, §5d, §6), brief `outputs/arhiva/briefuri/2026-09-29-collab-ysl-cushion.md`.
 Surse de adevăr: `knowledge/collab/prietena-ysl-cushion.md` (Amelia, 7/10, acord CONFIRMAT, IG @_.amelias._28, TikTok @amelia.stanciu, `amelia-referinta-fata.jpg`) și `knowledge/produse_incercate.md`, secțiunea YSL (9/10).
 
 ## Verdict: RESPINS

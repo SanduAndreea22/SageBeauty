@@ -1,7 +1,7 @@
 # Review verificator — carusel „5 produse de skincare după care n-am simțit nicio diferență” (2026-09-30), RUNDA 4 (finală)
 
 Fișier verificat: `content_agent/outputs/carusele/2026-09-30-skincare-fara-diferenta.md` (versiunea „runda 4”)
-Contra: `verificare.md` (§1-3, 5b, 5b-IG, 5d, 6), `context/preferinte.md` (banner 2026-09-29, regulile 1-8, test aprobat), brief `outputs/briefuri/2026-09-30-skincare-fara-diferenta.md` (+ actualizările 29.09), `outputs/log.md`.
+Contra: `verificare.md` (§1-3, 5b, 5b-IG, 5d, 6), `context/preferinte.md` (banner 2026-09-29, regulile 1-8, test aprobat), brief `outputs/arhiva/briefuri/2026-09-30-skincare-fara-diferenta.md` (+ actualizările 29.09), `outputs/log.md`.
 
 ## VERDICT: APROBAT
 

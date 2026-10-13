@@ -1,6 +1,6 @@
 # Review verificator, runda 2: carusel „Combinații de buze” (Vi 02.10.2026)
 
-Verificat: `outputs/carusele/2026-10-02-combinatii-buze.md` (runda 2) contra `verificare.md` (§1-6, 5b, 5b-IG, 5d, inclusiv excepția Variantei B din §4), `context/preferinte.md` (banner + reguli 30.09), `context/haine_folosite.md`, brief `outputs/briefuri/2026-10-02-combinatii-buze.md`, `hook-ales.md`, `outputs/log.md`. Convenție de numărare: cifrele se numără ca cuvânt, săgețile („→”, „↓”) nu.
+Verificat: `outputs/carusele/2026-10-02-combinatii-buze.md` (runda 2) contra `verificare.md` (§1-6, 5b, 5b-IG, 5d, inclusiv excepția Variantei B din §4), `context/preferinte.md` (banner + reguli 30.09), `context/haine_folosite.md`, brief `outputs/arhiva/briefuri/2026-10-02-combinatii-buze.md`, `hook-ales.md`, `outputs/log.md`. Convenție de numărare: cifrele se numără ca cuvânt, săgețile („→”, „↓”) nu.
 
 ## VERDICT: APROBAT
 

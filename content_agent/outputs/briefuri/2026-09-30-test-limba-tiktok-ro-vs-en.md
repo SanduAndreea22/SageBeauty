@@ -2,7 +2,7 @@
 
 > Director de marketing, 2026-09-30 (versiunea 2). Cerut de Andreea: **două postări DIFERITE** (nu aceeași postare tradusă), ca să vadă în care limbă ajung mai multe like-uri și vizualizări; „alege tu”.
 > **Draft: nu se execută nimic până nu aprobă ea** (alegerea perechii, ce iese în engleză, cele 2 întrebări de la final). Nu am modificat `plan_continut.md` și `log.md`.
-> Surse: `context/audience.md`, `content_strategy.md`, `plan_continut.md`, `preferinte.md`, `outputs/log.md`, `rapoarte/2026-09-28-tiktok-toate.md`, `2026-09-29-tiktok-28zile.md`, `2026-09-30-note-mici-tiktok-60h.md`, `outputs/carusele/2026-10-02-combinatii-buze.md`, `outputs/carusele/2026-10-05-calendar-sephora.md`.
+> Surse: `context/audience.md`, `content_strategy.md`, `plan_continut.md`, `preferinte.md`, `outputs/log.md`, `arhiva/rapoarte/2026-09-28-tiktok-toate.md`, `2026-09-29-tiktok-28zile.md`, `2026-09-30-note-mici-tiktok-60h.md`, `outputs/carusele/2026-10-02-combinatii-buze.md`, `outputs/carusele/2026-10-05-calendar-sephora.md`.
 
 ## 1. Perechea aleasă (două postări deja aprobate, comparabile)
 

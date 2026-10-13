@@ -1,7 +1,7 @@
 # Review verificator — „Ce am găsit în calendar” (Lu 05.10.2026), runda 3 (versiunea finală)
 
 Fișier verificat: `outputs/carusele/2026-10-05-calendar-sephora.md` (runda 3).
-Contra: `verificare.md` (§1–6; excepții: varianta B, fără „greșit vs corect”/rezumat), `context/preferinte.md` (banner + reguli 30.09; „doar titlu” + „Păstrează swipe-ul”), `context/haine_folosite.md`, brief `outputs/briefuri/2026-10-05-calendar-sephora.md`, lista celor 24 din `knowledge/produse_incercate.md`.
+Contra: `verificare.md` (§1–6; excepții: varianta B, fără „greșit vs corect”/rezumat), `context/preferinte.md` (banner + reguli 30.09; „doar titlu” + „Păstrează swipe-ul”), `context/haine_folosite.md`, brief `outputs/arhiva/briefuri/2026-10-05-calendar-sephora.md`, lista celor 24 din `knowledge/produse_incercate.md`.
 
 ## VERDICT: RESPINS (un singur punct, mic, de formulare/adevăr; restul curat)
 
@@ -243,9 +243,9 @@ Minor (nu blochează): antetul/statusul (r. 3) nu menționează runda 9 (numele 
 
 ## Alte locuri cu „[DE CONFIRMAT] Rare Beauty” rămas (de actualizat de orchestrator; nu blochează dacă fișierul principal e reparat)
 - `outputs/log.md` r. 24 (status: „[DE CONFIRMAT] Rare Beauty tip, Huda variantă”).
-- `outputs/carusele/2026-10-05-calendar-sephora.aviz.md` r. 27 și r. 41 („Rare Beauty” fără tip, Huda fără variantă).
-- `outputs/carusele/2026-10-05-calendar-sephora.logica.md` r. 43 și r. 85 (avizul citește caption-ul fără numele gelului; corectorul ar trebui să recitească rândul MACHIAJ).
-- `outputs/briefuri/2026-10-05-calendar-sephora.md` r. 20 și r. 129 (brief: „Rare Beauty … `[DE CONFIRMAT]`”).
+- `outputs/carusele/_verificari/2026-10-05-calendar-sephora.aviz.md` r. 27 și r. 41 („Rare Beauty” fără tip, Huda fără variantă).
+- `outputs/carusele/_verificari/2026-10-05-calendar-sephora.logica.md` r. 43 și r. 85 (avizul citește caption-ul fără numele gelului; corectorul ar trebui să recitească rândul MACHIAJ).
+- `outputs/arhiva/briefuri/2026-10-05-calendar-sephora.md` r. 20 și r. 129 (brief: „Rare Beauty … `[DE CONFIRMAT]`”).
 - `knowledge/produse_incercate.md` r. 290 („Rare Beauty — tub roz… ce produs e = `[DE CONFIRMAT]`”): istoric, deja depășit de r. 312/314 („gel sprâncene”) și r. 316 (confirmare); poate primi o trimitere la r. 316.
 - Rundele 3–8 din acest `.review.md` (r. 37, 41, 143, 148, 209): istorice, nu se modifică.
 Rămâne `[DE CONFIRMAT]` doar Huda (numele variantei) și nuanța Merit (nu se scrie nicio nuanță).
