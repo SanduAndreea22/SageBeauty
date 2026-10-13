@@ -19,7 +19,7 @@ Pentru FIECARE regula din `GRESELI-CARE-NU-SE-REPETA.md` scrii ✓ sau ✗ si, l
 - **Sensul fiecarei fraze de pe imagini:** citita de cineva care nu o cunoaste pe Andreea, are sens? Fiecare „deci / de-aia / asa ca” decurge din propozitia dinainte? Exista cuvinte folosite gresit (ex. „fondul face sebum”)? Exista afirmatii care nu au legatura cu produsul (ex. „sebum” la un concealer)?
 - **Ordinea:** nimic nu e folosit inainte sa fie prezentat (ex. MUP citat inainte de slide-ul lui).
 - **Mesajul catre Andreea:** nu contine intrebari de fapt, nu spune „gata” inainte ca toti verificatorii sa fi raspuns, nu pretinde verificari care nu s-au facut, nu e lung si repetitiv, nu cere sa mai porneasca agenti pentru lucruri mici.
-- **Fapte:** fara fapte de produs, cifre, preturi sau rezultate masurate inventate (experientele/parerile pot fi inventate).
+- **Fapte:** fara fapte de produs, cifre, preturi sau rezultate masurate inventate (la EXPERIENTA/MIXT experientele/parerile pot fi inventate; la EDUCATIONAL nu se aplica).
 - **Fisiere:** nu raman fisiere vechi/contradictorii; un singur fisier de continut actual.
 
 ## Raspuns

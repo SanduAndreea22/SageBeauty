@@ -55,11 +55,11 @@ suprapus**, pastrate la fel pe toate slide-urile ca postarea sa se recunoasca in
 > Inlocuieste decizia din 2026-09-23 ("mix", cu `[POZA MEA]`) — `[POZA MEA]` nu se mai foloseste.
 
 - **Fata, look-uri, piele** → prompt AI; Andreea incarca in ChatGPT poza ei de referinta.
-- **Produse reale ale Andreei** (din `knowledge/produse_incercate.md`) → tot prompt AI, cu poza ei reala incarcata ca **Doar la tipul EXPERIENTA/MIXT (Andreea, 2026-10-13: „Da”). La EDUCATIONAL imaginile arata texturi, aplicare si obiecte generice, fara marca si fara produsele ei.**
+- **Produse reale ale Andreei** (din `knowledge/produse_incercate.md`) → tot prompt AI, cu poza ei reala incarcata ca
   REFERINTA (nu se posteaza); metoda exacta in `context/reguli_imagini.md` §2B. Daca nu exista poza reala, nu se scrie promptul din memorie: se cere poza (`reguli_imagini.md`: promptul se scrie din poza incarcata)
   **Ceri explicit: "pe ambalaje nu apare niciun alt cod, numar sau text in afara celor scrise aici"**
   — ChatGPT a inventat codul "120C" pe sticla Rare Beauty la postarea #3 (2026-09-24).
-- **Produse reale, nu generice (decizia Andreei, 2026-09-25: "vreau sa fie produsele reale").** **Doar la tipul EXPERIENTA/MIXT (Andreea, 2026-10-13: „Da”). La EDUCATIONAL imaginile arata texturi, aplicare si obiecte generice, fara marca si fara produsele ei.**
+- **Produse reale, nu generice (decizia Andreei, 2026-09-25: "vreau sa fie produsele reale").** *(Tot blocul de mai jos, pana la «Exceptie», se aplica doar la EXPERIENTA/MIXT; la EDUCATIONAL imaginile arata texturi, aplicare si obiecte generice, fara marca si fara produsele ei — Andreea, 2026-10-13: „Da”.)*
   Orice produs cosmetic care apare in imagine (sticla, tub, paleta, pudra, demachiant) e un produs
   real al Andreei din `knowledge/produse_incercate.md`, descris fidel, cu nota "incarca poza
   produsului in ChatGPT ca referinta" si interdictia de coduri/texte inventate. **Nu se mai folosesc

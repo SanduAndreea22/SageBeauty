@@ -137,10 +137,10 @@ Notă: protocolul cere `auditor-reguli` pe modificarea propusă înainte de apli
 3. **Imagini = DOAR prompt ChatGPT COMPLET**, gata de lipit intr-o conversatie NOUA (fidelitatea fetei + scena + produsul + textul + etichetele, tot in prompt). **Fara Canva**, fara prompturi de „corectura”/„editare”/„pastreaza imaginea”.
 4. **Bloc de fidelitate a fetei** din `context/identitate_vizuala.md` in fiecare prompt cu fata ei.
 5. **O singura fata pe imagine** cand se poate (generatorul deformeaza doua fete).
-6. **Produse reale din poze** (`knowledge/poze/`), nu produse generice.
+6. **Produse reale din poze** (`knowledge/poze/`), nu produse generice — doar la EXPERIENTA/MIXT; la EDUCATIONAL imagini generice, fara marca (Andreea, 13.10).
 7. **Platforme: TikTok + Instagram feed.** Fara Story, fara Threads. Reels doar daca le cere ea.
 8. **Ritm:** 4-5 postari/saptamana ca tinta generala; **saptamana asta 3** (alegerea ei). Mix ~80% beauty / ~20% personal; niciodata doua personale la rand; beauty de preferinta cu ea in el.
-9. Nimic inventat: orice fraza personala noua = `[DE APROBAT]`. Ascult exact ce cere ea (banner `preferinte.md`): o intrebare scurta cand nu e clar, apoi execut.
+9. Fapte de produs/cifre/preturi: nimic inventat. Experientele/parerile in vocea ei (doar EXPERIENTA/MIXT) se dezvolta fara marcaj `[DE APROBAT]` (Andreea, 11.10 „puteti inventa”; inlocuieste regula veche). Ascult exact ce cere ea (banner `preferinte.md`): o intrebare scurta cand nu e clar, apoi execut.
 
 ## Plan actualizat — APROBAT 2026-09-29 (saptamana 30.09-04.10, 3 postari)
 

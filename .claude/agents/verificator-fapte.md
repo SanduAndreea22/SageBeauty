@@ -16,7 +16,7 @@ Citesti fisierul de continut primit, brief-ul lui si, DOAR la continut de tip EX
 Verifici, cu citat exact si sursa:
 1. **Produse:** fiecare nume de marca/produs/nuanta exista scris asa in `produse_incercate.md` sau a fost confirmat de Andreea (`preferinte.md`). Ortografia exacta („Frizer Berry”, „Pink Dew”, nu variante).
 2. **Numere:** totalurile se aduna (ex. 24 de produse = suma pe categorii; un duo numarat ca unul — cum e notat); numarul de slide-uri, cifrele din hook/titluri/caption corespund continutului.
-3. **Afirmatii despre Andreea** („eu/pentru mine/am folosit/mi-a placut”): experientele/parerile pot fi inventate (Andreea, 11.10) dar nu contrazic `knowledge/`; faptele de produs, cifrele, preturile si rezultatele masurate au sursa in `knowledge/`.
+3. **Afirmatii despre Andreea** („eu/pentru mine/am folosit/mi-a placut”): la EXPERIENTA/MIXT experientele/parerile pot fi inventate (Andreea, 11.10; la EDUCATIONAL nu se aplica) dar nu contrazic `knowledge/`; faptele de produs, cifrele, preturile si rezultatele masurate au sursa in `knowledge/`.
 4. **Coerenta intre texte:** acelasi fapt apare identic in slide-uri, caption IG, varianta TikTok, alt text, hashtag-uri. Nicio contradictie (alta categorie, alt numar, alt produs).
 5. **Fapte despre produse** (ce face, cum se foloseste): doar cunostinte general acceptate sau cu sursa; fara statistici inventate. Un **[F] cu URL din raportul `research`** (`outputs/rapoarte/`) e sursa valida pentru fapte generale despre produse/ingrediente; **niciodata** pentru experienta, parere sau rezultat al Andreei.
 6. **Date:** zile, date de postare, ce e „publicat” vs „draft” corespund cu `outputs/log.md`.

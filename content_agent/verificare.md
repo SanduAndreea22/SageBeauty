@@ -6,7 +6,7 @@
 > adaugate). Puncte noi se adauga doar prin protocolul de gestionare a regulilor din `CLAUDE.md`, cu aprobarea Andreei (2026-10-06).
 
 La final, in livrare, scrii lista frazelor la persoana I cu sursa fiecareia, apoi linia `Verificare: ✅ toate punctele` — sau, daca ceva nu se
-poate respecta, ce anume si de ce (ex: „am inventat parerea ta despre X in vocea ta”, fara marcaj).
+poate respecta, ce anume si de ce (ex: „am inventat parerea ta despre X in vocea ta”, fara marcaj; doar la EXPERIENTA/MIXT).
 
 > **Din 2026-09-27: TikTok + Instagram feed** (decizia Andreei). §5c (Threads) si orice Story Instagram (share
 > sau set) **nu se mai aplica**; §5d = "verifica dupa postare ca descrierea a aparut pe TikTok si pe Instagram".
@@ -95,8 +95,8 @@ Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa t
 
 - [ ] La produse reale: promptul interzice explicit orice alt cod/text pe ambalaj in afara celor din poza incarcata.
       *(2026-09-24: "120C" inventat de ChatGPT pe Rare Beauty.)*
-- [ ] **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`, cu poza **Doar la tipul EXPERIENTA/MIXT (Andreea, 2026-10-13: „Da”). La EDUCATIONAL imaginile arata texturi, aplicare si obiecte generice, fara marca si fara produsele ei.**
-      de referinta) — niciun produs cosmetic generic fara brand; lipseste unul → alegi alt produs sau alt unghi (fara sa o intrebi). *(2026-09-25.)*
+- [ ] **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`, cu poza
+      de referinta) — niciun produs cosmetic generic fara brand; lipseste unul → alegi alt produs sau alt unghi (fara sa o intrebi). *(2026-09-25.)* **Doar la tipul EXPERIENTA/MIXT (Andreea, 2026-10-13: „Da”). La EDUCATIONAL imaginile arata texturi, aplicare si obiecte generice, fara marca si fara produsele ei.**
 - [ ] **Fiecare imagine cu produse e un prompt complet pentru ChatGPT** (exceptie: poza reala fara produs, loc/moment, ex. Kong — `reguli_imagini.md` §1) — niciun `[POZA MEA]`, nicio cerere ca
       Andreea sa fotografieze ceva. *(2026-09-24: "vreau prompturi pentru ChatGPT, nu fac eu nimic".)*
       *(Varianta B — poze reale cu text în editorul nativ — a fost cerută 30.09, apoi respinsă de Andreea 04.10: poza reală nu se mai propune. Metoda curentă: `context/reguli_imagini.md`.)*
@@ -113,7 +113,7 @@ Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa t
 
 ## 5b-IG. Crestere pe Instagram (plan aprobat 2026-09-29)
 
-- [ ] Prima fraza din caption-ul IG are cuvinte-cheie reale (ten gras / produsele ei), in vocea ei, nu lista de cuvinte.
+- [ ] Prima fraza din caption-ul IG are cuvinte-cheie reale (ten gras; la EXPERIENTA/MIXT si produsele ei), in vocea ei, nu lista de cuvinte.
 - [ ] Fraza de trimitere: pentru postarile cu caption deja aprobat (02.10, 03.10, 05.10) ramane la final; pentru postarile noi (de la 01.10) caption-ul e o singura fraza, deci fraza de trimitere nu mai e obligatorie in caption (poate fi pe imagine daca vrea Andreea).
 - [ ] Exista alt text pentru fiecare imagine/slide.
 - [ ] **Niciun comentariu fixat** pe TikTok *(Andreea, 2026-09-30: „nu vreau comentarii de fixat”)*; trimiterea la IG doar în bio și caption.
