@@ -8,30 +8,30 @@
 
 ## Texte pe imagini
 1. Primer pe toată fața sau doar pe zone, dacă ai ten mixt sau gras?
-2. **Ce face un primer.** E un strat-bază între skincare și machiaj: ajută fondul de ten să se aplice mai neted și să țină mai mult. Nu tratează pielea și nu promite că oprește luciul.
-3. **De ce, de obicei, nu peste tot.** Pielea nu e la fel în toate zonele: zona T se lucește mai repede, iar obrajii pot fi uscați. Un primer care ajută într-o zonă poate încurca în alta.
-4. **Patru tipuri frecvente.** Matifiant: absoarbe sebumul, pentru zonele grase. Blur: face porii să se vadă mai puțin. Hidratant: pentru zonele uscate. Glow: dă luminozitate, dar de obicei nu se recomandă pe zonele grase.
-5. **Ce poți face.** Pe zona T, de obicei merge un primer fără ulei (matifiant sau blur). Pe obrajii uscați, unul hidratant sau niciunul. Strat subțir, de obicei cât un bob de mazăre.
-6. **Cum îl aplici.** De obicei se pornește din zona T spre exterior. Mulți recomandă să aștepți 1–2 minute înainte de fond. Dacă fondul se rostogolește, poate fi prea mult primer.
-7. **Un detaliu de compatibilitate.** Se recomandă ca primerul și fondul să aibă aceeași bază: ambele pe bază de apă sau ambele pe bază de silicon. Dacă apar „boabe”, încearcă un strat mai subțire sau altă pereche primer–fond.
-8. **Când nu ai nevoie de el.** Primerul e opțional. Dacă fondul tău ține bine și nu se lucește în câteva ore, s-ar putea să nu ai nevoie de el. Nu înlocuiește skincare-ul sau SPF-ul; pentru probleme persistente ale pielii, vorbește cu un dermatolog.
+2. **Ce face un primer.** E un strat de bază între skincare și machiaj: ajută fondul de ten să se aplice mai neted și să țină mai mult. Nu tratează pielea și nu garantează că scapi de luciu.
+3. **De ce nu îl pui, de obicei, peste tot.** Pielea nu e la fel în toate zonele: zona T se lucește mai repede, iar obrajii pot fi uscați. Un primer care ajută într-o zonă poate încurca în alta.
+4. **Patru tipuri des întâlnite.** Matifiant: absoarbe sebumul, pentru zonele grase. Blur: face porii să se vadă mai puțin. Hidratant: pentru zonele uscate. Glow: dă un aspect luminos, dar de obicei nu se recomandă pe zonele grase.
+5. **Cum îl alegi pe zone.** Pe zona T, de obicei se potrivește un primer fără ulei (matifiant sau blur). Pe obrajii uscați, unul hidratant sau niciunul. Aplici un strat subțire, de obicei cam cât un bob de mazăre.
+6. **Cum îl aplici.** De obicei începi din zona T și mergi spre exterior. Mulți recomandă să aștepți 1–2 minute înainte de fond. Dacă fondul se face boabe, poate fi prea mult primer.
+7. **Primerul și fondul trebuie să se potrivească.** E bine ca primerul și fondul să aibă aceeași bază: ambele pe bază de apă sau ambele pe bază de silicon. Dacă apar boabe, încearcă un strat mai subțire sau altă combinație de primer și fond.
+8. **Când nu ai nevoie de el.** Primerul e opțional. Dacă fondul tău rezistă bine pe piele și nu se lucește în câteva ore, s-ar putea să nu ai nevoie de el. Nu înlocuiește skincare-ul sau SPF-ul; pentru probleme persistente ale pielii, vorbește cu un dermatolog.
 9. Tu cum îl pui: pe toată fața sau doar pe zone? Scrie-mi în comentarii.
 
 ## Instagram
-Caption (o frază): Primerul e opțional și nu trebuie pus peste tot: la ten mixt sau gras, de obicei contează zona T 🤍
+Caption (o frază): Primerul e opțional și nu trebuie pus peste tot: la ten mixt sau gras, de obicei ai nevoie de el mai ales pe zona T 🤍
 Hashtag-uri: #primer #tenmixt #tengras #machiaj #beautyromania
 
 ## TikTok
 Titlu: Primer pe toată fața sau doar pe zone, dacă ai ten mixt sau gras?
-Caption: Primerul e opțional și nu trebuie pus peste tot: la ten mixt sau gras, de obicei contează zona T. Tu cum îl pui?
+Caption: Primerul e opțional și nu trebuie pus peste tot: la ten mixt sau gras, de obicei ai nevoie de el mai ales pe zona T. Tu cum îl pui?
 Hashtag-uri: #primer #tenmixt #tengras #machiaj
 Sunet: sunet original (voce/text pe ecran), fără melodie aleasă. Fără comentariu fixat.
 
 ## Rolul fiecărei informații (și sursa din cercetare)
 | Slide | Informația | Rol | Sursa (cercetare) |
 |---|---|---|---|
-| 2 | strat-bază, aplicare mai netedă, ține mai mult; nu tratează pielea | Problema/definiție | (1) [O] Maybelline, CNN |
-| 2 | „nu promite că oprește luciul” | Limită | (1) [H], formulare prudentă |
+| 2 | strat de bază, aplicare mai netedă, ține mai mult; nu tratează pielea | Problema/definiție | (1) [O] Maybelline, CNN |
+| 2 | „nu garantează că scapi de luciu” | Limită | (1) [H], formulare prudentă |
 | 3 | zona T se lucește, obrajii pot fi uscați; ce ajută într-o zonă poate încurca în alta | Cauza | (2)(3) [O] 100% Pure, Kryolan; cunoștință generală (marcată ca atare, nu verificată pe sursă dermatologică) |
 | 4 | matifiant / blur (optic) / hidratant / glow (nu pe zone grase) | Tipuri | (2) [O] Maybelline, Marie Claire, Grazia; (1) blur optic |
 | 5 | fără ulei pe zona T; hidratant sau nimic pe obrajii uscați; cât un bob de mazăre | Pasul | (3)(6) [O] WebMD, Superdrug; [H] |
@@ -60,7 +60,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat în fundal și lumină naturală caldă de fereastră, umbre moi. Fără mâini (în afara celor cerute), fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Prim-plan (macro) pe blat: o urmă mică, translucidă, de cremă-gel netedă, întinsă într-o dungă scurtă, cu textură vizibilă; fără recipient, fără ambalaj. Treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Ce face un primer." și dedesubt, mai subțire, mai mic: "E un strat-bază între skincare și machiaj: ajută fondul de ten să se aplice mai neted și să țină mai mult. Nu tratează pielea și nu promite că oprește luciul.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Ce face un primer." și dedesubt, mai subțire, mai mic: "E un strat de bază între skincare și machiaj: ajută fondul de ten să se aplice mai neted și să țină mai mult. Nu tratează pielea și nu garantează că scapi de luciu.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 3
@@ -68,7 +68,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Lumină naturală caldă de fereastră, umbre moi, fără blat și fără perete în cadru (doar piele, în prim-plan). Fără mâini (în afara celor cerute), fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Macro pe piele reală, decupat strâns doar pe obraz și tâmplă, fără ochi și fără o față recognoscibilă: spre tâmplă pielea e ușor lucioasă, spre obraz e mată, cu aspect uscat; pori vizibili, textură naturală, fără airbrush. Obrazul ocupă treimea de jos și mijlocul cadrului. Treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "De ce, de obicei, nu peste tot." și dedesubt, mai subțire, mai mic: "Pielea nu e la fel în toate zonele: zona T se lucește mai repede, iar obrajii pot fi uscați. Un primer care ajută într-o zonă poate încurca în alta.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "De ce nu îl pui, de obicei, peste tot." și dedesubt, mai subțire, mai mic: "Pielea nu e la fel în toate zonele: zona T se lucește mai repede, iar obrajii pot fi uscați. Un primer care ajută într-o zonă poate încurca în alta.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 4
@@ -76,7 +76,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat în fundal și lumină naturală caldă de fereastră, umbre moi. Fără mâini (în afara celor cerute), fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Văzut ușor de sus, pe blat patru urme rotunde și mici, în rând, fiecare cu altă textură, fără recipiente: una mată (aspect de pudră fină), una netedă, semi-mată (blur), una cremoasă, translucidă (hidratant), una cu sclipire fină, perlată (glow). Urmele stau în treimea de jos; treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Patru tipuri frecvente." și dedesubt, mai subțire, mai mic: "Matifiant: absoarbe sebumul, pentru zonele grase. Blur: face porii să se vadă mai puțin. Hidratant: pentru zonele uscate. Glow: dă luminozitate, dar de obicei nu se recomandă pe zonele grase.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Patru tipuri des întâlnite." și dedesubt, mai subțire, mai mic: "Matifiant: absoarbe sebumul, pentru zonele grase. Blur: face porii să se vadă mai puțin. Hidratant: pentru zonele uscate. Glow: dă un aspect luminos, dar de obicei nu se recomandă pe zonele grase.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 5
@@ -84,7 +84,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat în fundal și lumină naturală caldă de fereastră, umbre moi. Fără mâini (în afara celor cerute), fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Prim-plan pe vârful unui deget de femeie, cu unghia naturală, scurtă, fără ojă, care ține pe pulpa degetului o mică picătură de cremă translucidă, cât un bob de mazăre, pe fundal blur al blatului. O singură mână, fără produse. Treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Ce poți face." și dedesubt, mai subțire, mai mic: "Pe zona T, de obicei merge un primer fără ulei (matifiant sau blur). Pe obrajii uscați, unul hidratant sau niciunul. Strat subțir, de obicei cât un bob de mazăre.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Cum îl alegi pe zone." și dedesubt, mai subțire, mai mic: "Pe zona T, de obicei se potrivește un primer fără ulei (matifiant sau blur). Pe obrajii uscați, unul hidratant sau niciunul. Aplici un strat subțire, de obicei cam cât un bob de mazăre.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 6
@@ -92,7 +92,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat în fundal și lumină naturală caldă de fereastră, umbre moi. Fără mâini (în afara celor cerute), fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Prim-plan pe dosul unei mâini de femeie, fără bijuterii și fără ojă, pe care două degete ale celeilalte mâini întind un strat foarte subțire de cremă translucidă, în mișcare lină dinspre centru spre exterior; textura se vede subțire și netedă. Fără ambalaje. Treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Cum îl aplici." și dedesubt, mai subțire, mai mic: "De obicei se pornește din zona T spre exterior. Mulți recomandă să aștepți 1–2 minute înainte de fond. Dacă fondul se rostogolește, poate fi prea mult primer.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Cum îl aplici." și dedesubt, mai subțire, mai mic: "De obicei începi din zona T și mergi spre exterior. Mulți recomandă să aștepți 1–2 minute înainte de fond. Dacă fondul se face boabe, poate fi prea mult primer.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 7
@@ -100,7 +100,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat în fundal și lumină naturală caldă de fereastră, umbre moi. Fără mâini (în afara celor cerute), fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Văzut ușor de sus, pe blat două picături translucide, una lângă alta, cu aceeași formă și mărime: stânga una limpede, ca apa; dreapta una ușor vâscoasă, mată-lucioasă, ca siliconul. Fără recipiente. Picăturile stau în treimea de jos; treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Un detaliu de compatibilitate." și dedesubt, mai subțire, mai mic: "Se recomandă ca primerul și fondul să aibă aceeași bază: ambele pe bază de apă sau ambele pe bază de silicon. Dacă apar „boabe”, încearcă un strat mai subțire sau altă pereche primer–fond.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Primerul și fondul trebuie să se potrivească." și dedesubt, mai subțire, mai mic: "E bine ca primerul și fondul să aibă aceeași bază: ambele pe bază de apă sau ambele pe bază de silicon. Dacă apar boabe, încearcă un strat mai subțire sau altă combinație de primer și fond.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 8
@@ -108,7 +108,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat în fundal și lumină naturală caldă de fereastră, umbre moi. Fără mâini (în afara celor cerute), fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Blat gol, văzut ușor de sus, cu un singur disc de bumbac curat așezat într-o parte. Atât. Treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Când nu ai nevoie de el." și dedesubt, mai subțire, mai mic: "Primerul e opțional. Dacă fondul tău ține bine și nu se lucește în câteva ore, s-ar putea să nu ai nevoie de el. Nu înlocuiește skincare-ul sau SPF-ul; pentru probleme persistente ale pielii, vorbește cu un dermatolog.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Când nu ai nevoie de el." și dedesubt, mai subțire, mai mic: "Primerul e opțional. Dacă fondul tău rezistă bine pe piele și nu se lucește în câteva ore, s-ar putea să nu ai nevoie de el. Nu înlocuiește skincare-ul sau SPF-ul; pentru probleme persistente ale pielii, vorbește cu un dermatolog.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 9
@@ -123,11 +123,11 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 ## Alt text
 
 1. Andreea, în prim-plan, cu păr blond ondulat și bluză verde smarald, privește spre cameră; scrie „Primer pe toată fața sau doar pe zone, dacă ai ten mixt sau gras?”
-2. Urmă netedă de cremă-gel translucidă pe un blat deschis; scrie ce face un primer: strat-bază între skincare și machiaj, ajută fondul de ten să se aplice mai neted și să țină mai mult, nu tratează pielea și nu promite că oprește luciul.
-3. Macro pe piele, tâmplă ușor lucioasă și obraz mat; scrie de ce, de obicei, nu peste tot: zona T se lucește mai repede, obrajii pot fi uscați, iar un primer care ajută într-o zonă poate încurca în alta.
-4. Patru urme de textură diferită pe un blat deschis; scrie cele patru tipuri frecvente: matifiant, blur, hidratant și glow.
-5. Vârf de deget cu o picătură de cremă cât un bob de mazăre; scrie ce poți face: pe zona T primer fără ulei, pe obrajii uscați unul hidratant sau niciunul, strat subțire.
-6. Două degete întind un strat subțire de cremă pe dosul unei mâini; scrie cum îl aplici: de obicei din zona T spre exterior, 1–2 minute de așteptare, iar dacă fondul se rostogolește poate fi prea mult primer.
+2. Urmă netedă de cremă-gel translucidă pe un blat deschis; scrie ce face un primer: strat de bază între skincare și machiaj, ajută fondul de ten să se aplice mai neted și să țină mai mult, nu tratează pielea și nu garantează că scapi de luciu.
+3. Macro pe piele, tâmplă ușor lucioasă și obraz mat; scrie de ce nu îl pui, de obicei, peste tot: zona T se lucește mai repede, obrajii pot fi uscați, iar un primer care ajută într-o zonă poate încurca în alta.
+4. Patru urme de textură diferită pe un blat deschis; scrie cele patru tipuri des întâlnite: matifiant, blur, hidratant și glow.
+5. Vârf de deget cu o picătură de cremă cât un bob de mazăre; scrie cum îl alegi pe zone: pe zona T primer fără ulei, pe obrajii uscați unul hidratant sau niciunul, strat subțire.
+6. Două degete întind un strat subțire de cremă pe dosul unei mâini; scrie cum îl aplici: de obicei începi din zona T și mergi spre exterior, 1–2 minute de așteptare, iar dacă fondul se face boabe poate fi prea mult primer.
 7. Două picături translucide, una ca apa și una vâscoasă ca siliconul, pe un blat deschis; scrie că se recomandă aceeași bază la primer și la fond, ambele pe bază de apă sau ambele pe bază de silicon.
 8. Blat gol cu un disc de bumbac; scrie când nu ai nevoie de primer, că e opțional, că nu înlocuiește skincare-ul sau SPF-ul și că pentru probleme persistente ale pielii e bine să vorbești cu un dermatolog.
 9. Andreea zâmbește relaxat spre cameră; scrie „Tu cum îl pui: pe toată fața sau doar pe zone? Scrie-mi în comentarii.”
