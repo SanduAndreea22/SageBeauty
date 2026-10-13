@@ -287,3 +287,5 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 2026-10-13 — Curățenie finală după audit (rămășițe): «tip neclar» → TIP: NECLAR în bannere; [DE APROBAT] scos de pe opiniile din plan; limite de cuvinte rămase scoase.
 
 2026-10-13 — Andreea: conflict A1 (ritm) rezolvat cu varianta A: ritmul-țintă = **7 postări/săptămână**, „țintă, nu obligație” (ritmul ei real 28.09–04.10; ÎNLOCUIEȘTE intrarea din 2026-09-27 „4-5 postări pe săptămână”). Loc unic: `context/content_strategy.md`, „Ritm”; `director_marketing.md` r.74, `brand.md` r.31 și celelalte rânduri din content_strategy trimit acolo. Rămân deschise: A2 (sâmbăta) și mixul 80/20 la 7 postări (o personală din 7 = ~14%, nu ~20%; de decis). Verificat cu grep, fără `auditor-reguli` (neexecutat la această modificare).
+
+2026-10-13 — Andreea („schimbați să se termine cu A1”): mixul 80/20 la 7 postări/săptămână devine **una–două personale pe săptămână** (în jur de 20%); „niciodată două personale la rând” rămâne. Modificat în `content_strategy.md` r.36–37. A1 închis. Verificat cu grep, fără `auditor-reguli`.

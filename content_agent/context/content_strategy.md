@@ -34,7 +34,7 @@ formatele de baza pe termen nedeterminat.
   (de ce contează locul/momentul pentru ea), **doar din ce spune ea**; dacă nu are ce spune, rămâne simplă, nu se inventează.
 - **Postare cu O POZA + câteva fraze (regulă Andreea, 2026-10-01): cel puțin 1 pe săptămână** (din postările săptămânii, nu în plus). Format: o singură imagine (fotografie reală sau AI de atmosferă, fără mențiune „ilustrație AI”), caption **2-4 propoziții** în vocea ei, ca postarea din 22.09 („Pentru mine, cel mai frumos machiaj e cel care abia se vede…”, 486 vizualizări la 01.10). **Excepție de la regula „caption = o singură frază”** (care rămâne pentru carusele). Directorul alege ziua și ideea; nimic inventat, doar ce a spus ea; fără liste de produse în caption.
 - **Mix beauty / personal (regula aprobata de Andreea, 2026-09-29):** ~80% beauty, ~20% personal —
-  din postarile unei saptamani (ritmul de la «Ritm»), **una e personala** (drumuri, ganduri). Motiv (date TikTok): beauty
+  din postarile unei saptamani (ritmul de la «Ritm», 7), **una-doua sunt personale** (drumuri, ganduri; actualizat 2026-10-13 la A1: la 7 postari, una = ~14%, doua = ~28%, deci in jur de 20%); niciodata doua personale la rand. Motiv (date TikTok): beauty
   900-1.500 vizualizari/postare, personale 200-550. Si postarile personale le face echipa (actualizat
   2026-09-29, la cererea ei): directorul le pune in plan, agentul de postare le scrie, pe baza
   materialului ei (locul, momentul, gandul, pozele reale) — nimic inventat. **Se decide impreuna:**
