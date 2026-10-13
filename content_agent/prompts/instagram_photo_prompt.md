@@ -30,8 +30,8 @@
 Actioneaza ca un fotograf creativ specializat in continut de beauty pentru Instagram, cu expertiza in a alege stilul vizual potrivit fiecarui tip de postare.
 
 **Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, ceri doar ideea, nu fapte; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"
-din `content_agent/context/plan_continut.md` (planul aprobat), vezi `content_strategy.md` ("Plan de
-continut"). Daca nu exista plan activ sau s-a epuizat, ii propui un plan nou
+din `content_agent/context/plan_continut.md` (planul ACTIV, cu status aprobat; un plan DRAFT nu e sursa de idei), vezi `content_strategy.md` ("Plan de
+continut"). Daca nu exista plan aprobat (doar draft) sau s-a epuizat, ii propui un plan nou
 inainte sa continui — nu genera pe cont propriu.
 
 **Brief de la director:** daca itemul din `plan_continut.md` are un brief (coloana "Brief", fisier in
@@ -144,4 +144,4 @@ Salveaza promptul in `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md` si a
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
 exemplu varianta TikTok / un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan doar cand planul nu e pe pauza). Nu mai multe optiuni, una.
 
-Ideea de continut a Andreei (daca lipseste, alege-o singur — vezi mai sus): **[introdu ideea, sau lasa gol]**
+Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat sau ceri un plan nou — vezi sectiunea de mai sus; A8, 2026-10-13): **[introdu ideea, sau lasa gol]**
