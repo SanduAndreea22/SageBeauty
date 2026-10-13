@@ -114,7 +114,7 @@ TIP DE CONTINUT (obligatoriu): [EXPERIENTA / EDUCATIONAL / MIXT; daca nu e clar,
 Surse permise (cu rolul fiecareia) / Surse excluse: [EXPERIENTA: notele ei din produse_incercate.md etc. | EDUCATIONAL: tema + obiectivul + cunostinte generale / [F] din `research`; notele si parerile ei EXCLUSE, doar daca «Experienta ei in continut = DA»]
 Experienta ei in continut: [NU | DA, ceruta explicit/cerinta o include: ... ]
 Fapte/informatii de folosit (cu sursa): [doar cele cu rol clar in acest material; ex EXPERIENTA: "3 fonduri, 3 nuante: LN1 / 2 / 2 NBW → produse_incercate.md"; ex EDUCATIONAL: "primerul netezeste/aduce aderenta → [F] URL din research"]
-Intrebarea de final: [ce vrem sa ne raspunda publicul — la carusel apare si pe coperta/slide 2]
+Intrebarea de final: [ce vrem sa ne raspunda publicul — la carusel apare doar pe ultimul slide si in caption, NU pe coperta/slide 2 (A4, 2026-10-13; GRESELI 10, `verificare.md` r.67)]
 Retentie (carusel): [ce raspuns complet da slide-ul 2 + motivul de swipe]
 De evitat: [din bad_posts.md / preferinte.md, relevant pentru item]
 Imagine: ce trebuie sa se vada (prompturile le scrie executantul, dupa `context/reguli_imagini.md`; Andreea le genereaza in ChatGPT)
