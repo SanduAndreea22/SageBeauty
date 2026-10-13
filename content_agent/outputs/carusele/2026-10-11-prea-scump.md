@@ -4,6 +4,11 @@
 
 Un singur fișier: textele, caption-urile și prompturile. Fiecare imagine într-o conversație NOUĂ în ChatGPT, cu poza de referință atașată (la 7 nu atașezi nimic). Fără prețuri pe imagini.
 
+## Fișa de surse (Pasul 0, 13.10)
+- **TIP:** EXPERIENȚĂ (recenzie / carusel bazat pe experiența ei cu produsele).
+- **SURSE FOLOSITE (rol):** `knowledge/produse_incercate.md` — r.230-233 + r.382 (YSL: cum arată, când îl poartă, îl cumpără din nou), r.382 + r.analiza_ten (Rare Beauty), r.66 (MUP), r.199-202 + r.382 + r.385 (Estée), r.25 (Terre de Mars); `analiza_ten.md` r.14 (ten gras, dar deshidratat). Rol: **sursa principală a opiniilor**, dezvoltate natural.
+- **SURSE EXCLUSE:** informații generale despre categoriile de produse (nu explicăm „ce e un fond de ten”), prețurile (regula „fără prețuri”), listele de prețuri, părerile despre alte produse nefolosite în carusel.
+
 ## Ideea
 Un produs nu e „prea scump” doar după preț, ci după ce face pentru tine. Cele scumpe (YSL, Rare Beauty, Estée) le cumpăr din nou pentru că fac ce vreau; MUP, mai accesibil, e pentru zilele cu ceva mai lejer; gelul de duș e doar pentru plăcere, deci nu l-aș cumpăra neapărat din nou. Faptele sunt din notele tale (`knowledge/produse_incercate.md`).
 
