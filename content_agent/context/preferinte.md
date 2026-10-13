@@ -275,3 +275,5 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 2026-10-13 — Andreea aprobă („Da”): «produse reale ale ei în imagini» se aplică doar la EXPERIENȚĂ/MIXT; la EDUCAȚIONAL imaginile sunt generice, fără mărci (carusel prompt r.95, verificare r.98, identitate_vizuala r.58/62). «Puteți inventa» rămâne restrâns la EXPERIENȚĂ/MIXT.
 
 2026-10-13 — Curățenie după paznic: inserții rupte reparate (verificare r.98, identitate_vizuala r.58-68), «puteți inventa» condiționat și în verificator-fapte/paznic-reguli; plan_continut r.140/r.143 aliniate (fără [DE APROBAT] pe opinii; produse reale doar EXPERIENȚĂ/MIXT).
+
+2026-10-13 — Conflict rezolvat după paznic: identitate_vizuala r.66-67 («îl întrebi ce folosește») aliniat la verificare r.99 și GRESELI 5: produs lipsă → alt produs/alt unghi, fără întrebare.

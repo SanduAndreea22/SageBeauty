@@ -64,7 +64,7 @@ suprapus**, pastrate la fel pe toate slide-urile ca postarea sa se recunoasca in
   real al Andreei din `knowledge/produse_incercate.md`, descris fidel, cu nota "incarca poza
   produsului in ChatGPT ca referinta" si interdictia de coduri/texte inventate. **Nu se mai folosesc
   produse generice fara brand.** Daca ideea cere un produs pe care nu il are in lista (ex: o mascara
-  anume), il **intrebi** ce foloseste — nu il inventezi si nu pui unul generic. Accesoriile simple
+  anume), alegi alt produs din lista ei sau alt unghi, **fara sa o intrebi** (Andreea: fara intrebari de fapt) — nu il inventezi si nu pui unul generic. Accesoriile simple
   (discuri de bumbac, hartie matifianta, servetele, prosop) pot ramane fara brand.
 - Exceptie: continutul deja publicat ramane cum e.
 
