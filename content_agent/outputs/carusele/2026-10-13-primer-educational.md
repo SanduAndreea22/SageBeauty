@@ -1,4 +1,4 @@
-# Primerul — pe toată fața sau doar pe zone? (carusel educațional, TEST 13.10)
+# Primerul — pe toată fața sau doar pe zone? (carusel educațional, 13.10)
 
 ## Fișa de surse (Pasul 0)
 - **TIP:** EDUCAȚIONAL (răspuns la întrebarea unei urmăritoare: ce primer pentru ten mixt/gras; „pe toată fața sau pe zone?”). Brief: nu include experiența Andreei (Andreea, 13.10).
@@ -41,3 +41,93 @@ Sunet: sunet original (voce/text pe ecran), fără melodie aleasă. Fără comen
 | 9 | întrebare către public (nu experiența ei) | CTA | — |
 
 **Neverificat (din cercetare):** lipsește o sursă dermatologică deschisă integral; multi-priming nu e inclus în carusel (susținut doar de producător/reviste); durata de așteptare și regula apă/silicon sunt ghiduri, nu reguli.
+
+## Prompturi pentru imagini (13.10) — EDUCAȚIONAL: generice, fără mărci, fără poze de referință produs
+
+> Fiecare imagine = o conversație NOUĂ în ChatGPT. La 1 și 9 încarci `andreea-referinta-fata.jpg` (doar fața și părul); la 2–8 nu încarci nimic. Aceeași suprafață și lumină pe 2–8. Haină copertă/final: **verde smarald închis** (nefolosită până acum, din `haine_folosite.md`). Fără prețuri, fără mărci, fără «Urmează…».
+
+### Imaginea 1
+**Încarci:** `andreea-referinta-fata.jpg` (doar fața și părul)
+
+```
+Păstrează exact trăsăturile femeii din fotografia de referință încărcată. Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din poză DOAR fața și părul; ignoră bluza și fundalul din poză.
+O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Prim-plan de la piept în sus: aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, ușor în lateral față de cameră, privire directă spre obiectiv, o sprânceană foarte ușor ridicată, un zâmbet mic, ca și cum cântărește o întrebare. Poartă o bluză fină, tricotată, verde smarald închis, cu decolteu rotund. Machiaj discret, natural, fără eyeliner, gene cu puțină mascara, buze în culoarea lor naturală. Piele reală: pori vizibili, mici imperfecțiuni, ușoară asimetrie, fără aspect airbrushed sau plastic. Nu ține nimic în mână, niciun produs în cadru. Lumină naturală caldă de fereastră, din stânga, umbre moi. Fundal: perete neted, crem-bej cald, mat, fără obiecte. Tonuri: crem-bej, verde smarald, accent terracotta la text.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis, pe două rânduri (o singură propoziție): "Primer pe toată fața sau doar pe zone," și "dacă ai ten mixt sau gras?" Cuvintele "ten mixt sau gras" sunt în terracotta. Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
+```
+
+### Imaginea 2
+**Încarci:** nimic
+
+```
+O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Același blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat în fundal și lumină naturală caldă de fereastră, umbre moi. Fără mâini (în afara celor cerute), fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Prim-plan (macro) pe blat: o urmă mică, translucidă, de cremă-gel netedă, întinsă într-o dungă scurtă, cu textură vizibilă; fără recipient, fără ambalaj. Zona liberă pentru text: treimea de sus.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Ce face un primer." și dedesubt, mai subțire, mai mic: "E un strat-bază între skincare și machiaj: ajută fondul de ten să se aplice mai neted și să țină mai mult. Nu tratează pielea și nu promite că oprește luciul.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+```
+
+### Imaginea 3
+**Încarci:** nimic
+
+```
+O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Același blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat în fundal și lumină naturală caldă de fereastră, umbre moi. Fără mâini (în afara celor cerute), fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Macro pe piele reală, decupat strâns pe frunte și obraz, fără ochi și fără o față recognoscibilă: pe frunte pielea e ușor lucioasă, pe obraz e mată, cu aspect uscat; pori vizibili, textură naturală, fără airbrush. Zona liberă pentru text: treimea de sus.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "De ce, de obicei, nu peste tot." și dedesubt, mai subțire, mai mic: "Pielea nu e la fel în toate zonele: zona T se lucește mai repede, iar obrajii pot fi uscați. Un primer care ajută într-o zonă poate încurca în alta.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+```
+
+### Imaginea 4
+**Încarci:** nimic
+
+```
+O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Același blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat în fundal și lumină naturală caldă de fereastră, umbre moi. Fără mâini (în afara celor cerute), fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Văzut ușor de sus, pe blat patru urme rotunde și mici, în rând, fiecare cu altă textură, fără recipiente: una mată (aspect de pudră fină), una netedă, semi-mată (blur), una cremoasă, translucidă (hidratant), una cu sclipire fină, perlată (glow). Între urme rămâne spațiu liber pentru text. Zona liberă pentru text: treimea de sus.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Patru tipuri frecvente." și dedesubt, mai subțire, mai mic: "Matifiant: absoarbe sebumul, pentru zonele grase. Blur: face porii să se vadă mai puțin. Hidratant: pentru zonele uscate. Glow: dă luminozitate, dar de obicei nu se recomandă pe zonele grase.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+```
+
+### Imaginea 5
+**Încarci:** nimic
+
+```
+O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Același blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat în fundal și lumină naturală caldă de fereastră, umbre moi. Fără mâini (în afara celor cerute), fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Prim-plan pe vârful unui deget de femeie, cu unghia naturală, scurtă, fără ojă, care ține pe pulpa degetului o mică picătură de cremă translucidă, cât un bob de mazăre, pe fundal blur al blatului. O singură mână, fără produse. Zona liberă pentru text: treimea de sus.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Ce poți face." și dedesubt, mai subțire, mai mic: "Pe zona T, de obicei merge un primer fără ulei (matifiant sau blur). Pe obrajii uscați, unul hidratant sau niciunul. Strat subțir, de obicei cât un bob de mazăre.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+```
+
+### Imaginea 6
+**Încarci:** nimic
+
+```
+O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Același blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat în fundal și lumină naturală caldă de fereastră, umbre moi. Fără mâini (în afara celor cerute), fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Prim-plan pe dosul unei mâini de femeie, fără bijuterii și fără ojă, pe care două degete întind un strat foarte subțire de cremă translucidă, în mișcare lină dinspre centru spre exterior; textura se vede subțire și netedă. Fără ambalaje. Zona liberă pentru text: treimea de sus.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Cum îl aplici." și dedesubt, mai subțire, mai mic: "De obicei se pornește din zona T spre exterior. Mulți recomandă să aștepți 1–2 minute înainte de fond. Dacă fondul se rostogolește, poate fi prea mult primer.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+```
+
+### Imaginea 7
+**Încarci:** nimic
+
+```
+O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Același blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat în fundal și lumină naturală caldă de fereastră, umbre moi. Fără mâini (în afara celor cerute), fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Văzut ușor de sus, pe blat două picături translucide, una lângă alta, cu aceeași formă și mărime: stânga una limpede, ca apa; dreapta una ușor vâscoasă, mată-lucioasă, ca siliconul. Fără recipiente. Între ele rămâne spațiu liber. Zona liberă pentru text: treimea de sus.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Un detaliu de compatibilitate." și dedesubt, mai subțire, mai mic: "Se recomandă ca primerul și fondul să aibă aceeași bază: ambele pe bază de apă sau ambele pe bază de silicon. Dacă apar „boabe”, încearcă un strat mai subțire sau altă pereche primer–fond.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+```
+
+### Imaginea 8
+**Încarci:** nimic
+
+```
+O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Același blat de lemn de tei foarte deschis, mat, cu perete crem-bej cald estompat în fundal și lumină naturală caldă de fereastră, umbre moi. Fără mâini (în afara celor cerute), fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Blat gol, văzut ușor de sus, cu un singur disc de bumbac curat așezat într-o parte. Atât. Restul blatului rămâne liber pentru text. Zona liberă pentru text: treimea de sus.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Când nu ai nevoie de el." și dedesubt, mai subțire, mai mic: "Primerul e opțional. Dacă fondul tău ține bine și nu se lucește în câteva ore, s-ar putea să nu ai nevoie de el. Nu înlocuiește skincare-ul sau SPF-ul; pentru probleme persistente ale pielii, vorbește cu un dermatolog.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+```
+
+### Imaginea 9
+**Încarci:** `andreea-referinta-fata.jpg` (doar fața și părul)
+
+```
+Păstrează exact trăsăturile femeii din fotografia de referință încărcată. Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din poză DOAR fața și părul; ignoră bluza și fundalul din poză.
+O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Cadru mediu, de la talie în sus: aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, așezată relaxat, cu capul ușor înclinat, privind spre cameră cu un zâmbet cald, complice. Poartă o bluză fină, tricotată, verde smarald închis, cu decolteu rotund. Machiaj discret, natural, fără eyeliner, gene cu puțină mascara, buze în culoarea lor naturală. Piele reală: pori vizibili, mici imperfecțiuni, ușoară asimetrie, fără aspect airbrushed sau plastic. Nu ține nimic în mână, niciun produs în cadru. Lumină naturală caldă de fereastră, din stânga, umbre moi. Fundal: perete neted, crem-bej cald, mat, fără obiecte. Tonuri: crem-bej, verde smarald, accent terracotta la text.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis, pe trei rânduri: "Tu cum îl pui:" și "pe toată fața sau doar pe zone?" iar dedesubt, mai subțire: "Scrie-mi în comentarii." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
+```
+
+## Alt text
+
+1. Andreea, în prim-plan, cu păr blond ondulat și bluză verde smarald, privește spre cameră; scrie „Primer pe toată fața sau doar pe zone, dacă ai ten mixt sau gras?”
+2. Urmă netedă de cremă-gel translucidă pe un blat deschis; scrie ce face un primer: strat-bază între skincare și machiaj, ajută fondul de ten să se aplice mai neted și să țină mai mult, nu tratează pielea și nu promite că oprește luciul.
+3. Macro pe piele, frunte lucioasă și obraz mat; scrie de ce, de obicei, nu peste tot: zona T se lucește mai repede, obrajii pot fi uscați, iar un primer care ajută într-o zonă poate încurca în alta.
+4. Patru urme de textură diferită pe un blat deschis; scrie cele patru tipuri frecvente: matifiant, blur, hidratant și glow.
+5. Vârf de deget cu o picătură de cremă cât un bob de mazăre; scrie ce poți face: pe zona T primer fără ulei, pe obrajii uscați unul hidratant sau niciunul, strat subțire.
+6. Dosul unei mâini pe care sunt întinse două degete cu un strat subțire de cremă; scrie cum îl aplici: de obicei din zona T spre exterior, 1–2 minute de așteptare, iar dacă fondul se rostogolește poate fi prea mult primer.
+7. Două picături translucide, una ca apa și una vâscoasă ca siliconul, pe un blat deschis; scrie că se recomandă aceeași bază la primer și la fond, ambele pe bază de apă sau ambele pe bază de silicon.
+8. Blat gol cu un disc de bumbac; scrie când nu ai nevoie de primer, că e opțional, că nu înlocuiește skincare-ul sau SPF-ul și că pentru probleme persistente ale pielii e bine să vorbești cu un dermatolog.
+9. Andreea zâmbește relaxat spre cameră; scrie „Tu cum îl pui: pe toată fața sau doar pe zone? Scrie-mi în comentarii.”
