@@ -92,7 +92,7 @@ se inteleaga singure.
 - **Textul de pe slide se cere direct in prompt**, intre ghilimele, cu pozitia si stilul lui
   (ChatGPT l-a redat corect, cu diacritice, la caruselul din 2026-09-23). Daca iese gresit, se da un
   prompt nou complet (fara Canva — Andreea, 2026-09-29); prompturile descriu si zona libera pentru text.
-- **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`), metoda din `context/reguli_imagini.md` (poza reala incarcata ca referinta, imaginea postata e cea generata) si fara coduri inventate — nu produse generice fara brand
+- **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`), metoda din `context/reguli_imagini.md` (poza reala incarcata ca referinta, imaginea postata e cea generata) si fara coduri inventate — nu produse generice fara brand **Doar la tipul EXPERIENTA/MIXT (Andreea, 2026-10-13: „Da”). La EDUCATIONAL imaginile arata texturi, aplicare si obiecte generice, fara marca si fara produsele ei.**
   (Andreea, 2026-09-25). Lipseste produsul potrivit → alegi alt produs sau alt unghi; nu o intrebi. Accesoriile simple (discuri, hartie
   matifianta, servetele) pot ramane fara brand.
 - **Textele mici de pe obiectele din fundal** (citate pe cana, bilețele, titluri de carti) sunt ok —

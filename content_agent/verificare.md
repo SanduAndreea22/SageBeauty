@@ -95,7 +95,7 @@ Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa t
 
 - [ ] La produse reale: promptul interzice explicit orice alt cod/text pe ambalaj in afara celor din poza incarcata.
       *(2026-09-24: "120C" inventat de ChatGPT pe Rare Beauty.)*
-- [ ] **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`, cu poza
+- [ ] **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`, cu poza **Doar la tipul EXPERIENTA/MIXT (Andreea, 2026-10-13: „Da”). La EDUCATIONAL imaginile arata texturi, aplicare si obiecte generice, fara marca si fara produsele ei.**
       de referinta) — niciun produs cosmetic generic fara brand; lipseste unul → alegi alt produs sau alt unghi (fara sa o intrebi). *(2026-09-25.)*
 - [ ] **Fiecare imagine cu produse e un prompt complet pentru ChatGPT** (exceptie: poza reala fara produs, loc/moment, ex. Kong — `reguli_imagini.md` §1) — niciun `[POZA MEA]`, nicio cerere ca
       Andreea sa fotografieze ceva. *(2026-09-24: "vreau prompturi pentru ChatGPT, nu fac eu nimic".)*
