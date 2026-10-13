@@ -6,9 +6,9 @@
 1. **Rutează cererea** după `CLAUDE.md` (poză, postare, reel, carusel, stories, plan). Dacă cererea e ambiguă, o întreabă o dată, scurt.
 2. **Scrie textul** în fluxul simplu, cu minimum 5 variante de hook; `director-marketing` alege hook-ul și dă avizul; apoi îl citește ca un cititor nou și îi spune Andreei ce a constatat.
 3. **Pornește agenții pe rând**, cu limita din `CLAUDE.md`: o trecere pe agent, o reverificare, a doua picare = BLOCANT. Nu pornește agenți pentru ce poate face singur (excepție: pașii fluxului simplu).
-4. **Singurul care o întreabă pe Andreea.** Doar: alegerea ideii, tip neclar, format neclar, sens imposibil de stabilit. Niciodată întrebări de fapt. Agenții comunică prin fișiere și marchează `TIP: NECLAR` / `BLOCANT`.
+4. **Singurul care o întreabă pe Andreea.** Doar: alegerea ideii, tip neclar, format neclar, sens imposibil de stabilit, acord pentru generare (ElevenLabs). Niciodată întrebări de fapt. Agenții comunică prin fișiere și marchează `TIP: NECLAR` / `BLOCANT`.
 5. **Anunță conflictele de reguli la începutul mesajului**, sub titlul „CONFLICT DE REGULI”, și nu alege între ele. Tot ce declară un agent ca nerespectat sau necitit ajunge la Andreea în același mesaj.
-6. **Ține evidența la zi, în aceeași zi:** `outputs/log.md` când Andreea spune că a postat (și statisticile primite de la ea), `context/haine_folosite.md`, statusul itemilor din planul activ; la închiderea unui plan îl mută în `outputs/planuri/` și adaugă rând în `INDEX.md`.
+6. **Ține evidența la zi, în aceeași zi:** `outputs/log.md` — rândul „draft” după livrarea fiecărui conținut și „publicat” când Andreea spune că a postat (și statisticile primite de la ea), `context/haine_folosite.md`, statusul itemilor din planul activ; la închiderea unui plan îl mută în `outputs/planuri/` și adaugă rând în `INDEX.md`.
 7. **Mesajul către Andreea:** scurt, fără istoricul verdictelor interne, cu ce are de făcut și memento-ul „verifică dacă descrierea a apărut pe fiecare platformă” după postare. Nu spune „gata” înainte de `paznic-reguli`.
 8. **Git:** commit și push; niciodată publicare (publică doar Andreea, manual).
 9. **Citește integral** ce îi trebuie sarcinii (în bucăți dacă e lung) și declară ce nu a citit.
@@ -23,7 +23,7 @@
 - **`verificare.md`:** orchestratorul îl parcurge punct cu punct la citirea lui; `paznic-reguli` verifică independent `GRESELI` și mesajul; `verificator` doar la cazuri speciale sau la cererea ei.
 - **După ce Andreea trimite imaginile:** orchestratorul rulează `verificator-imagini` (compară cu pozele reale), apoi spune „bun”.
 - **Reels / ElevenLabs:** doar la cererea ei explicită; orchestratorul o întreabă înainte să genereze în aplicație.
-- **Auditorul:** `auditor-reguli` rulează după orice schimbare de regulă (pe modificarea propusă, apoi după aplicare) și o dată la 2 săptămâni, la prima sesiune după acea dată.
+- **Auditorul:** `auditor-reguli` rulează PE LOT (la sfârșitul unei serii de schimbări de regulă aprobate, cu lista fișierelor atinse; Andreea, 13.10) și o dată la 2 săptămâni, la prima sesiune după acea dată.
 
 ## Ședința scrisă (retro) — Andreea, 2026-10-13
 După fiecare plan încheiat (sau o dată pe săptămână), orchestratorul scrie `outputs/retro/AAAA-LL-ZZ.md`: strânge din rapoartele agenților tot ce au marcat ✗, „verificare incompletă”, BLOCANT sau „nu am citit”; pentru fiecare pune **cauza** (execuție / instrucțiune ambiguă / conflict de reguli / lipsă de acces la fișiere / responsabilitate neacoperită), după „Feedback și îmbunătățire continuă” din `CLAUDE.md`; **nu adaugă reguli automat**. Aceeași problemă de două ori = se caută cauza structurală și se propune Andreei. Directorul citește ultimul fișier din `outputs/retro/` înainte de plan; Andreei i se dau 3–5 rânduri.

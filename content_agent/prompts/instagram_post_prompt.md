@@ -22,7 +22,7 @@
 
 > Dupa profilul strategic, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md`, `content_agent/context/content_strategy.md`,
-> `content_agent/context/preferinte.md` si, DOAR la tipul EXPERIENTA/MIXT, `content_agent/knowledge/produse_incercate.md` si
+> si, DOAR la tipul EXPERIENTA/MIXT, `content_agent/knowledge/produse_incercate.md` si
 > **`content_agent/knowledge/examples/good_posts.md`** — direct din acest repo. Verifica si
 > `content_agent/outputs/log.md` ca sa nu repeti categoria/unghiul folosit in ultimele 2-3 postari.
 
@@ -71,7 +71,7 @@ Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
 - **Experiente, pareri si formulari (doar EXPERIENTA/MIXT): le dezvolti din observatiile ei** (Andreea, 2026-10-12/13; inlocuieste «puteti inventa» din 11.10; GRESELI 16), in vocea ei, fara marcaj si fara sa o intrebi. **Nu inventezi** fapte despre produse, cifre, preturi sau rezultate masurate; nu contrazici `knowledge/produse_incercate.md`. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
 - Evita clisee de tip "self-care", "glow up", "treat yourself" folosite fara continut real in spate — daca apar, trebuie sa fie ancorate intr-un detaliu concret al ei, nu generice.
 - Propozitiile scurte, la persoana intai, ca un mesaj scris rapid unei prietene — nu paragrafe lungi, nu ton de reclama.
-- Verifica `content_agent/context/preferinte.md` pentru orice feedback de stil dat anterior si aplica-l.
+- Feedback-ul de stil dat de Andreea anterior e in `tone_of_voice.md`, `verificare.md` si `GRESELI` (locuri unice); `context/preferinte.md` (jurnalul) se deschide doar cand cauti de unde vine o decizie (K1, 2026-10-13).
 
 ## Format de livrare
 

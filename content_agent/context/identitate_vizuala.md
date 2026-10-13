@@ -24,7 +24,7 @@ vizual real: fata, piele, produs, textura sau o mana care aplica ceva.
 4. **Textul ocupa maximum o treime din imagine si sta peste ea**, nu in locul ei — intr-o zona
    linistita a pozei (fundal, umar, blat), cu contrast suficient (umbra fina sau banda
    semitransparenta in culoarea paletei, nu casete opace mari).
-5. **Lumina naturala, aspect de viata reala — nu de reclama; temperatura luminii (calda, neutra sau rece) se alege dupa idee, nu e obligatorie (A6, 2026-10-13).** Lumina de fereastra,
+5. **Lumina naturala, aspect de viata reala — nu de reclama; temperatura luminii (calda, neutra sau rece) se alege dupa idee, nu e obligatorie (N1, 2026-10-13).** Lumina de fereastra,
    ora de aur, baie/masa de machiaj reala. Fara produse plutind in aer.
    **Exceptie — portretele "wow" cu Andreea** (look-uri, coperte, poze de sine statatoare): au voie
    la lumina difuza de studio si fundal simplu (gri perlat etc.), ca in poza "no-makeup makeup" din

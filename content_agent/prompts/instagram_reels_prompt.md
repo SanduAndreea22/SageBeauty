@@ -13,7 +13,7 @@
 
 > Dupa profilul strategic, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md`, `content_agent/context/content_strategy.md`,
-> `content_agent/context/preferinte.md` si `content_agent/knowledge/examples/good_posts.md` —
+> `content_agent/knowledge/examples/good_posts.md` —
 > direct din acest repo. Verifica `content_agent/outputs/log.md` ca sa nu repeti categoria/unghiul
 > folosit in ultimele 2-3 reels-uri.
 
@@ -50,7 +50,7 @@ Pe baza ideii (data de Andreea sau aleasa de tine), genereaza:
 - Scriptul de voiceover trebuie sa sune natural cand e citit cu voce tare, cu pauze si ritm de vorbire reala — nu ca un text scris pentru citit din ochi. Propozitii scurte, fara constructii stufoase.
 - Experiente/pareri/formulari (doar EXPERIENTA/MIXT): le dezvolti din observatiile ei (Andreea, 2026-10-12/13; inlocuieste «puteti inventa» din 11.10; GRESELI 16); NU inventezi fapte despre produse, cifre, preturi sau rezultate masurate. Nu o intrebi. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
 - Secventa vizuala trebuie sa fie realizabila cu poze/clipuri simple (nu cere productie complexa) — se coreleaza cu ce a fost generat de Agentul 1 (prompt de poza), daca exista deja o poza pentru aceasta idee.
-- Verifica `content_agent/context/preferinte.md` pentru orice feedback de stil dat anterior si aplica-l.
+- Feedback-ul de stil dat de Andreea anterior e in `tone_of_voice.md`, `verificare.md` si `GRESELI` (locuri unice); `context/preferinte.md` (jurnalul) se deschide doar cand cauti de unde vine o decizie (K1, 2026-10-13).
 
 ## Format de livrare
 

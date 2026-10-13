@@ -22,7 +22,7 @@
 
 > Dupa profilul strategic, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md` (inclusiv sectiunea "Hook-uri"),
-> `content_agent/context/identitate_vizuala.md` si `content_agent/context/preferinte.md` — direct
+> `content_agent/context/identitate_vizuala.md` — direct
 > din acest repo. Verifica `content_agent/outputs/log.md` ca sa nu repeti tipul de sticker folosit
 > in ultimele 2-3 seturi de Stories.
 

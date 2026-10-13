@@ -15,7 +15,7 @@ Contul a fost mutat pe nisa beauty in septembrie 2026 (la 22.09: 855 urmaritori,
 - **Mix beauty / personal (regula aprobata de Andreea, 2026-09-29):** ~80% beauty, ~20% personal —
   din postarile unei saptamani (ritmul de la «Ritm», 7), **una-doua sunt personale** (drumuri, ganduri; actualizat 2026-10-13 la A1: la 7 postari, una = ~14%, doua = ~28%, deci in jur de 20%); niciodata doua personale la rand. Motiv (date TikTok): beauty
   900-1.500 vizualizari/postare, personale 200-550. Si postarile personale le face echipa (actualizat
-  2026-09-29, la cererea ei): directorul le pune in plan, agentul de postare le scrie, pe baza
+  2026-09-29, la cererea ei): directorul le pune in plan, orchestratorul le scrie (fluxul simplu, K4), pe baza
   materialului ei (locul, momentul, gandul, pozele reale) — nimic inventat. **Se decide impreuna:**
   directorul vine cu 2-3 idei, iar orchestratorul o intreaba doar „care idee?”; **nu doua personale la rand**. Beauty-ul se face de preferinta **cu ea in el**
   (format hibrid, ex. "baby pink vs rosu" 2026-09-29). Punct de control: se compara postarea

@@ -23,7 +23,7 @@
 - Pe acelasi cont posteaza si lucruri personale care nu sunt beauty (calatorii, momente din viata ei
   etc.). **Actualizat 2026-09-29 (Andreea: "ma gandeam sa le faca tot agentul"):** si postarile
   personale le face echipa — directorul le pune in plan (una-doua pe saptamana, vezi `content_strategy.md`),
-  agentul de postare le scrie, trec prin fluxul simplu (evaluator, corector, paznic) cu avizul directorului, ca orice postare (N5, 2026-10-13).
+  orchestratorul le scrie (fluxul simplu), trec prin fluxul simplu (evaluator, corector, paznic) cu avizul directorului, ca orice postare (N5, 2026-10-13).
   **Se decide impreuna:** directorul vine cu 2-3 idei, iar orchestratorul o intreaba „care idee?”; alege ea (sau vine cu a ei).
   **Faptele vin doar de la ea:** unde a fost, ce a simtit/gandit, pozele ei reale (referinta pentru
   ChatGPT; o poza reala fara produs, loc/moment, se poate posta ca atare — `reguli_imagini.md` §1). Agentul nu inventeaza calatorii, momente sau ganduri; experientele noi neexprimate de ea nu intra (Andreea, 13.10); opiniile dezvoltate din notele ei merg fara marcaj.

@@ -16,7 +16,7 @@
 
 > Dupa profilul strategic, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md`, `content_agent/context/content_strategy.md`,
-> `content_agent/context/identitate_vizuala.md`, `content_agent/context/preferinte.md` si, DOAR la continut de tip EXPERIENTA/MIXT si daca
+> `content_agent/context/identitate_vizuala.md` si, DOAR la continut de tip EXPERIENTA/MIXT si daca
 > ideea atinge un produs anume, `content_agent/knowledge/produse_incercate.md` — direct din acest
 > repo. Verifica `content_agent/outputs/log.md` ca sa nu repeti categoria/unghiul folosit in ultimele
 > 2-3 carusele.
@@ -106,7 +106,7 @@ se inteleaga singure.
 - **Nu inventa statistici/fapte** despre produse, ingrediente, cifre sau preturi — doar cunostinte general acceptate de skincare/beauty, fara precizie falsa.
 - **Experiente, pareri si formulari (doar la EXPERIENTA/MIXT):** le dezvolti din observatiile ei, in vocea ei, fara marcaj si fara sa o intrebi, in limitele din GRESELI 16 — nu inventezi experiente noi (Andreea, 2026-10-12/13; inlocuieste «puteti inventa» din 11.10). **Nu inventezi** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
 - Text pe slide: fara limita de cuvinte (Andreea, 2026-10-11); se taie doar repetarile. Se citeste ca o prietena care povesteste.
-- Verifica `content_agent/context/preferinte.md` pentru feedback de stil dat anterior si aplica-l.
+- Feedback-ul de stil dat de Andreea anterior e in `tone_of_voice.md`, `verificare.md` si `GRESELI` (locuri unice); `context/preferinte.md` (jurnalul) se deschide doar cand cauti de unde vine o decizie (K1, 2026-10-13).
 
 ## Format de livrare
 
