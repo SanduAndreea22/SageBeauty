@@ -16,3 +16,15 @@
 ## Ce nu face
 - Nu alege între două reguli care se contrazic; nu aplică modificări de reguli fără protocolul din `CLAUDE.md` și fără aprobarea ei (`auditor-reguli` pe modificare, apoi aplicare, apoi intrare în `context/preferinte.md`).
 - Nu inventează fapte, cifre, prețuri; nu presupune ce a postat Andreea fără log sau capturi.
+
+## Fluxul simplu: cine ce face (goluri rezolvate 2026-10-13)
+- **Scrie textul:** orchestratorul (nu executanții), cu minimum 5 variante de hook; directorul alege hook-ul și dă avizul de hook/idee.
+- **EDUCAȚIONAL / MIXT:** înainte de scris, orchestratorul rulează `research` pentru faptele publice; `verificator-fapte` rulează doar la MIXT, la fapte din `research` sau la cererea ei.
+- **`verificare.md`:** orchestratorul îl parcurge punct cu punct la citirea lui; `paznic-reguli` verifică independent `GRESELI` și mesajul; `verificator` doar la cazuri speciale sau la cererea ei.
+- **După ce Andreea trimite imaginile:** orchestratorul rulează `verificator-imagini` (compară cu pozele reale), apoi spune „bun”.
+- **Reels / ElevenLabs:** doar la cererea ei explicită; orchestratorul o întreabă înainte să genereze în aplicație.
+- **Auditorul:** `auditor-reguli` rulează după orice schimbare de regulă (pe modificarea propusă, apoi după aplicare) și o dată la 2 săptămâni, la prima sesiune după acea dată.
+
+## Ședința scrisă (retro) — Andreea, 2026-10-13
+După fiecare plan încheiat (sau o dată pe săptămână), orchestratorul scrie `outputs/retro/AAAA-LL-ZZ.md`: strânge din rapoartele agenților tot ce au marcat ✗, „verificare incompletă”, BLOCANT sau „nu am citit”; pentru fiecare pune **cauza** (execuție / instrucțiune ambiguă / conflict de reguli / lipsă de acces la fișiere / responsabilitate neacoperită), după „Feedback și îmbunătățire continuă” din `CLAUDE.md`; **nu adaugă reguli automat**. Aceeași problemă de două ori = se caută cauza structurală și se propune Andreei. Directorul citește ultimul fișier din `outputs/retro/` înainte de plan; Andreei i se dau 3–5 rânduri.
+

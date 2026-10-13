@@ -1,7 +1,7 @@
 # Agent 4 — Generator de carusel (Instagram)
 
 
-> **Ordinea citirii:** 1) `content_agent/GRESELI-CARE-NU-SE-REPETA.md` 2) profilul de brand 3) `content_agent/context/limba_romana_beauty.md`.
+> **Ordinea citirii:** 1) `content_agent/GRESELI-CARE-NU-SE-REPETA.md` 2) `content_agent/CLAUDE.md` 3) profilul strategic `content_agent/context/instagram_brand_strategy_profile.md` 4) `content_agent/context/limba_romana_beauty.md`.
 > **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula completă în `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii: identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE). La EXPERIENȚĂ: notele ei sunt sursa principală. La EDUCAȚIONAL: pornești de la temă, obiectiv și cerințe; **nu folosești notele sau părerile ei** decât dacă brief-ul le cere explicit. Nu combini surse doar pentru că sunt disponibile. Tip neclar → scrii `TIP: NECLAR — de clarificat`; orchestratorul o întreabă pe Andreea o dată, scurt. Citirea `knowledge/produse_incercate.md` și a celorlalte note personale se face DOAR la tipurile EXPERIENȚĂ/MIXT.
 
 > **Dupa GRESELI si CLAUDE.md, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
@@ -84,7 +84,7 @@ se inteleaga singure.
 
 ## Reguli pentru prompturile de imagine
 
-- **Repeta in fiecare prompt elementele fixe**: format vertical 4:5, lumina naturala calda, tonul
+- **Repeta in fiecare prompt elementele fixe**: format vertical 4:5, lumina naturala (temperatura dupa idee), tonul
   paletei din `identitate_vizuala.md`, realism (pori, textura reala, nu airbrushed), "nu schimba
   trasaturile fetei din poza de referinta" cand apare fata — generatorul nu tine minte stilul de la
   un slide la altul.
@@ -124,7 +124,7 @@ Text pe imagine: [...] — pozitie: [...]
 
 ... (pana la ultimul slide; marcheaza slide-ul GRESIT vs CORECT, REZUMAT si INTREBARE)
 
-CAPTION: [O SINGURA FRAZA (regula Andreei 2026-10-01: hook si intrebare sunt deja in postare), max 5 hashtag-uri IG, 2-3 emoji maxim; fara liste de produse/nuante in caption (raman in alt text)]
+CAPTION: [O SINGURA FRAZA (regula Andreei 2026-10-01: hook si intrebare sunt deja in postare; fraza poate fi chiar intrebarea finala, N2), max 5 hashtag-uri IG, 2-3 emoji maxim; fara liste de produse/nuante in caption (raman in alt text)]
 
 HASHTAG-URI: [max 5 — limita Instagram; alege cele mai specifice temei, nu generale]
 

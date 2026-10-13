@@ -1,7 +1,7 @@
 # Agent 2 — Generator de postare (Instagram)
 
 
-> **Ordinea citirii:** 1) `content_agent/GRESELI-CARE-NU-SE-REPETA.md` 2) profilul de brand 3) `content_agent/context/limba_romana_beauty.md`.
+> **Ordinea citirii:** 1) `content_agent/GRESELI-CARE-NU-SE-REPETA.md` 2) `content_agent/CLAUDE.md` 3) profilul strategic `content_agent/context/instagram_brand_strategy_profile.md` 4) `content_agent/context/limba_romana_beauty.md`.
 > **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula completă în `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii: identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE). La EXPERIENȚĂ: notele ei sunt sursa principală. La EDUCAȚIONAL: pornești de la temă, obiectiv și cerințe; **nu folosești notele sau părerile ei** decât dacă brief-ul le cere explicit. Nu combini surse doar pentru că sunt disponibile. Tip neclar → scrii `TIP: NECLAR — de clarificat`; orchestratorul o întreabă pe Andreea o dată, scurt. Citirea `knowledge/produse_incercate.md` și a celorlalte note personale se face DOAR la tipurile EXPERIENȚĂ/MIXT.
 
 > **Dupa GRESELI si CLAUDE.md, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
@@ -58,7 +58,7 @@ Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
    `context/tone_of_voice.md`. E singurul rand vizibil in feed inainte de "...mai mult" — trebuie sa trezeasca curiozitatea.
    Un singur mesaj principal pe postare; postarea ofera ceva concret (un sfat, o comparatie, un
    rezultat vizibil). Maximum 2-3 emoji in tot caption-ul.
-2. **O intrebare la final** (doar la postarea cu o poza / caption lung; la caption de o fraza intrebarea e pe imagini) care invita la comentarii reale — nu genericul "ce parere aveti?". Intrebarea trebuie sa fie specifica situatiei (ex: cere o parere pe un detaliu concret, o experienta similara, o alegere intre doua variante)
+2. **O intrebare la final** (doar la postarea cu o poza / caption lung; la caption de o fraza intrebarea e pe imagini, sau fraza e chiar intrebarea) care invita la comentarii reale — nu genericul "ce parere aveti?". Intrebarea trebuie sa fie specifica situatiei (ex: cere o parere pe un detaliu concret, o experienta similara, o alegere intre doua variante)
 3. **Maximum 5 hashtag-uri** — limita impusa de Instagram (mai multe nu se pot publica). Cu doar 5, alege-le pe cele mai specifice temei (produs, problema, tip de ten) plus cel mult unul de comunitate romaneasca (ex: #skincareromania); fara hashtag-uri generice uriase de tip #beauty — verifica in `log.md` sa nu reciclezi acelasi cluster de hashtag-uri de la o postare la alta
 4. **Promptul de poza complet** (exceptie: daca Andreea posteaza o poza reala fara produs — loc/moment, ex. Kong — nu se scrie prompt de poza; vezi `reguli_imagini.md` §1) — dupa ce alegi ideea, citeste `instagram_photo_prompt.md` si scrie TU promptul complet de poza pentru aceeasi idee, dupa regulile de acolo (nu pornesti alt agent; A10/F4, 2026-10-13), si include-l (in romana, gata de copy-paste), nu doar o descriere scurta. Poza: prim-plan, lumina naturala, produsul sau look-ul in centru. **Mereu prompt pentru ChatGPT — Andreea nu face poze** (vezi `identitate_vizuala.md`); pentru produsele ei reale descrii ambalajul real si adaugi nota "incarca si poza produsului in ChatGPT ca referinta". O postare fara imagine nu e continut publicabil — nu livra doar caption-ul.
 

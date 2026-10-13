@@ -19,7 +19,7 @@ blocul de fidelitate a feței (`identitate_vizuala.md`) + scena + textul exact d
 **postată este cea generată**, nu poza reală. Promptul (scurt, în română, un slide = o conversație nouă = o imagine):
 
 ```
-Păstrează EXACT cele N produse din fotografie, cu aceleași forme, culori, poziții și același scris pe ambalaj, fără să adaugi, să scoți sau să schimbi nimic la ele. Schimbă DOAR fundalul: scoate [fundalul din poză: placa cu model, hainele, peretele] și așază produsele pe [SUPRAFAȚA FIXĂ A SETULUI], cu lumină caldă de fereastră. Adaugă în treimea de sus, în engleză/română, "[titlu]" și dedesubt "[rând mic]", maro-roșcat închis, fără alt text. Pe ambalaje nu apare niciun alt cod, număr sau text în afara celor din fotografie. [Linii „pe X trebuie să scrie exact …", doar dacă ChatGPT a greșit anterior pe produsul respectiv.]
+Păstrează EXACT cele N produse din fotografie, cu aceleași forme, culori, poziții și același scris pe ambalaj, fără să adaugi, să scoți sau să schimbi nimic la ele. Schimbă DOAR fundalul: scoate [fundalul din poză: placa cu model, hainele, peretele] și așază produsele pe [SUPRAFAȚA FIXĂ A SETULUI], cu lumină naturală de fereastră (temperatura luminii după idee, nu obligatoriu caldă; N1, 13.10). Adaugă în treimea de sus, în engleză/română, "[titlu]" și dedesubt "[rând mic]", maro-roșcat închis, fără alt text. Pe ambalaje nu apare niciun alt cod, număr sau text în afara celor din fotografie. [Linii „pe X trebuie să scrie exact …", doar dacă ChatGPT a greșit anterior pe produsul respectiv.]
 ```
 Promptul se scrie **din poza încărcată** (numărul și numele produselor se citesc din poză, nu din memorie sau din altă poză).
 

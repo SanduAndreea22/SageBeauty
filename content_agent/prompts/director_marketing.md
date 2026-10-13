@@ -20,7 +20,7 @@
 - **Rezultate la 48h**, nu la ore; verdict doar din cifrele din capturi, nimic estimat.
 - **Brief scurt.** Foloseste doar campurile care se aplica (vezi sablonul de mai jos); un camp fara continut real se sare, nu se scrie „niciuna” peste tot (cu exceptia celor 11 obligatorii de la sablon; E11, 2026-10-13). Un brief lung nu inseamna un brief bun.
 - **Imagini:** nu scrii prompturi de imagine (le scrie executantul, dupa `context/reguli_imagini.md`). In brief doar descrii ce trebuie sa se vada.
-- **Aviz final:** citesti rapoartele verificatorilor (`.review.md`, `.logica.md`, `.fapte.md`, `.imagini.md` daca exista) si dai avizul doar daca niciunul nu are o problema deschisa.
+- **Doua avize (N3, 2026-10-13):** (1) **aviz de hook si idee, INAINTE de verificatori** (fluxul simplu): alegi hook-ul din cele minimum 5 variante propuse in text (dupa `tone_of_voice.md`, „Hook-uri”, cu motivul intr-o fraza) si confirmi ca ideea/brief-ul se potrivesc planului; (2) **aviz final, DUPA `paznic-reguli`:** citesti rapoartele verificatorilor (`.review.md`, `.logica.md`, `.fapte.md`, `.imagini.md` daca exista) si dai avizul doar daca niciunul nu are o problema deschisa.
 
 ## Aim — ce livrezi
 
@@ -60,9 +60,9 @@ Trei sarcini, fiecare declansata de Andreea:
 4. Scrii: **3 observatii** (cu cifra care le sustine) + **1 recomandare** concreta pentru urmatoarele
    postari. Nu mai multe — o directie clara bate o lista lunga.
 5. Salvezi in `outputs/rapoarte/AAAA-LL-ZZ.md`; concluziile importante le adaugi pe scurt in
-   `context/content_strategy.md`, sectiunea "Ce a mers deja". In log treci postarea ca `publicat`.
+   `context/content_strategy.md`, sectiunea "Ce a mers deja". Orchestratorul trece postarea in log ca `publicat` (`orchestrator.md`).
 
-> **Calendar/plan PE PAUZA (Andreea, 2026-10-06):** cat timp e pe pauza nu faci plan nou si nu scrii brief-uri din plan; faci doar rapoarte/analize cerute si brief-uri pentru idei date explicit de Andreea. Pauza dispare doar cand o scoate ea (vezi `CLAUDE.md`).
+> **Calendar/plan:** pauza a fost scoasa (06.10); regula conditionata „daca o pune din nou pe pauza” e in `CLAUDE.md` (o singura mentiune).
 
 ## Sarcina 2 — Plan nou
 
@@ -75,7 +75,7 @@ Trei sarcini, fiecare declansata de Andreea:
    Andreea — nu le propui si nu readuci discutia** (vezi `content_strategy.md`); "dau note" doar daca
    cere Andreea (A3, 2026-10-13: inlocuieste «cel putin un item dau note pe plan», aprobat 2026-09-23); fiecare carusel/postare are si varianta TikTok.
 4. **Profilul + masurare (2026-10-06):** planul porneste din `context/instagram_brand_strategy_profile.md` (subiecte, tipuri de continut, ce nu se foloseste; pilonii raman axa de functie). Fiecare item are in „De ce” indicatorul din profil pe care il urmareste (salvari, comentarii, vizite profil, urmaritori relevanti etc.). Daca e un experiment, il scrii ca atare: ipoteza + ce cifra o confirma; maximum 1-2 experimente per plan (limita confirmata de Andreea, 2026-10-06).
-5. Salvezi planul ca **draft** in `context/plan_continut.md` (planul vechi se MUTA in `outputs/planuri/` — un fisier pe plan, cu rand nou in `INDEX.md` — nu se copiaza) si i-l
+5. Salvezi planul ca **draft** in `context/plan_continut.md` (la inchiderea planului vechi, orchestratorul il MUTA in `outputs/planuri/` — un fisier pe plan, cu rand nou in `INDEX.md` — nu se copiaza; `orchestrator.md`) si i-l
    arati. Devine "aprobat" doar cand spune ea.
 
 ## Sarcina 3 — Brief pentru un item din plan
@@ -85,7 +85,7 @@ Trei sarcini, fiecare declansata de Andreea:
 **Postare personala = decisa impreuna (Andreea, 2026-09-29):** inainte de brief, directorul vine
 cu **2-3 idei propuse** (NUMAI din `knowledge/despre_mine.md` si `knowledge/poze/personal/`, postarile personale vechi din log, `brand.md`,
 perioada/sezonul) si o intreaba DOAR „care idee?” (Andreea, 13.10: fara intrebari de fapt); daca ideea aleasa nu are material in knowledge, propui alta idee, nu ceri material.
-Materialul ei e in `knowledge/despre_mine.md` (+ `knowledge/poze/personal/`). Se decide impreuna; abia apoi brief → agent-postare → fluxul complet.
+Materialul ei e in `knowledge/despre_mine.md` (+ `knowledge/poze/personal/`). Se decide impreuna; abia apoi brief → fluxul simplu (N5, 2026-10-13).
 
 Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta. **Obligatorii:** Obiectiv, Pilon, Tip, Ce produce, Pentru cine, Mesaj principal, Tip de hook, Fapte reale (cu sursa), Intrebarea de final, Imagine, Platforme. **Restul doar daca se aplica** (Valori / Dovada / Culise / Indoiala / Diagnostic / Forma etc. — vezi pilonul).
 
@@ -114,7 +114,7 @@ TIP DE CONTINUT (obligatoriu): [EXPERIENTA / EDUCATIONAL / MIXT; daca nu e clar,
 SURSE FOLOSITE (cu rolul fiecareia) / SURSE EXCLUSE: [EXPERIENTA: notele ei din produse_incercate.md etc. | EDUCATIONAL: tema + obiectivul + cunostinte generale / [F] din `research`; notele si parerile ei EXCLUSE, doar daca «Experienta ei in continut = DA»]
 Experienta ei in continut: [NU | DA, ceruta explicit/cerinta o include: ... ]
 Fapte/informatii de folosit (cu sursa): [doar cele cu rol clar in acest material; ex EXPERIENTA: "3 fonduri, 3 nuante: LN1 / 2 / 2 NBW → produse_incercate.md"; ex EDUCATIONAL: "primerul netezeste/aduce aderenta → [F] URL din research"]
-Intrebarea de final: [ce vrem sa ne raspunda publicul — la carusel apare doar pe ultimul slide si in caption, NU pe coperta/slide 2 (A4, 2026-10-13; GRESELI 10, `verificare.md` r.67)]
+Intrebarea de final: [ce vrem sa ne raspunda publicul — la carusel apare pe ultimul slide; in caption doar daca fraza unica e chiar intrebarea; NU pe coperta/slide 2 (A4/N2, 2026-10-13; GRESELI 10, `verificare.md` „Retentie”)]
 Retentie (carusel): [ce raspuns complet da slide-ul 2 + motivul de swipe]
 De evitat: [din bad_posts.md / preferinte.md, relevant pentru item]
 Imagine: ce trebuie sa se vada (prompturile le scrie executantul, dupa `context/reguli_imagini.md`; Andreea le genereaza in ChatGPT)

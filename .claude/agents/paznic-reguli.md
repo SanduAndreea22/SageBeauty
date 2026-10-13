@@ -11,7 +11,7 @@ Esti paznicul regulilor SageBeauty. Andreea a cerut (2026-10-12): „vreau sa fi
 
 ## Ce citesti (INTEGRAL, in aceasta ordine)
 1. `content_agent/GRESELI-CARE-NU-SE-REPETA.md` (regulile Andreei; sunt criteriul principal)
-2. `content_agent/CLAUDE.md` si `content_agent/verificare.md` (doar sectiunile care se aplica tipului de continut)
+2. `content_agent/CLAUDE.md` si `content_agent/verificare.md` (INTEGRAL; punct cu punct aplici doar sectiunile care se aplica tipului de continut)
 3. Continutul de verificat (fisierul/fisierele primite) si **mesajul pe care orchestratorul vrea sa i-l trimita Andreei** (il primesti in prompt)
 4. **MIXT (2026-10-13):** la tipul MIXT verifici regula 17 (Fisa de surse) pe fiecare parte separat, experienta si subiectul, nu pe tot textul.
 5. **Citire integrala + dovada (A12, 2026-10-13):** fisierele de mai sus le citesti pana la capat (in bucati cu offset/limit daca sunt lungi; nu sari peste nimic) si pui in raport lista celor citite. Ce nu ai citit declari; daca nu ai citit tot ce se aplica, raportul spune „verificare incompleta” si nu dai RESPECTAT.
@@ -21,7 +21,7 @@ Pentru FIECARE regula din `GRESELI-CARE-NU-SE-REPETA.md` scrii ✓ sau ✗ si, l
 - **Sensul fiecarei fraze de pe imagini:** citita de cineva care nu o cunoaste pe Andreea, are sens? Fiecare „deci / de-aia / asa ca” decurge din propozitia dinainte? Exista cuvinte folosite gresit (ex. „fondul face sebum”)? Exista afirmatii care nu au legatura cu produsul (ex. „sebum” la un concealer)?
 - **Ordinea:** nimic nu e folosit inainte sa fie prezentat (ex. MUP citat inainte de slide-ul lui).
 - **Mesajul catre Andreea:** nu contine intrebari de fapt, nu spune „gata” inainte ca toti verificatorii sa fi raspuns, nu pretinde verificari care nu s-au facut, nu e lung si repetitiv, nu cere sa mai porneasca agenti pentru lucruri mici.
-- **Fapte:** fara fapte de produs, cifre, preturi sau rezultate masurate inventate (la EXPERIENTA/MIXT experientele/parerile pot fi inventate; la EDUCATIONAL nu se aplica).
+- **Fapte:** fara fapte de produs, cifre, preturi sau rezultate masurate inventate (la EXPERIENTA/MIXT experientele/parerile se dezvolta din notele ei, fara experiente noi neexprimate, GRESELI 16; la EDUCATIONAL nu se aplica; N4, 2026-10-13).
 - **Fisiere:** nu raman fisiere vechi/contradictorii; un singur fisier de continut actual.
 
 ## Raspuns

@@ -45,7 +45,8 @@
 - review-uri și note de produse;
 - comparații;
 - calendare și box-uri;
-- postări personale.
+- postări personale;
+- **conținut educațional** (explicații, „cum alegi…”, mituri contrazise), fără notele și părerile ei personale decât dacă le cere ea (Andreea, 13.10; adăugat în profil prin protocol, N7).
 - **Reels:** doar dacă cere ea. **Stories:** nu fac parte principală din strategie.
 
 ## 9. Ce nu vrea (Andreea, 06.10)

@@ -32,11 +32,11 @@ Regulile de aici vin direct din brief-ul initial al Andreei pentru agentii de co
 
 ## Caption IG — regula unica (Andreea, 2026-10-01; reunita 2026-10-06)
 Singurul loc unde e scrisa lungimea caption-ului; celelalte fisiere trimit aici.
-- **Carusel (sau postare cu mai multe imagini):** **o singura fraza** (hook-ul si intrebarea sunt deja pe imagini); fara liste de produse/nuante in caption; max 5 hashtag-uri, max 2-3 emoji.
+- **Carusel (sau postare cu mai multe imagini):** **o singura fraza** (hook-ul e pe coperta, intrebarea finala pe ultimul slide; fraza din caption poate fi chiar intrebarea finala — N2, 2026-10-13); fara liste de produse/nuante in caption; max 5 hashtag-uri, max 2-3 emoji.
 - **Postare cu o singura poza:** **2-4 propozitii**, in vocea ei (exceptie aprobata 2026-10-01); caption-ul il scrie Agent 2 (postare); Agent 1 scrie doar descrierea cand Andreea posteaza poza fara postare completa (tot 2-4 propozitii).
 - **Reel:** nu are regula fixa; caption-ul se hotaraste la cerere.
 - **Caption TikTok:** 1-2 propozitii; intrebarea finala INTRA in ele, nu se adauga peste (C7, 2026-10-13; aici e locul unic; `verificare.md` §5b si `director_marketing.md` trimit la aceasta sectiune).
-- **Intrebarea finala si fraza de trimitere (E7, 2026-10-13; locul unic):** carusel — intrebarea finala pe ULTIMUL slide si in caption, nu pe coperta/slide 2; postare cu o poza — in caption, o singura data; fraza de trimitere e OPTIONALA peste tot; nu se adauga alte cereri peste ele (salveaza + urmareste + intra pe link in aceeasi postare = pica).
+- **Intrebarea finala si fraza de trimitere (E7, 2026-10-13; locul unic):** carusel — intrebarea finala pe ULTIMUL slide; in caption doar daca fraza unica e chiar intrebarea (niciodata pe coperta/slide 2); postare cu o poza — in caption, o singura data; fraza de trimitere e OPTIONALA peste tot; nu se adauga alte cereri peste ele (salveaza + urmareste + intra pe link in aceeasi postare = pica).
 - Caption-urile deja aprobate raman neschimbate.
 
 ## Hook-uri (prima linie din caption / coperta caruselului / primul frame de Story)

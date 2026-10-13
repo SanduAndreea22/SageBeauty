@@ -1,4 +1,8 @@
-# Idei în așteptare (vacanță de la 01.10.2026, decizia Andreei)
+# Idei în așteptare
+
+> **[13.10] Vacanța de la 01.10 s-a încheiat (planul e activ din 06.10). Marcajele `[DE APROBAT]` de pe păreri nu se mai cer (Andreea, 13.10); `[DE CONFIRMAT]` rămâne pentru fapte. „Scopul contului = PR” e ÎNVECHIT: profilul strategic (06.10) spune fără colaborări/PR presupuse.**
+
+## (istoric) Vacanța de la 01.10.2026, decizia Andreei
 
 > Andreea (30.09): „De mâine ești în vacanță. Dacă e ceva, rămân doar ca idei.” → de la 01.10 echipa nu mai produce conținut nou din proprie inițiativă; ce urmează rămâne aici ca **idei**, până spune Andreea „pornim”.
 

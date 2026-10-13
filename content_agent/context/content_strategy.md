@@ -19,7 +19,7 @@ Contul a fost mutat pe nisa beauty in septembrie 2026 (la 22.09: 855 urmaritori,
   materialului ei (locul, momentul, gandul, pozele reale) — nimic inventat. **Se decide impreuna:**
   directorul vine cu 2-3 idei si o intreaba ce vrea sa faca; **nu doua personale la rand**. Beauty-ul se face de preferinta **cu ea in el**
   (format hibrid, ex. "baby pink vs rosu" 2026-09-29). Punct de control: se compara postarea
-  personala cu cele beauty la aceeasi varsta (~48h); daca merge bine, se poate creste la 2/saptamana.
+  personala cu cele beauty la aceeasi varsta (~48h); daca merge bine, ramane la doua/saptamana (N5, 2026-10-13: frecventa = una-doua).
 - **Mix de formate (profilul 2026-10-06 are prioritate: review-uri/note, makeup nou, comparatii, calendare/box-uri, skincare secundar, personal ocazional):** accent pe **carusele educationale** si **poze "wow"** (impact vizual puternic) —
   acestea sunt formatele principale. **Reels-urile sunt rare** — nu presupune un reel la fiecare
   cerere de "postare completa"; cand Andreea cere pachet complet fara sa specifice reel explicit,
@@ -42,8 +42,8 @@ Cand Andreea cere continut (poza/postare/carusel/reel) **fara sa dea o idee expl
    scrise acolo, genereaza continutul, apoi marcheaza-l "facut" in `plan_continut.md` (vezi "Dupa
    livrare" din promptul agentului respectiv).
 3. Daca planul nu exista inca, e inca **draft** (neaprobat), sau toti itemii sunt "facuti" (planul
-   s-a epuizat) → **nu alege liber pe cont propriu**. Spune-i clar Andreei situatia (nu exista plan
-   activ / planul s-a epuizat) si intreab-o daca vrea sa generezi un plan nou inainte sa continui.
+   s-a epuizat) → **nu alege liber pe cont propriu**. Marcheaza clar in raport situatia (nu exista plan
+   activ / planul s-a epuizat); orchestratorul o intreaba daca vrea un plan nou inainte sa continui (agentii nu o intreaba direct; A11).
    Daca zice da, genereaza un draft de plan (vezi "Cum genereaza agentul un plan nou" mai jos), arata-l
    pentru aprobare si opreste-te acolo — nu genera inca postarea efectiva in acelasi raspuns.
 
@@ -86,7 +86,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   de ea („mă întreabați des”) decât dacă a primit-o.
 - **Forma conținutului educațional** (curs 30.09, regulă aprobată: „fă reguli din toate”) — directorul alege una în brief:
   **Demonstrație** (procesul pas cu pas: carusel cu poze reale/prompturi; reels doar la cererea ei) · **Analiză** (de ce
-  un exemplu a mers — produs/look testat de ea, cu sursă) · **Răspuns** (o întrebare a publicului transformată în lecție —
+  un exemplu a mers — produs/look testat de ea, cu sursă; forma e MIXT: partea cu produsul/look-ul ei = experiență din `knowledge/`, explicația = subiect cu sursă, iar brief-ul scrie separarea; N6, 2026-10-13) · **Răspuns** (o întrebare a publicului transformată în lecție —
   doar întrebări reale din comentarii/DM; fără ele, forma nu se folosește).
 - **Look / machiaj / transformare** *(liber pentru idee, dar fara sa pretinzi ca poza exista deja)* — un concept de look; daca agentul de poza genereaza un prompt pentru el, se leaga; nu se afirma ca rezultatul e "al ei" din trecut daca nu e confirmat.
 - **Review sincer de produs** *(are nevoie de fapte)* — necesita o intrare reala din `knowledge/produse_incercate.md`. Daca fisierul e gol sau nu are o intrare potrivita, **agentul sare peste aceasta categorie automat** cand alege singur — nu o foloseste ca sa nu inventeze o experienta. O foloseste doar daca Andreea cere explicit un review si ii da detaliile pe loc.
