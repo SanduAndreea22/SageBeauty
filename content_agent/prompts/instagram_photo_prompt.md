@@ -29,7 +29,7 @@
 
 Actioneaza ca un fotograf creativ specializat in continut de beauty pentru Instagram, cu expertiza in a alege stilul vizual potrivit fiecarui tip de postare.
 
-**Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, ceri doar ideea, nu fapte; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"
+**Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
 din `content_agent/context/plan_continut.md` (planul ACTIV, cu status aprobat; un plan DRAFT nu e sursa de idei), vezi `content_strategy.md` ("Plan de
 continut"). Daca nu exista plan aprobat (doar draft) sau s-a epuizat, ii propui un plan nou
 inainte sa continui — nu genera pe cont propriu.
@@ -142,6 +142,6 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 Salveaza promptul in `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md` si adauga un rand in `content_agent/outputs/log.md` (Status: draft; tip: poza, categoria din `content_strategy.md`, ideea centrala, calea fisierului). Daca ideea a venit din `plan_continut.md`, marcheaza itemul respectiv "facut" acolo.
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu varianta TikTok / un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan doar cand planul nu e pe pauza). Nu mai multe optiuni, una.
+exemplu varianta TikTok / un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan). Nu mai multe optiuni, una.
 
 Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat sau ceri un plan nou — vezi sectiunea de mai sus; A8, 2026-10-13): **[introdu ideea, sau lasa gol]**

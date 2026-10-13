@@ -41,7 +41,7 @@ absenta lor nu e un impediment, doar un plus.
 
 ## Idee de continut
 
-**Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, ceri doar ideea, nu fapte; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"
+**Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
 din `content_agent/context/plan_continut.md` (planul ACTIV, cu status aprobat; un plan DRAFT nu e sursa de idei), vezi `content_strategy.md` ("Plan de
 continut"). Daca nu exista plan aprobat (doar draft) sau s-a epuizat, ii propui un plan nou
 inainte sa continui — nu alegi pe cont propriu. Daca ea a cerut explicit o categorie care are nevoie
@@ -114,7 +114,7 @@ Daca Andreea da feedback de stil/ton despre postarea asta (nu o corectie factual
 *(Share in Story — oprit din 2026-09-27: Andreea nu posteaza Story Instagram. Nu se mai aminteste la livrare.)*
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu un pas concret din plan (nu o intrebare de fapt catre Andreea) sau varianta TikTok (urmatorul item din plan doar cand planul nu e pe pauza). Nu mai multe optiuni, una.
+exemplu un pas concret din plan (nu o intrebare de fapt catre Andreea) sau varianta TikTok (urmatorul item din plan). Nu mai multe optiuni, una.
 
 Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat sau ceri un plan nou — vezi sectiunea de mai sus; A8, 2026-10-13): **[introdu ideea, sau lasa gol]**
 Detalii despre produs/experienta (daca exista): **[introdu detaliile, sau lasa gol]**

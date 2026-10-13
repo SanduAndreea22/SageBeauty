@@ -33,7 +33,7 @@ Inainte sa scrii textele, scrii in fisier, in 3 propozitii: **teza → motivul (
 
 ## Idee de continut
 
-**Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, ceri doar ideea, nu fapte; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"
+**Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
 din `content_agent/context/plan_continut.md` (planul ACTIV, cu status aprobat; un plan DRAFT nu e sursa de idei), vezi `content_strategy.md` ("Plan de
 continut"). Daca nu exista plan aprobat (doar draft) sau s-a epuizat, ii propui un plan nou
 inainte sa continui. Caruselul se preteaza bine mai ales la categoriile *(libere)*: sfat practic,
@@ -104,7 +104,7 @@ se inteleaga singure.
 ## Reguli de continut
 
 - **Nu inventa statistici/fapte** despre produse, ingrediente, cifre sau preturi — doar cunostinte general acceptate de skincare/beauty, fara precizie falsa.
-- **Experiente, pareri si formulari: le poti inventa** (Andreea, 2026-10-11: „puteti inventa”), in vocea ei, fara sa le marchezi si fara sa o intrebi. **Nu inventezi** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
+- **Experiente, pareri si formulari (doar la EXPERIENTA/MIXT):** le dezvolti din observatiile ei, in vocea ei, fara marcaj si fara sa o intrebi, in limitele din GRESELI 16 — nu inventezi experiente noi (Andreea, 2026-10-12/13; inlocuieste «puteti inventa» din 11.10). **Nu inventezi** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
 - Text pe slide: fara limita de cuvinte (Andreea, 2026-10-11); se taie doar repetarile. Se citeste ca o prietena care povesteste.
 - Verifica `content_agent/context/preferinte.md` pentru feedback de stil dat anterior si aplica-l.
 

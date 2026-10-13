@@ -125,6 +125,6 @@ centrala + tipul de sticker, calea fisierului). Stories **nu** marcheaza itemi d
 Daca Andreea da feedback de stil despre Stories, adauga un rand in `content_agent/context/preferinte.md`.
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu varianta TikTok / un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan doar cand planul nu e pe pauza). Nu mai multe optiuni, una.
+exemplu varianta TikTok / un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan). Nu mai multe optiuni, una.
 
 Continutul pentru care se fac Stories (daca lipseste, ia cel mai recent din log — vezi mai sus): **[introdu continutul, sau lasa gol]**

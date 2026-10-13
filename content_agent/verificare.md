@@ -133,7 +133,7 @@ Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa t
 - [ ] **Corectorul de logica (`corector-logica`) a raspuns CLAR** inainte de livrare — textele se inteleg
       din prima si fiecare punct spune ceva nou. *(2026-09-26, cerut de Andreea dupa waterproof A si B.)*
 
-- [ ] *(la cazuri speciale / daca a rulat, CLAUDE.md r.127)* **`verificator-fapte` a raspuns CORECT** (produse, nuante, numere, coerenta intre slide-uri/caption/alt text/TikTok) inainte de aviz.
+- [ ] *(la cazuri speciale / daca a rulat, `CLAUDE.md`, sectiunea „Echipa ca agenti separati”)* **`verificator-fapte` a raspuns CORECT** (produse, nuante, numere, coerenta intre slide-uri/caption/alt text/TikTok) inainte de aviz.
 - [ ] **`verificator-imagini`** a comparat imaginile generate cu pozele reale (cand exista imagini) inainte sa se spuna „bun”.
 
 - [ ] *(la cazuri speciale / daca a rulat)* **Verificatorul independent ruleaza inainte ca Andreea sa vada continutul** — si cand orchestratorul
