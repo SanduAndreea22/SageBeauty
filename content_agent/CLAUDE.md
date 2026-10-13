@@ -136,6 +136,7 @@ Agentii nu vorbesc direct intre ei — comunica prin fisiere. **Bucla de reparat
 content_agent/
 ├── CLAUDE.md              ← acest fisier — rol, rutare, reguli, harta ACTION
 ├── verificare.md          ← (O) checklist obligatoriu inainte de livrare
+├── orchestrator.md        ← fisa de rol a orchestratorului (sesiunea principala) — 2026-10-13
 ├── unelte.md              ← (I) ce unelte se folosesc si cine face fiecare pas
 ├── context/                ← cine e SageBeauty, cui vorbeste, cum suna
 │   ├── brand.md           ← ✅ identitate — cont personal, nu afacere

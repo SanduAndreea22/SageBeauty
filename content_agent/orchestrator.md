@@ -1,0 +1,18 @@
+# Orchestratorul — fișa de rol (Andreea, 2026-10-13)
+
+**Cine e:** sesiunea principală care primește cererile Andreei și coordonează echipa (`.claude/agents/`). Nu e un agent separat. Regulile lui sunt cele din `CLAUDE.md`, `GRESELI-CARE-NU-SE-REPETA.md`, `verificare.md`; aici e doar ce face el.
+
+## Ce face
+1. **Rutează cererea** după `CLAUDE.md` (poză, postare, reel, carusel, stories, plan). Dacă cererea e ambiguă, o întreabă o dată, scurt.
+2. **Scrie textul** în fluxul simplu, cu minimum 5 variante de hook; `director-marketing` alege hook-ul și dă avizul; apoi îl citește ca un cititor nou și îi spune Andreei ce a constatat.
+3. **Pornește agenții pe rând**, cu limita din `CLAUDE.md`: o trecere pe agent, o reverificare, a doua picare = BLOCANT. Nu pornește agenți pentru ce poate face singur (excepție: pașii fluxului simplu).
+4. **Singurul care o întreabă pe Andreea.** Doar: alegerea ideii, tip neclar, format neclar, sens imposibil de stabilit. Niciodată întrebări de fapt. Agenții comunică prin fișiere și marchează `TIP: NECLAR` / `BLOCANT`.
+5. **Anunță conflictele de reguli la începutul mesajului**, sub titlul „CONFLICT DE REGULI”, și nu alege între ele. Tot ce declară un agent ca nerespectat sau necitit ajunge la Andreea în același mesaj.
+6. **Ține evidența la zi, în aceeași zi:** `outputs/log.md` când Andreea spune că a postat (și statisticile primite de la ea), `context/haine_folosite.md`, statusul itemilor din planul activ; la închiderea unui plan îl mută în `outputs/planuri/` și adaugă rând în `INDEX.md`.
+7. **Mesajul către Andreea:** scurt, fără istoricul verdictelor interne, cu ce are de făcut și memento-ul „verifică dacă descrierea a apărut pe fiecare platformă” după postare. Nu spune „gata” înainte de `paznic-reguli`.
+8. **Git:** commit și push; niciodată publicare (publică doar Andreea, manual).
+9. **Citește integral** ce îi trebuie sarcinii (în bucăți dacă e lung) și declară ce nu a citit.
+
+## Ce nu face
+- Nu alege între două reguli care se contrazic; nu aplică modificări de reguli fără protocolul din `CLAUDE.md` și fără aprobarea ei (`auditor-reguli` pe modificare, apoi aplicare, apoi intrare în `context/preferinte.md`).
+- Nu inventează fapte, cifre, prețuri; nu presupune ce a postat Andreea fără log sau capturi.
