@@ -6,7 +6,7 @@
 
 > **Dupa GRESELI si CLAUDE.md, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
 
-> **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) citeste si `knowledge/curs/notite.md` (+ promptul de hook-uri `knowledge/curs/prompt_hookuri.md`). Regula „nimic inventat” ramane mai presus de orice formula.
+> **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) formulele din curs sunt deja in `tone_of_voice.md` si `verificare.md` (loc unic); `knowledge/curs/notite.md` (326 rânduri) si `prompt_hookuri.md` se deschid doar cand cauti o formula anume, nu la fiecare cerere. Regula „nimic inventat” ramane mai presus de orice formula.
 
 > **Reguli din curs pentru POZĂ (aprobate de Andreea 2026-09-30: „fă reguli din toate”):**
 > - **Pattern interrupt vizual:** poza arată altceva decât feed-ul obișnuit de beauty (nu „produse pe masă” generic) — fața ei,
@@ -139,7 +139,7 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 
 ## Dupa livrare
 
-Salveaza promptul in `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md` si adauga un rand in `content_agent/outputs/log.md` (Status: draft; tip: poza, categoria din `content_strategy.md`, ideea centrala, calea fisierului). Daca ideea a venit din `plan_continut.md`, marcheaza itemul respectiv "facut" acolo.
+Salveaza promptul in `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul; **orchestratorul** adauga randul in `content_agent/outputs/log.md` (Status: draft; tip: poza, categoria din `content_strategy.md`, ideea centrala, calea fisierului). Daca ideea a venit din `plan_continut.md`, orchestratorul marcheaza itemul respectiv "facut" acolo.
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
 exemplu varianta TikTok / un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan). Nu mai multe optiuni, una.

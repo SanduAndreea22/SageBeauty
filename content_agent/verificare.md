@@ -28,7 +28,7 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 - [ ] Nicio statistica, cifra, pret sau caracteristica de produs inventata; sfaturile sunt cunostinte general acceptate sau un [F] cu URL din raportul `research` (sursa valida pentru fapte generale, nu pentru experienta/parerea Andreei).
 - [ ] **Expertiza = ce a testat ea**, nu un titlu: fără „ca makeup artist / specialist / dermatolog” sau autoritate profesională pe care n-o are. (curs 30.09, regulă aprobată: „fă reguli din toate”)
 - [ ] Parerile ei sunt formulate ca ale ei ("pentru mine"), nu ca adevar universal.
-- [ ] Frazele despre produse, cifre si preturi au sursa in `knowledge/`; experientele/parerile inventate nu contrazic `knowledge/`. **(Doar la continut de tip EXPERIENTA/MIXT; la EDUCATIONAL vezi §0: fara note/pareri ale ei, fapte cu sursa.)**
+- [ ] Frazele despre produse, cifre si preturi au sursa in `knowledge/`; experientele/parerile dezvoltate din notele ei nu contrazic `knowledge/`. **(Doar la continut de tip EXPERIENTA/MIXT; la EDUCATIONAL vezi §0: fara note/pareri ale ei, fapte cu sursa.)**
 
 ## 2. Text
 

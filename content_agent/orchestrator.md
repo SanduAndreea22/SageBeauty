@@ -28,3 +28,7 @@
 ## Ședința scrisă (retro) — Andreea, 2026-10-13
 După fiecare plan încheiat (sau o dată pe săptămână), orchestratorul scrie `outputs/retro/AAAA-LL-ZZ.md`: strânge din rapoartele agenților tot ce au marcat ✗, „verificare incompletă”, BLOCANT sau „nu am citit”; pentru fiecare pune **cauza** (execuție / instrucțiune ambiguă / conflict de reguli / lipsă de acces la fișiere / responsabilitate neacoperită), după „Feedback și îmbunătățire continuă” din `CLAUDE.md`; **nu adaugă reguli automat**. Aceeași problemă de două ori = se caută cauza structurală și se propune Andreei. Directorul citește ultimul fișier din `outputs/retro/` înainte de plan; Andreei i se dau 3–5 rânduri.
 
+## Rapoarte de verificare și executanți (rămășițe rezolvate 2026-10-13)
+- **Nume fix pentru rapoarte:** `<continut>.<verificator>.md` (ex. `2026-10-13-primer-educational.logica.md`). **Un singur raport final per verificator și per conținut:** la reverificare se suprascrie, nu se adaugă `-r2`/`-r3`; rapoartele vechi trec în `outputs/<tip>/_verificari/`.
+- **Executanții** (`agent-postare`, `agent-carusel`, `agent-poza`, `agent-reels`, `agent-stories`) se folosesc doar la cererea explicită a Andreei sau pentru reels/ElevenLabs; în fluxul simplu textul îl scrie orchestratorul.
+
