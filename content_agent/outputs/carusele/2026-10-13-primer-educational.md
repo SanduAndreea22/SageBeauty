@@ -7,12 +7,12 @@
 - **Rolul fiecărei informații:** vezi tabelul de la sfârșit.
 
 ## Texte pe imagini
-1. Primer pe toată fața sau doar pe zone? Ce contează la ten mixt sau gras.
+1. Primer pe toată fața sau doar pe zone, dacă ai ten mixt sau gras?
 2. **Ce face un primer.** E un strat-bază între skincare și machiaj: ajută fondul de ten să se aplice mai neted și să țină mai mult. Nu tratează pielea și nu promite că oprește luciul.
 3. **De ce, de obicei, nu peste tot.** Pielea nu e la fel în toate zonele: zona T se lucește mai repede, iar obrajii pot fi uscați. Un primer care ajută într-o zonă poate încurca în alta.
-4. **Patru tipuri frecvente.** Matifiant: absoarbe sebumul, pentru zonele grase. Blur: face porii să se vadă mai puțin. Hidratant: pentru zonele uscate. Glow: dă luminozitate, dar nu e potrivit pe zone grase.
+4. **Patru tipuri frecvente.** Matifiant: absoarbe sebumul, pentru zonele grase. Blur: face porii să se vadă mai puțin. Hidratant: pentru zonele uscate. Glow: dă luminozitate, dar de obicei nu se recomandă pe zonele grase.
 5. **Ce poți face.** Pe zona T, de obicei merge un primer fără ulei (matifiant sau blur). Pe obrajii uscați, unul hidratant sau niciunul. Strat subțir, cât un bob de mazăre.
-6. **Cum îl aplici.** Pornești din zona T spre exterior. Mulți recomandă să aștepți 1–2 minute înainte de fond. Dacă fondul se rostogolește, poate fi prea mult primer.
+6. **Cum îl aplici.** De obicei se pornește din zona T spre exterior. Mulți recomandă să aștepți 1–2 minute înainte de fond. Dacă fondul se rostogolește, poate fi prea mult primer.
 7. **Un detaliu de compatibilitate.** Se recomandă ca primerul și fondul să aibă aceeași bază: ambele pe bază de apă sau ambele pe bază de silicon. Dacă apar „boabe”, încearcă un strat mai subțire sau altă pereche primer–fond.
 8. **Când nu ai nevoie de el.** Primerul e opțional. Dacă fondul tău ține bine și nu se lucește în câteva ore, s-ar putea să nu ai nevoie de el. Nu înlocuiește skincare-ul sau SPF-ul; pentru probleme persistente ale pielii, vorbește cu un dermatolog.
 9. Tu cum îl pui: pe toată fața sau doar pe zone? Scrie-mi în comentarii.
@@ -22,7 +22,7 @@ Caption (o frază): Primerul e opțional și nu trebuie pus peste tot: la ten mi
 Hashtag-uri: #primer #tenmixt #tengras #machiaj #beautyromania
 
 ## TikTok
-Titlu: Primer pe toată fața sau doar pe zone? Ce contează la ten mixt sau gras.
+Titlu: Primer pe toată fața sau doar pe zone, dacă ai ten mixt sau gras?
 Caption: Primerul e opțional și nu trebuie pus peste tot: la ten mixt sau gras, de obicei contează zona T. Tu cum îl pui?
 Hashtag-uri: #primer #tenmixt #tengras #machiaj
 Sunet: sunet original (voce/text pe ecran), fără melodie aleasă. Fără comentariu fixat.
