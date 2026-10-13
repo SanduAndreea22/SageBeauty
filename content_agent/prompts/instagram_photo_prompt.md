@@ -69,7 +69,7 @@ placuta" nu sunt suficient de detaliate — precizeaza exact ca in exemplu.
 
 - daca ideea e un review sincer de produs sau o experienta personala → **stil autentic**, lumina naturala, cadru real (baie, masa, oglinda), fara pozitionare fortata
 - daca ideea e despre un look, machiaj sau transformare → **stil editorial** stilizat, lumina puternica de tip revista, fundal simplu
-- daca ideea e o poveste personala sau rutina → **stil lifestyle**, lumina calda, cadru candid
+- daca ideea e o poveste personala sau rutina → **stil lifestyle**, lumina naturala (de ex. calda; la alegere, dupa idee), cadru candid
 - daca Andreea cere explicit un stil anume, il respecti indiferent de categorie
 
 Genereaza promptul complet de poza (**in romana**, ca in exemplul Andreei — nu presupune engleza
@@ -85,7 +85,7 @@ fara sa ceara ea explicit), respectand mereu:
 - stil ultrarealist, foarte detaliat
 - minim de elemente in fundal
 - regulile vizuale din `content_agent/context/identitate_vizuala.md` (aproape, nu de departe; lumina
-  naturala si culori calde, aspect de viata reala, nu de reclama; tonul paletei contului). Stilul
+  naturala, temperatura luminii si culorile dupa idee, aspect de viata reala, nu de reclama; paleta de baza crem/neutru a contului). Stilul
   editorial ramane valabil pentru portretele "wow" cu Andreea — **etalonul e poza "no-makeup
   makeup" din `knowledge/examples/good_posts.md`**: citeste-o inainte sa scrii un portret si
   atinge acelasi nivel de realism si detaliu (fara sa copiezi haina, fundalul sau machiajul).
@@ -114,7 +114,7 @@ de concret — ce se vede exact pe blat/in oglinda, ce fel de lumina (ex: "lumin
 usor rece, dinspre fereastra din stanga"), fara aerul de revista — trebuie sa arate ca o poza facuta
 de Andreea insasi, nu de un fotograf.
 
-Pentru **stil lifestyle**, lumina calda descrisa concret (ex: "ora de aur, lumina calda dinspre
+Pentru **stil lifestyle**, lumina descrisa concret (ex: "ora de aur, lumina calda dinspre
 apus"), un cadru candid (nu pozat direct spre camera), un context specific care sugereaza o rutina
 reala (dimineata, seara, masa de machiaj) — nu doar "context de rutina", ci exact ce obiecte/context.
 
