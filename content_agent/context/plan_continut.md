@@ -1,6 +1,6 @@
 # Plan de conținut — SageBeauty
 
-**PLAN 15.10–21.10.2026 — DRAFT v3 (director, 13.10.2026). NEAPROBAT: nu e sursă de idei și nu se execută nimic din el până spune Andreea „aprob”.** Refăcut de la zero. Planurile anterioare și istoricul sunt în `outputs/planuri/` (`INDEX.md`); ideile amânate, în `outputs/idei_in_asteptare.md`.
+**PLAN 15.10–21.10.2026 — v3 APROBAT de Andreea (13.10.2026: „Ok. Aprob planul”). Itemii se execută în ordine, cu aprobarea ei la ideea personală (Du 18: F, D sau C — încă nealeasă); nimic nu se publică fără aprobarea ei explicită.** Refăcut de la zero. Planurile anterioare și istoricul sunt în `outputs/planuri/` (`INDEX.md`); ideile amânate, în `outputs/idei_in_asteptare.md`.
 
 **Cadru:** ritm-țintă 7 postări (țintă, nu obligație; ordinea de tăiere e mai jos) · TikTok + Instagram feed, fără reel/Story/Threads · primerul (14.10) e deja făcut și nu intră · măsurări la 48h: **Jo 15.10** „Prea scump” (13.10), **Vi 16.10** primerul · hook-urile se aleg la execuție (min. 5 variante, alege directorul), nu acum · fără brief-uri, texte sau prompturi acum.
 
@@ -8,7 +8,7 @@
 
 **Pornit din:** `instagram_brand_strategy_profile.md` (makeup primul, skincare al doilea; femei 18–34 RO/MD; obiectiv curent = comunitate + engagement real: salvări, comentarii reale, vizite în profil, urmăritori relevanți; ≥100 persoane unice în 3 luni; fără colaborări/PR presupuse), fișele despre tine (`despre_mine`, `profilul_meu`, `produse_incercate`, `profil_frumusete`, `analiza_ten`, `poze/personal/`) și ce s-a postat (`log.md` + grilele TikTok/IG din 13.10). **Etichete:** [F] fapt din captură/log · [H] ipoteză · [R] recomandare · [LIPSĂ] date lipsă. Doar cifre organice: „Dau note BelleBox” și fondul promovat nu sunt dovadă; pentru fondul din 23.09 folosesc cifra de **înainte de promovare** (1.545 viz.), nu 2.612.
 
-## Tabelul săptămânii (draft)
+## Tabelul săptămânii (aprobat 13.10)
 
 | Zi | Format (cost în imagini) | TIP | Idee | SURSE FOLOSITE / SURSE EXCLUSE | De ce (indicator din profil + dată reală) | Ce produce |
 |---|---|---|---|---|---|---|
@@ -67,4 +67,4 @@ Jo 15.10 „Prea scump” · Vi 16.10 primerul · Sa 17.10 Glow Diary · Du 18.1
 
 **Verificare director:** fiecare item are TIP + SURSE FOLOSITE / EXCLUSE (cu separarea scrisă la MIXT), „De ce” cu indicator din profil + dată reală; 2 experimente cu ipoteză + cifră; nicio concluzie pe cifre promovate sau pe cifrele incomplete ale postărilor din 13–14.10; niciun reel; nicio colaborare / PR presupusă; nicio experiență nouă atribuită ție; nicio întrebare de fapt; nicio regulă schimbată.
 
-**Pasul următor:** aprobi planul și alegi F, D sau C pentru Du 18.10?
+**Pasul următor:** Andreea alege F, D sau C pentru Du 18.10 (planul e aprobat).
