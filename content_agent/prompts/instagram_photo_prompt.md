@@ -2,7 +2,7 @@
 
 
 > **Ordinea citirii:** 1) `content_agent/GRESELI-CARE-NU-SE-REPETA.md` 2) profilul de brand 3) `content_agent/context/limba_romana_beauty.md`.
-> **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula completă în `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii: identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE). La EXPERIENȚĂ: notele ei sunt sursa principală. La EDUCAȚIONAL: pornești de la temă, obiectiv și cerințe; **nu folosești notele sau părerile ei** decât dacă brief-ul le cere explicit. Nu combini surse doar pentru că sunt disponibile. Tip neclar → ceri clarificare. Citirea `knowledge/produse_incercate.md` și a celorlalte note personale se face DOAR la tipurile EXPERIENȚĂ/MIXT.
+> **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula completă în `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii: identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE). La EXPERIENȚĂ: notele ei sunt sursa principală. La EDUCAȚIONAL: pornești de la temă, obiectiv și cerințe; **nu folosești notele sau părerile ei** decât dacă brief-ul le cere explicit. Nu combini surse doar pentru că sunt disponibile. Tip neclar → scrii `TIP: NECLAR — de clarificat`; orchestratorul o întreabă pe Andreea o dată, scurt. Citirea `knowledge/produse_incercate.md` și a celorlalte note personale se face DOAR la tipurile EXPERIENȚĂ/MIXT.
 
 > **Inainte de orice, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
 
@@ -13,7 +13,7 @@
 >   două stări (ex. „dimineața / la prânz”), un obiect simbolic — dar **legat direct de mesajul postării**, nu o acțiune ciudată.
 > - **Specific, nu general:** poza arată situația exactă din brief (fondul topit pe zona T, pudra doar pe frunte), nu „o fată
 >   frumoasă cu machiaj”. Un singur mesaj pe imagine.
-> - **Text pe poză = hook-ul ales** (regulile de alegere din `tone_of_voice.md`: se înțelege fără context, detaliu concret, ~8–10 cuvinte).
+> - **Text pe poză = hook-ul ales** (regulile de alegere din `tone_of_voice.md`: se înțelege fără context, detaliu concret, fără număr fix de cuvinte).
 > - **Încredere:** când brief-ul are „Dovada de încredere”, poza o arată dacă se poate (produsul ei real, pielea ei reală, cifra ei).
 > - **Transformare / înainte-după** doar cu un înainte/după real al ei — altfel nu se face.
 
