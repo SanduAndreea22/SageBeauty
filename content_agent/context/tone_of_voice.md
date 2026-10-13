@@ -65,6 +65,8 @@ alege un singur tip din lista de mai jos, potrivit ideii:
 | **Transformare** *(curs 29.09)* | contrast înainte/după, cu context (de unde a pornit, ce a schimbat) | **DOAR cu un înainte/după real al ei** — fără el, tipul nu se folosește |
 | **Pattern interrupt** *(curs 29.09, vizual)* | coperta arată altceva decât feed-ul (nu „produse pe masă”): fața ei, două stări, un obiect simbolic — **legat direct de mesaj** | ex.: fața ei „dimineața / la prânz” pentru fondul care se topește |
 
+**Hook-uri la EDUCAȚIONAL (A15, 2026-10-13):** permise doar cele fără experiența ei: Identificare, Curiozitate, Mit contrazis, Adresare directă, Contraintuitiv, „Oprește-te din X dacă vrei Y”, „Aud mereu că X, dar…”, „Înainte să faci X, citește asta”, „Toată lumea spune X, dar…”, „Cele trei greșeli care…”, Pattern interrupt. **Interzise:** Confesiv, „Ce n-aș mai cumpăra / ce aș face diferit”, „Dacă ar trebui să încep de la zero”, „Acesta e sistemul care a înlocuit X”, Transformare, „Adevărul despre X” (perspectiva ei). **Specific și Detaliu concret** doar cu fapte/cifre din `research` (cu sursă), nu din `knowledge/`.
+
 Reguli:
 - **Maxim o propozitie scurta.** Fara "Salut fetelor!", "Azi vreau sa va vorbesc despre...", "In
   lumea de azi..." — acestea nu sunt hook-uri, sunt introduceri.
