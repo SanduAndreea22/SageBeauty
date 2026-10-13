@@ -20,8 +20,7 @@
 ## Cum se foloseste in prompturile de poza
 
 Cand agentul alege machiajul pentru un portret cu Andreea (si machiajul nu e chiar subiectul
-postarii), poate porni de la paleta de mai sus — tonuri calde (maro cald, bronz, piersica, nude)
-care ii pun in valoare ochii albastri. Pentru ochi: fard ridicat spre exterior, **fara eyeliner
+postarii), poate porni de la structura de mai sus (ochi albastri, ochi cazuti) cu tonuri **neutre-moi cu accent rece** (decizia Andreei, 29.09; subtonul ei e neutru, ii plac nuantele reci). **Paleta „calda” din Makeup DNA (maro cald, bronz, piersica) e doar o estimare AI si NU se foloseste la alegerea tonurilor din imagini** (A6, 2026-10-13). Pentru ochi: fard ridicat spre exterior, **fara eyeliner
 grafic** (preferinta ei) — un fard inchis estompat in sus face acelasi efect de "ridicare". Regula
 de variatie din `instagram_photo_prompt.md` ramane valabila: nu acelasi machiaj la fiecare poza.
 
