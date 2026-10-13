@@ -37,7 +37,7 @@
 ## 7. Identitate vizuală (Andreea, 06.10)
 - „naturală, curată, luminoasă, premium, dar să nu arate ca reclamă.”
 - Direcții (nu paletă obligatorie): „warm nude, powder pink, peach și terracotta”.
-- **Imaginile AI cu fața ei rămân în strategie**; nu face tranziția la fotografii reale cu ea.
+- **Imaginile AI cu fața ei rămân în strategie**; nu face tranziția completă la fotografii reale cu ea. **Precizare (Andreea, 13.10): fotografiile reale cu fața ei NU sunt interzise, doar nu sunt obligatorii; la fel imaginile AI cu fața ei.**
 
 ## 8. Tipuri de conținut (Andreea, 06.10)
 - carusele foto pentru TikTok și Instagram;
