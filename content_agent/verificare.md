@@ -15,7 +15,7 @@ poate respecta, ce anume si de ce (ex: „am inventat parerea ta despre X in voc
 
 - [ ] Există „Fișa de surse” la începutul fișierului: `TIP` / `SURSE FOLOSITE (cu rol)` / `SURSE EXCLUSE`.
 - [ ] Tipul e corect pentru cerere (EXPERIENȚĂ / EDUCAȚIONAL / MIXT); dacă era neclar, s-a cerut clarificare.
-- [ ] **Recenzie / experiență:** sursa principală = notele ei; opiniile sunt dezvoltate din ele, fără concluzii sau experiențe inventate.
+- [ ] **Recenzie / experiență:** sursa principală = notele ei; opiniile sunt dezvoltate din ele, fără concluzii sau experiențe neexprimate de ea.
 - [ ] **Educațional:** conținutul pornește de la temă, obiectiv și cerințe; informațiile sunt cunoștințe generale acceptate sau [F] cu sursă (`research`). **Nu apar notele/părerile ei** (produse, note, păreri, „eu folosesc…”) decât dacă brief-ul le cere explicit.
 - [ ] Fiecare informație folosită are un rol clar în sarcina curentă; nu s-au combinat surse sau contexte diferite doar pentru că erau disponibile.
 
@@ -47,9 +47,9 @@ poate respecta, ce anume si de ce (ex: „am inventat parerea ta despre X in voc
 - [ ] **Produse și PR** (obiectiv Andreea 2026-09-30): numele produselor/mărcilor exacte; un produs primit PR e marcat clar („primit PR / cadou”), iar „cu banii mei” apare doar la produse cumpărate de ea.
 - [ ] **Ziua 3** (curs Ziua 3, 01.10 — aprobat de Andreea, 2026-10-01): simptomul e separat de cauză; se spune rezultatul concret (real), nu doar caracteristica; finalul invită fără presiune („acum sau niciodată”, frică = pică); costul inacțiunii, dacă apare, e real și fără ton de frică.
 - [ ] **Funcția de încredere** (doar dacă brief-ul o are; curs 30.09, regulă aprobată: „fă reguli din toate”): întrebarea pilonului din brief (ce învață / ce proces vede / ce rezultat observă / ce înțelege despre ea) are răspuns clar în conținut.
-- [ ] **Valori** (curs 30.09, regulă aprobată: „fă reguli din toate”): poziție, nu atac (fără „cine face asta greșește”, fără atac la mărci/creatoare); opinia e a ei, cu sursă, altfel `[PAREREA MEA]`; comparativul nu rușinează publicul.
-- [ ] **Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”): are punct de plecare, ce a aplicat, rezultat observabil și perioadă — toate reale, cu sursă; fără laude vagi („recomand cu drag”, „mi-a plăcut foarte mult”) în locul faptelor; **nu se prezintă poze false drept dovadă/rezultat real** (înainte/după, „pielea mea după o lună”, rezultate de vânzări, recenzii/testimoniale de la clienți inventate sau poze false cu ele) — clarificat de Andreea 30.09: regula din curs privește dovada falsă, NU imaginile AI de stil/atmosferă cu ea (acelea sunt ok, **fără mențiune „ilustrație AI”** în postare sau alt text); rezultatul altcuiva doar din mesaj real, cu acord.
-- [ ] **Culise** (curs 30.09, regulă aprobată: „fă reguli din toate”): are context (nu „cafea și laptop”); Momentul → Decizia → Criteriul → Legătura; momentul și decizia sunt reale, cu sursă. Postarea personală are sens doar din cuvintele ei.
+- [ ] **Valori** (curs 30.09, regulă aprobată: „fă reguli din toate”): poziție, nu atac (fără „cine face asta greșește”, fără atac la mărci/creatoare); opinia e dezvoltată din nota ei (fără experiențe noi neexprimate); comparativul nu rușinează publicul.
+- [ ] **Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”): are punct de plecare, ce a aplicat, rezultat observabil și perioadă — toate reale, din notele ei (nu inventate); fără laude vagi („recomand cu drag”, „mi-a plăcut foarte mult”) în locul faptelor; **nu se prezintă poze false drept dovadă/rezultat real** (înainte/după, „pielea mea după o lună”, rezultate de vânzări, recenzii/testimoniale de la clienți inventate sau poze false cu ele) — clarificat de Andreea 30.09: regula din curs privește dovada falsă, NU imaginile AI de stil/atmosferă cu ea (acelea sunt ok, **fără mențiune „ilustrație AI”** în postare sau alt text); rezultatul altcuiva doar din mesaj real, cu acord.
+- [ ] **Culise** (curs 30.09, regulă aprobată: „fă reguli din toate”): are context (nu „cafea și laptop”); Momentul → Decizia → Criteriul → Legătura; momentul și decizia sunt reale, din ce a spus ea. Postarea personală are sens doar din cuvintele ei.
 - [ ] **Hook:** insight-ul emoțional nu e o trăire inventată a ei; tipul Transformare doar cu înainte/după real; coperta de tip pattern interrupt e legată direct de mesaj.
 - [ ] **Caption IG = regula unica din `tone_of_voice.md` („Caption IG”)**: o singura fraza pentru caruselele/postarile noi (postarea cu O poza: 2-4 propozitii, exceptie aprobata 2026-10-01) (de la 2026-10-01, Andreea: „aleg să zic doar o frază… hook și întrebare e deja în postare”): hook-ul și întrebarea sunt pe imagini; fără liste de produse/nuanțe în caption (rămân în alt text și pe slide-uri); max 5 hashtag-uri. Caption-urile deja aprobate pentru 02.10, 03.10 și 05.10 rămân neschimbate. *(Înainte: 3-5 propoziții cu întrebare specifică.)*
 - [ ] **Maximum 5 hashtag-uri** *(limita Instagram, 2026-09-23)* si **maximum 2-3 emoji**.
@@ -75,7 +75,7 @@ poate respecta, ce anume si de ce (ex: „am inventat parerea ta despre X in voc
 
 ## 3b. Textul caruselului, inainte de generarea imaginilor (cerere Andreea, 2026-10-11)
 
-Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa timp; textul se repara ieftin). Analiza o face `corector-logica` pe 6 criterii, slide cu slide (fisa lui), verdict GATA DE GENERAT / DE REPARAT:
+Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa timp; textul se repara ieftin). Analiza o face `corector-logica` pe criteriile de mai jos, slide cu slide (fisa lui), verdict GATA DE GENERAT / DE REPARAT:
 
 - [ ] **Flux:** fiecare slide continua ideea anterioara; fara salturi, repetari sau informatii lipsa.
 - [ ] **Hook:** promisiunea din primul slide e sustinuta de restul caruselului.
@@ -133,10 +133,10 @@ Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa t
 - [ ] **Corectorul de logica (`corector-logica`) a raspuns CLAR** inainte de livrare — textele se inteleg
       din prima si fiecare punct spune ceva nou. *(2026-09-26, cerut de Andreea dupa waterproof A si B.)*
 
-- [ ] **`verificator-fapte` a raspuns CORECT** (produse, nuante, numere, coerenta intre slide-uri/caption/alt text/TikTok) inainte de aviz.
+- [ ] *(la cazuri speciale / daca a rulat, CLAUDE.md r.127)* **`verificator-fapte` a raspuns CORECT** (produse, nuante, numere, coerenta intre slide-uri/caption/alt text/TikTok) inainte de aviz.
 - [ ] **`verificator-imagini`** a comparat imaginile generate cu pozele reale (cand exista imagini) inainte sa se spuna „bun”.
 
-- [ ] **Verificatorul independent ruleaza inainte ca Andreea sa vada continutul** — si cand orchestratorul
+- [ ] *(la cazuri speciale / daca a rulat)* **Verificatorul independent ruleaza inainte ca Andreea sa vada continutul** — si cand orchestratorul
       scrie singur, fara brief. *(2026-09-25: poza #5 si Stories B livrate fara verificator → review RESPINS dupa livrare.)*
 
 - [ ] Ideea vine din `context/plan_continut.md` (sau a dat-o Andreea explicit; cat timp calendarul e pe pauza, ideea vine doar de la ea).

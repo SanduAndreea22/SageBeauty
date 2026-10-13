@@ -31,7 +31,7 @@ care le vede publicul (coperta/primul slide → slide-urile → ultimul slide �
 7. **Intrebarea se raspunde usor** (dintr-un cuvant sau doua) si e clar ce trebuie scris.
 8. **Romana naturala:** suna a prietena care vorbeste, nu a traducere; diacritice corecte.
 
-**Analiza pe 6 criterii, slide cu slide (cerere Andreea, 2026-10-11) — obligatorie la carusele, INAINTE ca Andreea sa genereze imaginile.** Pe langa cele 8 puncte de mai sus, raspunzi explicit, pe fiecare slide si apoi pe ansamblu:
+**Analiza pe criteriile de mai jos, slide cu slide (cerere Andreea, 2026-10-11) — obligatorie la carusele, INAINTE ca Andreea sa genereze imaginile.** Pe langa cele 8 puncte de mai sus, raspunzi explicit, pe fiecare slide si apoi pe ansamblu:
 1. **Fluxul logic:** fiecare slide continua ideea anterioara? Salturi, repetari, informatii lipsa?
 2. **Promisiunea din primul slide (hook):** e sustinuta de restul caruselului?
 3. **Coerenta afirmatiilor:** contradictii, cifre care nu se potrivesc (slide ↔ caption ↔ TikTok ↔ alt text)?

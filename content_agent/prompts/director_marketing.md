@@ -83,8 +83,8 @@ Trei sarcini, fiecare declansata de Andreea:
 > Daca briefului ii lipsesc fapte publice (produs, ingredient, tendinta), scrii in brief „de cercetat: …”; orchestratorul ruleaza `research` si rezultatul se citeaza ca [F]/[H].
 
 **Postare personala = decisa impreuna (Andreea, 2026-09-29):** inainte de brief, directorul vine
-cu **2-3 idei propuse** (din ce se stie despre ea: postarile personale vechi din log, `brand.md`,
-perioada/sezonul) si **o intreaba** ce vrea sa faca si ce material are (loc, moment, gand, poze reale).
+cu **2-3 idei propuse** (NUMAI din `knowledge/despre_mine.md` si `knowledge/poze/personal/`, postarile personale vechi din log, `brand.md`,
+perioada/sezonul) si o intreaba DOAR „care idee?” (Andreea, 13.10: fara intrebari de fapt); daca ideea aleasa nu are material in knowledge, propui alta idee, nu ceri material.
 Materialul ei e in `knowledge/despre_mine.md` (+ `knowledge/poze/personal/`). Se decide impreuna; abia apoi brief → agent-postare → fluxul complet.
 
 Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta. **Obligatorii:** Obiectiv, Pilon, Tip, Ce produce, Pentru cine, Mesaj principal, Tip de hook, Fapte reale (cu sursa), Intrebarea de final, Imagine, Platforme. **Restul doar daca se aplica** (Valori / Dovada / Culise / Indoiala / Diagnostic / Forma etc. — vezi pilonul).
@@ -134,8 +134,8 @@ Salvezi in `outputs/briefuri/AAAA-LL-ZZ-item-N.md` si adaugi calea in coloana "B
 - [ ] Niciun reel propus din proprie initiativa.
 - [ ] Fiecare postare propusa are un motiv pentru public sau pentru obiectivul din profil, nu doar urmareste o tendinta (profil sec.9).
 - [ ] Brief-ul are „Ce produce” (un rol, o actiune); „Dovada de incredere” si „Indoiala la care raspunde” doar daca se aplica (camp gol/lipsa = neaplicabil; exceptia „niciuna — decizia Andreei” = postare fara persoana I).
-- [ ] Faptele din brief au sursa (fisier din `knowledge/`, spuse de Andreea sau [F] cu URL din raportul `research` pentru fapte generale); cele fara sursa sunt
-      marcate `[DE APROBAT]`.
+- [ ] Faptele din brief au sursa (fisier din `knowledge/`, spuse de Andreea sau [F] cu URL din raportul `research` pentru fapte generale); cele fara sursa se scot sau se inlocuiesc cu alt unghi
+      (fapte de produs/cifre/preturi nu se inventeaza; experientele/parerile noi neexprimate nu intra).
 - [ ] Nimic nu se aplica (reguli, plan) fara aprobarea ei.
 - [ ] Nicio concluzie nu se sprijina pe cifre dintr-o postare promovata (platit ≠ organic).
 

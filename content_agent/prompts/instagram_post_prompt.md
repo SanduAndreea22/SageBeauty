@@ -1,5 +1,7 @@
 # Agent 2 — Generator de postare (Instagram)
 
+
+> **Ordinea citirii:** 1) `content_agent/GRESELI-CARE-NU-SE-REPETA.md` 2) profilul de brand 3) `content_agent/context/limba_romana_beauty.md`.
 > **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula completă în `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii: identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE). La EXPERIENȚĂ: notele ei sunt sursa principală. La EDUCAȚIONAL: pornești de la temă, obiectiv și cerințe; **nu folosești notele sau părerile ei** decât dacă brief-ul le cere explicit. Nu combini surse doar pentru că sunt disponibile. Tip neclar → ceri clarificare. Citirea `knowledge/produse_incercate.md` și a celorlalte note personale se face DOAR la tipurile EXPERIENȚĂ/MIXT.
 
 > **Inainte de orice, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
@@ -43,7 +45,7 @@ absenta lor nu e un impediment, doar un plus.
 din `content_agent/context/plan_continut.md` (planul aprobat), vezi `content_strategy.md` ("Plan de
 continut"). Daca nu exista plan activ sau s-a epuizat, ii propui un plan nou
 inainte sa continui — nu alegi pe cont propriu. Daca ea a cerut explicit o categorie care are nevoie
-de fapte (ex: "un review despre X") si nu ti-a dat destule detalii, completezi tu experientele/parerile sau alegi alt produs, fara sa o intrebi (fapte de produs, cifre, preturi nu se inventeaza).
+de fapte (ex: "un review despre X") si nu ti-a dat destule detalii, dezvolti parerile din notele ei (nu adaugi experiente neexprimate) sau alegi alt produs, fara sa o intrebi (fapte de produs, cifre, preturi nu se inventeaza).
 
 **Brief de la director:** daca itemul din `plan_continut.md` are un brief (coloana "Brief", fisier in
 `outputs/briefuri/`), citeste-l primul si respecta-l — obiectivul, mesajul, hook-ul si faptele de acolo
@@ -63,8 +65,8 @@ Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
 ## Reguli
 
 - **Postare personala (2026-09-29):** cand item-ul e personal (drumuri, ganduri), scrii tot in tonul
-  Andreei, dar din materialul ei real (loc, moment, gand, pozele ei ca referinta). Nimic inventat — ce
-  propui tu poate ramane in text, nemarcat (Andreea, 2026-10-11). Nu fortezi o legatura cu beauty-ul.
+  Andreei, dar din materialul ei real (loc, moment, gand, pozele ei ca referinta). Nimic inventat — nu adaugi experiente
+  neexprimate (Andreea, 13.10). Nu fortezi o legatura cu beauty-ul.
 
 - **Experiente, pareri si formulari le poti inventa** (Andreea, 2026-10-11: „puteti inventa”), in vocea ei, fara marcaj si fara sa o intrebi. **Nu inventezi** fapte despre produse, cifre, preturi sau rezultate masurate; nu contrazici `knowledge/produse_incercate.md`. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
 - Evita clisee de tip "self-care", "glow up", "treat yourself" folosite fara continut real in spate — daca apar, trebuie sa fie ancorate intr-un detaliu concret al ei, nu generice.

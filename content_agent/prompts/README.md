@@ -41,7 +41,7 @@ ordine: poză → postare → reel/carusel → stories.
 ```
 
 Daca nu dai destule detalii pentru un continut credibil (mai ales pentru postare/reel, unde nu se
-inventeaza experiente), Claude te intreaba inainte sa scrie.
+inventeaza experiente), Claude te intreaba doar daca tipul continutului (experienta / educational / mixt) nu se poate stabili; altfel nu iti pune intrebari de fapt.
 
 ## Cand actualizezi contextul
 

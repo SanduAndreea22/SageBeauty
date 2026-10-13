@@ -281,3 +281,5 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 2026-10-13 — Reguli curățate (Andreea: «repară regulile»): GRESELI 5 (excepția: tip neclar) și 6 rescrise lizibil; banner plan_continut r.143 aliniat.
 
 2026-10-13 — Audit reguli (Andreea: «repară regulile»): clauza „doar EXPERIENȚĂ/MIXT” refăcută ca să privească doar formularea experiențelor (interdicția faptelor inventate ține la toate tipurile); orice conflict se anunță (CLAUDE r.68); „întrebare pentru un fapt” scoasă din prompturi. Rămân la decizia Andreei: BLOCANT 1 (marcaj [DE APROBAT]) și 2 (postări personale). Raport: outputs/rapoarte/2026-10-13-audit-reguli.md.
+
+2026-10-13 — Andreea: «Da» la ambele propuneri din audit (BLOCANT 1: opinie dezvoltată din nota ei = fără marcaj, experiență nouă neexprimată = niciodată, nici marcată; BLOCANT 2: postare personală = idei doar din despre_mine/poze personale, întreabă doar «care idee?», altă idee dacă lipsește materialul). Aplicat punctele 1–23 din audit (inclusiv loc unic în CLAUDE.md, TIP pe itemii din plan, evaluator etapa 2, verificator-imagini la EDUCAȚIONAL, Stories, flux, ordinea citirii în prompturi).

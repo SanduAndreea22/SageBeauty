@@ -238,7 +238,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
     „dacă faci și tu asta, nu ești singura”) · insight mai adânc decât sfatul de suprafață (din cifrele/testele ei).
   - **Poziție, nu atac:** „Eu aleg asta pentru că…”, „Nu recomand asta când…”, „Pentru mine contează…” — niciodată
     „cine face asta greșește”, „doar așa merge”, fără atac la mărci, produse sau alte creatoare.
-  - **Opinia e doar a ei:** din ce a spus ea; lipsește → `[PAREREA MEA: …]`, nu se completează.
+  - **Opinia e doar a ei:** din ce a spus ea; lipsește → nu se completează și nu se inventează.
   - E în regulă ca unii să nu se regăsească; tonul rămâne respectuos, ca discuția din comentarii să rămână deschisă.
 - **Pilonul Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”) — arată că metoda ei (testat cu banii ei, pe ten gras, o perioadă reală) dă rezultate:
   - **Surse, la ea:** propriul rezultat (cifrele din `analiza_ten.md`, cât a ținut un produs, „o lună, nicio diferență”) ·

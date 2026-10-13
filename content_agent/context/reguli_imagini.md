@@ -41,6 +41,9 @@ Când Andreea trimite imaginile generate:
 2. Raportez în **două trepte**: (a) scris mare / nume / număr = trebuie exact; (b) scris mic = listat separat, decide ea.
 3. Nu declar „bun" sau „curat" fără comparația asta. Dacă n-am avut poza reală la îndemână, spun asta.
 
+## 5b. La EDUCAȚIONAL (Andreea, 13.10)
+Imaginile sunt generice: texturi, aplicare, obiecte fără marcă, fără poza de referință. Produsele ei reale (și compararea cu poza lor) doar la EXPERIENȚĂ/MIXT.
+
 ## 6. Ce NU se mai face
 - Canva (nicăieri). Imagini AI cu mențiunea „ilustrație AI". Prompturi scrise pentru altă poză decât cea încărcată.
 - Prompturi lungi de 600 de cuvinte cu liste de produse, când ea folosește metoda B (nu au funcționat mai bine decât cele scurte).

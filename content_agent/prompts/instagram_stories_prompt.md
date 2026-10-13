@@ -1,5 +1,7 @@
 # Agent 5 — Generator de Stories (Instagram)
 
+
+> **Ordinea citirii:** 1) `content_agent/GRESELI-CARE-NU-SE-REPETA.md` 2) profilul de brand 3) `content_agent/context/limba_romana_beauty.md`.
 > **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula completă în `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii: identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE). La EXPERIENȚĂ: notele ei sunt sursa principală. La EDUCAȚIONAL: pornești de la temă, obiectiv și cerințe; **nu folosești notele sau părerile ei** decât dacă brief-ul le cere explicit. Nu combini surse doar pentru că sunt disponibile. Tip neclar → ceri clarificare. Citirea `knowledge/produse_incercate.md` și a celorlalte note personale se face DOAR la tipurile EXPERIENȚĂ/MIXT.
 
 > **Inainte de orice, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
@@ -72,7 +74,7 @@ Pentru fiecare frame, livrezi:
 
 - *(Istoric: share-ul in Story era obligatoriu din 2026-09-24; **oprit din 2026-09-27** — Andreea nu posteaza Story.
   Agentul de Stories lucreaza doar cand ea cere explicit.)*
-- **Standard = doar share-ul postarii in Story** (decizia Andreei, 2026-09-26), cu o singura fraza scurta
+- *(ISTORIC, inlocuit: «Standard = doar share-ul» din 2026-09-26.)* Daca Andreea cere explicit Stories → set de 2-3 frame-uri. Vechiul standard: share-ul postarii in Story, cu o singura fraza scurta
   peste (max 1 emoji), fara poze noi de generat. Motiv: setul complet (sondaj/quiz) a ramas nefolosit de
   doua ori, iar la waterproof B share-ul simplu a adus cei mai multi spectatori IG (57). **Setul complet de
   2-3 frame-uri se face doar cand il cere Andreea explicit.**

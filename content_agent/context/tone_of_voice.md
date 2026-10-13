@@ -84,4 +84,4 @@ Reguli:
 - **Invitație, nu presiune** (curs Ziua 3, 01.10 — aprobat de Andreea, 2026-10-01): „dacă vrei, încearcă…”, „spune-mi dacă…” — niciodată „ultima șansă”, „acum sau niciodată”, frică. Rezultatul spus concret, nu caracteristica tehnică.
 - **Poziție, nu atac** (curs 30.09, regulă aprobată: „fă reguli din toate”): „Eu aleg… pentru că”, „Nu recomand când…”, „Pentru mine contează…”; niciodată „cine face asta greșește”, „doar metoda mea”, „ceilalți nu înțeleg”, fără atac la mărci/creatoare.
 - **Fără certitudini absolute** când rezultatul depinde de mai mulți factori (tip de ten, climă) — „la mine”, „pe ten gras”.
-- **Maxim ~8–10 cuvinte** rămâne țintă la noi (ghidul zice 12–15; testul aprobat 2026-09-29 e mai strict).
+- Hook-ul de pe copertă: o propoziție scurtă, **fără număr fix de cuvinte** (limita de cuvinte a fost anulată, Andreea 11.10).
