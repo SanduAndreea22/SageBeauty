@@ -4,6 +4,8 @@
 
 > **CITEȘTE PRIMA: `GRESELI-CARE-NU-SE-REPETA.md`** (reguli scurte ale Andreei, citite de toți agenții).
 
+> **Ordinea unică de citire (E10, 2026-10-13):** 1. `GRESELI-CARE-NU-SE-REPETA.md` → 2. acest fișier → 3. profilul strategic `context/instagram_brand_strategy_profile.md` → 4. restul (brand, audience, tone_of_voice, limba_romana_beauty; `knowledge/` după tipul conținutului). Orice alt „citește primul” din fișe și prompturi înseamnă „în ordinea de aici”.
+
 > **Cum se folosește de fapt:** vezi `prompts/README.md`. Mod principal — direct într-o conversație
 > Claude Code pe acest repo: ceri conținutul, Claude citește `context/`, `knowledge/` și fișierul
 > de prompt potrivit din `prompts/` direct din fișiere și rulează agentul potrivit pe loc.

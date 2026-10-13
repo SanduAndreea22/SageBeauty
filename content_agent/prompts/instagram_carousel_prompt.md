@@ -4,7 +4,7 @@
 > **Ordinea citirii:** 1) `content_agent/GRESELI-CARE-NU-SE-REPETA.md` 2) profilul de brand 3) `content_agent/context/limba_romana_beauty.md`.
 > **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula completă în `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii: identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE). La EXPERIENȚĂ: notele ei sunt sursa principală. La EDUCAȚIONAL: pornești de la temă, obiectiv și cerințe; **nu folosești notele sau părerile ei** decât dacă brief-ul le cere explicit. Nu combini surse doar pentru că sunt disponibile. Tip neclar → scrii `TIP: NECLAR — de clarificat`; orchestratorul o întreabă pe Andreea o dată, scurt. Citirea `knowledge/produse_incercate.md` și a celorlalte note personale se face DOAR la tipurile EXPERIENȚĂ/MIXT.
 
-> **Inainte de orice, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
+> **Dupa GRESELI si CLAUDE.md, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
 
 > **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) citeste si `knowledge/curs/notite.md` (+ promptul de hook-uri `knowledge/curs/prompt_hookuri.md`). Regula „nimic inventat” ramane mai presus de orice formula.
 
@@ -14,7 +14,7 @@
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
 
-> Inainte sa scrii orice, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
+> Dupa profilul strategic, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md`, `content_agent/context/content_strategy.md`,
 > `content_agent/context/identitate_vizuala.md`, `content_agent/context/preferinte.md` si, DOAR la continut de tip EXPERIENTA/MIXT si daca
 > ideea atinge un produs anume, `content_agent/knowledge/produse_incercate.md` — direct din acest
@@ -135,7 +135,7 @@ Hashtag-uri: [3-5, specifice temei]
 Sunet: [melodie propusă `[DE APROBAT]`: "Titlu" – Artist (existența o verifică Andreea în aplicație); volum mic; alternativă: sunet original dacă vrea să promoveze]
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-plan-crestere-instagram.md`):
 Prima fraza din caption: [contine cuvintele pe care le-ar cauta publicul — doar din faptele ei: ex. "ten gras", numele produselor/brandurilor reale — in vocea ei, fara liste de cuvinte]
-Fraza de trimitere: [doar la caption-urile deja aprobate (02.10, 03.10, 05.10); la caruselele noi caption = o singura fraza si trimiterea nu e obligatorie]
+Fraza de trimitere: [optionala; vezi `tone_of_voice.md`, „Caption IG” (E7, 2026-10-13)]
 Alt text: [cate o propozitie per imagine/slide care descrie ce se vede — Andreea o lipeste la Setari avansate → Scrie textul alternativ]
 Fără comentariu fixat pe TikTok (Andreea, 2026-09-30: „nu vreau comentarii de fixat”) — trimiterea la IG merge doar în bio și caption.
 

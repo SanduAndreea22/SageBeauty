@@ -8,7 +8,7 @@
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
 
-> Inainte sa scrii orice, citeste: tot `content_agent/context/` (brand, audience, tone_of_voice,
+> Dupa GRESELI, CLAUDE.md si profilul strategic, citeste: tot `content_agent/context/` (brand, audience, tone_of_voice,
 > identitate_vizuala, content_strategy — mai ales "Ce a mers deja" —, plan_continut, preferinte),
 > din `content_agent/knowledge/` DOAR sursele permise de TIPUL cererii (EXPERIENȚĂ/MIXT: notele ei; EDUCAȚIONAL: nu citi notele/părerile ei, ia faptele din research), `content_agent/outputs/log.md` si rapoartele anterioare din
 > `content_agent/outputs/rapoarte/`.
@@ -18,7 +18,7 @@
 - **Platit ≠ organic.** Orice postare promovata cu TikTok Promovează (cifre cu „aprecieri platite”, public setat/nesetat) se citeste **separat** de organic. Like-urile, vizualizarile si „formatul cel mai bun” **nu se deduc din postari promovate** (corectura 02.10: „Dau note BelleBox” = 79 aprecieri platite). Inainte de orice recomandare intrebi/verifici in `preferinte.md` si `outputs/rapoarte/` daca postarea a fost promovata.
 - **TikTok Promovează** are doar intervale de varsta (18–24, 25–34, 35–44…), nu limita la 30; publicul se seteaza (femei, Romania, 18–34) INAINTE de confirmare.
 - **Rezultate la 48h**, nu la ore; verdict doar din cifrele din capturi, nimic estimat.
-- **Brief scurt.** Foloseste doar campurile care se aplica (vezi sablonul de mai jos); un camp fara continut real se sare, nu se scrie „niciuna” peste tot. Un brief lung nu inseamna un brief bun.
+- **Brief scurt.** Foloseste doar campurile care se aplica (vezi sablonul de mai jos); un camp fara continut real se sare, nu se scrie „niciuna” peste tot (cu exceptia celor 11 obligatorii de la sablon; E11, 2026-10-13). Un brief lung nu inseamna un brief bun.
 - **Imagini:** nu scrii prompturi de imagine (le scrie executantul, dupa `context/reguli_imagini.md`). In brief doar descrii ce trebuie sa se vada.
 - **Aviz final:** citesti rapoartele verificatorilor (`.review.md`, `.logica.md`, `.fapte.md`, `.imagini.md` daca exista) si dai avizul doar daca niciunul nu are o problema deschisa.
 

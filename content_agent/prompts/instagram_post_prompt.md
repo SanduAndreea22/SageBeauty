@@ -4,7 +4,7 @@
 > **Ordinea citirii:** 1) `content_agent/GRESELI-CARE-NU-SE-REPETA.md` 2) profilul de brand 3) `content_agent/context/limba_romana_beauty.md`.
 > **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula completă în `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii: identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE). La EXPERIENȚĂ: notele ei sunt sursa principală. La EDUCAȚIONAL: pornești de la temă, obiectiv și cerințe; **nu folosești notele sau părerile ei** decât dacă brief-ul le cere explicit. Nu combini surse doar pentru că sunt disponibile. Tip neclar → scrii `TIP: NECLAR — de clarificat`; orchestratorul o întreabă pe Andreea o dată, scurt. Citirea `knowledge/produse_incercate.md` și a celorlalte note personale se face DOAR la tipurile EXPERIENȚĂ/MIXT.
 
-> **Inainte de orice, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
+> **Dupa GRESELI si CLAUDE.md, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
 
 > **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) citeste si `knowledge/curs/notite.md` (+ promptul de hook-uri `knowledge/curs/prompt_hookuri.md`). Regula „nimic inventat” ramane mai presus de orice formula.
 
@@ -20,7 +20,7 @@
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
 
-> Inainte sa scrii orice, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
+> Dupa profilul strategic, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md`, `content_agent/context/content_strategy.md`,
 > `content_agent/context/preferinte.md` si, DOAR la tipul EXPERIENTA/MIXT, `content_agent/knowledge/produse_incercate.md` si
 > **`content_agent/knowledge/examples/good_posts.md`** — direct din acest repo. Verifica si
@@ -68,7 +68,7 @@ Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
   Andreei, dar din materialul ei real (loc, moment, gand, pozele ei ca referinta). Nimic inventat — nu adaugi experiente
   neexprimate (Andreea, 13.10). Nu fortezi o legatura cu beauty-ul.
 
-- **Experiente, pareri si formulari le poti inventa** (Andreea, 2026-10-11: „puteti inventa”), in vocea ei, fara marcaj si fara sa o intrebi. **Nu inventezi** fapte despre produse, cifre, preturi sau rezultate masurate; nu contrazici `knowledge/produse_incercate.md`. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
+- **Experiente, pareri si formulari (doar EXPERIENTA/MIXT): le dezvolti din observatiile ei** (Andreea, 2026-10-12/13; inlocuieste «puteti inventa» din 11.10; GRESELI 16), in vocea ei, fara marcaj si fara sa o intrebi. **Nu inventezi** fapte despre produse, cifre, preturi sau rezultate masurate; nu contrazici `knowledge/produse_incercate.md`. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
 - Evita clisee de tip "self-care", "glow up", "treat yourself" folosite fara continut real in spate — daca apar, trebuie sa fie ancorate intr-un detaliu concret al ei, nu generice.
 - Propozitiile scurte, la persoana intai, ca un mesaj scris rapid unei prietene — nu paragrafe lungi, nu ton de reclama.
 - Verifica `content_agent/context/preferinte.md` pentru orice feedback de stil dat anterior si aplica-l.

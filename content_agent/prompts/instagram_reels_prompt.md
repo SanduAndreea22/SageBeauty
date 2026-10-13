@@ -4,14 +4,14 @@
 > **Ordinea citirii:** 1) `content_agent/GRESELI-CARE-NU-SE-REPETA.md` 2) profilul de brand 3) `content_agent/context/limba_romana_beauty.md`.
 > **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula completă în `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii: identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE). La EXPERIENȚĂ: notele ei sunt sursa principală. La EDUCAȚIONAL: pornești de la temă, obiectiv și cerințe; **nu folosești notele sau părerile ei** decât dacă brief-ul le cere explicit. Nu combini surse doar pentru că sunt disponibile. Tip neclar → scrii `TIP: NECLAR — de clarificat`; orchestratorul o întreabă pe Andreea o dată, scurt. Citirea `knowledge/produse_incercate.md` și a celorlalte note personale se face DOAR la tipurile EXPERIENȚĂ/MIXT.
 
-> **Inainte de orice, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
+> **Dupa GRESELI si CLAUDE.md, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
 
 > **Reguli din curs (aprobate de Andreea 2026-09-30: „fă reguli din toate”):** hook-urile (tipuri, formula, alegerea finală,
 > poziție nu atac) din `tone_of_voice.md`; structura hook → valoare → re-hook → payoff → o singură acțiune; pilonul din brief
 > (Educație / Culise / Dovadă / Valori) cu regulile lui din `content_strategy.md`; verificarea din `verificare.md` §1–§2.
 > Sursa: `knowledge/curs/notite.md`. Regula „nimic inventat” rămâne mai presus de orice formulă.
 
-> Inainte sa scrii orice, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
+> Dupa profilul strategic, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md`, `content_agent/context/content_strategy.md`,
 > `content_agent/context/preferinte.md` si `content_agent/knowledge/examples/good_posts.md` —
 > direct din acest repo. Verifica `content_agent/outputs/log.md` ca sa nu repeti categoria/unghiul
@@ -48,7 +48,7 @@ Pe baza ideii (data de Andreea sau aleasa de tine), genereaza:
 - **Text pe ecran mereu**, pe fiecare cadru — multi se uita fara sunet. Scurt, 3-6 cuvinte, sincronizat cu ce se spune.
 - Cadre scurte (2-5 secunde), ritm alert.
 - Scriptul de voiceover trebuie sa sune natural cand e citit cu voce tare, cu pauze si ritm de vorbire reala — nu ca un text scris pentru citit din ochi. Propozitii scurte, fara constructii stufoase.
-- Experiente/pareri/formulari le poti inventa (Andreea, 2026-10-11); NU inventezi fapte despre produse, cifre, preturi sau rezultate masurate. Nu o intrebi. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
+- Experiente/pareri/formulari (doar EXPERIENTA/MIXT): le dezvolti din observatiile ei (Andreea, 2026-10-12/13; inlocuieste «puteti inventa» din 11.10; GRESELI 16); NU inventezi fapte despre produse, cifre, preturi sau rezultate masurate. Nu o intrebi. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
 - Secventa vizuala trebuie sa fie realizabila cu poze/clipuri simple (nu cere productie complexa) — se coreleaza cu ce a fost generat de Agentul 1 (prompt de poza), daca exista deja o poza pentru aceasta idee.
 - Verifica `content_agent/context/preferinte.md` pentru orice feedback de stil dat anterior si aplica-l.
 

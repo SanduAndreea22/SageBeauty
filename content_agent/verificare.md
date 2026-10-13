@@ -5,8 +5,8 @@
 > "mici probleme". Regulile de aici sunt aprobate (data intre paranteze = cand au fost
 > adaugate). Puncte noi se adauga doar prin protocolul de gestionare a regulilor din `CLAUDE.md`, cu aprobarea Andreei (2026-10-06).
 
-La final, in livrare, scrii lista frazelor la persoana I cu sursa fiecareia, apoi linia `Verificare: ✅ toate punctele` — sau, daca ceva nu se
-poate respecta, ce anume si de ce (ex: „am inventat parerea ta despre X in vocea ta”, fara marcaj; doar la EXPERIENTA/MIXT).
+La final, in livrare, scrii lista frazelor la persoana I cu sursa fiecareia (la EXPERIENTA/MIXT; sursa unei opinii dezvoltate = nota ei din `knowledge/`; la EDUCATIONAL nu exista fraze despre experienta ei, deci lista e goala; E8, 2026-10-13), apoi linia `Verificare: ✅ toate punctele` — sau, daca ceva nu se
+poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din nota ta, fara marcaj”; doar la EXPERIENTA/MIXT).
 
 > **Din 2026-09-27: TikTok + Instagram feed** (decizia Andreei). §5c (Threads) si orice Story Instagram (share
 > sau set) **nu se mai aplica**; §5d = "verifica dupa postare ca descrierea a aparut pe TikTok si pe Instagram".
@@ -115,7 +115,7 @@ Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa t
 ## 5b-IG. Crestere pe Instagram (plan aprobat 2026-09-29)
 
 - [ ] Prima fraza din caption-ul IG are cuvinte-cheie reale (ten gras; la EXPERIENTA/MIXT si produsele ei), in vocea ei, nu lista de cuvinte.
-- [ ] Fraza de trimitere: pentru postarile cu caption deja aprobat (02.10, 03.10, 05.10) ramane la final; pentru postarile noi (de la 01.10) caption-ul e o singura fraza, deci fraza de trimitere nu mai e obligatorie in caption (poate fi pe imagine daca vrea Andreea).
+- [ ] Fraza de trimitere: optionala (E7, 2026-10-13; `tone_of_voice.md`, „Caption IG”); la caption-urile deja aprobate ramane la final.
 - [ ] Exista alt text pentru fiecare imagine/slide.
 - [ ] **Niciun comentariu fixat** pe TikTok *(Andreea, 2026-09-30: „nu vreau comentarii de fixat”)*; trimiterea la IG doar în bio și caption.
 - [ ] *(test in curs, nu regula confirmata — profil/Andreea 2026-10-06; recomandare, nu motiv de respingere)* Coperta cu fata ei are prioritate la ce se posteaza pe IG. Devine regula doar cand exista date si decide Andreea.
