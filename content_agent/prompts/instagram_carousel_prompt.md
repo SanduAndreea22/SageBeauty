@@ -46,7 +46,7 @@ au prioritate fata de alegerile tale.
 **Un singur mesaj principal pe carusel.** Daca ideea are doua mesaje, alege unul si propune-l pe
 celalalt ca idee separata.
 
-## Structura (6-10 slide-uri)
+## Structura (4-8 slide-uri, cat cere ideea; A5, 2026-10-13: cele scurte au fost citite mai mult pana acum — Buze 5 slide-uri 38% vazute, Prea scump 8 slide-uri 31%)
 
 1. **Slide 1 — coperta:** imagine puternica (rezultatul, problema vizibila sau o comparatie) + titlu
    scurt care e hook-ul — o problema pe care publicul o recunoaste pe loc (vezi "Hook-uri" din
