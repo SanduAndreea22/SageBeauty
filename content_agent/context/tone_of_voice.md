@@ -22,7 +22,7 @@ Regulile de aici vin direct din brief-ul initial al Andreei pentru agentii de co
 
 ## Regula comuna tuturor agentilor
 
-**Inventarea (Andreea, 2026-10-11: „puteti inventa”):** experientele, parerile si formularile in vocea ei se pot inventa, fara marcaj si fara sa o intrebi. **Nu se inventeaza** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate.
+**Inventarea (Andreea, 2026-10-11: „puteti inventa”):** experientele, parerile si formularile in vocea ei se pot inventa, fara marcaj si fara sa o intrebi. **Nu se inventeaza** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate. **Se aplică DOAR la tipul EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv). La EDUCAȚIONAL nu se aplică.**
 
 ## Note pe tip de continut
 

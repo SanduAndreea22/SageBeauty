@@ -66,7 +66,7 @@ Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
   Andreei, dar din materialul ei real (loc, moment, gand, pozele ei ca referinta). Nimic inventat — ce
   propui tu poate ramane in text, nemarcat (Andreea, 2026-10-11). Nu fortezi o legatura cu beauty-ul.
 
-- **Experiente, pareri si formulari le poti inventa** (Andreea, 2026-10-11: „puteti inventa”), in vocea ei, fara marcaj si fara sa o intrebi. **Nu inventezi** fapte despre produse, cifre, preturi sau rezultate masurate; nu contrazici `knowledge/produse_incercate.md`.
+- **Experiente, pareri si formulari le poti inventa** (Andreea, 2026-10-11: „puteti inventa”), in vocea ei, fara marcaj si fara sa o intrebi. **Nu inventezi** fapte despre produse, cifre, preturi sau rezultate masurate; nu contrazici `knowledge/produse_incercate.md`. **Se aplică DOAR la tipul EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv). La EDUCAȚIONAL nu se aplică.**
 - Evita clisee de tip "self-care", "glow up", "treat yourself" folosite fara continut real in spate — daca apar, trebuie sa fie ancorate intr-un detaliu concret al ei, nu generice.
 - Propozitiile scurte, la persoana intai, ca un mesaj scris rapid unei prietene — nu paragrafe lungi, nu ton de reclama.
 - Verifica `content_agent/context/preferinte.md` pentru orice feedback de stil dat anterior si aplica-l.
