@@ -251,7 +251,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
 Foloseste acest mecanism doar cand generezi/reinnoiesti planul din `plan_continut.md` (nu la fiecare
 cerere individuala de continut — vezi sectiunea de mai sus):
 
-1. Verifica `content_agent/outputs/log.md` si istoricul din `plan_continut.md` — exclude categoriile/unghiurile folosite recent, ca sa nu se repete.
+1. Verifica `content_agent/outputs/log.md` si `outputs/idei_in_asteptare.md` (arhiva planurilor: `outputs/planuri/INDEX.md`, doar cand cauti un unghi respins) — exclude categoriile/unghiurile folosite recent, ca sa nu se repete.
 2. Prefera implicit categoriile marcate *(liber)* — nu au nevoie de fapte pe care Andreea nu le-a dat — dar subiectele din profil (review-uri/note, makeup nou, comparatii, calendare/box-uri) au prioritate cand exista fapte; profilul castiga la conflict (2026-10-06).
 3. Pentru fiecare item, alege un unghi concret in acea categorie (nu genericul categoriei — un tips anume, un mit anume), si un tip de continut (poza/postare/carusel/reel) respectand mixul din "Ritm si mix de continut" (carusele + poze predominant, reels rar).
 4. Categoriile *(au nevoie de fapte)* se folosesc doar cand exista date reale disponibile (in `produse_incercate.md`) — altfel se sar la generarea planului.

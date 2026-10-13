@@ -28,5 +28,5 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 ~~verde smarald închis~~ *(luat în draftul 13.10)* *(Luat în draftul 07.10: gri-albăstrui.)* *(Luat în draftul 08.10: corai-somon.)* *(Luat în draftul 06.10: denim albastru mediu.)* *(Luate pe 01.10: lila-lavandă pudrat, albastru-cer, negru simplu; luate în drafturile 02.10 / 05.10: kaki/măsliniu, roșu-cărămiziu.)* (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
 
 ## Ideea principală — nu se repetă
-- Verifici în `outputs/log.md` și în `plan_continut.md`: aceeași idee/mesaj principal nu revine în 2 postări la rând și nu se reia ca subiect fără unghi nou.
+- Verifici în `outputs/log.md`, `outputs/idei_in_asteptare.md` și planul activ din `plan_continut.md`: aceeași idee/mesaj principal nu revine în 2 postări la rând și nu se reia ca subiect fără unghi nou.
 - Cifrele/faptele folosite ca argument central (ex. **17/25 hidratare**, folosit pe 30.09) nu se repetă ca ideea principală a altei postări imediat după.

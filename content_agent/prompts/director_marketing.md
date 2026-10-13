@@ -75,7 +75,7 @@ Trei sarcini, fiecare declansata de Andreea:
    Andreea — nu le propui si nu readuci discutia** (vezi `content_strategy.md`); "dau note" doar daca
    cere Andreea (A3, 2026-10-13: inlocuieste «cel putin un item dau note pe plan», aprobat 2026-09-23); fiecare carusel/postare are si varianta TikTok.
 4. **Profilul + masurare (2026-10-06):** planul porneste din `context/instagram_brand_strategy_profile.md` (subiecte, tipuri de continut, ce nu se foloseste; pilonii raman axa de functie). Fiecare item are in „De ce” indicatorul din profil pe care il urmareste (salvari, comentarii, vizite profil, urmaritori relevanti etc.). Daca e un experiment, il scrii ca atare: ipoteza + ce cifra o confirma; maximum 1-2 experimente per plan (limita confirmata de Andreea, 2026-10-06).
-5. Salvezi planul ca **draft** in `context/plan_continut.md` (planul vechi trece la "Istoric") si i-l
+5. Salvezi planul ca **draft** in `context/plan_continut.md` (planul vechi se MUTA in `outputs/planuri/` — un fisier pe plan, cu rand nou in `INDEX.md` — nu se copiaza) si i-l
    arati. Devine "aprobat" doar cand spune ea.
 
 ## Sarcina 3 — Brief pentru un item din plan

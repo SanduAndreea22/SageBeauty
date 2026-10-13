@@ -174,6 +174,7 @@ content_agent/
     ├── reels/
     ├── stories/
     ├── rapoarte/          ← rapoartele directorului din statistici
+    ├── planuri/           ← ARHIVA planurilor (un fisier pe plan + INDEX.md); planul ACTIV e in context/plan_continut.md
     └── briefuri/          ← brief-urile directorului pentru echipa
 ```
 
