@@ -10,3 +10,11 @@
 
 3. **Makeup, blush și produse premium** — pentru machiaj, swatches și comparații între produse:
    `#LuxuryBeauty #MakeupReviews #BlushLover #MakeupRomania #BeautyFinds`
+
+4. **Produse virale și comparații** — pentru postări de tipul „merită banii?” sau „l-aș recumpăra?”:
+   `#WorthTheHype #BeautyFavorites #ProductReview #BeautyCommunity #BeautyDiscoveries`
+
+## Exemplu de început de descriere dat de Andreea (14.10)
+În loc de „Un nou review pe Glow Diary 💗”, începutul să conțină întrebarea pe care o caută cititoarea și ce primește:
+„Merită Supergoop! Glowscreen SPF 30 pentru tenul care lucește deja? Îți povestesc ce îmi place la acest SPF, cum arată pe piele și dacă l-aș recumpăra.”
+(Notă: exemplul are două propoziții; regula curentă pentru carusele e o singură frază, `tone_of_voice.md` „Caption IG”. Se aplică doar după aprobarea ei.)
