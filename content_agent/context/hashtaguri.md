@@ -4,3 +4,9 @@
 
 1. **Recenzii sincere de beauty** — pentru carusele despre produse pe care le-a testat:
    `#BeautyReviews #HonestBeautyReviews #RecenziiCosmetice #BeautyRomania #SkincareReviews`
+
+2. **Skincare și produse pentru ten** — pentru recenzii de creme, SPF, seruri și rutine:
+   `#SkincareRoutine #SkincareReviews #TenStralucitor #IngrijireaTenului #GlowSkin`
+
+3. **Makeup, blush și produse premium** — pentru machiaj, swatches și comparații între produse:
+   `#LuxuryBeauty #MakeupReviews #BlushLover #MakeupRomania #BeautyFinds`
