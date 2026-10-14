@@ -5,6 +5,14 @@ Citește asta înainte să scrii orice text pentru public. Scop: texte pe care o
 ## Testul final: citit cu voce tare, sună firesc? (Andreea, 2026-10-12)
 Nu explici cum poate fi interpretată o propoziție. Dacă nu sună natural citită cu voce tare, o rescrii. Contextul din text trebuie să fie suficient ca textul să se înțeleagă fără explicații.
 
+## Verificarea ca editor nativ — textele de pe poze și caption-urile (Andreea, 2026-10-15)
+Textele se verifică **ca de un editor nativ de limba română, nu doar gramatical**:
+1. Identifici formulările **traduse, artificiale sau rigide** și le rescrii cum le-ar spune **spontan** un vorbitor din România. **Nu păstrezi o formulare doar pentru că e inteligibilă.**
+2. **Pentru fiecare formulare schimbată, spui pe scurt de ce suna nefiresc** (calc din engleză, formulă de formular, cuvânt rar vorbit, construcție eliptică etc.).
+3. **Păstrezi sensul original. Nu adaugi experiențe, verdicte sau afirmații despre ea.**
+4. **Dacă o formulare e deja firească, nu o schimbi.**
+5. Dacă textul e **citat nemodificat de pe site-ul ei** (capturi), nu se rescrie în imagine: formulările nefirești se semnalează și decide ea dacă le corectează la sursă.
+
 ## Procesul (obligatoriu)
 1. **Sens înainte de frază.** Pentru fiecare propoziție scrii mai întâi, într-o linie simplă, **ce trebuie să înțeleagă cititoarea** („concealer-ul se amestecă ușor peste fondul Rare Beauty, greu peste MUP”). Abia apoi scrii fraza **din acest sens**, nu din cuvintele notei sursă. Notele Andreei sunt prescurtări și argou; nu se copiază în slide.
 2. **Referințe explicite.** Prima dată când apare un produs: categoria + numele („fondul de ten Rare Beauty”, „concealer-ul Estée Lauder”). Niciodată „peste X”, „cu el”, „pe ăsta” fără să se știe la ce se referă.
