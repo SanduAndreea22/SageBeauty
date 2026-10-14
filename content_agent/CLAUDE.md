@@ -123,6 +123,7 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 | Structura educationala / piloni (Valori, Dovada, Culise) | `context/content_strategy.md` |
 | Alegerea hook-ului (tipuri, cine alege) | `context/tone_of_voice.md` („Hook-uri”); cine alege: `CLAUDE.md` („Hook-ul”) |
 | Rutarea pe tip de cerere + „pachet” | `content_agent/CLAUDE.md` („Rutare”); `/CLAUDE.md` din radacina si `prompts/README.md` doar trimit aici |
+| Verificarea ca editor nativ a textelor de pe poze (cand ruleaza, ce verifica, ce se rescrie) | `content_agent/context/limba_romana_beauty.md` („Verificarea ca editor nativ”); GRESELI 13, `orchestrator.md` si `evaluator-romana.md` doar trimit acolo |
 | Intrebarea finala + fraza de trimitere | `context/tone_of_voice.md` („Caption IG”) |
 
 Profilul strategic castiga si fata de locul unic (vezi „Prioritate la conflict”).

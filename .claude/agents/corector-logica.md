@@ -29,7 +29,7 @@ care le vede publicul (coperta/primul slide → slide-urile → ultimul slide �
 6. **Imaginea si textul spun acelasi lucru:** din descrierea imaginii, verifici ca ce se vede nu
    contrazice textul de pe ea.
 7. **Intrebarea se raspunde usor** (dintr-un cuvant sau doua) si e clar ce trebuie scris.
-8. **Romana naturala:** suna a prietena care vorbeste, nu a traducere; diacritice corecte.
+8. **Diacritice corecte** (ș/ț cu virgulă). Fluența și naturalețea limbii NU le verifici tu: le verifică `evaluator-romana` (GRESELI 14; regula „editor nativ” din `limba_romana_beauty.md`). Dacă observi totuși o formulare care nu se înțelege, o semnalezi la logică/claritate, fără să o rescrii pe criterii de stil.
 
 **Analiza pe criteriile de mai jos, slide cu slide (cerere Andreea, 2026-10-11) — obligatorie la carusele, INAINTE ca Andreea sa genereze imaginile.** Pe langa cele 8 puncte de mai sus, raspunzi explicit, pe fiecare slide si apoi pe ansamblu:
 1. **Fluxul logic:** fiecare slide continua ideea anterioara? Salturi, repetari, informatii lipsa?
