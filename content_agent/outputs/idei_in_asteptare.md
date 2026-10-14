@@ -133,4 +133,5 @@ Andreea: „…comparație între MUP fond de ten care e cu silicon și fondul d
 - „Ce produs de skincare ai cumpărat de mai multe ori și chiar merită banii?” — postare-întrebare către urmăritoare (comentarii). Skincare = tema secundară din profil; răspunsul ei ar fi EXPERIENȚĂ (produsele marcate «Îl recumpăr» pe Glow Diary), deci notele ei se citesc doar la brief, dacă ea vrea să răspundă și ea.
 - „Produs viral sau doar marketing?” — dezbatere despre un produs viral; faptele (ce promite marca vs ce spun surse) vin din `research`, fără afirmații medicale; produsul concret îl alege ea. Hook posibil: Mit contrazis / Adevărul despre X (la EDUCAȚIONAL: doar cele permise).
 - Nu intră în planul 15–21.10; planul următor, la aprobarea ei. Atenție la profil: nicio postare «făcută doar pentru algoritm» (întrebarea trebuie să fie reală).
+- „Cum alegi un blush dacă vrei un efect natural?” — mini-ghid de salvat pentru shopping (Andreea, 14.10). **Se suprapune cu itemul Sa 17.10 din plan** («Cum îți alegi blush-ul», educațional): formularea ei intră ca variantă de hook/titlu și ca unghi («efect natural», format salvabil) în brief-ul de la 17.10; nu e o postare separată.
 
