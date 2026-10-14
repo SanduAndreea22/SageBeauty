@@ -109,3 +109,7 @@ Se decide separat daca in "Dau note" apare "nota completa e pe Glow Diary" (prop
 - "Trusa mea de zi cu zi" — recapitulare, dupa serie. **(14.10: două din cele 3 postări salvate de Andreea sunt de tip «ce am în trusă / ce folosesc acum»; ideea rămâne în așteptare, cu produse DOAR din `produse_incercate.md`, fără mărci inventate.)**
 - Personale, pentru saptamanile urmatoare (dupa alegerea din 04.10): cele ramase din A / B / C, Figma / LuxeGloss, matcha, Săgetător `[DE APROBAT]`, gand in stilul invitatiei la masa (doar daca povestea e a ei).
 
+## Idee a Andreei, 14.10.2026 — serie „X vs Y: la ce e bun fiecare, ce diferențe sunt”
+Andreea: „Cred că ar trebui să facem și niște postări «vs»… la ce e bun, diferențe.” Format educațional de comparare între DOUĂ tipuri de produs (nu între mărci): la ce folosește fiecare, diferențele, când alegi unul sau altul. **Reguli:** TIP EDUCAȚIONAL (fără notele/părerile ei; fapte generale cu sursă din `research`; imagini generice, fără mărci); dacă ea vrea comparația cu produsele ei, e alt tip (EXPERIENȚĂ/MIXT). Nu e în planul 15–21.10 (plin); intră în planul următor, la decizia ei.
+**Teme propuse `[DE APROBAT]`, doar ca titluri (faptele se cercetează la brief):** pudră liberă vs pudră compactă · primer vs spray fixator · blush vs bronzer · fond de ten vs BB/CC cream · concealer vs corector colorat. (Blush-ul de pe 17.10 acoperă deja alegerea formulei cremă/lichid/pudră; „blush vs bronzer” e alt unghi.)
+

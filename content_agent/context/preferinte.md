@@ -371,3 +371,5 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 2026-10-14 — Andreea a trimis 3 capturi „Postări preferate” (cristina.badea.ugc, oliviamrose, emmab.artistry) și a spus „da, scrie-le în profil” → scrise în `context/instagram_brand_strategy_profile.md` §4 (doar ce se vede, fără motivele ei) și §10; ideea „Trusa mea de zi cu zi” din `outputs/idei_in_asteptare.md` notată ca legată de ele. Conturile NU sunt adăugate la §5 ca referințe aprobate: ea nu a spus asta.
 
 2026-10-14 — Andreea: „Am descoperit ceva: sunt mai interesante postările cu sfaturi decât cele cu note” → observația ei, notată ca atare (nu regulă nouă și nu schimbare de plan). Comparația cu cifrele din `outputs/log.md` rămâne la director, la următorul plan; nu se trage concluzie din ea până nu spune ea ce vrea să schimbe.
+
+2026-10-14 — Andreea: „Cred că ar trebui să facem și niște postări «vs»… la ce e bun, diferențe” → idee trecută în `outputs/idei_in_asteptare.md` (serie educațională «X vs Y»), cu 5 teme propuse `[DE APROBAT]`; nu intră în planul 15–21.10, ci în planul următor, la aprobarea ei.
