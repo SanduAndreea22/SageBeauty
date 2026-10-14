@@ -94,5 +94,15 @@ TIP = EXPERIENȚĂ (culise), cu textele ei publice de pe site. Sursele corespund
 - ✓ Nu a fost nevoie de `preferinte.md`; fără conflict de reguli (niciun BLOCANT — CONFLICT REGULI)
 - Nu se aplică: lista frazelor la persoana I ca sursă (slide-uri 2–4 = cuvintele ei nemodificate; coperta și slide 5 sunt din hook-ul ales de director)
 
-## Pentru re-verificare
-După reparații (R1–R4 + cele două corecturi interne), același agent reverifică o dată; dacă decupajele sunt reparate și slide 5 e rescris, verdictul devine **GATA DE GENERAT**.
+## REVERIFICARE (a doua și ultima trecere, după reparații)
+Recitit `2026-10-15-glow-diary.md` integral; capturile 01 și 04 re-măsurate (cele de mai sus, afișate 923×2000, ×1,17).
+
+- **R1 ✓** Slide 2, y 160–1510: începe sub bara de stare (se termină la ~89), prinde sigla „glow diary by Deea” (~167–222), titlul, textul și ambele butoane; se termină la 1510, după „Despre mine →” (jos la ~1494) și înainte de fotografiile cu produse (~1550). Nu mai apar produse tăiate. Notă practică: insigna „0” a coșului din dreapta sus începe la ~159, deci apare întreagă doar dacă nu se pornește sub 160; dacă se vede tăiată, folosește 155–1505 (butonul rămâne la 11 px de margine).
+- **R2 ✓** Numele „Glow Diary” apare acum pe slide 2 (sigla), înainte de „De ce Glow Diary?” de pe slide 3.
+- **R3 ✓** Slide 3, y 330–1680: începe sub linia de separare (~298) și deasupra titlului (~401); se termină la 1680, după „beauty.” (~1632) și înainte de „Produsele mele. Experiențele mele…” (~1729). Fără titlu tăiat.
+- **R4 ✓** Slide 5 e „Vrei să vezi ce am încercat până acum și ce părere am despre fiecare?” în text, în promptul imaginii 5 și în alt text 5; se leagă cu hook-ul (părere nesponsorizată) și cu slide 3. „Părerea mea” e câmp pe fiecare pagină de produs (`despre_mine.md` r. 33).
+- **Argument ✓** „cu Da sau Nu” scos.
+- **Slide 4 (descriere internă): rămâne o inexactitate.** Fișierul spune acum „adică exact ce spun slide-urile 2 și 3”, dar nici slide 2, nici slide 3 nu pomenesc „nota”; slide 3 spune doar „dacă eu l-aș mai cumpăra”, iar „Da” e în caseta „Pe scurt”, exclusă din decupaj. Rândul e doar în partea internă a fișierului, nu apare pe nicio imagine, caption sau alt text. **Reformulare:** „e un exemplu real: pagina unui produs are nota ei și eticheta «Îl recumpăr», adică răspunsul la «dacă eu l-aș mai cumpăra» de pe slide 3.”
+- Slide 4 (decupaj 493–1843): neschimbat, rămâne ✓ (prețul și caseta „Pe scurt” excluse).
+
+**Verdict final: GATA DE GENERAT.** Toate textele publice (slide-uri, caption IG, TikTok, alt text) sunt clare și coerente, iar decupajele sunt corecte. Singura rămășiță e rândul intern de la slide 4 de mai sus; nu afectează nicio imagine și se corectează cu o frază, fără alt apel.
