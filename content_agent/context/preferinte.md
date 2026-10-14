@@ -381,3 +381,5 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 2026-10-14 — Andreea a copiat de pe net descrierea și lista de ingrediente MUP (fondul Waterproof, Professional Series) → salvate în `knowledge/produse_incercate.md`; din listă: emulsie cu apă și silicon (siliconi multipli), deci „MUP = silicon” e susținut de listă. YSL: încă lipsește lista completă.
 
 2026-10-14 — Andreea a copiat de pe net lista de ingrediente YSL Skin Affair cushion → salvată în `knowledge/produse_incercate.md`. Din liste: MUP = emulsie apă + siliconi; YSL = apă + uleiuri/alcani, fără siliconi în listă. Ambele au «Aqua» primul. Tip de postare încă de ales de ea (A general / B cu cele două ca exemple / C cu părerile ei).
+
+2026-10-14 — Andreea a copiat și lista Rare Beauty True to Myself → salvată în `knowledge/produse_incercate.md`: silicon pe primul loc (Dimethicone), apă pe al doilea. Acum sunt trei liste: Rare Beauty (silicon primul), MUP (apă + siliconi), YSL (apă, fără siliconi în listă).
