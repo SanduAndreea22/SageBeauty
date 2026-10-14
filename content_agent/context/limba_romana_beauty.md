@@ -5,8 +5,8 @@ Citește asta înainte să scrii orice text pentru public. Scop: texte pe care o
 ## Testul final: citit cu voce tare, sună firesc? (Andreea, 2026-10-12)
 Nu explici cum poate fi interpretată o propoziție. Dacă nu sună natural citită cu voce tare, o rescrii. Contextul din text trebuie să fie suficient ca textul să se înțeleagă fără explicații.
 
-## Verificarea ca editor nativ — textele de pe poze și caption-urile (Andreea, 2026-10-14)
-Textele se verifică **ca de un editor nativ de limba română, nu doar gramatical**:
+## Verificarea ca editor nativ — DOAR textele care se scriu pe poze (Andreea, 2026-10-14)
+**Când:** înainte ca Andreea să primească prompturile și să genereze imaginile (pasul `evaluator-romana`, înainte de paznic). **Ce:** doar textul care apare pe imagini (titluri și texte de slide); caption-urile și textul TikTok rămân la testul orb obișnuit al evaluatorului, fără regula de rescriere de aici (Andreea, 14.10: „să verifice doar textul care trebuie scris pe poze”). Textele se verifică **ca de un editor nativ de limba română, nu doar gramatical**:
 1. Identifici formulările **traduse, artificiale sau rigide** și le rescrii cum le-ar spune **spontan** un vorbitor din România. **Nu păstrezi o formulare doar pentru că e inteligibilă.**
 2. **Pentru fiecare formulare schimbată, spui pe scurt de ce suna nefiresc** (calc din engleză, formulă de formular, cuvânt rar vorbit, construcție eliptică etc.).
 3. **Păstrezi sensul original. Nu adaugi experiențe, verdicte sau afirmații despre ea.**
