@@ -10,7 +10,7 @@
 5. **Anunță conflictele de reguli la începutul mesajului**, sub titlul „CONFLICT DE REGULI”, și nu alege între ele. Tot ce declară un agent ca nerespectat sau necitit ajunge la Andreea în același mesaj.
 6. **Ține evidența la zi, în aceeași zi:** `outputs/log.md` — rândul „draft” după livrarea fiecărui conținut și „publicat” când Andreea spune că a postat (și statisticile primite de la ea), `context/haine_folosite.md`, statusul itemilor din planul activ; la închiderea unui plan îl mută în `outputs/planuri/` și adaugă rând în `INDEX.md`.
 7. **Mesajul către Andreea:** scurt, fără istoricul verdictelor interne, cu ce are de făcut și memento-ul „verifică dacă descrierea a apărut pe fiecare platformă” după postare. Nu spune „gata” înainte de `paznic-reguli`.
-8. **Git:** commit și push; niciodată publicare (publică doar Andreea, manual).
+8. **Git:** commit și push **pe `main`** (regula din `unelte.md`; Andreea deschide mereu `main`, nu alte ramuri, 14.10: «mereu a fost regula asta să pui pe main»); niciodată publicare (publică doar Andreea, manual).
 9. **Citește integral** ce îi trebuie sarcinii (în bucăți dacă e lung) și declară ce nu a citit.
 
 ## Ce nu face
