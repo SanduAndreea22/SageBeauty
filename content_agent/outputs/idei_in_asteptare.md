@@ -129,3 +129,8 @@ Andreea: „…comparație între MUP fond de ten care e cu silicon și fondul d
 
 **DECIZIE 14.10 (Andreea): postarea «Rare Beauty vs YSL» (educațional, despre cele două produse, fără părerile ei; produsele pe imagini) — «îți spun eu când să o pornești».** Până atunci: NU se scrie text, brief sau prompturi. Pregătit: listele de ingrediente în `knowledge/produse_incercate.md`; cercetarea (turul 1 + turul 2 în `outputs/rapoarte/2026-10-14-research-*.md`). La comanda ei: `verificator-fapte` pe liste, apoi flux simplu (hook de director, evaluator, corector, paznic).
 
+## Idei ale Andreei, 14.10.2026 (exemple de postări cu întrebare / dezbatere)
+- „Ce produs de skincare ai cumpărat de mai multe ori și chiar merită banii?” — postare-întrebare către urmăritoare (comentarii). Skincare = tema secundară din profil; răspunsul ei ar fi EXPERIENȚĂ (produsele marcate «Îl recumpăr» pe Glow Diary), deci notele ei se citesc doar la brief, dacă ea vrea să răspundă și ea.
+- „Produs viral sau doar marketing?” — dezbatere despre un produs viral; faptele (ce promite marca vs ce spun surse) vin din `research`, fără afirmații medicale; produsul concret îl alege ea. Hook posibil: Mit contrazis / Adevărul despre X (la EDUCAȚIONAL: doar cele permise).
+- Nu intră în planul 15–21.10; planul următor, la aprobarea ei. Atenție la profil: nicio postare «făcută doar pentru algoritm» (întrebarea trebuie să fie reală).
+
