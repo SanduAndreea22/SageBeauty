@@ -375,3 +375,5 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 2026-10-14 — Andreea: „Cred că ar trebui să facem și niște postări «vs»… la ce e bun, diferențe” → idee trecută în `outputs/idei_in_asteptare.md` (serie educațională «X vs Y»), cu 5 teme propuse `[DE APROBAT]`; nu intră în planul 15–21.10, ci în planul următor, la aprobarea ei.
 
 2026-10-14 — Andreea: idee „comparație între MUP fond de ten cu silicon și fondul de ten cu apă YSL… pentru ce e bun fiecare” → trecută în `outputs/idei_in_asteptare.md` ca MIXT. Faptul «MUP = silicon / YSL = apă» e spus de ea, dar nu e în `knowledge/`: se verifică cu `research` + `verificator-fapte` înainte de text. Nu intră în planul 15–21.10; planul următor, la aprobarea ei.
+
+2026-10-14 — Andreea: „caută ce spune pe net… vreau ceva educativ” → cercetare făcută; ideea «silicon vs apă» devine EDUCAȚIONAL, fără produsele ei (MUP/YSL ies din imagini). Baza fondului MUP și a YSL cushion rămân NECONFIRMATE; cercetarea a presupus greșit Make Up For Ever pentru MUP (corectat în `idei_in_asteptare.md`).
