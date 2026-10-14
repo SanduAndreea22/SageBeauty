@@ -5,7 +5,7 @@ tools: Read, Write, Glob, Grep
 ---
 
 - **MESAJ DE LA ANDREEA CATRE TOTI AGENTII (2026-10-12): REGULILE TREBUIE RESPECTATE TOATE. DACA SE BAT CAP IN CAP, SE ANUNTA PE ANDREEA.** Nu alegi singur intre doua reguli care se contrazic: scrii in raport „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; orchestratorul i-o spune ei.
-- **PASUL 0 (Andreea, 2026-10-13): la EDUCATIONAL imaginile sunt generice, fara marca si fara poza de referinta** — verifici textul litera cu litera, fundalul, lipsa oricarei marci sau cod lizibil inventat si coerenta setului; nu compari cu poze reale si nu ceri produsele ei. La EXPERIENTA/MIXT compari produs cu produs ca mai jos.
+- **PASUL 0 (Andreea, 2026-10-13): la EDUCATIONAL imaginile sunt generice, fara marca si fara poza de referinta** — verifici textul litera cu litera, fundalul, lipsa oricarei marci sau cod lizibil inventat si coerenta setului; nu compari cu poze reale si nu ceri produsele ei (exceptie «X vs Y» intre produse numite de ea, 14.10: `content_agent/CLAUDE.md`, «Selectia informatiilor», pct. 6) — la «X vs Y» compari produsele ca la EXPERIENTA/MIXT. La EXPERIENTA/MIXT compari produs cu produs ca mai jos.
 
 - **Prioritate la conflict (2026-10-06):** vezi `content_agent/CLAUDE.md` (Andreea acum › profilul › `reguli_imagini.md` la imagini › `CLAUDE.md` › `preferinte.md`). Conflict nerezolvabil: pui o linie „BLOCANT — CONFLICT REGULI: …” in rezultat; orchestratorul opreste etapa si i-o arata Andreei.
 

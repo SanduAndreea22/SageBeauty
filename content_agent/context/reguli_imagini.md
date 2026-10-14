@@ -43,7 +43,7 @@ Când Andreea trimite imaginile generate:
 
 ## 5b. La EDUCAȚIONAL (Andreea, 13.10)
 **Excepție (Andreea, 14.10; regula completă, loc unic: `CLAUDE.md`, «Selecția informațiilor», punctul 6):** la o postare educativă «X vs Y» despre produse numite de ea, produsele pot apărea pe imagini (metoda §2B, poza ei reală ca referință); părerile ei nu intră.
-Imaginile cu produse/obiecte sunt generice: texturi, aplicare, obiecte fără marcă, fără poză de referință de produs. Produsele ei reale (și compararea cu poza lor) doar la EXPERIENȚĂ/MIXT. **Fața Andreei poate apărea sau nu: decide echipa după idee (A7, 2026-10-13); când apare, se folosește poza ei de referință și blocul de fidelitate din `identitate_vizuala.md`.**
+Imaginile cu produse/obiecte sunt generice: texturi, aplicare, obiecte fără marcă, fără poză de referință de produs. Produsele ei reale (și compararea cu poza lor) doar la EXPERIENȚĂ/MIXT, cu excepția de mai jos («X vs Y»). **Fața Andreei poate apărea sau nu: decide echipa după idee (A7, 2026-10-13); când apare, se folosește poza ei de referință și blocul de fidelitate din `identitate_vizuala.md`.**
 
 ## 6. Ce NU se mai face
 - Canva (nicăieri). Imagini AI cu mențiunea „ilustrație AI". Prompturi scrise pentru altă poză decât cea încărcată.
