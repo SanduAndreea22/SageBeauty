@@ -31,7 +31,7 @@
 5. **Final (imagine generată, cu fața ei):** „Vrei să vezi ce am încercat până acum și ce părere am despre fiecare?” și dedesubt, mai subțire: „Glow Diary — link în bio, pe Instagram.”
 
 **Decupajele (în galeria telefonului, doar „crop”, fără text adăugat; 4:5 = 1080 × 1350 px, din capturile originale de 1080 × 2340):**
-- Slide 2 — `glowdiary-01.jpg`: y = 160 la y = 1510 (de la sigla „glow diary by Deea” până după butonul „Despre mine →”; fără pozele cu produse de jos).
+- Slide 2 — `glowdiary-01.jpg`: y = 150 la y = 1500 (de la sigla „glow diary by Deea” până după butonul „Despre mine →”; fără pozele cu produse de jos).
 - Slide 3 — `glowdiary-04.jpg`: y = 330 la y = 1680 (de la „De ce Glow Diary?” până la „jurnalul meu de beauty.”, fără titlul următor).
 - Slide 4 — `glowdiary-07.jpg`: y = 493 la y = 1843 (fotografia produsului, numele, „Îl recumpăr”, stelele; **se oprește înainte de caseta „Pe scurt”, unde apare prețul**).
 
@@ -96,3 +96,7 @@ Sunet: melodie propusă `[DE APROBAT]`: „Sunday Morning” – Maroon 5 (calm�
 ## Note pentru Andreea
 - Textul „Părerea mea” de pe pagina produsului (captura 08) nu e folosit: are preț sus și nu are diacritice (scris „aplica usor”, „dimineata”). Dacă vrei un slide cu el, îl corectezi întâi pe site.
 - Slide-urile 2–4 sunt capturi decupate, nu imagini generate (decizia din plan 15.10: „capturi reale ale site-ului”). Dacă preferi imagini generate și acolo, spune-mi și le facem prin metoda din `reguli_imagini.md` §2B, dar scrisul mic nu iese exact.
+
+
+## Slide-urile 2–4 gata decupate (14.10)
+Fișierele 1080 × 1350 px, făcute din capturile telefonului (fără preț, fără text adăugat), sunt în `outputs/carusele/glow-diary-imagini/`: `glow-diary-slide-2.jpg`, `glow-diary-slide-3.jpg`, `glow-diary-slide-4.jpg`. Andreea le salvează și le urcă în ordinea 1–5. Capturile de pe desktop trimise de ea (14.10) sunt orizontale și mici, nu se folosesc.
