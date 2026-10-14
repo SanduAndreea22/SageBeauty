@@ -61,22 +61,22 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 ```
 
 ## Instagram
-Caption (o frază): Glow Diary e jurnalul meu de makeup, în care scriu sincer ce cred despre produsele pe care le cumpăr singură 🤍
+Caption (o frază): Glow Diary e jurnalul meu de beauty, în care scriu sincer ce cred despre produsele pe care le cumpăr cu banii mei 🤍
 Fraza de trimitere: —  (link-ul e în bio; pe ultimul slide scrie deja)
-Hashtag-uri: #makeup #beautyromania #reviewuri #glowdiary #makeuproman
+Hashtag-uri: #makeup #beautyromania #reviewuri #glowdiary #makeupromania
 
 ## TikTok (photo mode, aceleași 5 imagini)
 Titlu: Jurnal de beauty: nimeni nu mă plătește să spun că-mi place.
-Caption: Fiecare produs din Glow Diary are nota mea și un „Îl recumpăr?”. Link în bio.
+Caption: La fiecare produs din Glow Diary îți spun ce notă îi dau și dacă l-aș mai cumpăra. Link în bio.
 Hashtag-uri: #makeup #beautyromania #reviewuri #glowdiary
 Sunet: sunet original (voce/text pe ecran), fără melodie aleasă. Fără comentariu fixat.
 
 ## Alt text
-1. Andreea, cu păr blond ondulat și bluză albastru-petrol, privește spre cameră și zâmbește ușor; scrie „Mi-am făcut un jurnal de beauty în care nimeni nu mă plătește să spun că-mi place.”.
+1. Andreea, cu păr blond ondulat și bluză albastru-petrol, privește spre cameră și zâmbește ușor. Pe imagine scrie: „Mi-am făcut un jurnal de beauty în care nimeni nu mă plătește să spun că-mi place.”
 2. Captură din site-ul Glow Diary: titlul „Nu iau bani ca să spun că-mi place.” și textul despre produsele cumpărate cu banii ei, fără sponsorizări.
-3. Captură din Glow Diary, secțiunea „De ce Glow Diary?”: părerea ei începe după ce apasă „cumpără”; spune ce i-a plăcut, ce nu și dacă l-ar mai cumpăra.
+3. Captură din Glow Diary, secțiunea „De ce Glow Diary?”: părerea ei începe după ce apasă „cumpără”; spune ce i-a plăcut, ce nu i-a plăcut și dacă l-ar mai cumpăra.
 4. Captură din Glow Diary: pagina produsului Supergoop Glowscreen SPF 30, cu sigiliul „Tested by Deea”, „Îl recumpăr”, cumpărat de la Sephora, 5 stele.
-5. Andreea zâmbește relaxat spre cameră; scrie „Vrei să vezi ce am încercat până acum? Glow Diary — link în bio.”
+5. Andreea zâmbește relaxată spre cameră. Pe imagine scrie: „Vrei să vezi ce am încercat până acum? Glow Diary — link în bio.”
 
 ## Test argument (verdict → propoziția care îl justifică)
 - „Nu iau bani ca să spun că-mi place” → fraza de pe site, în slide 2 („Fără sponsorizări, fără produse primite gratuit pentru recenzie”).
