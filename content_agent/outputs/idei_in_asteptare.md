@@ -127,3 +127,5 @@ Andreea: „…comparație între MUP fond de ten care e cu silicon și fondul d
 - **Risc de repetare:** primerul 14.10 (slide 7) a explicat deja „apă cu apă, silicon cu silicon”; postarea nouă trebuie să adauge ce nu s-a spus: pentru ce e bun fiecare tip, nu doar compatibilitatea.
 - **De făcut la brief:** al doilea tur de cercetare pentru surse mai bune (sursă dermatologică sau make-up artist, în română dacă există) și `verificator-fapte` înainte de text.
 
+**DECIZIE 14.10 (Andreea): postarea «Rare Beauty vs YSL» (educațional, despre cele două produse, fără părerile ei; produsele pe imagini) — «îți spun eu când să o pornești».** Până atunci: NU se scrie text, brief sau prompturi. Pregătit: listele de ingrediente în `knowledge/produse_incercate.md`; cercetarea (turul 1 + turul 2 în `outputs/rapoarte/2026-10-14-research-*.md`). La comanda ei: `verificator-fapte` pe liste, apoi flux simplu (hook de director, evaluator, corector, paznic).
+

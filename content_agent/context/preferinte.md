@@ -385,3 +385,5 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 2026-10-14 — Andreea a copiat și lista Rare Beauty True to Myself → salvată în `knowledge/produse_incercate.md`: silicon pe primul loc (Dimethicone), apă pe al doilea. Acum sunt trei liste: Rare Beauty (silicon primul), MUP (apă + siliconi), YSL (apă, fără siliconi în listă).
 
 2026-10-14 — Andreea: „facem postări despre fondurile astea 2… dar nu din părerile mele… ci din pentru ce tip de ten sunt folosite, textura lor etc.” → TIP EDUCAȚIONAL despre Rare Beauty True to Myself și YSL Skin Affair cushion, FĂRĂ părerile ei; produsele pot apărea pe imagini (excepție la `reguli_imagini.md` §5b, notată acolo). Rezolvă conflictul anunțat; ordinea: ce spune ea acum.
+
+2026-10-14 — Andreea: „ok… îți spun eu când să îl pornești” → postarea Rare Beauty vs YSL așteaptă comanda ei; nu se scrie nimic până atunci (cercetarea deja pornită se termină și rămâne salvată).
