@@ -389,3 +389,5 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 2026-10-14 — Andreea: „ok… îți spun eu când să îl pornești” → postarea Rare Beauty vs YSL așteaptă comanda ei; nu se scrie nimic până atunci (cercetarea deja pornită se termină și rămâne salvată).
 
 2026-10-14 — Andreea: „vreau să scrieți… să nu mai intre în conflict când eu zic că vreau «vs» între două produse… o regulă” + „da” (la textul propus) → APLICAT: `CLAUDE.md` «Selecția informațiilor», punctul 6 (loc unic) + rând în tabelul «Loc unic»; `reguli_imagini.md` §5b trimite acolo; `instagram_brand_strategy_profile.md` §8 («comparații») precizat. «X vs Y» între produse numite de ea = EDUCAȚIONAL, fără părerile ei decât la cerere, produsele pot apărea pe imagini, fără conflict anunțat și fără întrebarea «A, B sau C».
+
+2026-10-14 — Andreea: „nu mai trece toate lucrurile în log” → în `outputs/log.md` intră doar: rândul „draft” al conținutului livrat, „publicat” când spune ea că a postat și statisticile din capturi; nu impresii sau „cred că…”. Aplicat în `orchestrator.md` pct. 6.
