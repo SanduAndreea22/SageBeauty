@@ -42,7 +42,7 @@ Când Andreea trimite imaginile generate:
 3. Nu declar „bun" sau „curat" fără comparația asta. Dacă n-am avut poza reală la îndemână, spun asta.
 
 ## 5b. La EDUCAȚIONAL (Andreea, 13.10)
-**Excepție (Andreea, 14.10: „facem postări despre fondurile astea 2… dar nu din părerile mele”):** când postarea educativă e DESPRE produse numite de ea (ex. Rare Beauty vs YSL), produsele pot apărea pe imagini (metoda §2B, poza ei reală ca referință), dar **părerile ei nu intră**: textul vine din liste de ingrediente, descrieri oficiale marcate ca atare și surse cu URL.
+**Excepție (Andreea, 14.10; regula completă, loc unic: `CLAUDE.md`, «Selecția informațiilor», punctul 6):** la o postare educativă «X vs Y» despre produse numite de ea, produsele pot apărea pe imagini (metoda §2B, poza ei reală ca referință); părerile ei nu intră.
 Imaginile cu produse/obiecte sunt generice: texturi, aplicare, obiecte fără marcă, fără poză de referință de produs. Produsele ei reale (și compararea cu poza lor) doar la EXPERIENȚĂ/MIXT. **Fața Andreei poate apărea sau nu: decide echipa după idee (A7, 2026-10-13); când apare, se folosește poza ei de referință și blocul de fidelitate din `identitate_vizuala.md`.**
 
 ## 6. Ce NU se mai face

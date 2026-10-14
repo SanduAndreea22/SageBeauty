@@ -49,6 +49,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
   3. **Experiența ei într-un material educațional** intră doar dacă ea o cere explicit („include exemple din produsele ei”); brief-ul o poate include doar dacă ea a cerut-o (C2, 2026-10-13; profilul strategic §8). Faptul că are o părere despre un primer nu înseamnă că acea părere se folosește pentru a construi explicația despre primer.
   4. **Nu combini informații din surse sau contexte diferite** doar pentru că sunt disponibile. Fiecare informație are un rol clar în sarcina curentă (scris în Fișa de surse).
   5. **MIXT** = brief-ul precizează ce parte e experiență și ce parte e subiect. Fișierele `knowledge/produse_incercate.md`, `analiza_ten.md`, `despre_mine.md`, `profilul_meu.md` se citesc la tipurile EXPERIENȚĂ/MIXT, nu la EDUCAȚIONAL (decât dacă brief-ul le cere).
+  6. **Comparație «X vs Y» între două produse numite de Andreea (14.10.2026).** Când Andreea cere o postare «X vs Y» despre două produse (ex. Rare Beauty vs YSL), tipul e **EDUCAȚIONAL**, nu mixt, și **nu se anunță conflict de reguli**. Faptele vin din listele de ingrediente date de ea, din descrierile paginilor (marcate «conform mărcii») și din surse cu URL de la `research`; **părerile ei nu intră**, decât dacă ea cere explicit («cum se poartă pe mine»). Cele două produse pot apărea pe imagini (metoda din `context/reguli_imagini.md` §2B). Nu o întrebi «A, B sau C»: începi când spune ea, cu fluxul obișnuit.
 
 - **Profil strategic aprobat (2026-10-06): `context/instagram_brand_strategy_profile.md`** = sursa de referinta pentru nisa, public, obiective, ton, vizual, tipuri de continut si ce nu se foloseste. La conflict cu `brand.md`, `audience.md`, `content_strategy.md`, `identitate_vizuala.md`, `tone_of_voice.md` sau sabloanele din `prompts/`, profilul castiga. Toti agentii il citesc inainte de orice sarcina.
 
@@ -123,6 +124,7 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 | Structura educationala / piloni (Valori, Dovada, Culise) | `context/content_strategy.md` |
 | Alegerea hook-ului (tipuri, cine alege) | `context/tone_of_voice.md` („Hook-uri”); cine alege: `CLAUDE.md` („Hook-ul”) |
 | Rutarea pe tip de cerere + „pachet” | `content_agent/CLAUDE.md` („Rutare”); `/CLAUDE.md` din radacina si `prompts/README.md` doar trimit aici |
+| Comparatie «X vs Y» intre doua produse numite de ea (tip, surse, imagini) | `content_agent/CLAUDE.md` („Selectia informatiilor”, punctul 6); `reguli_imagini.md` §5b si profilul §8 doar trimit aici |
 | Verificarea ca editor nativ a textelor de pe poze (cand ruleaza, ce verifica, ce se rescrie) | `content_agent/context/limba_romana_beauty.md` („Verificarea ca editor nativ”); GRESELI 13, `orchestrator.md` si `evaluator-romana.md` doar trimit acolo |
 | Intrebarea finala + fraza de trimitere | `context/tone_of_voice.md` („Caption IG”) |
 

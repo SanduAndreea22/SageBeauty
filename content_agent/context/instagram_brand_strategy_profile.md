@@ -49,7 +49,7 @@
 - carusele foto pentru TikTok și Instagram;
 - poze individuale cu text scurt;
 - review-uri și note de produse;
-- comparații;
+- comparații (între produse numite de ea, «X vs Y»: educaționale, fără părerile ei decât la cerere; Andreea, 14.10; regula: `content_agent/CLAUDE.md`, punctul 6 din „Selecția informațiilor”);
 - calendare și box-uri;
 - postări personale;
 - **conținut educațional** (explicații, „cum alegi…”, mituri contrazise), fără notele și părerile ei personale decât dacă le cere ea (Andreea, 13.10; adăugat în profil prin protocol, N7).
