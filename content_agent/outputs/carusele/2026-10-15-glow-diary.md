@@ -14,6 +14,8 @@
 3. **Concluzia:** dacă vrei să vezi ce am încercat și ce părere am, jurnalul e pe link-ul din bio.
 
 ## Variante de hook (min. 5; directorul alege)
+**ALES de director (15.10, aviz DA): varianta 3, cu verb: „Mi-am făcut un jurnal de beauty în care nimeni nu mă plătește să spun că-mi place.”** (raport: `_verificari/2026-10-15-glow-diary.director.md`).
+
 1. „Mi-am făcut un site doar pentru părerile mele despre makeup.” *(Detaliu concret)*
 2. „Părerea mea despre un produs începe după ce îl cumpăr.” *(Curiozitate; din cuvintele ei: „părerea mea începe după ce apăs «cumpără»”)*
 3. „Un jurnal de beauty în care nimeni nu mă plătește să spun că-mi place.” *(Poziție; din hero-ul site-ului)*
@@ -22,9 +24,9 @@
 6. „Mi-am făcut propriul jurnal de beauty.” *(Confesiv, simplu)*
 
 ## Texte pe imagini
-1. **Copertă (imagine generată, cu fața ei):** `{HOOK ales de director}`
+1. **Copertă (imagine generată, cu fața ei):** `Mi-am făcut un jurnal de beauty în care nimeni nu mă plătește să spun că-mi place.`
 2. **Captura 01 decupată** (hero-ul site-ului): textul de pe site, nemodificat: „Nu iau bani ca să spun că-mi place. Cumpăr produsele cu banii mei, le testez pe pielea mea și scriu exact ce cred, fie că-s de la drugstore sau de lux — contează doar dacă chiar merită banii. Fără sponsorizări, fără produse primite gratuit pentru recenzie.”
-3. **Captura 04 decupată** („De ce Glow Diary?”): textul de pe site, nemodificat: „Pentru că părerea mea începe după ce apăs «cumpără». Nu aleg produsele dintr-un catalog ca să le descriu. Le aleg pentru că mă atrag, le cumpăr, le folosesc și apoi îți spun ce am descoperit. Nu încerc să spun că un produs este «cel mai bun». Îți spun ce mi-a plăcut, ce nu mi-a plăcut și dacă eu l-aș mai cumpăra.…”
+3. **Captura 04 decupată** („De ce Glow Diary?”): textul de pe site, nemodificat: „Pentru că părerea mea începe după ce apăs «cumpără». Nu aleg produsele dintr-un catalog ca să le descriu. Le aleg pentru că mă atrag, le cumpăr, le folosesc și apoi îți spun ce am descoperit. Nu încerc să spun că un produs este «cel mai bun». Îți spun ce mi-a plăcut, ce nu mi-a plăcut și dacă eu l-aș mai cumpăra. Pentru mine, un review bun nu înseamnă să găsești toate cuvintele potrivite pentru a lăuda un produs. Înseamnă să știi cum s-a simțit produsul în viața reală. Glow Diary este, până la urmă, jurnalul meu de beauty.”
 4. **Captura 07 decupată** (pagina unui produs, fără preț): Supergoop Glowscreen SPF 30 cu sigiliul „Tested by Deea”, „Îl recumpăr”, „Cumpărat de la Sephora”, 5 stele, „nota mea”. Nu se adaugă text; pagina arată exact ce promit slide-urile 2–3: o notă și un răspuns la „Îl recumpăr?”.
 5. **Final (imagine generată, cu fața ei):** „Vrei să vezi ce am încercat până acum?” și dedesubt, mai subțire: „Glow Diary — link în bio.”
 
@@ -43,7 +45,7 @@
 ```
 Păstrează exact trăsăturile femeii din fotografia de referință încărcată. Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din poză DOAR fața și părul; ignoră bluza și fundalul din poză.
 O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Prim-plan de la piept în sus: aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, ușor aplecată spre cameră, privire directă spre obiectiv, un zâmbet mic, cunoscător. Poartă o bluză din bumbac albastru-petrol, cu decolteu rotund. Machiaj discret, natural, fără eyeliner, gene cu puțină mascara, buze în culoarea lor naturală. Piele reală: pori vizibili, mici imperfecțiuni, ușoară asimetrie, fără aspect airbrushed sau plastic. Nu ține nimic în mână, niciun produs în cadru. Lumină naturală de fereastră, din stânga, umbre moi. Fundal: perete neted, crem-bej, mat, fără obiecte. Tonuri: crem-bej, albastru-petrol, accent terracotta la text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "{HOOK ales de director}". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "Mi-am făcut un jurnal de beauty în care nimeni nu mă plătește să spun că-mi place.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
 ```
 
 ### Imaginile 2, 3, 4
@@ -64,13 +66,13 @@ Fraza de trimitere: —  (link-ul e în bio; pe ultimul slide scrie deja)
 Hashtag-uri: #makeup #beautyromania #reviewuri #glowdiary #makeuproman
 
 ## TikTok (photo mode, aceleași 5 imagini)
-Titlu: {HOOK ales de director, scurtat dacă depășește ~60 de caractere}
+Titlu: Jurnal de beauty: nimeni nu mă plătește să spun că-mi place.
 Caption: Fiecare produs din Glow Diary are nota mea și un „Îl recumpăr?”. Link în bio.
 Hashtag-uri: #makeup #beautyromania #reviewuri #glowdiary
 Sunet: sunet original (voce/text pe ecran), fără melodie aleasă. Fără comentariu fixat.
 
 ## Alt text
-1. Andreea, cu păr blond ondulat și bluză albastru-petrol, privește spre cameră și zâmbește ușor; textul de pe imagine este hook-ul ales.
+1. Andreea, cu păr blond ondulat și bluză albastru-petrol, privește spre cameră și zâmbește ușor; scrie „Mi-am făcut un jurnal de beauty în care nimeni nu mă plătește să spun că-mi place.”.
 2. Captură din site-ul Glow Diary: titlul „Nu iau bani ca să spun că-mi place.” și textul despre produsele cumpărate cu banii ei, fără sponsorizări.
 3. Captură din Glow Diary, secțiunea „De ce Glow Diary?”: părerea ei începe după ce apasă „cumpără”; spune ce i-a plăcut, ce nu și dacă l-ar mai cumpăra.
 4. Captură din Glow Diary: pagina produsului Supergoop Glowscreen SPF 30, cu sigiliul „Tested by Deea”, „Îl recumpăr”, cumpărat de la Sephora, 5 stele.
