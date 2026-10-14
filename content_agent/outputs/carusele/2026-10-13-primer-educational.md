@@ -25,7 +25,7 @@ Hashtag-uri: #primer #tenmixt #tengras #machiaj #beautyromania
 Titlu: Primer pe toată fața sau doar pe zone, dacă ai ten mixt sau gras?
 Caption: Primerul e opțional și nu trebuie pus peste tot: la ten mixt sau gras, dacă îl folosești, se pune de obicei mai ales pe zona T. Tu cum îl pui?
 Hashtag-uri: #primer #tenmixt #tengras #machiaj
-Sunet: sunet original (voce/text pe ecran), fără melodie aleasă. Fără comentariu fixat.
+Sunet: melodie propusă `[DE APROBAT]`: „Golden Hour” – JVKE (calmă, nefolosită până acum la nicio postare; existența o verifici tu în aplicație), volum mic, să nu acopere lectura slide-urilor; alternativă: sunet original dacă vrei să promovezi. Fără comentariu fixat.
 
 ## Rolul fiecărei informații (și sursa din cercetare)
 | Slide | Informația | Rol | Sursa (cercetare) |

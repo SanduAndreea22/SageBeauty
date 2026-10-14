@@ -69,7 +69,7 @@ Hashtag-uri: #makeup #beautyromania #reviewuri #glowdiary #makeupromania
 Titlu: Jurnal de beauty: nimeni nu mă plătește să spun că-mi place.
 Caption: La fiecare produs din Glow Diary îți spun ce notă îi dau și dacă l-aș mai cumpăra. Link-ul e în bio-ul meu de pe Instagram.
 Hashtag-uri: #makeup #beautyromania #reviewuri #glowdiary
-Sunet: sunet original (voce/text pe ecran), fără melodie aleasă. Fără comentariu fixat.
+Sunet: melodie propusă `[DE APROBAT]`: „Sunday Morning” – Maroon 5 (calmă, nefolosită până acum la nicio postare; existența o verifici tu în aplicație), volum mic, să nu acopere lectura slide-urilor; alternativă: sunet original dacă vrei să promovezi. Fără comentariu fixat.
 
 ## Alt text
 1. Andreea, cu păr blond ondulat și bluză albastru-petrol, privește spre cameră și zâmbește ușor. Pe imagine scrie: „Mi-am făcut un jurnal de beauty în care nimeni nu mă plătește să spun că-mi place.”
