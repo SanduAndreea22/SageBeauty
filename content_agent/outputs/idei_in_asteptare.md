@@ -106,6 +106,6 @@ Se decide separat daca in "Dau note" apare "nota completa e pe Glow Diary" (prop
 - ~~"Dau note BelleBox octombrie 2026"~~ **ANULATA (2026-09-29): Andreea a renuntat la BelleBox din octombrie.**
 - "Dau note skincare-ului meu" — doar notele ei (se suprapune partial cu #1; de ales una).
 - "Cele 3 fonduri ale mele comparate" (textura si cat tin) — cere parerea la YSL si Rare Beauty.
-- "Trusa mea de zi cu zi" — recapitulare, dupa serie.
+- "Trusa mea de zi cu zi" — recapitulare, dupa serie. **(14.10: două din cele 3 postări salvate de Andreea sunt de tip «ce am în trusă / ce folosesc acum»; ideea rămâne în așteptare, cu produse DOAR din `produse_incercate.md`, fără mărci inventate.)**
 - Personale, pentru saptamanile urmatoare (dupa alegerea din 04.10): cele ramase din A / B / C, Figma / LuxeGloss, matcha, Săgetător `[DE APROBAT]`, gand in stilul invitatiei la masa (doar daca povestea e a ei).
 

@@ -25,6 +25,12 @@
 ## 4. Exemple de postări care îi plac (Andreea, 06.10)
 „nu am încă 2–5 conturi sau postări de referință pe care să le aleg. Nu știu încă.” + „Postări care îmi plac lăsăm fără deocamdată.” (Andreea, 06.10) → secțiune lăsată **intenționat goală**; nu se inventează referințe.
 
+**Actualizare 14.10.2026 (Andreea a trimis capturi cu «Postări preferate», salvate de ea; mai sus rămâne neschimbat ce a spus pe 06.10).** Din capturi, doar ce se vede (fără motivele ei, pe care nu le-a spus):
+- **cristina.badea.ugc** — „TOP 5 greșeli când îți alegi nuanțele de machiaj”: carusel de 6 slide-uri; coperta = poză macro cu un bronzer Dior, titlul pe o etichetă roz deschis cu emoji; 202 aprecieri, 2 repostări, 11 trimiteri.
+- **oliviamrose** — „what's in my makeup bag”: carusel de 16 slide-uri; coperta = trusă deschisă pe cearșaf alb, cu produsele la vedere, titlu cursiv pe poză; 1.972 aprecieri, 20 comentarii, 26 repostări, 77 trimiteri.
+- **emmab.artistry** — „my UPDATED kit essentials as a professional makeup artist”: carusel de 4–5 slide-uri; coperta = produse pe o tavă de travertin, lumină neutră, titlu alb pe poză; 1.266 aprecieri, 17 comentarii, 11 repostări, 274 trimiteri.
+- Observat (nu motivul ei): toate sunt carusele cu poză reală de produs pe copertă și o linie de text pe ea; două sunt de tip „ce am în trusă / ce folosesc acum”. [H] la a treia, trimiterile mari față de comentarii sugerează un format care se trimite prietenelor; ipoteză, nu concluzie.
+
 ## 5. Conturi de referință și concurenți (Andreea, 06.10)
 „nu am încă. Vreau ca B să propună câteva doar ca ipoteze, iar eu le aprob sau nu.”
 - **Aprobat de Andreea (06.10, „Aprob tot”); profilurile publice verificate de ea, „sunt ok” (06.10):** Melissa Terciu (@melissater15), RaLu (one.girl.from.bucharest), Cristina Aneta, Claudia Preduca, Ioana Manu, Petra Mocanu, Mihaela Musteata (@michellemusteata). Sursa: `outputs/rapoarte/2026-10-06-conturi-referinta-ipoteze.md` (din rezumate de căutare; **fără cifre verificate**, fără confirmare de țară/activitate). Rămân referințe de stil/ipoteze: nu se citează cifre sau afirmații despre ele până nu sunt verificate pe profilurile publice.
@@ -59,5 +65,5 @@
 
 ## 10. Neclar / de completat
 - Țintă 3 luni: ≥100 persoane care interacționează (like/comentariu/salvare/distribuire); interpretare „unice, cumulat în 3 luni” confirmată de ea. Nicio țintă pentru urmăritori sau PR.
-- Exemple de postări care îi plac: lăsate intenționat goale deocamdată (decizia ei).
+- Exemple de postări care îi plac: la 06.10 lăsate goale; la 14.10 a trimis 3 postări salvate (vezi §4). Motivele ei nu sunt spuse; nu se presupun.
 - Conturi de referință: aprobate; profilurile verificate de Andreea (06.10); cifrele din rezumate rămân neverificate.
