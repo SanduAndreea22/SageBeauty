@@ -120,7 +120,7 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 | Caption TikTok (1-2 propozitii, intrebarea finala intra in ele) | `context/tone_of_voice.md` („Caption IG” + nota TikTok) |
 | Pasul 0 / Fisa de surse (SURSE FOLOSITE / SURSE EXCLUSE) | `CLAUDE.md` („Selectia informatiilor dupa tipul de continut”) |
 | „Citire integrala + dovada” | `CLAUDE.md` (sectiunea „Echipa ca agenti separati”) si clauza din `.claude/agents/`; aceeasi clauza in cele 14 fise, cu variante minore de formulare (la diferenta castiga acest fisier); in 11 dintre ele `preferinte.md` nu se mai citeste obligatoriu (jurnal) |
-| Imagini cu produse reale doar la EXPERIENTA/MIXT | `context/reguli_imagini.md` |
+| Imagini cu produse reale doar la EXPERIENTA/MIXT (exceptie: «X vs Y» educational intre produse numite de ea, punctul 6) | `context/reguli_imagini.md` |
 | Structura educationala / piloni (Valori, Dovada, Culise) | `context/content_strategy.md` |
 | Alegerea hook-ului (tipuri, cine alege) | `context/tone_of_voice.md` („Hook-uri”); cine alege: `CLAUDE.md` („Hook-ul”) |
 | Rutarea pe tip de cerere + „pachet” | `content_agent/CLAUDE.md` („Rutare”); `/CLAUDE.md` din radacina si `prompts/README.md` doar trimit aici |
