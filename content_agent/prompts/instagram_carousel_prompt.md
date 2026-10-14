@@ -124,7 +124,7 @@ Text pe imagine: [...] — pozitie: [...]
 
 ... (pana la ultimul slide; marcheaza slide-ul GRESIT vs CORECT, REZUMAT si INTREBARE)
 
-CAPTION: [O SINGURA FRAZA (regula Andreei 2026-10-01: hook si intrebare sunt deja in postare; fraza poate fi chiar intrebarea finala, N2), max 5 hashtag-uri IG, 2-3 emoji maxim; fara liste de produse/nuante in caption (raman in alt text)]
+CAPTION: [O SINGURA FRAZA (exceptie: carusel de recenzie a unui produs = 2 propozitii, `tone_of_voice.md` „Caption IG”) (regula Andreei 2026-10-01: hook si intrebare sunt deja in postare; fraza poate fi chiar intrebarea finala, N2), max 5 hashtag-uri IG, 2-3 emoji maxim; fara liste de produse/nuante in caption (raman in alt text)]
 
 HASHTAG-URI: [max 5 — limita Instagram; alege cele mai specifice temei, nu generale]
 
