@@ -10,7 +10,7 @@
 
 ## Argumentul (3 propoziții)
 1. **Teza:** Glow Diary e jurnalul meu de beauty, unde scriu ce cred despre produsele pe care le cumpăr singură.
-2. **Motivul (dovada de pe site, în cuvintele ei):** nu iau bani ca să spun că-mi place, nu aleg produsele dintr-un catalog, iar fiecare are nota mea și un „Îl recumpăr?”, cu Da sau Nu.
+2. **Motivul (dovada de pe site, în cuvintele ei):** nu iau bani ca să spun că-mi place, nu aleg produsele dintr-un catalog, iar fiecare are nota mea și un „Îl recumpăr?”. 
 3. **Concluzia:** dacă vrei să vezi ce am încercat și ce părere am, jurnalul e pe link-ul din bio.
 
 ## Variante de hook (min. 5; directorul alege)
@@ -27,12 +27,12 @@
 1. **Copertă (imagine generată, cu fața ei):** `Mi-am făcut un jurnal de beauty în care nimeni nu mă plătește să spun că-mi place.`
 2. **Captura 01 decupată** (hero-ul site-ului): textul de pe site, nemodificat: „Nu iau bani ca să spun că-mi place. Cumpăr produsele cu banii mei, le testez pe pielea mea și scriu exact ce cred, fie că-s de la drugstore sau de lux — contează doar dacă chiar merită banii. Fără sponsorizări, fără produse primite gratuit pentru recenzie.”
 3. **Captura 04 decupată** („De ce Glow Diary?”): textul de pe site, nemodificat: „Pentru că părerea mea începe după ce apăs «cumpără». Nu aleg produsele dintr-un catalog ca să le descriu. Le aleg pentru că mă atrag, le cumpăr, le folosesc și apoi îți spun ce am descoperit. Nu încerc să spun că un produs este «cel mai bun». Îți spun ce mi-a plăcut, ce nu mi-a plăcut și dacă eu l-aș mai cumpăra. Pentru mine, un review bun nu înseamnă să găsești toate cuvintele potrivite pentru a lăuda un produs. Înseamnă să știi cum s-a simțit produsul în viața reală. Glow Diary este, până la urmă, jurnalul meu de beauty.”
-4. **Captura 07 decupată** (pagina unui produs, fără preț): Supergoop Glowscreen SPF 30 cu sigiliul „Tested by Deea”, „Îl recumpăr”, „Cumpărat de la Sephora”, 5 stele, „nota mea”. Nu se adaugă text; pagina arată exact ce promit slide-urile 2–3: o notă și un răspuns la „Îl recumpăr?”.
-5. **Final (imagine generată, cu fața ei):** „Vrei să vezi ce am încercat până acum?” și dedesubt, mai subțire: „Glow Diary — link în bio.”
+4. **Captura 07 decupată** (pagina unui produs, fără preț): Supergoop Glowscreen SPF 30 cu sigiliul „Tested by Deea”, „Îl recumpăr”, „Cumpărat de la Sephora”, 5 stele, „nota mea”. Nu se adaugă text; e un exemplu real: pagina unui produs are nota ei și „Îl recumpăr” (la acest produs, Da), adică exact ce spun slide-urile 2 și 3.
+5. **Final (imagine generată, cu fața ei):** „Vrei să vezi ce am încercat până acum și ce părere am despre fiecare?” și dedesubt, mai subțire: „Glow Diary — link în bio.”
 
 **Decupajele (în galeria telefonului, doar „crop”, fără text adăugat; 4:5 = 1080 × 1350 px, din capturile originale de 1080 × 2340):**
-- Slide 2 — `glowdiary-01.jpg`: rândurile de la y = 351 la y = 1701 (de la titlul „Nu iau bani…” până după „Despre mine →”; fără pozele cu produse de jos).
-- Slide 3 — `glowdiary-04.jpg`: y = 386 la y = 1736 (de la „De ce Glow Diary?” până la „jurnalul meu de beauty.”).
+- Slide 2 — `glowdiary-01.jpg`: y = 160 la y = 1510 (de la sigla „glow diary by Deea” până după butonul „Despre mine →”; fără pozele cu produse de jos).
+- Slide 3 — `glowdiary-04.jpg`: y = 330 la y = 1680 (de la „De ce Glow Diary?” până la „jurnalul meu de beauty.”, fără titlul următor).
 - Slide 4 — `glowdiary-07.jpg`: y = 493 la y = 1843 (fotografia produsului, numele, „Îl recumpăr”, stelele; **se oprește înainte de caseta „Pe scurt”, unde apare prețul**).
 
 ## Prompturi pentru imaginile generate
@@ -57,7 +57,7 @@ Nu se generează: sunt capturile decupate, de mai sus.
 ```
 Păstrează exact trăsăturile femeii din fotografia de referință încărcată. Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din poză DOAR fața și părul; ignoră bluza și fundalul din poză.
 O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Cadru mediu, de la talie în sus: aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, așezată relaxat, cu capul ușor înclinat, privind spre cameră cu un zâmbet cald, complice. Poartă o bluză din bumbac albastru-petrol, cu decolteu rotund. Machiaj discret, natural, fără eyeliner, gene cu puțină mascara, buze în culoarea lor naturală. Piele reală: pori vizibili, mici imperfecțiuni, ușoară asimetrie, fără aspect airbrushed sau plastic. Nu ține nimic în mână, niciun produs în cadru. Lumină naturală de fereastră, din stânga, umbre moi. Fundal: perete neted, crem-bej, mat, fără obiecte. Tonuri: crem-bej, albastru-petrol, accent terracotta la text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "Vrei să vezi ce am încercat până acum?" iar dedesubt, mai subțire și mai mic: "Glow Diary — link în bio." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "Vrei să vezi ce am încercat până acum și ce părere am despre fiecare?" iar dedesubt, mai subțire și mai mic: "Glow Diary — link în bio." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
 ```
 
 ## Instagram
@@ -76,7 +76,7 @@ Sunet: sunet original (voce/text pe ecran), fără melodie aleasă. Fără comen
 2. Captură din site-ul Glow Diary: titlul „Nu iau bani ca să spun că-mi place.” și textul despre produsele cumpărate cu banii ei, fără sponsorizări.
 3. Captură din Glow Diary, secțiunea „De ce Glow Diary?”: părerea ei începe după ce apasă „cumpără”; spune ce i-a plăcut, ce nu i-a plăcut și dacă l-ar mai cumpăra.
 4. Captură din Glow Diary: pagina produsului Supergoop Glowscreen SPF 30, cu sigiliul „Tested by Deea”, „Îl recumpăr”, cumpărat de la Sephora, 5 stele.
-5. Andreea zâmbește relaxată spre cameră. Pe imagine scrie: „Vrei să vezi ce am încercat până acum? Glow Diary — link în bio.”
+5. Andreea zâmbește relaxată spre cameră. Pe imagine scrie: „Vrei să vezi ce am încercat până acum și ce părere am despre fiecare? Glow Diary — link în bio.”
 
 ## Test argument (verdict → propoziția care îl justifică)
 - „Nu iau bani ca să spun că-mi place” → fraza de pe site, în slide 2 („Fără sponsorizări, fără produse primite gratuit pentru recenzie”).
