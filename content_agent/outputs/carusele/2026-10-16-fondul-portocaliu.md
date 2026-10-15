@@ -25,9 +25,9 @@
 
 ## Texte pe imagini
 1. **Copertă (generată, cu fața ei):** `Fondul care mi-a ieșit portocaliu.`
-2. **Ce s-a întâmplat.** Era fondul Clinique Even Better Refresh, nuanța CN 74 Beige. Pe pielea mea a ieșit portocaliu: nu semăna deloc cu tenul meu.
-3. **Descrierea nuanței.** Un magazin online descrie nuanța 74 Beige ca „medium, cool-neutral”, adică o nuanță medie, cu subton rece spre neutru. Poate nu subtonul (cald sau rece) a fost problema, ci cât de închisă era nuanța.
-4. **Ce am luat după.** Fondul Rare Beauty True to Myself, nuanța 2 Fair Warm. De la o nuanță medie am trecut la una deschisă. Îl folosesc și acum.
+2. **Ce s-a întâmplat.** Era fondul Clinique Even Better Refresh, nuanța CN 74 Beige. Pe pielea mea a ieșit portocaliu, o culoare care nu semăna deloc cu tenul meu.
+3. **Descrierea nuanței.** Un magazin online descrie nuanța 74 Beige ca „medium, cool-neutral”, adică o nuanță medie, cu subton neutru-rece, deci nu cald. Așa că poate nu subtonul a fost problema, ci cât de închisă era nuanța pentru pielea mea.
+4. **Ce am luat după.** Fondul Rare Beauty True to Myself, nuanța 2 Fair Warm. Da, în nume apare „Warm”, dar ce am schimbat mai ales e cât de deschisă e nuanța: de la una medie am trecut la una deschisă. Îl folosesc și acum și îmi merge bine.
 5. **Final (generată, cu fața ei):** „Ce fond ți-a ieșit ție portocaliu?”
 
 ## Instagram
@@ -57,8 +57,8 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 **Încarci:** nimic
 
 ```
-O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de lemn de tei foarte deschis, mat, cu perete crem-bej estompat în fundal și lumină naturală de fereastră, umbre moi. Fără mâini, fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Văzut ușor de sus, pe blat două dungi scurte de fond de ten lichid, întinse una lângă alta: una bej cu un ton clar portocaliu, cealaltă bej neutru; textura lichidă, fără recipiente. Dungile stau în treimea de jos; treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Ce s-a întâmplat." și dedesubt, mai subțire, mai mic: "Era fondul Clinique Even Better Refresh, nuanța CN 74 Beige. Pe pielea mea a ieșit portocaliu: nu semăna deloc cu tenul meu.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de lemn de tei foarte deschis, mat, cu perete crem-bej estompat în fundal și lumină naturală de fereastră, umbre moi. Fără mâini, fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Văzut ușor de sus, pe blat o singură dungă scurtă de fond de ten lichid, bej mediu-neutru, cu textură netedă; fără recipient; aceeași dungă ca în imaginea 3. Dunga stă în treimea de jos; treimea de sus rămâne liberă pentru text.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Ce s-a întâmplat." și dedesubt, mai subțire, mai mic: "Era fondul Clinique Even Better Refresh, nuanța CN 74 Beige. Pe pielea mea a ieșit portocaliu, o culoare care nu semăna deloc cu tenul meu.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 3
@@ -66,7 +66,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de lemn de tei foarte deschis, mat, cu perete crem-bej estompat în fundal și lumină naturală de fereastră, umbre moi. Fără mâini, fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Văzut ușor de sus, pe blat o singură dungă scurtă de fond de ten lichid, bej mediu-neutru, cu textură netedă; fără recipient. Dunga stă în treimea de jos; treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Descrierea nuanței." și dedesubt, mai subțire, mai mic: "Un magazin online descrie nuanța 74 Beige ca „medium, cool-neutral”, adică o nuanță medie, cu subton rece spre neutru. Poate nu subtonul (cald sau rece) a fost problema, ci cât de închisă era nuanța.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Descrierea nuanței." și dedesubt, mai subțire, mai mic: "Un magazin online descrie nuanța 74 Beige ca „medium, cool-neutral”, adică o nuanță medie, cu subton neutru-rece, deci nu cald. Așa că poate nu subtonul a fost problema, ci cât de închisă era nuanța pentru pielea mea.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 4
@@ -74,7 +74,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de lemn de tei foarte deschis, mat, cu perete crem-bej estompat în fundal și lumină naturală de fereastră, umbre moi. Fără mâini, fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Văzut ușor de sus, pe blat două dungi scurte de fond de ten lichid, una lângă alta: una bej mediu, una mai deschisă, bej deschis neutru; aceeași textură netedă; fără recipiente. Dungile stau în treimea de jos; treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Ce am luat după." și dedesubt, mai subțire, mai mic: "Fondul Rare Beauty True to Myself, nuanța 2 Fair Warm. De la o nuanță medie am trecut la una deschisă. Îl folosesc și acum.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Ce am luat după." și dedesubt, mai subțire, mai mic: "Fondul Rare Beauty True to Myself, nuanța 2 Fair Warm. Da, în nume apare „Warm”, dar ce am schimbat mai ales e cât de deschisă e nuanța: de la una medie am trecut la una deschisă. Îl folosesc și acum și îmi merge bine.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 5 (final)
@@ -88,15 +88,15 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ## Alt text
 1. Andreea, cu păr blond ondulat și bluză verde-mentă, privește spre cameră cu un zâmbet mic; pe imagine scrie „Fondul care mi-a ieșit portocaliu.”.
-2. Două dungi de fond de ten pe un blat deschis, una cu ton portocaliu; scrie că fondul Clinique Even Better Refresh, nuanța CN 74 Beige, a ieșit portocaliu pe pielea ei și că nu semăna deloc cu tenul ei.
+2. O dungă de fond de ten bej mediu pe un blat deschis; scrie că fondul Clinique Even Better Refresh, nuanța CN 74 Beige, a ieșit portocaliu pe pielea ei, o culoare care nu semăna deloc cu tenul ei.
 3. O dungă de fond de ten bej mediu pe un blat deschis; scrie că un magazin online descrie nuanța 74 Beige ca „medium, cool-neutral” și că poate problema a fost cât de închisă era nuanța.
-4. Două dungi de fond, una medie și una mai deschisă, pe un blat deschis; scrie că a luat Rare Beauty True to Myself, nuanța 2 Fair Warm, o nuanță deschisă, pe care o folosește și acum.
+4. Două dungi de fond, una medie și una mai deschisă, pe un blat deschis; scrie că a luat Rare Beauty True to Myself, nuanța 2 Fair Warm, o nuanță deschisă, pe care o folosește și acum și îi merge bine.
 5. Andreea zâmbește relaxată spre cameră; scrie „Ce fond ți-a ieșit ție portocaliu?”
 
 ## Test argument (verdict → propoziția care îl justifică)
 - „Mi-a ieșit portocaliu” → cuvintele ei din `produse_incercate.md` (slide 2).
 - „Poate a fost adâncimea” → descrierea magazinului (slide 3) + saltul de la o nuanță medie la Fair (slide 4); formulat cu „poate”, ca ipoteză.
-- „Îl folosesc și acum” → `produse_incercate.md` (2 Fair Warm, alternat cu MUP, 02.10) (slide 4).
+- „Îl folosesc și acum și îmi merge bine” → `produse_incercate.md` l. 252 și 254 (2 Fair Warm, alternat cu MUP, 02.10; «acum îi merge») (slide 4).
 
 ## Rolul fiecărei informații
 | Slide | Informația | Rol | Sursa |
@@ -107,4 +107,4 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 | 4 | Rare Beauty 2 Fair Warm, de la medie la deschisă, «îl folosesc și acum» | Soluția | `produse_incercate.md` |
 | 5 | întrebare către cititoare | CTA | plan 16.10 |
 
-**Nota:** imaginile 2–4 sunt ilustrații generice cu dungi de fond (nu pielea ei și nu produsele); dungile portocalii nu sunt «înainte/după» al ei.
+**Nota:** imaginile 2–4 sunt ilustrații generice cu dungi de fond (nu pielea ei și nu produsele); nicio imagine nu arată portocaliu: culoarea apare doar în text.
