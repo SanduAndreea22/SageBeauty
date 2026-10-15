@@ -1,5 +1,20 @@
 # Corector logică — „Fondul care mi-a ieșit portocaliu” (carusel 16.10)
 
+## REVERIFICARE (a doua și ultima trecere) — **CLAR → GATA DE GENERAT**
+
+Recitit fișierul după reparații, slide cu slide, ca un străin:
+1. **Slide 2** („…a ieșit portocaliu, o culoare care nu semăna deloc cu tenul meu”): pronumele ambiguu e rezolvat („o culoare”); „nu semăna deloc” rămâne aproape de nota ei („nu avea nicio legătură”), același sens ✓.
+2. **Slide 3**: „deci nu cald” pregătește ipoteza; „neutru-rece” păstrează sensul lui „cool-neutral”; „poate… pentru pielea mea” = ipoteză marcată, nu fapt; subtonul ei nu e afirmat ✓. Sursa „deci NU e nuanță caldă”: produse_incercate l. 249.
+3. **Slide 4**: „îmi merge bine” închide povestea (sursă: „acum îi merge”, l. 254; „bine” e ușoară întărire, în sensul notei, acceptată); „Warm” e explicat fără să spună nimic despre subtonul ei; „de la una medie la una deschisă” = l. 254 ✓. Nota: „Da, în nume apare „Warm”…” se citește natural ca recunoaștere a unei obiecții evidente; nu o cer schimbată.
+4. **Imagini**: imaginea 2 = aceeași dungă ca 3 (fără portocaliu), imaginea 4 cu medie + deschisă = consecventă cu textul; nicio contradicție imagine ↔ text ✓. Alt text 2, 3, 4 coerente cu slide-urile. (Alt text 3 omite „pentru pielea ei” din ipoteză; e rezumat, nu contrazice slide-ul și nu e defect de logică; dacă vrei aliniere perfectă: „…poate problema a fost cât de închisă era nuanța pentru pielea ei”.)
+5. **Caption IG / TikTok / hashtag-uri**: neschimbate, coerente cu slide-urile; caption IG cu două nume de produse într-o frază: de acord cu orchestratorul că nu e o listă (verificare.md §5b-IG cere produsele în prima frază); eventualul conflict cu §2 îl decide paznicul, nu e problemă de logică.
+6. Hook ↔ ultim slide ✓; „și ce?” ✓ (ipoteza din slide 3 + „îmi merge” din slide 4 + întrebarea din slide 5); fără promisiuni absolute ✓; BLOCANT: niciunul.
+
+Lista exactă de puncte rămase de reparat: **niciunul**. Reguli verificate: toate ✓ (cele ✗ din prima trecere — GRESELI 1, imagine ↔ text, pronume — sunt acum ✓).
+
+---
+# Raportul primei treceri (păstrat)
+
 **Verdict: NECLAR → DE REPARAT** (5 defecte, toate reparabile de echipă; **niciun BLOCANT**, niciun conflict de reguli).
 
 Citit ca un străin care vede caruselul prima oară, firul 1→5 are început și final bune, dar are două goluri (slide 3: nu se spune de ce am ajunge la „subton”; slide 4: nu se spune niciodată că fondul nou „merge”) și o contradicție între imagini (slide 2 vs slide 3).

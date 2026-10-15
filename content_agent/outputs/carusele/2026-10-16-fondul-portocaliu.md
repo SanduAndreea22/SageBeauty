@@ -89,7 +89,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 ## Alt text
 1. Andreea, cu păr blond ondulat și bluză verde-mentă, privește spre cameră cu un zâmbet mic; pe imagine scrie „Fondul care mi-a ieșit portocaliu.”.
 2. O dungă de fond de ten bej mediu pe un blat deschis; scrie că fondul Clinique Even Better Refresh, nuanța CN 74 Beige, a ieșit portocaliu pe pielea ei, o culoare care nu semăna deloc cu tenul ei.
-3. O dungă de fond de ten bej mediu pe un blat deschis; scrie că un magazin online descrie nuanța 74 Beige ca „medium, cool-neutral” și că poate problema a fost cât de închisă era nuanța.
+3. O dungă de fond de ten bej mediu pe un blat deschis; scrie că un magazin online descrie nuanța 74 Beige ca „medium, cool-neutral” și că poate problema a fost cât de închisă era nuanța pentru pielea ei.
 4. Două dungi de fond, una medie și una mai deschisă, pe un blat deschis; scrie că a luat Rare Beauty True to Myself, nuanța 2 Fair Warm, o nuanță deschisă, pe care o folosește și acum și îi merge bine.
 5. Andreea zâmbește relaxată spre cameră; scrie „Ce fond ți-a ieșit ție portocaliu?”
 
