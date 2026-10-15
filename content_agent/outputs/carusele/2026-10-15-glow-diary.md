@@ -65,11 +65,20 @@ Caption (o frază): Glow Diary e jurnalul meu de beauty, în care scriu sincer c
 Fraza de trimitere: —  (link-ul e în bio; pe ultimul slide scrie deja)
 Hashtag-uri: #makeup #beautyromania #reviewuri #glowdiary #makeupromania
 
-## TikTok (photo mode, aceleași 5 imagini)
+## TikTok (photo mode; aceleași imagini ca pe Instagram, dar cu imaginea 5 în varianta fără Instagram)
 Titlu: Jurnal de beauty: nimeni nu mă plătește să spun că-mi place.
-Caption: La fiecare produs din Glow Diary îți spun ce notă îi dau și dacă l-aș mai cumpăra. Link-ul e în bio-ul meu de pe Instagram.
+Caption: La fiecare produs din Glow Diary îți spun ce notă îi dau și dacă l-aș mai cumpăra.
 Hashtag-uri: #makeup #beautyromania #reviewuri #glowdiary
 Sunet: melodie propusă `[DE APROBAT]`: „Sunday Morning” – Maroon 5 (calmă, nefolosită până acum la nicio postare; existența o verifici tu în aplicație), volum mic, să nu acopere lectura slide-urilor; alternativă: sunet original dacă vrei să promovezi. Fără comentariu fixat.
+
+### Imaginea 5 — varianta pentru TikTok (fără mențiunea Instagram)
+**Încarci:** `andreea-referinta-fata.jpg`
+
+```
+Păstrează exact trăsăturile femeii din fotografia de referință încărcată. Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din poză DOAR fața și părul; ignoră bluza și fundalul din poză.
+O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Cadru mediu, de la talie în sus: aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, așezată relaxat, cu capul ușor înclinat, privind spre cameră cu un zâmbet cald, complice. Poartă o bluză din bumbac albastru-petrol, cu decolteu rotund. Machiaj discret, natural, fără eyeliner, gene cu puțină mascara, buze în culoarea lor naturală. Piele reală: pori vizibili, mici imperfecțiuni, ușoară asimetrie, fără aspect airbrushed sau plastic. Nu ține nimic în mână, niciun produs în cadru. Lumină naturală de fereastră, din stânga, umbre moi. Fundal: perete neted, crem-bej, mat, fără obiecte. Tonuri: crem-bej, albastru-petrol, accent terracotta la text.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "Vrei să vezi ce am încercat până acum și ce părere am despre fiecare?" Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
+```
 
 ## Alt text
 1. Andreea, cu păr blond ondulat și bluză albastru-petrol, privește spre cameră și zâmbește ușor. Pe imagine scrie: „Mi-am făcut un jurnal de beauty în care nimeni nu mă plătește să spun că-mi place.”
