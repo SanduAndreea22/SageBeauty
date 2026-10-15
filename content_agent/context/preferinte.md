@@ -411,3 +411,5 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 2026-10-15 — Andreea: lasă reclama de pe postarea cu fondul să ruleze; trimite captura cu rezultatele pe 16.10 (de cerut: afișări, vizite în profil, cost per vizită, audiența care a văzut-o).
 
 2026-10-15 — Andreea (după statisticile IG pe 30 de zile: 99 interacțiuni, 0 comentarii/salvări, urmăritori 846 net −10; «de 3 săptămâni nu s-a întâmplat nimic»): rămânem pe planul actual încă 2 săptămâni (până ~29.10), fără schimbare de direcție. Retro și decizie la 22.10 (după rezultatele de la 48h): dacă urmăritorii/interacțiunile nu se mișcă, schimbăm direcția; TikTok pe primul loc rămâne o opțiune de propus atunci, nu decisă acum.
+
+2026-10-15 — Andreea: «Vreau să nu mai faceți aceste greșeli» → cauze analizate (cerut date deja salvate, afirmație citită ca întrebare, întrebări repetate, răspunsuri lungi); propuse și aprobate de ea («da»): GRESELI 18 (cauți înainte să ceri), 19 (citești ce spune), 20 (nu repeți întrebări), 21 (scurt întâi). Aplicate în `GRESELI-CARE-NU-SE-REPETA.md`.
