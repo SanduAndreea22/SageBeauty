@@ -28,7 +28,7 @@
 4. **Cum ajungi la un efect natural.** Pui puțin produs, construiești culoarea treptat și scuturi surplusul de pe pensulă. Aplici pe „mărul” obrazului și tragi spre tâmple, departe de nas, apoi estompezi marginile.
 5. **Prea intens sau nu se vede?** Dacă iese prea intens, estompezi cu o pensulă curată sau pui un strat subțire de pudră translucidă. Dacă nu se vede, poate formula e prea transparentă, nuanța e prea pală pentru pielea ta sau fondul de ten e foarte pudrat și mat: încearcă o nuanță mai intensă sau un blush mai pigmentat, pe care îl aplici treptat, la lumină naturală.
 6. **Alegerea nuanței.** Ca punct de plecare, ghidurile recomandă piersica și coralul pentru subton cald, rozul și liliacul pentru subton rece, iar nuanțele discrete pentru subton neutru. Încearcă puțin pe obraz, la lumină naturală.
-7. **Pe scurt.** 1. Alegi formula după ten și după fondul de ten. 2. Pui puțin produs și construiești treptat. 3. Aplici pe mărul obrazului, spre tâmple. 4. Testezi nuanța la lumină naturală.
+7. **Pe scurt.** 1. Alegi formula după tipul de ten și după fondul de ten. 2. Pui puțin produs și construiești treptat. 3. Aplici pe mărul obrazului, spre tâmple. 4. Testezi nuanța la lumină naturală.
 8. **Final (generată, cu fața ei):** „Tu ce formulă de blush preferi: cremă, lichid sau pudră?”
 
 ## Instagram
@@ -99,7 +99,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de travertin bej-roz, mat, liniștit, cu perete crem-bej estompat în fundal și lumină naturală de fereastră, umbre moi. Fără mâini, fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Pe blat, într-o parte, o pensulă de blush moale, fără logo, și un prosop mic crem împăturit. Atât. Elementele stau în treimea de jos; treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Pe scurt." și dedesubt, mai subțire, mai mic, patru rânduri numerotate: "1. Alegi formula după ten și după fondul de ten. 2. Pui puțin produs și construiești treptat. 3. Aplici pe mărul obrazului, spre tâmple. 4. Testezi nuanța la lumină naturală.". Nu scrie niciun alt cuvânt, cifră în afara celor patru numere, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Pe scurt." și dedesubt, mai subțire, mai mic, patru rânduri numerotate: "1. Alegi formula după tipul de ten și după fondul de ten. 2. Pui puțin produs și construiești treptat. 3. Aplici pe mărul obrazului, spre tâmple. 4. Testezi nuanța la lumină naturală.". Nu scrie niciun alt cuvânt, cifră în afara celor patru numere, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 8 (final)
