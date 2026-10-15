@@ -23,12 +23,12 @@
 
 ## Texte pe imagini
 1. **Copertă (generată, cu fața ei):** `Cum alegi un blush dacă vrei un efect natural?`
-2. **Formula contează.** Cremă: de obicei pentru ten uscat, dă un finish luminos și se dozează ușor. Lichid: de obicei pentru ten normal sau gras, se construiește în straturi, dar se supradozează ușor și se estompează doar cât e încă umed. Stick: se aplică la fel ca o cremă.
-3. **Și pudra.** Blush-ul pudră e de obicei pentru ten gras: are finish mat și ține mai bine, dar se poate depune în liniile fine pe pielea uscată. Multe ghiduri recomandă aceeași textură ca la baza de machiaj, adică cremă sau lichid peste fond lichid și pudră peste pudră. Sursele nu sunt de acord în toate detaliile, deci nu e o regulă fixă.
+2. **Formula contează.** Cremă: de obicei pentru ten uscat, dă un finish luminos și se dozează ușor. Lichid: de obicei pentru ten normal sau gras, se aplică treptat, în straturi, dar îți iese ușor prea mult și se estompează doar cât e încă proaspăt aplicat. Stick: se aplică la fel ca o cremă.
+3. **Și pudra.** Blush-ul pudră e de obicei pentru ten gras: are finish mat și ține mai bine, dar se poate aduna în liniile fine de pe pielea uscată. Multe ghiduri recomandă aceeași textură ca la fondul de ten: blush cremă sau lichid peste fond de ten lichid, iar blush pudră peste un machiaj pudrat. Nu e o regulă bătută în cuie: ghidurile nu spun toate la fel.
 4. **Cum ajungi la un efect natural.** Pui puțin produs, construiești culoarea treptat și scuturi surplusul de pe pensulă. Aplici pe „mărul” obrazului și tragi spre tâmple, departe de nas, apoi estompezi marginile.
-5. **Prea intens sau nu se vede?** Dacă iese prea intens, estompezi cu o pensulă curată sau pui un strat subțire de pudră translucidă. Dacă nu se vede, poate formula e prea transparentă, nuanța e prea pală pentru ton sau baza e foarte pudrată și mată: încearcă o nuanță mai saturată sau un produs mai pigmentat, construit treptat, la lumină naturală.
-6. **Alegerea nuanței.** Ca punct de plecare, ghidurile potrivesc piersica și coralul cu un subton cald, roz-ul și liliacul cu un subton rece, iar tonurile blânde cu un subton neutru. Testezi un strop pe obraz, la lumină naturală.
-7. **Pe scurt.** 1. Alegi formula după ten și după baza de machiaj. 2. Pui puțin produs și construiești treptat. 3. Aplici pe mărul obrazului, spre tâmple. 4. Testezi nuanța la lumină naturală.
+5. **Prea intens sau nu se vede?** Dacă iese prea intens, estompezi cu o pensulă curată sau pui un strat subțire de pudră translucidă. Dacă nu se vede, poate formula e prea transparentă, nuanța e prea pală pentru pielea ta sau fondul de ten e foarte pudrat și mat: încearcă o nuanță mai intensă sau un blush mai pigmentat, pe care îl aplici treptat, la lumină naturală.
+6. **Alegerea nuanței.** Ca punct de plecare, ghidurile recomandă piersica și coralul pentru subton cald, rozul și liliacul pentru subton rece, iar nuanțele discrete pentru subton neutru. Încearcă puțin pe obraz, la lumină naturală.
+7. **Pe scurt.** 1. Alegi formula după ten și după fondul de ten. 2. Pui puțin produs și construiești treptat. 3. Aplici pe mărul obrazului, spre tâmple. 4. Testezi nuanța la lumină naturală.
 8. **Final (generată, cu fața ei):** „Tu ce formulă de blush preferi: cremă, lichid sau pudră?”
 
 ## Instagram
@@ -59,7 +59,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de travertin bej-roz, mat, cu perete crem-bej estompat în fundal și lumină naturală de fereastră, umbre moi. Fără mâini, fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Văzut ușor de sus, pe blat trei urme scurte de blush, în rând, fiecare cu altă textură, în nuanțe de piersică-roz, fără recipiente: una cremoasă, moale, cu margini netede; una lichidă, translucidă, cu un luciu fin; una de tip stick, cremoasă și mată. Urmele stau în treimea de jos; treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Formula contează." și dedesubt, mai subțire, mai mic: "Cremă: de obicei pentru ten uscat, dă un finish luminos și se dozează ușor. Lichid: de obicei pentru ten normal sau gras, se construiește în straturi, dar se supradozează ușor și se estompează doar cât e încă umed. Stick: se aplică la fel ca o cremă.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Formula contează." și dedesubt, mai subțire, mai mic: "Cremă: de obicei pentru ten uscat, dă un finish luminos și se dozează ușor. Lichid: de obicei pentru ten normal sau gras, se aplică treptat, în straturi, dar îți iese ușor prea mult și se estompează doar cât e încă proaspăt aplicat. Stick: se aplică la fel ca o cremă.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 3
@@ -67,7 +67,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de travertin bej-roz, mat, cu perete crem-bej estompat în fundal și lumină naturală de fereastră, umbre moi. Fără mâini, fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Văzut ușor de sus, pe blat o urmă rotundă de blush pudră mat, în nuanță roz-piersică, cu o pensulă de blush cu păr moale, fără logo, pusă alături, cu puțină pudră rămasă pe perii. Pudra se vede fină, ușor prăfuită. Elementele stau în treimea de jos; treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Și pudra." și dedesubt, mai subțire, mai mic: "Blush-ul pudră e de obicei pentru ten gras: are finish mat și ține mai bine, dar se poate depune în liniile fine pe pielea uscată. Multe ghiduri recomandă aceeași textură ca la baza de machiaj, adică cremă sau lichid peste fond lichid și pudră peste pudră. Sursele nu sunt de acord în toate detaliile, deci nu e o regulă fixă.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Și pudra." și dedesubt, mai subțire, mai mic: "Blush-ul pudră e de obicei pentru ten gras: are finish mat și ține mai bine, dar se poate aduna în liniile fine de pe pielea uscată. Multe ghiduri recomandă aceeași textură ca la fondul de ten: blush cremă sau lichid peste fond de ten lichid, iar blush pudră peste un machiaj pudrat. Nu e o regulă bătută în cuie: ghidurile nu spun toate la fel.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 4
@@ -83,7 +83,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de travertin bej-roz, mat, cu perete crem-bej estompat în fundal și lumină naturală de fereastră, umbre moi. Fără mâini, fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Văzut ușor de sus, pe blat o pensulă curată, lată și pufoasă, fără logo, lângă un mic strop de pudră translucidă împrăștiată fin pe suprafață. Elementele stau în treimea de jos; treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Prea intens sau nu se vede?" și dedesubt, mai subțire, mai mic: "Dacă iese prea intens, estompezi cu o pensulă curată sau pui un strat subțire de pudră translucidă. Dacă nu se vede, poate formula e prea transparentă, nuanța e prea pală pentru ton sau baza e foarte pudrată și mată: încearcă o nuanță mai saturată sau un produs mai pigmentat, construit treptat, la lumină naturală.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Prea intens sau nu se vede?" și dedesubt, mai subțire, mai mic: "Dacă iese prea intens, estompezi cu o pensulă curată sau pui un strat subțire de pudră translucidă. Dacă nu se vede, poate formula e prea transparentă, nuanța e prea pală pentru pielea ta sau fondul de ten e foarte pudrat și mat: încearcă o nuanță mai intensă sau un blush mai pigmentat, pe care îl aplici treptat, la lumină naturală.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 6
@@ -91,7 +91,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de travertin bej-roz, mat, cu perete crem-bej estompat în fundal și lumină naturală de fereastră, umbre moi. Fără mâini, fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Văzut ușor de sus, pe blat patru urme scurte de blush, în rând, fără recipiente, în patru nuanțe diferite: piersică, coral, roz și liliac pal; aceeași textură cremoasă pe toate patru. Urmele stau în treimea de jos; treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Alegerea nuanței." și dedesubt, mai subțire, mai mic: "Ca punct de plecare, ghidurile potrivesc piersica și coralul cu un subton cald, roz-ul și liliacul cu un subton rece, iar tonurile blânde cu un subton neutru. Testezi un strop pe obraz, la lumină naturală.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Alegerea nuanței." și dedesubt, mai subțire, mai mic: "Ca punct de plecare, ghidurile recomandă piersica și coralul pentru subton cald, rozul și liliacul pentru subton rece, iar nuanțele discrete pentru subton neutru. Încearcă puțin pe obraz, la lumină naturală.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 7
@@ -99,7 +99,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de travertin bej-roz, mat, liniștit, cu perete crem-bej estompat în fundal și lumină naturală de fereastră, umbre moi. Fără mâini, fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Pe blat, într-o parte, o pensulă de blush moale, fără logo, și un prosop mic crem împăturit. Atât. Elementele stau în treimea de jos; treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Pe scurt." și dedesubt, mai subțire, mai mic, patru rânduri numerotate: "1. Alegi formula după ten și după baza de machiaj. 2. Pui puțin produs și construiești treptat. 3. Aplici pe mărul obrazului, spre tâmple. 4. Testezi nuanța la lumină naturală.". Nu scrie niciun alt cuvânt, cifră în afara celor patru numere, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Pe scurt." și dedesubt, mai subțire, mai mic, patru rânduri numerotate: "1. Alegi formula după ten și după fondul de ten. 2. Pui puțin produs și construiești treptat. 3. Aplici pe mărul obrazului, spre tâmple. 4. Testezi nuanța la lumină naturală.". Nu scrie niciun alt cuvânt, cifră în afara celor patru numere, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 8 (final)
@@ -113,12 +113,12 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ## Alt text
 1. Andreea, cu păr blond ondulat, bluză din satin șampanie și un blush natural pe obraz, zâmbește ușor spre cameră; pe imagine scrie „Cum alegi un blush dacă vrei un efect natural?”.
-2. Trei urme de blush de textură diferită (cremă, lichid, stick) pe un blat de travertin; scrie că formula contează: crema e de obicei pentru ten uscat, lichidul pentru ten normal sau gras, iar stickul se aplică ca o cremă.
-3. O urmă de blush pudră și o pensulă moale pe un blat de travertin; scrie despre blush-ul pudră, pentru ten gras, mat, și că multe ghiduri recomandă aceeași textură ca la baza de machiaj.
+2. Trei dâre de blush de textură diferită (cremă, lichid, stick) pe un blat de travertin; scrie că formula contează: crema e de obicei pentru ten uscat, lichidul pentru ten normal sau gras, iar stickul se aplică ca o cremă.
+3. O dâră de blush pudră și o pensulă moale pe un blat de travertin; scrie despre blush-ul pudră, pentru ten gras, mat, și că multe ghiduri recomandă aceeași textură ca la fondul de ten.
 4. Macro pe un obraz cu un blush roz-piersică difuz spre tâmplă; scrie cum ajungi la un efect natural: puțin produs, construit treptat, pe mărul obrazului spre tâmple, departe de nas, cu marginile estompate.
 5. O pensulă curată și puțină pudră translucidă pe un blat; scrie ce faci dacă blush-ul iese prea intens sau dacă nu se vede.
-6. Patru urme de blush în piersică, coral, roz și liliac pe un blat; scrie cum se alege nuanța, ca punct de plecare, după subton, și că o testezi pe obraz la lumină naturală.
-7. O pensulă de blush și un prosop crem pe un blat liniștit; scrie „Pe scurt” cu cele patru idei: formula, cantitatea, locul aplicării și testarea nuanței.
+6. Patru dâre de blush în piersică, coral, roz și liliac pe un blat; scrie cum se alege nuanța, ca punct de plecare, după subton, și că o testezi pe obraz la lumină naturală.
+7. O pensulă de blush și un prosop de culoare crem pe un blat liniștit; scrie „Pe scurt” cu cele patru idei: formula, cantitatea, locul aplicării și testarea nuanței.
 8. Andreea zâmbește relaxată spre cameră; scrie „Tu ce formulă de blush preferi: cremă, lichid sau pudră?”
 
 ## Test argument (verdict → propoziția care îl justifică)
