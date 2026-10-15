@@ -57,7 +57,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 **Încarci:** nimic
 
 ```
-O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de lemn de tei foarte deschis, mat, cu perete crem-bej estompat în fundal și lumină naturală de fereastră, umbre moi. Fără mâini, fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Văzut ușor de sus, pe blat o singură dungă scurtă de fond de ten lichid, bej mediu-neutru, cu textură netedă; fără recipient; aceeași dungă ca în imaginea 3. Dunga stă în treimea de jos; treimea de sus rămâne liberă pentru text.
+O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de lemn de tei foarte deschis, mat, cu perete crem-bej estompat în fundal și lumină naturală de fereastră, umbre moi. Fără mâini, fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Văzut ușor de sus, pe blat o singură dungă scurtă de fond de ten lichid, bej mediu-neutru, cu textură netedă; fără recipient. Dunga stă în treimea de jos; treimea de sus rămâne liberă pentru text.
 Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Ce s-a întâmplat." și dedesubt, mai subțire, mai mic: "Era fondul Clinique Even Better Refresh, nuanța CN 74 Beige. Pe pielea mea a ieșit portocaliu, o culoare care nu semăna deloc cu tenul meu.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
