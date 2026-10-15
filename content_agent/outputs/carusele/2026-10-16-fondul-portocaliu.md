@@ -14,6 +14,8 @@
 3. **Concluzia:** poate n-a fost vorba de «cald» sau «rece», ci de cât de închisă era nuanța; o întreb pe cititoare dacă i s-a întâmplat și ei.
 
 ## Variante de hook (min. 5; directorul alege)
+**ALES de director (15.10, aviz DA): varianta 1, neschimbată** — „Fondul care mi-a ieșit portocaliu.” (raport: `_verificari/2026-10-16-fondul-portocaliu.director.md`).
+
 1. „Fondul care mi-a ieșit portocaliu.” *(Detaliu concret)*
 2. „Ți-a ieșit vreodată fondul portocaliu pe față?” *(Identificare)*
 3. „Fondul mi-a ieșit portocaliu. Poate nu din cauza subtonului.” *(Curiozitate)*
@@ -22,19 +24,19 @@
 6. „Am schimbat o nuanță și fondul nu mai iese portocaliu.” *(Curiozitate; de la Clinique CN 74 la Rare Beauty 2 Fair Warm)*
 
 ## Texte pe imagini
-1. **Copertă (generată, cu fața ei):** `{HOOK ales de director}`
-2. **Ce s-a întâmplat.** Fondul Clinique Even Better Refresh, nuanța CN 74 Beige, mi-a ieșit portocaliu pe piele. Nu avea nicio legătură cu tenul meu.
+1. **Copertă (generată, cu fața ei):** `Fondul care mi-a ieșit portocaliu.`
+2. **Ce s-a întâmplat.** Era Clinique Even Better Refresh, nuanța CN 74 Beige. Pe pielea mea a ieșit portocaliu: nu avea nicio legătură cu tenul meu.
 3. **Ce spune descrierea.** Un magazin online descrie nuanța 74 Beige ca „medium, cool-neutral”, adică o nuanță de adâncime medie, cu subton rece-neutru. Poate n-a fost vorba de „cald” sau „rece”, ci de cât de închisă era nuanța.
 4. **Ce am luat după.** Fondul Rare Beauty True to Myself, nuanța 2 Fair Warm. De la o nuanță medie am trecut la una Fair. Acum îmi merge.
-5. **Final (generată, cu fața ei):** „Ți s-a întâmplat și ție ca un fond să-ți iasă portocaliu?”
+5. **Final (generată, cu fața ei):** „Ce fond ți-a ieșit ție portocaliu?”
 
 ## Instagram
-Caption (o frază): Fondul Clinique Even Better Refresh CN 74 Beige mi-a ieșit portocaliu pe piele, iar după el am trecut la Rare Beauty 2 Fair Warm, care mi se potrivește 🤍
+Caption (o frază): Fondul Clinique Even Better Refresh CN 74 Beige mi-a ieșit portocaliu pe piele, iar după el am trecut la Rare Beauty 2 Fair Warm, care îmi merge 🤍
 Hashtag-uri: #fonddeten #makeupromania #makeupreviews #nuantafond #beautyromania
 
 ## TikTok (photo mode, aceleași 5 imagini)
 Titlu: Fondul care mi-a ieșit portocaliu 🧡
-Caption: Clinique CN 74 Beige mi-a ieșit portocaliu pe piele, iar Rare Beauty 2 Fair Warm mi se potrivește. Ție ți s-a întâmplat?
+Caption: Clinique CN 74 Beige mi-a ieșit portocaliu pe piele, iar Rare Beauty 2 Fair Warm îmi merge. Ție ce fond ți-a ieșit portocaliu?
 Hashtag-uri: #fonddeten #makeupromania #makeupreviews #nuantafond
 Sunet: melodie propusă `[DE APROBAT]`: „Banana Pancakes” – Jack Johnson (calmă, nefolosită până acum la nicio postare; existența o verifici tu în aplicație), volum mic, să nu acopere lectura slide-urilor; alternativă: sunet original dacă vrei să promovezi. Fără comentariu fixat.
 
@@ -48,7 +50,7 @@ Sunet: melodie propusă `[DE APROBAT]`: „Banana Pancakes” – Jack Johnson (
 ```
 Păstrează exact trăsăturile femeii din fotografia de referință încărcată. Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din poză DOAR fața și părul; ignoră bluza și fundalul din poză.
 O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Prim-plan de la piept în sus: aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, privire directă spre obiectiv, o sprânceană foarte ușor ridicată, un zâmbet mic, ca și cum își amintește ceva. Poartă o bluză din bumbac verde-mentă pastel, cu decolteu rotund. Machiaj discret, natural, fără eyeliner, gene cu puțină mascara, buze în culoarea lor naturală; fața cu aspect natural, fără fond de ten vizibil colorat. Piele reală: pori vizibili, mici imperfecțiuni, ușoară asimetrie, fără aspect airbrushed sau plastic. Nu ține nimic în mână, niciun produs în cadru. Lumină naturală de fereastră, din stânga, umbre moi. Fundal: perete neted, crem-bej, mat, fără obiecte. Tonuri: crem-bej, verde-mentă, accent terracotta la text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "{HOOK ales de director}". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "Fondul care mi-a ieșit portocaliu.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
 ```
 
 ### Imaginea 2
@@ -56,7 +58,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ```
 O singură imagine verticală 4:5, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI. Un blat de lemn de tei foarte deschis, mat, cu perete crem-bej estompat în fundal și lumină naturală de fereastră, umbre moi. Fără mâini, fără ambalaje, fără mărci, logo-uri, coduri sau alt text în afara celui cerut. Văzut ușor de sus, pe blat două dungi scurte de fond de ten lichid, întinse una lângă alta: una bej cu un ton clar portocaliu, cealaltă bej neutru; textura lichidă, fără recipiente. Dungile stau în treimea de jos; treimea de sus rămâne liberă pentru text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Ce s-a întâmplat." și dedesubt, mai subțire, mai mic: "Fondul Clinique Even Better Refresh, nuanța CN 74 Beige, mi-a ieșit portocaliu pe piele. Nu avea nicio legătură cu tenul meu.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif, maro-roșcat închis: în treimea de sus, aliniat la stânga, îngroșat, mare: "Ce s-a întâmplat." și dedesubt, mai subțire, mai mic: "Era Clinique Even Better Refresh, nuanța CN 74 Beige. Pe pielea mea a ieșit portocaliu: nu avea nicio legătură cu tenul meu.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 3
@@ -81,15 +83,15 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 ```
 Păstrează exact trăsăturile femeii din fotografia de referință încărcată. Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din poză DOAR fața și părul; ignoră bluza și fundalul din poză.
 O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Cadru mediu, de la talie în sus: aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, așezată relaxat, cu capul ușor înclinat, privind spre cameră cu un zâmbet cald, complice. Poartă o bluză din bumbac verde-mentă pastel, cu decolteu rotund. Machiaj discret, natural, fără eyeliner, gene cu puțină mascara, buze în culoarea lor naturală. Piele reală: pori vizibili, mici imperfecțiuni, ușoară asimetrie, fără aspect airbrushed sau plastic. Nu ține nimic în mână, niciun produs în cadru. Lumină naturală de fereastră, din stânga, umbre moi. Fundal: perete neted, crem-bej, mat, fără obiecte. Tonuri: crem-bej, verde-mentă, accent terracotta la text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "Ți s-a întâmplat și ție ca un fond să-ți iasă portocaliu?". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "Ce fond ți-a ieșit ție portocaliu?". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
 ```
 
 ## Alt text
-1. Andreea, cu păr blond ondulat și bluză verde-mentă, privește spre cameră cu un zâmbet mic; pe imagine scrie hook-ul ales.
-2. Două dungi de fond de ten pe un blat deschis, una cu ton portocaliu; scrie că fondul Clinique Even Better Refresh, nuanța CN 74 Beige, i-a ieșit portocaliu pe piele.
+1. Andreea, cu păr blond ondulat și bluză verde-mentă, privește spre cameră cu un zâmbet mic; pe imagine scrie „Fondul care mi-a ieșit portocaliu.”.
+2. Două dungi de fond de ten pe un blat deschis, una cu ton portocaliu; scrie că fondul Clinique Even Better Refresh, nuanța CN 74 Beige, a ieșit portocaliu pe pielea ei.
 3. O dungă de fond de ten bej mediu pe un blat deschis; scrie că un magazin online descrie nuanța 74 Beige ca „medium, cool-neutral” și că poate problema a fost cât de închisă era nuanța.
 4. Două dungi de fond, una medie și una mai deschisă, pe un blat deschis; scrie că a luat Rare Beauty True to Myself, nuanța 2 Fair Warm, și că acum îi merge.
-5. Andreea zâmbește relaxată spre cameră; scrie „Ți s-a întâmplat și ție ca un fond să-ți iasă portocaliu?”
+5. Andreea zâmbește relaxată spre cameră; scrie „Ce fond ți-a ieșit ție portocaliu?”
 
 ## Test argument (verdict → propoziția care îl justifică)
 - „Mi-a ieșit portocaliu” → cuvintele ei din `produse_incercate.md` (slide 2).
