@@ -12,6 +12,8 @@
 3. **Concluzia:** un mini-ghid pe care cineva îl poate salva pentru următoarea sesiune de shopping, încheiat cu întrebarea ce formulă preferă.
 
 ## Variante de hook (min. 5; directorul alege; la educațional doar tipuri fără experiența ei)
+**ALES de director (15.10, aviz DA, cu condiția verificării primerului la 48h pe 16.10): varianta 1, neschimbată** — „Cum alegi un blush dacă vrei un efect natural?” (raport: `_verificari/2026-10-17-cum-alegi-blush.director.md`).
+
 1. „Cum alegi un blush dacă vrei un efect natural?” *(Adresare directă; titlul propus de Andreea)*
 2. „Blush-ul iese prea intens sau nu se vede deloc: de ce se întâmplă.” *(Curiozitate)*
 3. „Înainte să-ți iei un blush, uită-te la formulă, nu doar la culoare.” *(Înainte să faci X, citește asta)*
@@ -20,7 +22,7 @@
 6. „Blush-ul nu trebuie să se vadă de la distanță: iată cum îl alegi.” *(Mit contrazis)*
 
 ## Texte pe imagini
-1. **Copertă (generată, cu fața ei):** `{HOOK ales de director}`
+1. **Copertă (generată, cu fața ei):** `Cum alegi un blush dacă vrei un efect natural?`
 2. **Formula contează.** Cremă: de obicei pentru ten uscat, dă un finish luminos și se dozează ușor. Lichid: de obicei pentru ten normal sau gras, se construiește în straturi, dar se supradozează ușor și se estompează doar cât e încă umed. Stick: se aplică la fel ca o cremă.
 3. **Și pudra.** Blush-ul pudră e de obicei pentru ten gras: are finish mat și ține mai bine, dar se poate depune în liniile fine pe pielea uscată. Multe ghiduri recomandă aceeași textură ca la baza de machiaj, adică cremă sau lichid peste fond lichid și pudră peste pudră. Sursele nu sunt de acord în toate detaliile, deci nu e o regulă fixă.
 4. **Cum ajungi la un efect natural.** Pui puțin produs, construiești culoarea treptat și scuturi surplusul de pe pensulă. Aplici pe „mărul” obrazului și tragi spre tâmple, departe de nas, apoi estompezi marginile.
@@ -49,7 +51,7 @@ Sunet: melodie propusă `[DE APROBAT]`: „Beyond” – Leon Bridges (calmă, n
 ```
 Păstrează exact trăsăturile femeii din fotografia de referință încărcată. Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din poză DOAR fața și părul; ignoră bluza și fundalul din poză.
 O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Prim-plan de la piept în sus: aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, privire directă spre obiectiv, un zâmbet mic. Poartă o bluză din satin culoarea șampaniei, cu decolteu în V mic. Machiaj discret, natural, fără eyeliner, gene cu puțină mascara, buze în culoarea lor naturală, cu un blush roz-piersică foarte natural, difuz, pe mărul obrazului. Piele reală: pori vizibili, mici imperfecțiuni, ușoară asimetrie, fără aspect airbrushed sau plastic. Nu ține nimic în mână, niciun produs în cadru. Lumină naturală de fereastră, din stânga, umbre moi. Fundal: perete neted, crem-bej, mat, fără obiecte. Tonuri: crem-bej, șampanie, roz-piersică, accent terracotta la text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "{HOOK ales de director}". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "Cum alegi un blush dacă vrei un efect natural?". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
 ```
 
 ### Imaginea 2
@@ -110,7 +112,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 ```
 
 ## Alt text
-1. Andreea, cu păr blond ondulat, bluză din satin șampanie și un blush natural pe obraz, zâmbește ușor spre cameră; pe imagine scrie hook-ul ales.
+1. Andreea, cu păr blond ondulat, bluză din satin șampanie și un blush natural pe obraz, zâmbește ușor spre cameră; pe imagine scrie „Cum alegi un blush dacă vrei un efect natural?”.
 2. Trei urme de blush de textură diferită (cremă, lichid, stick) pe un blat de travertin; scrie că formula contează: crema e de obicei pentru ten uscat, lichidul pentru ten normal sau gras, iar stickul se aplică ca o cremă.
 3. O urmă de blush pudră și o pensulă moale pe un blat de travertin; scrie despre blush-ul pudră, pentru ten gras, mat, și că multe ghiduri recomandă aceeași textură ca la baza de machiaj.
 4. Macro pe un obraz cu un blush roz-piersică difuz spre tâmplă; scrie cum ajungi la un efect natural: puțin produs, construit treptat, pe mărul obrazului spre tâmple, departe de nas, cu marginile estompate.
