@@ -156,3 +156,7 @@ Referință: un carusel «Loose VS Compact VS Finishing Powder» (4 slide-uri) a
 - **Atenție la imagini:** textul de pe produs (ambalaj) nu iese exact în ChatGPT (`reguli_imagini.md` §3); beneficiile scurte din dreapta se pot cere în prompt, dar fiecare slide se verifică litera cu litera.
 **Precizare Andreea, 14.10 («e un exemplu… nu vreau identic»):** modelul de mai sus e doar inspirație pentru ideea generală (o poză-copertă clară, un slide per produs, câteva beneficii scurte și un «pentru ce e bun»). Designul nostru se face cu paleta ei (profil §7: warm nude, powder pink, peach, terracotta), cu propriul aspect și propriile formulări; nu se copiază culorile, fonturile, aranjarea sau textele exemplului.
 
+
+## Story — sondaj Pink / Orange / Brown (draft gata, 15.10)
+- **Postăm când avem urmăritoare** (Andreea, 15.10: „nu vor răspunde nimeni”; momentan nu are urmăritoare fete). Până atunci nu se postează și nu intră în planuri.
+- Draft: `outputs/stories/2026-10-15-pink-orange-brown-sondaj.md` (5 frame-uri + fundal 9:16). Legat de caruselul „Ce fată ești?” (cutii).

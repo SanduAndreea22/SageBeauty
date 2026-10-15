@@ -1,5 +1,7 @@
 # Stories Instagram — sondaj „Pink Girl, Orange Girl, Brown Girl” (cerut de Andreea, 15.10.2026)
 
+> **STATUS (Andreea, 15.10): postăm când avem urmăritoare.** Draft păstrat, nu se postează acum.
+
 > Cerere explicită de Stories (profil §8: Stories doar la cererea ei). Idee pornită de la un răspuns ChatGPT lipit de ea; textele sunt rescrise în română (doar numele rămân în engleză), fără imaginile de pe site-uri din răspuns. Stickerul Poll din Instagram are DOAR 2 variante, deci trei dueluri.
 > Publicul urmăritorilor IG (30 de zile): 84,7% bărbați, 15,7% India; rezultatul e un joc, nu o dovadă despre publicul-țintă. Ore bune: 18:00–21:00 (luni, duminică, miercuri). Textul și stickerele se pun în aplicația Instagram, deci pe imagini nu se scrie nimic.
 
