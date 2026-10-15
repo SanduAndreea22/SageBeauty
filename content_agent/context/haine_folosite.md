@@ -25,6 +25,7 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 13.10 | Primer educațional (draft) | bluză fină tricotată verde smarald închis, decolteu rotund (copertă + slide 9) |
 | 15.10 | Glow Diary (imagini primite 14.10) | bluză din bumbac albastru-petrol, decolteu rotund (copertă + slide 5); jeans albaștri (apar la marginea de jos, slide 5, neceruți în prompt) |
 | 16.10 | Fondul care mi-a ieșit portocaliu (draft) | bluză din bumbac verde-mentă pastel, decolteu rotund (copertă + slide 5) |
+| 17.10 | Cum îți alegi blush-ul (draft) | bluză din satin culoarea șampaniei, decolteu în V mic (copertă + slide 8) |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
 Lista de culori „încă nefolosite” nu se mai ține aici (toate cele propuse au fost luate). **Luate:** verde smarald închis (13.10), gri-albăstrui (07.10), corai-somon (08.10), denim albastru mediu (06.10), lila-lavandă pudrat, albastru-cer, negru simplu (01.10), kaki/măsliniu (02.10), roșu-cărămiziu (05.10). La alegere: citești tabelul de mai sus și alegi o haină și o culoare care nu apar. (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
