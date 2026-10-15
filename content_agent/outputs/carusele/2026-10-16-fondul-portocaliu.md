@@ -36,7 +36,7 @@ Hashtag-uri: #fonddeten #makeupromania #makeupreviews #nuantafond #beautyromania
 
 ## TikTok (photo mode, aceleași 5 imagini)
 Titlu: Fondul care mi-a ieșit portocaliu 🧡
-Caption: Fondul Clinique CN 74 Beige mi-a ieșit portocaliu pe piele, iar Rare Beauty 2 Fair Warm îl folosesc și acum. Ție ce fond ți-a ieșit portocaliu?
+Caption: Fondul Clinique CN 74 Beige mi-a ieșit portocaliu pe piele, iar fondul Rare Beauty 2 Fair Warm îl folosesc și acum. Ție ce fond ți-a ieșit portocaliu?
 Hashtag-uri: #fonddeten #makeupromania #makeupreviews #nuantafond
 Sunet: melodie propusă `[DE APROBAT]`: „Banana Pancakes” – Jack Johnson (calmă, nefolosită până acum la nicio postare; existența o verifici tu în aplicație), volum mic, să nu acopere lectura slide-urilor; alternativă: sunet original dacă vrei să promovezi. Fără comentariu fixat.
 
@@ -88,7 +88,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă), font
 
 ## Alt text
 1. Andreea, cu păr blond ondulat și bluză verde-mentă, privește spre cameră cu un zâmbet mic; pe imagine scrie „Fondul care mi-a ieșit portocaliu.”.
-2. Două dungi de fond de ten pe un blat deschis, una cu ton portocaliu; scrie că fondul Clinique Even Better Refresh, nuanța CN 74 Beige, a ieșit portocaliu pe pielea ei, nu semăna deloc cu tenul ei.
+2. Două dungi de fond de ten pe un blat deschis, una cu ton portocaliu; scrie că fondul Clinique Even Better Refresh, nuanța CN 74 Beige, a ieșit portocaliu pe pielea ei și că nu semăna deloc cu tenul ei.
 3. O dungă de fond de ten bej mediu pe un blat deschis; scrie că un magazin online descrie nuanța 74 Beige ca „medium, cool-neutral” și că poate problema a fost cât de închisă era nuanța.
 4. Două dungi de fond, una medie și una mai deschisă, pe un blat deschis; scrie că a luat Rare Beauty True to Myself, nuanța 2 Fair Warm, o nuanță deschisă, pe care o folosește și acum.
 5. Andreea zâmbește relaxată spre cameră; scrie „Ce fond ți-a ieșit ție portocaliu?”
