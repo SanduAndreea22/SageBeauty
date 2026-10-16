@@ -81,3 +81,12 @@ Pe 2–4 nu există ambalaje, deci nu există scris mic de produs. Singurul „s
 Citit integral: `GRESELI-CARE-NU-SE-REPETA.md`, `CLAUDE.md` (content_agent), `verificare.md`, `context/reguli_imagini.md`, `outputs/carusele/2026-10-16-fondul-portocaliu.md`, cele 5 imagini `slide-1.png … slide-5.png`, `knowledge/poze/andreea-referinta-fata.jpg` (toate citite ca imagini).
 Necitit: `context/preferinte.md` (jurnal, neobligatoriu), `context/instagram_brand_strategy_profile.md`, `context/identitate_vizuala.md`, `context/haine_folosite.md`, `context/limba_romana_beauty.md`, `knowledge/produse_incercate.md`, fișa `.claude/agents/verificator-imagini.md` (am urmat fișa din mesajul de sarcină). Nu au fost necesare pentru verificarea imaginilor (textul exact vine din fișierul carusel, regulile din `reguli_imagini.md` §5); nu am verificat registrul de haine și nici faptele din text (sarcina lui `verificator-fapte`).
 Verificare completă pentru imagini: da, în limitele de mai sus (diacritice la zoom mare, proporții aproximative). Niciun BLOCANT.
+
+---
+## CORECTURĂ (orchestrator, 16.10, după observația Andreei, verificare cu decupaj mărit 2x pe toate textele)
+- **Slide 4, titlul: «Ce am luat după.» a ieșit «Ce am luat dupâ.» (â cu circumflex în loc de ă). DE REFĂCUT.** Raportul de mai sus (BUN) a greșit: diacriticele au fost judecate pe imaginea redusă, fără mărire (limită declarată în raport), iar orchestratorul a transmis «BUN» fără să mărească.
+- Slide 1, 2, 3 și corpul slide-ului 4: diacritice corecte (ă, â, î, ș, ț).
+- Slide 5: literele sunt corecte, dar virgulele de la ș/ț din primul rând cad în al doilea rând și par accente peste «ție» și «?» (interlinie prea mică) — de refăcut dacă deranjează.
+- Slide 3 și 4: textul coboară la ~37% din înălțime (peste o treime); la slide 4 «2 Fair Warm» e rupt pe două rânduri.
+- Linii de adăugat în prompt, slide 4: «Titlul exact: „Ce am luat după.” — litera din „după” este ă (semn rotunjit, ca o cupă), NU â (nu accent circumflex).» + «Textul mic trebuie să se termine înainte de 33% din înălțime; nu rupe „2 Fair Warm” pe două rânduri; nu schimba niciun cuvânt.»
+- De acum: orchestratorul decupează și mărește textele imaginilor primite (≥2x) înainte să spună «BUN».
