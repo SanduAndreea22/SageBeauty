@@ -31,7 +31,7 @@
 5. **Final (generată, cu fața ei):** „Ce fond ți-a ieșit ție portocaliu?”
 
 ## Instagram
-Caption (o frază; GRESELI 22, 16.10: nu repetă textul de pe imagini): Fondul care mi-a ieșit portocaliu: ce s-a întâmplat și ce am schimbat 🤍
+Caption (o frază; GRESELI 22, 16.10: nu repetă textul de pe imagini): Dacă ți s-a întâmplat și ție, uite cum am ajuns la nuanța care mi se potrivește 🤍
 Hashtag-uri: #fonddeten #makeupromania #makeupreviews #nuantafond #beautyromania
 
 ## TikTok (photo mode, aceleași 5 imagini)
