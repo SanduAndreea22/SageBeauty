@@ -160,3 +160,11 @@ Referință: un carusel «Loose VS Compact VS Finishing Powder» (4 slide-uri) a
 ## Story — sondaj Pink / Orange / Brown (draft gata, 15.10)
 - **Postăm când avem urmăritoare** (Andreea, 15.10: „nu vor răspunde nimeni”; momentan nu are urmăritoare fete). Până atunci nu se postează și nu intră în planuri.
 - Draft: `outputs/stories/2026-10-15-pink-orange-brown-sondaj.md` (5 frame-uri + fundal 9:16). Legat de caruselul „Ce fată ești?” (cutii).
+
+## Idei de la ChatGPT (trimise de Andreea, 16.10) — „Glow Diary ca mic beauty magazine”; triate de orchestrator, nimic pornit
+Nu intră în plan până nu alege ea (plan 22.10). Etichete: **EDU** = educațional (research, fără părerile ei) · **EXP?** = ar cere o experiență a ei pe care nu a spus-o → nu se scrie decât din ce a spus ea · **DEJA** = acoperită.
+- **Ghiduri salvabile (EDU):** „Blush cremă, lichid sau pudră?” (DEJA parțial în blush 17.10) · „De ce fondul arată diferit după ce îl aplici?” · „Rece, cald sau neutru: cum alegi o nuanță” (DEJA parțial: slide 6 blush; „cool-neutral” e și în fond portocaliu) · „De ce machiajul arată încărcat chiar cu puține produse?” · „Ordinea produselor contează?” (skincare→SPF→primer→fond→fixare).
+- **Povești „Am crezut că…” (EXP?):** nuanța la lumină naturală / produsul arată altfel pe internet / produs scump ≠ potrivit / „ce verific înainte să mai cumpăr un fond”. Doar dacă ea spune experiența (Clinique CN 74 e deja în „fondul portocaliu”, 16.10). „Greșeala pe care o făceam la blush” = experiență neexprimată → NU se scrie.
+- **Rubrici (etichete, ca în raportul directorului 15.10):** Glow Diary Investigates (EDU: „De ce devine fondul portocaliu?”, „De ce se strânge anticearcănul?”) · Worth the Hype? (cere părerile ei sau comparație X vs Y educațională) · Beauty Mistakes I Learned From (EXP, doar ce a spus) · The Beauty Decoder (EDU: „cool-neutral”, dewy/satin/matte).
+- **Întrebări pentru comentarii:** roz sau piersică; luminos sau mat; produs recumpărat fără să stai pe gânduri; cel mai greu produs de ales online. Se folosesc doar ca întrebare finală într-un carusel, nu ca postări separate.
+- **De reținut:** ordinea propusă de ChatGPT (blush → fond portocaliu → „blush pe tip de ten”) e deja în plan (fond portocaliu 16.10, blush 17.10).
