@@ -1,0 +1,19 @@
+# Sinteză autoevaluări (16.10.2026) — 12 din 13 agenți + orchestrator (research: în așteptare)
+
+## Cauze comune (spuse de cel puțin 3 agenți)
+1. **Fiecare verifică lista lui de reguli, nu experiența cititorului.** Nimeni nu avea în sarcină «cât citește cineva pe un slide»: corector, evaluator, director, paznic, agent-carusel, verificator, auditor.
+2. **«Fără limită de cuvinte» (GRESELI 7) citit ca permisiune pentru text lung** (corector, evaluator, carusel, auditor, director).
+3. **«BUN» dat deși limita era declarată** (verificator-imagini: «dupâ»; paznic: «RESPECTAT» pe lucruri necitite).
+4. **Caption-ul nu a fost comparat cu textele de pe imagini** (paznic, evaluator, corector, director). Regula 22 nu exista; acum există.
+5. **Citire parțială/Grep și reguli noi care ajung la agent doar dacă reciteşte GRESELI de la capăt** (paznic, auditor, agent-postare, director).
+6. **«Ceilalți acoperă restul»** (director, paznic).
+7. **Limite de unelte:** agenții nu pot mări/vedea imagini (verificator-imagini, agent-poza, agent-carusel, agent-reels).
+8. **Structural:** `verificator-fapte` nu e în fluxul simplu (faptele «de știut» rămân neverificate); fișa lui spune «identic» (ambiguu față de regula 22).
+
+## Propuneri (NU aplicate; de aprobat de Andreea, prin protocol)
+- P1. Fiecare agent de text (evaluator, corector, director, paznic) adaugă la verdict un semnal «**citire la swipe**»: poate un străin citi slide-ul în 3–4 secunde? Marcaj «risc de retenție», fără RESPINS și fără limită de cuvinte. **Conflict de anunțat:** GRESELI 7 («fără limită de cuvinte») vs. semnalul de lungime; semnalul nu e o limită, dar Andreea decide.
+- P2. Fiecare agent reciteşte GRESELI integral la începutul sarcinii și listează regulile datate din ultimele 7 zile.
+- P3. Caption-ul se compară cuvânt cu cuvânt cu textele de pe imagini (evaluator/paznic): «repetă» / «aduce altceva».
+- P4. «NEVERIFICAT ≠ BUN» generalizat la toți agenții: ce nu poți vedea sau verifica se declară, nu se bifează.
+- P5. Auditorul adaugă la fiecare lot o secțiune «Goluri» (ce tip de eroare recentă nu are regulă sau verificator) și pune față în față regulile cu efecte opuse.
+- P6. `verificator-fapte` rulează și la EXPERIENȚĂ când textul citează fapte de produs (decizie de structură, a Andreei).
