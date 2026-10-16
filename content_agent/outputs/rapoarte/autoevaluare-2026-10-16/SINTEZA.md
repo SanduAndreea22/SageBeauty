@@ -1,4 +1,4 @@
-# Sinteză autoevaluări (16.10.2026) — 12 din 13 agenți + orchestrator (research: în așteptare)
+# Sinteză autoevaluări (16.10.2026) — toți cei 13 agenți + orchestrator
 
 ## Cauze comune (spuse de cel puțin 3 agenți)
 1. **Fiecare verifică lista lui de reguli, nu experiența cititorului.** Nimeni nu avea în sarcină «cât citește cineva pe un slide»: corector, evaluator, director, paznic, agent-carusel, verificator, auditor.
@@ -10,10 +10,13 @@
 7. **Limite de unelte:** agenții nu pot mări/vedea imagini (verificator-imagini, agent-poza, agent-carusel, agent-reels).
 8. **Structural:** `verificator-fapte` nu e în fluxul simplu (faptele «de știut» rămân neverificate); fișa lui spune «identic» (ambiguu față de regula 22).
 
+9. **research:** raportul pe blush avea ~40 de afirmații [O] puse la același nivel, fără «esențial» vs «detalii» (a contribuit la textul lung); propune bloc «Esențial» de max 5–6 afirmații + «Detalii».
+
 ## Propuneri (NU aplicate; de aprobat de Andreea, prin protocol)
 - P1. Fiecare agent de text (evaluator, corector, director, paznic) adaugă la verdict un semnal «**citire la swipe**»: poate un străin citi slide-ul în 3–4 secunde? Marcaj «risc de retenție», fără RESPINS și fără limită de cuvinte. **Conflict de anunțat:** GRESELI 7 («fără limită de cuvinte») vs. semnalul de lungime; semnalul nu e o limită, dar Andreea decide.
 - P2. Fiecare agent reciteşte GRESELI integral la începutul sarcinii și listează regulile datate din ultimele 7 zile.
 - P3. Caption-ul se compară cuvânt cu cuvânt cu textele de pe imagini (evaluator/paznic): «repetă» / «aduce altceva».
 - P4. «NEVERIFICAT ≠ BUN» generalizat la toți agenții: ce nu poți vedea sau verifica se declară, nu se bifează.
 - P5. Auditorul adaugă la fiecare lot o secțiune «Goluri» (ce tip de eroare recentă nu are regulă sau verificator) și pune față în față regulile cu efecte opuse.
+- P6'. `research` începe fiecare raport cu «Esențial» (max 5–6 afirmații cu ≥2 surse), restul sub «Detalii», și spune când volumul depășește ce încape într-un carusel.
 - P6. `verificator-fapte` rulează și la EXPERIENȚĂ când textul citează fapte de produs (decizie de structură, a Andreei).
