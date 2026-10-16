@@ -129,7 +129,7 @@ CAPTION: [O SINGURA FRAZA (exceptie: carusel de recenzie a unui produs = 2 propo
 HASHTAG-URI: [max 5 — limita Instagram; alege cele mai specifice temei, nu generale]
 
 VARIANTA TIKTOK (aceleasi imagini, photo mode):
-Titlu: [hook-ul, max ~60 caractere, poate avea 1 emoji]
+Titlu: [scurt, max ~60 caractere, 1 emoji, într-o formulare DIFERITĂ de coperta (GRESELI 22)]
 Caption: [1-2 propozitii scurte; intrebarea de final intra in ele]
 Hashtag-uri: [3-5, specifice temei]
 Sunet: [melodie propusă `[DE APROBAT]`: "Titlu" – Artist (existența o verifică Andreea în aplicație); volum mic; alternativă: sunet original dacă vrea să promoveze]

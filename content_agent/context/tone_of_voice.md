@@ -37,10 +37,10 @@ Singurul loc unde e scrisa lungimea caption-ului; celelalte fisiere trimit aici.
 - **Reel:** nu are regula fixa; caption-ul se hotaraste la cerere.
 - **Caption TikTok:** 1-2 propozitii; intrebarea finala INTRA in ele, nu se adauga peste (C7, 2026-10-13; aici e locul unic; `verificare.md` §5b si `director_marketing.md` trimit la aceasta sectiune).
 - **Intrebarea finala si fraza de trimitere (E7, 2026-10-13; locul unic):** carusel — intrebarea finala pe ULTIMUL slide; in caption doar daca fraza unica e chiar intrebarea (niciodata pe coperta/slide 2); postare cu o poza — in caption, o singura data; fraza de trimitere e OPTIONALA peste tot; nu se adauga alte cereri peste ele (salveaza + urmareste + intra pe link in aceeasi postare = pica).
-- **Caption-ul și descrierea nu repetă textul de pe imagini (Andreea, 16.10; locul unic):** nici textul copertei, nici un rezumat al slide-urilor (cine a văzut caruselul nu primește nimic nou). Caption-ul/descrierea aduce altceva: întrebarea, contextul sau motivul pentru care merită salvat. Titlul TikTok (photo mode) e scurt și într-o formulare DIFERITĂ de cea de pe copertă; hook-ul (varianta aleasă de director) rămâne pe copertă.
+- **Caption-ul și descrierea nu repetă textul de pe imagini (Andreea, 16.10; locul unic):** nici textul copertei, nici un rezumat al slide-urilor (cine a văzut caruselul nu primește nimic nou). Caption-ul/descrierea aduce altceva: contextul sau motivul pentru care merită salvat; **întrebarea finală POATE fi repetată în caption/caption-ul TikTok (Andreea, 16.10, varianta a la conflictul întrebare finală vs regula 22), dar nu coperta și nu un rezumat al slide-urilor.** Titlul TikTok (photo mode) e scurt și într-o formulare DIFERITĂ de cea de pe copertă; hook-ul (varianta aleasă de director) rămâne pe copertă.
 - Caption-urile deja aprobate raman neschimbate.
 
-## Hook-uri (prima linie din caption / coperta caruselului / primul frame de Story)
+## Hook-uri (coperta caruselului / primul frame de Story / prima linie din caption DOAR unde nu repetă textul de pe imagini, GRESELI 22)
 
 Primul rand decide daca cineva se opreste din scroll. Se scrie **primul**, nu la final, si se
 alege un singur tip din lista de mai jos, potrivit ideii:
