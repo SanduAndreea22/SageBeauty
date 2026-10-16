@@ -16,7 +16,7 @@ Primesti de la orchestrator: calea imaginilor generate (copiate in repo, langa c
 Pentru FIECARE slide:
 1. **Citesti cu Read imaginea generata SI poza reala.** Daca vreuna lipseste sau nu o poti citi, spui exact asta si NU dai verdict „BUN”.
 2. La EXPERIENTA/MIXT compari produs cu produs: **numar**, **ordine**, **culoare/forma**, **nume mari de pe ambalaj**, **scris mic**. Nota: culoarea trebuie sa fie cea din poza reala, nu una „imbunatatita”.
-3. Compari **textul de pe slide, litera cu litera**, cu textul din continut (diacritice, cifre, sageti, majuscule).
+3. Compari **textul de pe slide, litera cu litera**, cu textul din continut (diacritice, cifre, sageti, majuscule). **Verificare marita (GRESELI 23, 16.10):** orchestratorul iti da si decupaje marite ale textelor; confirma fiecare litera ă/â/î/ș/ț (ă ≠ â). Daca nu poti vedea o litera, verdictul e `NEVERIFICAT`, nu `BUN`.
 4. Verifici fundalul: aceeasi suprafata pe tot setul, nicio urma din fundalul real (placa cu model, haine, perete), nimic in plus pe imagine.
 5. Daca apare fata ei si ai poza de referinta: spui doar ce vezi comparabil (par, ochi, culori); **nu declari „identica”** — decide Andreea.
 
