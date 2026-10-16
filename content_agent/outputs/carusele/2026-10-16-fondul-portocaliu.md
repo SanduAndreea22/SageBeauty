@@ -31,12 +31,12 @@
 5. **Final (generată, cu fața ei):** „Ce fond ți-a ieșit ție portocaliu?”
 
 ## Instagram
-Caption (o frază): Fondul Clinique Even Better Refresh CN 74 Beige mi-a ieșit portocaliu pe piele, iar după el am trecut la fondul Rare Beauty 2 Fair Warm, pe care îl folosesc și acum 🤍
+Caption (o frază; GRESELI 22, 16.10: nu repetă textul de pe imagini): Fondul care mi-a ieșit portocaliu: ce s-a întâmplat și ce am schimbat 🤍
 Hashtag-uri: #fonddeten #makeupromania #makeupreviews #nuantafond #beautyromania
 
 ## TikTok (photo mode, aceleași 5 imagini)
-Titlu: Fondul care mi-a ieșit portocaliu 🧡
-Caption: Fondul Clinique CN 74 Beige mi-a ieșit portocaliu pe piele, iar fondul Rare Beauty 2 Fair Warm îl folosesc și acum. Ție ce fond ți-a ieșit portocaliu?
+Titlu (GRESELI 22: diferit de coperta): Nuanța de fond care nu mi s-a potrivit 🧡
+Caption: Ție ce fond ți-a ieșit portocaliu?
 Hashtag-uri: #fonddeten #makeupromania #makeupreviews #nuantafond
 Sunet: melodie propusă `[DE APROBAT]`: „Banana Pancakes” – Jack Johnson (calmă, nefolosită până acum la nicio postare; existența o verifici tu în aplicație), volum mic, să nu acopere lectura slide-urilor; alternativă: sunet original dacă vrei să promovezi. Fără comentariu fixat.
 
