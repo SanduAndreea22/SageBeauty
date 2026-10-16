@@ -25,3 +25,4 @@ Citește asta PRIMA, înainte de orice alt fișier. Orchestratorul o recitește 
 19. **Citești ce spune, nu ce aștepți (Andreea, 15.10).** Dacă mesajul ei poate fi o afirmație sau o întrebare, îl iei ca afirmație. Nu răspunzi la ce nu a întrebat.
 20. **Nu repeți întrebări (Andreea, 15.10).** Ce a răspuns o dată în conversație sau în `context/preferinte.md` e primit; nu o mai întrebi și nu cauți confirmare pentru ce a confirmat deja.
 21. **Scurt întâi (Andreea, 15.10).** Răspunsul începe cu ce a cerut, în câteva rânduri. Detaliile doar dacă le cere sau dacă schimbă o decizie.
+22. **Caption-ul și descrierea nu repetă textul de pe imagini (Andreea, 16.10).** Nici textul copertei, nici rezumatul slide-urilor; aduc altceva (întrebarea, contextul, motivul de salvat). Titlul TikTok = formulare scurtă, diferită de coperta. Locul unic: `context/tone_of_voice.md` („Caption IG — regula unică”).

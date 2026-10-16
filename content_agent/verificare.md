@@ -109,7 +109,7 @@ Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa t
 
 ## 5b. Varianta TikTok (carusel / postare)
 
-- [ ] Exista sectiunea "Varianta TikTok": titlu = hook scurt, caption 1-2 propozitii, 3-5 hashtag-uri,
+- [ ] Exista sectiunea "Varianta TikTok": titlu = scurt, într-o formulare diferită de coperta (nu o copiază; GRESELI 22, tone_of_voice.md), caption 1-2 propozitii, 3-5 hashtag-uri,
       melodie propusă marcată `[DE APROBAT]` (titlu + artist; existența o verifică Andreea în aplicație, verificatorul controlează doar marcajul; alternativă: sunet original) — Andreea, 2026-09-30: „vreau și melodie”. Imaginile sunt aceleasi.
 
 ## 5b-IG. Crestere pe Instagram (plan aprobat 2026-09-29)
