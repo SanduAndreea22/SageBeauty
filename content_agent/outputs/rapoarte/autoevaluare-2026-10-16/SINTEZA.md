@@ -20,3 +20,9 @@
 - P5. Auditorul adaugă la fiecare lot o secțiune «Goluri» (ce tip de eroare recentă nu are regulă sau verificator) și pune față în față regulile cu efecte opuse.
 - P6'. `research` începe fiecare raport cu «Esențial» (max 5–6 afirmații cu ≥2 surse), restul sub «Detalii», și spune când volumul depășește ce încape într-un carusel.
 - P6. `verificator-fapte` rulează și la EXPERIENȚĂ când textul citează fapte de produs (decizie de structură, a Andreei).
+
+---
+## CORECTURĂ (orchestrator, 16.10, după mesajul Andreei: «eu vorbeam doar de „după”… la blush eu am dat acceptul»)
+- Supărarea Andreei a fost DOAR pentru imaginea cu «dupâ» (slide 4, fond portocaliu). Incidentele 3 (blush prea lung) și 4 (Glow Diary slide 2) NU erau reproșuri ale ei: blush a fost aprobat de ea («Lăsăm așa», 16.10), iar eu le-am adăugat în cererea către agenți. Au fost incluse din greșeală de extindere a scopului.
+- Se retrag propunerile P1 (semnal «citire la swipe»), P5 și P6/P6' ca neaprobate și neceute. Rămân relevante pentru «dupâ»: regula 23 (aplicată, aprobată) și P4 (NEVERIFICAT ≠ BUN la toți agenții), cu P2 (recitire GRESELI) doar dacă ea cere.
+- Nimic din P1–P6 nu a fost aplicat.
