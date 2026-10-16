@@ -429,3 +429,5 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 2026-10-16 — Andreea: «eu vorbeam doar de „după”… la blush eu am dat acceptul» → nemulțumirea ei a fost doar pentru imaginea cu «dupâ»; textele blush (și Glow Diary) nu sunt reproșuri. Autoevaluarea agenților a fost extinsă greșit la ele; propunerile P1, P5, P6 retrase; nimic aplicat din P1–P6.
 
 2026-10-16 — Andreea: «da aplică» (P4) → GRESELI 24: ce nu poți verifica declari «NEVERIFICAT», nu «bun»; verdictul pozitiv doar pentru ce ai verificat; «Verificare completă» și «Limite» spun același lucru; orchestratorul nu transmite «bun» peste «NEVERIFICAT». Rând nou în tabelul «Loc unic» din `CLAUDE.md`. Auditorul pe lot (pasul 9 din protocol): de rulat la următorul lot de reguli, nu acum.
+
+2026-10-16 — Andreea: «da aprob tot» (după propunerile: dovadă nu bifă, cheie dublă, listă de control înaintea imaginilor, cost pentru echipă) → scrise în `context/reguli_imagini.md` §5 («Lista de control înaintea imaginilor»); verificatorul scrie litera VĂZUTĂ, orchestratorul confirmă independent; dezacord = NEVERIFICAT; la greșeală ajunsă la ea, prompt refăcut gata de lipit.

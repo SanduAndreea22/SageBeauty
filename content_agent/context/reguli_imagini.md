@@ -41,6 +41,8 @@ Când Andreea trimite imaginile generate:
 2. Raportez în **două trepte**: (a) scris mare / nume / număr = trebuie exact; (b) scris mic = listat separat, decide ea.
 3. Nu declar „bun" sau „curat" fără comparația asta. Dacă n-am avut poza reală la îndemână, spun asta.
 
+**Lista de control înaintea imaginilor (Andreea, 16.10, «aprob tot»):** pentru fiecare imagine cu text, orchestratorul scrie în fișierul de livrare, lângă prompt, lista cuvintelor cu ă, â, î, ș, ț care trebuie confirmate pe imagine (ex.: «după», «întâmplat», «nuanța», «ieșit»). La verificare, verificatorul scrie pentru fiecare cuvânt litera pe care O VEDE (nu pe cea așteptată), iar orchestratorul confirmă independent pe decupajul mărit (cheie dublă). La orice dezacord sau literă nevăzută: «NEVERIFICAT» (GRESELI 24). Dacă o greșeală de text ajunge la Andreea, echipa îi dă imediat promptul refăcut, gata de lipit, cu linia exactă de corectat.
+
 **Text pe imagini: verificare mărită (Andreea, 16.10; regula 23 din GRESELI).** Imaginile primite se verifică cu textele DECUPATE și MĂRITE (≥2x), cuvânt cu cuvânt față de textul exact. Pentru fiecare cuvânt cu ă, â, î, ș sau ț se confirmă litera (ă ≠ â). Dacă o literă nu a putut fi văzută, verdictul e «NEVERIFICAT», nu «BUN», iar orchestratorul nu spune «bun» până nu o confirmă. Orchestratorul face decupajele și le dă verificatorului ca imagini separate.
 
 ## 5b. La EDUCAȚIONAL (Andreea, 13.10)
