@@ -9,7 +9,7 @@
 1. `poza-2.jpg` (privire de ansamblu, coperta) → 2. `poza-1.jpg` (ea din spate) → 3. `poza-3.jpg` (detaliu papuci/pătură).
 Poza cu fața ei: NU (Andreea, 17.10: «Fără poza cu fața mea»); rămân cele 3 poze, ea apare doar din spate în poza 1.
 
-## Hook-uri (5; director nerulat) — se alege varianta 5
+## Hook-uri (5) — ales de director-marketing: varianta 5 (aviz DA cu condiții, 17.10)
 1. „Azi e Victoria's Secret Fashion Show 2026: tu o vezi live sau pe rezumat?” (Întrebare)
 2. „Roz, dungi și aripi, în ziua Victoria's Secret Fashion Show 2026.” (Detaliu concret)
 3. „Tu ce aștepți cel mai mult de la Victoria's Secret Fashion Show 2026?” (Întrebare)
@@ -36,5 +36,11 @@ Sunet: melodie propusă `[DE APROBAT]`: „Pink Pony Club” – Chappell Roan (
 GRESELI 5 (nicio întrebare de fapt către ea în text) ✓ · 6/16 (nicio experiență inventată: doar ce se vede) ✓ · 22 (nu există text adăugat pe imagini; obiectele poartă tipărit numele show-ului, iar caption-ul nu copiază un text adăugat) ✓ · 24 (NEVERIFICAT: nu știu cum a ajuns la lucruri; de aceea nu apare în text) · max 5 hashtag-uri IG ✓ · emoji 1 ✓ · melodie propusă ✓ · fără Threads/Story/comentariu fixat ✓.
 
 ## Condiții director (17.10, aviz DA cu condiții)
-- Hook ales de director: varianta 5. Condiții aplicate: «muzica» susținută de sursă [O] (artiști anunțați); hashtag `#girlythings` înlocuit cu `#makeupromania`; alt text 2 «femeie din spate». **De făcut duminică dimineață:** reverifică (căutare web) că show-ul nu s-a mutat; dacă s-a mutat, nu se postează cu «Azi». Recomandat: postare duminică 18.10, între ~17:00 și 21:00 ora României, înainte de show.
+- Hook ales de director: varianta 5. Condiții aplicate: «muzica» susținută de sursă [O] (artiști anunțați); hashtag `#girlythings` înlocuit cu `#makeupromania`; alt text 2 «femeie din spate». **De făcut duminică dimineață:** reverifică (căutare web) că show-ul nu s-a mutat; dacă s-a mutat, nu se postează cu «În noaptea asta». Recomandat: postare duminică 18.10, între ~17:00 și 21:00 ora României, înainte de show.
 - Carusel de 3 poze (norma ghidului: 4–8): decizia Andreei (3 poze reale, fără poză cu fața) bate ghidul; se spune în mesaj.
+
+## După postare (amintire, verificare.md 5d)
+Verifică după postare că descrierea (caption-ul) a apărut pe Instagram și pe TikTok și că titlul TikTok e cel de mai sus.
+
+## Verificare
+Verificare: ✅ — fraze la persoana I: niciuna (textul nu vorbește despre Andreea). Evaluator-romana: retușuri aplicate; corector-logica: CLAR (2 treceri); paznic-reguli: a doua trecere cu 4 detalii de fișier, reparate (hook ales de director, «În noaptea asta», amintirea de după postare, linia Verificare). NEVERIFICAT: conținutul URL-urilor din Fișă (data/ora/artiștii, din căutare web [O]) și melodia (o verifică Andreea în aplicație). Reverificarea datei: duminică dimineață.
