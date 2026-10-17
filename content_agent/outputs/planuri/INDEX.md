@@ -4,6 +4,7 @@ Un fișier pe plan. Planul ACTIV e în `content_agent/context/plan_continut.md`.
 
 | Fișier | Perioadă | Status | Ce conține |
 |---|---|---|---|
+| `2026-10-15_10-21-v3-anulat-17-10.md` | 15–21.10.2026 | ANULAT de Andreea 17.10 (v3 aprobat 13.10; postate: Glow Diary 15.10, fond portocaliu 16.10, blush 17.10, VS Fashion Show 18.10) | tabelul v3, opțiunile personale, rezerva; itemii Lu 19–Mi 21 amânați în `idei_in_asteptare.md` |
 | `2026-10-07_10-13-v2-incheiat.md` | 07–13.10.2026 | ÎNCHEIAT 13.10 (v2 aprobat 06.10) | tabelul săptămânii, opțiunile pentru postarea personală, rezerva (calendare), revizia (N) |
 | `2026-10-07_10-13-v1-inlocuit.md` | 07–13.10.2026 | înlocuit de v2 (neaprobat) | draftul anterior, cifrele păstrate |
 | `2026-09-30_10-04-plan-aprobat-29-09.md` | 30.09–04.10.2026 | ÎNCHEIAT 06.10 | plan aprobat 29.09, „Reguli noi per item”, „Făcut/publicat” |

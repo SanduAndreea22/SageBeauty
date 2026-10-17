@@ -443,3 +443,5 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 2026-10-17 — Andreea: «dacă l-am postat e logic că l-am pus pe ambele și că am corectat» → când spune că a postat un conținut, se înțelege pe AMBELE platforme (TikTok + Instagram) și cu corecturile făcute; nu se mai întreabă și nu se notează «nespecificat». Excepție: dacă spune explicit altfel. Blush 17.10: postat pe ambele, slide 7 corectat.
 
 2026-10-17 — Andreea: «V-am spus că planul ăla nu se mai aplică» → planul v3 (15–21.10) NU se mai aplică; itemii lui din 19–21 (spa Pinterest, analiza tenului/«De ce nu-mi ține machiajul», ochi căzuți) ies din plan (rămân eventual în `idei_in_asteptare.md`, fără dată). Planul nou: Lu 19 – Du 25, făcut de la zero de director (draft). (Nu am găsit în istoricul conversației momentul exact în care a spus-o; acceptat ca decizie.)
+
+2026-10-17 — Andreea: «Da aprob» → planul Lu 19 – Du 25 octombrie aprobat (provizoriu; actualizare 20.10; retro 22.10 ajustează Jo 22 – Du 25); activ în `context/plan_continut.md`; v3 arhivat. De decis încă: Jo 22 (blush vs bronzer / loc pentru Rare Beauty vs YSL) și Du 25 (D, C sau E).
