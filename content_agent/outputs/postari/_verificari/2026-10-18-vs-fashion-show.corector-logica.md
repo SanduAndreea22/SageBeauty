@@ -72,3 +72,19 @@ Poza 2 (coperta): vede un pat alb cu pungi roz cu dungi, cutii, două cartonașe
 3. (Opțional) „cămașă/pijama” și „strasuri/sclipitoare” în alt text; (opțional) ținutele în lista de variante.
 4. Corectează linia „22 ✓” din „Reguli verificate”.
 Apoi o singură reverificare de același agent.
+
+---
+
+## REVERIFICARE (a doua și ultima trecere, 2026-10-17)
+
+**REZULTAT: CLAR** pentru cele 5 puncte cerute (cu NEVERIFICAT unde e scris). Nu e BLOCANT, nu e conflict de reguli.
+
+**Citit / necitit.** Citit integral: `GRESELI-CARE-NU-SE-REPETA.md`; `outputs/postari/2026-10-18-vs-fashion-show.md` (versiunea reparată); acest raport (prima trecere); `content_agent/CLAUDE.md` (primit în context). Pozele `poza-1.jpg` și `poza-3.jpg` redeschise și văzute acum; `poza-2.jpg` NU redeschisă (nu e nevoie pentru punctele 2–3, ea corespunde alt textului 1, neschimbat). NU citit: fișa mea din `.claude/agents/`, `verificare.md`, `limba_romana_beauty.md` (în afara cererii de reverificare). Data/ora show-ului din surse web rămân NEVERIFICATE de mine (fără unealtă web; calculul 4:30 p.m. PT = 02:30 luni ora României e refăcut, nu confirmat din sursă).
+
+1. **«În noaptea asta e…» vs ora show-ului — CLAR.** Postat duminică 17:00–21:00, „în noaptea asta” = noaptea care urmează, iar show-ul e la 02:30 luni, în aceeași noapte (duminică spre luni). Se potrivește. Fallback de sâmbătă: „Duminică e…” e data oficială a show-ului (LA) și nu spune „mâine”; rămâne adevărat. Observație pentru orchestrator, nu defect: cine citește sâmbătă seara ar putea înțelege „duminică ziua”; dacă vreți precizie, „Duminică noaptea e…” nu cere niciun fapt nou. Hook-urile 1 și 4 din listă conțin încă „Azi”, dar sunt neutilizate (hook ales: 5) și nu intră în text; nu contează la postare.
+2. **Întrebarea la fel pe IG și TikTok — CLAR.** IG: „…– tu ce aștepți cel mai mult: modelele, muzica sau machiajul?”; TikTok: „Tu ce aștepți cel mai mult: modelele, muzica sau machiajul?”. Ambele cu două puncte, aceleași trei variante. Diferă doar cratima/punctul dinainte și majuscula, normal (IG o singură frază, TikTok două).
+3. **Alt text vs poze — CLAR.** Alt text 2 (poza-1): „cămașă roz cu dungi” — în poză e o cămașă lungă roz-albă cu dungi, cu tiv/garnitură neagră, purtată de o femeie cu părul lung, văzută din spate/trei sferturi, care ține o pungă cu dungi; „femeie”, „din spate”, „pe pat printre aceleași pungi și cutii” se văd. Se potrivește (corectat din „pijama”, care nu se putea confirma). Alt text 3 (poza-3): „papuci roz-albi cu aripi sclipitoare, lângă o cutie bej Victoria's Secret și o pătură pufoasă roz-albă” — se văd papuci pufoși roz-albi cu aripi lucioase/sclipitoare, cutia bej cu „Victoria's Secret” și pătura pufoasă roz-albă. Se potrivește (corectat din „strasuri”). NEVERIFICAT: doar materialul exact al sclipiciului (nu mai e afirmat). Notă: în secțiunea „Fișa de surse” (nu publică) încă scrie „pijama roz cu dungi”; nu ajunge pe nicio platformă, dar poate fi aliniat la „cămașă”.
+4. **Afirmații noi despre Andreea — CLAR (niciuna).** Caption IG, caption TikTok, titlu, alt text 1–3 nu spun cum a ajuns la obiecte, unde e, că participă la eveniment, că a primit/cumpărat ceva. Alt text 2 spune „femeie”, nu „Andreea”; „Tu ce aștepți” e adresat publicului. Frazele noi („În noaptea asta e…”, două puncte) nu introduc nimic despre ea.
+5. **Caption IG o singură frază — CLAR.** „În noaptea asta e Victoria's Secret Fashion Show 2026 – tu ce aștepți cel mai mult: modelele, muzica sau machiajul? 🎀” = o frază (propoziție + întrebare legate cu cratimă), un emoji. TikTok are două propoziții (permis 1–2). Nu repetă textul de pe imagini mai mult decât numele show-ului (necesar). Titlul TikTok diferă de caption.
+
+Reguli verificate în reverificare: GRESELI 1 ✓ · 4 ✓ (recitit frază cu frază) · 5 ✓ (nicio întrebare către ea) · 6/16 ✓ · 22 ✓ · 24 ✓ (NEVERIFICAT declarat: sursa web a orei, materialul sclipiciului, poza-2 neredeschisă). BLOCANT / CONFLICT REGULI: niciunul.
