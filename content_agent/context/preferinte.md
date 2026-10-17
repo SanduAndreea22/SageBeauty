@@ -451,3 +451,6 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 2026-10-17 — Andreea: «Duminica vedem» → alegerea pentru Du 25 (D, C sau E) se amână; se hotărăște mai târziu (la actualizarea planului din 20.10 sau la retro 22.10). Nu se mai întreabă înainte.
 
 2026-10-17 — Andreea: «Joi da e ok blush vs bronzer» → Jo 22.10 = «Blush vs bronzer: la ce e bun fiecare» (educațional, experiment 1). Rare Beauty vs YSL rămâne doar când spune ea.
+
+## 2026-10-17 — Supergoop (Lu 19.10): texte aprobate de Andreea
+- Andreea a aprobat textele finale de pe imagini ("E ok"). Expresia „l-am băgat în rutină” a fost scoasă (calc; „repede” nu era în notă). Evaluatorul de română a ratat-o la prima trecere (a păstrat-o ca „colocvială”), deci a doua trecere s-a făcut cu regula de editor nativ integrală. Propunere NEAPROBATĂ încă: la expresii colocviale/figurate păstrate, evaluatorul dă exemplu real de folosire sau marchează DUBIOASĂ.
