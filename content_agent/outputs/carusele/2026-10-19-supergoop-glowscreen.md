@@ -17,16 +17,16 @@
 ## Variante de hook (min. 5; directorul alege)
 1. „Merită Supergoop Glowscreen SPF 30 pentru tenul care lucește deja?” *(Întrebare; formularea ei din 14.10)*
 2. „Un SPF cu glow, fără luciu uleios.” *(Detaliu concret)*
-3. „SPF-ul care nu lasă deloc urmă albă.” *(Detaliu concret)*
+3. „SPF-ul care nu lasă deloc urme albe.” *(Detaliu concret)*
 4. „Îl recumpăr: Supergoop Glowscreen SPF 30.” *(Verdict)*
 5. „Cum arată un glow subtil de la un SPF.” *(Curiozitate)*
 6. „Un SPF care se absoarbe și nu stă pe față.” *(Detaliu concret)*
 
 ## Texte pe imagini (propunere; coperta = hook-ul ales de director)
 1. **Copertă (generată, cu fața ei):** „Un SPF cu glow, fără luciu uleios.” *(ales de director)*
-2. **Aplicarea.** Supergoop Glowscreen SPF 30. Se aplică ușor și nu lasă deloc urmă albă.
-3. **Textura.** E ușoară, aproape gel-cremă. Se absoarbe și nu simt că „stă” pe față.
-4. **Glow-ul.** E real, dar subtil: nu arată uleios, iar tenul pare odihnit și sănătos. Îl recomand pentru rutina de zi, mai ales când vrei un ten îngrijit fără alt machiaj peste.
+2. **Aplicarea.** Supergoop Glowscreen SPF 30. Se aplică ușor și nu lasă deloc urme albe.
+3. **Textura.** E ușoară, aproape gel-cremă. Se absoarbe și nu se simte pe față.
+4. **Glow-ul.** E un glow adevărat, dar discret: nu arată uleios, iar tenul pare odihnit și sănătos. Recomand acest SPF pentru rutina de zi, mai ales când vrei un ten îngrijit fără alt machiaj peste.
 5. **Final (generată, cu fața ei):** „Îl cumpăr din nou. Tu ce SPF folosești dimineața, mat sau cu glow?”
 
 ## Instagram
@@ -36,14 +36,14 @@ Hashtag-uri (5, setul 2): #SkincareRoutine #SkincareReviews #TenStralucitor #Ing
 
 ## TikTok (photo mode, aceleași 5 imagini)
 Titlu: Părerea mea despre Supergoop Glowscreen SPF 30 🌞
-Caption: Spune-mi ce SPF porți dimineața: mat sau cu glow?
+Caption: Tu ce SPF alegi dimineața: mat sau cu glow?
 Hashtag-uri (4): #SkincareRoutine #SkincareReviews #TenStralucitor #GlowSkin
 Sunet: melodie propusă `[DE APROBAT]`: „Here Comes the Sun” – The Beatles (calmă, nefolosită până acum la nicio postare; existența o verifici tu în aplicație), volum mic; alternativă: sunet original. Fără comentariu fixat.
 
 ## Lista de control pentru verificarea imaginilor (GRESELI 23–24: cuvintele cu ă, â, î, ș, ț care trebuie confirmate pe imagine)
-- Slide 2: Aplicarea, aplică, ușor, lasă, urmă, albă.
-- Slide 3: Textura, ușoară, gel-cremă, absoarbe, și, simt, „stă”, față.
-- Slide 4: Glow-ul, subtil, uleios, și, odihnit, sănătos, Îl, recomand, rutina, când, îngrijit, fără, machiaj.
+- Slide 2: Aplicarea, aplică, ușor, lasă, urme, albe.
+- Slide 3: Textura, ușoară, gel-cremă, absoarbe, și, simte, față.
+- Slide 4: Glow-ul, adevărat, discret, uleios, și, odihnit, sănătos, Recomand, rutina, când, îngrijit, fără, machiaj.
 - Slide 1: glow, luciu, uleios, fără.
 - Slide 5: Îl, cumpăr, folosești, dimineața.
 
@@ -64,21 +64,21 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă; ă cu
 **Încarci:** poza tubului (`supergoop-glowscreen-golden-hour-10ml.jpg`)
 
 ```
-Păstrează EXACT produsul din fotografie (un tub alb cu capac galben), cu aceeași formă, aceleași culori și același scris mare pe tub («Supergoop!», «GLOW SCREEN», «SPF 30»), fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate marmura maro din poză și așază tubul, în picioare, pe un blat de marmură albă cu vene fine gri, cu perete alb-crem estompat în fundal și lumină naturală de fereastră, din stânga, umbre moi. O singură imagine verticală 4:5, nu un colaj. Fotografie ultrarealistă. Tubul stă în treimea de jos; treimea de sus rămâne liberă pentru text. Adaugă în treimea de sus, aliniat la stânga, îngroșat, mare, maro-roșcat închis, cu diacritice (ă cu semn rotunjit, ș și ț cu virgulă): "Aplicarea." și dedesubt, mai subțire, mai mic: "Supergoop Glowscreen SPF 30. Se aplică ușor și nu lasă deloc urmă albă." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Păstrează EXACT produsul din fotografie (un tub alb cu capac galben), cu aceeași formă, aceleași culori și același scris mare pe tub («Supergoop!», «GLOW SCREEN», «SPF 30»), fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate marmura maro din poză și așază tubul, în picioare, pe un blat de marmură albă cu vene fine gri, cu perete alb-crem estompat în fundal și lumină naturală de fereastră, din stânga, umbre moi. O singură imagine verticală 4:5, nu un colaj. Fotografie ultrarealistă. Tubul stă în treimea de jos; treimea de sus rămâne liberă pentru text. Adaugă în treimea de sus, aliniat la stânga, îngroșat, mare, maro-roșcat închis, cu diacritice (ă cu semn rotunjit, ș și ț cu virgulă): "Aplicarea." și dedesubt, mai subțire, mai mic: "Supergoop Glowscreen SPF 30. Se aplică ușor și nu lasă deloc urme albe." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 3
 **Încarci:** poza tubului
 
 ```
-Păstrează EXACT produsul din fotografie (un tub alb cu capac galben), cu aceeași formă, aceleași culori și același scris mare pe tub, fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate marmura maro din poză și așază tubul, culcat, pe un blat de marmură albă cu vene fine gri, cu perete alb-crem estompat în fundal și lumină naturală de fereastră, din stânga, umbre moi. Pe blat nu apare nimic altceva în afară de tub: fără cremă, fără mână, fără alte obiecte. O singură imagine verticală 4:5, nu un colaj. Fotografie ultrarealistă. Elementele stau în treimea de jos; treimea de sus rămâne liberă pentru text. Adaugă în treimea de sus, aliniat la stânga, îngroșat, mare, maro-roșcat închis, cu diacritice (ă cu semn rotunjit, ș și ț cu virgulă): "Textura." și dedesubt, mai subțire, mai mic: "E ușoară, aproape gel-cremă. Se absoarbe și nu simt că „stă” pe față." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Păstrează EXACT produsul din fotografie (un tub alb cu capac galben), cu aceeași formă, aceleași culori și același scris mare pe tub, fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate marmura maro din poză și așază tubul, culcat, pe un blat de marmură albă cu vene fine gri, cu perete alb-crem estompat în fundal și lumină naturală de fereastră, din stânga, umbre moi. Pe blat nu apare nimic altceva în afară de tub: fără cremă, fără mână, fără alte obiecte. O singură imagine verticală 4:5, nu un colaj. Fotografie ultrarealistă. Elementele stau în treimea de jos; treimea de sus rămâne liberă pentru text. Adaugă în treimea de sus, aliniat la stânga, îngroșat, mare, maro-roșcat închis, cu diacritice (ă cu semn rotunjit, ș și ț cu virgulă): "Textura." și dedesubt, mai subțire, mai mic: "E ușoară, aproape gel-cremă. Se absoarbe și nu se simte pe față." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 4
 **Încarci:** poza tubului
 
 ```
-Păstrează EXACT produsul din fotografie (un tub alb cu capac galben), cu aceeași formă, aceleași culori și același scris mare pe tub, fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate marmura maro din poză și așază tubul, în picioare, pe un blat de marmură albă cu vene fine gri, cu perete alb-crem estompat în fundal și lumină naturală de fereastră, din stânga, care prinde discret tubul și lasă pe blat o strălucire caldă, aurie, subtilă, fără sclipici. O singură imagine verticală 4:5, nu un colaj. Fotografie ultrarealistă. Tubul stă în treimea de jos; treimea de sus rămâne liberă pentru text. Adaugă în treimea de sus, aliniat la stânga, îngroșat, mare, maro-roșcat închis, cu diacritice (ă cu semn rotunjit, ș și ț cu virgulă): "Glow-ul." și dedesubt, mai subțire, mai mic: "E real, dar subtil: nu arată uleios, iar tenul pare odihnit și sănătos. Îl recomand pentru rutina de zi, mai ales când vrei un ten îngrijit fără alt machiaj peste." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine (dacă nu încape, micșorează fontul, nu schimba niciun cuvânt). Rezoluție 4K.
+Păstrează EXACT produsul din fotografie (un tub alb cu capac galben), cu aceeași formă, aceleași culori și același scris mare pe tub, fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate marmura maro din poză și așază tubul, în picioare, pe un blat de marmură albă cu vene fine gri, cu perete alb-crem estompat în fundal și lumină naturală de fereastră, din stânga, care prinde discret tubul și lasă pe blat o strălucire caldă, aurie, subtilă, fără sclipici. O singură imagine verticală 4:5, nu un colaj. Fotografie ultrarealistă. Tubul stă în treimea de jos; treimea de sus rămâne liberă pentru text. Adaugă în treimea de sus, aliniat la stânga, îngroșat, mare, maro-roșcat închis, cu diacritice (ă cu semn rotunjit, ș și ț cu virgulă): "Glow-ul." și dedesubt, mai subțire, mai mic: "E un glow adevărat, dar discret: nu arată uleios, iar tenul pare odihnit și sănătos. Recomand acest SPF pentru rutina de zi, mai ales când vrei un ten îngrijit fără alt machiaj peste." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine (dacă nu încape, micșorează fontul, nu schimba niciun cuvânt). Rezoluție 4K.
 ```
 
 ### Imaginea 5 (final)
@@ -92,9 +92,9 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă; ă cu semn rotunj
 
 ## Alt text
 1. Andreea, cu păr blond ondulat și bluză galben-unt, zâmbește ușor spre cameră; pe imagine scrie titlul caruselului.
-2. Tub Supergoop Glow Screen SPF 30 cu capac galben, în picioare pe un blat de marmură albă; scrie despre aplicare: ușor, fără urmă albă.
+2. Tub Supergoop Glow Screen SPF 30 cu capac galben, în picioare pe un blat de marmură albă; scrie despre aplicare: ușor, fără urme albe.
 3. Tubul Supergoop culcat pe marmură, singur; scrie despre textura ușoară, aproape gel-cremă.
-4. Tubul Supergoop pe marmură, în lumină aurie discretă; scrie despre glow-ul subtil, nu strălucire de ulei, și că îl recomandă pentru rutina de zi.
+4. Tubul Supergoop pe marmură, în lumină aurie discretă; scrie despre glow-ul discret, nu uleios, și că recomandă SPF-ul pentru rutina de zi.
 5. Andreea, relaxată, zâmbește spre cameră; scrie «Îl cumpăr din nou. Tu ce SPF folosești dimineața, mat sau cu glow?»
 
 ## Test argument (verdict → propoziția care îl justifică)
