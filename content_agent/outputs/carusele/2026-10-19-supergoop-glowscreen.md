@@ -23,20 +23,20 @@
 6. „Un SPF care se absoarbe și nu stă pe față.” *(Detaliu concret)*
 
 ## Texte pe imagini (propunere; coperta = hook-ul ales de director)
-1. **Copertă (generată, cu fața ei):** `[hook ales de director]`
+1. **Copertă (generată, cu fața ei):** „Un SPF cu glow, fără strălucire de ulei.” *(ales de director)*
 2. **Cum se aplică.** Supergoop Glowscreen SPF 30: l-am băgat repede în rutina de dimineață. Se aplică ușor și nu lasă deloc urmă albă.
 3. **Textura.** E ușoară, aproape gel-cremă. Se absoarbe și nu simt că „stă” pe față.
 4. **Glow-ul.** E real, dar subtil: nu arată ca strălucirea de ulei, iar tenul pare odihnit și sănătos. Îl recomand pentru rutina de zi, mai ales când vrei un ten îngrijit fără alt machiaj peste.
-5. **Final (generată, cu fața ei):** „Îl recumpăr. Tu ce SPF folosești dimineața?”
+5. **Final (generată, cu fața ei):** „Îl recumpăr. Tu ce SPF folosești dimineața, mat sau cu glow?”
 
 ## Instagram
 Descriere (2 propoziții, excepția caruselului de recenzie, aprobată 14.10; textul dat de Andreea, hashtaguri.md): Merită Supergoop! Glowscreen SPF 30 pentru tenul care lucește deja? Îți povestesc ce îmi place la acest SPF, cum arată pe piele și dacă l-aș recumpăra.
-(Notă: în exemplul ei sunt trei propoziții; regula excepției spune două. De decis de Andreea/director: pasajul «Îți povestesc…» e a doua propoziție.)
+(Director: sunt 2 propoziții, «Supergoop!» e numele mărcii; rămâne exact cum a dat-o ea.)
 Hashtag-uri (5, setul 2): #SkincareRoutine #SkincareReviews #TenStralucitor #IngrijireaTenului #GlowSkin
 
 ## TikTok (photo mode, aceleași 5 imagini)
-Titlu: SPF cu glow, pe care îl recumpăr 🌞
-Caption: Îți povestesc cum se aplică Supergoop Glowscreen SPF 30, ce textură are și cum arată glow-ul. Tu ce SPF folosești dimineața?
+Titlu: Supergoop Glowscreen: îl recumpăr 🌞
+Caption: Tu ce SPF folosești dimineața, mat sau cu glow?
 Hashtag-uri (4): #SkincareRoutine #SkincareReviews #TenStralucitor #GlowSkin
 Sunet: melodie propusă `[DE APROBAT]`: „Here Comes the Sun” – The Beatles (calmă, nefolosită până acum la nicio postare; existența o verifici tu în aplicație), volum mic; alternativă: sunet original. Fără comentariu fixat.
 
@@ -44,6 +44,7 @@ Sunet: melodie propusă `[DE APROBAT]`: „Here Comes the Sun” – The Beatles
 - Slide 2: aplică, ușor, urmă, albă, rutina, dimineață, băgat, repede, Cum se aplică.
 - Slide 3: Textura, ușoară, gel-cremă, absoarbe, simt, „stă”, față.
 - Slide 4: Glow-ul, subtil, strălucirea, ulei, odihnit, sănătos, recomand, rutina, îngrijit, fără, machiaj.
+- Slide 1: Un SPF cu glow, fără strălucire de ulei.
 - Slide 5: recumpăr, folosești, dimineața.
 
 ## Prompturi pentru imagini (EXPERIENȚĂ: produsul real ca referință, metoda B)
@@ -56,7 +57,7 @@ Sunet: melodie propusă `[DE APROBAT]`: „Here Comes the Sun” – The Beatles
 ```
 Păstrează exact trăsăturile femeii din fotografia de referință încărcată. Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din poză DOAR fața și părul; ignoră bluza și fundalul din poză.
 O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Prim-plan de la piept în sus: aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, privire directă spre obiectiv, un zâmbet mic. Poartă o bluză din bumbac galben-unt pal, cu decolteu rotund. Machiaj discret, natural, fără eyeliner, gene cu puțină mascara, buze în culoarea lor naturală, piele cu o strălucire discretă, sănătoasă, nu lucioasă. Piele reală: pori vizibili, mici imperfecțiuni, ușoară asimetrie, fără aspect airbrushed sau plastic. Nu ține nimic în mână, niciun produs în cadru. Lumină naturală de fereastră, din stânga, umbre moi. Fundal: perete neted, alb-crem, mat, fără obiecte. Tonuri: alb-crem, galben-unt, auriu discret, accent terracotta la text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă; ă cu semn rotunjit, nu â), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "[HOOK ALES DE DIRECTOR]". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă; ă cu semn rotunjit, nu â), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "Un SPF cu glow, fără strălucire de ulei.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
 ```
 
 ### Imaginea 2
@@ -70,7 +71,7 @@ Păstrează EXACT produsul din fotografie (un tub alb cu capac galben), cu aceea
 **Încarci:** poza tubului
 
 ```
-Păstrează EXACT produsul din fotografie (un tub alb cu capac galben), cu aceeași formă, aceleași culori și același scris mare pe tub, fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate marmura maro din poză și așază tubul, culcat, pe un blat de marmură albă cu vene fine gri, cu perete alb-crem estompat în fundal și lumină naturală de fereastră, din stânga, umbre moi. Lângă tub, pe blat, o dungă mică de cremă ușoară, translucidă, aproape gel-cremă, lucioasă fin, fără recipient și fără mână. O singură imagine verticală 4:5, nu un colaj. Fotografie ultrarealistă. Elementele stau în treimea de jos; treimea de sus rămâne liberă pentru text. Adaugă în treimea de sus, aliniat la stânga, îngroșat, mare, maro-roșcat închis, cu diacritice: "Textura." și dedesubt, mai subțire, mai mic: "E ușoară, aproape gel-cremă. Se absoarbe și nu simt că „stă” pe față." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Păstrează EXACT produsul din fotografie (un tub alb cu capac galben), cu aceeași formă, aceleași culori și același scris mare pe tub, fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate marmura maro din poză și așază tubul, culcat, pe un blat de marmură albă cu vene fine gri, cu perete alb-crem estompat în fundal și lumină naturală de fereastră, din stânga, umbre moi. Lângă tub, pe blat, o dungă mică de cremă ușoară, aproape gel-cremă, fără recipient și fără mână. O singură imagine verticală 4:5, nu un colaj. Fotografie ultrarealistă. Elementele stau în treimea de jos; treimea de sus rămâne liberă pentru text. Adaugă în treimea de sus, aliniat la stânga, îngroșat, mare, maro-roșcat închis, cu diacritice: "Textura." și dedesubt, mai subțire, mai mic: "E ușoară, aproape gel-cremă. Se absoarbe și nu simt că „stă” pe față." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 4
@@ -86,15 +87,15 @@ Păstrează EXACT produsul din fotografie (un tub alb cu capac galben), cu aceea
 ```
 Păstrează exact trăsăturile femeii din fotografia de referință încărcată. Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din poză DOAR fața și părul; ignoră bluza și fundalul din poză.
 O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Cadru mediu, de la talie în sus: aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, așezată relaxat, cu capul ușor înclinat, privind spre cameră cu un zâmbet cald. Poartă o bluză din bumbac galben-unt pal, cu decolteu rotund. Machiaj discret, natural, fără eyeliner, gene cu puțină mascara, buze în culoarea lor naturală, piele cu o strălucire discretă, sănătoasă, nu lucioasă. Piele reală: pori vizibili, mici imperfecțiuni, fără aspect airbrushed sau plastic. Nu ține nimic în mână, niciun produs în cadru. Lumină naturală de fereastră, din stânga, umbre moi. Fundal: perete neted, alb-crem, mat, fără obiecte. Tonuri: alb-crem, galben-unt, auriu discret, accent terracotta la text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă; ă cu semn rotunjit, nu â), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "Îl recumpăr." și dedesubt, mai subțire, mai mic: "Tu ce SPF folosești dimineața?". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă; ă cu semn rotunjit, nu â), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "Îl recumpăr." și dedesubt, mai subțire, mai mic: "Tu ce SPF folosești dimineața, mat sau cu glow?". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
 ```
 
 ## Alt text
 1. Andreea, cu păr blond ondulat și bluză galben-unt, zâmbește ușor spre cameră; pe imagine scrie titlul caruselului.
 2. Tub Supergoop Glow Screen SPF 30 cu capac galben, în picioare pe un blat de marmură albă; scrie cum se aplică: ușor, fără urmă albă.
-3. Tubul Supergoop culcat pe marmură, lângă o dungă mică de cremă translucidă; scrie despre textura ușoară, aproape gel-cremă.
+3. Tubul Supergoop culcat pe marmură, lângă o dungă mică de cremă; scrie despre textura ușoară, aproape gel-cremă.
 4. Tubul Supergoop pe marmură, în lumină aurie discretă; scrie despre glow-ul subtil, nu strălucire de ulei, și că îl recomandă pentru rutina de zi.
-5. Andreea, relaxată, zâmbește spre cameră; scrie «Îl recumpăr. Tu ce SPF folosești dimineața?»
+5. Andreea, relaxată, zâmbește spre cameră; scrie «Îl recumpăr. Tu ce SPF folosești dimineața, mat sau cu glow?»
 
 ## Test argument (verdict → propoziția care îl justifică)
 - «Se aplică ușor, fără urmă albă» → slide 2 (nota ei).
