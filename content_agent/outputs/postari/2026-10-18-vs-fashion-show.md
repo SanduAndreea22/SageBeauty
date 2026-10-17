@@ -2,7 +2,7 @@
 
 ## Fișa de surse (Pasul 0)
 - **TIP:** EXPERIENȚĂ (postare personală, 3 poze reale ale Andreei).
-- **SURSE FOLOSITE (rol):** cele 3 poze trimise de Andreea (17.10), în `outputs/poze/vs-fashion-show-2026/poza-1..3.jpg` (ce se vede: pungi, cutii și cartonașe roz VS cu textul «Here come the angels» / «Victoria's Secret Fashion Show 2026», pătură și papuci roz-albi cu aripi, truse cu dungi, lenjerie; în poza 1 apare ea din spate, în pijama roz cu dungi, pe un pat cu lenjerie albă; locul nu se specifică în text); data show-ului din căutare web (17.10) [O], surse: https://www.marieclaire.com/fashion/celebrity-style/victorias-secret-fashion-show-2026-details și https://www.azernews.az/region/263118.html : duminică 18.10.2026, Los Angeles, 4:30 p.m. ora Pacificului (≈ 02:30 în România, calcul al meu [C]); muzica: artiști anunțați Megan Moroney, Megan Thee Stallion, Tate McRae, KATSEYE [O] https://www.stylerave.com/victoria-secret-fashion-show-2026-performers/.
+- **SURSE FOLOSITE (rol):** cele 3 poze trimise de Andreea (17.10), în `outputs/poze/vs-fashion-show-2026/poza-1..3.jpg` (ce se vede: pungi, cutii și cartonașe roz VS cu textul «Here come the angels» / «Victoria's Secret Fashion Show 2026», pătură și papuci roz-albi cu aripi, truse mici cu dungi, lenjerie; în poza 1 apare ea din spate, în pijama roz cu dungi, pe un pat cu lenjerie albă; locul nu se specifică în text); data show-ului din căutare web (17.10) [O], surse: https://www.marieclaire.com/fashion/celebrity-style/victorias-secret-fashion-show-2026-details și https://www.azernews.az/region/263118.html : duminică 18.10.2026, Los Angeles, 4:30 p.m. ora Pacificului (≈ 02:30 în România, calcul al meu [C]); muzica: artiști anunțați Megan Moroney, Megan Thee Stallion, Tate McRae, KATSEYE [O] https://www.stylerave.com/victoria-secret-fashion-show-2026-performers/.
 - **SURSE EXCLUSE:** `produse_incercate.md`, `analiza_ten.md`, `despre_mine.md`, `profil_frumusete.md`, notele ei. **Nu se scrie** cum a ajuns la lucruri (primit, cadou, PR, invitată, cumpărat), unde se află, nici că participă la eveniment: Andreea nu a spus (profil §3: fără PR presupus; GRESELI 16).
 
 ## Ordinea pozelor (carusel de 3, fără text pe imagini)
@@ -14,23 +14,23 @@ Poza cu fața ei: NU (Andreea, 17.10: «Fără poza cu fața mea»); rămân cel
 2. „Roz, dungi și aripi, în ziua Victoria's Secret Fashion Show 2026.” (Detaliu concret)
 3. „Tu ce aștepți cel mai mult de la Victoria's Secret Fashion Show 2026?” (Întrebare)
 4. „Victoria's Secret Fashion Show 2026 e azi, iar noi începem cu roz.” (Afirmație)
-5. „Azi e Victoria's Secret Fashion Show 2026: tu ce aștepți mai mult, modelele, muzica sau machiajul?” (Întrebare cu 3 opțiuni; leagă de nișa makeup)
+5. „Azi e Victoria's Secret Fashion Show 2026: tu ce aștepți cel mai mult, modelele, muzica sau machiajul?” (Întrebare cu 3 opțiuni; leagă de nișa makeup)
 
 ## Instagram
-Caption (o frază, fără text pe imagini deci întrebarea intră în caption): Azi e Victoria's Secret Fashion Show 2026: tu ce aștepți mai mult, modelele, muzica sau machiajul? 🎀
+Caption (o frază, fără text pe imagini deci întrebarea intră în caption): Azi e Victoria's Secret Fashion Show 2026: tu ce aștepți cel mai mult, modelele, muzica sau machiajul? 🎀
 (Dacă postezi sâmbătă seara: „Mâine e …”.)
 Hashtag-uri (5): #victoriassecret #vsfashionshow #pinkaesthetic #makeupromania #beautyromania
 
 ## TikTok (photo mode, aceleași 3 poze)
 Titlu: Roz, dungi și aripi 🎀
-Caption: Azi e Victoria's Secret Fashion Show 2026: tu ce aștepți mai mult, modelele, muzica sau machiajul?
+Caption: Azi e Victoria's Secret Fashion Show 2026. Tu ce aștepți cel mai mult: modelele, muzica sau machiajul?
 Hashtag-uri (4): #victoriassecret #vsfashionshow2026 #pinkaesthetic #beautyromania
 Sunet: melodie propusă `[DE APROBAT]`: „Pink Pony Club” – Chappell Roan (nefolosită până acum în postările noastre; existența și disponibilitatea o verifici tu în aplicație); alternativă: sunet original. Fără comentariu fixat.
 
 ## Alt text
-1. Pat cu cearșafuri albe, pungi roz cu dungi Victoria's Secret, cutii și cartonașe roz «Here come the angels – Victoria's Secret Fashion Show 2026», pătură roz-albă, papuci cu aripi și truse cu dungi.
-2. Femeie din spate, cu părul lung, în pijama roz cu dungi, pe pat printre aceleași pungi și cutii; ține o pungă roz cu dungi.
-3. Papuci roz-albi cu aripi cu strasuri lângă o cutie bej Victoria's Secret și o pătură pufoasă roz-albă.
+1. Pat cu cearșafuri albe, pungi roz cu dungi Victoria's Secret, cutii și cartonașe roz «Here come the angels – Victoria's Secret Fashion Show 2026», pătură roz-albă, papuci cu aripi și truse mici cu dungi.
+2. Femeie văzută din spate, cu părul lung, în pijama roz cu dungi, pe pat printre aceleași pungi și cutii; ține o pungă roz cu dungi.
+3. Papuci roz-albi cu aripi decorate cu strasuri, lângă o cutie bej Victoria's Secret și o pătură pufoasă roz-albă.
 
 ## Reguli verificate (orchestrator)
 GRESELI 5 (nicio întrebare de fapt către ea în text) ✓ · 6/16 (nicio experiență inventată: doar ce se vede) ✓ · 22 (poze fără text; caption nu repetă nimic de pe imagini) ✓ · 24 (NEVERIFICAT: nu știu cum a ajuns la lucruri; de aceea nu apare în text) · max 5 hashtag-uri IG ✓ · emoji 1 ✓ · melodie propusă ✓ · fără Threads/Story/comentariu fixat ✓.
