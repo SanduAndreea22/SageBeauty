@@ -10,7 +10,7 @@
 - **SURSE EXCLUSE:** prețul (nu intră pe imagini; GRESELI 7), faptul că tubul s-a terminat (24.09) și SPF-ul de acum (Beauty of Joseon / BB «Nuo», neconfirmate), capturile Glow Diary, alte produse, orice dezavantaj nespus de ea (în notă nu e niciunul), orice afirmație despre tipul ei de ten sau despre cât lucește, nespusă de ea; **varianta «Golden Hour»**: pe tub apare numele complet, dar în nota ei scrie doar «Glowscreen SPF 30»; textele nu afirmă nimic despre nuanță.
 
 ## Argumentul (3 propoziții)
-1. **Teza:** Supergoop Glowscreen SPF 30 e un SPF pe care l-am băgat repede în rutina de dimineață și pe care îl recumpăr.
+1. **Teza:** Supergoop Glowscreen SPF 30 e un SPF pe care îl cumpăr din nou.
 2. **Motivul (nota ei):** se aplică ușor și nu lasă urmă albă, textura e ușoară, aproape gel-cremă, iar glow-ul e real, dar subtil: nu arată ca strălucirea de ulei.
 3. **Concluzia:** îl recomand pentru rutina de zi, mai ales când vrei un ten îngrijit fără alt machiaj peste; o întreb pe cititoare ce SPF folosește dimineața.
 
