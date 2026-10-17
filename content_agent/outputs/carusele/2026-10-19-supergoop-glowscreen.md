@@ -35,7 +35,7 @@ Descriere (2 propoziții, excepția caruselului de recenzie, aprobată 14.10; te
 Hashtag-uri (5, setul 2): #SkincareRoutine #SkincareReviews #TenStralucitor #IngrijireaTenului #GlowSkin
 
 ## TikTok (photo mode, aceleași 5 imagini)
-Titlu: Supergoop Glowscreen, SPF-ul meu de dimineață 🌞
+Titlu: Părerea mea despre Supergoop Glowscreen SPF 30 🌞
 Caption: Spune-mi ce SPF porți dimineața: mat sau cu glow?
 Hashtag-uri (4): #SkincareRoutine #SkincareReviews #TenStralucitor #GlowSkin
 Sunet: melodie propusă `[DE APROBAT]`: „Here Comes the Sun” – The Beatles (calmă, nefolosită până acum la nicio postare; existența o verifici tu în aplicație), volum mic; alternativă: sunet original. Fără comentariu fixat.
