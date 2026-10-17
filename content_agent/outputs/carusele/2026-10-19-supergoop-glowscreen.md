@@ -41,11 +41,11 @@ Hashtag-uri (4): #SkincareRoutine #SkincareReviews #TenStralucitor #GlowSkin
 Sunet: melodie propusă `[DE APROBAT]`: „Here Comes the Sun” – The Beatles (calmă, nefolosită până acum la nicio postare; existența o verifici tu în aplicație), volum mic; alternativă: sunet original. Fără comentariu fixat.
 
 ## Lista de control pentru verificarea imaginilor (GRESELI 23–24: cuvintele cu ă, â, î, ș, ț care trebuie confirmate pe imagine)
-- Slide 2: Aplicarea, aplică, ușor, urmă, albă, rutina, dimineață, băgat, repede.
-- Slide 3: Textura, ușoară, gel-cremă, absoarbe, simt, „stă”, față.
-- Slide 4: Glow-ul, subtil, uleios, odihnit, sănătos, recomand, rutina, îngrijit, fără, machiaj.
+- Slide 2: Aplicarea, aplică, ușor, lasă, urmă, albă, în, rutina, dimineață, băgat, repede.
+- Slide 3: Textura, ușoară, gel-cremă, absoarbe, și, simt, „stă”, față.
+- Slide 4: Glow-ul, subtil, uleios, și, odihnit, sănătos, Îl, recomand, rutina, când, îngrijit, fără, machiaj.
 - Slide 1: glow, luciu, uleios, fără.
-- Slide 5: cumpăr, folosești, dimineața.
+- Slide 5: Îl, cumpăr, folosești, dimineața.
 
 ## Prompturi pentru imagini (EXPERIENȚĂ: produsul real ca referință, metoda B)
 
@@ -71,14 +71,14 @@ Păstrează EXACT produsul din fotografie (un tub alb cu capac galben), cu aceea
 **Încarci:** poza tubului
 
 ```
-Păstrează EXACT produsul din fotografie (un tub alb cu capac galben), cu aceeași formă, aceleași culori și același scris mare pe tub, fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate marmura maro din poză și așază tubul, culcat, pe un blat de marmură albă cu vene fine gri, cu perete alb-crem estompat în fundal și lumină naturală de fereastră, din stânga, umbre moi. Pe blat nu apare nimic altceva în afară de tub: fără cremă, fără mână, fără alte obiecte. O singură imagine verticală 4:5, nu un colaj. Fotografie ultrarealistă. Elementele stau în treimea de jos; treimea de sus rămâne liberă pentru text. Adaugă în treimea de sus, aliniat la stânga, îngroșat, mare, maro-roșcat închis, cu diacritice: "Textura." și dedesubt, mai subțire, mai mic: "E ușoară, aproape gel-cremă. Se absoarbe și nu simt că „stă” pe față." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
+Păstrează EXACT produsul din fotografie (un tub alb cu capac galben), cu aceeași formă, aceleași culori și același scris mare pe tub, fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate marmura maro din poză și așază tubul, culcat, pe un blat de marmură albă cu vene fine gri, cu perete alb-crem estompat în fundal și lumină naturală de fereastră, din stânga, umbre moi. Pe blat nu apare nimic altceva în afară de tub: fără cremă, fără mână, fără alte obiecte. O singură imagine verticală 4:5, nu un colaj. Fotografie ultrarealistă. Elementele stau în treimea de jos; treimea de sus rămâne liberă pentru text. Adaugă în treimea de sus, aliniat la stânga, îngroșat, mare, maro-roșcat închis, cu diacritice (ă cu semn rotunjit, ș și ț cu virgulă): "Textura." și dedesubt, mai subțire, mai mic: "E ușoară, aproape gel-cremă. Se absoarbe și nu simt că „stă” pe față." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine. Rezoluție 4K.
 ```
 
 ### Imaginea 4
 **Încarci:** poza tubului
 
 ```
-Păstrează EXACT produsul din fotografie (un tub alb cu capac galben), cu aceeași formă, aceleași culori și același scris mare pe tub, fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate marmura maro din poză și așază tubul, în picioare, pe un blat de marmură albă cu vene fine gri, cu perete alb-crem estompat în fundal și lumină naturală de fereastră, din stânga, care prinde discret tubul și lasă pe blat o strălucire caldă, aurie, subtilă, fără sclipici. O singură imagine verticală 4:5, nu un colaj. Fotografie ultrarealistă. Tubul stă în treimea de jos; treimea de sus rămâne liberă pentru text. Adaugă în treimea de sus, aliniat la stânga, îngroșat, mare, maro-roșcat închis, cu diacritice: "Glow-ul." și dedesubt, mai subțire, mai mic: "E real, dar subtil: nu arată uleios, iar tenul pare odihnit și sănătos. Îl recomand pentru rutina de zi, mai ales când vrei un ten îngrijit fără alt machiaj peste." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine (dacă nu încape, micșorează fontul, nu schimba niciun cuvânt). Rezoluție 4K.
+Păstrează EXACT produsul din fotografie (un tub alb cu capac galben), cu aceeași formă, aceleași culori și același scris mare pe tub, fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate marmura maro din poză și așază tubul, în picioare, pe un blat de marmură albă cu vene fine gri, cu perete alb-crem estompat în fundal și lumină naturală de fereastră, din stânga, care prinde discret tubul și lasă pe blat o strălucire caldă, aurie, subtilă, fără sclipici. O singură imagine verticală 4:5, nu un colaj. Fotografie ultrarealistă. Tubul stă în treimea de jos; treimea de sus rămâne liberă pentru text. Adaugă în treimea de sus, aliniat la stânga, îngroșat, mare, maro-roșcat închis, cu diacritice (ă cu semn rotunjit, ș și ț cu virgulă): "Glow-ul." și dedesubt, mai subțire, mai mic: "E real, dar subtil: nu arată uleios, iar tenul pare odihnit și sănătos. Îl recomand pentru rutina de zi, mai ales când vrei un ten îngrijit fără alt machiaj peste." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine (dacă nu încape, micșorează fontul, nu schimba niciun cuvânt). Rezoluție 4K.
 ```
 
 ### Imaginea 5 (final)
