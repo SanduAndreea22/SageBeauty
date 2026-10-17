@@ -10,7 +10,7 @@ Imagini: `outputs/carusele/blush-imagini/slide-1..8.png` (1122×1402, 4:5). Meto
 | 4 | identic | ✓ (mărul, tâmple) | pare sedilă (construieşti, foloseşti, şi) | BUN cu notă |
 | 5 | identic | ✓ | amestec: ț cu virgulă (subțire, nuanța), ş sedilă (şi mat) | BUN cu notă |
 | 6 | identic | ✓ | amestec (şi, aşa sedilă; nuanței, puțin virgulă) | BUN cu notă |
-| 7 | **«(indicii, nu reguil)» în loc de «reguli»** | ✓ | amestec | **DE REFĂCUT** |
+| 7 | «(indicii, nu reguil)» în loc de «reguli» → CORECTAT de orchestrator (17.10) prin schimbarea literelor i↔l pe imagine: `slide-7-corectat.png`, verificat mărit 8x și la mărime reală: «reguli» ✓ | ✓ | amestec | BUN (retușat) |
 | 8 | identic | ✓ | n/a | BUN |
 
 ## Cuvinte din lista de control (confirmate pe imagine)
