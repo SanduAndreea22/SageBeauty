@@ -1,4 +1,4 @@
-# Merită Supergoop Glowscreen SPF 30? (carusel, plan 19.10 — Lu 19) — DRAFT
+# Merită Supergoop Glowscreen SPF 30? (carusel, plan 19.10 — Lu 19) — TEXTE APROBATE 17.10, imagini negenerate
 
 ## Fișa de surse (Pasul 0)
 - **TIP:** EXPERIENȚĂ (părerea ei despre un produs; carusel de recenzie a unui produs).
@@ -11,8 +11,8 @@
 
 ## Argumentul (3 propoziții)
 1. **Teza:** Supergoop Glowscreen SPF 30 e un SPF pe care îl cumpăr din nou.
-2. **Motivul (nota ei):** se aplică ușor și nu lasă urmă albă, textura e ușoară, aproape gel-cremă, iar glow-ul e real, dar subtil: nu arată ca strălucirea de ulei.
-3. **Concluzia:** îl recomand pentru rutina de zi, mai ales când vrei un ten îngrijit fără alt machiaj peste; o întreb pe cititoare ce SPF folosește dimineața.
+2. **Motivul (nota ei):** se aplică ușor și nu lasă urme albe, textura e ușoară, aproape gel-cremă, iar glow-ul e adevărat, dar discret: nu arată uleios.
+3. **Concluzia:** recomand SPF-ul pentru rutina de zi, mai ales când vrei un ten îngrijit fără machiaj peste; o întreb pe cititoare ce SPF folosește dimineața.
 
 ## Variante de hook (min. 5; directorul alege)
 1. „Merită Supergoop Glowscreen SPF 30 pentru tenul care lucește deja?” *(Întrebare; formularea ei din 14.10)*
@@ -22,7 +22,7 @@
 5. „Cum arată un glow subtil de la un SPF.” *(Curiozitate)*
 6. „Un SPF care se absoarbe și nu stă pe față.” *(Detaliu concret)*
 
-## Texte pe imagini (propunere; coperta = hook-ul ales de director)
+## Texte pe imagini (aprobate de Andreea, 17.10; coperta = hook-ul ales de director)
 1. **Copertă (generată, cu fața ei):** „Un SPF cu glow, fără luciu uleios.” *(ales de director)*
 2. **Aplicarea.** Supergoop Glowscreen SPF 30. Se aplică ușor și nu lasă deloc urme albe.
 3. **Textura.** E ușoară, aproape gel-cremă. Se absoarbe și nu se simte pe față.
@@ -41,10 +41,10 @@ Hashtag-uri (4): #SkincareRoutine #SkincareReviews #TenStralucitor #GlowSkin
 Sunet: melodie propusă `[DE APROBAT]`: „Here Comes the Sun” – The Beatles (calmă, nefolosită până acum la nicio postare; existența o verifici tu în aplicație), volum mic; alternativă: sunet original. Fără comentariu fixat.
 
 ## Lista de control pentru verificarea imaginilor (GRESELI 23–24: cuvintele cu ă, â, î, ș, ț care trebuie confirmate pe imagine)
+- Slide 1: glow, luciu, uleios, fără.
 - Slide 2: Aplicarea, aplică, ușor, lasă, urme, albe.
 - Slide 3: Textura, ușoară, gel-cremă, absoarbe, și, simte, față.
 - Slide 4: Glow-ul, adevărat, discret, uleios, și, odihnit, sănătos, Recomand, rutina, când, îngrijit, fără, machiaj.
-- Slide 1: glow, luciu, uleios, fără.
 - Slide 5: Îl, cumpăr, folosești, dimineața.
 
 ## Prompturi pentru imagini (EXPERIENȚĂ: produsul real ca referință, metoda B)
@@ -57,7 +57,7 @@ Sunet: melodie propusă `[DE APROBAT]`: „Here Comes the Sun” – The Beatles
 ```
 Păstrează exact trăsăturile femeii din fotografia de referință încărcată. Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din poză DOAR fața și părul; ignoră bluza și fundalul din poză.
 O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Prim-plan de la piept în sus: aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, privire directă spre obiectiv, un zâmbet mic. Poartă o bluză din bumbac galben-unt pal, cu decolteu rotund. Machiaj discret, natural, fără eyeliner, gene cu puțină mascara, buze în culoarea lor naturală, piele naturală, fără efect lucios și fără efect de filtru. Piele reală: pori vizibili, mici imperfecțiuni, ușoară asimetrie, fără aspect airbrushed sau plastic. Nu ține nimic în mână, niciun produs în cadru. Lumină naturală de fereastră, din stânga, umbre moi. Fundal: perete neted, alb-crem, mat, fără obiecte. Tonuri: alb-crem, galben-unt, auriu discret, accent terracotta la text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă; ă cu semn rotunjit, nu â), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "Un SPF cu glow, fără luciu uleios.". Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă; ă cu semn rotunjit, nu â), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "Un SPF cu glow, fără luciu uleios." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
 ```
 
 ### Imaginea 2
@@ -98,15 +98,15 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă; ă cu semn rotunj
 5. Andreea, relaxată, zâmbește spre cameră; scrie «Îl cumpăr din nou. Tu ce SPF folosești dimineața, mat sau cu glow?»
 
 ## Test argument (verdict → propoziția care îl justifică)
-- «Se aplică ușor, fără urmă albă» → slide 2 (nota ei).
+- «Se aplică ușor, fără urme albe» → slide 2 (nota ei).
 - «Textură ușoară, se absoarbe» → slide 3 (nota ei).
-- «Glow real, dar subtil, nu ulei» → slide 4 (nota ei).
-- «Îl recumpăr» → slide 5 (coloana «Îl recumpăr?: Da» din produse_incercate.md).
+- «Glow adevărat, dar discret, nu uleios» → slide 4 (nota ei).
+- «Îl cumpăr din nou» → slide 5 (coloana «Îl recumpăr?: Da» din produse_incercate.md).
 
 ## Rolul fiecărei informații
 | Slide | Informația | Rol | Sursa |
 |---|---|---|---|
-| 2 | aplicare ușoară, fără urmă albă | Dovadă | nota ei |
+| 2 | aplicare ușoară, fără urme albe | Dovadă | nota ei |
 | 3 | textură gel-cremă, se absoarbe | Dovadă | nota ei |
-| 4 | glow subtil, nu ulei; recomandare pentru zi | Dovadă + verdict | nota ei |
-| 5 | îl recumpără; întrebare | Verdict + CTA | nota ei |
+| 4 | glow discret, nu uleios; recomandare pentru zi | Dovadă + verdict | nota ei |
+| 5 | îl cumpără din nou; întrebare | Verdict + CTA | nota ei |
