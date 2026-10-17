@@ -30,7 +30,7 @@ Cinci tipuri de continut, fiecare cu propriul agent in `prompts/`:
 | un prompt de poza (pentru generare AI) | `prompts/instagram_photo_prompt.md` | prompt text in romana + un text scurt de descriere pentru Instagram, gata de copy-paste |
 | o postare de Instagram | `prompts/instagram_post_prompt.md` | caption + intrebare + hashtag-uri + prompt de poza complet |
 | un reel cu voiceover pentru ElevenLabs | `prompts/instagram_reels_prompt.md` | script + structura + secventa vizuala (+ generare efectiva prin Chrome) |
-| un carusel (4-8 slide-uri, cat cere ideea; imagine reala pe fiecare) | `prompts/instagram_carousel_prompt.md` | imagine + text per slide, caption, hashtag-uri |
+| un carusel (cu text pe imagini; 4-8 slide-uri, cat cere ideea; imagine reala pe fiecare; mai multe poze fara text pe imagini = postare, nu carusel) | `prompts/instagram_carousel_prompt.md` | imagine + text per slide, caption, hashtag-uri |
 | Stories pentru un continut deja generat | `prompts/instagram_stories_prompt.md` | 2-3 frame-uri: text + sticker (sondaj/quiz/slider) + fundal 9:16 |
 
 ## Rutare — obligatoriu
