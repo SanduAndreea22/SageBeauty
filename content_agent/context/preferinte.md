@@ -439,3 +439,5 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 2026-10-17 — Andreea: «carusel cu o frază e pentru carusel cu texte pe poze, ok? Acolo aplicăm regula cu 4–8 poze. E ok?» → da. Regulă clarificată: caption de o frază + ghidul de 4–8 slide-uri = doar la carusel CU TEXT PE IMAGINI. Una sau mai multe poze fără text pe imagini = POSTARE (caption 2–4 propoziții, în vocea ei, hook primul; fără regula 4–8). Scris în `tone_of_voice.md` (loc unic), `CLAUDE.md` (tabel rutare), `instagram_carousel_prompt.md`. Rezolvă conflictul anunțat pentru VS Fashion Show.
 
 2026-10-17 — Andreea: a șters Glow Diary de pe TikTok (poză greșită din carusel, văzută târziu). Nu mai există 48h pe TikTok; Instagram rămâne. Repostarea: nespecificată.
+
+2026-10-17 — Andreea: «dacă l-am postat e logic că l-am pus pe ambele și că am corectat» → când spune că a postat un conținut, se înțelege pe AMBELE platforme (TikTok + Instagram) și cu corecturile făcute; nu se mai întreabă și nu se notează «nespecificat». Excepție: dacă spune explicit altfel. Blush 17.10: postat pe ambele, slide 7 corectat.
