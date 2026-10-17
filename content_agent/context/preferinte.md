@@ -454,3 +454,4 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 
 ## 2026-10-17 — Supergoop (Lu 19.10): texte aprobate de Andreea
 - Andreea a aprobat textele finale de pe imagini ("E ok"). Expresia „l-am băgat în rutină” a fost scoasă (calc; „repede” nu era în notă). Evaluatorul de română a ratat-o la prima trecere (a păstrat-o ca „colocvială”), deci a doua trecere s-a făcut cu regula de editor nativ integrală. Regula „exemplu real de folosire sau DUBIOASĂ” APROBATĂ de Andreea și aplicată 17.10 (`limba_romana_beauty.md` pct. 4b, fișa `evaluator-romana`, `orchestrator.md`); de verificat la următorul lot de `auditor-reguli`.
+- 2026-10-17, Supergoop: Andreea spune că produsul „nu prea e cremă”, ci „mai mult ca un fond de ten foarte subțire” (aspect pe blat/piele). Nu se desenează cremă în imaginea 3; textul slide 3 rămâne „aproape gel-cremă” (nota ei) până decide ea altfel.
