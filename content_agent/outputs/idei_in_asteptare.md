@@ -168,3 +168,6 @@ Nu intră în plan până nu alege ea (plan 22.10). Etichete: **EDU** = educați
 - **Rubrici (etichete, ca în raportul directorului 15.10):** Glow Diary Investigates (EDU: „De ce devine fondul portocaliu?”, „De ce se strânge anticearcănul?”) · Worth the Hype? (cere părerile ei sau comparație X vs Y educațională) · Beauty Mistakes I Learned From (EXP, doar ce a spus) · The Beauty Decoder (EDU: „cool-neutral”, dewy/satin/matte).
 - **Întrebări pentru comentarii:** roz sau piersică; luminos sau mat; produs recumpărat fără să stai pe gânduri; cel mai greu produs de ales online. Se folosesc doar ca întrebare finală într-un carusel, nu ca postări separate.
 - **De reținut:** ordinea propusă de ChatGPT (blush → fond portocaliu → „blush pe tip de ten”) e deja în plan (fond portocaliu 16.10, blush 17.10).
+
+## Amânate din planul v3 (15–21.10), scoase din plan de Andreea (17.10: «planul ăla nu se mai aplică»); fără dată
+- «Spa-ul de pe Pinterest vs 20 de minute dimineața» (obiecția «n-am timp de atâția pași») · «De ce nu-mi ține machiajul toată ziua» (analiza tenului: sebum 432 vs 190; data analizei 14.09.2025) · «Machiaj pentru ochi căzuți, fără eyeliner» (MIXT, episodul «Ochi» din «Rutina pe zone»). Se reiau doar la cererea ei.
