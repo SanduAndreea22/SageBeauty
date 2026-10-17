@@ -7,7 +7,7 @@
 
 ## Ordinea pozelor (carusel de 3, fără text pe imagini)
 1. `poza-2.jpg` (privire de ansamblu, coperta) → 2. `poza-1.jpg` (ea din spate) → 3. `poza-3.jpg` (detaliu papuci/pătură).
-Poza cu fața ei: nedecisă (real, făcută de ea, sau portret generat separat).
+Poza cu fața ei: NU (Andreea, 17.10: «Fără poza cu fața mea»); rămân cele 3 poze, ea apare doar din spate în poza 1.
 
 ## Hook-uri (5; director nerulat) — se alege varianta 5
 1. „Azi e Victoria's Secret Fashion Show 2026: tu o vezi live sau pe rezumat?” (Întrebare)
