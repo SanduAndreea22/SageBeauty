@@ -1,6 +1,6 @@
 # PLAN ACTIV Lu 19 – Du 25 octombrie 2026 — APROBAT de Andreea (17.10.2026: «Da aprob»)
 
-> **Stare:** aprobat ca plan (cu pragurile propuse). **PROVIZORIU:** se actualizează la 20.10 (după portocaliu și blush la 48h) și se ajustează Jo 22 – Du 25 la retro 22.10. **Încă de decis de Andreea:** tema de la Jo 22 (blush vs bronzer sau loc pentru Rare Beauty vs YSL, doar când spune ea) și ideea personală de la Du 25 (D, C sau E). **Neaprobat explicit, nu e în plan:** «Urmărește-mă pentru partea 2» (conflict de reguli) și un nou test de reclamă. Planul v3 (15–21.10) a fost anulat de ea (17.10) și arhivat în `outputs/planuri/2026-10-15_10-21-v3-anulat-17-10.md`. Sursa: `outputs/rapoarte/2026-10-17-plan-19-25-octombrie-draft.md` (director).
+> **Stare:** aprobat ca plan (cu pragurile propuse). **PROVIZORIU:** se actualizează la 20.10 (după portocaliu și blush la 48h) și se ajustează Jo 22 – Du 25 la retro 22.10. **Încă de decis de Andreea:** ~~tema de la Jo 22~~ **decisă 17.10: Jo 22 = «Blush vs bronzer: la ce e bun fiecare»** (Rare Beauty vs YSL rămâne doar când spune ea) · ideea personală de la Du 25 (D, C sau E) se decide mai târziu (Andreea: «Duminica vedem»). **Neaprobat explicit, nu e în plan:** «Urmărește-mă pentru partea 2» (conflict de reguli) și un nou test de reclamă. Planul v3 (15–21.10) a fost anulat de ea (17.10) și arhivat în `outputs/planuri/2026-10-15_10-21-v3-anulat-17-10.md`. Sursa: `outputs/rapoarte/2026-10-17-plan-19-25-octombrie-draft.md` (director).
 
 # Plan NOU Lu 19 – Du 25 octombrie 2026 — DRAFT v3 PROVIZORIU (director, 17.10.2026)
 

@@ -449,3 +449,5 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 2026-10-17 — Andreea a trimis poza produsului pentru Lu 19: tub Supergoop! **Glow Screen «Golden Hour» SPF 30**, 10 mL / 0.34 fl. oz. («Hydrating, Glowing Sunscreen Primer»; mini). Salvată: `knowledge/poze/supergoop-glowscreen-golden-hour-10ml.jpg`. Notă: nota ei din `produse_incercate.md` spune «Glowscreen SPF 30» (fără «Golden Hour»); la text se folosește numele de pe ambalaj sau doar «Glowscreen SPF 30», fără să se afirme ceva despre varianta de nuanță pe care nu a spus-o.
 
 2026-10-17 — Andreea: «Duminica vedem» → alegerea pentru Du 25 (D, C sau E) se amână; se hotărăște mai târziu (la actualizarea planului din 20.10 sau la retro 22.10). Nu se mai întreabă înainte.
+
+2026-10-17 — Andreea: «Joi da e ok blush vs bronzer» → Jo 22.10 = «Blush vs bronzer: la ce e bun fiecare» (educațional, experiment 1). Rare Beauty vs YSL rămâne doar când spune ea.
