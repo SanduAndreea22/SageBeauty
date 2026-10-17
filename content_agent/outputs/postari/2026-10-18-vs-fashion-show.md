@@ -17,7 +17,7 @@ Poza cu fața ei: NU (Andreea, 17.10: «Fără poza cu fața mea»); rămân cel
 5. „În noaptea asta e Victoria's Secret Fashion Show 2026 – tu ce aștepți cel mai mult: modelele, muzica sau machiajul?” (Întrebare cu 3 opțiuni; leagă de nișa makeup)
 
 ## Instagram
-Caption (o frază, fără text pe imagini deci întrebarea intră în caption): În noaptea asta e Victoria's Secret Fashion Show 2026 – tu ce aștepți cel mai mult: modelele, muzica sau machiajul? 🎀
+Caption (3 propoziții — Andreea, 17.10: «nu e carusel clasic… e mai mult spre postare» → se aplică regula postării, 2–4 propoziții; hook primul, imaginile n-au text): În noaptea asta e Victoria's Secret Fashion Show 2026. În poze e mult roz, cu dungi și aripi 🎀 Tu ce aștepți cel mai mult: modelele, muzica sau machiajul?
 (Dacă postezi sâmbătă seara: „Duminică e …”. Ora show-ului: 02:30 luni, ora României.)
 Hashtag-uri (5): #victoriassecret #vsfashionshow #pinkaesthetic #makeupromania #beautyromania
 
@@ -44,3 +44,6 @@ Verifică după postare că descrierea (caption-ul) a apărut pe Instagram și p
 
 ## Verificare
 Verificare: ✅ — fraze la persoana I: niciuna (textul nu vorbește despre Andreea). Evaluator-romana: retușuri aplicate; corector-logica: CLAR (2 treceri); paznic-reguli: a doua trecere cu 4 detalii de fișier, reparate (hook ales de director, «În noaptea asta», amintirea de după postare, linia Verificare). NEVERIFICAT: conținutul URL-urilor din Fișă (data/ora/artiștii, din căutare web [O]) și melodia (o verifică Andreea în aplicație). Reverificarea datei: duminică dimineață.
+
+## Schimbare 17.10 (Andreea): tratat ca POSTARE, nu carusel clasic
+Regula din `tone_of_voice.md` zice «postare cu mai multe imagini = o singură frază»; Andreea a spus că aceasta e mai mult spre postare (3 poze reale, fără text pe imagini) → caption IG de 3 propoziții, în vocea ei, doar cu ce se vede și cu data show-ului. Conflict anunțat Andreei. Caption-ul nou NU a trecut încă prin evaluator/corector/paznic (NEVERIFICAT de agenți; verificat de orchestrator pe regulile 5, 6/16, 22, 24).
