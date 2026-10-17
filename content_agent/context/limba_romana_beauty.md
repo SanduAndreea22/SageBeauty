@@ -11,6 +11,7 @@ Nu explici cum poate fi interpretată o propoziție. Dacă nu sună natural citi
 2. **Pentru fiecare formulare schimbată, spui pe scurt de ce suna nefiresc** (calc din engleză, formulă de formular, cuvânt rar vorbit, construcție eliptică etc.). E motivul nefirescului, nu o explicație despre cum poate fi interpretată propoziția (aceea rămâne interzisă: o rescrii).
 3. **Păstrezi sensul original. Nu adaugi experiențe, verdicte sau afirmații despre ea.** Limitele „dezvolți, nu copiezi” (GRESELI 16) rămân cele de mai jos, la „Rolul agentului”: cine dezvoltă o notă a ei pentru conținut de experiență are libertatea de acolo; regula de aici privește doar verificarea, unde nu se adaugă nimic.
 4. **Dacă o formulare e deja firească, nu o schimbi.**
+4b. **„Colocvial” nu e motiv de păstrare (Andreea, 2026-10-17, după „l-am băgat în rutină”).** Orice expresie figurată sau colocvială (verb folosit în alt sens, calc după engleză) se păstrează doar dacă evaluatorul dă un **exemplu real de folosire în română** (cum ar spune-o o prietenă); dacă nu poate, o marchează **DUBIOASĂ** cu alternativă. Evaluatorul își deschide fișa proprie și citește aceste puncte integral; orchestratorul le copiază integral în cerere. Raportul trebuie citit critic, nu luat drept dovadă că verificarea s-a făcut (GRESELI 24).
 5. Dacă textul e **citat nemodificat de pe site-ul ei** (capturi), nu se rescrie în imagine: formulările nefirești se semnalează și decide ea dacă le corectează la sursă.
 
 ## Procesul (obligatoriu)
