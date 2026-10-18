@@ -33,6 +33,7 @@ Promptul se scrie **din poza încărcată** (numărul și numele produselor se c
 - **Nu se „editează" imaginea** (regula Andreei 2026-09-29: prompturile de corectură/editare nu merg). Clarificare 2026-10-06: „nu se editează” = nu continui aceeași conversație ChatGPT cu un prompt de corectură; metoda din §2B (conversație NOUĂ, cu poza ei ca referință, „Păstrează EXACT… Schimbă DOAR fundalul”) rămâne valabilă. Se trimite **promptul COMPLET din nou**, plus linia „pe [produs] trebuie să scrie exact [text din poză]".
 - Linia „exact" se ia **din poza reală** (citită de echipă), nu din memorie.
 - Dacă după a doua generare scrisul mare tot e greșit, echipa spune **clar și o dată** ce rămâne greșit, fără bucle de variante noi; decide Andreea.
+- **Greșeli mici de text — retușul se oferă PRIMUL (Andreea, 2026-10-18):** dacă greșeala e doar o literă sau un diacritic într-un cuvânt, iar imaginea e în rest bună, îi spun de la început că poate fi retușată (litera se corectează direct în imagine, apoi verificată mărit, ca la blush slide 7) și îi ofer asta înaintea refacerii imaginii. Refacerea cu promptul complet rămâne pentru greșeli mari (cuvinte lipsă, produs greșit, text peste față). Decide Andreea.
 - **Nu se propune niciodată poza reală ca rezervă / „plan B"** (Andreea a refuzat explicit, de 3 ori, 2026-10-04). Doar dacă cere ea.
 
 ## 5. Verificarea înainte să zic „bun" (orchestratorul)
