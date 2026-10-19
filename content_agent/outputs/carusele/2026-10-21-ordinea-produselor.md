@@ -10,11 +10,11 @@
   - `context/hashtaguri.md`: `#SkincareRoutine`, `#IngrijireaTenului` (setul 2), `#MakeupRomania` (setul 3); `#MakeupTips` și `#SkincareTips` sunt specifice temei (`#BeautyRomania` din setul 1 scos, vezi Instagram).
   - `andreea-referinta-fata.jpg`: doar fața și părul, pentru imaginile 1 și 8 (A7: fața poate apărea la educațional).
   - `context/haine_folosite.md`: haina nouă.
-- **SURSE EXCLUSE:** `knowledge/produse_incercate.md`, `analiza_ten.md`, `despre_mine.md`, `profilul_meu.md`, orice produs, notă sau afirmație despre pielea ei; timpul de absorbție / «așteaptă între straturi» (alt unghi, deja în Ma 20); «~1 minut între straturi» și «SPF 30+» din research (cifre NEVERIFICAT); distincția «SPF mineral vs chimic» ca regulă fermă (ipoteză; apare doar ca «urmează indicațiile de pe ambalaj»); uleiurile faciale «ultimele» ([O] de verificat); mecanismele «diluat», «pilling», «uleiul blochează» [H]; ordinea dintre pudră și spray (surse contradictorii); mărci și nume de medici sau de makeup artiști pe imagini; produsele reale ale ei și poze de produs.
+- **SURSE EXCLUSE:** `knowledge/produse_incercate.md`, `analiza_ten.md`, `despre_mine.md`, `profilul_meu.md`, orice produs, notă sau afirmație despre pielea ei; timpul de absorbție / «așteaptă între straturi» (alt unghi, deja în Ma 20); «~1 minut între straturi» și «SPF 30+» din research (cifre NEVERIFICAT); distincția «SPF mineral vs chimic» ca regulă fermă (ipoteză; apare doar ca «dacă pe ambalajul lui scrie altfel, fă cum scrie acolo»); uleiurile faciale «ultimele» ([O] de verificat); mecanismele «diluat», «pilling», «uleiul blochează» [H]; ordinea dintre pudră și spray (surse contradictorii); mărci și nume de medici sau de makeup artiști pe imagini; produsele reale ale ei și poze de produs.
 
 ## Argumentul (3 propoziții)
 1. **Teza:** ordinea în care îți aplici produsele are o logică simplă: îngrijirea vine înaintea machiajului, iar în cadrul lor fiecare produs își are locul.
-2. **Motivul (cunoștințe generale + [F] din research, formulate prudent; toate NEVERIFICAT pe pagină):** de obicei se merge de la curățare la ser, hidratantă și SPF, apoi la machiaj; produsele de îngrijire se aplică de la textura cea mai fluidă la cea mai groasă (un ser aplicat peste o cremă groasă poate pătrunde mai greu); SPF-ul e ultimul pas de îngrijire, iar primerul e primul pas de machiaj; la corector nu există o ordine fixă, iar fixarea vine la sfârșit.
+2. **Motivul (cunoștințe generale + [F] din research, formulate prudent; toate NEVERIFICAT pe pagină):** de obicei se merge de la curățare la ser, hidratantă și SPF, apoi la machiaj; produsele de îngrijire, în afară de SPF, se aplică de la textura cea mai fluidă la cea mai groasă (un ser aplicat peste o hidratantă groasă poate pătrunde mai greu); SPF-ul, de obicei după hidratantă, e ultimul dintre produsele de îngrijire, iar primerul, dacă îl folosești, e de obicei primul pas de machiaj; la corector nu există o ordine fixă, iar fixarea vine la sfârșit.
 3. **Concluzia:** cititoarea are în cap o ordine clară pe care o poate ține minte, știe unde nu există o regulă unică (corectorul) și e invitată să spună ce face ea.
 
 ## Variante de hook (6; **ALES de director, 21.10: varianta 1**, pusă exact pe copertă; avizul: `_verificari/2026-10-21-ordinea-produselor.director.md`)
@@ -29,7 +29,7 @@ Toate sunt permise la EDUCAȚIONAL (A15) și diferă ca tip de Ma 20 (Contraintu
 Alegerea directorului: varianta 1 (rezerva: varianta 2).
 
 ## Texte pe imagini (8 slide-uri; coperta = hook-ul ales de director)
-Sensul fiecărei propoziții, scris înainte de frază: (2) da, în mare parte, pentru că există o ordine obișnuită: curățare, ser sau tratament, hidratantă și SPF, apoi machiajul, pe pielea pregătită; (3) produsele de îngrijire se aplică de la textura cea mai fluidă la cea mai groasă, pentru că serul pus peste o cremă groasă poate pătrunde mai puțin; (4) SPF-ul vine după hidratantă și rămâne ultimul strat de îngrijire, iar dacă pe ambalaj scrie altfel, ai indicațiile produsului; (5) primerul e machiaj, nu îngrijire, deci vine după SPF și înaintea fondului; (6) la corector ordinea depinde: unii îl pun înainte de fond, alții după, iar fixarea vine la sfârșit; (7) rezumatul, cu «de obicei» la început; (8) întrebare cu răspuns dintr-un cuvânt.
+Sensul fiecărei propoziții, scris înainte de frază: (2) da, în mare parte, pentru că există o ordine obișnuită: curățare, ser sau tratament, hidratantă și SPF, apoi machiajul, pe pielea pregătită; (3) produsele de îngrijire, în afară de SPF, se aplică de la textura cea mai fluidă la cea mai groasă; serul pus peste o hidratantă groasă poate pătrunde mai greu; (4) SPF-ul, de obicei după hidratantă, e ultimul dintre produsele de îngrijire, iar dacă pe ambalajul lui scrie altfel, faci cum scrie; (5) dacă folosești primer, de obicei e primul pas de machiaj, după SPF și înaintea fondului; (6) la corector nu există o ordine fixă: unii îl pun înainte de fond, alții după; de obicei fixarea vine la sfârșit; (7) rezumatul, cu «de obicei» la început, acoperă și regula fluid → gros; (8) întrebare cu răspuns dintr-un cuvânt.
 
 1. **Copertă (generată, cu fața ei):** „Ordinea produselor chiar contează?” și dedesubt, o a doua linie, mai mică: „De la curățarea tenului la fixarea machiajului.” *(linia a doua aduce doar intervalul, nu repetă hook-ul)*
 2. **Baza.** Da, în mare parte: există o ordine obișnuită. De obicei, întâi vine curățarea, apoi serul sau alt tratament, apoi hidratanta și SPF-ul. Machiajul vine abia după ele, pe pielea pregătită.
@@ -43,7 +43,8 @@ Sensul fiecărei propoziții, scris înainte de frază: (2) da, în mare parte, 
 Cuvinte-fir: «îngrijire» (slide-urile 2–4, 7) și «machiaj» (2, 4–7) folosite la fel peste tot; «pas» = fiecare element din ordine. Titlurile 2–7 nu repetă formula «substantiv cu articol + sebum/timp» din Ma 20.
 
 ## Instagram
-Descriere (o singură frază; prima parte = ce caută cititoarea; nu repetă coperta și nu rezumă slide-urile; se termină cu întrebarea, permisă de N2): La corector se împart părerile: tu îl pui înainte sau după fond?
+Descriere (o singură frază; prima parte = ce caută cititoarea; nu repetă coperta și nu rezumă slide-urile; se termină cu întrebarea, permisă de N2): În ce ordine îți aplici produsele de îngrijire și machiajul, iar corectorul îl pui înainte sau după fond?
+*(Notă: o singură frază; prima parte = ce caută cititoarea (ordinea în care se aplică îngrijirea și machiajul), a doua = întrebarea finală, permisă de N2; cuvântul-fir «îngrijire», ca pe slide-uri; fără expresii colocviale (4b); nu copiază coperta și nu rezumă slide-urile. Înlocuiește varianta «La corector se împart părerile…», care pierduse prima parte.)*
 Hashtag-uri (5): #SkincareRoutine #MakeupTips #MakeupRomania #IngrijireaTenului #SkincareTips
 *(Notă: #BeautyRomania înlocuit cu #SkincareTips, pentru că Ma 20 avea #MakeupRomania, #MakeupTips și #BeautyRomania; #BeautyRomania e cel mai general dintre cele trei, iar #SkincareTips e specific temei, cu jumătatea de îngrijire a ordinii. #MakeupRomania și #MakeupTips rămân, fiind cele mai potrivite pentru partea de machiaj. La TikTok rămân 2 comune cu Ma 20, #MakeupRomania și #MakeupTips: nu am schimbat, cererea a fost pentru un singur hashtag.)*
 Emoji: 0. Fără cerere de salvare peste întrebare (E7); salvarea o servește slide-ul 7. Fără fraza de trimitere.
@@ -129,13 +130,13 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă; ă cu semn rotunj
 
 ## Test argument (verdict → propoziția care îl justifică)
 - «Ordinea produselor chiar contează?» (coperta) → slide 2 răspunde direct: «Da, în mare parte», apoi ordinea; «în mare parte» păstrează prudența, pentru că slide 6 arată un pas fără regulă unică.
-- «Îngrijirea vine înaintea machiajului, pe pielea pregătită» → slide 2 ([F] AAD, Cleveland Clinic; NEVERIFICAT pe pagină; motivul din text = doar poziția, mecanismul lipsește în sursă, [LIPSA]).
-- «Se merge de la textura cea mai fluidă la cea mai groasă; un ser aplicat peste o cremă groasă poate pătrunde mai greu» → slide 3 ([F] dermatolog citat de Cleveland Clinic, NEVERIFICAT; «poate» păstrează prudența; mecanismele «uleiul blochează» / «pilling» nu apar, sunt [H]).
-- «SPF-ul e ultimul pas de îngrijire, după hidratantă» → slide 4 ([F] Cleveland Clinic; dermatologi citați în Globe and Mail; NEVERIFICAT; «diluat» nu apare, [H]; «dacă ambalajul scrie altfel» acoperă diferența de tip de SPF, ipoteză neafirmată ca regulă).
-- «Primerul vine după SPF, înainte de fondul de ten» → slide 5 ([O]/[H], fără sursă neutră în research; justificarea din text decurge din slide 2 (machiajul vine după îngrijire; primerul e primul pas de machiaj), formulată cu «de obicei»; de verificat de director dacă rămâne).
-- «Fixarea vine la sfârșit» → slide 6, o singură propoziție scurtă ([O] morphe.com și altele, slab; apare doar poziția generală «la sfârșit»; ordinea pudră/spray omisă: surse contradictorii).
+- «Îngrijirea vine înaintea machiajului, pe pielea pregătită» → slide 2 ([F] AAD, Cleveland Clinic; NEVERIFICAT pe pagină; motivul din text = doar poziția, mecanismul lipsește în sursă, [LIPSA]; «Da, în mare parte: există o ordine obișnuită» nu afirmă consecințe, doar existența unei ordini).
+- «Produsele de îngrijire, în afară de SPF, se aplică de la textura cea mai fluidă la cea mai groasă; un ser aplicat peste o hidratantă groasă poate pătrunde mai greu» → slide 3 ([F] dermatolog citat de Cleveland Clinic, NEVERIFICAT; «poate» păstrează prudența; mecanismele «uleiul blochează» / «pilling» nu apar, sunt [H]).
+- «SPF-ul, de obicei după hidratantă, e ultimul dintre produsele de îngrijire» → slide 4 ([F] Cleveland Clinic; dermatologi citați în Globe and Mail; NEVERIFICAT; «diluat» nu apare, [H]; «dacă pe ambalajul lui scrie altfel, fă cum scrie acolo» = sfat prudent, nu fapt din research; acoperă diferența de tip de SPF, ipoteză neafirmată ca regulă; «chiar înainte de machiaj» scos, ca să nu contrazică Ma 20, «după SPF așteaptă puțin mai mult»).
+- «Dacă folosești primer, de obicei el e primul pas de machiaj: vine după SPF și înainte de fondul de ten» → slide 5 ([O]/[H], fără sursă neutră în research; condiționat de «dacă folosești» și «de obicei», fără «așa că» pe o premisă [H]; de verificat de director dacă rămâne).
+- «De obicei, fixarea vine la sfârșit» → slide 6, o singură propoziție scurtă ([O] morphe.com și altele, slab; apare doar poziția generală «la sfârșit», cu «de obicei»; ordinea pudră/spray omisă: surse contradictorii).
 - «La corector nu există o ordine fixă» → slide 6 ([O] presă/mărci: MAC, Bobbi Brown, Beaut.ie, NEVERIFICAT; formulat «unii… alții», fără nume).
-- «Rezumatul» → slide 7 repetă punctele din 2–6, nimic nou; «De obicei:» la început, ca rezumatul să nu fie mai ferm decât slide-urile.
+- «Rezumatul» → slide 7 repetă punctele din 2–6, inclusiv regula fluid → gros (fără SPF), nimic nou; «De obicei:» la început, ca rezumatul să nu fie mai ferm decât slide-urile.
 - «Tu pui corectorul înainte sau după fond?» → slide 8 (întrebarea e despre singurul pas la care slide 6 a spus «depinde»; răspunsul e un singur cuvânt).
 
 ## Rolul fiecărei informații
@@ -143,11 +144,11 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă; ă cu semn rotunj
 |---|---|---|---|
 | 1 | tema: ordinea produselor; intervalul «de la curățare la fixare» | Hook (ales de director) + ce e despre | alegerea directorului; linia a doua = intervalul |
 | 2 | «Da, în mare parte» + curățare → ser/tratament → hidratantă/SPF → machiaj | Răspuns direct și complet la întrebare (payoff devreme) | research, regula 1 |
-| 3 | subțire → gros; serul sub cremă | Detaliu din îngrijire + cauză prudentă | research, regula 2 |
-| 4 | SPF după hidratantă, ultimul de îngrijire | Detaliu + limită («urmează ambalajul») | research, regulile 3–4 |
-| 5 | primerul = primul pas de machiaj | Trecerea de la îngrijire la machiaj | research, regula 5 ([O]/[H]) |
+| 3 | fluid → gros (fără SPF); serul sub hidratanta groasă | Detaliu din îngrijire + cauză prudentă | research, regula 2 |
+| 4 | zoom pe SPF: de obicei după hidratantă, ultimul de îngrijire; ambalajul lui | Detaliu + limită («fă cum scrie acolo») | research, regulile 3–4 |
+| 5 | dacă folosești primer, de obicei primul pas de machiaj | Trecerea de la îngrijire la machiaj | research, regula 5 ([O]/[H]) |
 | 6 | corector: depinde (unii înainte, alții după); fixare la final, o propoziție | Re-hook prin conținut (surpriza: nu toți pașii au o regulă) + punte spre întrebarea finală | research, regula 6 ([O]) |
-| 7 | rezumat, cu «De obicei:» | Salvare | slide-urile 2–6 |
+| 7 | rezumat, cu «De obicei:», inclusiv regula fluid → gros | Salvare | slide-urile 2–6 |
 | 8 | întrebare dintr-un cuvânt | Comentarii | slide 6 |
 
 ## Reguli verificate (autoverificare; nu înlocuiesc paznicul)
