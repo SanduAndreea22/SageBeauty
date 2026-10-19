@@ -8,3 +8,8 @@
 ## Slide 4 refăcut (v2), mărit ≥2x
 - Text: BUN. Toate diacriticele corecte, „și” cu ș cu virgulă (verificat 6x), „sănătos”, „odihnit”, „când”, „îngrijit”, „fără”, „Recomand”.
 - Tub: „Supergoop!” corect acum (nu „Surgoop!”). Rămâne diferența: „GLOW SCREEN GOLDEN HOUR” e rotit 90° pe tubul în picioare (pe tubul real și la slide 2 e orizontal). Nu e greșeală de literă; decide Andreea (§4: la a doua generare se spune o dată ce rămâne).
+
+## Slide 4 — v3 (poza nouă a tubului ca referință), mărit
+- Tub: BUN (Supergoop!, GLOW SCREEN GOLDEN HOUR orizontal, SPF 30, 10 mL, capac galben).
+- Text: BUN, cu O SINGURĂ excepție: „odihnit şi sănătos” avea ş cu sedilă.
+- Retuș (regula „retușul se oferă primul”, 18.10): ş → ș cu virgulă, făcut de orchestrator pe imagine (cedila ștearsă, virgula luată din „adevărat,” de pe aceeași imagine). Rezultat verificat mărit 6x: ș cu virgulă. Fișier final: `supergoop-imagini/slide-4.png` (originalul de la ChatGPT: `slide-4-v3-original.png`).
