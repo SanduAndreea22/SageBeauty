@@ -33,7 +33,7 @@
 |---|---|---|---|
 | Lu 19 | Supergoop (SPF) | portocaliu, blush, VS | ✓ alt produs, altă categorie (skincare) |
 | Ma 20 | Fond arată diferit (EDU) | blush, VS, Supergoop | ✓ cu risc [H]: portocaliul (fond/nuanță) e al 4-lea înapoi; unghi diferit (finisaj/culoare după aplicare, nu nuanța greșită) |
-| Mi 21 | Două AI-uri | VS, Supergoop, fond-diferit | ✓ cu risc [H]: subton atins de portocaliu și blush (4–5 zile) |
+| Mi 21 | **ÎNLOCUIT (Andreea, 19.10, portocaliu sub prag): «Ordinea produselor contează?» (EDU)** | Supergoop, fond-diferit, VS | ✓ cu risc [H]: se atinge de Ma 20 slide 4 (straturi); unghi diferit: ORDINEA aplicării, nu timpul de absorbție. «Două AI-uri» → idei în așteptare |
 | Jo 22 | Blush vs bronzer (EDU) | Supergoop, fond-diferit, AI | ✓ cu risc [H]: blush 17.10 (5 zile), alt unghi (rolul fiecăruia) |
 | Vi 23 | Anticearcăn (EXP) | fond-diferit, AI, bronzer | ✓; ten/fond la 3 zile de Ma 20, alt produs și alt unghi (recumpărare) |
 | Sa 24 | Machiaj încărcat (EDU) | AI, bronzer, anticearcăn | ✓ unghi: straturi/ordine, nu un produs |
@@ -57,7 +57,8 @@ Pentru toți: măsurare la **48h exact** (vârsta scrisă pe captură), TikTok +
 - **De la Andreea:** nimic în afară de imagini. Efort: mediu–mare (≈6–8).
 - **Indicator:** salvări + non-urmăritori IG. **Măsurare:** Jo 22 (în ziua retro-ului). **Prag:** ≥3 salvări TikTok și ≥36% non-urmăritori IG. Reper: fond 23.09 5 salvări. Set hashtag: 3.
 
-### Mi 21.10 — carusel 5 slide-uri — EXPERIENȚĂ (întrebare pentru comentarii)
+### Mi 21.10 — **ÎNLOCUIT 19.10 (Andreea: «Da înlocuim»; portocaliu sub prag, regula de mai jos): «Ordinea produselor contează?», carusel EDUCAȚIONAL (skincare → SPF → primer → fond → fixare), scris de agent-carusel cu `research` înainte.** Itemul vechi, păstrat pentru istoric:
+### (vechi) Mi 21.10 — carusel 5 slide-uri — EXPERIENȚĂ (întrebare pentru comentarii)
 - **Idee / titlu propus:** „Două AI-uri, două păreri despre fața mea: cald sau rece?” Întrebare binară, cu fața pe copertă.
 - **Surse:** FOLOSITE: `profil_frumusete.md` (Makeup DNA, estimare AI), analiza de culori Vară Soft (`despre_mine.md`, `poze/analiza-culori-vara-soft-ai.png`), subton neutru (`profilul_meu.md`); totul spus ca „estimare AI”. EXCLUSE: povestea Clinique, fonduri/nuanțe de produs, paleta caldă ca regulă de machiaj (A6).
 - **Riscuri [H]:** aceeași mecanică ca portocaliul (întrebare simplă + fața pe copertă), care e acum sub prag; subtonul e atins de portocaliu și blush. **Se decide la actualizarea din 20.10** cu portocaliul la 48h: dacă e sub prag, itemul se înlocuiește cu „Ordinea produselor contează?” (EDU) sau altul din rezervă.

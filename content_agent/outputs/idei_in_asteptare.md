@@ -171,3 +171,5 @@ Nu intră în plan până nu alege ea (plan 22.10). Etichete: **EDU** = educați
 
 ## Amânate din planul v3 (15–21.10), scoase din plan de Andreea (17.10: «planul ăla nu se mai aplică»); fără dată
 - «Spa-ul de pe Pinterest vs 20 de minute dimineața» (obiecția «n-am timp de atâția pași») · «De ce nu-mi ține machiajul toată ziua» (analiza tenului: sebum 432 vs 190; data analizei 14.09.2025) · «Machiaj pentru ochi căzuți, fără eyeliner» (MIXT, episodul «Ochi» din «Rutina pe zone»). Se reiau doar la cererea ei.
+
+- **«Două AI-uri, două păreri despre fața mea: cald sau rece?» (Mi 21, scos 19.10):** întrebare binară cu fața pe copertă; scos fiindcă portocaliul (aceeași mecanică) a rămas sub prag. Se reia doar la cererea ei sau după retro.
