@@ -13,7 +13,7 @@
 
 ## Argumentul (3 propoziții)
 1. **Teza:** fondul de ten poate arăta altfel după ce îl aplici, iar nuanța e doar una dintre cauzele posibile.
-2. **Motivul (cunoștințe generale + [O]/[F] din research, formulate prudent):** sebumul poate închide fondul la culoare după câteva ore, fondul proaspăt întins arată altfel decât cel uscat, straturile de dedesubt care nu s-au absorbit îl pot face să se așeze neuniform, un subton diferit se vede abia pe piele, iar lumina schimbă felul în care arată aceeași nuanță.
+2. **Motivul (cunoștințe generale + [O]/[F] din research, formulate prudent):** sebumul poate modifica aspectul sau culoarea fondului în timp, fondul proaspăt întins arată altfel decât cel uscat, straturile de dedesubt care nu s-au absorbit îl pot face să se așeze neuniform, un subton diferit se vede abia pe piele, iar lumina schimbă felul în care arată aceeași nuanță.
 3. **Concluzia:** fiecare cauză are o verificare simplă (strat subțire, puțină așteptare, straturi lăsate să se așeze, dungi pe maxilar, o fereastră), iar întreb cititoarea când observă ea diferența.
 
 ## Variante de hook (6; directorul a ales varianta 1)
@@ -25,10 +25,10 @@
 6. „Pentru fetele cărora li se schimbă fondul după aplicare:” *(Adresare directă)*
 
 ## Texte pe imagini (8 slide-uri; coperta = hook-ul ales de director)
-Sensul fiecărei propoziții, scris înainte de frază: (2) pe zonele grase fondul se poate închide în timp; (3) fondul abia întins nu arată ca cel uscat; (4) straturile neabsorbite strică așezarea fondului; (5) nuanța poate avea aceeași deschidere ca pielea, dar alt subton; (6) lumina schimbă felul în care se vede nuanța.
+Sensul fiecărei propoziții, scris înainte de frază: (2) sebumul pielii poate modifica aspectul sau culoarea fondului în timp; (3) fondul abia întins nu arată ca cel uscat; (4) straturile neabsorbite strică așezarea fondului; (5) nuanța poate avea aceeași deschidere ca pielea, dar alt subton; (6) lumina schimbă felul în care se vede nuanța.
 
 1. **Copertă (generată, cu fața ei):** „Nuanța nu e singura vinovată.” și dedesubt, o a doua linie, mai mică: „De ce arată fondul altfel după ce îl aplici.”
-2. **Sebumul.** Grăsimea de pe piele (sebumul) se poate amesteca cu fondul și îl poate închide la culoare în timp, mai ales pe frunte, nas și bărbie. Pune fondul în strat subțire și verifică-l din nou mai târziu.
+2. **Sebumul.** Sebumul pielii se poate amesteca cu fondul de ten și îi poate modifica aspectul sau culoarea în timp. Pune fondul în strat subțire și verifică-l din nou mai târziu.
 3. **Timpul.** Fondul își arată culoarea abia după ce se usucă, așa că proaspăt întins poate arăta altfel. Așteaptă câteva minute înainte să judeci nuanța.
 4. **Straturile.** Dacă crema, SPF-ul sau primerul de dedesubt nu s-au absorbit, fondul se poate așeza neuniform, cu pete sau cocoloașe mici. Lasă fiecare strat să se absoarbă înainte să-l pui pe următorul, iar după SPF așteaptă și mai mult.
 5. **Subtonul.** O nuanță poate fi la fel de închisă sau de deschisă ca pielea ta și totuși să tragă spre roz, galben sau portocaliu. Fă dungi cu mai multe nuanțe pe linia maxilarului. La lumina zilei, după ce s-au uscat, se vede care dintre ele lasă o linie la limita cu gâtul.
@@ -53,7 +53,7 @@ Sunet: melodie propusă `[DE APROBAT]`: „Sunset Lover” – Petit Biscuit (ca
 ## Lista de control pentru verificarea imaginilor (GRESELI 23–24: literele ă, â, î, ș, ț de confirmat pe imagine, cuvânt cu cuvânt; ă ≠ â)
 (Refăcută cuvânt cu cuvânt, în ordinea din textele curente; fiecare apariție se confirmă pe imagine, inclusiv repetările.)
 - Slide 1: Nuanța (ț), vinovată (ă); linia mică: arată (ă), după (ă), îl (î).
-- Slide 2: titlu fără diacritice; text: Grăsimea (ă), și (ș), îl (î), închide (î), în (î) timp, și (ș) [nas și bărbie], bărbie (ă), în (î) strat, subțire (ț), și (ș) [verifică-l], verifică-l (ă), târziu (â).
+- Slide 2: titlu fără diacritice; text: și (ș), îi (î), în (î) timp, în (î) strat, subțire (ț), și (ș) [verifică-l], verifică-l (ă), târziu (â); Sebumul, pielii, modifica, aspectul, culoarea = fără diacritice.
 - Slide 3: titlu fără diacritice; text: își (î, ș), arată (ă), după (ă), usucă (ă), așa (ș, ă), că (ă), proaspăt (ă), întins (î), arăta (ă), Așteaptă (ș, ă), câteva (â, ă), înainte (î), să (ă), nuanța (ț).
 - Slide 4: titlu fără diacritice; text: Dacă (ă), așeza (ș), cocoloașe (ș), Lasă (ă), să (ă), absoarbă (ă), înainte (î), să-l (ă), următorul (ă), după (ă), așteaptă (ș, ă), și (ș).
 - Slide 5: titlu fără diacritice; text: nuanță (ț, ă), închisă (î, ă), deschisă (ă), și (ș), totuși (ș), să (ă), tragă (ă), Fă (ă), nuanțe (ț), după (ă), lasă (ă), gâtul (â).
@@ -76,7 +76,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă, nu sedilă; ă cu
 
 ### Imaginea 2 (Sebumul)
 ```
-O singură imagine verticală 4:5, nu un colaj. Fotografie ultrarealistă, macro din lateral, de aproape de blat, a unei singure dungi scurte de fond de ten lichid întinse cu o spatulă pe un blat de piatră bej-deschis (travertin) mat: aceeași dungă, într-o nuanță de piele medie, deschisă, dar cu capătul din dreapta mai închis la culoare decât restul dungii (trecere lină; o singură dungă, nu două nuanțe diferite). Fără recipient, fără mână, fără etichetă, fără marcă. Perete alb-crem estompat în fundal, lumină naturală de fereastră din stânga, umbre moi. Dunga stă în treimea de jos; treimea de sus rămâne liberă pentru text. Adaugă în treimea de sus, aliniat la stânga, îngroșat, mare, maro-roșcat închis, cu diacritice (ă cu semn rotunjit, â cu accent circumflex doar unde e cerut, ș și ț cu virgulă, nu sedilă): "Sebumul." și dedesubt, mai subțire, mai mic: "Grăsimea de pe piele (sebumul) se poate amesteca cu fondul și îl poate închide la culoare în timp, mai ales pe frunte, nas și bărbie. Pune fondul în strat subțire și verifică-l din nou mai târziu." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine (dacă nu încape, micșorează fontul, nu schimba niciun cuvânt). Rezoluție 4K.
+O singură imagine verticală 4:5, nu un colaj. Fotografie ultrarealistă, macro din lateral, de aproape de blat, a unei singure dungi scurte de fond de ten lichid întinse cu o spatulă pe un blat de piatră bej-deschis (travertin) mat: aceeași dungă, într-o nuanță de piele medie, deschisă, dar cu capătul din dreapta mai închis la culoare decât restul dungii (trecere lină; o singură dungă, nu două nuanțe diferite). Fără recipient, fără mână, fără etichetă, fără marcă. Perete alb-crem estompat în fundal, lumină naturală de fereastră din stânga, umbre moi. Dunga stă în treimea de jos; treimea de sus rămâne liberă pentru text. Adaugă în treimea de sus, aliniat la stânga, îngroșat, mare, maro-roșcat închis, cu diacritice (ă cu semn rotunjit, â cu accent circumflex doar unde e cerut, ș și ț cu virgulă, nu sedilă): "Sebumul." și dedesubt, mai subțire, mai mic: "Sebumul pielii se poate amesteca cu fondul de ten și îi poate modifica aspectul sau culoarea în timp. Pune fondul în strat subțire și verifică-l din nou mai târziu." Nu scrie niciun alt cuvânt, cifră, logo sau semn. Tot textul ocupă maximum o treime din imagine (dacă nu încape, micșorează fontul, nu schimba niciun cuvânt). Rezoluție 4K.
 ```
 
 ### Imaginea 3 (Timpul)
@@ -125,7 +125,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă; ă cu semn rotunj
 
 ## Test argument (verdict → propoziția care îl justifică)
 - «Nuanța nu e singura vinovată» (coperta) → slide-urile 2, 3, 4 și 6 dau cauze care nu țin de nuanță; slide-ul 5 arată partea de nuanță (subtonul).
-- «Sebumul poate închide fondul la culoare în timp» → slide 2 ([F, cu rezerve] lucrări despre întunecarea fondurilor lichide; [O] interviu cu o chimistă; NEVERIFICAT pe pagină).
+- «Sebumul pielii poate modifica aspectul sau culoarea fondului în timp» → slide 2 ([F, cu rezerve] lucrări despre întunecarea fondurilor lichide; [O] interviu cu o chimistă; NEVERIFICAT pe pagină).
 - «Fondul își arată culoarea abia după ce se usucă, așa că proaspăt întins poate arăta altfel» → slide 3 ([F] patent despre evaporare + [O] L'Oréal; NEVERIFICAT pe pagină; «câteva minute» = formulare vagă, [LIPSA] număr verificat).
 - «Straturile neabsorbite fac fondul să se așeze neuniform» → slide 4 ([O] dermatolog parafrazat de Allure; legătura cu CULOAREA nu se afirmă, e [H]; «după SPF așteaptă și mai mult» [O] Zoe Report).
 - «Un subton diferit se vede pe piele» → slide 5 ([O] ghiduri de testare pe maxilar; NEVERIFICAT; «să tragă spre» = formulare prudentă).
@@ -136,7 +136,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă; ă cu semn rotunj
 | Slide | Informația | Rol | Sursa |
 |---|---|---|---|
 | 1 | nuanța nu e singura cauză | Hook (contraintuitiv) | alegerea directorului |
-| 2 | sebum → fond mai închis; strat subțire | Cauză + sfat | research, cauza 1 |
+| 2 | sebum → aspectul sau culoarea fondului se pot modifica în timp; strat subțire | Cauză + sfat | research, cauza 1 |
 | 3 | fondul uscat ≠ fondul proaspăt; așteaptă | Cauză + sfat | research, cauza 3 |
 | 4 | straturi neabsorbite → așezare neuniformă | Cauză + sfat (re-hook vizual: cocoloașele) | research, cauza 4 |
 | 5 | subton diferit la aceeași deschidere; dungi pe maxilar | Cauză + sfat | research, cauza 5 |
