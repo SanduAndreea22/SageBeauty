@@ -45,20 +45,21 @@ Hashtag-uri (5): #FondDeTen #MakeupRomania #FoundationTips #MakeupTips #BeautyRo
 Emoji: 0.
 
 ## TikTok (photo mode, aceleași 8 imagini)
-Titlu: 5 lucruri de verificat când fondul arată altfel pe față 🔍
+Titlu: Fondul se schimbă pe față? 5 lucruri de verificat 🔍
 Caption: Când observi tu că fondul arată altfel: imediat, peste câteva ore sau afară?
 Hashtag-uri (4): #FondDeTen #MakeupRomania #MakeupTips #FoundationTips
 Sunet: melodie propusă `[DE APROBAT]`: „Sunset Lover” – Petit Biscuit (calmă, instrumentală; căutată în `outputs/` și nefolosită până acum la nicio postare; existența o verifici tu în aplicație), volum mic, să nu acopere lectura slide-urilor; alternativă: sunet original. Fără comentariu fixat.
 
 ## Lista de control pentru verificarea imaginilor (GRESELI 23–24: literele ă, â, î, ș, ț de confirmat pe imagine, cuvânt cu cuvânt; ă ≠ â)
+(Refăcută cuvânt cu cuvânt, în ordinea din textele curente; fiecare apariție se confirmă pe imagine, inclusiv repetările.)
 - Slide 1: Nuanța (ț), vinovată (ă); linia mică: arată (ă), după (ă), îl (î).
-- Slide 2: Grăsimea (ă), și (ș), îl (î), închide (î), bărbie (ă), subțire (ț), verifică-l (ă), târziu (â).
-- Slide 3: își (î, ș), după (ă), usucă (ă), așa (ș, ă), că (ă), proaspăt (ă), întins (î), arăta (ă), decât (â), așezat (ș), Așteaptă (ș, ă), câteva (â, ă), înainte (î), să (ă), nuanța (ț).
-- Slide 4: Dacă (ă), așeza (ș), cocoloașe (ș), Lasă (ă), să (ă), absoarbă (ă), înainte (î), să-l (ă), următorul (ă), după (ă), așteaptă (ș, ă), și (ș).
-- Slide 5: nuanță (ț, ă), închisă (î, ă), și (ș), totuși (ș), să (ă), tragă (ă), Fă (ă), nuanțe (ț), după (ă), uscat (fără diacritice), lasă (ă), gâtul (â).
-- Slide 6: Aceeași (ș), nuanță (ț, ă), arăta (ă), lumină (ă), caldă (ă), Înainte (Î), să (ă), verifică-ți (ă, ț).
-- Slide 7: subțire (ț), târziu (â), aștepți (ș, ț), să (ă), lași (ș), să (ă), absoarbă (ă), probezi (fără diacritice), verifici (fără diacritice), lângă (â, ă).
-- Slide 8: când (â), că (ă), arată (ă), Imediat (fără diacritice), câteva (â, ă).
+- Slide 2: titlu fără diacritice; text: Grăsimea (ă), și (ș), îl (î), închide (î), în (î) timp, și (ș) [nas și bărbie], bărbie (ă), în (î) strat, subțire (ț), și (ș) [verifică-l], verifică-l (ă), târziu (â).
+- Slide 3: titlu fără diacritice; text: își (î, ș), arată (ă), după (ă), usucă (ă), în (î) primele, așa (ș, ă), că (ă), proaspăt (ă), întins (î), arăta (ă), decât (â), după (ă), așezat (ș), Așteaptă (ș, ă), câteva (â, ă), înainte (î), să (ă), nuanța (ț).
+- Slide 4: titlu fără diacritice; text: Dacă (ă), așeza (ș), cocoloașe (ș), Lasă (ă), să (ă), absoarbă (ă), înainte (î), să-l (ă), următorul (ă), după (ă), așteaptă (ș, ă), și (ș).
+- Slide 5: titlu fără diacritice; text: nuanță (ț, ă), închisă (î, ă), deschisă (ă), și (ș), totuși (ș), să (ă), tragă (ă), Fă (ă), nuanțe (ț), după (ă), lasă (ă), gâtul (â).
+- Slide 6: titlu fără diacritice; text: Aceeași (ș), nuanță (ț, ă), arăta (ă), lumină (ă), caldă (ă), Înainte (Î), să (ă), verifică-ți (ă, ț), lângă (â, ă).
+- Slide 7: „Pe scurt.” fără diacritice; rânduri: subțire (ț), târziu (â), aștepți (ș, ț), să (ă), lași (ș), să (ă), absoarbă (ă), lângă (â, ă); probezi, verifici, dungi, maxilar = fără diacritice.
+- Slide 8: când (â), că (ă), arată (ă), câteva (â, ă), afară (ă); Imediat, peste, ore, lumina, zilei = fără diacritice.
 
 ## Prompturi pentru imagini (EDUCAȚIONAL: obiecte generice, fără marcă, fără produse ale ei)
 
