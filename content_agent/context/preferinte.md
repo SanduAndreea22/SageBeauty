@@ -461,3 +461,6 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 
 ## 2026-10-18 — FameUp a respins contul TikTok (captură Andreea)
 - Motiv: „Conținut necorespunzător / postări cu conținut irelevant”. Cer postări creative cu ea, în context variat, video în care vorbește ea (ex. daily vlog, GRWM, rutina de skincare, haul, o zi la sală); evită postările statice, video cu doar o melodie, plasarea excesivă de produse. Condiția „peste 500 de urmăritori pe TikTok” e îndeplinită. Mai are 4 încercări. Legătură cu obiectivul pachetelor PR; nicio decizie luată încă (formatul actual pe TikTok = carusele foto statice).
+
+## 2026-10-19 — Textele le scrie executantul, nu orchestratorul
+- Andreea: «nu trebuie să scrii tu textele de pe pozele din carusel… șterge dacă e scris așa». Înlocuiește regula A9/11.10 din fluxul simplu (orchestratorul scrie textul). Acum: `agent-carusel` (carusel) și `agent-postare` (postare) scriu textul; orchestratorul orchestrează, citește critic și nu scrie textele de pe imagini. Aplicat în `CLAUDE.md` (Echipa ca agenți separați) și `orchestrator.md` (3 locuri). Rămâne neatinsă linia din `.claude/agents/agent-postare.md` despre postările personale (nu e despre textele de pe imagini); de clarificat dacă vrea schimbat și acolo. De inclus în următorul lot `auditor-reguli`.

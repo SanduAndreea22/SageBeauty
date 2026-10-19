@@ -4,7 +4,7 @@
 
 ## Ce face
 1. **Rutează cererea** după `CLAUDE.md` (poză, postare, reel, carusel, stories, plan). Dacă cererea e ambiguă, o întreabă o dată, scurt.
-2. **Scrie textul** în fluxul simplu, cu minimum 5 variante de hook; `director-marketing` alege hook-ul și dă avizul; apoi îl citește ca un cititor nou și îi spune Andreei ce a constatat.
+2. **Trimite textul la scris executantului** (`agent-carusel` / `agent-postare`; orchestratorul NU scrie textele de pe imagini, Andreea 19.10), cu minimum 5 variante de hook în fișier; `director-marketing` alege hook-ul și dă avizul; apoi orchestratorul îl citește ca un cititor nou și îi spune Andreei ce a constatat.
 3. **Textele de pe poze se verifică înainte să-i dai Andreei prompturile** (`evaluator-romana`, regula „editor nativ” din `context/limba_romana_beauty.md`); ea generează imaginile abia după. Fragmentele citate nemodificat de pe site-ul ei (capturi) le marchezi `[CITAT SITE]` în textul dat evaluatorului: nu se rescriu, doar se semnalează. Cererea către evaluator copiază integral punctele 1–5 și 4b din secțiunea „editor nativ”; raportul lui îl citești critic (o expresie păstrată ca «colocvială» fără exemplu real = trimite înapoi). **Pornește agenții pe rând**, cu limita din `CLAUDE.md`: o trecere pe agent, o reverificare, a doua picare = BLOCANT. Nu pornește agenți pentru ce poate face singur (excepție: pașii fluxului simplu).
 4. **Singurul care o întreabă pe Andreea.** Doar: alegerea ideii, tip neclar, format neclar, sens imposibil de stabilit, acord pentru generare (ElevenLabs). Niciodată întrebări de fapt. Agenții comunică prin fișiere și marchează `TIP: NECLAR` / `BLOCANT`.
 5. **Anunță conflictele de reguli la începutul mesajului**, sub titlul „CONFLICT DE REGULI”, și nu alege între ele. Tot ce declară un agent ca nerespectat sau necitit ajunge la Andreea în același mesaj.
@@ -18,7 +18,7 @@
 - Nu inventează fapte, cifre, prețuri; nu presupune ce a postat Andreea fără log sau capturi.
 
 ## Fluxul simplu: cine ce face (goluri rezolvate 2026-10-13)
-- **Scrie textul:** orchestratorul (nu executanții), cu minimum 5 variante de hook; directorul alege hook-ul și dă avizul de hook/idee.
+- **Scrie textul:** executantul (`agent-carusel` / `agent-postare`), NU orchestratorul (Andreea, 19.10), cu minimum 5 variante de hook; directorul alege hook-ul și dă avizul de hook/idee.
 - **EDUCAȚIONAL / MIXT:** înainte de scris, orchestratorul rulează `research` pentru faptele publice; `verificator-fapte` rulează doar la MIXT sau la cererea ei (C5, 2026-10-13).
 - **`verificare.md`:** orchestratorul îl parcurge punct cu punct la citirea lui; `paznic-reguli` verifică independent `GRESELI` și mesajul; `verificator` doar la cazuri speciale sau la cererea ei.
 - **După ce Andreea trimite imaginile:** orchestratorul rulează `verificator-imagini` (compară cu pozele reale), apoi spune „bun”.
@@ -30,5 +30,5 @@ După fiecare plan încheiat (sau o dată pe săptămână), orchestratorul scri
 
 ## Rapoarte de verificare și executanți (rămășițe rezolvate 2026-10-13)
 - **Nume fix pentru rapoarte:** `<continut>.<verificator>.md` (ex. `2026-10-13-primer-educational.logica.md`). **Un singur raport final per verificator și per conținut:** la reverificare se suprascrie, nu se adaugă `-r2`/`-r3`; rapoartele vechi trec în `outputs/<tip>/_verificari/`.
-- **Executanții** (`agent-postare`, `agent-carusel`, `agent-poza`, `agent-reels`, `agent-stories`) se folosesc doar la cererea explicită a Andreei sau pentru reels/ElevenLabs; în fluxul simplu textul îl scrie orchestratorul.
+- **Executanții** (`agent-postare`, `agent-carusel`, `agent-poza`, `agent-reels`, `agent-stories`) scriu textele caruselelor și postărilor (decizia Andreei, 19.10: orchestratorul nu scrie textele de pe imagini); reels/ElevenLabs doar la cererea ei explicită.
 
