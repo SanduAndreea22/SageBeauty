@@ -401,3 +401,23 @@ Doar ce se citește de pe ambalaj; fără note/păreri/prețuri/„am încercat�
 
 - [2026-10-14] **Rare Beauty True to Myself (fond de ten mat natural rezistent, 48 de nuanțe) — lista de ingrediente și descrierea de pe net (copiate de Andreea; pagina/magazinul nu au fost precizate).** INCI: Dimethicone, Water (Aqua/Eau), Isododecane, Trimethylsiloxysilicate, Propanediol, Glycerin, PEG-10 Dimethicone, Silica, Dimethicone/Vinyl Dimethicone Crosspolymer, PEG/PPG-18/18 Dimethicone, Disteardimonium Hectorite, Sodium Chloride, Phenoxyethanol, Propylene Carbonate, Caprylyl Glycol, Aluminum Hydroxide, Magnesium Aluminum Silicate, Triethoxycaprylylsilane, Cellulose, Sodium Hyaluronate, Bisabolol, Caprylic/Capric Triglyceride, Undaria Pinnatifida Extract, Zingiber Officinale (Ginger) Root Extract, Titanium Dioxide (CI 77891), Iron Oxides (CI 77492, CI 77491, CI 77499). **[F din lista de ingrediente:** **Dimethicone (silicon) e pe primul loc, apa abia pe al doilea**; mai conține Trimethylsiloxysilicate, PEG-10 Dimethicone, Dimethicone/Vinyl Dimethicone Crosspolymer, PEG/PPG-18/18 Dimethicone și Isododecane; deci bază de silicon cu apă.] Descrierea magazinului (afirmații ale mărcii, NU verificate): acoperire construibilă medie–totală, finish mat natural, «True Comfort Complex™», rezistent la transpirație și umiditate, «ideal pentru ten normal, mixt și gras»; procentele (94%, 92%, 92%, 90%) vin dintr-un studiu al mărcii pe 50 de consumatori și NU se folosesc ca fapte.
 
+
+## GoodieBox — cutia trimestrială (Q4 2026), primită 19.10.2026 (poze trimise de Andreea)
+
+Poze: `knowledge/poze/goodiebox-q4-2026/01…14` (colet DHL, cutii, conținut, swatch-uri). Numele sunt citite de pe ambalaje; ce nu se vede clar e marcat `[DE CONFIRMAT]`. **Părerea, nota și dacă a testat = `[DE APROBAT]`; nimic nu a fost testat încă (nicio părere de la ea).** Prețurile nu sunt în poze.
+
+- **Miqura — Eyelash Curler** (cu pad de silicon pentru protejarea genelor), în cutie.
+- **Sophia Mabelle — «Two Pretty» (duo iluminator + blush)**: sus auriu, jos piersică (swatch/poze 05, 07).
+- **Sophia Mabelle — «The Stack» (…)**: produs în plic cu bule (tipul exact nu se vede) `[DE CONFIRMAT]`.
+- **Paese — Beauty Lipgloss**, două nuanțe (una nude-roz, una liliachie-sidefată) (poze 06, 08).
+- **Compact rotund roz cu pernuță** (cushion): una aurie sidefată; nu se vede marca `[DE CONFIRMAT]` (poze 01, 02, 07).
+- **Cleansing balm «Centella Sunflower Makeup-Melting Cleansing Balm»** (100 g), cu lingurița (poze 03, 04, 07, 09); marca `[DE CONFIRMAT]`.
+- **Klairs** — cutie albă mică cu scris «klairs»; produsul exact nu se vede `[DE CONFIRMAT]` (poze 09, 10).
+- **OoohSo! — Satin Beam** (loțiune de corp, cu extract de Centella).
+- **Marie-Stella-Maris — Nº10 Rock Roses** (cremă/scrub de corp).
+- **Regenerating Retinol Serum «18»** (cu squalane, 25–30 ml) — marca nu se vede `[DE CONFIRMAT]`.
+- **Duff Beauty — Lip Retreat (gloss & balm)**.
+- **Eye Line** (creion/eyeliner auriu-bronz, cutie «…ilah») `[DE CONFIRMAT]`.
+- **Sticluță mică cu ulei galben, capac alb** — marca nu se vede `[DE CONFIRMAT]`.
+- Fluturaș cu cod QR (aplicația Goodiebox), ambalaje: două cutii (floarea mare roz + cutia mai mică maro-roz), parcel DHL.
+- Din poze: story-ul ei deja postat pe Instagram cu «@goodiebox.official» și «În sfârșit 😍😍».
