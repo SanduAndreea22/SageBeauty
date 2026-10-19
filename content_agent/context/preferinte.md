@@ -467,3 +467,6 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 
 ## 2026-10-19 — Ma 20 «De ce fondul arată diferit»: texte aprobate de Andreea
 - Andreea a aprobat textele («E ok babu») după ce a dat ea formulările pentru slide 2 («Sebumul pielii se poate amesteca cu fondul de ten și îi poate modifica aspectul sau culoarea în timp», cu «mai ales pe frunte, nas și bărbie» păstrat), slide 3 (a doua propoziție: «Lasă fondul să se așeze câteva minute înainte să judeci nuanța.») și slide 4 (text complet dat de ea). Feedback de proces: «Nu ți-am zis să scoți nimic. Doar să schimbi niște fraze» → la modificările cerute de ea se schimbă DOAR ce cere, fără alte „aliniere pentru consistență”; contradicțiile se notează, nu se repară. Textele le scrie executantul (`agent-carusel`), nu orchestratorul.
+
+## 2026-10-19 — Excepție la limita A10 (Mi 21 «Ordinea produselor»)
+- Corectorul de logică a picat și la a doua trecere (un singur punct, caption IG, reparat cu formularea lui, verificat de paznic). Andreea: «Da facem excepție azi». Excepție de o dată, pentru acest carusel; regula A10 (a doua picare = BLOCANT arătat ei) rămâne în vigoare.
