@@ -421,3 +421,5 @@ Poze: `knowledge/poze/goodiebox-q4-2026/01…14` (colet DHL, cutii, conținut, s
 - **Sticluță mică cu ulei galben, capac alb** — marca nu se vede `[DE CONFIRMAT]`.
 - Fluturaș cu cod QR (aplicația Goodiebox), ambalaje: două cutii (floarea mare roz + cutia mai mică maro-roz), parcel DHL.
 - Din poze: story-ul ei deja postat pe Instagram cu «@goodiebox.official» și «În sfârșit 😍😍».
+
+- **[2026-10-20] Produsul MAC «roz» (Andreea, captură de pe pagina unui magazin online, «Asta e»):** **MAC Cosmetics Studio Fix 24HR Colour Corrector, culoare Pink, 1,8 ml** — pe pagină apare ca «corector lichid» (categoria «Corector lichid», nu «concealer»). Captura: `knowledge/poze/mac-studio-fix-24hr-colour-corrector-pink-pagina-magazin.jpg` (poză de pe site, NU poza ei; pentru metoda cu poza reală ca referință ar trebui poza ei, dacă o dă). Prețul din captură (90 RON, 72 RON cu cod) nu se folosește pe imagini (GRESELI 7) și nu e prețul plătit de ea. Motivul pentru care îl folosește mai des decât Estée: **nespus** de ea (nu se inventează). Leagă nota din 02.10 («mai des folosește un anticearcăn roz de la MAC»).
