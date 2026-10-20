@@ -1,4 +1,4 @@
-# Paleta de farduri pe care o folosesc mereu (carusel 5 slide-uri, plan Jo 22.10) — TEXTE ÎN LUCRU, imagini negenerate, hook de ales de director
+# Paleta de farduri pe care o folosesc mereu (carusel 5 slide-uri, plan Jo 22.10) — TEXTE ÎN LUCRU, imagini negenerate, hook ales de director: V1 (aviz în `_verificari/2026-10-22-paleta-de-farduri.director.md`; aplicat 22.10)
 
 ## Fișa de surse (Pasul 0)
 - **TIP:** EXPERIENȚĂ (părerea ei despre un produs; carusel de recenzie a unui singur produs). Brief: `outputs/rapoarte/2026-10-20-plan-22-24-octombrie-draft.md`, Joi 22; itemul din `plan_continut.md` (înlocuit 20.10).
