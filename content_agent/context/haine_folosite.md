@@ -29,6 +29,7 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 19.10 | Supergoop Glowscreen (draft) | bluză din bumbac galben-unt pal, decolteu rotund (copertă + slide 5) |
 | 20.10 | De ce fondul arată diferit (draft) | pulover subțire din tricot albastru-cobalt, decolteu rotund (copertă + slide 8) |
 | 21.10 | Ordinea produselor contează? (draft) | bluză din bumbac fucsia (roz intens, mat), decolteu rotund (copertă + slide 8) |
+| 22.10 | Paleta de farduri pe care o folosesc mereu (draft) | bluză din bumbac portocaliu ars (culoarea dovleacului copt), decolteu rotund (copertă + slide 5) |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
 Lista de culori „încă nefolosite” nu se mai ține aici (toate cele propuse au fost luate). **Luate:** verde smarald închis (13.10), gri-albăstrui (07.10), corai-somon (08.10), denim albastru mediu (06.10), lila-lavandă pudrat, albastru-cer, negru simplu (01.10), kaki/măsliniu (02.10), roșu-cărămiziu (05.10). La alegere: citești tabelul de mai sus și alegi o haină și o culoare care nu apar. (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
