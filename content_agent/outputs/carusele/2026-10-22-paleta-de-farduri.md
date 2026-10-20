@@ -14,7 +14,7 @@
 
 ## Argumentul (3 propoziții)
 1. **Teza:** Natasha Denona Mini Eyeshadow Palette e paleta de farduri pe care o folosesc mereu.
-2. **Motivul (nota ei):** pentru mine culorile sunt superbe, pigmentarea e excelentă, se blenduiește foarte ușor, iar paleta oferă atât look-uri naturale, cât și mai intense, cu un rezultat elegant de fiecare dată.
+2. **Motivul (nota ei):** pentru mine culorile sunt superbe, pigmentarea e excelentă, se blenduiește foarte ușor, iar cu paleta pot face și look-uri naturale, și mai intense, cu un rezultat elegant de fiecare dată.
 3. **Concluzia:** îi dau 10/10, iar pe cititoare o întreb ce paletă de farduri folosește ea mereu.
 
 ## Variante de hook (min. 5; **ales de director: V1**, pe copertă exact «Paleta de farduri pe care o folosesc mereu.»)
@@ -29,13 +29,13 @@
 1. **Copertă (generată, cu fața ei):** „Paleta de farduri pe care o folosesc mereu.” *(V1, ales de director)*
 2. **Culorile și pigmentarea.** Natasha Denona Mini Eyeshadow Palette. Pentru mine, culorile sunt superbe, iar pigmentarea e excelentă.
 3. **Blendarea.** La mine se blenduiește foarte ușor.
-4. **Look-urile.** Paleta îmi oferă atât look-uri naturale, cât și mai intense. O folosesc mereu și obțin de fiecare dată un rezultat elegant.
+4. **Look-urile.** Cu paleta asta pot face și look-uri naturale, și mai intense. O folosesc mereu și de fiecare dată îmi iese un rezultat elegant.
 5. **Final (generată, cu fața ei):** „10/10 la mine.” / „Tu ce paletă de farduri folosești mereu?”
 
 Note de redactare (după avizul directorului, 22.10): slide 3, 4 au persoana I («La mine», «îmi oferă», «obțin»), ca părerile să rămână ale ei și să nu sune a caracteristică obiectivă a produsului (GRESELI 16, limita 3); nu apare «zilnic», «în fiecare zi» sau «la fiecare machiaj» nicăieri (nota: «o folosesc mereu»; rutina: «uneori»). Slide 2 dă singur răspunsul util (ce paletă, ce-i place). Slide 3 rămâne scurt și nu e comasat cu slide 2: în nota ei, blendarea e o singură observație, iar celelalte părți ale notei (pigmentare, look-uri, rezultat elegant) sunt deja pe slide 2 și 4, deci nu am adăugat nimic (nici fapte, nici motive nespuse). Re-hook = slide 4, care schimbă unghiul prin conținut (de la «cum arată paleta» la «ce ies din ea: naturale sau intense») și duce direct la verdictul din slide 5. «Se blenduiește» e verbul ei din notă (folosit în comunitatea de beauty), păstrat ca atare; dacă evaluatorul nu poate da un exemplu real de folosire, alternativa e «se estompează foarte ușor» (sensul din `limba_romana_beauty.md`).
 
 ## Instagram
-Descriere (2 propoziții, excepția caruselului de recenzie a unui produs, `tone_of_voice.md`; prima parte = ce caută cititoarea, cu numele produsului și tipul; a doua = ce primește): Merită Natasha Denona Mini Eyeshadow Palette dacă vrei să-ți iei o paletă de farduri? Îți povestesc ce îmi place la ea și ce rezultat obțin cu ea.
+Descriere (2 propoziții, excepția caruselului de recenzie a unui produs, `tone_of_voice.md`; prima parte = ce caută cititoarea, cu numele produsului și tipul; a doua = ce primește): Merită Natasha Denona Mini Eyeshadow Palette dacă vrei să-ți iei o paletă de farduri? Îți povestesc ce îmi place la ea și ce rezultat îmi iese cu ea.
 (Nu repetă coperta și nu rezumă slide-urile; întrebarea finală stă doar pe slide 5. Fiecare promisiune din a doua propoziție are nota ei: «ce îmi place» = culori, pigmentare, blendare; «ce rezultat obțin» = rezultat elegant.)
 Hashtag-uri (4, setul 3 din `hashtaguri.md`, fără `#BlushLover`): #MakeupReviews #MakeupRomania #LuxuryBeauty #BeautyFinds
 Fără emoji în descriere. Fraza de trimitere: omisă.
