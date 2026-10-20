@@ -173,3 +173,5 @@ Nu intră în plan până nu alege ea (plan 22.10). Etichete: **EDU** = educați
 - «Spa-ul de pe Pinterest vs 20 de minute dimineața» (obiecția «n-am timp de atâția pași») · «De ce nu-mi ține machiajul toată ziua» (analiza tenului: sebum 432 vs 190; data analizei 14.09.2025) · «Machiaj pentru ochi căzuți, fără eyeliner» (MIXT, episodul «Ochi» din «Rutina pe zone»). Se reiau doar la cererea ei.
 
 - **«Două AI-uri, două păreri despre fața mea: cald sau rece?» (Mi 21, scos 19.10):** întrebare binară cu fața pe copertă; scos fiindcă portocaliul (aceeași mecanică) a rămas sub prag. Se reia doar la cererea ei sau după retro.
+
+- **«Bronzer vs contur» (scos din Jo 22, 20.10):** nu atinge blush-ul; se reia după 27.10. **«Machiaj încărcat» (Sa 24, scos 20.10):** repeta straturile/ordinea din Ma 20 și Mi 21; nu se reia fără unghi complet nou. **«Huygens Lash Conditioner» (rezervă Jo 22):** nota 8,7/10, fără poză în repo.

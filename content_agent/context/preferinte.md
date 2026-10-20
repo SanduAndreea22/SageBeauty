@@ -476,3 +476,6 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 
 ## 2026-10-20 — Regula nerepetării (ideile principale)
 - Andreea: «nu vreau să se repete, să spunem aceleași lucruri de mai multe ori» (după ce orchestratorul a arătat că Sa 24 «Machiaj încărcat» și Jo 22 «Blush vs bronzer» repetă ideile din Ma 20 / Mi 21 / blush 17.10). Aplicat în `CLAUDE.md` (Reguli de conținut: «Nu se spun aceleași lucruri de mai multe ori»). Efect pe plan: itemii în conflict cu regula se înlocuiesc în v4 (Sa 24 sigur; Jo 22 de decis); de inclus în următorul lot `auditor-reguli`.
+
+## 2026-10-20 — Plan 22–24.10 aprobat
+- Andreea: «la toate 3 da» (Jo 22 Paleta de farduri în loc de Blush vs bronzer; Sa 24 Pudră liberă vs compactă + praguri; Vi 23 anticearcăn). Numele anticearcănului MAC îl dă ea. Aplicat în `plan_continut.md`; textele le scrie `agent-carusel`/`agent-postare`, nu orchestratorul. `paznic-reguli` nu a rulat pe plan.

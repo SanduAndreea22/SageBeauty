@@ -34,9 +34,9 @@
 | Lu 19 | Supergoop (SPF) | portocaliu, blush, VS | ✓ alt produs, altă categorie (skincare) |
 | Ma 20 | Fond arată diferit (EDU) | blush, VS, Supergoop | ✓ cu risc [H]: portocaliul (fond/nuanță) e al 4-lea înapoi; unghi diferit (finisaj/culoare după aplicare, nu nuanța greșită) |
 | Mi 21 | **ÎNLOCUIT (Andreea, 19.10, portocaliu sub prag): «Ordinea produselor contează?» (EDU)** | Supergoop, fond-diferit, VS | ✓ cu risc [H]: se atinge de Ma 20 slide 4 (straturi); unghi diferit: ORDINEA aplicării, nu timpul de absorbție. «Două AI-uri» → idei în așteptare |
-| Jo 22 | **DE DECIS (regula nerepetării: aproape de blush 17.10)** Blush vs bronzer (EDU) | Supergoop, fond-diferit, AI | ✓ cu risc [H]: blush 17.10 (5 zile), alt unghi (rolul fiecăruia) |
+| Jo 22 | **APROBAT 20.10: Paleta de farduri pe care o folosesc mereu (EXP)** — înlocuiește Blush vs bronzer | Supergoop, fond-diferit, AI | ✓ cu risc [H]: blush 17.10 (5 zile), alt unghi (rolul fiecăruia) |
 | Vi 23 | Anticearcăn (EXP) | fond-diferit, AI, bronzer | ✓; ten/fond la 3 zile de Ma 20, alt produs și alt unghi (recumpărare) |
-| Sa 24 | **DE ÎNLOCUIT (regula nerepetării, Andreea 20.10: repetă straturi/ordine din Ma 20 și Mi 21)** ~~Machiaj încărcat (EDU)~~ | AI, bronzer, anticearcăn | ✓ unghi: straturi/ordine, nu un produs |
+| Sa 24 | **APROBAT 20.10: Pudră liberă vs compactă (EDU, Experiment 1)** — înlocuiește Machiaj încărcat | AI, bronzer, anticearcăn | ✓ unghi: straturi/ordine, nu un produs |
 | Du 25 | Personală | bronzer, anticearcăn, încărcat | ✓ ultima personală 18.10 |
 
 ## 4. Tabelul săptămânii (draft)
@@ -65,21 +65,23 @@ Pentru toți: măsurare la **48h exact** (vârsta scrisă pe captură), TikTok +
 - **De la Andreea:** nimic. Efort: mediu (≈5).
 - **Indicator:** comentarii reale. **Măsurare:** Vi 23. **Prag:** ≥3 comentarii reale (nu de la prietene) pe o platformă. Reper: fond 23.09 4 comentarii; IG 0 pe 30 de zile. Set hashtag: 3.
 
-### Jo 22.10 — carusel 6–8 slide-uri — EDUCAȚIONAL, EXPERIMENT 1 — [DE APROBAT: tema]
+### Jo 22.10 — **ÎNLOCUIT 20.10 (Andreea: «la toate 3 da»; regula nerepetării): «Paleta de farduri pe care o folosesc mereu» (Natasha Denona Mini, nota ei 10/10), EXPERIENȚĂ, carusel 4–5 slide-uri; brief complet în `outputs/rapoarte/2026-10-20-plan-22-24-octombrie-draft.md`; textul îl scrie agent-carusel.** Itemul vechi, pentru istoric: Blush vs bronzer (EDU, Experiment 1) → idei în așteptare («Bronzer vs contur», după 27.10).
+### (vechi) Jo 22.10 — carusel 6–8 slide-uri — EDUCAȚIONAL, EXPERIMENT 1
 - **Idee / titlu propus:** „Blush vs bronzer: la ce e bun fiecare” (X vs Y generic între tipuri de produs, ideea ei din 14.10). Alternative din aceeași listă: pudră liberă vs compactă, concealer vs corector colorat.
 - **Surse:** FOLOSITE: `research` ([F] cu URL). EXCLUSE: notele/părerile ei, mărcile, produsele ei; imagini generice. Format: copertă + un slide per produs + „la ce e bun” + întrebarea finală; modelul de design al ei = doar inspirație, cu paleta noastră.
 - **Conflict deja anunțat în `idei_in_asteptare.md`, de rezolvat la scriere:** fraza „swipe to see how they differ” din modelul ei contrazice GRESELI 10; adaptare: coperta fără „glisează”.
 - **EXPERIMENT 1.** Ipoteză [H]: o comparație „la ce e bun fiecare” se salvează și se trimite mai mult decât un ghid de alegere. **Prag la 48h (Sa 24):** ≥3 salvări + ≥2 distribuiri TikTok și ≥36% non-urmăritori IG. Reper: „Prea scump” 5 salvări/2 distribuiri. **Regulă:** ambele = încă un X vs Y generic cu altă pereche; unul = încă unul cu un singur lucru schimbat; niciunul = nu mai propun X vs Y generic (Rare Beauty vs YSL rămâne doar la cererea ei și ar ocupa acest slot). Un punct de date nu confirmă nimic (prag 3 postări, director 3c).
 - **De la Andreea:** acordul pe temă. Efort: mediu–mare (≈6; `research` + `verificator-fapte` recomandat). Set hashtag: 3.
 
-### Vi 23.10 — postare cu O poză + 2–4 propoziții — EXPERIENȚĂ
+### Vi 23.10 — postare cu O poză + 2–4 propoziții — EXPERIENȚĂ — **APROBAT 20.10 (Andreea: «la toate 3 da»); lipsește numele anticearcănului MAC: Andreea îl dă; brief în `outputs/rapoarte/2026-10-20-plan-22-24-octombrie-draft.md`; întrebarea finală NU e «înainte/după fond» (era 21.10)**
 - **Idee / titlu propus:** „Anticearcănul pe care îl recumpăr și cel pe care îl folosesc de fapt” (idee din `idei_in_asteptare.md`, 02.10).
 - **Surse:** FOLOSITE: `produse_incercate.md`, intrările din 02.10 ([F]: Estée Double Wear îl recumpără, spune ea „nu crapă, nu am sebum, sunt hidratante”; mai des folosește un anticearcăn roz MAC sau Rodial Banana). Poza Estée Double Wear e în repo (`knowledge/poze/2026-10-02-estee-double-wear-concealer.jpg`). EXCLUSE: prețuri, observația „se estompează peste Rare Beauty vs MUP” (a fost în „Prea scump”, slide 5), orice motiv nespus.
 - **Cere nota ei (ca dată, nu întrebare):** numele exact al anticearcănului MAC ([DE CONFIRMAT]). Dacă nu vine, textul spune „un anticearcăn roz de la MAC”, exact cum a spus ea.
 - **Risc [H]:** aproape de „Prea scump” prin Estée; verificat în log la brief.
 - **Indicator:** comentarii reale + salvări. **Măsurare:** Du 25. **Prag:** ≥1 comentariu real și ≥2 salvări TikTok. Efort: mic–mediu (0–1 imagini). Set hashtag: 1 sau 4.
 
-### Sa 24.10 — carusel 5–6 slide-uri — EDUCAȚIONAL
+### Sa 24.10 — **ÎNLOCUIT 20.10 (Andreea: «la toate 3 da»; regula nerepetării): «Pudră liberă vs compactă», carusel 6–8 slide-uri, EDUCAȚIONAL, EXPERIMENT 1; prag ≥3 salvări și ≥2 distribuiri pe TikTok; brief în `outputs/rapoarte/2026-10-20-plan-22-24-octombrie-draft.md`; textul îl scrie agent-carusel, cu `research` înainte.** Rezervă: «Fond vs BB/CC». «Machiaj încărcat» scos (repeta straturile/ordinea din 20–21.10).
+### (vechi) Sa 24.10 — carusel 5–6 slide-uri — EDUCAȚIONAL
 - **Idee / titlu propus:** „De ce machiajul arată încărcat chiar cu puține produse” (idee ChatGPT triată EDU, 16.10).
 - **Surse:** FOLOSITE: `research` ([F] cu URL). EXCLUSE: notele și produsele ei, mărcile. Copertă/final cu fața ei opțional.
 - **Nerepetare:** blush-ul (17.10) a spus „prea intens”; aici centrul = straturi, textură, ordine, nu intensitatea unui produs.
