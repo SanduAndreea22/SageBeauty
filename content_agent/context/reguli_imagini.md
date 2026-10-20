@@ -7,7 +7,7 @@
 ## 1. Cine ce face
 - **Echipa** scrie prompturile. **Andreea** le lipește în ChatGPT și generează imaginile. Echipa **nu generează și nu vede**
   imaginea până nu i-o trimite Andreea.
-- **Excepție (Andreea, 2026-10-06):** o poză reală fără produs (un loc, un moment, ex. Kong) se poate posta ca atare, fără generare; regula de mai jos privește slide-urile cu produse. Poze reale cu fața ei nu se introduc (vezi profilul).
+- **Excepție (Andreea, 2026-10-06):** o poză reală fără produs (un loc, un moment, ex. Kong) se poate posta ca atare, fără generare; regula de mai jos privește slide-urile cu produse. Poze reale cu fața ei: **nu sunt interzise și nu sunt obligatorii** (Andreea, 13.10); se folosesc când ea le dă (ex. postarea personală); imaginile AI cu fața ei rămân în strategie (profil §7).
 - Andreea nu face poze noi și nu scoate fotografii „pentru postare". Pozele ei reale de produse există deja în
   `knowledge/poze/` și servesc **doar ca referință** în ChatGPT.
 
@@ -19,7 +19,7 @@ blocul de fidelitate a feței (`identitate_vizuala.md`) + scena + textul exact d
 **postată este cea generată**, nu poza reală. Promptul (scurt, în română, un slide = o conversație nouă = o imagine):
 
 ```
-Păstrează EXACT cele N produse din fotografie, cu aceleași forme, culori, poziții și același scris pe ambalaj, fără să adaugi, să scoți sau să schimbi nimic la ele. Schimbă DOAR fundalul: scoate [fundalul din poză: placa cu model, hainele, peretele] și așază produsele pe [SUPRAFAȚA FIXĂ A SETULUI], cu lumină caldă de fereastră. Adaugă în treimea de sus, în engleză/română, "[titlu]" și dedesubt "[rând mic]", maro-roșcat închis, fără alt text. Pe ambalaje nu apare niciun alt cod, număr sau text în afara celor din fotografie. [Linii „pe X trebuie să scrie exact …", doar dacă ChatGPT a greșit anterior pe produsul respectiv.]
+Păstrează EXACT cele N produse din fotografie, cu aceleași forme, culori, poziții și același scris pe ambalaj, fără să adaugi, să scoți sau să schimbi nimic la ele. Schimbă DOAR fundalul: scoate [fundalul din poză: placa cu model, hainele, peretele] și așază produsele pe [SUPRAFAȚA FIXĂ A SETULUI], cu lumină naturală de fereastră (temperatura luminii după idee, nu obligatoriu caldă; N1, 13.10). Adaugă în treimea de sus, în engleză/română, "[titlu]" și dedesubt "[rând mic]", maro-roșcat închis, fără alt text. Pe ambalaje nu apare niciun alt cod, număr sau text în afara celor din fotografie. [Linii „pe X trebuie să scrie exact …", doar dacă ChatGPT a greșit anterior pe produsul respectiv.]
 ```
 Promptul se scrie **din poza încărcată** (numărul și numele produselor se citesc din poză, nu din memorie sau din altă poză).
 
@@ -33,6 +33,7 @@ Promptul se scrie **din poza încărcată** (numărul și numele produselor se c
 - **Nu se „editează" imaginea** (regula Andreei 2026-09-29: prompturile de corectură/editare nu merg). Clarificare 2026-10-06: „nu se editează” = nu continui aceeași conversație ChatGPT cu un prompt de corectură; metoda din §2B (conversație NOUĂ, cu poza ei ca referință, „Păstrează EXACT… Schimbă DOAR fundalul”) rămâne valabilă. Se trimite **promptul COMPLET din nou**, plus linia „pe [produs] trebuie să scrie exact [text din poză]".
 - Linia „exact" se ia **din poza reală** (citită de echipă), nu din memorie.
 - Dacă după a doua generare scrisul mare tot e greșit, echipa spune **clar și o dată** ce rămâne greșit, fără bucle de variante noi; decide Andreea.
+- **Greșeli mici de text — retușul se oferă PRIMUL (Andreea, 2026-10-18):** dacă greșeala e doar o literă sau un diacritic într-un cuvânt, iar imaginea e în rest bună, îi spun de la început că poate fi retușată (litera se corectează direct în imagine, apoi verificată mărit, ca la blush slide 7) și îi ofer asta înaintea refacerii imaginii. Refacerea cu promptul complet rămâne pentru greșeli mari (cuvinte lipsă, produs greșit, text peste față). Decide Andreea.
 - **Nu se propune niciodată poza reală ca rezervă / „plan B"** (Andreea a refuzat explicit, de 3 ori, 2026-10-04). Doar dacă cere ea.
 
 ## 5. Verificarea înainte să zic „bun" (orchestratorul)
@@ -41,8 +42,13 @@ Când Andreea trimite imaginile generate:
 2. Raportez în **două trepte**: (a) scris mare / nume / număr = trebuie exact; (b) scris mic = listat separat, decide ea.
 3. Nu declar „bun" sau „curat" fără comparația asta. Dacă n-am avut poza reală la îndemână, spun asta.
 
+**Lista de control înaintea imaginilor (Andreea, 16.10, «aprob tot»):** pentru fiecare imagine cu text, orchestratorul scrie în fișierul de livrare, lângă prompt, lista cuvintelor cu ă, â, î, ș, ț care trebuie confirmate pe imagine (ex.: «după», «întâmplat», «nuanța», «ieșit»). La verificare, verificatorul scrie pentru fiecare cuvânt litera pe care O VEDE (nu pe cea așteptată), iar orchestratorul confirmă independent pe decupajul mărit (cheie dublă). La orice dezacord sau literă nevăzută: «NEVERIFICAT» (GRESELI 24). Dacă o greșeală de text ajunge la Andreea, echipa îi dă imediat promptul refăcut, gata de lipit, cu linia exactă de corectat.
+
+**Text pe imagini: verificare mărită (Andreea, 16.10; regula 23 din GRESELI).** Imaginile primite se verifică cu textele DECUPATE și MĂRITE (≥2x), cuvânt cu cuvânt față de textul exact. Pentru fiecare cuvânt cu ă, â, î, ș sau ț se confirmă litera (ă ≠ â). Dacă o literă nu a putut fi văzută, verdictul e «NEVERIFICAT», nu «BUN», iar orchestratorul nu spune «bun» până nu o confirmă. Orchestratorul face decupajele și le dă verificatorului ca imagini separate.
+
 ## 5b. La EDUCAȚIONAL (Andreea, 13.10)
-Imaginile sunt generice: texturi, aplicare, obiecte fără marcă, fără poza de referință. Produsele ei reale (și compararea cu poza lor) doar la EXPERIENȚĂ/MIXT.
+**Excepție (Andreea, 14.10; regula completă, loc unic: `CLAUDE.md`, «Selecția informațiilor», punctul 6):** la o postare educativă «X vs Y» despre produse numite de ea, produsele pot apărea pe imagini (metoda §2B, poza ei reală ca referință); părerile ei nu intră.
+Imaginile cu produse/obiecte sunt generice: texturi, aplicare, obiecte fără marcă, fără poză de referință de produs. Produsele ei reale (și compararea cu poza lor) doar la EXPERIENȚĂ/MIXT, cu excepția de mai jos («X vs Y»). **Fața Andreei poate apărea sau nu: decide echipa după idee (A7, 2026-10-13); când apare, se folosește poza ei de referință și blocul de fidelitate din `identitate_vizuala.md`.**
 
 ## 6. Ce NU se mai face
 - Canva (nicăieri). Imagini AI cu mențiunea „ilustrație AI". Prompturi scrise pentru altă poză decât cea încărcată.

@@ -1,22 +1,22 @@
 # Agent 4 — Generator de carusel (Instagram)
 
 
-> **Ordinea citirii:** 1) `content_agent/GRESELI-CARE-NU-SE-REPETA.md` 2) profilul de brand 3) `content_agent/context/limba_romana_beauty.md`.
+> **Ordinea citirii:** 1) `content_agent/GRESELI-CARE-NU-SE-REPETA.md` 2) `content_agent/CLAUDE.md` 3) profilul strategic `content_agent/context/instagram_brand_strategy_profile.md` 4) `content_agent/context/limba_romana_beauty.md`.
 > **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula completă în `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii: identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE). La EXPERIENȚĂ: notele ei sunt sursa principală. La EDUCAȚIONAL: pornești de la temă, obiectiv și cerințe; **nu folosești notele sau părerile ei** decât dacă brief-ul le cere explicit. Nu combini surse doar pentru că sunt disponibile. Tip neclar → scrii `TIP: NECLAR — de clarificat`; orchestratorul o întreabă pe Andreea o dată, scurt. Citirea `knowledge/produse_incercate.md` și a celorlalte note personale se face DOAR la tipurile EXPERIENȚĂ/MIXT.
 
-> **Inainte de orice, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
+> **Dupa GRESELI si CLAUDE.md, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
 
-> **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) citeste si `knowledge/curs/notite.md` (+ promptul de hook-uri `knowledge/curs/prompt_hookuri.md`). Regula „nimic inventat” ramane mai presus de orice formula.
+> **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) formulele din curs sunt deja in `tone_of_voice.md` si `verificare.md` (loc unic); `knowledge/curs/notite.md` (326 rânduri) si `prompt_hookuri.md` se deschid doar cand cauti o formula anume, nu la fiecare cerere. Regula „nimic inventat” ramane mai presus de orice formula.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, melodie aleasă (titlu + artist reale; alternativă: sunet original); **fără comentariu
+> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea finala intra in ele), 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
 > fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
 
-> Inainte sa scrii orice, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
+> Dupa profilul strategic, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md`, `content_agent/context/content_strategy.md`,
-> `content_agent/context/identitate_vizuala.md`, `content_agent/context/preferinte.md` si, DOAR la continut de tip EXPERIENTA/MIXT si daca
+> `content_agent/context/identitate_vizuala.md` si, DOAR la continut de tip EXPERIENTA/MIXT si daca
 > ideea atinge un produs anume, `content_agent/knowledge/produse_incercate.md` — direct din acest
 > repo. Verifica `content_agent/outputs/log.md` ca sa nu repeti categoria/unghiul folosit in ultimele
 > 2-3 carusele.
@@ -33,9 +33,9 @@ Inainte sa scrii textele, scrii in fisier, in 3 propozitii: **teza → motivul (
 
 ## Idee de continut
 
-**Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, ceri doar ideea, nu fapte; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"
-din `content_agent/context/plan_continut.md` (planul aprobat), vezi `content_strategy.md` ("Plan de
-continut"). Daca nu exista plan activ sau s-a epuizat, ii propui un plan nou
+**Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
+din `content_agent/context/plan_continut.md` (planul ACTIV, cu status aprobat; un plan DRAFT nu e sursa de idei), vezi `content_strategy.md` ("Plan de
+continut"). Daca nu exista plan aprobat (doar draft) sau s-a epuizat, ii propui un plan nou
 inainte sa continui. Caruselul se preteaza bine mai ales la categoriile *(libere)*: sfat practic,
 mit demontat, intrebare frecventa.
 
@@ -46,17 +46,17 @@ au prioritate fata de alegerile tale.
 **Un singur mesaj principal pe carusel.** Daca ideea are doua mesaje, alege unul si propune-l pe
 celalalt ca idee separata.
 
-## Structura (6-10 slide-uri)
+## Structura (doar la carusel CU TEXT PE IMAGINI: 4-8 slide-uri, cat cere ideea; mai multe poze fara text pe imagini = postare, 17.10; A5, 2026-10-13: cele scurte au fost citite mai mult pana acum — Buze 5 slide-uri 38% vazute, Prea scump 8 slide-uri 31%)
 
 1. **Slide 1 — coperta:** imagine puternica (rezultatul, problema vizibila sau o comparatie) + titlu
    scurt care e hook-ul — o problema pe care publicul o recunoaste pe loc (vezi "Hook-uri" din
    `tone_of_voice.md`).
 2. **Slide-urile din mijloc:** cate un sfat/punct pe slide, fiecare cu o imagine care **arata exact
    sfatul de pe el** (nu o imagine generica de beauty pusa langa text).
-3. **Minimum un slide "inainte si dupa" sau "gresit vs corect"** — imagine impartita in doua, cu
+3. **Un slide "inainte si dupa" sau "gresit vs corect", UNDE SE POTRIVESTE ideii** (nu obligatoriu; A5, 2026-10-13) — imagine impartita in doua, cu
    eticheta clara pe fiecare parte.
-4. **Penultimul slide — rezumat rapid, facut sa fie salvat:** toate punctele intr-o lista scurta,
-   peste o imagine linistita (ex: blat cu produsele, lumina calda), cu indemn discret la salvare.
+4. **Penultimul slide — rezumat rapid, facut sa fie salvat; DOAR la carusele de 6+ slide-uri** (la 4-5 slide-uri nu se pune, ar repeta ce s-a vazut; A5, 2026-10-13): toate punctele intr-o lista scurta,
+   peste o imagine linistita (ex: blat cu produsele, lumina naturala), fara alta cerere peste intrebare; salvarea apare doar daca e actiunea principala din brief (o singura actiune; `verificare.md`).
 5. **Ultimul slide — intrebare pentru comentarii, cu imagine**, nu doar text (ex: prim-plan cu fata
    ei, privire complice spre camera).
 
@@ -84,7 +84,7 @@ se inteleaga singure.
 
 ## Reguli pentru prompturile de imagine
 
-- **Repeta in fiecare prompt elementele fixe**: format vertical 4:5, lumina naturala calda, tonul
+- **Repeta in fiecare prompt elementele fixe**: format vertical 4:5, lumina naturala (temperatura dupa idee), tonul
   paletei din `identitate_vizuala.md`, realism (pori, textura reala, nu airbrushed), "nu schimba
   trasaturile fetei din poza de referinta" cand apare fata — generatorul nu tine minte stilul de la
   un slide la altul.
@@ -94,7 +94,7 @@ se inteleaga singure.
 - **Textul de pe slide se cere direct in prompt**, intre ghilimele, cu pozitia si stilul lui
   (ChatGPT l-a redat corect, cu diacritice, la caruselul din 2026-09-23). Daca iese gresit, se da un
   prompt nou complet (fara Canva — Andreea, 2026-09-29); prompturile descriu si zona libera pentru text.
-- **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`), metoda din `context/reguli_imagini.md` (poza reala incarcata ca referinta, imaginea postata e cea generata) si fara coduri inventate — nu produse generice fara brand (**doar la tipul EXPERIENTA/MIXT**, Andreea 2026-10-13: „Da”; la EDUCATIONAL imaginile arata texturi, aplicare si obiecte generice, fara marca si fara produsele ei)
+- **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`), metoda din `context/reguli_imagini.md` (poza reala incarcata ca referinta, imaginea postata e cea generata) si fara coduri inventate — nu produse generice fara brand (**doar la tipul EXPERIENTA/MIXT**, Andreea 2026-10-13: „Da”; la EDUCATIONAL imaginile arata texturi, aplicare si obiecte generice, fara marca si fara produsele ei (exceptie «X vs Y» intre produse numite de ea, 14.10: `content_agent/CLAUDE.md`, «Selectia informatiilor», pct. 6))
   (Andreea, 2026-09-25). Lipseste produsul potrivit → alegi alt produs sau alt unghi; nu o intrebi. Accesoriile simple (discuri, hartie
   matifianta, servetele) pot ramane fara brand.
 - **Textele mici de pe obiectele din fundal** (citate pe cana, bilețele, titluri de carti) sunt ok —
@@ -104,9 +104,9 @@ se inteleaga singure.
 ## Reguli de continut
 
 - **Nu inventa statistici/fapte** despre produse, ingrediente, cifre sau preturi — doar cunostinte general acceptate de skincare/beauty, fara precizie falsa.
-- **Experiente, pareri si formulari: le poti inventa** (Andreea, 2026-10-11: „puteti inventa”), in vocea ei, fara sa le marchezi si fara sa o intrebi. **Nu inventezi** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
+- **Experiente, pareri si formulari (doar la EXPERIENTA/MIXT):** le dezvolti din observatiile ei, in vocea ei, fara marcaj si fara sa o intrebi, in limitele din GRESELI 16 — nu inventezi experiente noi (Andreea, 2026-10-12/13; inlocuieste «puteti inventa» din 11.10). **Nu inventezi** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
 - Text pe slide: fara limita de cuvinte (Andreea, 2026-10-11); se taie doar repetarile. Se citeste ca o prietena care povesteste.
-- Verifica `content_agent/context/preferinte.md` pentru feedback de stil dat anterior si aplica-l.
+- Feedback-ul de stil dat de Andreea anterior e in `tone_of_voice.md`, `verificare.md` si `GRESELI` (locuri unice); `context/preferinte.md` (jurnalul) se deschide doar cand cauti de unde vine o decizie (K1, 2026-10-13).
 
 ## Format de livrare
 
@@ -124,18 +124,18 @@ Text pe imagine: [...] — pozitie: [...]
 
 ... (pana la ultimul slide; marcheaza slide-ul GRESIT vs CORECT, REZUMAT si INTREBARE)
 
-CAPTION: [O SINGURA FRAZA (regula Andreei 2026-10-01: hook si intrebare sunt deja in postare), max 5 hashtag-uri IG, 2-3 emoji maxim; fara liste de produse/nuante in caption (raman in alt text)]
+CAPTION: [O SINGURA FRAZA (exceptie: carusel de recenzie a unui produs = 2 propozitii, `tone_of_voice.md` „Caption IG”) (regula Andreei 2026-10-01: hook si intrebare sunt deja in postare; fraza poate fi chiar intrebarea finala, N2), max 5 hashtag-uri IG, 2-3 emoji maxim; fara liste de produse/nuante in caption (raman in alt text)]
 
 HASHTAG-URI: [max 5 — limita Instagram; alege cele mai specifice temei, nu generale]
 
 VARIANTA TIKTOK (aceleasi imagini, photo mode):
-Titlu: [hook-ul, max ~60 caractere, poate avea 1 emoji]
-Caption: [1-2 propozitii scurte + aceeasi intrebare de final]
+Titlu: [scurt, max ~60 caractere, 1 emoji, într-o formulare DIFERITĂ de coperta (GRESELI 22)]
+Caption: [1-2 propozitii scurte; intrebarea de final intra in ele]
 Hashtag-uri: [3-5, specifice temei]
-Sunet: [melodie aleasă: "Titlu" – Artist (reale, nu inventate); volum mic; alternativă: sunet original dacă vrea să promoveze]
+Sunet: [melodie propusă `[DE APROBAT]`: "Titlu" – Artist (existența o verifică Andreea în aplicație); volum mic; alternativă: sunet original dacă vrea să promoveze]
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-plan-crestere-instagram.md`):
 Prima fraza din caption: [contine cuvintele pe care le-ar cauta publicul — doar din faptele ei: ex. "ten gras", numele produselor/brandurilor reale — in vocea ei, fara liste de cuvinte]
-Fraza de trimitere: [doar la caption-urile deja aprobate (02.10, 03.10, 05.10); la caruselele noi caption = o singura fraza si trimiterea nu e obligatorie]
+Fraza de trimitere: [optionala; vezi `tone_of_voice.md`, „Caption IG” (E7, 2026-10-13)]
 Alt text: [cate o propozitie per imagine/slide care descrie ce se vede — Andreea o lipeste la Setari avansate → Scrie textul alternativ]
 Fără comentariu fixat pe TikTok (Andreea, 2026-09-30: „nu vreau comentarii de fixat”) — trimiterea la IG merge doar în bio și caption.
 
@@ -151,9 +151,9 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 
 ## Dupa livrare
 
-Salveaza caruselul in `content_agent/outputs/carusele/AAAA-LL-ZZ-titlu-scurt.md` si adauga un rand
+Salveaza caruselul in `content_agent/outputs/carusele/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul; orchestratorul adauga un rand
 in `content_agent/outputs/log.md` (Status: draft; tip: carusel, categoria din `content_strategy.md`, ideea
-centrala + tipul de hook, calea fisierului). Daca ideea a venit din `plan_continut.md`, marcheaza
+centrala + tipul de hook, calea fisierului). Daca ideea a venit din `plan_continut.md`, orchestratorul marcheaza
 itemul respectiv "facut" acolo.
 
 Daca Andreea da feedback de stil/vizual despre caruselul asta, adauga un rand in
@@ -164,4 +164,4 @@ e despre stilul general, nu despre un carusel anume).
 
 **La final:** spui scurt ce ai livrat si unde e. Nu pui intrebari de fapt Andreei (ea doar aprobă ideile si genereaza pozele).
 
-Ideea de continut a Andreei (daca lipseste, alege-o singur — vezi mai sus): **[introdu ideea, sau lasa gol]**
+Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat sau ceri un plan nou — vezi sectiunea de mai sus; A8, 2026-10-13): **[introdu ideea, sau lasa gol]**

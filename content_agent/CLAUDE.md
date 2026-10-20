@@ -4,6 +4,8 @@
 
 > **CITEȘTE PRIMA: `GRESELI-CARE-NU-SE-REPETA.md`** (reguli scurte ale Andreei, citite de toți agenții).
 
+> **Ordinea unică de citire (E10, 2026-10-13):** 1. `GRESELI-CARE-NU-SE-REPETA.md` → 2. acest fișier → 3. profilul strategic `context/instagram_brand_strategy_profile.md` → 4. restul (brand, audience, tone_of_voice, limba_romana_beauty; `knowledge/` după tipul conținutului). Orice alt „citește primul” din fișe și prompturi înseamnă „în ordinea de aici”.
+
 > **Cum se folosește de fapt:** vezi `prompts/README.md`. Mod principal — direct într-o conversație
 > Claude Code pe acest repo: ceri conținutul, Claude citește `context/`, `knowledge/` și fișierul
 > de prompt potrivit din `prompts/` direct din fișiere și rulează agentul potrivit pe loc.
@@ -28,7 +30,7 @@ Cinci tipuri de continut, fiecare cu propriul agent in `prompts/`:
 | un prompt de poza (pentru generare AI) | `prompts/instagram_photo_prompt.md` | prompt text in romana + un text scurt de descriere pentru Instagram, gata de copy-paste |
 | o postare de Instagram | `prompts/instagram_post_prompt.md` | caption + intrebare + hashtag-uri + prompt de poza complet |
 | un reel cu voiceover pentru ElevenLabs | `prompts/instagram_reels_prompt.md` | script + structura + secventa vizuala (+ generare efectiva prin Chrome) |
-| un carusel (6-10 slide-uri, imagine reala pe fiecare) | `prompts/instagram_carousel_prompt.md` | imagine + text per slide, caption, hashtag-uri |
+| un carusel (cu text pe imagini; 4-8 slide-uri, cat cere ideea; imagine reala pe fiecare; mai multe poze fara text pe imagini = postare, nu carusel) | `prompts/instagram_carousel_prompt.md` | imagine + text per slide, caption, hashtag-uri |
 | Stories pentru un continut deja generat | `prompts/instagram_stories_prompt.md` | 2-3 frame-uri: text + sticker (sondaj/quiz/slider) + fundal 9:16 |
 
 ## Rutare — obligatoriu
@@ -42,21 +44,22 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 
 ## Reguli de continut (obligatoriu, pentru toti agentii)
 - **SELECȚIA INFORMAȚIILOR DUPĂ TIPUL DE CONȚINUT (Andreea, 2026-10-13) — obligatoriu, înaintea oricărei redactări.** **Pasul 0:** identifici TIPUL conținutului și scrii la începutul fișierului de livrare o „Fișă de surse”: `TIP: …` / `SURSE FOLOSITE (și rolul fiecăreia): …` / `SURSE EXCLUSE: …`. Dacă tipul nu e clar, agentul scrie în Fișă `TIP: NECLAR — de clarificat`, iar **orchestratorul o întreabă pe Andreea o dată, scurt** (excepție de la „fără întrebări”; agenții comunică doar prin fișiere); nu presupui.
-  1. **EXPERIENȚĂ** (recenzie, „dau note”, comparație de produse ale ei, rutină, culise, postare personală): notele ei sunt sursa principală; le dezvolți în opinii naturale și coerente, fără concluzii sau experiențe neexprimate de ea (limitele din `GRESELI-CARE-NU-SE-REPETA.md`, regula 16).
-  2. **EDUCAȚIONAL** (explicație, sfat, „cum alegi”, mit contrazis, „răspuns” la o întrebare): pornești de la **tema, obiectivul și cerințele materialului**; folosești informații relevante pentru explicarea subiectului (cunoștințe generale acceptate sau fapte cu sursă din `research`). **Nu preiei automat notele sau părerile ei** doar pentru că sunt disponibile în context.
-  3. **Experiența ei într-un material educațional** intră doar dacă ea o cere explicit sau dacă cerința/brief-ul o include clar („include exemple din produsele ei”). Faptul că are o părere despre un primer nu înseamnă că acea părere se folosește pentru a construi explicația despre primer.
+  1. **EXPERIENȚĂ** (recenzie, „dau note”, comparație de produse ale ei cu părerile ei (la «X vs Y» fără părerile ei: punctul 6), rutină, culise, postare personală): notele ei sunt sursa principală; le dezvolți în opinii naturale și coerente, fără concluzii sau experiențe neexprimate de ea (limitele din `GRESELI-CARE-NU-SE-REPETA.md`, regula 16).
+  2. **EDUCAȚIONAL** (explicație, sfat, „cum alegi”, mit contrazis, „răspuns” la o întrebare): pornești de la **tema, obiectivul și cerințele materialului**; folosești informații relevante pentru explicarea subiectului (cunoștințe generale acceptate sau fapte cu sursă din `research`; la «X vs Y» și listele de ingrediente date de ea, vezi punctul 6). **Nu preiei automat notele sau părerile ei** doar pentru că sunt disponibile în context.
+  3. **Experiența ei într-un material educațional** intră doar dacă ea o cere explicit („include exemple din produsele ei”); brief-ul o poate include doar dacă ea a cerut-o (C2, 2026-10-13; profilul strategic §8). Faptul că are o părere despre un primer nu înseamnă că acea părere se folosește pentru a construi explicația despre primer.
   4. **Nu combini informații din surse sau contexte diferite** doar pentru că sunt disponibile. Fiecare informație are un rol clar în sarcina curentă (scris în Fișa de surse).
-  5. **MIXT** = brief-ul precizează ce parte e experiență și ce parte e subiect. Fișierele `knowledge/produse_incercate.md`, `analiza_ten.md`, `despre_mine.md`, `profilul_meu.md` se citesc la tipurile EXPERIENȚĂ/MIXT, nu la EDUCAȚIONAL (decât dacă brief-ul le cere).
+  5. **MIXT** = brief-ul precizează ce parte e experiență și ce parte e subiect. Fișierele `knowledge/produse_incercate.md`, `analiza_ten.md`, `despre_mine.md`, `profilul_meu.md` se citesc la tipurile EXPERIENȚĂ/MIXT, nu la EDUCAȚIONAL (decât dacă brief-ul le cere; excepție «X vs Y»: din `produse_incercate.md` se citesc DOAR listele de ingrediente și descrierile paginilor, nu părerile ei; punctul 6).
+  6. **Comparație «X vs Y» între două produse numite de Andreea (14.10.2026).** Când Andreea cere o postare «X vs Y» despre două produse (ex. Rare Beauty vs YSL), tipul e **EDUCAȚIONAL**, nu mixt, și **nu se anunță conflict de reguli**. Faptele vin din listele de ingrediente date de ea (salvate în `knowledge/produse_incercate.md`: se citesc doar acestea, nu părerile ei), din descrierile paginilor (afirmații ale mărcii: se scriu «conform mărcii», eticheta [O]) și din surse cu URL de la `research`; **părerile ei nu intră**, decât dacă ea cere explicit («cum se poartă pe mine»). Cele două produse pot apărea pe imagini (metoda din `context/reguli_imagini.md` §2B). Nu o întrebi «A, B sau C»: începi când spune ea, cu fluxul obișnuit. (Conflictul dintre tipul educațional și imagini cu produse l-a rezolvat ea; celelalte conflicte reale se anunță ca de obicei.)
 
 - **Profil strategic aprobat (2026-10-06): `context/instagram_brand_strategy_profile.md`** = sursa de referinta pentru nisa, public, obiective, ton, vizual, tipuri de continut si ce nu se foloseste. La conflict cu `brand.md`, `audience.md`, `content_strategy.md`, `identitate_vizuala.md`, `tone_of_voice.md` sau sabloanele din `prompts/`, profilul castiga. Toti agentii il citesc inainte de orice sarcina.
 
-- **Prioritate la conflict (2026-10-04, actualizat 2026-10-12: ordinea de mai jos NU mai rezolva singura conflictele — orice conflict real intre doua reguli se anunta Andreei, nu se alege pe tacute):** ce spune Andreea acum › profilul `context/instagram_brand_strategy_profile.md` (nisa, public, obiectiv, ton, ce nu vrea) › `context/reguli_imagini.md` (la imagini) › acest fisier › `context/preferinte.md` (intrarea cea mai noua o inlocuieste pe cea veche).
+- **Prioritate la conflict (2026-10-04, actualizat 2026-10-12: ordinea de mai jos NU mai rezolva singura conflictele — orice conflict real intre doua reguli se anunta Andreei, nu se alege pe tacute):** ce spune Andreea acum › profilul `context/instagram_brand_strategy_profile.md` (nisa, public, obiectiv, ton, ce nu vrea) › `context/reguli_imagini.md` (la imagini) › acest fisier › `context/preferinte.md` (intrarea cea mai noua o inlocuieste pe cea veche). **Decizie recenta a Andreei din `preferinte.md` (A13, 2026-10-13): se aplica PESTE orice text mai vechi din acest fisier, din prompturi sau din fise (nu mai e „ultima in lant”); cand o aplici, actualizezi si textul vechi, ca sa nu ramana doua versiuni, iar daca ramane o contradictie reala o anunti Andreei in acelasi mesaj. „Recenta” = orice intrare datata din `preferinte.md` mai noua decat textul pe care il contrazice; NU bate profilul strategic si nu bate o decizie si mai noua a Andreei (N8, 2026-10-13).**
 - **Imagini: `context/reguli_imagini.md` e sursa unica** (metoda cu poza reala ca referinta, verificarea imaginilor primite, ce nu se mai face). Poza reala nu se propune ca rezerva.
 - **Calendar/plan: pauza SCOASA (Andreea, 2026-10-06: „hai planul acum”)** — se lucreaza la planul nou (draft, devine aprobat doar cand spune ea). Daca Andreea il pune din nou pe pauza: fara brief-uri/texte/prompturi din plan si fara „urmatorul item”, doar ce cere explicit.
 - **Ideea vine din planul aprobat, nu se alege liber la fiecare cerere.** Cand Andreea nu da o idee
   explicita (si planul NU e pe pauza), iei urmatorul item "de facut" din `context/plan_continut.md` — vezi
   `context/content_strategy.md` ("Plan de continut"). Daca nu exista plan activ sau s-a epuizat, ii propui un plan nou (nu continui pe cont propriu).
-- **Dezvoltare, nu inventie (Andreea, 2026-10-11 „puteti inventa”, precizat 2026-10-12):** **LOC UNIC pentru inventare/dezvoltare.** La EXPERIENTA/MIXT dezvolti observatiile ei in vorbirea ei, fara marcaj si fara intrebari; ea a confirmat (13.10): opinia dezvoltata din nota ei merge fara marcaj, iar o experienta noua pe care nu a spus-o nu intra NICIODATA, nici marcata. Transformi observatiile ei scurte in opinii naturale si coerente, cu libertatea de a lega ideile, dar: nu schimbi sensul observatiei; nu adaugi experiente, motive de cumparare sau preferinte neexprimate si care nu rezulta rezonabil din context; nu transformi o observatie subiectiva in afirmatie obiectiva. Nu se inventeaza fapte despre produse, cifre, preturi, rezultate masurate. Detalii: `context/limba_romana_beauty.md`. Andreea doar aproba ideile si genereaza pozele. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
+- **Dezvoltare, nu inventie (Andreea, 2026-10-12/13; inlocuieste «puteti inventa» din 2026-10-11):** **LOC UNIC pentru inventare/dezvoltare.** La EXPERIENTA/MIXT dezvolti observatiile ei in vorbirea ei, fara marcaj si fara intrebari; ea a confirmat (13.10): opinia dezvoltata din nota ei merge fara marcaj, iar o experienta noua pe care nu a spus-o nu intra NICIODATA, nici marcata. Transformi observatiile ei scurte in opinii naturale si coerente, cu libertatea de a lega ideile, dar: nu schimbi sensul observatiei; nu adaugi experiente, motive de cumparare sau preferinte neexprimate si care nu rezulta rezonabil din context; nu transformi o observatie subiectiva in afirmatie obiectiva. Nu se inventeaza fapte despre produse, cifre, preturi, rezultate masurate. Detalii: `context/limba_romana_beauty.md`. Andreea doar aproba ideile si genereaza pozele. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
 - **Vocea e a Andreei, nu a unui brand corporatist** — vezi `context/tone_of_voice.md`.
 - **Trasaturile fetei din poza de referinta nu se schimba niciodata**, indiferent de stilul ales
   pentru prompt-ul de poza.
@@ -99,7 +102,7 @@ Cand Andreea spune ca un rezultat e gresit, **nu adaugi automat o regula noua**.
 ## Protocolul de gestionare a regulilor (Andreea, 2026-10-06)
 
 Inainte sa propui o regula noua sau sa modifici una existenta:
-1. Identifici sursa regulilor aplicabile. 2. Citesti fisierele relevante cu instrumentele disponibile. 3. Cauti reguli similare sau contradictorii (rulezi `auditor-reguli` pe modificarea propusa, inainte sa i-o prezinti Andreei). 4. Stabilesti daca regula noua e necesara. 5. Identifici exact ce se pastreaza, se clarifica sau se inlocuieste. 6. Prezinti conflictul si solutia recomandata. 7. **Astepti aprobarea Andreei.** 8. Aplici numai modificarea aprobata. 9. Verifici ca a fost aplicata corect (rulezi `auditor-reguli` din nou dupa aplicare). 10. Notezi modificarea in jurnal (`context/preferinte.md`, intrare datata).
+1. Identifici sursa regulilor aplicabile. 2. Citesti fisierele relevante cu instrumentele disponibile. 3. Cauti reguli similare sau contradictorii (rulezi `auditor-reguli` pe LOT — la sfarsitul unei serii de modificari aprobate, cu lista fisierelor atinse, nu pe fiecare modificare; Andreea, 2026-10-13). 4. Stabilesti daca regula noua e necesara. 5. Identifici exact ce se pastreaza, se clarifica sau se inlocuieste. 6. Prezinti conflictul si solutia recomandata. 7. **Astepti aprobarea Andreei.** 8. Aplici numai modificarea aprobata. 9. Verifici ca a fost aplicata corect (rulezi `auditor-reguli` pe lot, dupa aplicarea seriei, cu lista fisierelor atinse). 10. Notezi modificarea in jurnal (`context/preferinte.md`, intrare datata).
 
 Daca nu poti consulta toate sursele relevante, **nu declari verificarea completa** — spui care e limitarea.
 
@@ -111,10 +114,20 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 |---|---|
 | Platforme (doar TikTok + Instagram feed) | `CLAUDE.md` (sectiunea „Ce faci”) |
 | Hashtag-uri max 5, emoji 2-3, lungimea caption-ului | `context/tone_of_voice.md` |
-| Inventarea (experiente/pareri da; fapte de produs/cifre/preturi nu) | `CLAUDE.md` („Reguli de continut”) |
+| Dezvoltarea observatiilor (EXPERIENTA/MIXT: dezvolti din notele ei, nu inventezi experiente noi; fapte de produs/cifre/preturi niciodata) | `CLAUDE.md` („Reguli de continut”, «Dezvoltare, nu inventie»); limitele: GRESELI 16 |
+| «NEVERIFICAT» ≠ «bun» (toți agenții; imaginile cu text mărite, regula 23) | `GRESELI-CARE-NU-SE-REPETA.md` pct. 23–24; imagini: `context/reguli_imagini.md` §5 |
 | Cine compara imaginile primite | orchestratorul ruleaza `verificator-imagini`, dupa `context/reguli_imagini.md` §5 (`verificator` nu le compara) |
 | Ordinea de prioritate la conflict | `CLAUDE.md` („Prioritate la conflict”); celelalte fisiere doar trimit aici |
-| Caption TikTok (1-2 propozitii) | `context/tone_of_voice.md` („Caption IG” + nota TikTok) |
+| Caption TikTok (1-2 propozitii, intrebarea finala intra in ele) | `context/tone_of_voice.md` („Caption IG” + nota TikTok) |
+| Pasul 0 / Fisa de surse (SURSE FOLOSITE / SURSE EXCLUSE) | `CLAUDE.md` („Selectia informatiilor dupa tipul de continut”) |
+| „Citire integrala + dovada” | `CLAUDE.md` (sectiunea „Echipa ca agenti separati”) si clauza din `.claude/agents/`; aceeasi clauza in cele 14 fise, cu variante minore de formulare (la diferenta castiga acest fisier); in 11 dintre ele `preferinte.md` nu se mai citeste obligatoriu (jurnal) |
+| Imagini cu produse reale doar la EXPERIENTA/MIXT (exceptie: «X vs Y» educational intre produse numite de ea, punctul 6) | `context/reguli_imagini.md` |
+| Structura educationala / piloni (Valori, Dovada, Culise) | `context/content_strategy.md` |
+| Alegerea hook-ului (tipuri, cine alege) | `context/tone_of_voice.md` („Hook-uri”); cine alege: `CLAUDE.md` („Hook-ul”) |
+| Rutarea pe tip de cerere + „pachet” | `content_agent/CLAUDE.md` („Rutare”); `/CLAUDE.md` din radacina si `prompts/README.md` doar trimit aici |
+| Comparatie «X vs Y» intre doua produse numite de ea (tip, surse, imagini) | `content_agent/CLAUDE.md` („Selectia informatiilor”, punctul 6); `reguli_imagini.md` §5b si profilul §8 doar trimit aici |
+| Verificarea ca editor nativ a textelor de pe poze (cand ruleaza, ce verifica, ce se rescrie) | `content_agent/context/limba_romana_beauty.md` („Verificarea ca editor nativ”); GRESELI 13, `orchestrator.md` si `evaluator-romana.md` doar trimit acolo |
+| Intrebarea finala + fraza de trimitere | `context/tone_of_voice.md` („Caption IG”) |
 
 Profilul strategic castiga si fata de locul unic (vezi „Prioritate la conflict”).
 
@@ -124,10 +137,10 @@ Fiecare rol exista si ca subagent Claude Code in `.claude/agents/` (la radacina 
 `director-marketing`, `agent-postare`, `agent-carusel`, `agent-poza`, `agent-stories`, `agent-reels`,
 `verificator`, `corector-logica` (din 2026-09-26, la cererea Andreei: logica si claritatea textelor), `verificator-fapte`, `verificator-imagini`, `auditor-reguli`, `evaluator-romana` (din 2026-10-12, cerut de Andreea: fluența și naturalețea limbii române, separat de gramatică), `paznic-reguli` (din 2026-10-12, cerut de Andreea: verifica daca se respecta regulile ei, inainte de livrare), `research` (din 2026-10-06: cautare pe web, fapte/ipoteze cu surse; la cererea orchestratorului). Directorul si executantii trimit la fisierul lor din `prompts/` (sursa unica a regulilor); verificatorii, corectorul, auditorul si `research` au regulile direct in fisa din `.claude/agents/` (+ `verificare.md`, `reguli_imagini.md` unde se aplica).
 
-Fluxul **simplu** pentru un carusel/postare (Andreea, 2026-10-11): **orchestratorul scrie textul** (citeste intai `GRESELI-CARE-NU-SE-REPETA.md`; argument in 3 propozitii, fraze intregi ca o prietena, fara note lungi in fisier) → il **citeste el ca un om care vede postarea prima oara** → **`evaluator-romana`** (fluență și naturalețe, test orb, o singură trecere; vezi `context/limba_romana_beauty.md`) → **un singur `corector-logica`** verifica logica si faptele din note, o singura trecere, toate defectele deodata → **`paznic-reguli`** (o singura trecere, independent: verifica ca s-au respectat regulile din `GRESELI-CARE-NU-SE-REPETA.md`, sensul frazelor si mesajul catre Andreea — ultimul control inainte sa-i dai ceva) → Andreea genereaza imaginile → orchestratorul ruleaza `verificator-imagini`. `director-marketing` (plan/brief/rapoarte), `verificator`, `verificator-fapte`, `auditor-reguli` si `research` raman pentru planul saptamanii, cazuri speciale sau cand cere Andreea. Agentii lucreaza pe rand, citesc `GRESELI-CARE-NU-SE-REPETA.md` primul; nu se rula in 12 trecere. **Regula**: nu porni agenti pentru ce poti face singur (limita Andreei).
+Fluxul **simplu** pentru un carusel/postare (Andreea, 2026-10-11): **textul il scrie executantul** (`agent-carusel` pentru carusel, `agent-postare` pentru postare; orchestratorul NU scrie textele de pe imagini — Andreea, 2026-10-19; citeste intai `GRESELI-CARE-NU-SE-REPETA.md`; argument in 3 propozitii, fraze intregi ca o prietena, fara note lungi in fisier; **minimum 5 variante de hook**) → **`director-marketing` alege hook-ul si da avizul** (regula veche, confirmata de Andreea 2026-10-13, A9) → il **citeste el ca un om care vede postarea prima oara** → **`evaluator-romana`** (fluență și naturalețe, test orb, o singură trecere; vezi `context/limba_romana_beauty.md`) → **un singur `corector-logica`** verifica logica si faptele din note, o singura trecere, toate defectele deodata → **`paznic-reguli`** (o singura trecere, independent: verifica ca s-au respectat regulile din `GRESELI-CARE-NU-SE-REPETA.md`, sensul frazelor si mesajul catre Andreea — ultimul control inainte sa-i dai ceva) → Andreea genereaza imaginile → orchestratorul ruleaza `verificator-imagini`. `director-marketing` (plan/brief/rapoarte si, in fluxul simplu, alegerea hook-ului + avizul), `verificator`, `verificator-fapte`, `auditor-reguli` si `research` raman pentru planul saptamanii, cazuri speciale sau cand cere Andreea. Agentii lucreaza pe rand, citesc `GRESELI-CARE-NU-SE-REPETA.md` primul; fara 12 treceri. **Limita de runde (A10, 2026-10-13):** o singura trecere pe agent; daca pica, repari si ACELASI agent reverifica O DATA; daca pica si a doua oara = **BLOCANT**, i-l arati Andreei si nu mai rulezi (tinta: maximum ~7 apeluri de agent pe postare). **Regula**: nu porni agenti pentru ce poti face singur (limita Andreei); fluxul simplu (scriere de catre executant → director: hook + aviz → citire → evaluator → corector → paznic) e exceptia: pasii lui sunt ceruti, nu „agenti degeaba”.
 **Hook-ul (2026-09-30, Andreea):** executantul propune minimum 5 variante, **directorul o alege pe cea mai buna** (Andreea nu mai alege hook-ul; i se comunica alegerea).
 **Citirea orchestratorului (regulă Andreea, 2026-09-30):** înainte să-i dea Andreei un carusel/postare, orchestratorul îl citește **ca un om care vede postarea pentru prima dată**, slide cu slide, și îi spune **ce constată** (ce înțelege, ce nu se leagă, ce întreabă un cititor). Întrebări: coperta se înțelege singură? fiecare swipe duce la slide-ul următor? titlurile slide-urilor repetă cuvântul-fir? întrebarea finală răspunde la ce s-a văzut? există un „și ce?” (de ce m-ar interesa)? Dacă firul nu se leagă, trimite înapoi la agent înainte de livrare. Constatările intră în mesajul către Andreea, pe scurt.
-**Dupa ce Andreea genereaza imaginile:** orchestratorul le copiaza langa continut si ruleaza `verificator-imagini` (compara cu pozele reale, `context/reguli_imagini.md` §5) inainte sa spuna „bun”. **`auditor-reguli`** ruleaza dupa orice schimbare de regula (cauta contradictii, nu modifica). Agentii noi: `verificator-imagini`, `verificator-fapte`, `auditor-reguli` (2026-10-04), `research` (2026-10-06).
+**Dupa ce Andreea genereaza imaginile:** orchestratorul le copiaza langa continut si ruleaza `verificator-imagini` (compara cu pozele reale, `context/reguli_imagini.md` §5) inainte sa spuna „bun”. **`auditor-reguli`** ruleaza PE LOT: la sfarsitul unei serii de schimbari de regula aprobate, cu lista fisierelor atinse (Andreea, 2026-10-13; cauta contradictii, nu modifica). Agentii noi: `verificator-imagini`, `verificator-fapte`, `auditor-reguli` (2026-10-04), `research` (2026-10-06).
 Agentii nu vorbesc direct intre ei — comunica prin fisiere. **Bucla de reparatie (Andreea, 2026-10-11):** dupa ce se repara ce a gasit un agent, **acelasi agent re-verifica**; doar daca raspunde APROBAT/CLAR/CORECT trece continutul la urmatorul agent. Nu se sare la pasul urmator cu reparatii neverificate de agentul care le-a cerut. Agentii lucreaza **pe rand** (regula Andreea, 2026-10-11): fiecare incepe dupa ce l-a terminat cel dinaintea lui; fara rulari in paralel pe acelasi continut. Fiecare citeste integral CLAUDE.md, verificare.md si fisa lui si pune in raport lista „Reguli verificate” (✓/✗). Testat prima data pe itemul #3 (2026-09-24).
 
 ## Structura proiectului
@@ -136,6 +149,7 @@ Agentii nu vorbesc direct intre ei — comunica prin fisiere. **Bucla de reparat
 content_agent/
 ├── CLAUDE.md              ← acest fisier — rol, rutare, reguli, harta ACTION
 ├── verificare.md          ← (O) checklist obligatoriu inainte de livrare
+├── orchestrator.md        ← fisa de rol a orchestratorului (sesiunea principala) — 2026-10-13
 ├── unelte.md              ← (I) ce unelte se folosesc si cine face fiecare pas
 ├── context/                ← cine e SageBeauty, cui vorbeste, cum suna
 │   ├── brand.md           ← ✅ identitate — cont personal, nu afacere
@@ -143,9 +157,10 @@ content_agent/
 │   ├── tone_of_voice.md   ← ✅ ton de voce, din brief-ul initial
 │   ├── content_strategy.md ← ✅ ritm, mix de formate, plan de continut, rotatie teme
 │   ├── plan_continut.md   ← planul de postari curent (draft/aprobat + itemi de facut/facut)
+│   ├── limba_romana_beauty.md ← ghidul de romana naturala (citit la orice text)
 │   ├── identitate_vizuala.md ← ✅ reguli vizuale pentru tot feed-ul (director de creatie)
 │   ├── reguli_imagini.md  ← ✅ SURSA UNICA pentru imagini generate (metoda, verificare, interdictii) — 2026-10-04
-│   ├── preferinte.md      ← feedback de stil per-continut + jurnal de modificari reguli
+│   ├── preferinte.md      ← JURNALUL datat al cuvintelor ei (nu se citeste la fiecare cerere; se deschide doar cand cauti de unde vine o decizie)
 │   ├── instagram_brand_strategy_profile.md ← ✅ PROFIL STRATEGIC aprobat 2026-10-06 (sursa de referinta)
 │   └── haine_folosite.md  ← registru haine (articol + culoare) nerepetate
 (+ `knowledge/curs/` — notite si formule de hook; `knowledge/collab/`, `knowledge/poze/` — material de referinta si pozele reale ale produselor; `.claude/agents/` — fisele subagentilor)
@@ -174,21 +189,18 @@ content_agent/
     ├── reels/
     ├── stories/
     ├── rapoarte/          ← rapoartele directorului din statistici
+    ├── arhiva/            ← briefuri si rapoarte vechi mutate 13.10 (INDEX.md); rapoartele de verificare ale textelor: `outputs/<tip>/_verificari/`
+    ├── retro/             ← sedinta scrisa dupa fiecare plan (cauze, nu reguli automate) — 2026-10-13
+    ├── planuri/           ← ARHIVA planurilor (un fisier pe plan + INDEX.md); planul ACTIV e in context/plan_continut.md
     └── briefuri/          ← brief-urile directorului pentru echipa
 ```
 
-## Roadmap real (ce urmeaza, nu construit inca)
+## Roadmap real (ce ramane de facut)
 
-1. ✅ Cei 5 agenti — prompt-uri complete (inclusiv Stories si reguli comune de hook-uri in
-   `context/tone_of_voice.md`).
-2. ✅ `context/brand.md`, `context/audience.md` — completate cu profilul contului.
-3. ✅ `knowledge/` — produse (skincare + 16 makeup notate), analiza tenului, profil de frumusete,
-   exemple bune/de evitat. Se completeaza in continuare pe masura ce apar produse/postari reale.
-4. ✅ Plan de continut cu aprobare — vezi `context/plan_continut.md` si `context/content_strategy.md`.
-5. ✅ Generare efectiva de voce/video in ElevenLabs — prin Chrome (`mcp__claude-in-chrome__*`),
-   vezi sectiunea dedicata din `prompts/instagram_reels_prompt.md`.
-6. 🚧 Generare efectiva de imagine — nu construita, ramane manuala: Andreea genereaza in ChatGPT (vezi `context/reguli_imagini.md`).
-7. 🚧 Publicare directa pe Instagram — nu construita.
+- 🚧 Generare efectiva de imagine — nu construita, ramane manuala: Andreea genereaza in ChatGPT (vezi `context/reguli_imagini.md`).
+- 🚧 Publicare directa pe Instagram — nu construita (publica Andreea, manual).
+
+(Facute: cei 5 agenti, brand/audience, `knowledge/`, planul cu aprobare, generarea de voce/video in ElevenLabs prin Chrome.)
 
 ## Fișiere active adăugate recent
 - `GRESELI-CARE-NU-SE-REPETA.md` — regulile scurte ale Andreei (se citesc primele).

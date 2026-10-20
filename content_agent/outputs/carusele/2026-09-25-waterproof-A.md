@@ -1,4 +1,4 @@
-> Item #4 din `context/plan_continut.md`, dupa brief-ul `outputs/briefuri/2026-09-25-item-4.md` —
+> Item #4 din `context/plan_continut.md`, dupa brief-ul `outputs/arhiva/briefuri/2026-09-25-item-4.md` —
 > **UNGHIUL A** (mit demontat clasic: ce inseamna de fapt "waterproof"). Una din doua variante;
 > directorul le compara, Andreea alege, se publica una singura.
 > **Runda de corectura 1 (2026-09-25)**, dupa review-ul `2026-09-25-waterproof-A.review.md` (RESPINS 7/10)
@@ -61,7 +61,7 @@ Caption: Fondul de ten waterproof și mascara waterproof rezistă la apă, nu la
 Hashtag-uri: #machiajwaterproof #mascarawaterproof #tengras #fonddeten #makeuptips
 Sunet: calm, in trend in zona beauty/makeup, volum mic (sa nu acopere textul de pe slide-uri)
 
-**Share in Story (obligatoriu):** imediat dupa publicare, distribuie postarea in Story (la caruselul cu fondul de ten a adus 18% din vizualizarile IG la ~2h). La varianta A **doar share simplu** (decizia A/B din `briefuri/2026-09-25-item-4-comparatie.md`: setul complet de Stories se testeaza la B). Ca sa putem compara, trimite screenshot-urile IG la ~2h si ~21h (sursa "Povesti" + raspunsurile la sticker).
+**Share in Story (obligatoriu):** imediat dupa publicare, distribuie postarea in Story (la caruselul cu fondul de ten a adus 18% din vizualizarile IG la ~2h). La varianta A **doar share simplu** (decizia A/B din `arhiva/briefuri/2026-09-25-item-4-comparatie.md`: setul complet de Stories se testeaza la B). Ca sa putem compara, trimite screenshot-urile IG la ~2h si ~21h (sursa "Povesti" + raspunsurile la sticker).
 
 ---
 

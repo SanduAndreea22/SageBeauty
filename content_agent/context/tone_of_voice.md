@@ -22,7 +22,7 @@ Regulile de aici vin direct din brief-ul initial al Andreei pentru agentii de co
 
 ## Regula comuna tuturor agentilor
 
-**Inventarea (Andreea, 2026-10-11: „puteti inventa”):** experientele, parerile si formularile in vocea ei se pot inventa, fara marcaj si fara sa o intrebi. **Nu se inventeaza** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
+**Dezvoltarea observatiilor (Andreea, 2026-10-12/13; inlocuieste «puteti inventa» din 11.10; loc unic: `CLAUDE.md`, «Dezvoltare, nu inventie»):** experientele, parerile si formularile in vocea ei se dezvolta din observatiile ei, fara marcaj si fara sa o intrebi. **Nu se inventeaza** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
 
 ## Note pe tip de continut
 
@@ -32,13 +32,16 @@ Regulile de aici vin direct din brief-ul initial al Andreei pentru agentii de co
 
 ## Caption IG — regula unica (Andreea, 2026-10-01; reunita 2026-10-06)
 Singurul loc unde e scrisa lungimea caption-ului; celelalte fisiere trimit aici.
-- **Carusel (sau postare cu mai multe imagini):** **o singura fraza** (hook-ul si intrebarea sunt deja pe imagini); fara liste de produse/nuante in caption; max 5 hashtag-uri, max 2-3 emoji.
-- **Postare cu o singura poza:** **2-4 propozitii**, in vocea ei (exceptie aprobata 2026-10-01); caption-ul il scrie Agent 2 (postare); Agent 1 scrie doar descrierea cand Andreea posteaza poza fara postare completa (tot 2-4 propozitii).
+- **Carusel CU TEXT PE IMAGINI (Andreea, 17.10: «carusel cu o frază e pentru carusel cu texte pe poze»; aici se aplică și ghidul de 4-8 slide-uri):** **o singura fraza** (hook-ul e pe coperta, intrebarea finala pe ultimul slide; fraza din caption poate fi chiar intrebarea finala — N2, 2026-10-13); fara liste de produse/nuante in caption; max 5 hashtag-uri, max 2-3 emoji. **Exceptie (Andreea, 14.10: «da») — caruselele de recenzie ale unui produs:** descrierea poate avea DOUA propozitii daca prima e intrebarea pe care o cauta cititoarea (cu numele produsului si tipul de ten/problema), iar a doua spune ce primeste (ce-i place, cum arata, daca l-ar recumpara). Exemplu dat de ea: «Merita Supergoop! Glowscreen SPF 30 pentru tenul care luceste deja? Iti povestesc ce imi place la acest SPF, cum arata pe piele si daca l-as recumpara.» In loc de «Un nou review pe Glow Diary 💗». Fiecare afirmatie din a doua propozitie trebuie sa aiba nota ei in spate (ce-i place etc.). La restul caruselelor ramane o singura fraza. Seturile de hashtag-uri: `context/hashtaguri.md`.
+- **Postare cu una sau mai multe poze FĂRĂ text pe imagini (Andreea, 17.10; ex. VS Fashion Show 2026, 3 poze reale; nu se aplică ghidul de 4-8 slide-uri):** tratată ca postare: **2-4 propozitii**, in vocea ei, hook-ul primul. **Postare cu o singura poza:** **2-4 propozitii**, in vocea ei (exceptie aprobata 2026-10-01); caption-ul il scrie Agent 2 (postare); Agent 1 scrie doar descrierea cand Andreea posteaza poza fara postare completa (tot 2-4 propozitii).
 - **Reel:** nu are regula fixa; caption-ul se hotaraste la cerere.
-- **Caption TikTok:** 1-2 propozitii (aici e locul unic; `verificare.md` §5b si `director_marketing.md` trimit la aceasta sectiune).
+- **Caption TikTok:** 1-2 propozitii; intrebarea finala INTRA in ele, nu se adauga peste (C7, 2026-10-13; aici e locul unic; `verificare.md` §5b si `director_marketing.md` trimit la aceasta sectiune).
+- **Intrebarea finala si fraza de trimitere (E7, 2026-10-13; locul unic):** carusel — intrebarea finala pe ULTIMUL slide; in caption doar daca fraza unica e chiar intrebarea (niciodata pe coperta/slide 2); postare cu o poza — in caption, o singura data; fraza de trimitere e OPTIONALA peste tot; nu se adauga alte cereri peste ele (salveaza + urmareste + intra pe link in aceeasi postare = pica).
+- **Excepția caruselului de recenzie de produs (caption de 2 propoziții, a doua anunță ce se vede) RĂMÂNE, exceptată de la regula de mai jos (Andreea, 16.10: «conflict 2 da», citit ca «rămâne excepția»).**
+- **Caption-ul și descrierea nu repetă textul de pe imagini (Andreea, 16.10; locul unic):** nici textul copertei, nici un rezumat al slide-urilor (cine a văzut caruselul nu primește nimic nou). Caption-ul/descrierea aduce altceva: contextul sau motivul pentru care merită salvat; **întrebarea finală POATE fi repetată în caption/caption-ul TikTok (Andreea, 16.10, varianta a la conflictul întrebare finală vs regula 22), dar nu coperta și nu un rezumat al slide-urilor.** **Se aplică doar când imaginile au text pe ele (carusel, poză cu text). La postarea cu o poză fără text pe imagine și la reels (Andreea, 16.10: «nu apare niciun alt scris în afară de descriere») nu există ce repeta: caption-ul poate începe cu hook-ul.** Titlul TikTok (photo mode) e scurt și într-o formulare DIFERITĂ de cea de pe copertă; hook-ul (varianta aleasă de director) rămâne pe copertă.
 - Caption-urile deja aprobate raman neschimbate.
 
-## Hook-uri (prima linie din caption / coperta caruselului / primul frame de Story)
+## Hook-uri (coperta caruselului / primul frame de Story / prima linie din caption DOAR unde nu repetă textul de pe imagini, GRESELI 22)
 
 Primul rand decide daca cineva se opreste din scroll. Se scrie **primul**, nu la final, si se
 alege un singur tip din lista de mai jos, potrivit ideii:
@@ -49,13 +52,13 @@ alege un singur tip din lista de mai jos, potrivit ideii:
 | **Curiozitate** | promite un raspuns fara sa-l dea din prima | "Motivul real nu e produsul. E ce faci inainte de el." |
 | **Mit contrazis** | contrazice direct o credinta comuna | "Waterproof nu inseamna ce crezi." |
 | **Adresare directa** | numeste exact cui ii vorbeste | "Pentru fetele cu ten mixt care au renuntat la fond de ten:" |
-| **Detaliu concret** | incepe cu un detaliu senzorial/practic real, nu cu o introducere | "Textura asta se intinde ca apa si dispare in 10 secunde." (doar daca faptul e confirmat in `knowledge/produse_incercate.md`) |
+| **Detaliu concret** | incepe cu un detaliu senzorial/practic real, nu cu o introducere | "Textura asta e foarte fluida si se absoarbe in 10 secunde." (doar daca faptul e confirmat in `knowledge/produse_incercate.md`) |
 | **Confesiv** *(adăugat 2026-09-30, folosit la carusel 30.09)* | recunoaște deschis ceva neașteptat din experiența ei | „5 produse de skincare, o lună: nicio diferență la mine." |
 | **Oprește-te din X dacă vrei Y** *(Hook Lab)* | intervenție directă + contrast; explici când sfatul comun nu merge | „Oprește-te din a pune fondul peste primer, dacă ți se adună." (doar dacă faptul e real) |
 | **Adevărul despre X** *(Hook Lab)* | sinceritate, perspectiva ei, nu revelație absolută | „Adevărul despre glow-ul din poze." |
 | **Aud mereu că X, dar…** *(Hook Lab)* | numești frustrarea publicului, apoi o corectezi | „Aud mereu că iluminatorul se pune la final. La mine nu e așa." (doar dacă e adevărat) |
 | **Ce n-aș mai cumpăra / ce aș face diferit** *(Hook Lab)* | regret + lecție din cumpărături reale | doar cu produse din `produse_incercate.md` |
-| **Înainte să faci X, citește asta** *(Hook Lab)* | avertisment care dă criterii, nu frică | „Înainte să-ți iei un fond de ten, uită-te la asta." (cu experiența ei) |
+| **Înainte să faci X, citește asta** *(Hook Lab)* | avertisment care dă criterii, nu frică | „Înainte să-ți iei un fond de ten, uită-te la asta." (cu experiența ei — NU la educațional pur, care folosește doar criterii generale) |
 | **Toată lumea spune X, dar…** *(Hook Lab)* | întoarce o convingere comună; explici și când sfatul comun merge | „Toată lumea pune pudra peste tot. Eu o pun doar pe frunte și jos pe obraz.” — Y doar dovedit de ea |
 | **Cele trei greșeli care…** *(Hook Lab)* | numește problema; greșelile = puncte de ajustare, nu acuzații, fiecare cu alternativa | doar greșeli pe care le-a făcut ea (ex. fondul „warm” portocaliu) |
 | **Dacă ar trebui să încep de la zero** *(Hook Lab)* | învățare din experiența ei; pași prioritizați, nu listă aleatorie | „Dacă mi-aș face trusa de la zero, cu asta aș începe.” — doar produse folosite de ea |
@@ -64,6 +67,8 @@ alege un singur tip din lista de mai jos, potrivit ideii:
 | **Specific** *(curs 29.09)* | cifre, perioade, detalii exacte → credibil | „Sebum 432, media 190: de-asta nu-mi ține fondul.” — doar cifre din `knowledge/` |
 | **Transformare** *(curs 29.09)* | contrast înainte/după, cu context (de unde a pornit, ce a schimbat) | **DOAR cu un înainte/după real al ei** — fără el, tipul nu se folosește |
 | **Pattern interrupt** *(curs 29.09, vizual)* | coperta arată altceva decât feed-ul (nu „produse pe masă”): fața ei, două stări, un obiect simbolic — **legat direct de mesaj** | ex.: fața ei „dimineața / la prânz” pentru fondul care se topește |
+
+**Hook-uri la EDUCAȚIONAL (A15, 2026-10-13):** permise doar cele fără experiența ei: Identificare, Curiozitate, Mit contrazis, Adresare directă, Contraintuitiv, „Oprește-te din X dacă vrei Y”, „Aud mereu că X, dar…”, „Înainte să faci X, citește asta”, „Toată lumea spune X, dar…”, „Cele trei greșeli care…”, Pattern interrupt. **Interzise:** Confesiv, „Ce n-aș mai cumpăra / ce aș face diferit”, „Dacă ar trebui să încep de la zero”, „Acesta e sistemul care a înlocuit X”, Transformare, „Adevărul despre X” (perspectiva ei). **Specific și Detaliu concret** doar cu fapte/cifre din `research` (cu sursă), nu din `knowledge/` (exceptie «X vs Y»: listele de ingrediente date de ea; `content_agent/CLAUDE.md` pct. 6).
 
 Reguli:
 - **Maxim o propozitie scurta.** Fara "Salut fetelor!", "Azi vreau sa va vorbesc despre...", "In

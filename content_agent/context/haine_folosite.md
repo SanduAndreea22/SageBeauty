@@ -20,13 +20,19 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 03.10 | Relax time (draft, **așteaptă verificare**) | slide 1: nicio haină în cadru (cadă cu spumă, de la umeri în sus); slide 4: halat de baie alb pur (nu alb-crem) |
 | 05.10 | Ce am găsit în calendar (draft, **aprobată de Andreea 01.10**) | pulover fin tricotat roșu-cărămiziu, guler scurt ridicat (doar coperta) |
 | 06.10 | Calendar GoodieBox (draft, **aprobată de Andreea 01.10**) | cămașă din denim albastru mediu, mâneci suflecate, primul nasture desfăcut (doar coperta) |
-| 08.10 | „E prea scump pentru ce face?” (draft, runda 11) | bluză din bumbac corai-somon, mâneci ușor bufante, decolteu rotund (copertă + slide 8) |
 | 07.10 | „Dau note” Tested by Deea (draft, runda 1, `[DE APROBAT]`) | tricou cu mâneci lungi din jerseu, gri-albăstrui, decolteu rotund (copertă + slide 5) |
+| 08.10 | „E prea scump pentru ce face?” (draft, runda 11) | bluză din bumbac corai-somon, mâneci ușor bufante, decolteu rotund (copertă + slide 8) |
 | 13.10 | Primer educațional (draft) | bluză fină tricotată verde smarald închis, decolteu rotund (copertă + slide 9) |
+| 15.10 | Glow Diary (imagini primite 14.10) | bluză din bumbac albastru-petrol, decolteu rotund (copertă + slide 5); jeans albaștri (apar la marginea de jos, slide 5, neceruți în prompt) |
+| 16.10 | Fondul care mi-a ieșit portocaliu (draft) | bluză din bumbac verde-mentă pastel, decolteu rotund (copertă + slide 5) |
+| 17.10 | Cum îți alegi blush-ul (draft) | bluză din satin culoarea șampaniei, decolteu în V mic (copertă + slide 8) |
+| 19.10 | Supergoop Glowscreen (draft) | bluză din bumbac galben-unt pal, decolteu rotund (copertă + slide 5) |
+| 20.10 | De ce fondul arată diferit (draft) | pulover subțire din tricot albastru-cobalt, decolteu rotund (copertă + slide 8) |
+| 21.10 | Ordinea produselor contează? (draft) | bluză din bumbac fucsia (roz intens, mat), decolteu rotund (copertă + slide 8) |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
-~~verde smarald închis~~ *(luat în draftul 13.10)* *(Luat în draftul 07.10: gri-albăstrui.)* *(Luat în draftul 08.10: corai-somon.)* *(Luat în draftul 06.10: denim albastru mediu.)* *(Luate pe 01.10: lila-lavandă pudrat, albastru-cer, negru simplu; luate în drafturile 02.10 / 05.10: kaki/măsliniu, roșu-cărămiziu.)* (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
+Lista de culori „încă nefolosite” nu se mai ține aici (toate cele propuse au fost luate). **Luate:** verde smarald închis (13.10), gri-albăstrui (07.10), corai-somon (08.10), denim albastru mediu (06.10), lila-lavandă pudrat, albastru-cer, negru simplu (01.10), kaki/măsliniu (02.10), roșu-cărămiziu (05.10). La alegere: citești tabelul de mai sus și alegi o haină și o culoare care nu apar. (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
 
 ## Ideea principală — nu se repetă
-- Verifici în `outputs/log.md` și în `plan_continut.md`: aceeași idee/mesaj principal nu revine în 2 postări la rând și nu se reia ca subiect fără unghi nou.
+- Verifici în `outputs/log.md`, `outputs/idei_in_asteptare.md` și planul activ din `plan_continut.md`: aceeași idee/mesaj principal nu revine în 2 postări la rând și nu se reia ca subiect fără unghi nou.
 - Cifrele/faptele folosite ca argument central (ex. **17/25 hidratare**, folosit pe 30.09) nu se repetă ca ideea principală a altei postări imediat după.

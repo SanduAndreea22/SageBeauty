@@ -1,4 +1,4 @@
-> Item #3 din `context/plan_continut.md`, dupa brief-ul `outputs/briefuri/2026-09-24-item-3.md`.
+> Item #3 din `context/plan_continut.md`, dupa brief-ul `outputs/arhiva/briefuri/2026-09-24-item-3.md`.
 > Decizii pe punctele [DE APROBAT] din brief (pana confirma Andreea): nicio fraza la persoana I despre
 > cum si-a ales nuantele — postarea ramane pe sfaturi generale + cele 3 coduri reale; Makeup DNA nu se
 > mentioneaza. Imagini: doar prompturi pentru ChatGPT (decizia Andreei 2026-09-24) — A: flat lay cu

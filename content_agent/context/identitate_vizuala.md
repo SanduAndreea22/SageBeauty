@@ -24,7 +24,7 @@ vizual real: fata, piele, produs, textura sau o mana care aplica ceva.
 4. **Textul ocupa maximum o treime din imagine si sta peste ea**, nu in locul ei — intr-o zona
    linistita a pozei (fundal, umar, blat), cu contrast suficient (umbra fina sau banda
    semitransparenta in culoarea paletei, nu casete opace mari).
-5. **Lumina naturala, culori calde, aspect de viata reala — nu de reclama.** Lumina de fereastra,
+5. **Lumina naturala, aspect de viata reala — nu de reclama; temperatura luminii (calda, neutra sau rece) se alege dupa idee, nu e obligatorie (N1, 2026-10-13).** Lumina de fereastra,
    ora de aur, baie/masa de machiaj reala. Fara produse plutind in aer.
    **Exceptie — portretele "wow" cu Andreea** (look-uri, coperte, poze de sine statatoare): au voie
    la lumina difuza de studio si fundal simplu (gri perlat etc.), ca in poza "no-makeup makeup" din
@@ -41,7 +41,7 @@ vizual real: fata, piele, produs, textura sau o mana care aplica ceva.
 Paleta nu mai e "fundalul cardului" — e **tonul general al imaginilor si culoarea textului
 suprapus**, pastrate la fel pe toate slide-urile ca postarea sa se recunoasca in feed:
 
-- **Ton general al imaginii:** cald — nude, roz pudrat, piersica, lumina aurie; fundaluri reale in
+- **Ton general al imaginii:** nude, roz pudrat, piersica; lumina se alege dupa idee (nu obligatoriu aurie/calda; N1, 2026-10-13); fundaluri reale in
   aceste nuante (prosop, blat, perete, lenjerie) acolo unde se poate
 - **Text suprapus:** alb cald/crem sau maro-roscat inchis, in functie de ce contrasteaza pe zona
   respectiva a pozei
@@ -59,7 +59,7 @@ suprapus**, pastrate la fel pe toate slide-urile ca postarea sa se recunoasca in
   REFERINTA (nu se posteaza); metoda exacta in `context/reguli_imagini.md` §2B. Daca nu exista poza reala, nu se scrie promptul din memorie: alegi alt produs sau alt unghi, fara sa o intrebi (`reguli_imagini.md`: promptul se scrie din poza incarcata)
   **Ceri explicit: "pe ambalaje nu apare niciun alt cod, numar sau text in afara celor scrise aici"**
   — ChatGPT a inventat codul "120C" pe sticla Rare Beauty la postarea #3 (2026-09-24).
-- **Produse reale, nu generice (decizia Andreei, 2026-09-25: "vreau sa fie produsele reale").** *(Tot blocul de mai jos, pana la «Exceptie», se aplica doar la EXPERIENTA/MIXT; la EDUCATIONAL imaginile arata texturi, aplicare si obiecte generice, fara marca si fara produsele ei — Andreea, 2026-10-13: „Da”.)*
+- **Produse reale, nu generice (decizia Andreei, 2026-09-25: "vreau sa fie produsele reale").** *(Tot blocul de mai jos, pana la «Exceptie», se aplica doar la EXPERIENTA/MIXT; la EDUCATIONAL imaginile arata texturi, aplicare si obiecte generice, fara marca si fara produsele ei — Andreea, 2026-10-13: „Da”; (exceptie «X vs Y» intre produse numite de ea, 14.10: `content_agent/CLAUDE.md`, «Selectia informatiilor», pct. 6).)*
   Orice produs cosmetic care apare in imagine (sticla, tub, paleta, pudra, demachiant) e un produs
   real al Andreei din `knowledge/produse_incercate.md`, descris fidel, cu nota "incarca poza
   produsului in ChatGPT ca referinta" si interdictia de coduri/texte inventate. **Nu se mai folosesc

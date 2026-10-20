@@ -5,6 +5,15 @@ Citește asta înainte să scrii orice text pentru public. Scop: texte pe care o
 ## Testul final: citit cu voce tare, sună firesc? (Andreea, 2026-10-12)
 Nu explici cum poate fi interpretată o propoziție. Dacă nu sună natural citită cu voce tare, o rescrii. Contextul din text trebuie să fie suficient ca textul să se înțeleagă fără explicații.
 
+## Verificarea ca editor nativ — DOAR textele care se scriu pe poze (Andreea, 2026-10-14)
+**Când:** înainte ca Andreea să primească prompturile și să genereze imaginile (pasul `evaluator-romana`, înainte de paznic). **Ce:** doar textul care apare pe imagini (titluri și texte de slide); caption-urile și textul TikTok rămân la testul orb obișnuit al evaluatorului, fără regula de rescriere de aici (Andreea, 14.10: „să verifice doar textul care trebuie scris pe poze”). Textele se verifică **ca de un editor nativ de limba română, nu doar gramatical**:
+1. Identifici formulările **traduse, artificiale sau rigide** și le rescrii cum le-ar spune **spontan** un vorbitor din România. **Nu păstrezi o formulare doar pentru că e inteligibilă.**
+2. **Pentru fiecare formulare schimbată, spui pe scurt de ce suna nefiresc** (calc din engleză, formulă de formular, cuvânt rar vorbit, construcție eliptică etc.). E motivul nefirescului, nu o explicație despre cum poate fi interpretată propoziția (aceea rămâne interzisă: o rescrii).
+3. **Păstrezi sensul original. Nu adaugi experiențe, verdicte sau afirmații despre ea.** Limitele „dezvolți, nu copiezi” (GRESELI 16) rămân cele de mai jos, la „Rolul agentului”: cine dezvoltă o notă a ei pentru conținut de experiență are libertatea de acolo; regula de aici privește doar verificarea, unde nu se adaugă nimic.
+4. **Dacă o formulare e deja firească, nu o schimbi.**
+4b. **„Colocvial” nu e motiv de păstrare (Andreea, 2026-10-17, după „l-am băgat în rutină”).** Orice expresie figurată sau colocvială (verb folosit în alt sens, calc după engleză) se păstrează doar dacă evaluatorul dă un **exemplu real de folosire în română** (cum ar spune-o o prietenă); dacă nu poate, o marchează **DUBIOASĂ** cu alternativă. Evaluatorul își deschide fișa proprie și citește aceste puncte integral; orchestratorul le copiază integral în cerere. Raportul trebuie citit critic, nu luat drept dovadă că verificarea s-a făcut (GRESELI 24).
+5. Dacă textul e **citat nemodificat de pe site-ul ei** (capturi), nu se rescrie în imagine: formulările nefirești se semnalează și decide ea dacă le corectează la sursă.
+
 ## Procesul (obligatoriu)
 1. **Sens înainte de frază.** Pentru fiecare propoziție scrii mai întâi, într-o linie simplă, **ce trebuie să înțeleagă cititoarea** („concealer-ul se amestecă ușor peste fondul Rare Beauty, greu peste MUP”). Abia apoi scrii fraza **din acest sens**, nu din cuvintele notei sursă. Notele Andreei sunt prescurtări și argou; nu se copiază în slide.
 2. **Referințe explicite.** Prima dată când apare un produs: categoria + numele („fondul de ten Rare Beauty”, „concealer-ul Estée Lauder”). Niciodată „peste X”, „cu el”, „pe ăsta” fără să se știe la ce se referă.

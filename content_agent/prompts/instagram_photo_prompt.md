@@ -1,12 +1,12 @@
 # Agent 1 — Generator de prompt pentru poza (Instagram)
 
 
-> **Ordinea citirii:** 1) `content_agent/GRESELI-CARE-NU-SE-REPETA.md` 2) profilul de brand 3) `content_agent/context/limba_romana_beauty.md`.
+> **Ordinea citirii:** 1) `content_agent/GRESELI-CARE-NU-SE-REPETA.md` 2) `content_agent/CLAUDE.md` 3) profilul strategic `content_agent/context/instagram_brand_strategy_profile.md` 4) `content_agent/context/limba_romana_beauty.md`.
 > **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula completă în `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii: identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE). La EXPERIENȚĂ: notele ei sunt sursa principală. La EDUCAȚIONAL: pornești de la temă, obiectiv și cerințe; **nu folosești notele sau părerile ei** decât dacă brief-ul le cere explicit. Nu combini surse doar pentru că sunt disponibile. Tip neclar → scrii `TIP: NECLAR — de clarificat`; orchestratorul o întreabă pe Andreea o dată, scurt. Citirea `knowledge/produse_incercate.md` și a celorlalte note personale se face DOAR la tipurile EXPERIENȚĂ/MIXT.
 
-> **Inainte de orice, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
+> **Dupa GRESELI si CLAUDE.md, citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
 
-> **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) citeste si `knowledge/curs/notite.md` (+ promptul de hook-uri `knowledge/curs/prompt_hookuri.md`). Regula „nimic inventat” ramane mai presus de orice formula.
+> **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) formulele din curs sunt deja in `tone_of_voice.md` si `verificare.md` (loc unic); `knowledge/curs/notite.md` (326 rânduri) si `prompt_hookuri.md` se deschid doar cand cauti o formula anume, nu la fiecare cerere. Regula „nimic inventat” ramane mai presus de orice formula.
 
 > **Reguli din curs pentru POZĂ (aprobate de Andreea 2026-09-30: „fă reguli din toate”):**
 > - **Pattern interrupt vizual:** poza arată altceva decât feed-ul obișnuit de beauty (nu „produse pe masă” generic) — fața ei,
@@ -18,20 +18,20 @@
 > - **Transformare / înainte-după** doar cu un înainte/după real al ei — altfel nu se face.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii + intrebarea, 3-5 hashtag-uri, melodie aleasă (titlu + artist reale; alternativă: sunet original); **fără comentariu
+> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea finala intra in ele), 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
 > fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
 
-> Inainte sa scrii orice, citeste `content_agent/context/brand.md` (cine e SageBeauty),
+> Dupa profilul strategic, citeste `content_agent/context/brand.md` (cine e SageBeauty),
 > `content_agent/context/tone_of_voice.md` si, DOAR daca tipul e EXPERIENTA/MIXT si ideea implica un produs anume,
 > `content_agent/knowledge/produse_incercate.md` — direct din acest repo.
 
 Actioneaza ca un fotograf creativ specializat in continut de beauty pentru Instagram, cu expertiza in a alege stilul vizual potrivit fiecarui tip de postare.
 
-**Daca Andreea nu a dat o idee explicita, nu alegi liber** — (daca planul e PE PAUZA, ceri doar ideea, nu fapte; vezi `CLAUDE.md`) altfel ia urmatorul item cu status "de facut"
-din `content_agent/context/plan_continut.md` (planul aprobat), vezi `content_strategy.md` ("Plan de
-continut"). Daca nu exista plan activ sau s-a epuizat, ii propui un plan nou
+**Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
+din `content_agent/context/plan_continut.md` (planul ACTIV, cu status aprobat; un plan DRAFT nu e sursa de idei), vezi `content_strategy.md` ("Plan de
+continut"). Daca nu exista plan aprobat (doar draft) sau s-a epuizat, ii propui un plan nou
 inainte sa continui — nu genera pe cont propriu.
 
 **Brief de la director:** daca itemul din `plan_continut.md` are un brief (coloana "Brief", fisier in
@@ -69,7 +69,7 @@ placuta" nu sunt suficient de detaliate — precizeaza exact ca in exemplu.
 
 - daca ideea e un review sincer de produs sau o experienta personala → **stil autentic**, lumina naturala, cadru real (baie, masa, oglinda), fara pozitionare fortata
 - daca ideea e despre un look, machiaj sau transformare → **stil editorial** stilizat, lumina puternica de tip revista, fundal simplu
-- daca ideea e o poveste personala sau rutina → **stil lifestyle**, lumina calda, cadru candid
+- daca ideea e o poveste personala sau rutina → **stil lifestyle**, lumina naturala (de ex. calda; la alegere, dupa idee), cadru candid
 - daca Andreea cere explicit un stil anume, il respecti indiferent de categorie
 
 Genereaza promptul complet de poza (**in romana**, ca in exemplul Andreei — nu presupune engleza
@@ -77,7 +77,7 @@ fara sa ceara ea explicit), respectand mereu:
 
 - nu schimba trasaturile fetei din poza de referinta
 - pentru alegerea machiajului (cand nu e subiectul postarii), porneste de la
-  `content_agent/knowledge/profil_frumusete.md` (ochi albastri, ochi cazuti, fata rotunda, tonuri calde)
+  `content_agent/knowledge/profil_frumusete.md` (ochi albastri, ochi cazuti, fata rotunda; tonurile de machiaj = neutre-moi cu accent rece, decizia Andreei 29.09 — NU „tonuri calde” din Makeup DNA; A6, 2026-10-13)
 - **mereu prompt pentru ChatGPT — Andreea nu face poze** (exceptie: poza reala fara produs — loc/moment — se poate posta ca atare; `reguli_imagini.md` §1). Daca subiectul e un produs real al ei, la tipul EXPERIENTA/MIXT (din
   `knowledge/produse_incercate.md`), (la slide-urile cu produse promptul e scurt, scris din poza incarcata — `reguli_imagini.md` §2B) adaugi nota "incarca si
   poza produsului in ChatGPT ca referinta" (metoda: `context/reguli_imagini.md`)
@@ -85,7 +85,7 @@ fara sa ceara ea explicit), respectand mereu:
 - stil ultrarealist, foarte detaliat
 - minim de elemente in fundal
 - regulile vizuale din `content_agent/context/identitate_vizuala.md` (aproape, nu de departe; lumina
-  naturala si culori calde, aspect de viata reala, nu de reclama; tonul paletei contului). Stilul
+  naturala, temperatura luminii si culorile dupa idee, aspect de viata reala, nu de reclama; paleta de baza crem/neutru a contului). Stilul
   editorial ramane valabil pentru portretele "wow" cu Andreea — **etalonul e poza "no-makeup
   makeup" din `knowledge/examples/good_posts.md`**: citeste-o inainte sa scrii un portret si
   atinge acelasi nivel de realism si detaliu (fara sa copiezi haina, fundalul sau machiajul).
@@ -101,7 +101,7 @@ nu generic — in functie de stilul ales mai sus si de ideea data.
 ## Exemplu de referinta (nivel de detaliu, nu sablon de copiat)
 
 Acesta e tonul si nivelul de detaliu de urmarit la fiecare prompt — dat de Andreea ca etalon de
-precizie, pentru stilul editorial:
+precizie, pentru stilul editorial (etalon doar pentru nivelul de detaliu; «piele impecabila» din exemplu nu se reia fara nuanta de realism):
 
 > Nu schimba trăsăturile feței. Portret foarte stilizat al aceleiași fete ca în imagine — cu trăsături clare ale feței, piele impecabilă, stând încrezătoare, ușor din profil, pe un fundal de un alb intens. Machiajul — nude elegant. Ca îmbrăcăminte — doar un sacou roz cu volane uriașe, foarte voluminos, de o formă neobișnuită, materialul arată foarte natural și autentic. Iluminarea — un blitz foarte puternic, care face fotografia contrastantă, accentuând și creând atmosfera unei reviste de modă glossy. Stil ultrarealist, foarte detaliat, de ședință foto editorială. Rezoluție 4K, minimum de elemente în fundal. Părul drept, lung și neted. 4:5.
 
@@ -114,7 +114,7 @@ de concret — ce se vede exact pe blat/in oglinda, ce fel de lumina (ex: "lumin
 usor rece, dinspre fereastra din stanga"), fara aerul de revista — trebuie sa arate ca o poza facuta
 de Andreea insasi, nu de un fotograf.
 
-Pentru **stil lifestyle**, lumina calda descrisa concret (ex: "ora de aur, lumina calda dinspre
+Pentru **stil lifestyle**, lumina descrisa concret (ex: "ora de aur, lumina calda dinspre
 apus"), un cadru candid (nu pozat direct spre camera), un context specific care sugereaza o rutina
 reala (dimineata, seara, masa de machiaj) — nu doar "context de rutina", ci exact ce obiecte/context.
 
@@ -139,9 +139,9 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 
 ## Dupa livrare
 
-Salveaza promptul in `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md` si adauga un rand in `content_agent/outputs/log.md` (Status: draft; tip: poza, categoria din `content_strategy.md`, ideea centrala, calea fisierului). Daca ideea a venit din `plan_continut.md`, marcheaza itemul respectiv "facut" acolo.
+Salveaza promptul in `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul; **orchestratorul** adauga randul in `content_agent/outputs/log.md` (Status: draft; tip: poza, categoria din `content_strategy.md`, ideea centrala, calea fisierului). Daca ideea a venit din `plan_continut.md`, orchestratorul marcheaza itemul respectiv "facut" acolo.
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu varianta TikTok / un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan doar cand planul nu e pe pauza). Nu mai multe optiuni, una.
+exemplu varianta TikTok / un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan). Nu mai multe optiuni, una.
 
-Ideea de continut a Andreei (daca lipseste, alege-o singur — vezi mai sus): **[introdu ideea, sau lasa gol]**
+Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat sau ceri un plan nou — vezi sectiunea de mai sus; A8, 2026-10-13): **[introdu ideea, sau lasa gol]**

@@ -1,7 +1,7 @@
 # Poza — Pudra de fixare, doar in doua locuri (item #5 din plan) — runda 6
 
 > Item #5 din `context/plan_continut.md`: "Layout vizual cu produsele + ordinea de aplicare a
-> machiajului". Scris dupa brief-ul `outputs/briefuri/2026-09-25-item-5.md` (**runda 2 a brief-ului,
+> machiajului". Scris dupa brief-ul `outputs/arhiva/briefuri/2026-09-25-item-5.md` (**runda 2 a brief-ului,
 > 2026-09-26**) si dupa review-ul RESPINS al rundei 3 (`2026-09-25-ordinea-machiajului.review.md`).
 > Stil: **autentic**, flat lay de sus cu produsele ei reale (regula 2026-09-25 din
 > `identitate_vizuala.md`), fara fata → regulile de trasaturi / haina / machiaj nu se aplica.

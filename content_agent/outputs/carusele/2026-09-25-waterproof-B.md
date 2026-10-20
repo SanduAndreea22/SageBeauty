@@ -1,5 +1,5 @@
 > Item #4 din `context/plan_continut.md`, **UNGHIUL B** („Din experiența Andreei: fond waterproof pe ten
-> gras, deshidratat”), după brief-ul `outputs/briefuri/2026-09-25-item-4.md`. Variantă în competiție cu
+> gras, deshidratat”), după brief-ul `outputs/arhiva/briefuri/2026-09-25-item-4.md`. Variantă în competiție cu
 > unghiul A. Directorul o compară, Andreea alege, se publică una singură.
 > **Runda de corectură 1 (2026-09-25):** după review-ul `2026-09-25-waterproof-B.review.md` (RESPINS) și
 > răspunsurile Andreei, acum în `knowledge/`:

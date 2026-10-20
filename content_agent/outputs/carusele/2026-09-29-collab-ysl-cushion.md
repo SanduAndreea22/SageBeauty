@@ -1,4 +1,4 @@
-> Item **C1** din `context/plan_continut.md` („Cerute de Andreea în afara planului”), după brief-ul `outputs/briefuri/2026-09-29-collab-ysl-cushion.md`, secțiunea **„Varianta 4 slide-uri v2 (structura Andreei)”**, aprobată de director.
+> Item **C1** din `context/plan_continut.md` („Cerute de Andreea în afara planului”), după brief-ul `outputs/arhiva/briefuri/2026-09-29-collab-ysl-cushion.md`, secțiunea **„Varianta 4 slide-uri v2 (structura Andreei)”**, aprobată de director.
 > **Prietena = Amelia**: IG **@_.amelias._28**, TikTok **@amelia.stanciu**. Acordul ei pentru imagine AI și citat e **CONFIRMAT** (`knowledge/collab/prietena-ysl-cushion.md`).
 > **Platforme: TikTok (photo mode) + Instagram feed, ca postare Collab.** Fără Threads, fără Story (nici share).
 > **Status: draft, runda 6.** Fapte doar din `knowledge/produse_incercate.md` (YSL, „părerea completă” + descrierea cushion-ului deschis) și `knowledge/collab/prietena-ysl-cushion.md`. Citatele sunt cuvânt cu cuvânt, scurtate doar cu „…”. Fără cifre de preț.
