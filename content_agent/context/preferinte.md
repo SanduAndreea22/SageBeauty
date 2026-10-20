@@ -470,3 +470,6 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 
 ## 2026-10-19 — Excepție la limita A10 (Mi 21 «Ordinea produselor»)
 - Corectorul de logică a picat și la a doua trecere (un singur punct, caption IG, reparat cu formularea lui, verificat de paznic). Andreea: «Da facem excepție azi». Excepție de o dată, pentru acest carusel; regula A10 (a doua picare = BLOCANT arătat ei) rămâne în vigoare.
+
+## 2026-10-20 — Orchestratorul NU face ce trebuie să facă agenții
+- Andreea: «De acum nu mai trebuie să faci tu ce trebuie să facă agenții» (după ce orchestratorul a verificat singur imaginile fond-arată-diferit, a ratat «gătul»/«gâtul» și a sărit peste `verificator-imagini`). Regulă: orchestratorul orchestrează (trimite la agenți, citește critic rapoartele, spune ce constată); NU scrie textele de pe imagini (19.10), NU verifică el imaginile în locul `verificator-imagini`. Tot în aceeași zi, la cererea ei, verificarea agentului pe imaginile din 20.10 a fost oprită («nu mai rula, e degeaba acum»). De aplicat/clarificat în `orchestrator.md` și `CLAUDE.md` (§ verificarea imaginilor) și în lotul următor `auditor-reguli`.
