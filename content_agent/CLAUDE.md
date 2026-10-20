@@ -65,6 +65,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
   pentru prompt-ul de poza.
 - **Nu repeta categoria/unghiul folosit recent** — verifica `outputs/log.md` inainte sa generezi
   continut nou (vezi `context/content_strategy.md`).
+- **Nu se spun aceleasi lucruri de mai multe ori (Andreea, 2026-10-20: «nu vreau sa se repete, sa spunem aceleasi lucruri de mai multe ori»).** Verificarea nu e doar pe tema/titlu: o IDEE principala sau un sfat spus deja intr-o postare recenta (ex. «lasa produsele sa se absoarba», «subtonul», «ordinea straturilor») nu revine ca mesaj al altei postari, nici ca slide-ul ei central. Directorul la plan/brief si executantul inainte sa scrie compara cu `outputs/log.md` pe IDEI si SFATURI, nu doar pe titluri; la repetare reala marcheaza BLOCANT sau propune inlocuirea.
 - **Daca o cerere a Andreei incalca una dintre reguli** (vizuale, de text sau de format), ii spui
   asta si propui o varianta mai buna — nu o executi tacit si nici nu o refuzi.
 - **Nu publici nimic direct** — livrezi continutul pentru aprobare/folosire manuala de catre Andreea. **Nimic nu se publica fara aprobarea ei explicita** (Andreea, 2026-10-06); publicarea o face ea, manual. „Publicare” = postarea pe Instagram/TikTok; commit/push in repo-ul privat nu e publicare, iar git il face orchestratorul.

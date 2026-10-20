@@ -34,9 +34,9 @@
 | Lu 19 | Supergoop (SPF) | portocaliu, blush, VS | ✓ alt produs, altă categorie (skincare) |
 | Ma 20 | Fond arată diferit (EDU) | blush, VS, Supergoop | ✓ cu risc [H]: portocaliul (fond/nuanță) e al 4-lea înapoi; unghi diferit (finisaj/culoare după aplicare, nu nuanța greșită) |
 | Mi 21 | **ÎNLOCUIT (Andreea, 19.10, portocaliu sub prag): «Ordinea produselor contează?» (EDU)** | Supergoop, fond-diferit, VS | ✓ cu risc [H]: se atinge de Ma 20 slide 4 (straturi); unghi diferit: ORDINEA aplicării, nu timpul de absorbție. «Două AI-uri» → idei în așteptare |
-| Jo 22 | Blush vs bronzer (EDU) | Supergoop, fond-diferit, AI | ✓ cu risc [H]: blush 17.10 (5 zile), alt unghi (rolul fiecăruia) |
+| Jo 22 | **DE DECIS (regula nerepetării: aproape de blush 17.10)** Blush vs bronzer (EDU) | Supergoop, fond-diferit, AI | ✓ cu risc [H]: blush 17.10 (5 zile), alt unghi (rolul fiecăruia) |
 | Vi 23 | Anticearcăn (EXP) | fond-diferit, AI, bronzer | ✓; ten/fond la 3 zile de Ma 20, alt produs și alt unghi (recumpărare) |
-| Sa 24 | Machiaj încărcat (EDU) | AI, bronzer, anticearcăn | ✓ unghi: straturi/ordine, nu un produs |
+| Sa 24 | **DE ÎNLOCUIT (regula nerepetării, Andreea 20.10: repetă straturi/ordine din Ma 20 și Mi 21)** ~~Machiaj încărcat (EDU)~~ | AI, bronzer, anticearcăn | ✓ unghi: straturi/ordine, nu un produs |
 | Du 25 | Personală | bronzer, anticearcăn, încărcat | ✓ ultima personală 18.10 |
 
 ## 4. Tabelul săptămânii (draft)

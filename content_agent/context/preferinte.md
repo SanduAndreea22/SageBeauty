@@ -473,3 +473,6 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 
 ## 2026-10-20 — Orchestratorul NU face ce trebuie să facă agenții
 - Andreea: «De acum nu mai trebuie să faci tu ce trebuie să facă agenții» (după ce orchestratorul a verificat singur imaginile fond-arată-diferit, a ratat «gătul»/«gâtul» și a sărit peste `verificator-imagini`). Regulă: orchestratorul orchestrează (trimite la agenți, citește critic rapoartele, spune ce constată); NU scrie textele de pe imagini (19.10), NU verifică el imaginile în locul `verificator-imagini`. Tot în aceeași zi, la cererea ei, verificarea agentului pe imaginile din 20.10 a fost oprită («nu mai rula, e degeaba acum»). De aplicat/clarificat în `orchestrator.md` și `CLAUDE.md` (§ verificarea imaginilor) și în lotul următor `auditor-reguli`.
+
+## 2026-10-20 — Regula nerepetării (ideile principale)
+- Andreea: «nu vreau să se repete, să spunem aceleași lucruri de mai multe ori» (după ce orchestratorul a arătat că Sa 24 «Machiaj încărcat» și Jo 22 «Blush vs bronzer» repetă ideile din Ma 20 / Mi 21 / blush 17.10). Aplicat în `CLAUDE.md` (Reguli de conținut: «Nu se spun aceleași lucruri de mai multe ori»). Efect pe plan: itemii în conflict cu regula se înlocuiesc în v4 (Sa 24 sigur; Jo 22 de decis); de inclus în următorul lot `auditor-reguli`.
