@@ -30,13 +30,14 @@ Promptul se scrie **din poza încărcată** (numărul și numele produselor se c
 - **Scrisul mic (ingrediente, mililitri, subtitluri)** ChatGPT nu îl poate reproduce exact, de nicio dată. Se listează separat în raport; decide Andreea dacă îl acceptă. Nu se promite că un prompt îl rezolvă.
 
 ## 4. Când o imagine iese cu greșeli
-- **Nu se „editează" imaginea** (regula Andreei 2026-09-29: prompturile de corectură/editare nu merg). Clarificare 2026-10-06: „nu se editează” = nu continui aceeași conversație ChatGPT cu un prompt de corectură; metoda din §2B (conversație NOUĂ, cu poza ei ca referință, „Păstrează EXACT… Schimbă DOAR fundalul”) rămâne valabilă. Se trimite **promptul COMPLET din nou**, plus linia „pe [produs] trebuie să scrie exact [text din poză]".
+- **Nu se „editează" imaginea** (regula Andreei 2026-09-29: prompturile de corectură/editare nu merg; 21.10: «nu se editează» = nu corectezi prin ChatGPT; retușul LOCAL de o literă/un diacritic, cu originalul păstrat și verificat mărit, e permis după regula din 18.10 de mai jos și NU e «editare» sau Canva). Clarificare 2026-10-06: „nu se editează” = nu continui aceeași conversație ChatGPT cu un prompt de corectură; metoda din §2B (conversație NOUĂ, cu poza ei ca referință, „Păstrează EXACT… Schimbă DOAR fundalul”) rămâne valabilă. Se trimite **promptul COMPLET din nou**, plus linia „pe [produs] trebuie să scrie exact [text din poză]".
 - Linia „exact" se ia **din poza reală** (citită de echipă), nu din memorie.
 - Dacă după a doua generare scrisul mare tot e greșit, echipa spune **clar și o dată** ce rămâne greșit, fără bucle de variante noi; decide Andreea.
 - **Greșeli mici de text — retușul se oferă PRIMUL (Andreea, 2026-10-18):** dacă greșeala e doar o literă sau un diacritic într-un cuvânt, iar imaginea e în rest bună, îi spun de la început că poate fi retușată (litera se corectează direct în imagine, apoi verificată mărit, ca la blush slide 7) și îi ofer asta înaintea refacerii imaginii. Refacerea cu promptul complet rămâne pentru greșeli mari (cuvinte lipsă, produs greșit, text peste față). Decide Andreea.
 - **Nu se propune niciodată poza reală ca rezervă / „plan B"** (Andreea a refuzat explicit, de 3 ori, 2026-10-04). Doar dacă cere ea.
 
 ## 5. Verificarea înainte să zic „bun" (orchestratorul)
+> **Actualizat 21.10 (Andreea, 20.10: orchestratorul nu face ce fac agenții):** verificarea o face `verificator-imagini`; orchestratorul pregătește decupajele mărite, citește critic raportul și nu declară «bun» singur. Pașii de mai jos sunt cei ai verificării, nu ai orchestratorului.
 Când Andreea trimite imaginile generate:
 1. Pun fiecare imagine **lângă poza reală** a aceluiași slide și compar produs cu produs: număr, ordine, culoare, nume mari, scris mic.
 2. Raportez în **două trepte**: (a) scris mare / nume / număr = trebuie exact; (b) scris mic = listat separat, decide ea.

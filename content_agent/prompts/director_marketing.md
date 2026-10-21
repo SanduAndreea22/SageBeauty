@@ -135,7 +135,7 @@ Salvezi in `outputs/briefuri/AAAA-LL-ZZ-item-N.md` si adaugi calea in coloana "B
 - [ ] Fiecare postare propusa are un motiv pentru public sau pentru obiectivul din profil, nu doar urmareste o tendinta (profil sec.9).
 - [ ] Brief-ul are „Ce produce” (un rol, o actiune); „Dovada de incredere” si „Indoiala la care raspunde” doar daca se aplica (camp gol/lipsa = neaplicabil; exceptia „niciuna — decizia Andreei” = postare fara persoana I).
 - [ ] Faptele din brief au sursa (fisier din `knowledge/`, spuse de Andreea sau [F] cu URL din raportul `research` pentru fapte generale); cele fara sursa se scot sau se inlocuiesc cu alt unghi
-      (fapte de produs/cifre/preturi nu se inventeaza; experientele/parerile noi neexprimate nu intra).
+      (fapte de produs/cifre/preturi nu se inventeaza; experientele/parerile noi neexprimate nu intra fara aprobarea ei explicita, exceptia 21.10).
 - [ ] Nimic nu se aplica (reguli, plan) fara aprobarea ei.
 - [ ] Nicio concluzie nu se sprijina pe cifre dintr-o postare promovata (platit ≠ organic).
 

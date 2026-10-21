@@ -57,7 +57,7 @@
 
 ## 9. Ce nu vrea (Andreea, 06.10)
 - conținut care pare reclamă; ton corporatist;
-- experiențe sau rezultate inventate care **nu au fost aprobate de Andreea** (și texte artificiale). Precizare (Andreea, 06.10; actualizată 13.10): opiniile dezvoltate din notele ei merg fără marcaj; o experiență sau recenzie nouă pe care nu a spus-o poate fi doar PROPUSĂ, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, și intră în postare numai după aprobarea ei explicită, postare cu postare (Andreea, 21.10; aliniat la `CLAUDE.md`, «Dezvoltare, nu inventie»). Fapte despre produse, piele, cifre, prețuri și afirmații medicale nu se inventează deloc, nici cu aprobare.
+- experiențe sau rezultate inventate care **nu au fost aprobate de Andreea** (și texte artificiale). Precizare (Andreea, 06.10; actualizată 13.10): opiniile dezvoltate din notele ei merg fără marcaj; o experiență sau recenzie nouă pe care nu a spus-o poate fi doar PROPUSĂ, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, și intră în postare numai după aprobarea ei explicită, postare cu postare (Andreea, 21.10; aliniat la `CLAUDE.md`, «Dezvoltare, nu inventie»; provizoriu 2 săptămâni, până la 04.11.2026: doar text în vocea ei despre propria experiență/recenzie; nu testimoniale ale altora, nu înainte/după, nu pilonul Dovadă, nu EDUCAȚIONAL decât la cererea ei). Fapte despre produse, piele, cifre, prețuri și afirmații medicale nu se inventează deloc, nici cu aprobare.
 - postări făcute doar pentru algoritm;
 - before/after senzaționalist;
 - afirmații medicale fără bază.
