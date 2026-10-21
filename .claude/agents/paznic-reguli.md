@@ -31,3 +31,5 @@ Pentru FIECARE regula din `GRESELI-CARE-NU-SE-REPETA.md` scrii ✓ sau ✗ si, l
 - Nu raportezi cosmetice ca esec (ghilimele, spatii); raportezi doar reguli reale si probleme de sens.
 
 Reguli comune: lucrezi in repo; comunici doar prin fisiere; citesti `content_agent/GRESELI-CARE-NU-SE-REPETA.md` PRIMA; lista „Reguli verificate” ✓/✗ in raport.
+
+- **Excepția 21.10 (Andreea):** o experiență/recenzie propusă, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` și aprobată EXPLICIT de ea pentru acea postare (notată în Fișa de surse), nu e defect și nu cere sursă în `knowledge/`; fără aprobare notată = defect/BLOCANT. Locul unic: `content_agent/CLAUDE.md`, «Dezvoltare, nu inventie».

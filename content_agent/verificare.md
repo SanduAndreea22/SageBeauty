@@ -12,6 +12,7 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 > sau set) **nu se mai aplica**; §5d = "verifica dupa postare ca descrierea a aparut pe TikTok si pe Instagram".
 
 ## 0. Tip de conținut și surse (Andreea, 2026-10-13) — se verifică PRIMUL
+- [ ] **Excepția 21.10 (Andreea):** o experiență/recenzie nespusă de ea, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, este validă DOAR cu aprobarea ei explicită, notată în Fișa de surse («experiență propusă, aprobată de Andreea, <data>») și în `preferinte.md`; fără aprobare = defect. Locul unic: `CLAUDE.md`, «Dezvoltare, nu inventie».
 
 - [ ] Există „Fișa de surse” la începutul fișierului: `TIP` / `SURSE FOLOSITE (cu rol)` / `SURSE EXCLUSE`.
 - [ ] Tipul e corect pentru cerere (EXPERIENȚĂ / EDUCAȚIONAL / MIXT); dacă era neclar, s-a cerut clarificare.
