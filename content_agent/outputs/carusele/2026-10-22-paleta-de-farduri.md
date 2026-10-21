@@ -1,4 +1,4 @@
-# Paleta de farduri pe care o folosesc mereu (carusel 5 slide-uri, plan Jo 22.10) — TEXTE ÎN LUCRU, imagini negenerate, hook ales de director: V1 (aviz în `_verificari/2026-10-22-paleta-de-farduri.director.md`; aplicat 22.10)
+# Paleta de farduri pe care o folosesc mereu (carusel 5 slide-uri, plan Jo 22.10) — TEXTE REPARATE după director, evaluator-romana și corector-logica; paznic-reguli în curs; imagini negenerate; hook ales de director: V1 (aviz în `_verificari/2026-10-22-paleta-de-farduri.director.md`)
 
 ## Fișa de surse (Pasul 0)
 - **TIP:** EXPERIENȚĂ (părerea ei despre un produs; carusel de recenzie a unui singur produs). Brief: `outputs/rapoarte/2026-10-20-plan-22-24-octombrie-draft.md`, Joi 22; itemul din `plan_continut.md` (înlocuit 20.10).
@@ -143,6 +143,6 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă; ă cu semn rotunj
 **Citit integral:** `GRESELI-CARE-NU-SE-REPETA.md`, `content_agent/CLAUDE.md`, `instagram_brand_strategy_profile.md`, `limba_romana_beauty.md`, `tone_of_voice.md`, `reguli_imagini.md`, `identitate_vizuala.md`, `prompts/instagram_carousel_prompt.md`, `hashtaguri.md`, `haine_folosite.md`, `verificare.md`, brief-ul directorului `2026-10-20-plan-22-24-octombrie-draft.md`, caruselul `2026-10-19-supergoop-glowscreen.md`, `outputs/log.md`, poza paletei (privită).
 **Citit țintit:** `knowledge/produse_incercate.md` (r. 37–41, 380–425 și grep pe Natasha/Denona/fard/paletă/palette/eyeshadow în tot `knowledge/` și `content_agent/`), `plan_continut.md` (itemul Jo 22 din grep, r. 61–71), draftul «Tested by Deea» (doar liniile cu Natasha, din grep; textul complet al slide-urilor nu a fost recitit).
 **Necitit:** `preferinte.md` (jurnal; nicio regulă pare contradictorie; confirmarea notelor 06.10 luată din grep), `brand.md`, `audience.md`, `content_strategy.md` (nu cerute pentru această sarcină), `knowledge/profil_frumusete.md` și `analiza_ten.md` (excluse prin Fișa de surse).
-**Neverificat:** existența melodiei propuse (o verifică Andreea); imaginile (negenerate). Paznicul, evaluatorul și corectorul nu au rulat: **verificare incompletă, fără verdict final.**
+**Neverificat:** existența melodiei propuse (o verifică Andreea); imaginile (negenerate). **Starea verificărilor (21.10):** director = a ales hook-ul V1 (aviz în `_verificari/2026-10-22-paleta-de-farduri.director.md`); `evaluator-romana` = FLUENT la reverificare, cu excepția slide 3, unde verbul «se blenduiește» e păstrat la decizia Andreei (21.10); `corector-logica` = CLAR la a doua trecere (21.10); `paznic-reguli` = în curs: **fără verdict final până răspunde paznicul.**
 
 Post-publicare: verifică după postare că descrierea a apărut pe TikTok și pe Instagram.
