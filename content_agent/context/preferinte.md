@@ -479,3 +479,6 @@ Cerere: „Analizează textele, slide cu slide: flux logic, promisiunea din hook
 
 ## 2026-10-20 — Plan 22–24.10 aprobat
 - Andreea: «la toate 3 da» (Jo 22 Paleta de farduri în loc de Blush vs bronzer; Sa 24 Pudră liberă vs compactă + praguri; Vi 23 anticearcăn). Numele anticearcănului MAC îl dă ea. Aplicat în `plan_continut.md`; textele le scrie `agent-carusel`/`agent-postare`, nu orchestratorul. `paznic-reguli` nu a rulat pe plan.
+
+## 2026-10-21 — «se blenduiește» rămâne (Jo 22 paleta de farduri, slide 3)
+- Evaluatorul de română a marcat «La mine se blenduiește foarte ușor.» DUBIOASĂ (forma verbului nu se aude vorbit) și a propus «se estompează» sau «se blendează». Andreea, după ce a citit definiția din DEX: «eu m-am gândit la a doua definiție [estompa = a se diminua/vag]… mai bine folosim se blenduiește». Decizie: slide 3 rămâne «La mine se blenduiește foarte ușor.» (verbul ei, păstrat la cererea ei, ca excepție de la evaluator). Evaluatorul și paznicul o tratează ca decizie a Andreei, nu ca defect.
