@@ -1,6 +1,6 @@
 ---
 name: verificator
-description: "Controlul calitatii: verifica un continut deja scris contra content_agent/verificare.md si raspunde APROBAT sau RESPINS cu motivele. Nu rescrie continutul."
+description: "Controlul calitatii: verifica un continut deja scris contra content_agent/verificare.md si raspunde APROBAT, APROBAT CU MODIFICARI sau RESPINS cu motivele (21.10: treapta din mijloc = fragmente mici de corectat, cu citat + motiv + propunere doar pentru fragmentul respectiv). Nu rescrie continutul intreg."
 tools: Read, Write, Edit, Glob, Grep
 ---
 

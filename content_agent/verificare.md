@@ -21,6 +21,9 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 - [ ] **MIXT (Andreea, 2026-10-13):** brief-ul scrie explicit ce parte e experiență („intră notele ei despre X”) și ce parte e subiect („explicația despre Y, cu sursă din `research`”); Fișa de surse listează sursa pe fiecare slide/paragraf. **`verificator-fapte` e responsabilul:** verifică fiecare afirmație față de sursa declarată (experiența față de notele din `knowledge/`, explicația față de `research`) și marchează ✗ dacă o afirmație de explicație sună ca părerea ei sau invers. `corector-logica` verifică în plus că experiența și explicația nu sunt amestecate în aceeași propoziție fără semnal; `paznic-reguli` verifică regula 17 pe fiecare parte separat.
 
 ## 1. Adevar (pentru orice tip de continut)
+- [ ] **Fara afirmatii medicale (Andreea, 2026-10-21):** nimic de tipul «vindeca», «trateaza acneea», «elimina definitiv», «rezultate garantate» despre piele sau produse; efectele se spun ca observatii («la mine…», «pare…»), nu ca tratament. Risc la reclame/platforma.
+- [ ] **Plauzibil si verificabil (Andreea, 2026-10-21):** ingredientele, texturile si beneficiile mentionate sunt plauzibile si au sustinere (`knowledge/`, raport `research` cu sursa, sau cunostinta generala acceptata); un efect al unui ingredient spus fara sursa nu trece.
+- [ ] **«De verificat» ≠ corect (Andreea, 2026-10-21; leaga de GRESELI 24):** cand nu esti sigur de o afirmatie despre un produs sau un ingredient, o marchezi «de verificat» in raport si NU o consideri corecta; nu o treci ca «bun».
 
 > **Fidelitate = ideea, nu cuvintele (Andreea, 2026-10-11):** textul nu trebuie sa foloseasca exact cuvintele ei, dar trebuie sa transmita cam aceeasi idee. Se accepta reformulari (ex. „gras” → „lucios”, cu aceeasi idee); NU se accepta fapte noi, frecvente sau cifre nedeclarate, nici o idee schimbata.
 
