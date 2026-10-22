@@ -17,3 +17,4 @@
 15. B18 (22.10): se scoate blocul 'Livrezi pentru TikTok' din prompts/instagram_photo_prompt.md:20-24 și instagram_stories_prompt.md:17-21; TikTok (titlu+caption) = agent-postare/agent-carusel.
 16. B24/P27 (22.10): directorul NU întreabă pe ea; scrie plan/brief/2-3 idei în fișier; orchestratorul o întreabă ('care idee?', 'aprobi planul?'). De aliniat director_marketing.md:18,78-79,142-143 și GRESELI r.5 (separator, 'plan nou' în lista de întrebări).
 17. B27 (22.10): agenții NU mai scriu în context/preferinte.md; doar orchestratorul notează ce spune ea, cu data. De scos din instagram_post_prompt.md:112, reels:103, carousel:159-161, stories:125.
+18. P34/B26 (22.10): cifrele de pe postări promovate se marchează '[plătit]' cu cifra organică lângă (2.612 viz. = 1.545 organic + promovare; '94% public nou' director_marketing.md:72 + unelte.md:16; carousel prompt:49 de verificat de director).
