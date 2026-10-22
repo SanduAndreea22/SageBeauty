@@ -154,7 +154,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   - E în regulă ca unii să nu se regăsească; tonul rămâne respectuos, ca discuția din comentarii să rămână deschisă.
 - **Pilonul Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”) — arată că metoda ei (testat cu banii ei, pe ten gras, o perioadă reală) dă rezultate:
   - **Surse, la ea:** propriul rezultat (cifrele din `analiza_ten.md`, cât a ținut un produs, „o lună, nicio diferență”) ·
-    procesul repetat (aceeași metodă în fiecare review) · rezultatul altcuiva **doar** din comentariu/mesaj real, cu acord.
+    procesul repetat (aceeași metodă în fiecare review) · rezultatul altcuiva **doar** din comentariu/mesaj real, cu acord sau citat real găsit de `research`, cu URL, atribuit (22.10; Dovada ține de EDUCAȚIONAL: excepția experiențelor propuse nu se aplică).
   - **Context obligatoriu:** Punctul de plecare → Ce a aplicat concret → Ce s-a schimbat observabil → În cât timp. Fără
     perioadă sau rezultat real, nu e postare de Dovadă.
   - **Povestea proprie ca dovadă:** situația inițială → decizia → ce a aplicat → rezultatul observat → ce a învățat.
