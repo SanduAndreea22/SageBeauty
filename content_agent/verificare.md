@@ -81,7 +81,7 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 ## 3b. Textul caruselului, inainte de generarea imaginilor (cerere Andreea, 2026-10-11)
 
 ### Audit de copywriting pentru carusele (Andreea, 22.10 — regulile ei, textul ca atare)
-**Se aplică textului de pe fiecare slide al caruselului, înainte de imagini.** Cine verifică ce: punctul 1 și 2 = `evaluator-romana`; punctul 3 = `paznic-reguli` (și `agent-carusel` la scriere); punctul 4 = `corector-logica` (cu 4c din `context/limba_romana_beauty.md`); punctul 5 = `verificator-fapte`. `agent-carusel` le respectă de la scriere.
+**Se aplică textului de pe fiecare slide al caruselului, înainte de imagini.** Cine verifică ce: punctul 1 și 2 = `evaluator-romana`; punctul 3 = `paznic-reguli` (și `agent-carusel` la scriere); punctul 4 = `corector-logica` (cu 4c din `context/limba_romana_beauty.md`); punctul 5 = `verificator-fapte`; punctele 6, 8 și 9 = `evaluator-romana`; punctele 7 și 10 = `corector-logica`; punctul 11 = forma raportului (orice agent care face «audit de copywriting»). `agent-carusel` le respectă de la scriere.
 
 **1. Corectitudine gramaticală și exprimare**
 - Identifică greșelile de gramatică, ortografie, punctuație și exprimare.
@@ -110,19 +110,56 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 **5. Corectitudinea informațiilor despre beauty**
 - Verifică dacă afirmațiile despre ingrediente, formule, beneficii, mod de utilizare și rezultate sunt corecte și susținute de surse credibile, atunci când este necesar.
 - Nu inventa beneficii, ingrediente, concentrații, rezultate sau caracteristici ale produselor.
+- Diferențiază între informațiile confirmate de producător, observațiile personale și opiniile editoriale.
+- Evită promisiunile absolute precum „elimină porii”, „șterge ridurile” sau „funcționează pentru orice tip de ten”, dacă nu sunt justificate.
+- Nu prezenta un produs ca tratament medical și nu transforma afirmațiile de marketing ale producătorului în certitudini științifice.
+- Dacă o informație nu poate fi verificată, semnalează acest lucru în loc să o presupui.
 
+**6. Specificitatea descrierilor de produs**
+- Verifică dacă textele descriu caracteristici concrete, precum textura, finisajul, acoperirea, nuanța, tipul de produs, ingredientele relevante sau modul de aplicare.
+- Înlocuiește adjectivele generice precum „superb”, „revoluționar”, „perfect” sau „incredibil” cu descrieri mai precise, atunci când informațiile disponibile permit acest lucru.
+- Evită să repeți aceeași descriere pentru produse diferite.
+- Păstrează diferențele reale dintre produse și nu atribui caracteristici doar pentru a face textul mai atrăgător.
 
-- [ ] **Slide ca ecran (Andreea, 22.10):** fiecare titlu si text de slide se inteleg singure, fara imagine si fara slide-urile vecine; fara titluri-notita, adjective substantivate sau cuvinte scurtate (`context/limba_romana_beauty.md`, 4c; verifica `evaluator-romana` si `corector-logica`).
+**7. Fir narativ și structură de carusel**
+- Verifică dacă primul slide atrage atenția și comunică limpede subiectul.
+- Asigură-te că fiecare slide aduce o informație nouă și contribuie la povestea caruselului.
+- Verifică ordinea informațiilor: introducere, prezentarea produsului sau a subiectului, detalii relevante și concluzie.
+- Elimină repetițiile dintre slide-uri și tranzițiile care par forțate.
+- Verifică dacă ultimul slide încheie firesc caruselul și oferă cititoarei o concluzie sau un motiv de interacțiune.
 
-Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa timp; textul se repara ieftin). Analiza o face `corector-logica` pe criteriile de mai jos, slide cu slide (fisa lui), verdict GATA DE GENERAT / DE REPARAT (= CLAR / NECLAR; același verdict, două denumiri):
+**8. Lizibilitate și compatibilitate cu designul**
+- Verifică dacă textul este suficient de scurt pentru a fi citit confortabil pe telefon.
+- Identifică titlurile prea lungi, blocurile dense de text și propozițiile care pot fi simplificate.
+- Asigură-te că fiecare slide are o idee principală ușor de identificat.
+- Păstrează un echilibru între informație și spațiul vizual.
+- Recomandă scurtări fără să elimini detalii importante despre produs sau să transformi textul într-o formulare lipsită de personalitate.
 
-- [ ] **Flux:** fiecare slide continua ideea anterioara; fara salturi, repetari sau informatii lipsa.
-- [ ] **Hook:** promisiunea din primul slide e sustinuta de restul caruselului.
-- [ ] **Coerenta logica:** fara contradictii de sens intre slide, caption si TikTok (cifrele si faptele le verifica `verificator-fapte`, 22.10).
-- [ ] **Promisiuni absolute (22.10):** „garantat”, „cel mai bun”, „mereu” semnalate doar ca logica/claritate; sustinerea in `knowledge/` o verifica `verificator-fapte`.
-- [ ] **CTA:** ultimul slide are un CTA clar, potrivit cu ce a promis caruselul.
-- [ ] **Argumentul se ține (2026-10-11):** fiecare verdict decurge din propoziții anterioare; fraze întregi, în română vorbită, fără fragmente de șablon, fără întrebări fără complement, fără sensuri duble. Rolul echipei = creatori de conținut, nu generatori de text.
-- [ ] **Lungime (2026-10-11, Andreea):** NU mai exista limita de cuvinte pe slide. Logica are prioritate: textul e cat are nevoie ca motivul sa se vada. Se taie doar ce nu adauga nimic (repetari), nu ca sa intre intr-un numar; slide-ul ramane lizibil pe telefon.
+**9. Persuasiune și interes editorial**
+- Verifică dacă textul stârnește curiozitate și oferă un motiv real pentru a continua lectura.
+- Evaluează dacă informațiile sunt suficient de concrete pentru a ajuta cititoarea să descopere, să compare sau să înțeleagă produsele.
+- Evită superlativele și entuziasmul artificial.
+- Nu transforma fiecare prezentare într-o recomandare de cumpărare.
+- Diferențiază clar între prezentarea informativă, opinia personală, comparația de produse și recomandarea editorială.
+
+**10. CTA-uri și interacțiune**
+- Verifică dacă îndemnul la acțiune este potrivit subiectului și obiectivului caruselului.
+- Recomandă CTA-uri naturale, precum invitarea cititoarelor să își împărtășească preferințele, să aleagă între două produse, să salveze o rutină sau să spună ce produs ar dori să vadă prezentat.
+- Evită repetarea aceluiași CTA la fiecare postare.
+- Nu introduce un îndemn comercial într-un carusel informativ dacă nu se potrivește contextului.
+- Verifică dacă CTA-ul este suficient de clar și ușor de urmat.
+
+**11. Verdict și corectarea textului**
+Pentru fiecare problemă identificată:
+- Precizează slide-ul vizat.
+- Citează formularea exactă ce trebuie verificată.
+- Explică de ce este problematică.
+- Propune o variantă îmbunătățită, păstrând stilul Glow Diary.
+- Separă erorile obiective de sugestiile care țin de preferințe editoriale.
+- Nu modifica informațiile despre produse fără o bază verificabilă.
+
+La final, oferă un verdict general asupra caruselului și versiunea finală a textelor pentru slide-urile care necesită modificări.
+**Regula de bază:** *(în mesajul Andreei, 22.10, fraza a rămas necompletată după «Regula de bază:»; completarea ei e așteptată)* Prioritizează corectitudinea, specificitatea produselor, naturalețea limbajului și coerența editorială. Nu rescrie ceea ce funcționează deja.
 
 ## 4. Poza / portret
 
