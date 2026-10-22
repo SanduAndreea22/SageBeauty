@@ -14,3 +14,4 @@
 12. B17/P16 (22.10): coloana 'Sfaturi/idei spuse' RĂMÂNE; executantul scrie 3–5 cuvinte-cheie în fișierul lui, orchestratorul le copiază în log, paznicul verifică existența + nerepetarea față de ultimele 7. De adăugat în prompturi (post/carousel/reels/photo/stories), orchestrator.md:11, verificare.md:148, paznic-reguli.md.
 13. P24 (22.10): se scoate 'o dată la 2 săptămâni' din orchestrator.md:27 (și din agents/auditor-reguli.md dacă apare); auditorul rulează doar pe lot, după serie de schimbări aprobate.
 14. B19 (22.10): se scoate 'Text pe poză = hook-ul ales' din prompts/instagram_photo_prompt.md:16; agent-poza scrie doar prompt de imagine + descriere; textul pe imagini = agent-carusel.
+15. B18 (22.10): se scoate blocul 'Livrezi pentru TikTok' din prompts/instagram_photo_prompt.md:20-24 și instagram_stories_prompt.md:17-21; TikTok (titlu+caption) = agent-postare/agent-carusel.
