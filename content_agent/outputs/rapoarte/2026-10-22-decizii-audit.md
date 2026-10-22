@@ -15,3 +15,4 @@
 13. P24 (22.10): se scoate 'o dată la 2 săptămâni' din orchestrator.md:27 (și din agents/auditor-reguli.md dacă apare); auditorul rulează doar pe lot, după serie de schimbări aprobate.
 14. B19 (22.10): se scoate 'Text pe poză = hook-ul ales' din prompts/instagram_photo_prompt.md:16; agent-poza scrie doar prompt de imagine + descriere; textul pe imagini = agent-carusel.
 15. B18 (22.10): se scoate blocul 'Livrezi pentru TikTok' din prompts/instagram_photo_prompt.md:20-24 și instagram_stories_prompt.md:17-21; TikTok (titlu+caption) = agent-postare/agent-carusel.
+16. B24/P27 (22.10): directorul NU întreabă pe ea; scrie plan/brief/2-3 idei în fișier; orchestratorul o întreabă ('care idee?', 'aprobi planul?'). De aliniat director_marketing.md:18,78-79,142-143 și GRESELI r.5 (separator, 'plan nou' în lista de întrebări).
