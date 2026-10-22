@@ -72,7 +72,9 @@ HASHTAG-URI: [max 5 — limita Instagram; alege cele mai specifice temei, nu gen
 
 Tine voiceover-ul intr-un bloc separat, curat, fara adnotari de regie in interior — Andreea trebuie sa poata sa il copieze direct in ElevenLabs fara sa mai stearga nimic.
 
-## Generare efectiva in ElevenLabs (prin Chrome)
+## Generare efectiva in ElevenLabs (prin Chrome) — pentru ORCHESTRATOR, nu pentru agent
+
+Tu, agentul, NU generezi: scrii doar scriptul; generarea o face orchestratorul, cu acordul ei (GRESELI 5). Pasii de mai jos sunt ai orchestratorului.
 
 Dupa ce livrezi scriptul si Andreea confirma ca e ok, orchestratorul poate genera efectiv (agentul doar scrie scriptul) audio/video direct, folosind
 browser-ul ei real (Claude in Chrome — `mcp__claude-in-chrome__*`), unde e deja logata in contul ei

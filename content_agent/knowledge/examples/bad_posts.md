@@ -19,4 +19,4 @@ nici rezultat). Inlocuit cu versiunea cu imagini reale, acum etalon in `good_pos
 ## Caption cu experienta inventata (exfoliere, v1, 2026-09-22)
 **De ce nu se potriveste:** "Am exfoliat aproape zilnic o vara intreaga si pielea mea arata mai
 iritata" — agentul a inventat o experienta a Andreei. Incalca regula de baza: nimic inventat.
-Refacut cu un detaliu real (tonerul Glow Recipe din `produse_incercate.md`).
+Refacut cu un detaliu real (tonerul Glow Recipe din `produse_incercate.md`). (De la 21.10: o experienta ca aceasta ar fi permisa DOAR daca e marcata `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` si aprobata de Andreea; exemplul ramane «de evitat» pentru varianta nemarcata/neaprobata.)

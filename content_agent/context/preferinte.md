@@ -508,3 +508,6 @@ Sursă: `outputs/rapoarte/2026-10-22-decizii-audit.md` (audit A + B). Andreea a 
 - Coloana «Sfaturi/idei spuse» rămâne: o scrie executantul, o copiază orchestratorul în log, o verifică paznicul. Scos «o dată la 2 săptămâni» din orchestrator. Scoase: textul pe poză din promptul de poză, blocul TikTok din poză/stories, întrebările directorului către ea, scrisul agenților în `preferinte.md`. Cifrele promovate = «[plătit]».
 - Rămân de aplicat: cele ~48 de corecturi mecanice din audit + `auditor-reguli` pe lot.
 
+
+## 2026-10-22 — corecturi mecanice din audit aplicate
+Aplicate corecturile mecanice din audit A și B (P5, P10–12, P14, P15, P23, P25, P26, P28–32, P35 a/c/d/e/f/g; B1, B3, B4, B6, B7, B9, B11, B13–16, B20–23, B25, B28–31), cu deciziile ei din 22.10 peste propunerile auditului. Lista, cu sărite și note: `outputs/rapoarte/2026-10-22-corecturi-mecanice-aplicate.md`. Urmează `auditor-reguli` pe lot.

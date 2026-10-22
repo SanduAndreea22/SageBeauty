@@ -31,9 +31,9 @@ Fa-mi stories pentru caruselul cu [idee].
 recent din `outputs/log.md`.)
 
 Claude citește fișierele din `context/`, `knowledge/` și `prompts/` direct din repo și rulează
-agentul potrivit pe loc. Nu trebuie să numești fișierul explicit — Claude rutează automat pe baza
-cererii (poza / postare / reel / carusel / stories), conform regulii din `/CLAUDE.md` (rădăcina repo-ului). Poți cere
-și mai multe deodată ("vreau tot pachetul pentru ideea X"; „pachet” = poză + postare/carusel, reel/stories doar dacă sunt numite explicit) — atunci rulează agenții ceruți, în
+agentul potrivit (subagentul din `.claude/agents/`, care citește promptul; orchestratorul nu scrie textele, 19.10) pe loc. Nu trebuie să numești fișierul explicit — Claude rutează automat pe baza
+cererii (poza / postare / reel / carusel / stories), conform `content_agent/CLAUDE.md`, «Rutare». Poți cere
+și mai multe deodată ("vreau tot pachetul pentru ideea X"; definiția „pachet”: `content_agent/CLAUDE.md`, «Rutare») — atunci rulează agenții ceruți, în
 ordine: poză → postare → reel/carusel → stories.
 
 ## Folosire zilnică
@@ -42,8 +42,7 @@ ordine: poză → postare → reel/carusel → stories.
 [Poza / Postare / Reel / Carusel / Stories] despre [idee]. [orice detalii despre produs/experienta, daca e cazul]
 ```
 
-Daca nu dai destule detalii pentru un continut credibil (mai ales pentru postare/reel, unde nu se
-inventeaza experiente), Claude te intreaba doar daca tipul continutului (experienta / educational / mixt) nu se poate stabili; altfel nu iti pune intrebari de fapt.
+Daca nu dai destule detalii pentru un continut credibil, Claude te intreaba doar daca tipul continutului (experienta / educational / mixt) e neclar, pentru aprobarea unei experiente propuse de agent (21.10), pentru alegerea ideii sau pentru acordul de generare; altfel nu iti pune intrebari de fapt.
 
 ## Cand actualizezi contextul
 

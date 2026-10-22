@@ -8,7 +8,7 @@ Acest repo conține `content_agent/` — angajatul de Instagram al Andreei pentr
 > **Înainte de orice:** citește `content_agent/GRESELI-CARE-NU-SE-REPETA.md` (regulile scurte ale Andreei), apoi `content_agent/CLAUDE.md` (ordinea unică de citire).
 
 Cand Andreea cere continut pentru Instagram (poza, postare, reel), **citeste integral si urmeaza
-exact** promptul dedicat din `content_agent/prompts/` — nu folosi skill-uri generice de copywriting
+exact** promptul dedicat (rulezi agentul — subagentul din `.claude/agents/` — care il citeste; orchestratorul nu scrie textele, 19.10) din `content_agent/prompts/` — nu folosi skill-uri generice de copywriting
 sau cunostinte proprii de marketing in locul lor.
 
 - Prompt de poza → `content_agent/prompts/instagram_photo_prompt.md`
@@ -20,7 +20,7 @@ sau cunostinte proprii de marketing in locul lor.
 
 Nu trebuie sa numeasca fisierul explicit — rutezi automat pe baza cuvantului din cerere ("poza"/
 "prompt de poza" → Agent 1; "postare"/"caption" → Agent 2; "reel"/"reels" → Agent 3; "carusel" → Agent 4; "stories"/"story" → Agent 5). Daca cere mai
-multe deodata, ruleaza-le pe rand ("tot pachetul" = poza + postare/carusel; reel/stories doar daca sunt numite explicit), in ordine: poza → postare → reel/carusel → stories. Daca cererea e ambigua si nu
+multe deodata, ruleaza-le pe rand ("tot pachetul": definitia in `content_agent/CLAUDE.md`, «Rutare»), in ordine: poza → postare → reel/carusel → stories. Daca cererea e ambigua si nu
 poti stabili care agent, **intreaba inainte sa scrii** — nu ghici si nu amesteca formatele.
 
 Detalii complete de rutare, reguli de continut si structura proiectului sunt in
