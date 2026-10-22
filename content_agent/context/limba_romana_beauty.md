@@ -24,7 +24,7 @@ Nu explici cum poate fi interpretată o propoziție. Dacă nu sună natural citi
 ## Calcuri și formulări de evitat (se completează cu Andreea)
 | Evită | Problema | Mai firesc (de confirmat cu Andreea) |
 |---|---|---|
-| „se întinde imediat”, „se unește cu pielea” (despre concealer) | calc/metaforă | „se estompează” **are sensul (Andreea, 12.10): produsul se aplică și se distribuie ușor, integrându-se vizual cu fondul de ten; NU înseamnă că dispare**. Formularea exactă se alege după context; nu se impune „se topește în piele” sau „se blendează ușor” dacă nu sunt cele mai naturale pentru propoziția respectivă. Formulare aprobată într-un context: „Aplic concealerul peste fondul de ten. Se estompează ușor peste Rare Beauty, dar mai greu peste MUP.” **Nuanță (Andreea, 21–22.10): «se estompează» și «se blenduiește» au sensuri diferite și niciunul nu-l înlocuiește pe celălalt; evaluatorul verifică sensul din context: «se blenduiește» = produsul se amestecă cu pielea, fără margini vizibile (cuvânt ales de ea la fardurile din 22.10); «se estompează» = devine mai puțin vizibil în timp (ex. o roșeață, un contur).** |
+| „se întinde imediat”, „se unește cu pielea” (despre concealer) | calc/metaforă | (formularea se alege după context; vezi nuanța «se estompează» / «se blenduiește» mai jos). Formularea exactă se alege după context; nu se impune „se topește în piele” sau „se blendează ușor” dacă nu sunt cele mai naturale pentru propoziția respectivă. Formulare aprobată într-un context: „Aplic concealerul peste fondul de ten. Se estompează ușor peste Rare Beauty, dar mai greu peste MUP.” **Nuanță (Andreea, 21–22.10): «se estompează» și «se blenduiește» au sensuri diferite și niciunul nu-l înlocuiește pe celălalt; evaluatorul verifică sensul din context: «se blenduiește» = produsul se amestecă cu pielea, fără margini vizibile (cuvânt ales de ea la fardurile din 22.10); «se estompează» = devine mai puțin vizibil în timp (ex. o roșeață, un contur).** |
 | „pe Rare Beauty”, „pe MUP” (fără să spui că e fondul de ten) | construcție eliptică | „peste fondul de ten Rare Beauty”; după ce a fost numit, „peste Rare Beauty” e ok |
 | „merge perfect” | ambiguu (funcționează? se potrivește?) | „se potrivește foarte bine cu…” |
 | „recumpăr” | rar, formal | „îl cumpăr din nou” / „îl mai cumpăr” |
@@ -66,7 +66,7 @@ Sunt **modele de raționament, nu șabloane de copiat**. Pentru fiecare produs: 
 **3. Concealerul (comportament la aplicare, termeni firești)**
 - Problematic: „Peste Rare Beauty se unește imediat cu pielea.” (metaforă; ce se unește? peste ce?)
 - Mai natural: „Concealerul se estompează ușor peste fondul de ten Rare Beauty.”
-- „Se estompează” (în contextul de mai sus, 12.10) = se aplică și se distribuie ușor, integrându-se vizual cu fondul (nu dispare); „se blenduiește” = se amestecă cu pielea, fără margini (21.10). Sensul se alege din context, nu se înlocuiește un cuvânt cu celălalt.
+- „Se blenduiește” = se amestecă cu pielea, fără margini (21.10); „se estompează” = devine mai puțin vizibil în timp. Sensul se alege din context, nu se înlocuiește un cuvânt cu celălalt.
 
 **4. Concluzia caruselului (eficiență vs. plăcere, fără devalorizare)**
 - Problematic: „Dacă văd un rezultat, îl cumpăr din nou. Dacă e doar o plăcere, nu neapărat.” (sugerează că plăcerea valorează mai puțin)
