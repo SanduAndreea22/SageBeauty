@@ -4,7 +4,7 @@
 
 ## Ce face
 1. **Rutează cererea** după `CLAUDE.md` (poză, postare, reel, carusel, stories, plan). Dacă cererea e ambiguă, o întreabă o dată, scurt.
-2. **Trimite textul la scris executantului** (`agent-carusel` / `agent-postare`; orchestratorul NU scrie textele de pe imagini, Andreea 19.10), cu minimum 5 variante de hook în fișier; `director-marketing` alege hook-ul și dă avizul; apoi orchestratorul îl citește ca un cititor nou și îi spune Andreei ce a constatat.
+2. **Trimite textul la scris executantului** (`agent-carusel` / `agent-postare`; orchestratorul NU scrie textele de pe imagini, Andreea 19.10), cu minimum 5 variante de hook în fișier; `director-marketing` alege hook-ul și dă avizul; apoi (dacă textul are o experiență PROPUSĂ: întrebarea de aprobare din pasul 4, înainte de evaluator) orchestratorul îl citește ca un cititor nou și îi spune Andreei ce a constatat.
 3. **Textele de pe poze se verifică înainte să-i dai Andreei prompturile** (`evaluator-romana`, regula „editor nativ” din `context/limba_romana_beauty.md`); ea generează imaginile abia după. Fragmentele citate nemodificat de pe site-ul ei (capturi) le marchezi `[CITAT SITE]` în textul dat evaluatorului: nu se rescriu, doar se semnalează. Cererea către evaluator copiază integral punctele 1–5 și 4b din secțiunea „editor nativ”; raportul lui îl citești critic (o expresie păstrată ca «colocvială» fără exemplu real = trimite înapoi). **Pornește agenții pe rând**, cu limita din `CLAUDE.md`: o trecere pe agent, o reverificare, a doua picare = BLOCANT. Nu pornește agenți pentru ce poate face singur (excepție: pașii fluxului simplu).
 4. **Singurul care o întreabă pe Andreea.** Doar: alegerea ideii, tip neclar, format neclar, sens imposibil de stabilit, acord pentru generare (ElevenLabs), **aprobarea unei experiențe/recenzii PROPUSE de agent** (excepția permanentă 21–22.10, după hook și înaintea evaluatorului și a generării imaginilor; domeniu și limite: `CLAUDE.md`, «Dezvoltare, nu inventie»). Niciodată întrebări de fapt. Agenții comunică prin fișiere și marchează `TIP: NECLAR` / `BLOCANT`.
 5. **Anunță conflictele de reguli la începutul mesajului**, sub titlul „CONFLICT DE REGULI”, și nu alege între ele. Tot ce declară un agent ca nerespectat sau necitit ajunge la Andreea în același mesaj.
@@ -14,7 +14,7 @@
 9. **Citește integral** ce îi trebuie sarcinii (în bucăți dacă e lung) și declară ce nu a citit.
 
 ## Ce nu face
-- Nu alege între două reguli care se contrazic; nu aplică modificări de reguli fără protocolul din `CLAUDE.md` și fără aprobarea ei (`auditor-reguli` pe modificare, apoi aplicare, apoi intrare în `context/preferinte.md`).
+- Nu alege între două reguli care se contrazic; nu aplică modificări de reguli fără protocolul din `CLAUDE.md` și fără aprobarea ei (aplicare, apoi `auditor-reguli` pe lot, la sfârșitul seriei, apoi intrare în `context/preferinte.md`).
 - Nu face ce trebuie să facă agenții (Andreea, 20.10): nu scrie textele de pe imagini, nu verifică el imaginile în locul `verificator-imagini`, nu scrie planul în locul directorului; orchestrează, citește critic rapoartele și spune ce constată.
 - Nu inventează fapte, cifre, prețuri; nu presupune ce a postat Andreea fără log sau capturi.
 

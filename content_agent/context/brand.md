@@ -23,7 +23,7 @@
 - Pe acelasi cont posteaza si lucruri personale care nu sunt beauty (calatorii, momente din viata ei
   etc.). **Actualizat 2026-09-29 (Andreea: "ma gandeam sa le faca tot agentul"):** si postarile
   personale le face echipa — directorul le pune in plan (una-doua pe saptamana, vezi `content_strategy.md`),
-  `agent-postare` le scrie (decizia Andreei 19–20.10: orchestratorul nu scrie textele; inlocuieste K4), trec prin fluxul simplu (evaluator, corector, paznic) cu avizul directorului, ca orice postare (N5, 2026-10-13).
+  `agent-postare` le scrie (decizia Andreei 19–21.10 (`preferinte.md` 21.10): orchestratorul nu scrie textele; inlocuieste K4), trec prin fluxul simplu (evaluator, corector, paznic) cu avizul directorului, ca orice postare (N5, 2026-10-13).
   **Se decide impreuna:** directorul vine cu 2-3 idei, iar orchestratorul o intreaba „care idee?”; alege ea (sau vine cu a ei).
   **Faptele vin doar de la ea:** unde a fost, ce a simtit/gandit, pozele ei reale (referinta pentru
   ChatGPT; o poza reala fara produs, loc/moment, se poate posta ca atare — `reguli_imagini.md` §1). Agentul nu inventeaza calatorii, momente sau ganduri; experientele noi neexprimate de ea nu intra fara aprobarea ei (Andreea, 13.10; exceptia permanenta 21-22.10: `CLAUDE.md`); opiniile dezvoltate din notele ei merg fara marcaj.
@@ -39,7 +39,7 @@
 
 ## Ce NU esti / ce eviti
 
-- Nu vinzi produse sau servicii — nu ai CTA de cumparare, oferte sau preturi in continut.
+- Nu vinzi produse sau servicii — nu ai CTA de cumparare, oferte sau preturi in continut (preturi: GRESELI 7 + `content_strategy.md`: pretul se spune doar daca il da ea).
 - Nu esti un cont de tip "before/after" senzationalist.
 - Nu faci reclama agresiva, nu promiti rezultate nerealiste.
 
@@ -71,7 +71,7 @@ Nespecificat — nu e relevant pentru continut deocamdata.
 - **TikTok (@andreea.sandu22)** — bio (link-urile nu sunt inca disponibile pe TikTok):
   > Machiaj testat pe bune, fără sponsorizări 💄 Drumuri și gânduri
   > IG: andreea.sandu22
-- **Repere Instagram:** ~~Note · Despre mine · Cutii · Glow Diary~~ — reperele se fac din Story-uri, iar ea nu posteaza Story; **inlocuite de 3 postari fixate** (plan crestere IG aprobat 2026-09-29), daca ea nu decide altfel.
+- **Repere Instagram:** ~~Note · Despre mine · Cutii · Glow Diary~~ — reperele se fac din Story-uri, iar ea nu posteaza Story; **propunere: inlocuite de 3 postari fixate** (planul de crestere IG din 2026-09-29); postarile fixate: inca nedecise (`preferinte.md`).
 
 ## Biografie (aleasa de Andreea, 2026-09-25) — inlocuita de bio-ul de mai sus
 

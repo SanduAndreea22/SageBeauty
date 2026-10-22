@@ -32,8 +32,8 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 22.10 | Paleta de farduri pe care o folosesc mereu (draft) | bluză din bumbac portocaliu ars (culoarea dovleacului copt), decolteu rotund (copertă + slide 5) |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
-Lista de culori „încă nefolosite” nu se mai ține aici (toate cele propuse au fost luate). **Luate:** verde smarald închis (13.10), gri-albăstrui (07.10), corai-somon (08.10), denim albastru mediu (06.10), lila-lavandă pudrat, albastru-cer, negru simplu (01.10), kaki/măsliniu (02.10), roșu-cărămiziu (05.10). La alegere: citești tabelul de mai sus și alegi o haină și o culoare care nu apar. (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
+Lista de culori „încă nefolosite” nu se mai ține aici (toate cele propuse au fost luate). Culorile luate sunt in tabelul de mai sus. La alegere: citești tabelul de mai sus și alegi o haină și o culoare care nu apar. (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
 
 ## Ideea principală — nu se repetă
-- Verifici în `outputs/log.md`, `outputs/idei_in_asteptare.md` și planul activ din `plan_continut.md`: aceeași idee/mesaj principal nu revine în 2 postări la rând și nu se reia ca subiect fără unghi nou.
+- Verifici în `outputs/log.md`, `outputs/idei_in_asteptare.md` și planul activ din `plan_continut.md`: aceeași idee/mesaj principal nu revine în ultimele 7 postări (idee/sfat, `CLAUDE.md`; tip de hook: ultimele 2) și nu se reia ca subiect fără unghi nou.
 - Cifrele/faptele folosite ca argument central (ex. **17/25 hidratare**, folosit pe 30.09) nu se repetă ca ideea principală a altei postări imediat după.

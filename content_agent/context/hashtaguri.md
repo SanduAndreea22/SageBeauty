@@ -15,6 +15,4 @@
    `#WorthTheHype #BeautyFavorites #ProductReview #BeautyCommunity #BeautyDiscoveries`
 
 ## Exemplu de început de descriere dat de Andreea (14.10)
-În loc de „Un nou review pe Glow Diary 💗”, începutul să conțină întrebarea pe care o caută cititoarea și ce primește:
-„Merită Supergoop! Glowscreen SPF 30 pentru tenul care lucește deja? Îți povestesc ce îmi place la acest SPF, cum arată pe piele și dacă l-aș recumpăra.”
-(Aprobat de ea pe 14.10: la caruselele de recenzie a unui produs, descrierea poate avea două propoziții; regula: `tone_of_voice.md` „Caption IG”.)
+Exemplul și regula (caruselele de recenzie: două propoziții): `tone_of_voice.md`, „Caption IG” (loc unic; aprobat de ea pe 14.10).
