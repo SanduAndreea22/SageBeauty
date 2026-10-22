@@ -81,7 +81,7 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 ## 3b. Textul caruselului, inainte de generarea imaginilor (cerere Andreea, 2026-10-11)
 
 ### Audit de copywriting pentru carusele (Andreea, 22.10 — regulile ei, textul ca atare)
-**Se aplică textului de pe fiecare slide al caruselului, înainte de imagini.** Cine verifică ce: punctul 1 și 2 = `evaluator-romana`; punctul 3 = `paznic-reguli` (și `agent-carusel` la scriere); punctul 4 = `corector-logica` (cu 4c din `context/limba_romana_beauty.md`); punctul 5 = `verificator-fapte`; punctele 6, 8 și 9 = `evaluator-romana`; punctele 7 și 10 = `corector-logica`; punctul 11 = forma raportului (orice agent care face «audit de copywriting»). `agent-carusel` le respectă de la scriere.
+**Se aplică textului de pe fiecare slide al caruselului, înainte de imagini. UN SINGUR agent face toate cele 11 verificări: `auditor-copywriting` (Andreea, 22.10: «vreau un agent să facă toate aceste verificări de la 1 la 11»).** `agent-carusel` le respectă de la scriere.
 
 **1. Corectitudine gramaticală și exprimare**
 - Identifică greșelile de gramatică, ortografie, punctuație și exprimare.
