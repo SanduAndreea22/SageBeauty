@@ -1,10 +1,12 @@
 # Ordinea produselor contează? (carusel, plan 21.10 — Mi 21, înlocuit 19.10) — DRAFT, texte scrise, imagini negenerate
 
+22.10: hidratantă → crema hidratantă (cerința Andreei); slide-urile 2, 3, 4, 7 trebuie regenerate
+
 ## Fișa de surse (Pasul 0)
 - **TIP:** EDUCAȚIONAL (explicația unei întrebări a cititoarei: în ce ordine se aplică produsele; fără notele, produsele sau pielea Andreei).
 - **SURSE FOLOSITE (rol):**
-  - `outputs/rapoarte/2026-10-19-research-ordinea-produselor.md`: regulile 1, 2, 3, 5, 6 (ordinea de bază, subțire → gros, SPF după hidratantă, primer, corector/fixare). **Limită anunțată de `research`: nicio pagină-sursă nu a putut fi deschisă; toate faptele sunt NEVERIFICAT pe pagina originală.** De aceea textele spun «de obicei» / «în general» / «poate», nu pun cifre, studii, nume de medici sau de mărci pe imagini și nu afirmă mecanisme [H].
-  - Folosit doar ce are sursă de instituție/medic în raport: ordinea de bază (AAD, Cleveland Clinic), subțire → gros cu exemplul serului (dermatolog, Cleveland Clinic), SPF după hidratantă (Cleveland Clinic + dermatologi citați în Globe and Mail). Punctele primer (regula 5, [O]/[H]) și corector/fixare (regula 6, [O], «depinde») apar cu «de obicei» sau «depinde», fără mecanism.
+  - `outputs/rapoarte/2026-10-19-research-ordinea-produselor.md`: regulile 1, 2, 3, 5, 6 (ordinea de bază, subțire → gros, SPF după crema hidratantă, primer, corector/fixare). **Limită anunțată de `research`: nicio pagină-sursă nu a putut fi deschisă; toate faptele sunt NEVERIFICAT pe pagina originală.** De aceea textele spun «de obicei» / «în general» / «poate», nu pun cifre, studii, nume de medici sau de mărci pe imagini și nu afirmă mecanisme [H].
+  - Folosit doar ce are sursă de instituție/medic în raport: ordinea de bază (AAD, Cleveland Clinic), subțire → gros cu exemplul serului (dermatolog, Cleveland Clinic), SPF după crema hidratantă (Cleveland Clinic + dermatologi citați în Globe and Mail). Punctele primer (regula 5, [O]/[H]) și corector/fixare (regula 6, [O], «depinde») apar cu «de obicei» sau «depinde», fără mecanism.
   - `context/plan_continut.md`, itemul Mi 21 (înlocuit 19.10): titlul și unghiul (ORDINEA aplicării, nu timpul de absorbție).
   - `outputs/carusele/2026-10-20-fond-arata-diferit.md` (doar ca să NU repet: sebum, timp, subton, lumină, formularea «Straturile», «lasă să se absoarbă», travertin, aceeași structură de titluri-substantiv cu «Sebumul/Timpul…») și `2026-10-19-supergoop-glowscreen.md` (marmură albă): doar FORMATUL fișierului și al prompturilor.
   - `context/hashtaguri.md`: `#SkincareRoutine`, `#IngrijireaTenului` (setul 2), `#MakeupRomania` (setul 3); `#MakeupTips` și `#SkincareTips` sunt specifice temei (`#BeautyRomania` din setul 1 scos, vezi Instagram).
@@ -14,7 +16,7 @@
 
 ## Argumentul (3 propoziții)
 1. **Teza:** ordinea în care îți aplici produsele are o logică simplă: îngrijirea vine înaintea machiajului, iar în cadrul lor fiecare produs își are locul.
-2. **Motivul (cunoștințe generale + [F] din research, formulate prudent; toate NEVERIFICAT pe pagină):** de obicei se merge de la curățare la ser, hidratantă și SPF, apoi la machiaj; produsele de îngrijire, în afară de SPF, se aplică de la textura cea mai fluidă la cea mai groasă (un ser aplicat peste o hidratantă groasă poate pătrunde mai greu); SPF-ul, de obicei după hidratantă, e ultimul dintre produsele de îngrijire, iar primerul, dacă îl folosești, e de obicei primul pas de machiaj; la corector nu există o ordine fixă, iar fixarea vine la sfârșit.
+2. **Motivul (cunoștințe generale + [F] din research, formulate prudent; toate NEVERIFICAT pe pagină):** de obicei se merge de la curățare la ser, crema hidratantă și SPF, apoi la machiaj; produsele de îngrijire, în afară de SPF, se aplică de la textura cea mai fluidă la cea mai groasă (un ser aplicat peste o cremă hidratantă groasă poate pătrunde mai greu); SPF-ul, de obicei după crema hidratantă, e ultimul dintre produsele de îngrijire, iar primerul, dacă îl folosești, e de obicei primul pas de machiaj; la corector nu există o ordine fixă, iar fixarea vine la sfârșit.
 3. **Concluzia:** cititoarea are în cap o ordine clară pe care o poate ține minte, știe unde nu există o regulă unică (corectorul) și e invitată să spună ce face ea.
 
 ## Variante de hook (6; **ALES de director, 21.10: varianta 1**, pusă exact pe copertă; avizul: `_verificari/2026-10-21-ordinea-produselor.director.md`)
@@ -29,15 +31,15 @@ Toate sunt permise la EDUCAȚIONAL (A15) și diferă ca tip de Ma 20 (Contraintu
 Alegerea directorului: varianta 1 (rezerva: varianta 2).
 
 ## Texte pe imagini (8 slide-uri; coperta = hook-ul ales de director)
-Sensul fiecărei propoziții, scris înainte de frază: (2) da, în mare parte, pentru că există o ordine obișnuită: curățare, ser sau tratament, hidratantă și SPF, apoi machiajul, pe pielea pregătită; (3) produsele de îngrijire, în afară de SPF, se aplică de la textura cea mai fluidă la cea mai groasă; serul pus peste o hidratantă groasă poate pătrunde mai greu; (4) SPF-ul, de obicei după hidratantă, e ultimul dintre produsele de îngrijire, iar dacă pe ambalajul lui scrie altfel, faci cum scrie; (5) dacă folosești primer, de obicei e primul pas de machiaj, după SPF și înaintea fondului; (6) la corector nu există o ordine fixă: unii îl pun înainte de fond, alții după; de obicei fixarea vine la sfârșit; (7) rezumatul, cu «de obicei» la început, acoperă și regula fluid → gros; (8) întrebare cu răspuns dintr-un cuvânt.
+Sensul fiecărei propoziții, scris înainte de frază: (2) da, în mare parte, pentru că există o ordine obișnuită: curățare, ser sau tratament, crema hidratantă și SPF, apoi machiajul, pe pielea pregătită; (3) produsele de îngrijire, în afară de SPF, se aplică de la textura cea mai fluidă la cea mai groasă; serul pus peste o cremă hidratantă groasă poate pătrunde mai greu; (4) SPF-ul, de obicei după crema hidratantă, e ultimul dintre produsele de îngrijire, iar dacă pe ambalajul lui scrie altfel, faci cum scrie; (5) dacă folosești primer, de obicei e primul pas de machiaj, după SPF și înaintea fondului; (6) la corector nu există o ordine fixă: unii îl pun înainte de fond, alții după; de obicei fixarea vine la sfârșit; (7) rezumatul, cu «de obicei» la început, acoperă și regula fluid → gros; (8) întrebare cu răspuns dintr-un cuvânt.
 
 1. **Copertă (generată, cu fața ei):** „Ordinea produselor chiar contează?” și dedesubt, o a doua linie, mai mică: „De la curățarea tenului la fixarea machiajului.” *(linia a doua aduce doar intervalul, nu repetă hook-ul)*
-2. **Baza.** Da, în mare parte: există o ordine obișnuită. De obicei, întâi vine curățarea, apoi serul sau alt tratament, apoi hidratanta și SPF-ul. Machiajul vine abia după ele, pe pielea pregătită.
-3. **De la fluid la gros.** În general, produsele de îngrijire, în afară de SPF, se aplică de la textura cea mai fluidă la cea mai groasă. Dacă începi cu o hidratantă groasă, serul aplicat peste ea poate pătrunde mai greu.
-4. **SPF-ul.** SPF-ul se pune de obicei după hidratantă, ultimul dintre produsele de îngrijire, înainte de machiaj. Dar uită-te și pe ambalaj: dacă scrie altfel, fă cum scrie acolo.
+2. **Baza.** Da, în mare parte: există o ordine obișnuită. De obicei, întâi vine curățarea, apoi serul sau alt tratament, apoi crema hidratantă și SPF-ul. Machiajul vine abia după ele, pe pielea pregătită.
+3. **De la fluid la gros.** În general, produsele de îngrijire, în afară de SPF, se aplică de la textura cea mai fluidă la cea mai groasă. Dacă începi cu o cremă hidratantă groasă, serul aplicat peste ea poate pătrunde mai greu.
+4. **SPF-ul.** SPF-ul se pune de obicei după crema hidratantă, ultimul dintre produsele de îngrijire, înainte de machiaj. Dar uită-te și pe ambalaj: dacă scrie altfel, fă cum scrie acolo.
 5. **Primerul.** Dacă folosești primer, de obicei el e primul pas de machiaj: vine după SPF și înainte de fondul de ten.
 6. **Corectorul.** *(re-hook prin conținut: primul loc unde nu există o ordine sigură; duce la întrebarea finală)* La corector nu există o ordine fixă: unii makeup artiști îl pun înainte de fond, alții după. Poți încerca ambele variante și vezi care ți se potrivește. De obicei, fixarea, adică pudra și spray-ul, vine la sfârșit.
-7. **Pe scurt.** *(rezumat, pentru salvare; 4 rânduri)* „De obicei:” și „Îngrijire: curățare → ser → hidratantă → SPF.” și „Machiaj: primer → fond și corector (unii pun întâi corectorul, alții fondul) → fixare.” și „Între produsele de îngrijire (fără SPF): de la fluid la gros.”
+7. **Pe scurt.** *(rezumat, pentru salvare; 4 rânduri)* „De obicei:” și „Îngrijire: curățare → ser → crema hidratantă → SPF.” și „Machiaj: primer → fond și corector (unii pun întâi corectorul, alții fondul) → fixare.” și „Între produsele de îngrijire (fără SPF): de la fluid la gros.”
 8. **Final (generată, cu fața ei):** „Tu pui corectorul înainte sau după fond?” și dedesubt: „Scrie-mi un singur cuvânt: înainte sau după.”
 
 Cuvinte-fir: «îngrijire» (slide-urile 2–4, 7) și «machiaj» (2, 4–7) folosite la fel peste tot; «pas» = fiecare element din ordine. Titlurile 2–7 nu repetă formula «substantiv cu articol + sebum/timp» din Ma 20.
@@ -50,7 +52,7 @@ Hashtag-uri (5): #SkincareRoutine #MakeupTips #MakeupRomania #IngrijireaTenului 
 Emoji: 0. Fără cerere de salvare peste întrebare (E7); salvarea o servește slide-ul 7. Fără fraza de trimitere.
 
 ## TikTok (photo mode, aceleași 8 imagini)
-Titlu: Între ser și hidratantă, care se pune primul? 🧴 *(formulare diferită de coperta; răspunsul e pe slide 3)*
+Titlu: Între ser și crema hidratantă, care se pune primul? 🧴 *(formulare diferită de coperta; răspunsul e pe slide 3)*
 Caption: Corectorul înainte sau după fond? Spune-mi cum faci tu.
 Hashtag-uri (4): #SkincareRoutine #MakeupTips #MakeupRomania #IngrijireaTenului
 Sunet: melodie propusă `[DE APROBAT]`: „Lovely Day” – Bill Withers (căutată în `outputs/` și nefolosită la nicio postare până acum; existența o verifici tu în aplicație), volum mic, să nu acopere lectura slide-urilor; alternativă: sunet original. Fără comentariu fixat.
