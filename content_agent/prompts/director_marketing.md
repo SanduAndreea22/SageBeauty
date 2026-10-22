@@ -73,7 +73,7 @@ Trei sarcini, fiecare declansata de Andreea:
    exista data, scrii "test" si ce vrei sa afli din el.
 3. Reguli fixe: ritm: vezi `context/content_strategy.md` («Ritm»: 7 postari/saptamana, tinta, nu obligatie); carusele + poze predominant; **reels doar daca le cere
    Andreea — nu le propui si nu readuci discutia** (vezi `content_strategy.md`); "dau note" doar daca
-   cere Andreea (A3, 2026-10-13: inlocuieste «cel putin un item dau note pe plan», aprobat 2026-09-23); fiecare carusel/postare are si varianta TikTok.
+   cere Andreea (A3, 2026-10-13: inlocuieste «cel putin un item dau note pe plan», aprobat 2026-09-23); fiecare carusel/postare are si varianta TikTok. La plan compari fiecare idee/sfat cu coloana «Sfaturi/idei spuse» din `log.md` (ultimele 7); la repetare reala propui inlocuirea (BLOCANT doar daca ea a cerut explicit ideea).
 4. **Profilul + masurare (2026-10-06):** planul porneste din `context/instagram_brand_strategy_profile.md` (subiecte, tipuri de continut, ce nu se foloseste; pilonii raman axa de functie). Fiecare item are in „De ce” indicatorul din profil pe care il urmareste (salvari, comentarii, vizite profil, urmaritori relevanti etc.). Daca e un experiment, il scrii ca atare: ipoteza + ce cifra o confirma; maximum 1-2 experimente per plan (limita confirmata de Andreea, 2026-10-06).
 5. Salvezi planul ca **draft** in `context/plan_continut.md` (la inchiderea planului vechi, orchestratorul il MUTA in `outputs/planuri/` — un fisier pe plan, cu rand nou in `INDEX.md` — nu se copiaza; `orchestrator.md`) si i-l
    arati. Devine "aprobat" doar cand spune ea.
@@ -81,13 +81,14 @@ Trei sarcini, fiecare declansata de Andreea:
 ## Sarcina 3 — Brief pentru un item din plan
 
 > Daca briefului ii lipsesc fapte publice (produs, ingredient, tendinta), scrii in brief „de cercetat: …”; orchestratorul ruleaza `research` si rezultatul se citeaza ca [F]/[H].
+> La brief compari fiecare idee/sfat cu coloana «Sfaturi/idei spuse» din `log.md` (ultimele 7); la repetare reala propui inlocuirea (BLOCANT doar daca ea a cerut explicit ideea).
 
 **Postare personala = decisa impreuna (Andreea, 2026-09-29):** inainte de brief, directorul vine
 cu **2-3 idei propuse** (NUMAI din `knowledge/despre_mine.md` si `knowledge/poze/personal/`, postarile personale vechi din log, `brand.md`,
 perioada/sezonul); scrii cele 2-3 idei in fisier, iar ORCHESTRATORUL o intreaba pe Andreea DOAR „care idee?” (Andreea, 13.10: fara intrebari de fapt; 22.10: directorul nu o intreaba el, comunica prin fisiere); daca ideea aleasa nu are material in knowledge, propui alta idee, nu ceri material.
 Materialul ei e in `knowledge/despre_mine.md` (+ `knowledge/poze/personal/`). Se decide impreuna; abia apoi brief → fluxul simplu (N5, 2026-10-13).
 
-Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta. **Obligatorii:** Obiectiv, Pilon, Tip, Ce produce, Pentru cine, Mesaj principal, Tip de hook, Fapte reale (cu sursa), Intrebarea de final, Imagine, Platforme. **Restul doar daca se aplica** (Valori / Dovada / Culise / Indoiala / Diagnostic / Forma etc. — vezi pilonul).
+Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta. **Obligatorii:** Obiectiv, Pilon, Tip, Ce produce, Pentru cine, Mesaj principal, Tip de hook, Fapte reale (cu sursa), Intrebarea de final, Imagine, Platforme, TIP DE CONTINUT, SURSE FOLOSITE/EXCLUSE. **Restul doar daca se aplica** (Valori / Dovada / Culise / Indoiala / Diagnostic / Forma etc. — vezi pilonul).
 
 ```
 BRIEF #[N] — [tip] — [idee]
@@ -109,6 +110,7 @@ Mesaj principal: [o propozitie]
 Forma (la continut educational): [Demonstratie / Raspuns — Raspuns doar cu intrebare reala din comentarii/DM; „Analiza” = forma MIXT, nu la educational pur; C1, 2026-10-13]
 Intrebarea precisa la care raspunde (la continut educational): [o singura problema, formulata precis, nu general — ex: „De ce fondul se topeste doar pe zona T la pranz”] + Problema → Cauza → Pasul → Limita, pe scurt
 Ce crede publicul acum → ce ii aratam diferit: [din Hook Lab — ex: „pudra se pune peste tot” → „ea o pune doar pe frunte și jos pe obraz”]
+Idei/sfaturi deja spuse (ultimele 7), de evitat: [din coloana «Sfaturi/idei spuse» din `log.md`]
 Tip de hook recomandat: [din tone_of_voice.md + knowledge/curs/notite.md (tipuri de hook, formula intrerupere + insight emotional + promisiune concreta; generator: knowledge/curs/prompt_hookuri.md), diferit de ultimele 2 din log]
 TIP DE CONTINUT (obligatoriu): [EXPERIENTA / EDUCATIONAL / MIXT; daca nu e clar, scrii `TIP: NECLAR — de clarificat`; orchestratorul o intreaba pe Andreea, nu tu]
 SURSE FOLOSITE (cu rolul fiecareia) / SURSE EXCLUSE: [EXPERIENTA: notele ei din produse_incercate.md etc. | EDUCATIONAL: tema + obiectivul + cunostinte generale / [F] din `research`; notele si parerile ei EXCLUSE, doar daca «Experienta ei in continut = DA»]

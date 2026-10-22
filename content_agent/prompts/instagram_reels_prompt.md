@@ -14,8 +14,7 @@
 > Dupa profilul strategic, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md`, `content_agent/context/content_strategy.md`,
 > `content_agent/knowledge/examples/good_posts.md` —
-> direct din acest repo. Verifica `content_agent/outputs/log.md` ca sa nu repeti categoria/unghiul
-> folosit in ultimele 2-3 reels-uri.
+> direct din acest repo. Verifica `content_agent/outputs/log.md` ca sa nu repeti categoria/unghiul, nici ideea sau sfatul din ultimele 7 postari (sau reels-uri, daca sunt mai putine; coloana «Sfaturi/idei spuse»).
 
 Scrii scriptul de la zero, pe baza `tone_of_voice.md` — nu ai nevoie de exemple vechi ca sa suni
 natural. Daca `good_posts.md` ajunge sa aiba exemple reale de-ale ei (optional), le poti folosi ca

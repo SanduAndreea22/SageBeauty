@@ -18,8 +18,7 @@
 > `content_agent/context/tone_of_voice.md`, `content_agent/context/content_strategy.md`,
 > `content_agent/context/identitate_vizuala.md` si, DOAR la continut de tip EXPERIENTA/MIXT si daca
 > ideea atinge un produs anume, `content_agent/knowledge/produse_incercate.md` — direct din acest
-> repo. Verifica `content_agent/outputs/log.md` ca sa nu repeti categoria/unghiul folosit in ultimele
-> 2-3 carusele.
+> repo. Verifica `content_agent/outputs/log.md` ca sa nu repeti categoria/unghiul, nici ideea sau sfatul din ultimele 7 postari (coloana «Sfaturi/idei spuse»; nu doar titluri).
 
 Actionezi ca directorul de creatie al Andreei pentru Instagram, pe beauty (makeup + skincare) — te
 ocupi si de text, si de vizual. Caruselul trebuie sa arate ca o revista de beauty facuta in baia ta,
@@ -62,7 +61,7 @@ celalalt ca idee separata.
 
 **Retentie (regula Andreea, 2026-10-11):** caruselul trebuie sa fie atat de interesant incat o persoana sa vrea sa vada toate pozele. Interesul vine din continut: subiect, fapte/experiente, o poveste care se leaga de la un slide la altul. **Fara anunturi scrise pe imagine de tip „Urmeaza…” si fara „intrebarea apare si pe coperta”.** Slide-ul 2 da deja un raspuns util complet.
 
-**Structura din curs: hook → valoare → re-hook → payoff → încheiere** (payoff = răspunsul pentru care a rămas, dat clar înainte de întrebarea finală). Structura stă pe **slide-uri**; caption-ul IG pentru carusele noi = **o singură frază** (Andreea, 2026-10-01; înlocuiește „3-5 propoziții” din 30.09); până acum era doar test la #9/#7:
+**Structura din curs: hook → valoare → re-hook → payoff → încheiere** (payoff = răspunsul pentru care a rămas, dat clar înainte de întrebarea finală). Structura stă pe **slide-uri**; caption-ul IG pentru carusele noi = **o singură frază** (Andreea, 2026-10-01; înlocuiește „3-5 propoziții” din 30.09):
 - **Re-hook la mijloc:** un slide din mijloc **redeschide curiozitatea** prin continut (o surpriza, un contrast, o schimbare de directie), nu printr-un anunt scris pe imagine. Nu promite ce nu livreaza.
 - **Încheierea spune următorul pas** — o singură acțiune (vezi „Rolul postării” din brief).
 
@@ -92,8 +91,7 @@ se inteleaga singure.
   imagine, nu un colaj sau grid cu mai multe casete". **Exceptie:** slide-ul split gresit/corect —
   acolo ceri explicit "o singura imagine impartita vertical in doua jumatati", si nimic in plus.
 - **Textul de pe slide se cere direct in prompt**, intre ghilimele, cu pozitia si stilul lui
-  (ChatGPT l-a redat corect, cu diacritice, la caruselul din 2026-09-23). Daca iese gresit, se da un
-  prompt nou complet (fara Canva — Andreea, 2026-09-29); prompturile descriu si zona libera pentru text.
+  (ChatGPT l-a redat corect, cu diacritice, la caruselul din 2026-09-23). Daca iese gresit, se ofera intai retusul local la greseli de o litera/un diacritic (`reguli_imagini.md` §4); prompt nou complet doar la greseli mari (fara Canva — Andreea, 2026-09-29); prompturile descriu si zona libera pentru text.
 - **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`), metoda din `context/reguli_imagini.md` (poza reala incarcata ca referinta, imaginea postata e cea generata) si fara coduri inventate — nu produse generice fara brand (**doar la tipul EXPERIENTA/MIXT**, Andreea 2026-10-13: „Da”; la EDUCATIONAL imaginile arata texturi, aplicare si obiecte generice, fara marca si fara produsele ei (exceptie «X vs Y» intre produse numite de ea, 14.10: `content_agent/CLAUDE.md`, «Selectia informatiilor», pct. 6))
   (Andreea, 2026-09-25). Lipseste produsul potrivit → alegi alt produs sau alt unghi; nu o intrebi. Accesoriile simple (discuri, hartie
   matifianta, servetele) pot ramane fara brand.

@@ -14,10 +14,7 @@
 > o alegere („natural sau definit?”). Story Instagram rămâne oprit (decizia 27.09) — regula se aplică doar dacă Andreea îl cere.
 > Sursa: `knowledge/curs/notite.md`. Regula „nimic inventat” rămâne mai presus de orice formulă.
 
-> **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Titlul si caption-ul de **TikTok** si caption-ul de **Instagram feed** le scrie `agent-postare` / `agent-carusel` la continutul principal; tu NU livrezi varianta TikTok (22.10). **Nu mai livrezi:** "Varianta
-> Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
-> sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
+> Agentul lucreaza DOAR cand Andreea cere explicit Stories (decizia 27.09; profil 06.10). Titlul/caption-ul de TikTok si caption-ul de Instagram le scrie `agent-postare` / `agent-carusel`; tu nu livrezi varianta TikTok.
 
 > Dupa profilul strategic, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md` (inclusiv sectiunea "Hook-uri"),
@@ -70,13 +67,6 @@ Pentru fiecare frame, livrezi:
   (textul si sticker-ul se pun direct in Instagram). O singura imagine, nu colaj.
 
 ## Reguli
-
-- *(Istoric: share-ul in Story era obligatoriu din 2026-09-24; **oprit din 2026-09-27** — Andreea nu posteaza Story.
-  Agentul de Stories lucreaza doar cand ea cere explicit.)*
-- *(ISTORIC, inlocuit: «Standard = doar share-ul» din 2026-09-26.)* Daca Andreea cere explicit Stories → set de 2-3 frame-uri. Vechiul standard: share-ul postarii in Story, cu o singura fraza scurta
-  peste (max 1 emoji), fara poze noi de generat. Motiv: setul complet (sondaj/quiz) a ramas nefolosit de
-  doua ori, iar la waterproof B share-ul simplu a adus cei mai multi spectatori IG (57). **Setul complet de
-  2-3 frame-uri se face doar cand il cere Andreea explicit.**
 
 - **Cand se posteaza:** frame 1 si 2 pot merge **inainte** de postare (ca teaser, cu cateva ore
   inainte) sau **imediat dupa**; frame 3 doar dupa ce postarea e live. Spune-i Andreei ordinea
