@@ -160,7 +160,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă; ă cu semn rotunj
 - GRESELI 5 (fără întrebări de fapt către Andreea): ✓
 - GRESELI 6, 16, 17 (EDUCAȚIONAL: fără notele, produsele, pielea ei; fără experiențe; Fișa de surse scrisă): ✓
 - GRESELI 7, 10 (fără prețuri; fără «Urmează…»): ✓ (singurele săgeți: rezumatul de la slide 7)
-- GRESELI 13 (română naturală; sens înainte de frază): ✓ pe scriere; 4b: nicio expresie figurată sau colocvială nouă (verbe obișnuite: «se pun», «vine», «pătrunde», «se așază»); «unul peste altul» (caption) e uzual; NEVERIFICAT de `evaluator-romana`.
+- GRESELI 13 (română naturală; sens înainte de frază): ✓ pe scriere; 4b: nicio expresie figurată sau colocvială nouă (verbe obișnuite: «se pun», «vine», «pătrunde», «se așază»); «unul peste altul» (caption) e uzual; (mențiunea veche «NEVERIFICAT de evaluator-romana» nu mai corespunde: evaluatorul a rulat pe acest text și caption-ul a fost schimbat la 2 propoziții, 22.10; verdictul actual e în `_verificari/`.)
 - GRESELI 22 (caption și titlu TikTok ≠ copertă, nu rezumă slide-urile; doar întrebarea finală, aproape, e repetată): ✓
 - GRESELI 23–24 (lista diacriticelor, NEVERIFICAT ≠ bun): ✓ lista scrisă; faptele rămân NEVERIFICAT pe pagina-sursă (limita research).
 - `tone_of_voice.md`: hook educațional permis (A15), nu Contraintuitiv/Detaliu concret ca la ultimele două; caption IG cu două propoziții (excepție locală aprobată 22.10; «o frază» era versiunea veche), 5 hashtag-uri, 0 emoji; TikTok 1–2 propoziții, 4 hashtag-uri, sunet `[DE APROBAT]`, fără comentariu fixat: ✓
@@ -172,3 +172,5 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă; ă cu semn rotunj
 - Fără BLOCANT, fără conflict de reguli.
 - **Citit integral:** `GRESELI-CARE-NU-SE-REPETA.md`, `CLAUDE.md`, `instagram_brand_strategy_profile.md`, `limba_romana_beauty.md`, `tone_of_voice.md`, `reguli_imagini.md`, `identitate_vizuala.md`, `prompts/instagram_carousel_prompt.md`, `hashtaguri.md`, `haine_folosite.md`, `verificare.md`, raportul `research` din 19.10, caruselele Ma 20 și Lu 19.
 - **Citit doar parțial (căutare în fișier):** `context/plan_continut.md` (itemul Mi 21 și contextul din jur) și `outputs/log.md` (hook-uri; verificat doar ca să nu repet sunetele din `outputs/carusele/`). **Necitit și de ce:** `context/preferinte.md` (jurnal; nicio regulă contradictorie), `knowledge/*` (regula 17, EDUCAȚIONAL). Faptele din research sunt NEVERIFICAT pe pagina originală, deci nu dau verdict final «CORECT/GATA»; verdictul final îl dau verificatorii.
+
+Sfaturi/idei spuse: ordinea de bază îngrijire → machiaj; fluid → gros; SPF ultimul de îngrijire; primer primul de machiaj; corector fără ordine fixă
