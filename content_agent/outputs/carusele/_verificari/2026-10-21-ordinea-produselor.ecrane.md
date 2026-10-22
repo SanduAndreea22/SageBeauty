@@ -11,7 +11,7 @@ Există o ordine generală în care se aplică produsele. Întâi vine curățar
 
 ## Ecran 3
 De la textura fluidă la cea groasă.
-În general, produsele de îngrijire, în afară de SPF, se aplică de la textura cea mai fluidă la cea mai groasă. SPF-ul face excepție: se pune la final. Dacă începi cu o cremă hidratantă groasă, serul aplicat peste ea poate pătrunde mai greu.
+În general, produsele de îngrijire se aplică de la textura cea mai fluidă la cea mai groasă. SPF-ul face excepție: de obicei se pune ultimul dintre produsele de îngrijire. Dacă începi cu o cremă hidratantă groasă, serul aplicat peste ea poate pătrunde mai greu.
 
 ## Ecran 4
 SPF-ul.
