@@ -39,6 +39,7 @@ Promptul se scrie **din poza încărcată** (numărul și numele produselor se c
 ## 5. Verificarea înainte să se spună „bun" (`verificator-imagini`)
 > **Actualizat 21.10 (Andreea, 20.10: orchestratorul nu face ce fac agenții):** verificarea o face `verificator-imagini`; orchestratorul pregătește decupajele mărite, citește critic raportul și nu declară «bun» singur. Pașii de mai jos sunt cei ai verificării, nu ai orchestratorului.
 Când Andreea trimite imaginile generate:
+0. **`evaluator-romana` citește textele așa cum apar PE IMAGINI** (nu din fișier; Andreea, 22.10), slide cu slide, ca ecran, titlu + text, cu parafrază (`context/limba_romana_beauty.md`, 4c). Textul de pe imagine poate diferi de cel din fișier, iar un titlu se vede altfel pe imagine.
 1. **`verificator-imagini`** pune fiecare imagine **lângă poza reală** a aceluiași slide și compară produs cu produs: număr, ordine, culoare, nume mari, scris mic. Orchestratorul pregătește decupajele mărite și citește critic raportul.
 2. Raportează în **două trepte**: (a) scris mare / nume / număr = trebuie exact; (b) scris mic = listat separat, decide ea.
 3. Nimeni nu declară „bun" sau „curat" fără comparația asta. Dacă nu a existat poza reală la îndemână, se spune asta.
