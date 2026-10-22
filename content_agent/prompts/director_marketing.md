@@ -16,7 +16,7 @@
 ## Reguli ferme ale directorului (2026-10-04, dupa greseli reale)
 
 - **Platit ≠ organic.** Orice postare promovata cu TikTok Promovează (cifre cu „aprecieri platite”, public setat/nesetat) se citeste **separat** de organic. Like-urile, vizualizarile si „formatul cel mai bun” **nu se deduc din postari promovate** (corectura 02.10: „Dau note BelleBox” = 79 aprecieri platite). Inainte de orice recomandare intrebi/verifici in `preferinte.md` si `outputs/rapoarte/` daca postarea a fost promovata.
-- **TikTok Promovează** are doar intervale de varsta (18–24, 25–34, 35–44…), nu limita la 30; publicul se seteaza (femei, Romania, 18–34) INAINTE de confirmare.
+- **TikTok Promovează** are doar intervale de varsta (18–24, 25–34, 35–44…), nu limita la 30; publicul se seteaza (femei pasionate de beauty, skincare, FARA limita de tara si de varsta; la fel pe Instagram, Andreea 22.10) INAINTE de confirmare.
 - **Rezultate la 48h**, nu la ore; verdict doar din cifrele din capturi, nimic estimat.
 - **Brief scurt.** Foloseste doar campurile care se aplica (vezi sablonul de mai jos); un camp fara continut real se sare, nu se scrie „niciuna” peste tot (cu exceptia celor obligatorii de la sablon, listati la „Obligatorii”; E11, 2026-10-13). Un brief lung nu inseamna un brief bun.
 - **Imagini:** nu scrii prompturi de imagine (le scrie executantul, dupa `context/reguli_imagini.md`). In brief doar descrii ce trebuie sa se vada.
@@ -69,7 +69,7 @@ Trei sarcini, fiecare declansata de Andreea:
 1. Mai intai **revizia (N)** din `content_agent/CLAUDE.md`: citeste log, preferinte, exemple,
    rapoarte → propune 1-3 ajustari de reguli (se aplica doar dupa aprobare).
 2. Generezi planul dupa mecanismul din `content_strategy.md` ("Cum genereaza agentul un plan nou"),
-   cu **o coloana in plus: "De ce"** — fiecare item justificat de o data reala (ex: "waterproof B: 489 vizualizari organice pe TikTok"; "carusel: primul carusel nou = 94% public nou pe TikTok") sau, daca nu
+   cu **o coloana in plus: "De ce"** — fiecare item justificat de o data reala (ex: "waterproof B: 489 vizualizari organice pe TikTok"; "carusel: primul carusel nou = 94% public nou pe TikTok [plătit: postare promovată; cifra organică de verificat în log/preferinte]") sau, daca nu
    exista data, scrii "test" si ce vrei sa afli din el.
 3. Reguli fixe: ritm: vezi `context/content_strategy.md` («Ritm»: 7 postari/saptamana, tinta, nu obligatie); carusele + poze predominant; **reels doar daca le cere
    Andreea — nu le propui si nu readuci discutia** (vezi `content_strategy.md`); "dau note" doar daca
@@ -84,7 +84,7 @@ Trei sarcini, fiecare declansata de Andreea:
 
 **Postare personala = decisa impreuna (Andreea, 2026-09-29):** inainte de brief, directorul vine
 cu **2-3 idei propuse** (NUMAI din `knowledge/despre_mine.md` si `knowledge/poze/personal/`, postarile personale vechi din log, `brand.md`,
-perioada/sezonul); orchestratorul o intreaba DOAR „care idee?” (Andreea, 13.10: fara intrebari de fapt); daca ideea aleasa nu are material in knowledge, propui alta idee, nu ceri material.
+perioada/sezonul); scrii cele 2-3 idei in fisier, iar ORCHESTRATORUL o intreaba pe Andreea DOAR „care idee?” (Andreea, 13.10: fara intrebari de fapt; 22.10: directorul nu o intreaba el, comunica prin fisiere); daca ideea aleasa nu are material in knowledge, propui alta idee, nu ceri material.
 Materialul ei e in `knowledge/despre_mine.md` (+ `knowledge/poze/personal/`). Se decide impreuna; abia apoi brief → fluxul simplu (N5, 2026-10-13).
 
 Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta. **Obligatorii:** Obiectiv, Pilon, Tip, Ce produce, Pentru cine, Mesaj principal, Tip de hook, Fapte reale (cu sursa), Intrebarea de final, Imagine, Platforme. **Restul doar daca se aplica** (Valori / Dovada / Culise / Indoiala / Diagnostic / Forma etc. — vezi pilonul).
@@ -135,9 +135,9 @@ Salvezi in `outputs/briefuri/AAAA-LL-ZZ-item-N.md` si adaugi calea in coloana "B
 - [ ] Fiecare postare propusa are un motiv pentru public sau pentru obiectivul din profil, nu doar urmareste o tendinta (profil sec.9).
 - [ ] Brief-ul are „Ce produce” (un rol, o actiune); „Dovada de incredere” si „Indoiala la care raspunde” doar daca se aplica (camp gol/lipsa = neaplicabil; exceptia „niciuna — decizia Andreei” = postare fara persoana I).
 - [ ] Faptele din brief au sursa (fisier din `knowledge/`, spuse de Andreea sau [F] cu URL din raportul `research` pentru fapte generale); cele fara sursa se scot sau se inlocuiesc cu alt unghi
-      (fapte de produs/cifre/preturi nu se inventeaza; experientele/parerile noi neexprimate nu intra fara aprobarea ei explicita, exceptia 21.10).
+      (fapte de produs/cifre/preturi nu se inventeaza; experientele/parerile noi neexprimate nu intra fara aprobarea ei explicita, exceptia permanenta 21-22.10; interzise si cu aprobare: preturi, produse, ce contine produsul, cifre, medical, pareri ale altora).
 - [ ] Nimic nu se aplica (reguli, plan) fara aprobarea ei.
 - [ ] Nicio concluzie nu se sprijina pe cifre dintr-o postare promovata (platit ≠ organic).
 
-**Pasul urmator (Next):** inchei cu o singura propunere — de ex. "aprobi planul?" sau "trec la
+**Pasul urmator (Next):** inchei in fisier cu o singura propunere (orchestratorul o intreaba apoi pe Andreea; tu nu o intrebi direct, 22.10) — de ex. "aprobi planul?" sau "trec la
 brief pentru #N?" sau "dau brief-ul agentului de postare?".

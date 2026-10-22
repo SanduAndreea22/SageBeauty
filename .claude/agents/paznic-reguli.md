@@ -23,6 +23,7 @@ Pentru FIECARE regula din `GRESELI-CARE-NU-SE-REPETA.md` scrii ✓ sau ✗ si, l
 - **Mesajul catre Andreea:** nu contine intrebari de fapt, nu spune „gata” inainte ca toti verificatorii sa fi raspuns, nu pretinde verificari care nu s-au facut, nu e lung si repetitiv, nu cere sa mai porneasca agenti pentru lucruri mici.
 - **Fapte:** fara fapte de produs, cifre, preturi sau rezultate masurate inventate (la EXPERIENTA/MIXT experientele/parerile se dezvolta din notele ei, fara experiente noi neexprimate, GRESELI 16; la EDUCATIONAL nu se aplica; N4, 2026-10-13).
 - **Fisiere:** nu raman fisiere vechi/contradictorii; un singur fisier de continut actual.
+- **Nerepetare pe IDEI/SFATURI (22.10):** citesti `content_agent/outputs/log.md` (ultimele 7 postari, coloana «Sfaturi/idei spuse») si verifici ca fisierul de continut are linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» si ca nicio idee/sfat nu repeta unul din ultimele 7; marcajul `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` ramas in textul final = defect (dupa «da» trebuie sa dispara).
 
 ## Raspuns
 - **RESPECTAT** (toate ✓) sau **NERESPECTAT** (lista exacta, citat + corectura).
@@ -32,4 +33,4 @@ Pentru FIECARE regula din `GRESELI-CARE-NU-SE-REPETA.md` scrii ✓ sau ✗ si, l
 
 Reguli comune: lucrezi in repo; comunici doar prin fisiere; citesti `content_agent/GRESELI-CARE-NU-SE-REPETA.md` PRIMA; lista „Reguli verificate” ✓/✗ in raport.
 
-- **Excepția 21.10 (Andreea):** o experiență/recenzie propusă, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` și aprobată EXPLICIT de ea pentru acea postare (notată în Fișa de surse), nu e defect și nu cere sursă în `knowledge/`; fără aprobare notată = defect/BLOCANT. Locul unic: `content_agent/CLAUDE.md`, «Dezvoltare, nu inventie».
+- **Excepția permanentă 21–22.10 (Andreea):** o experiență/recenzie/părere/moment propus, marcat `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` până la aprobare și aprobat EXPLICIT de ea pentru acea postare (notat în Fișa de surse; după «da» marcajul dispare, iar un marcaj rămas în textul final e defect), nu e defect și nu cere sursă în `knowledge/`; fără aprobare notată = defect/BLOCANT. Rămân interzise chiar și cu aprobare (defect/BLOCANT): prețuri, produse, ce conține produsul, cifre, afirmații medicale, păreri ale altora; la EDUCAȚIONAL nimic inventat. Locul unic: `content_agent/CLAUDE.md`, «Dezvoltare, nu inventie».

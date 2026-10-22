@@ -12,7 +12,7 @@
   - postări personale, ocazional.
 
 ## 2. Publicul (Andreea, 06.10)
-- **Public principal:** „Femei 18–34 din România și Moldova, interesate de beauty și makeup. Nu exclud alte categorii, dar acesta este publicul principal pe care îl urmăresc.”
+- **Public principal:** „Femei pasionate de beauty și skincare, fără limită de țară sau de vârstă” (Andreea, 22.10; înlocuiește «femei 18–34 din România și Moldova», care rămâne doar ca date măsurate din statistici, nu ca țintă).
 - **Ce caută publicul la ea:** „păreri sincere, review-uri, comparații și recomandări bazate pe experiența mea reală cu produsele. Vreau să fie conținut de beauty care se simte personal, nu reclamă.”
 
 ## 3. Obiective și indicatori
@@ -57,10 +57,10 @@
 
 ## 9. Ce nu vrea (Andreea, 06.10)
 - conținut care pare reclamă; ton corporatist;
-- experiențe sau rezultate inventate care **nu au fost aprobate de Andreea** (și texte artificiale). Precizare (Andreea, 06.10; actualizată 13.10): opiniile dezvoltate din notele ei merg fără marcaj; o experiență sau recenzie nouă pe care nu a spus-o poate fi doar PROPUSĂ, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, și intră în postare numai după aprobarea ei explicită, postare cu postare (Andreea, 21.10; aliniat la `CLAUDE.md`, «Dezvoltare, nu inventie»; provizoriu 2 săptămâni, până la 04.11.2026: doar text în vocea ei despre propria experiență/recenzie; nu testimoniale ale altora, nu înainte/după, nu pilonul Dovadă, nu EDUCAȚIONAL decât la cererea ei). Fapte despre produse, piele, cifre, prețuri și afirmații medicale nu se inventează deloc, nici cu aprobare.
+- experiențe sau rezultate inventate care **nu au fost aprobate de Andreea** (și texte artificiale). Precizare (Andreea, 06.10; actualizată 13.10): opiniile dezvoltate din notele ei merg fără marcaj; o experiență sau recenzie nouă pe care nu a spus-o poate fi doar PROPUSĂ, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, și intră în postare numai după aprobarea ei explicită, postare cu postare (Andreea, 21–22.10; excepție permanentă; domeniu și limite: `CLAUDE.md`, «Dezvoltare, nu inventie»). Prețuri, produse, ce conține produsul, cifre, afirmații medicale și păreri ale altora nu se inventează deloc, nici cu aprobare.
 - postări făcute doar pentru algoritm;
 - before/after senzaționalist;
-- afirmații medicale fără bază.
+- afirmații medicale (Andreea, 22.10: interzise cu totul, nu doar „fără bază”).
 - Ce vrea în schimb: „să pară personal, sincer și natural.”
 
 ## 10. Neclar / de completat

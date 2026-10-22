@@ -7,7 +7,9 @@
 |---|---|---|---|
 | Scrie continutul (text, prompturi, script) | Claude Code, pe acest repo | agentul | citeste `context/`, `knowledge/`, `prompts/` direct din fisiere |
 | Genereaza imaginile | ChatGPT (generator de imagine) | Andreea | **un prompt = o cerere = o imagine** — mai multe deodata dau colaj; redă bine textul cu diacritice |
-| Corecteaza o imagine cu greseli | ChatGPT, **prompt COMPLET din nou** + linia „pe [produs] trebuie sa scrie exact …” (NU editare/corectura — regula Andreei 2026-09-29) | Andreea | vezi `context/reguli_imagini.md` §4 |
+| Corecteaza o imagine cu greseli | ChatGPT, **prompt COMPLET din nou** + linia „pe [produs] trebuie sa scrie exact …” (NU editare/corectura prin ChatGPT — regula Andreei 2026-09-29; exceptie: retusul local de o litera, vezi urmatorul rand) | Andreea | vezi `context/reguli_imagini.md` §4 |
+| Retus local de o litera/un diacritic (Andreea, 22.10) | PIL (Python), originalul pastrat langa imaginea retusata, apoi `verificator-imagini` reverifica pe decupaj marit | orchestratorul | `context/reguli_imagini.md` §4; nu e Canva si nu e «editare» |
+| Decupaje marite ≥2x ale textelor de pe imagini (Andreea, 22.10) | PIL (Python) | orchestratorul pregateste, `verificator-imagini` verifica | `context/reguli_imagini.md` §5 |
 | Text pe imagine | ChatGPT (textul in prompt) | Andreea | **fara Canva** (Andreea, 2026-09-29: „fara Canva!!!”); poza reala cu produse nu se posteaza (2026-10-04; exceptie: poza reala fara produs, `reguli_imagini.md` §1) |
 | Imagini cu produsele ei reale (exceptie: comanda `/lifestyleshot`, fara prompt scris, la alegerea Andreei — `reguli_imagini.md` §7) | ChatGPT, cu poza ei reala incarcata ca REFERINTA; imaginea postata e cea generata | Andreea (doar copy-paste) | metoda standard: `context/reguli_imagini.md` §2B; agentul livreaza mereu prompt complet (2026-09-24) |
 | Cautare web (fapte publice, tendinte, conturi de referinta) | WebSearch/WebFetch | `research`, la cererea orchestratorului | rezultat in `outputs/rapoarte/`; executantii nu cauta pe web, faptele publice le aduce `research`; unele site-uri sunt blocate de proxy |

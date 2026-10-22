@@ -21,7 +21,7 @@ vizual real: fata, piele, produs, textura sau o mana care aplica ceva.
 3. **Compozitie diferita pe fiecare slide.** Rotesti intre: prim-plan pe fata, macro pe textura,
    produs pe masa/blat (flat lay sau unghi 45°), comparatie in doua parti (split), mana in actiune
    (aplica, intinde, tapoteaza). Nu repeti acelasi aranjament de doua ori la rand in acelasi set.
-4. **Textul ocupa maximum o treime din imagine si sta peste ea**, nu in locul ei — intr-o zona
+4. **Textul tinteste o treime din imagine (Andreea, 22.10: tinta, nu limita; daca prin scurtare se pierde sensul, textul ramane intreg, cu litere mari si clare, iar imaginea se aseaza in jurul lui; se verifica doar lizibilitatea pe telefon) si sta peste ea**, nu in locul ei — intr-o zona
    linistita a pozei (fundal, umar, blat), cu contrast suficient (umbra fina sau banda
    semitransparenta in culoarea paletei, nu casete opace mari).
 5. **Lumina naturala, aspect de viata reala — nu de reclama; temperatura luminii (calda, neutra sau rece) se alege dupa idee, nu e obligatorie (N1, 2026-10-13).** Lumina de fereastra,

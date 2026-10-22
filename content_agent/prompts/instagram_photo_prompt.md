@@ -13,13 +13,11 @@
 >   două stări (ex. „dimineața / la prânz”), un obiect simbolic — dar **legat direct de mesajul postării**, nu o acțiune ciudată.
 > - **Specific, nu general:** poza arată situația exactă din brief (fondul topit pe zona T, pudra doar pe frunte), nu „o fată
 >   frumoasă cu machiaj”. Un singur mesaj pe imagine.
-> - **Text pe poză = hook-ul ales** (regulile de alegere din `tone_of_voice.md`: se înțelege fără context, detaliu concret, fără număr fix de cuvinte).
 > - **Încredere:** când brief-ul are „Dovada de încredere”, poza o arată dacă se poate (produsul ei real, pielea ei reală, cifra ei).
 > - **Transformare / înainte-după** doar cu un înainte/după real al ei — altfel nu se face.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea finala intra in ele), 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
-> fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
+> Titlul si caption-ul de **TikTok** si caption-ul de **Instagram feed** le scrie `agent-postare` / `agent-carusel` la continutul principal; tu NU livrezi varianta TikTok (22.10). **Nu mai livrezi:** "Varianta
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
 
@@ -139,7 +137,7 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 
 ## Dupa livrare
 
-Salveaza promptul in `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul; **orchestratorul** adauga randul in `content_agent/outputs/log.md` (Status: draft; tip: poza, categoria din `content_strategy.md`, ideea centrala, calea fisierului). Daca ideea a venit din `plan_continut.md`, orchestratorul marcheaza itemul respectiv "facut" acolo.
+Salveaza promptul in `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul. In fisierul tau scrii la final linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» (22.10; ideile si sfaturile din acest continut, ca sa se poata compara cu ultimele 7 postari). Dupa aceea **orchestratorul** adauga randul in `content_agent/outputs/log.md` (Status: draft; tip: poza, categoria din `content_strategy.md`, ideea centrala, calea fisierului). Daca ideea a venit din `plan_continut.md`, orchestratorul marcheaza itemul respectiv "facut" acolo.
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
 exemplu varianta TikTok / un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan). Nu mai multe optiuni, una.

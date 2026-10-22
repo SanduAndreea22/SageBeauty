@@ -15,8 +15,7 @@
 > Sursa: `knowledge/curs/notite.md`. Regula „nimic inventat” rămâne mai presus de orice formulă.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea finala intra in ele), 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
-> fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
+> Titlul si caption-ul de **TikTok** si caption-ul de **Instagram feed** le scrie `agent-postare` / `agent-carusel` la continutul principal; tu NU livrezi varianta TikTok (22.10). **Nu mai livrezi:** "Varianta
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
 
@@ -117,12 +116,12 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 
 ## Dupa livrare
 
-Salveaza setul in `content_agent/outputs/stories/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul; orchestratorul adauga un rand in
+Salveaza setul in `content_agent/outputs/stories/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul. In fisierul tau scrii la final linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» (22.10; ideile si sfaturile din acest continut, ca sa se poata compara cu ultimele 7 postari). Dupa aceea orchestratorul adauga un rand in
 `content_agent/outputs/log.md` (Status: draft; tip: stories, aceeasi categorie ca si continutul sursa, ideea
 centrala + tipul de sticker, calea fisierului). Stories **nu** marcheaza itemi din
 `plan_continut.md` — planul acopera doar postarile din feed.
 
-Daca Andreea da feedback de stil despre Stories, adauga un rand in `content_agent/context/preferinte.md`.
+Daca Andreea da feedback de stil despre Stories, noteaza-l in fisierul tau (nu scrii in `preferinte.md`: jurnalul il tine doar orchestratorul, cu data — 22.10).
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
 exemplu varianta TikTok / un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan). Nu mai multe optiuni, una.

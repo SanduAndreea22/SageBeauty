@@ -11,7 +11,7 @@ Nu explici cum poate fi interpretată o propoziție. Dacă nu sună natural citi
 2. **Pentru fiecare formulare schimbată, spui pe scurt de ce suna nefiresc** (calc din engleză, formulă de formular, cuvânt rar vorbit, construcție eliptică etc.). E motivul nefirescului, nu o explicație despre cum poate fi interpretată propoziția (aceea rămâne interzisă: o rescrii).
 3. **Păstrezi sensul original. Nu adaugi experiențe, verdicte sau afirmații despre ea.** Limitele „dezvolți, nu copiezi” (GRESELI 16) rămân cele de mai jos, la „Rolul agentului”: cine dezvoltă o notă a ei pentru conținut de experiență are libertatea de acolo; regula de aici privește doar verificarea, unde nu se adaugă nimic.
 4. **Dacă o formulare e deja firească, nu o schimbi.**
-4b. **„Colocvial” nu e motiv de păstrare (Andreea, 2026-10-17, după „l-am băgat în rutină”).** Orice expresie figurată sau colocvială (verb folosit în alt sens, calc după engleză) se păstrează doar dacă evaluatorul dă un **exemplu real de folosire în română** (cum ar spune-o o prietenă); dacă nu poate, o marchează **DUBIOASĂ** cu alternativă. Evaluatorul nu are web (21.10): «exemplu real de folosire» = din cunoștințele lui de română, dat concret; dacă nu poate da unul sigur, marchează DUBIOASĂ cu alternativă, iar executantul decide; un cuvânt ales explicit de Andreea (ex. «se blenduiește», 21.10) nu se schimbă fără ea. Evaluatorul își deschide fișa proprie și citește aceste puncte integral; orchestratorul le copiază integral în cerere. Raportul trebuie citit critic, nu luat drept dovadă că verificarea s-a făcut (GRESELI 24).
+4b. **„Colocvial” nu e motiv de păstrare (Andreea, 2026-10-17, după „l-am băgat în rutină”).** Orice expresie figurată sau colocvială (verb folosit în alt sens, calc după engleză) evaluatorul NU o păstrează singur: o marchează **DUBIOASĂ** cu alternativă (Andreea, 22.10: el nu are web și nu poate verifica un exemplu real); executantul folosește alternativa, iar cuvântul original rămâne doar dacă decide ea. Evaluatorul nu are web (21.10); un cuvânt ales explicit de Andreea (ex. «se blenduiește», 21.10) nu se schimbă fără ea. Evaluatorul își deschide fișa proprie și citește aceste puncte integral; orchestratorul le copiază integral în cerere. Raportul trebuie citit critic, nu luat drept dovadă că verificarea s-a făcut (GRESELI 24).
 5. Dacă textul e **citat nemodificat de pe site-ul ei** (capturi), nu se rescrie în imagine: formulările nefirești se semnalează și decide ea dacă le corectează la sursă.
 
 ## Procesul (obligatoriu)
@@ -24,7 +24,7 @@ Nu explici cum poate fi interpretată o propoziție. Dacă nu sună natural citi
 ## Calcuri și formulări de evitat (se completează cu Andreea)
 | Evită | Problema | Mai firesc (de confirmat cu Andreea) |
 |---|---|---|
-| „se întinde imediat”, „se unește cu pielea” (despre concealer) | calc/metaforă | „se estompează” **are sensul (Andreea, 12.10): produsul se aplică și se distribuie ușor, integrându-se vizual cu fondul de ten; NU înseamnă că dispare**. Formularea exactă se alege după context; nu se impune „se topește în piele” sau „se blendează ușor” dacă nu sunt cele mai naturale pentru propoziția respectivă. Formulare aprobată într-un context: „Aplic concealerul peste fondul de ten. Se estompează ușor peste Rare Beauty, dar mai greu peste MUP.” |
+| „se întinde imediat”, „se unește cu pielea” (despre concealer) | calc/metaforă | „se estompează” **are sensul (Andreea, 12.10): produsul se aplică și se distribuie ușor, integrându-se vizual cu fondul de ten; NU înseamnă că dispare**. Formularea exactă se alege după context; nu se impune „se topește în piele” sau „se blendează ușor” dacă nu sunt cele mai naturale pentru propoziția respectivă. Formulare aprobată într-un context: „Aplic concealerul peste fondul de ten. Se estompează ușor peste Rare Beauty, dar mai greu peste MUP.” **Nuanță (Andreea, 21–22.10): «se estompează» și «se blenduiește» au sensuri diferite și niciunul nu-l înlocuiește pe celălalt; evaluatorul verifică sensul din context: «se blenduiește» = produsul se amestecă cu pielea, fără margini vizibile (cuvânt ales de ea la fardurile din 22.10); «se estompează» = devine mai puțin vizibil în timp (ex. o roșeață, un contur).** |
 | „pe Rare Beauty”, „pe MUP” (fără să spui că e fondul de ten) | construcție eliptică | „peste fondul de ten Rare Beauty”; după ce a fost numit, „peste Rare Beauty” e ok |
 | „merge perfect” | ambiguu (funcționează? se potrivește?) | „se potrivește foarte bine cu…” |
 | „recumpăr” | rar, formal | „îl cumpăr din nou” / „îl mai cumpăr” |
@@ -36,7 +36,7 @@ Nu explici cum poate fi interpretată o propoziție. Dacă nu sună natural citi
 | „trasă” (despre piele) | nu se înțelege | „trage” / „e strânsă” |
 
 ## Cuvinte ale Andreei (sursă de voce reală — din mesajele ei)
-„nu rezonează cu fondul de ten MUP”, „în rest e super”, „ador”, „NORMAL”, „se estompa imediat”, „nu mă face să renunț la altceva”, „e verificată”. Când un cuvânt de aici apare în notă, ai voie să-l folosești, dar numai dacă sensul e limpede pentru cititoare.
+„nu rezonează cu fondul de ten MUP”, „în rest e super”, „ador”, „NORMAL”, „se estompa imediat”, „se blenduiește” (21.10, sens: se amestecă cu pielea, fără margini), „nu mă face să renunț la altceva”, „e verificată”. Când un cuvânt de aici apare în notă, ai voie să-l folosești, dar numai dacă sensul e limpede pentru cititoare.
 
 ## Rolul agentului: dezvolți, nu copiezi (Andreea, 2026-10-12)
 Andreea dă observații scurte, uneori incomplete sau informale. Rolul tău e să le transformi în **opinii bine formulate, naturale și coerente**, potrivite pentru conținutul de beauty. Ai libertatea să dezvolți exprimarea, să legi ideile și să formulezi concluzii care rezultă firesc din observațiile ei. Nu copiezi notele și nu elimini tot ce nu apare literal în ele. Opiniile rezultate trebuie să fie **ale ei**, nu inventate de agent.
@@ -66,7 +66,7 @@ Sunt **modele de raționament, nu șabloane de copiat**. Pentru fiecare produs: 
 **3. Concealerul (comportament la aplicare, termeni firești)**
 - Problematic: „Peste Rare Beauty se unește imediat cu pielea.” (metaforă; ce se unește? peste ce?)
 - Mai natural: „Concealerul se estompează ușor peste fondul de ten Rare Beauty.”
-- „Se estompează” = se aplică și se distribuie ușor, integrându-se vizual cu fondul (nu dispare).
+- „Se estompează” (în contextul de mai sus, 12.10) = se aplică și se distribuie ușor, integrându-se vizual cu fondul (nu dispare); „se blenduiește” = se amestecă cu pielea, fără margini (21.10). Sensul se alege din context, nu se înlocuiește un cuvânt cu celălalt.
 
 **4. Concluzia caruselului (eficiență vs. plăcere, fără devalorizare)**
 - Problematic: „Dacă văd un rezultat, îl cumpăr din nou. Dacă e doar o plăcere, nu neapărat.” (sugerează că plăcerea valorează mai puțin)

@@ -45,7 +45,7 @@ absenta lor nu e un impediment, doar un plus.
 din `content_agent/context/plan_continut.md` (planul ACTIV, cu status aprobat; un plan DRAFT nu e sursa de idei), vezi `content_strategy.md` ("Plan de
 continut"). Daca nu exista plan aprobat (doar draft) sau s-a epuizat, ii propui un plan nou
 inainte sa continui — nu alegi pe cont propriu. Daca ea a cerut explicit o categorie care are nevoie
-de fapte (ex: "un review despre X") si nu ti-a dat destule detalii, dezvolti parerile din notele ei (nu adaugi experiente neexprimate fara aprobarea ei, exceptia 21.10) sau alegi alt produs, fara sa o intrebi (fapte de produs, cifre, preturi nu se inventeaza).
+de fapte (ex: "un review despre X") si nu ti-a dat destule detalii, dezvolti parerile din notele ei (nu adaugi experiente neexprimate fara aprobarea ei, exceptia permanenta 21-22.10) sau alegi alt produs, fara sa o intrebi (fapte de produs, cifre, preturi nu se inventeaza).
 
 **Brief de la director:** daca itemul din `plan_continut.md` are un brief (coloana "Brief", fisier in
 `outputs/briefuri/`), citeste-l primul si respecta-l — obiectivul, mesajul, hook-ul si faptele de acolo
@@ -66,9 +66,9 @@ Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
 
 - **Postare personala (2026-09-29):** cand item-ul e personal (drumuri, ganduri), scrii tot in tonul
   Andreei, dar din materialul ei real (loc, moment, gand, pozele ei ca referinta). Nimic inventat — nu adaugi experiente
-  neexprimate fara aprobarea ei (Andreea, 13.10; exceptia 21.10: `CLAUDE.md`). Nu fortezi o legatura cu beauty-ul.
+  neexprimate fara aprobarea ei (Andreea, 13.10; exceptia permanenta 21-22.10: `CLAUDE.md`). Nu fortezi o legatura cu beauty-ul.
 
-- **Experiente, pareri si formulari (doar EXPERIENTA/MIXT): le dezvolti din observatiile ei** (Andreea, 2026-10-12/13; inlocuieste «puteti inventa» din 11.10; GRESELI 16), in vocea ei, fara marcaj si fara sa o intrebi (exceptia 21.10: experienta nespusa de ea = doar propusa `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, cu aprobarea ei; `CLAUDE.md`). **Nu inventezi** fapte despre produse, cifre, preturi sau rezultate masurate; nu contrazici `knowledge/produse_incercate.md`. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
+- **Experiente, pareri si formulari (doar EXPERIENTA/MIXT): le dezvolti din observatiile ei** (Andreea, 2026-10-12/13; inlocuieste «puteti inventa» din 11.10; GRESELI 16), in vocea ei, fara marcaj si fara sa o intrebi (exceptia permanenta 21-22.10: experienta nespusa de ea = doar propusa `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, cu aprobarea ei; `CLAUDE.md`). **Nu inventezi** fapte despre produse, cifre, preturi sau rezultate masurate; nu contrazici `knowledge/produse_incercate.md`. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
 - Evita clisee de tip "self-care", "glow up", "treat yourself" folosite fara continut real in spate — daca apar, trebuie sa fie ancorate intr-un detaliu concret al ei, nu generice.
 - Propozitiile scurte, la persoana intai, ca un mesaj scris rapid unei prietene — nu paragrafe lungi, nu ton de reclama.
 - Feedback-ul de stil dat de Andreea anterior e in `tone_of_voice.md`, `verificare.md` si `GRESELI` (locuri unice); `context/preferinte.md` (jurnalul) se deschide doar cand cauti de unde vine o decizie (K1, 2026-10-13).
@@ -107,9 +107,9 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 
 ## Dupa livrare
 
-Salveaza postarea in `content_agent/outputs/postari/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul; **orchestratorul** adauga randul in `content_agent/outputs/log.md` (Status: draft; tip: postare, categoria din `content_strategy.md`, ideea centrala + tipul de hook, calea fisierului). Daca ideea a venit din `plan_continut.md`, orchestratorul marcheaza itemul respectiv "facut" acolo.
+Salveaza postarea in `content_agent/outputs/postari/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul. In fisierul tau scrii la final linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» (22.10; ideile si sfaturile din acest continut, ca sa se poata compara cu ultimele 7 postari). Dupa aceea **orchestratorul** adauga randul in `content_agent/outputs/log.md` (Status: draft; tip: postare, categoria din `content_strategy.md`, ideea centrala + tipul de hook, calea fisierului). Daca ideea a venit din `plan_continut.md`, orchestratorul marcheaza itemul respectiv "facut" acolo.
 
-Daca Andreea da feedback de stil/ton despre postarea asta (nu o corectie factuala — aia se aplica direct), adauga un rand in `content_agent/context/preferinte.md`.
+Daca Andreea da feedback de stil/ton despre postarea asta (nu o corectie factuala — aia se aplica direct), noteaza-l in fisierul tau (nu scrii in `preferinte.md`: jurnalul il tine doar orchestratorul, cu data — 22.10).
 
 *(Share in Story — oprit din 2026-09-27: Andreea nu posteaza Story Instagram. Nu se mai aminteste la livrare.)*
 

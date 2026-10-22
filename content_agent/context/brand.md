@@ -26,7 +26,7 @@
   `agent-postare` le scrie (decizia Andreei 19–20.10: orchestratorul nu scrie textele; inlocuieste K4), trec prin fluxul simplu (evaluator, corector, paznic) cu avizul directorului, ca orice postare (N5, 2026-10-13).
   **Se decide impreuna:** directorul vine cu 2-3 idei, iar orchestratorul o intreaba „care idee?”; alege ea (sau vine cu a ei).
   **Faptele vin doar de la ea:** unde a fost, ce a simtit/gandit, pozele ei reale (referinta pentru
-  ChatGPT; o poza reala fara produs, loc/moment, se poate posta ca atare — `reguli_imagini.md` §1). Agentul nu inventeaza calatorii, momente sau ganduri; experientele noi neexprimate de ea nu intra fara aprobarea ei (Andreea, 13.10; exceptia 21.10: `CLAUDE.md`); opiniile dezvoltate din notele ei merg fara marcaj.
+  ChatGPT; o poza reala fara produs, loc/moment, se poate posta ca atare — `reguli_imagini.md` §1). Agentul nu inventeaza calatorii, momente sau ganduri; experientele noi neexprimate de ea nu intra fara aprobarea ei (Andreea, 13.10; exceptia permanenta 21-22.10: `CLAUDE.md`); opiniile dezvoltate din notele ei merg fara marcaj.
   Postarile personale nu se "corecteaza" spre beauty si nu sunt tratate ca abateri de la strategie.
 - Ritmul de postari (vezi `content_strategy.md`, «Ritm») e o tinta, nu o obligatie: contul nu e un job. Cand Andreea nu are
   timp sau chef, nu se insista si nu se face presiune.

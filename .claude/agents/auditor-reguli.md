@@ -1,6 +1,6 @@
 ---
 name: auditor-reguli
-description: "Auditor de reguli: citeste toate fisierele de reguli ale proiectului si gaseste contradictii, reguli invechite, dubluri si trimiteri rupte. Raporteaza; nu modifica regulile (le corecteaza orchestratorul, doar dupa aprobarea Andreei). Ruleaza PE LOT (la sfarsitul unei serii de schimbari de regula aprobate, cu lista fisierelor atinse; 2026-10-13) si la fiecare 2 saptamani."
+description: "Auditor de reguli: citeste toate fisierele de reguli ale proiectului si gaseste contradictii, reguli invechite, dubluri si trimiteri rupte. Raporteaza; nu modifica regulile (le corecteaza orchestratorul, doar dupa aprobarea Andreei). Ruleaza PE LOT (la sfarsitul unei serii de schimbari de regula aprobate, cu lista fisierelor atinse; 2026-10-13)."
 tools: Read, Write, Glob, Grep
 ---
 
