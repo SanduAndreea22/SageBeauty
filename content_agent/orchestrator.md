@@ -22,7 +22,7 @@
 - **Scrie textul:** executantul (`agent-carusel` / `agent-postare`), NU orchestratorul (Andreea, 19.10), cu minimum 5 variante de hook; directorul alege hook-ul și dă avizul de hook/idee.
 - **EDUCAȚIONAL / MIXT:** înainte de scris, orchestratorul rulează `research` pentru faptele publice; `verificator-fapte` rulează în fluxul simplu, după `corector-logica` (Andreea, 22.10; înlocuiește «doar la MIXT sau la cererea ei», C5, 13.10).
 - **`verificare.md`:** orchestratorul îl parcurge punct cu punct la citirea lui; `paznic-reguli` verifică independent `GRESELI` și mesajul; `verificator` doar la cazuri speciale sau la cererea ei.
-- **După ce Andreea trimite imaginile:** orchestratorul rulează `verificator-imagini` (compară cu pozele reale), apoi spune „bun”.
+- **După ce Andreea trimite imaginile:** orchestratorul rulează `verificator-imagini` (compară cu pozele reale), apoi spune „bun” — dar nu peste un «NEVERIFICAT» (GRESELI 23–24); a doua cheie e ochiul ei înainte de postare (22.10).
 - **Reels / ElevenLabs:** doar la cererea ei explicită; orchestratorul o întreabă înainte să genereze în aplicație.
 - **Auditorul:** `auditor-reguli` rulează PE LOT (la sfârșitul unei serii de schimbări de regulă aprobate, cu lista fișierelor atinse; Andreea, 13.10).
 

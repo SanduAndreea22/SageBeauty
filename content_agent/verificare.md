@@ -141,7 +141,7 @@ Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa t
 - [ ] *(in fluxul simplu, dupa `corector-logica`, 22.10; `CLAUDE.md`, sectiunea „Echipa ca agenti separati”)* **`verificator-fapte` a raspuns CORECT** (produse, nuante, numere, coerenta intre slide-uri/caption/alt text/TikTok) inainte de aviz.
 - [ ] **`verificator-imagini`** a comparat imaginile generate cu pozele reale (cand exista imagini) inainte sa se spuna „bun”.
 
-- [ ] **Verificatorul independent ruleaza inainte ca Andreea sa vada continutul.** *(2026-09-25: poza #5 si Stories B livrate fara verificator → review RESPINS dupa livrare.)*
+- [ ] **`paznic-reguli` (sau `verificator`, in cazuri speciale) ruleaza inainte ca Andreea sa vada continutul.** *(2026-09-25: poza #5 si Stories B livrate fara verificator → review RESPINS dupa livrare.)*
 
 - [ ] Ideea vine din `context/plan_continut.md` (planul activ aprobat, sau a dat-o Andreea explicit).
 - [ ] Dupa livrare: salvat in `outputs/`, rand in `outputs/log.md` cu **Status: draft** (+ «Sfaturi/idei spuse», 3–5 cuvinte-cheie, scrise de executant), item marcat "facut" in plan.
