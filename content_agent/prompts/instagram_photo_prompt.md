@@ -127,7 +127,7 @@ TEXT SCURT PENTRU DESCRIERE (cand posteaza doar poza, fara sa ceara o postare co
 [2-4 propozitii simple (vezi `tone_of_voice.md`, „Caption IG”), in vocea ei — ton `tone_of_voice.md` — legate de idee. Nu e caption complet
 de tip Agent 2 (fara intrebare structurata la final, fara hashtag-uri pe rand separat) — doar ceva de pus
 la descriere ca poza sa nu ramana fara nimic scris. Poate include 2-3 hashtag-uri (niciodata peste 5, limita Instagram) la final daca se
-potrivesc natural, nu obligatoriu. Experiente/pareri in descriere: dezvolti din notele ei; o experienta nespusa de ea = doar PROPUSA, marcata `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` (exceptie permanenta 21–22.10; interzise si cu aprobare: preturi, produse, ce contine produsul, cifre, afirmatii medicale, pareri ale altora; `CLAUDE.md`, «Dezvoltare, nu inventie»).]
+potrivesc natural, nu obligatoriu. Experiente/pareri in descriere: dezvolti din notele ei; o experienta nespusa de ea = doar PROPUSA, marcata `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` (exceptie permanenta 21–22.10; interzise si cu aprobare: preturi, produse, ce contine produsul, cifre, afirmatii medicale, pareri ale altora; `content_agent/REGULI-COMUNE.md`, sectiunea 1).]
 ```
 
 ## Inainte de livrare — verificare (obligatoriu)

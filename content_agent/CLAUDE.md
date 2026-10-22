@@ -4,7 +4,7 @@
 
 > **CITEȘTE PRIMA: `GRESELI-CARE-NU-SE-REPETA.md`** (reguli scurte ale Andreei, citite de toți agenții).
 
-> **Ordinea unică de citire (E10, 2026-10-13):** 1. `GRESELI-CARE-NU-SE-REPETA.md` → 2. acest fișier → 3. profilul strategic `context/instagram_brand_strategy_profile.md` → 4. restul (brand, audience, tone_of_voice, limba_romana_beauty; `knowledge/` după tipul conținutului). Orice alt „citește primul” din fișe și prompturi înseamnă „în ordinea de aici”.
+> **Ordinea unică de citire (E10, 2026-10-13; 22.10: + REGULI-COMUNE):** 1. `GRESELI-CARE-NU-SE-REPETA.md` → 2. `REGULI-COMUNE.md` (ce se inventează, platforme, public, citire integrală; citit de toți agenții) → 3. acest fișier → 4. profilul strategic `context/instagram_brand_strategy_profile.md` → 5. restul (brand, audience, tone_of_voice, limba_romana_beauty; `knowledge/` după tipul conținutului). Orice alt „citește primul” din fișe și prompturi înseamnă „în ordinea de aici”.
 
 > **Cum se folosește de fapt:** vezi `prompts/README.md`. Mod principal — direct într-o conversație
 > Claude Code pe acest repo: ceri conținutul, Claude citește `context/`, `knowledge/` și fișierul
@@ -59,12 +59,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 - **Ideea vine din planul aprobat, nu se alege liber la fiecare cerere.** Cand Andreea nu da o idee
   explicita (si planul NU e pe pauza), iei urmatorul item "de facut" din `context/plan_continut.md` — vezi
   `context/content_strategy.md` ("Plan de continut"). Daca nu exista plan activ sau s-a epuizat, ii propui un plan nou (nu continui pe cont propriu).
-- **Dezvoltare, nu inventie (Andreea, 2026-10-12/13; inlocuieste «puteti inventa» din 2026-10-11) — LOC UNIC pentru inventare/dezvoltare:**
-  - **Dezvoltare (fara marcaj, fara intrebari):** la EXPERIENTA/MIXT dezvolti observatiile ei in vorbirea ei (ea a confirmat 13.10). Transformi observatiile scurte in opinii naturale si coerente, cu libertatea de a lega ideile, dar: nu schimbi sensul observatiei; nu adaugi experiente, motive de cumparare sau preferinte neexprimate si care nu rezulta rezonabil din context; nu transformi o observatie subiectiva in afirmatie obiectiva. Detalii: `context/limba_romana_beauty.md`. Andreea doar aproba ideile si genereaza pozele.
-  - **EXCEPTIE PERMANENTA (Andreea, 2026-10-21 «da vreau asa»; 22.10 «mereu, sa fie asa»; fara termen):** o experienta, o recenzie, o parere sau un moment din viata ei pe care ea NU le-a spus pot fi **PROPUSE** de agent, marcate `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` in fisier (distinct de `[DE APROBAT]` pentru melodie/alte note). Se aplica la **EXPERIENȚĂ, MIXT si postari personale**. Fara aprobarea ei EXPLICITA, postare cu postare, nu intra in nicio postare.
-  - **Cine intreaba:** ORCHESTRATORUL, singura intrebare permisa de acest fel, dupa hook si INAINTE de evaluator/corector/paznic si inainte ca ea sa genereze imaginile; aprobarea se noteaza in `preferinte.md` cu data si in Fisa de surse («experienta propusa, aprobata de Andreea, <data>»). Dupa «da» marcajul dispare; niciun marcaj nu ramane in textul final. Aprobarea acopera SENSUL propozitiei: o rescriere care pastreaza sensul nu cere intrebare noua, una care il schimba cere. «Nu» = executantul scoate/rescrie, fara sa conteze ca trecere in plus la limita de runde.
-  - **NICIODATA inventat, nici cu aprobare (Andreea, 22.10):** preturi; produse (ce produse exista sau ce a folosit ea); ce contine produsul (ingrediente, formula, beneficii pretinse); cifre si rezultate masurate; afirmatii medicale; pareri sau cuvinte INVENTATE puse in gura altor persoane (rezultatul real al altcuiva, dintr-un mesaj real cu acordul ei, sau un citat real gasit de `research` cu URL, atribuit autoarei lui si neprezentat ca experienta ei, sunt permise); «am folosit X o luna», cu X din `knowledge/`, e permis cu «da» (cifrele inventate despre produs raman interzise); pilonul Dovada tine de EDUCATIONAL, deci excepția nu se aplică acolo. **La EDUCATIONAL nu se inventeaza nimic** (doar cunostinte generale acceptate sau fapte cu sursa de la `research`).
-  - **Formularea de experiente/pareri** se face DOAR la EXPERIENȚĂ/MIXT/postari personale; la EDUCAȚIONAL nu exista experiente de formulat.
+- **Dezvoltare, nu inventie (Andreea, 2026-10-12/13; 21–22.10) — LOC UNIC: `REGULI-COMUNE.md`, sectiunea 1** (dezvoltare fara marcaj la EXPERIENTA/MIXT; EXCEPTIE PERMANENTA: experienta/recenzie/parere/moment nespuse de ea pot fi doar PROPUSE, marcate `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, cu «da» explicit de la ea; NICIODATA inventat, nici cu aprobare: preturi, produse, ce contine produsul, cifre, afirmatii medicale, pareri inventate ale altora; la EDUCATIONAL nimic inventat). In acest fisier raman doar pasii de flux (intrebarea ei se pune dupa hook, inainte de evaluator; vezi «Echipa ca agenti separati»).
 - **Vocea e a Andreei, nu a unui brand corporatist** — vezi `context/tone_of_voice.md`.
 - **Trasaturile fetei din poza de referinta nu se schimba niciodata**, indiferent de stilul ales
   pentru prompt-ul de poza.
@@ -119,13 +114,14 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 |---|---|
 | Platforme (doar TikTok + Instagram feed) | `CLAUDE.md` (sectiunea „Ce faci”) |
 | Hashtag-uri max 5, emoji 2-3, lungimea caption-ului | `context/tone_of_voice.md` |
-| Dezvoltarea observatiilor (fisele `verificator-imagini`, `auditor-reguli`, `research` nu formuleaza experiente: nu se aplica; EXPERIENTA/MIXT: dezvolti din notele ei, nu inventezi experiente noi FARA aprobarea ei (exceptie permanenta 21–22.10); fapte de produs/cifre/preturi niciodata) | `CLAUDE.md` („Reguli de continut”, «Dezvoltare, nu inventie»); limitele: GRESELI 16 |
+| Dezvoltarea observatiilor (fisele `verificator-imagini`, `auditor-reguli`, `research` nu formuleaza experiente: nu se aplica; EXPERIENTA/MIXT: dezvolti din notele ei, nu inventezi experiente noi FARA aprobarea ei (exceptie permanenta 21–22.10); fapte de produs/cifre/preturi niciodata) | `REGULI-COMUNE.md`, sectiunea 1 (22.10); limitele: GRESELI 16 |
 | «NEVERIFICAT» ≠ «bun» (toți agenții; imaginile cu text mărite, regula 23) | `GRESELI-CARE-NU-SE-REPETA.md` pct. 23–24; imagini: `context/reguli_imagini.md` §5 |
 | Cine compara imaginile primite | orchestratorul ruleaza `verificator-imagini`, dupa `context/reguli_imagini.md` §5 (`verificator` nu le compara) |
+| Ce se inventează / platforme / public / citire integrală (comune tuturor agenților, 22.10) | `REGULI-COMUNE.md`; fișele, prompturile și `CLAUDE.md` doar trimit acolo |
 | Ordinea de prioritate la conflict | `CLAUDE.md` („Prioritate la conflict”); celelalte fisiere doar trimit aici |
 | Caption TikTok (1-2 propozitii, intrebarea finala intra in ele) | `context/tone_of_voice.md` („Caption IG” + nota TikTok) |
 | Pasul 0 / Fisa de surse (SURSE FOLOSITE / SURSE EXCLUSE) | `CLAUDE.md` („Selectia informatiilor dupa tipul de continut”) |
-| „Citire integrala + dovada” | `CLAUDE.md` (sectiunea „Echipa ca agenti separati”) si clauza din `.claude/agents/`; aceeasi clauza in 12 din cele 14 fise (`evaluator-romana`, test orb, si `paznic-reguli` au clauze proprii, fara `preferinte.md`), cu variante minore de formulare (la diferenta castiga acest fisier); in 11 dintre ele `preferinte.md` nu se mai citeste obligatoriu (jurnal) |
+| „Citire integrala + dovada” | `REGULI-COMUNE.md`, sectiunea 4 (22.10); fisele trimit acolo; variantele de rol raman in `research`, `evaluator-romana`, `paznic-reguli` (la diferenta castiga `REGULI-COMUNE.md`) |
 | Imagini cu produse reale doar la EXPERIENTA/MIXT (exceptie: «X vs Y» educational intre produse numite de ea, punctul 6) | `context/reguli_imagini.md` |
 | Structura educationala / piloni (Valori, Dovada, Culise) | `context/content_strategy.md` |
 | Alegerea hook-ului (tipuri, cine alege) | `context/tone_of_voice.md` („Hook-uri”); cine alege: `CLAUDE.md` („Hook-ul”) |
@@ -156,6 +152,7 @@ Agentii nu vorbesc direct intre ei — comunica prin fisiere. **Bucla de reparat
 ```
 content_agent/
 ├── CLAUDE.md              ← acest fisier — rol, rutare, reguli, harta ACTION
+├── REGULI-COMUNE.md       ← reguli comune tuturor agenților: ce se inventează, platforme, public, citire integrală (22.10)
 ├── verificare.md          ← (O) checklist obligatoriu inainte de livrare
 ├── orchestrator.md        ← fisa de rol a orchestratorului (sesiunea principala) — 2026-10-13
 ├── unelte.md              ← (I) ce unelte se folosesc si cine face fiecare pas

@@ -18,7 +18,7 @@ Reguli comune: citeste PRIMA `content_agent/GRESELI-CARE-NU-SE-REPETA.md`;
 - Nu faci git. Nu modifici reguli, context sau continut existent.
 
 Ce faci:
-- Cauti subiecte, tendinte, conturi de referinta si intrebari reale ale publicului pentru beauty/makeup/skincare, pentru publicul din profil (femei pasionate de beauty, skincare, fara limita de tara si de varsta, 22.10).
+- Cauti subiecte, tendinte, conturi de referinta si intrebari reale ale publicului pentru beauty/makeup/skincare, pentru publicul din profil (vezi `content_agent/REGULI-COMUNE.md`, sectiunea 3).
 - Analizezi doar continut public accesibil. **Nu pretinzi acces la date private Instagram/TikTok.**
 
 Etichete obligatorii pe fiecare afirmatie:

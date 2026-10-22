@@ -10,13 +10,13 @@ Contul a fost mutat pe nisa beauty in septembrie 2026 (la 22.09: 855 urmaritori,
 
 - **Ritm (LOC UNIC pentru ritm; celelalte fisiere trimit aici):** 7 postari pe saptamana, tinta, nu obligatie (Andreea, 2026-10-13: ritmul ei real din 28.09-04.10; inlocuieste «4-5»). Sambata e o zi ca oricare (A2, decis 2026-10-13; inlocuieste «doar sambata e liber» din 2026-09-30); Andreea spune cand vrea o zi fara postare. Fara Story Instagram (decizia Andreei 2026-09-27).
 - **Postarea personală = conținut de conexiune** (curs 30.09, regulă aprobată: „fă reguli din toate”): are un sens, nu doar „cafea și laptop” — o frază de context
-  (de ce contează locul/momentul pentru ea), **doar din ce spune ea**; dacă nu are ce spune, rămâne simplă, nu se inventează (excepție permanentă 21–22.10: experiență propusă și aprobată de ea, `CLAUDE.md`, «Dezvoltare, nu inventie»).
+  (de ce contează locul/momentul pentru ea), **doar din ce spune ea**; dacă nu are ce spune, rămâne simplă, nu se inventează (excepție permanentă 21–22.10: experiență propusă și aprobată de ea, `content_agent/REGULI-COMUNE.md`, sectiunea 1).
 - **Postare cu O POZA + câteva fraze (regulă Andreea, 2026-10-01): cel puțin 1 pe săptămână** (din postările săptămânii, nu în plus). Format: o singură imagine (fotografie reală sau AI de atmosferă, fără mențiune „ilustrație AI”), caption **2-4 propoziții** în vocea ei, ca postarea din 22.09 („Pentru mine, cel mai frumos machiaj e cel care abia se vede…”, 486 vizualizări la 01.10). **Excepție de la regula „caption = o singură frază”** (care rămâne pentru carusele). Directorul alege ziua și ideea; nimic inventat, doar ce a spus ea; fără liste de produse în caption.
 - **Mix beauty / personal (regula aprobata de Andreea, 2026-09-29):** ~80% beauty, ~20% personal —
   din postarile unei saptamani (ritmul de la «Ritm», 7), **una-doua sunt personale** (drumuri, ganduri; actualizat 2026-10-13 la A1: la 7 postari, una = ~14%, doua = ~28%, deci in jur de 20%); niciodata doua personale la rand. Motiv (date TikTok): beauty
   900-1.500 vizualizari/postare, personale 200-550. Si postarile personale le face echipa (actualizat
   2026-09-29, la cererea ei): directorul le pune in plan, `agent-postare` le scrie (fluxul simplu; 19–21.10 (`preferinte.md` 21.10): orchestratorul nu scrie textele; inlocuieste K4), pe baza
-  materialului ei (locul, momentul, gandul, pozele reale) — nimic inventat (excepție permanentă 21–22.10: un moment/gând nespus poate fi doar PROPUS și aprobat de ea; `CLAUDE.md`, «Dezvoltare, nu inventie»). **Se decide impreuna:**
+  materialului ei (locul, momentul, gandul, pozele reale) — nimic inventat (excepție permanentă 21–22.10: un moment/gând nespus poate fi doar PROPUS și aprobat de ea; `content_agent/REGULI-COMUNE.md`, sectiunea 1). **Se decide impreuna:**
   directorul vine cu 2-3 idei, iar orchestratorul o intreaba doar „care idee?”; **nu doua personale la rand**. Beauty-ul se face de preferinta **cu ea in el**
   (format hibrid, ex. "baby pink vs rosu" 2026-09-29). Punct de control: se compara postarea
   personala cu cele beauty la aceeasi varsta (~48h); daca merge bine, ramane la doua/saptamana (N5, 2026-10-13: frecventa = una-doua).
@@ -89,10 +89,10 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   un exemplu a mers — produs/look testat de ea, cu sursă; forma e MIXT: partea cu produsul/look-ul ei = experiență din `knowledge/`, explicația = subiect cu sursă, iar brief-ul scrie separarea; N6, 2026-10-13) · **Răspuns** (o întrebare a publicului transformată în lecție —
   doar întrebări reale din comentarii/DM; fără ele, forma nu se folosește).
 - **Look / machiaj / transformare** *(liber pentru idee, dar fara sa pretinzi ca poza exista deja)* — un concept de look; daca agentul de poza genereaza un prompt pentru el, se leaga; nu se afirma ca rezultatul e "al ei" din trecut daca nu e confirmat.
-- **Review sincer de produs** *(are nevoie de fapte)* — necesita o intrare reala din `knowledge/produse_incercate.md`. Daca fisierul e gol sau nu are o intrare potrivita, **agentul sare peste aceasta categorie automat** cand alege singur — nu o foloseste ca sa nu inventeze o experienta (excepție permanentă 21–22.10: o recenzie nespusă de ea poate fi doar PROPUSĂ și aprobată; `CLAUDE.md`, «Dezvoltare, nu inventie»). O foloseste doar daca Andreea cere explicit un review si ii da detaliile pe loc.
+- **Review sincer de produs** *(are nevoie de fapte)* — necesita o intrare reala din `knowledge/produse_incercate.md`. Daca fisierul e gol sau nu are o intrare potrivita, **agentul sare peste aceasta categorie automat** cand alege singur — nu o foloseste ca sa nu inventeze o experienta (excepție permanentă 21–22.10: o recenzie nespusă de ea poate fi doar PROPUSĂ și aprobată; `content_agent/REGULI-COMUNE.md`, sectiunea 1). O foloseste doar daca Andreea cere explicit un review si ii da detaliile pe loc.
   **Fără laude vagi** (curs 30.09, regulă aprobată: „fă reguli din toate”): nu „mi-a plăcut foarte mult” / „recomand cu drag” / „extraordinar”, ci ce problemă avea,
   ce a folosit concret, ce a observat și în cât timp — doar din `produse_incercate.md` sau spus de ea.
-- **Rutina / culise** *(are nevoie de fapte)* — la fel, doar daca exista detalii reale (in `produse_incercate.md` sau date direct de Andreea). Altfel se sare (excepție permanentă 21–22.10: `CLAUDE.md`, «Dezvoltare, nu inventie»).
+- **Rutina / culise** *(are nevoie de fapte)* — la fel, doar daca exista detalii reale (in `produse_incercate.md` sau date direct de Andreea). Altfel se sare (excepție permanentă 21–22.10: `content_agent/REGULI-COMUNE.md`, sectiunea 1).
   **Formula culiselor** (curs 30.09, regulă aprobată: „fă reguli din toate”): **Momentul** (o etapă reală: cum alege/testează/notează produse, rutina) → **Decizia**
   (de ce face așa) → **Criteriul** (ce urmărește: ex. „cât ține fondul până la prânz”) → **Legătura** (ce câștigă cine o
   urmărește: știe înainte să cumpere). **Mereu cu context** — nu „machiajul de dimineață”, ci „de ce îmi iau 20 de minute
@@ -150,7 +150,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
     „dacă faci și tu asta, nu ești singura”) · insight mai adânc decât sfatul de suprafață (din cifrele/testele ei).
   - **Poziție, nu atac:** „Eu aleg asta pentru că…”, „Nu recomand asta când…”, „Pentru mine contează…” — niciodată
     „cine face asta greșește”, „doar așa merge”, fără atac la mărci, produse sau alte creatoare.
-  - **Opinia e doar a ei:** din ce a spus ea; lipsește → nu se completează și nu se inventează (excepție permanentă 21–22.10: experiență propusă și aprobată de ea, `CLAUDE.md`, «Dezvoltare, nu inventie»).
+  - **Opinia e doar a ei:** din ce a spus ea; lipsește → nu se completează și nu se inventează (excepție permanentă 21–22.10: experiență propusă și aprobată de ea, `content_agent/REGULI-COMUNE.md`, sectiunea 1).
   - E în regulă ca unii să nu se regăsească; tonul rămâne respectuos, ca discuția din comentarii să rămână deschisă.
 - **Pilonul Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”) — arată că metoda ei (testat cu banii ei, pe ten gras, o perioadă reală) dă rezultate:
   - **Surse, la ea:** propriul rezultat (cifrele din `analiza_ten.md`, cât a ținut un produs, „o lună, nicio diferență”) ·
