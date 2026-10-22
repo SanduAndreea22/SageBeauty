@@ -98,6 +98,7 @@ se inteleaga singure.
 - **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`), metoda din `context/reguli_imagini.md` (poza reala incarcata ca referinta, imaginea postata e cea generata) si fara coduri inventate — nu produse generice fara brand (**doar la tipul EXPERIENTA/MIXT**, Andreea 2026-10-13: „Da”; la EDUCATIONAL imaginile arata texturi, aplicare si obiecte generice, fara marca si fara produsele ei (exceptie «X vs Y» intre produse numite de ea, 14.10: `content_agent/CLAUDE.md`, «Selectia informatiilor», pct. 6))
   (Andreea, 2026-09-25). Lipseste produsul potrivit → alegi alt produs sau alt unghi; nu o intrebi. Accesoriile simple (discuri, hartie
   matifianta, servetele) pot ramane fara brand.
+- **Mâini în cadru (Andreea, 22.10):** la imaginile cu fața ei, nu pune mâini în cadru (AI-ul le deformează); mâinile apar doar când sunt esențiale și atunci cu «cinci degete bine formate pe fiecare mână».
 - **Textele mici de pe obiectele din fundal** (citate pe cana, bilețele, titluri de carti) sunt ok —
   Andreea le-a pastrat intentionat pe coperta din 2026-09-23 si ii plac, dau viata cadrului. Nu le
   interzice in prompt; doar sa ramana mici si in fundal, sa nu concureze cu textul slide-ului.
