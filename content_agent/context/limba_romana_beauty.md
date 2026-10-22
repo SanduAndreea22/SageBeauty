@@ -78,3 +78,6 @@ Sunt **modele de raționament, nu șabloane de copiat**. Pentru fiecare produs: 
 - **„hidratantă” singură, ca substantiv** (în loc de «crema hidratantă»): prescurtare colocvială fără sursă; **DUBIOASĂ** la evaluator, se scrie «crema hidratantă» (în notele ei apare doar «Crema hidratantă»). Andreea: «cum să numești ceva hidratantă».
 - **Titluri-notiță și adjective substantivate** („De la fluid la gros.”, „Baza.”): titlul trebuie să fie frază/sintagmă completă (de ex. „Ordinea de bază.”, „De la textura fluidă la cea groasă.”). Andreea, 22.10.
 - **„fără SPF”** pentru «în afară de SPF» (poate fi citit ca «produse care nu conțin SPF», calc după „SPF-free”). Evaluator, 22.10.
+
+## Cuvinte ale Andreei (adăugat 22.10)
+- **„makeup artiști”** (plural cu «makeup» + «artiști»): ACCEPTAT de Andreea, 22.10 («e ok makeup artiști»); evaluatorul nu îl mai marchează DUBIOS.
