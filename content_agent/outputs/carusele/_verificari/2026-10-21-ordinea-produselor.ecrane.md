@@ -22,11 +22,11 @@ Primerul.
 Dacă folosești primer, de obicei el e primul pas de machiaj: vine după SPF și înainte de fondul de ten.
 
 ## Ecran 6
-Corectorul.
+Corectorul și fixarea.
 La corector nu există o ordine fixă: unii makeup artiști îl pun înainte de fond, alții după. Poți încerca ambele variante și vezi care ți se potrivește. De obicei, fixarea machiajului, adică pudra și spray-ul fixator, vine la sfârșit.
 
 ## Ecran 7
-Pe scurt.
+Ordinea, pe scurt.
 De obicei:
 Îngrijire: curățare → ser → cremă hidratantă → SPF.
 Machiaj: primer → fond și corector (unii pun întâi corectorul, alții fondul) → fixare.
@@ -38,7 +38,7 @@ Scrie-mi un singur cuvânt: înainte sau după.
 
 ## TikTok
 Titlu: Serul sau crema hidratantă: care se pune primul? 🧴
-Caption: Corectorul înainte sau după fond? Spune-mi cum faci tu.
+Caption: Și la machiaj: corectorul înainte sau după fond? Spune-mi cum faci tu.
 
 ## Instagram
 Caption: Te-ai întrebat vreodată în ce ordine se aplică produsele de îngrijire și machiajul? Tu corectorul îl pui înainte sau după fond?
