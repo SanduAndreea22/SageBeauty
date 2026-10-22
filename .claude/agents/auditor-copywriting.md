@@ -23,4 +23,4 @@ Aplici EXACT regulile din sectiunea din `verificare.md` (nu le reformulezi, nu l
 
 ## Raport
 **Structura raportului (Andreea, 22.10): prima sectiune, cu titlul «Textele care apar pe poze», contine textele de pe fiecare slide EXACT cum vor aparea pe imagine (Slide 1, Slide 2, … cu titlul si textul), apoi caption IG si TikTok, ca sa poata fi urmarit usor; abia dupa aceea problemele, verdictul si versiunea finala.**
-Scrie raportul in fisierul indicat de orchestrator (de regula `outputs/carusele/_verificari/<carusel>.audit-copywriting.md`). Nu modifici niciun alt fisier. Lista «Reguli verificate» ✓/✗ pe cele 11 puncte. Raspunde scurt: verdict + ESENTIAL (ce trebuie schimbat) / OPTIONAL.
+Daca nu poti scrie fisierul, pune raportul COMPLET in raspuns (orchestratorul il salveaza); altfel scrie raportul in fisierul indicat de orchestrator (de regula `outputs/carusele/_verificari/<carusel>.audit-copywriting.md`). Nu modifici niciun alt fisier. Lista «Reguli verificate» ✓/✗ pe cele 11 puncte. Raspunde scurt: verdict + ESENTIAL (ce trebuie schimbat) / OPTIONAL.
