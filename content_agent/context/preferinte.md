@@ -520,3 +520,5 @@ Aplicate: (20) textul de pe poza singură îl scrie `agent-postare`; (21) Dovad�
 
 - **2026-10-22 — caption IG «Ordinea produselor» cu două propoziții (Andreea: «restul e ok din tabel» la tabelul cu cele 8 schimbări, în care apărea caption-ul IG: «Te-ai întrebat vreodată în ce ordine se aplică produsele de îngrijire și machiajul? Tu corectorul îl pui înainte sau după fond?»).** Excepție locală de la «carusel cu text pe imagini = o singură frază» (`tone_of_voice.md`), doar pentru acest carusel; regula generală rămâne.
 
+- **2026-10-22 — Andreea: «rapoartele vă ajută pe voi, pe mine mă interesează doar prompturile și ce mă ajută să postez».** Mesajul către ea conține DOAR: prompturile (gata de lipit), ce ajută la postare (caption IG + hashtag-uri, titlu/caption/hashtag-uri TikTok, sunet, alt text) și ce are de făcut; rapoartele agenților rămân în repo, pentru echipă, nu se enumeră.
+
