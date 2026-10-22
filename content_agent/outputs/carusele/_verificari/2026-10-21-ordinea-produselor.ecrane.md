@@ -7,23 +7,23 @@ De la curățarea tenului la fixarea machiajului.
 
 ## Ecran 2
 Ordinea de bază.
-Există o ordine obișnuită în care se aplică produsele. De obicei, întâi vine curățarea, apoi serul sau alt tratament, apoi crema hidratantă și SPF-ul. Machiajul vine abia după ele, pe pielea deja îngrijită.
+Există o ordine generală în care se aplică produsele. Întâi vine curățarea, apoi serul sau alt tratament, apoi crema hidratantă și SPF-ul. Machiajul vine abia după ele, pe pielea deja îngrijită.
 
 ## Ecran 3
 De la textura fluidă la cea groasă.
-În general, produsele de îngrijire, în afară de SPF, se aplică de la textura cea mai fluidă la cea mai groasă. Dacă începi cu o cremă hidratantă groasă, serul aplicat peste ea poate pătrunde mai greu.
+În general, produsele de îngrijire, în afară de SPF, se aplică de la textura cea mai fluidă la cea mai groasă. SPF-ul face excepție: se pune la final. Dacă începi cu o cremă hidratantă groasă, serul aplicat peste ea poate pătrunde mai greu.
 
 ## Ecran 4
 SPF-ul.
-SPF-ul se pune de obicei după crema hidratantă, ca ultim produs de îngrijire, înainte de machiaj. Dar uită-te și pe ambalaj: dacă scrie altfel, fă cum scrie acolo.
+SPF-ul se pune de obicei după crema hidratantă, ca ultim produs de îngrijire, înainte de machiaj. Dar uită-te și pe ambalaj: dacă scrie altfel, urmează ce scrie acolo.
 
 ## Ecran 5
 Primerul.
-Dacă folosești primer, de obicei el e primul pas de machiaj: vine după SPF și înainte de fondul de ten.
+Dacă folosești primer, el e primul pas de machiaj: vine după SPF și înainte de fondul de ten.
 
 ## Ecran 6
 Corectorul și fixarea.
-La corector nu există o ordine fixă: unii makeup artiști îl pun înainte de fond, alții după. Poți încerca ambele variante și vezi care ți se potrivește. De obicei, fixarea machiajului, adică pudra și spray-ul fixator, vine la sfârșit.
+Corectorul nu are o ordine fixă: unii makeup artiști îl pun înainte de fond, alții după. Poți încerca ambele variante și vezi care ți se potrivește. De obicei, fixarea machiajului, adică pudra și spray-ul fixator, vine la sfârșit.
 
 ## Ecran 7
 Ordinea, pe scurt.
