@@ -30,7 +30,7 @@
 2. **Culorile și pigmentarea.** Natasha Denona Mini Eyeshadow Palette. Pentru mine, culorile sunt superbe, iar pigmentarea e excelentă.
 3. **Blendarea.** La mine paleta de farduri se blenduiește foarte ușor.
 4. **Look-urile.** Cu paleta asta pot face look-uri naturale, dar și mai intense. O folosesc mereu, iar rezultatul e elegant.
-5. **Final (generată, cu fața ei):** „Natasha Denona Mini: 10/10 la mine.” / „Tu ce paletă de farduri folosești mereu?”
+5. **Final (generată, cu fața ei):** „Natasha Denona Mini: 10/10.” / „Tu ce paletă de farduri folosești mereu?”
 
 Note de redactare (după avizul directorului, 22.10): slide 3, 4 au persoana I («La mine», «pot face», «O folosesc mereu»), ca părerile să rămână ale ei și să nu sune a caracteristică obiectivă a produsului (GRESELI 16, limita 3); nu apare «zilnic», «în fiecare zi» sau «la fiecare machiaj» nicăieri (nota: «o folosesc mereu»; rutina: «uneori»). Slide 2 dă singur răspunsul util (ce paletă, ce-i place). Slide 3 rămâne scurt și nu e comasat cu slide 2: în nota ei, blendarea e o singură observație, iar celelalte părți ale notei (pigmentare, look-uri, rezultat elegant) sunt deja pe slide 2 și 4, deci nu am adăugat nimic (nici fapte, nici motive nespuse). Re-hook = slide 4, care schimbă unghiul prin conținut (de la «cum arată paleta» la «ce ies din ea: naturale sau intense») și duce direct la verdictul din slide 5. «Se blenduiește» e verbul ei din notă (folosit în comunitatea de beauty), păstrat ca atare; dacă evaluatorul nu poate da un exemplu real de folosire, alternativa e «se estompează foarte ușor» (sensul din `limba_romana_beauty.md`).
 
@@ -51,7 +51,7 @@ Sunet: melodie propusă `[DE APROBAT]`: „Golden Hour” – JVKE (existența o
 - **Slide 2:** «Culorile și pigmentarea.» → și (ș); «Pentru mine, culorile sunt superbe, iar pigmentarea e excelentă.» → excelentă (ă final). Fără alt cuvânt cu diacritice. *(Atenție: fără «â»: nu există «â» în acest slide.)*
 - **Slide 3:** «Blendarea.» (fără diacritice); «La mine paleta de farduri se blenduiește foarte ușor.» → blenduiește (ș, apoi «iește»: ie fără accent), ușor (ș). Fără alt cuvânt cu diacritice (La, mine, paleta, de, farduri, se, foarte; «paleta» are «a» final, nu «ă»).
 - **Slide 4:** «Look-urile.» (fără diacritice); «Cu paleta asta pot face look-uri naturale, dar și mai intense.» → și (ș), un singur cuvânt cu diacritice; fără diacritice: Cu, paleta, asta, pot, face, look-uri, naturale, dar, mai, intense; «O folosesc mereu, iar rezultatul e elegant.» → **niciun cuvânt cu ă, â, î, ș sau ț** (O, folosesc, mereu, iar, rezultatul, e, elegant; de verificat că ChatGPT nu adaugă diacritice în plus).
-- **Slide 5:** «Natasha Denona Mini: 10/10 la mine.» (fără diacritice); «Tu ce paletă de farduri folosești mereu?» → paletă (ă), folosești (ș).
+- **Slide 5:** «Natasha Denona Mini: 10/10.» (fără diacritice); «Tu ce paletă de farduri folosești mereu?» → paletă (ă), folosești (ș).
 - Cazuri de ținut minte: ă ≠ â (nu mai există «â» în niciun text; ă în paletă (slide 5), excelentă; «î» nu mai apare nicăieri); ș și ț cu virgulă, nu sedilă (reparația din 19.10: «ş» → «ș»).
 
 ## Prompturi pentru imagini (EXPERIENȚĂ: produsul real ca referință, metoda B, `reguli_imagini.md` §2B)
@@ -97,7 +97,7 @@ Păstrează EXACT produsul din fotografie (o paletă de farduri albă translucid
 ```
 Păstrează exact trăsăturile femeii din fotografia de referință încărcată. Fața trebuie să fie identică cu fața din poză. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Femeia trebuie să rămână recognoscibilă imediat ca persoana din fotografia de referință. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Folosește din poză DOAR fața și părul; ignoră bluza și fundalul din poză.
 O singură imagine, nu un colaj sau grid cu mai multe casete. Fotografie ultrarealistă, nu generată vizibil de AI, format vertical 4:5. O singură persoană în cadru, nimeni altcineva, nici în fundal, nici într-o oglindă. Cadru mediu, de la talie în sus: aceeași femeie, ochi albaștri, păr blond ondulat, lung, lăsat liber, așezată relaxat, cu capul ușor înclinat, privind spre cameră cu un zâmbet cald. Poartă o bluză din bumbac portocaliu ars (culoarea dovleacului copt), cu decolteu rotund. Machiaj discret, natural, fără eyeliner, gene cu puțină mascara, buze în culoarea lor naturală, piele naturală, fără efect lucios și fără efect de filtru. Piele reală: pori vizibili, mici imperfecțiuni, fără aspect airbrushed sau plastic. Nu ține nimic în mână, niciun produs în cadru. Lumină naturală de fereastră, din dreapta, umbre moi. Fundal: perete neted, taupe deschis (bej-gri), mat, fără obiecte. Tonuri: taupe, portocaliu ars, crem, accent terracotta la text.
-Text în imagine, exact, cu diacritice (ș și ț cu virgulă; ă cu semn rotunjit, nu â), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "Natasha Denona Mini: 10/10 la mine." și dedesubt, mai subțire, mai mic: "Tu ce paletă de farduri folosești mereu?". Nu scrie niciun alt cuvânt, cifră în afara lui 10/10, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
+Text în imagine, exact, cu diacritice (ș și ț cu virgulă; ă cu semn rotunjit, nu â), font sans-serif: în treimea de sus, peste perete, îngroșat, mare, maro-roșcat închis: "Natasha Denona Mini: 10/10." și dedesubt, mai subțire, mai mic: "Tu ce paletă de farduri folosești mereu?". Nu scrie niciun alt cuvânt, cifră în afara lui 10/10, logo sau semn. Tot textul ocupă maximum o treime din imagine și nu acoperă fața. Rezoluție 4K.
 ```
 
 ## Alt text (Setări avansate → Scrie textul alternativ, câte unul pe imagine; fără «ilustrație AI»)
@@ -105,18 +105,18 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă; ă cu semn rotunj
 2. Paleta Natasha Denona Mini Eyeshadow Palette, albă translucidă, cu cinci nuanțe într-o coloană (auriu cu sclipici, galben-muștar mat, șampanie cu sclipici, bronz-auriu cu sclipici, mov-maro mat), pe verticală pe o stofă de in bej-gri; scrie «Culorile și pigmentarea. Natasha Denona Mini Eyeshadow Palette. Pentru mine, culorile sunt superbe, iar pigmentarea e excelentă.»
 3. Aceeași paletă, culcată pe orizontală, văzută din unghi, pe stofa bej-gri; scrie «Blendarea. La mine paleta de farduri se blenduiește foarte ușor.»
 4. Paleta Natasha Denona, înclinată în diagonală pe stofa bej-gri; scrie «Look-urile. Cu paleta asta pot face look-uri naturale, dar și mai intense. O folosesc mereu, iar rezultatul e elegant.»
-5. Andreea, relaxată, cu capul ușor înclinat, zâmbește spre cameră; scrie «Natasha Denona Mini: 10/10 la mine. Tu ce paletă de farduri folosești mereu?»
+5. Andreea, relaxată, cu capul ușor înclinat, zâmbește spre cameră; scrie «Natasha Denona Mini: 10/10. Tu ce paletă de farduri folosești mereu?»
 
 ## Fraze la persoana I / afirmații despre Andreea, cu sursă (verificare.md)
 - «Pentru mine, culorile sunt superbe, iar pigmentarea e excelentă.» → nota ei: «Pigmentare excelentă, culori superbe» (r. 40); «Pentru mine» marchează părerea ei ca subiectivă (GRESELI 16, limita 3).
 - «La mine paleta de farduri se blenduiește foarte ușor.» → «se blenduiește foarte ușor» (r. 40), verb păstrat; subiectul «paleta de farduri» explicit (slide înțeles singur, 4c); «La mine» ține părerea ca a ei (limita 3).
 - «Cu paleta asta pot face look-uri naturale, dar și mai intense.» → «oferă atât look-uri naturale, cât și mai intense» (r. 40), reformulat la persoana I (rescriere cerută de evaluator).
 - «O folosesc mereu, iar rezultatul e elegant.» → «O folosesc mereu și obțin de fiecare dată un rezultat elegant» (r. 40), «rezultatul e elegant» = «un rezultat elegant» (rescriere 22.10, auditul de copywriting aprobat de Andreea; «mereu» și «elegant» păstrate).
-- «Natasha Denona Mini: 10/10 la mine.» → numele produsului (r. 40) + coloana Nota = 10/10 (r. 40; notă confirmată de ea, `preferinte.md` 06.10, «notele sunt valabile»).
+- «Natasha Denona Mini: 10/10.» → numele produsului (r. 40) + coloana Nota = 10/10 (r. 40; notă confirmată de ea, `preferinte.md` 06.10, «notele sunt valabile»).
 - Titlul/hook-ul V1 («Paleta de farduri pe care o folosesc mereu.») → «O folosesc mereu» (r. 40) + titlul din brief; ales de director.
 
 ## Test argument (verdict → propoziția care îl justifică)
-- «Natasha Denona Mini: 10/10 la mine» → slide 2 (culori și pigmentare), slide 3 (blendare), slide 4 (look-uri naturale și intense, rezultat elegant).
+- «Natasha Denona Mini: 10/10» → slide 2 (culori și pigmentare), slide 3 (blendare), slide 4 (look-uri naturale și intense, rezultat elegant).
 - «O folosesc mereu» → slide 4, cu rezultatul elegant în aceeași propoziție; nu se adaugă un motiv în plus.
 - Întrebarea finală «Tu ce paletă de farduri folosești mereu?» → se răspunde dintr-un cuvânt (marca/numele paletei) și numește exact lucrul pe care l-a arătat caruselul: o paletă de farduri folosită mereu.
 

@@ -17,7 +17,7 @@ Look-urile.
 Cu paleta asta pot face look-uri naturale, dar și mai intense. O folosesc mereu, iar rezultatul e elegant.
 
 ## Ecran 5 (final)
-Natasha Denona Mini: 10/10 la mine.
+Natasha Denona Mini: 10/10.
 Tu ce paletă de farduri folosești mereu?
 
 ## TikTok
