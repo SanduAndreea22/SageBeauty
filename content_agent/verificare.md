@@ -80,6 +80,8 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 
 ## 3b. Textul caruselului, inainte de generarea imaginilor (cerere Andreea, 2026-10-11)
 
+- [ ] **Slide ca ecran (Andreea, 22.10):** fiecare titlu si text de slide se inteleg singure, fara imagine si fara slide-urile vecine; fara titluri-notita, adjective substantivate sau cuvinte scurtate (`context/limba_romana_beauty.md`, 4c; verifica `evaluator-romana` si `corector-logica`).
+
 Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa timp; textul se repara ieftin). Analiza o face `corector-logica` pe criteriile de mai jos, slide cu slide (fisa lui), verdict GATA DE GENERAT / DE REPARAT (= CLAR / NECLAR; același verdict, două denumiri):
 
 - [ ] **Flux:** fiecare slide continua ideea anterioara; fara salturi, repetari sau informatii lipsa.
