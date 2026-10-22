@@ -511,3 +511,6 @@ Sursă: `outputs/rapoarte/2026-10-22-decizii-audit.md` (audit A + B). Andreea a 
 
 ## 2026-10-22 — corecturi mecanice din audit aplicate
 Aplicate corecturile mecanice din audit A și B (P5, P10–12, P14, P15, P23, P25, P26, P28–32, P35 a/c/d/e/f/g; B1, B3, B4, B6, B7, B9, B11, B13–16, B20–23, B25, B28–31), cu deciziile ei din 22.10 peste propunerile auditului. Lista, cu sărite și note: `outputs/rapoarte/2026-10-22-corecturi-mecanice-aplicate.md`. Urmează `auditor-reguli` pe lot.
+
+## 2026-10-22 — corecturi mecanice lot 3 aplicate
+După auditul pe lot (`outputs/rapoarte/2026-10-22-audit-lot-3.md`): `verificator-fapte` în flux (CLAUDE.md, GRESELI 11, verificare.md; fișa lui cu cele 3 reguli noi), scos sensul vechi «se estompează» (12.10), public fără limită în prompt_hookuri/plan/audience, trimiteri la excepția permanentă (content_strategy, etichete în fișe și CLAUDE.md), imagini (reguli_imagini §5, orchestrator, verificare), marcaje ÎNLOCUITĂ 22.10 în jurnal, GRESELI 7, prompturi (poză/reels/stories), unelte «[PLĂTIT]», director, orchestrator, paznic. Detalii: `outputs/rapoarte/2026-10-22-corecturi-mecanice-lot3.md`.
