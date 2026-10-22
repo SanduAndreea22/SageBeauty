@@ -1,5 +1,5 @@
 # Ecrane — «Paleta de farduri» (22.10, test de înțelegere, regula 4c)
-Un ecran = un slide, exact ca pe imagine (titlu + text), fără note. Citește-le pe rând, ca la swipe.
+Un ecran = un slide, exact ca pe imagine (titlu + text), fără note. Citește FIECARE ecran singur, ca și cum ar fi singurul pe care îl vede cititoarea (regula 4c, 22.10).
 
 ## Ecran 1 (copertă)
 Paleta de farduri pe care o folosesc mereu.
