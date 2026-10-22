@@ -7,7 +7,7 @@ De la curățarea tenului la fixarea machiajului.
 
 ## Ecran 2
 Ordinea de bază.
-Da, în mare parte: există o ordine obișnuită. De obicei, întâi vine curățarea, apoi serul sau alt tratament, apoi crema hidratantă și SPF-ul. Machiajul vine abia după ele, pe pielea deja îngrijită.
+Există o ordine obișnuită în care se aplică produsele. De obicei, întâi vine curățarea, apoi serul sau alt tratament, apoi crema hidratantă și SPF-ul. Machiajul vine abia după ele, pe pielea deja îngrijită.
 
 ## Ecran 3
 De la textura fluidă la cea groasă.
