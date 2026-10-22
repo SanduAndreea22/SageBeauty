@@ -111,13 +111,13 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă; ă cu semn rotunj
 - «Pentru mine, culorile sunt superbe, iar pigmentarea e excelentă.» → nota ei: «Pigmentare excelentă, culori superbe» (r. 40); «Pentru mine» marchează părerea ei ca subiectivă (GRESELI 16, limita 3).
 - «La mine paleta se blenduiește foarte ușor.» → «se blenduiește foarte ușor» (r. 40), verb păstrat; subiectul «paleta» explicit (slide înțeles singur, 4c); «La mine» ține părerea ca a ei (limita 3).
 - «Cu paleta asta pot face look-uri naturale, dar și mai intense.» → «oferă atât look-uri naturale, cât și mai intense» (r. 40), reformulat la persoana I (rescriere cerută de evaluator).
-- «O folosesc mereu și de fiecare dată îmi iese un rezultat elegant.» → «O folosesc mereu și obțin de fiecare dată un rezultat elegant» (r. 40), «îmi iese» = «obțin» (rescriere cerută de evaluator).
+- «O folosesc mereu și look-urile îmi ies elegante.» → «O folosesc mereu și obțin de fiecare dată un rezultat elegant» (r. 40), «look-urile îmi ies elegante» = «obțin un rezultat elegant» (rescriere 22.10, regula 4c: subiect explicit; «mereu» și «elegant» păstrate).
 - «10/10 la mine.» → coloana Nota = 10/10 (r. 40; notă confirmată de ea, `preferinte.md` 06.10, «notele sunt valabile»).
 - Titlul/hook-ul V1 («Paleta de farduri pe care o folosesc mereu.») → «O folosesc mereu» (r. 40) + titlul din brief; ales de director.
 
 ## Test argument (verdict → propoziția care îl justifică)
-- «10/10 la mine» → slide 2 (culori și pigmentare), slide 3 (blendare), slide 4 (look-uri naturale și intense, rezultat elegant).
-- «O folosesc mereu» → slide 4, cu rezultatul elegant de fiecare dată în aceeași propoziție; nu se adaugă un motiv în plus.
+- «10/10 la mine» → slide 2 (culori și pigmentare), slide 3 (blendare), slide 4 (look-uri naturale și intense, elegante).
+- «O folosesc mereu» → slide 4, cu look-urile elegante în aceeași propoziție; nu se adaugă un motiv în plus.
 - Întrebarea finală «Tu ce paletă de farduri folosești mereu?» → se răspunde dintr-un cuvânt (marca/numele paletei) și numește exact lucrul pe care l-a arătat caruselul: o paletă de farduri folosită mereu.
 
 ## Rolul fiecărei informații
@@ -126,7 +126,7 @@ Text în imagine, exact, cu diacritice (ș și ț cu virgulă; ă cu semn rotunj
 | 1 | paleta de farduri pe care o folosește mereu (hook) | Hook | nota ei + titlul din brief |
 | 2 | numele paletei; culori superbe, pigmentare excelentă | Răspuns util complet + dovadă | nota ei |
 | 3 | se blenduiește foarte ușor | Dovadă | nota ei |
-| 4 | look-uri naturale și mai intense; folosită mereu; rezultat elegant | Re-hook (unghi nou) + dovadă | nota ei |
+| 4 | look-uri naturale și mai intense; folosită mereu; look-urile îmi ies elegante | Re-hook (unghi nou) + dovadă | nota ei |
 | 5 | 10/10; întrebare | Verdict + CTA (o singură acțiune: răspunsul la întrebare) | nota ei |
 
 ## Reguli verificate
