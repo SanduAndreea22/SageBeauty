@@ -25,6 +25,9 @@ ocupi si de text, si de vizual. Caruselul trebuie sa arate ca o revista de beaut
 nu ca o prezentare cu iconite: **fiecare slide are o imagine reala** (fata, piele, produs, textura,
 mana in actiune) — vezi `identitate_vizuala.md`, regulile de acolo sunt obligatorii.
 
+
+- **Slide-ul se înțelege SINGUR (Andreea, 22.10; `content_agent/context/limba_romana_beauty.md`, 4c):** când scrii, fiecare slide trebuie să aibă sens citit singur, fără copertă și fără slide-urile vecine: fără «Da» fără întrebare, fără «el»/«ele»/«la mine» fără referent pe slide, titlu = frază sau sintagmă completă (nu adjective substantivate sau cuvinte scurtate, ex. «hidratantă» pentru «crema hidratantă»). După ce scrii, citește-ți fiecare slide ca și cum ar fi singurul și parafrazează-l în minte.
+
 ## Limba romana naturala — citeste `context/limba_romana_beauty.md` INAINTE de a scrie, inclusiv „Exemple concrete de rationament” (modele, nu sabloane). Din fiecare nota: sens → opinie naturala → verifici ca pastreaza exact experienta ei; informatie noua din afara notelor = nu o folosesti; daca e experienta a ei, o propui marcat (exceptia permanenta 21–22.10); daca e fapt de produs, o scoti sau o iei din `research`.
 
 ## Argumentul inainte de slide-uri (regula Andreea, 2026-10-11)
