@@ -517,3 +517,6 @@ După auditul pe lot (`outputs/rapoarte/2026-10-22-audit-lot-3.md`): `verificato
 
 ## 2026-10-22 — decizii audit lot 3 aplicate + REGULI-COMUNE.md
 Aplicate: (20) textul de pe poza singură îl scrie `agent-postare`; (21) Dovadă = educațional, păreri reale (mesaj real cu acord / citat real cu URL de la `research`) permise, «am folosit X o lună» permis cu «da», cifre inventate interzise; (22) `corector-logica` = doar logică și claritate (faptele/cifrele la `verificator-fapte`); (23) orchestratorul notează aprobarea, executantul șterge marcajul, paznicul verifică; (24) ținta devine ~8 apeluri/postare, fără reverificări; (25) fișier nou `content_agent/REGULI-COMUNE.md` (ce se inventează, platforme, public, citire integrală) citit de toți agenții; fișele și `CLAUDE.md` trimit acolo.
+
+- **2026-10-22 — caption IG «Ordinea produselor» cu două propoziții (Andreea: «restul e ok din tabel» la tabelul cu cele 8 schimbări, în care apărea caption-ul IG: «Te-ai întrebat vreodată în ce ordine se aplică produsele de îngrijire și machiajul? Tu corectorul îl pui înainte sau după fond?»).** Excepție locală de la «carusel cu text pe imagini = o singură frază» (`tone_of_voice.md`), doar pentru acest carusel; regula generală rămâne.
+
