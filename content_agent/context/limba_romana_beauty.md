@@ -36,7 +36,7 @@ Nu explici cum poate fi interpretată o propoziție. Dacă nu sună natural citi
 | „trasă” (despre piele) | nu se înțelege | „trage” / „e strânsă” |
 
 ## Cuvinte ale Andreei (sursă de voce reală — din mesajele ei)
-„nu rezonează cu fondul de ten MUP”, „în rest e super”, „ador”, „NORMAL”, „se estompa imediat”, „se blenduiește” (21.10, sens: se amestecă cu pielea, fără margini), „nu mă face să renunț la altceva”, „e verificată”. Când un cuvânt de aici apare în notă, ai voie să-l folosești, dar numai dacă sensul e limpede pentru cititoare.
+„nu rezonează cu fondul de ten MUP”, „în rest e super”, „ador”, „NORMAL”, „se estompa imediat”, „se blenduiește” (21.10, sens: se amestecă cu pielea, fără margini),  „nu mă face să renunț la altceva”, „e verificată”. Când un cuvânt de aici apare în notă, ai voie să-l folosești, dar numai dacă sensul e limpede pentru cititoare.
 
 ## Rolul agentului: dezvolți, nu copiezi (Andreea, 2026-10-12)
 Andreea dă observații scurte, uneori incomplete sau informale. Rolul tău e să le transformi în **opinii bine formulate, naturale și coerente**, potrivite pentru conținutul de beauty. Ai libertatea să dezvolți exprimarea, să legi ideile și să formulezi concluzii care rezultă firesc din observațiile ei. Nu copiezi notele și nu elimini tot ce nu apare literal în ele. Opiniile rezultate trebuie să fie **ale ei**, nu inventate de agent.
@@ -72,3 +72,6 @@ Sunt **modele de raționament, nu șabloane de copiat**. Pentru fiecare produs: 
 - Problematic: „Dacă văd un rezultat, îl cumpăr din nou. Dacă e doar o plăcere, nu neapărat.” (sugerează că plăcerea valorează mai puțin)
 - Mai coerent: „Unele produse mă conving prin rezultatele pe care le oferă. Pe altele le apreciez pentru experiența plăcută, chiar dacă nu le-aș cumpăra neapărat din nou.”
 - Plăcerea poate fi ea însăși un motiv de cumpărare; nu presupui că e un motiv mai puțin valoros.
+
+## Cuvinte de evitat (Andreea, 22.10)
+- **„hidratantă” singură, ca substantiv** (în loc de «crema hidratantă»): prescurtare colocvială fără sursă; **DUBIOASĂ** la evaluator, se scrie «crema hidratantă» (în notele ei apare doar «Crema hidratantă»). Andreea: «cum să numești ceva hidratantă».
