@@ -46,7 +46,7 @@ cadru diferit, poate si lumina diferita), nu variatii ale aceleiasi scene.
 **Regula explicita: nu implica automat imbracaminte roz sau machiaj nude.** Astea erau doar
 alegerile din exemplul de mai jos, nu un implicit al agentului — Andreea a semnalat ca s-au repetat
 in aproape toate pozele. Inainte sa scrii, alege in mod deliberat o haina (articol si culoare) care nu apare in `context/haine_folosite.md` (registrul, regula Andreei 2026-09-30) si un
-stil de machiaj diferit de ultimele 2-3 poze din `outputs/log.md` / `outputs/poze/`. Variaza real:
+stil de machiaj diferit de ultimele 2-3 poze din `outputs/log.md` / `outputs/poze/` (ideea/sfatul se compara cu ultimele 7 postari din `outputs/log.md`, coloana «Sfaturi/idei spuse», 22.10). Variaza real:
 culori de imbracaminte (alb, negru, bej, verde inchis, albastru, bordo, etc., nu doar roz), stiluri
 de machiaj (nude, dar si smokey, colorat, glossy, minimalist etc., dupa ce se potriveste ideii) —
 alegerea trebuie motivata de ideea postarii, nu implicita.
@@ -127,7 +127,7 @@ TEXT SCURT PENTRU DESCRIERE (cand posteaza doar poza, fara sa ceara o postare co
 [2-4 propozitii simple (vezi `tone_of_voice.md`, „Caption IG”), in vocea ei — ton `tone_of_voice.md` — legate de idee. Nu e caption complet
 de tip Agent 2 (fara intrebare structurata la final, fara hashtag-uri pe rand separat) — doar ceva de pus
 la descriere ca poza sa nu ramana fara nimic scris. Poate include 2-3 hashtag-uri (niciodata peste 5, limita Instagram) la final daca se
-potrivesc natural, nu obligatoriu.]
+potrivesc natural, nu obligatoriu. Experiente/pareri in descriere: dezvolti din notele ei; o experienta nespusa de ea = doar PROPUSA, marcata `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` (exceptie permanenta 21–22.10; interzise si cu aprobare: preturi, produse, ce contine produsul, cifre, afirmatii medicale, pareri ale altora; `CLAUDE.md`, «Dezvoltare, nu inventie»).]
 ```
 
 ## Inainte de livrare — verificare (obligatoriu)
@@ -140,6 +140,6 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 Salveaza promptul in `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul. In fisierul tau scrii la final linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» (22.10; ideile si sfaturile din acest continut, ca sa se poata compara cu ultimele 7 postari). Dupa aceea **orchestratorul** adauga randul in `content_agent/outputs/log.md` (Status: draft; tip: poza, categoria din `content_strategy.md`, ideea centrala, calea fisierului). Daca ideea a venit din `plan_continut.md`, orchestratorul marcheaza itemul respectiv "facut" acolo.
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu varianta TikTok / un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan). Nu mai multe optiuni, una.
+exemplu un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan). Nu mai multe optiuni, una.
 
 Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat sau ceri un plan nou — vezi sectiunea de mai sus; A8, 2026-10-13): **[introdu ideea, sau lasa gol]**

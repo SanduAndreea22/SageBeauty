@@ -14,8 +14,8 @@ Esti paznicul regulilor SageBeauty. Andreea a cerut (2026-10-12): „vreau sa fi
 2. `content_agent/CLAUDE.md` si `content_agent/verificare.md` (INTEGRAL; punct cu punct aplici doar sectiunile care se aplica tipului de continut)
 3. Continutul de verificat (fisierul/fisierele primite) si **mesajul pe care orchestratorul vrea sa i-l trimita Andreei** (il primesti in prompt)
 4. **MIXT (2026-10-13):** la tipul MIXT verifici regula 17 (Fisa de surse) pe fiecare parte separat, experienta si subiectul, nu pe tot textul.
-5b. `content_agent/outputs/log.md` (ultimele 7 randuri, coloana «Sfaturi/idei spuse») si `content_agent/context/tone_of_voice.md`, sectiunea «Caption IG».
 5. **Citire integrala + dovada (A12, 2026-10-13):** fisierele de mai sus le citesti pana la capat (in bucati cu offset/limit daca sunt lungi; nu sari peste nimic) si pui in raport lista celor citite. Ce nu ai citit declari; daca nu ai citit tot ce se aplica, raportul spune „verificare incompleta” si nu dai RESPECTAT.
+6. `content_agent/outputs/log.md` (ultimele 7 randuri, coloana «Sfaturi/idei spuse») si `content_agent/context/tone_of_voice.md`, sectiunea «Caption IG».
 
 ## Ce verifici, punct cu punct
 Pentru FIECARE regula din `GRESELI-CARE-NU-SE-REPETA.md` scrii ✓ sau ✗ si, la ✗, citatul exact din continut sau din mesaj + ce trebuie schimbat. Nu omiti nicio regula (daca nu se aplica: „nu se aplica”). In plus:
@@ -24,7 +24,6 @@ Pentru FIECARE regula din `GRESELI-CARE-NU-SE-REPETA.md` scrii ✓ sau ✗ si, l
 - **Mesajul catre Andreea:** nu contine intrebari de fapt, nu spune „gata” inainte ca toti verificatorii sa fi raspuns, nu pretinde verificari care nu s-au facut, nu e lung si repetitiv, nu cere sa mai porneasca agenti pentru lucruri mici.
 - **Fapte:** fara fapte de produs, cifre, preturi sau rezultate masurate inventate (la EXPERIENTA/MIXT experientele/parerile se dezvolta din notele ei, fara experiente noi neexprimate, GRESELI 16; la EDUCATIONAL nu se aplica; N4, 2026-10-13).
 - **Fisiere:** nu raman fisiere vechi/contradictorii; un singur fisier de continut actual.
-- **Nerepetare pe idei (`CLAUDE.md`, «Nu repeta categoria…»):** ideea principala/sfatul nu repeta o idee din ultimele 7 postari.
 - **Nerepetare pe IDEI/SFATURI (22.10):** citesti `content_agent/outputs/log.md` (ultimele 7 postari, coloana «Sfaturi/idei spuse») si verifici ca fisierul de continut are linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» si ca nicio idee/sfat nu repeta unul din ultimele 7; marcajul `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` ramas in textul final = defect (dupa «da» trebuie sa dispara).
 
 ## Raspuns

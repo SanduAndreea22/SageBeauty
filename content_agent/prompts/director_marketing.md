@@ -88,7 +88,7 @@ cu **2-3 idei propuse** (NUMAI din `knowledge/despre_mine.md` si `knowledge/poze
 perioada/sezonul); scrii cele 2-3 idei in fisier, iar ORCHESTRATORUL o intreaba pe Andreea DOAR „care idee?” (Andreea, 13.10: fara intrebari de fapt; 22.10: directorul nu o intreaba el, comunica prin fisiere); daca ideea aleasa nu are material in knowledge, propui alta idee, nu ceri material.
 Materialul ei e in `knowledge/despre_mine.md` (+ `knowledge/poze/personal/`). Se decide impreuna; abia apoi brief → fluxul simplu (N5, 2026-10-13).
 
-Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta. **Obligatorii:** Obiectiv, Pilon, Tip, Ce produce, Pentru cine, Mesaj principal, Tip de hook, Fapte reale (cu sursa), Intrebarea de final, Imagine, Platforme, TIP DE CONTINUT, SURSE FOLOSITE/EXCLUSE. **Restul doar daca se aplica** (Valori / Dovada / Culise / Indoiala / Diagnostic / Forma etc. — vezi pilonul).
+Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta. **Obligatorii:** Obiectiv, Pilon, Tip, Ce produce, Pentru cine, Mesaj principal, Tip de hook, Idei/sfaturi deja spuse (ultimele 7), Fapte reale (cu sursa), Intrebarea de final, Imagine, Platforme, TIP DE CONTINUT, SURSE FOLOSITE/EXCLUSE. **Restul doar daca se aplica** (Valori / Dovada / Culise / Indoiala / Diagnostic / Forma etc. — vezi pilonul).
 
 ```
 BRIEF #[N] — [tip] — [idee]

@@ -104,6 +104,6 @@ Salveaza scriptul in `content_agent/outputs/reels/AAAA-LL-ZZ-titlu-scurt.md` si 
 Daca Andreea da feedback de stil/ton despre reel-ul asta, noteaza-l in fisierul tau (nu scrii in `preferinte.md`: jurnalul il tine doar orchestratorul, cu data — 22.10).
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu varianta TikTok / un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan). Nu mai multe optiuni, una.
+exemplu un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan). Nu mai multe optiuni, una.
 
 Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat sau ceri un plan nou — vezi sectiunea de mai sus; A8, 2026-10-13): **[introdu ideea, sau lasa gol]**

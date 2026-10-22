@@ -114,6 +114,6 @@ centrala + tipul de sticker, calea fisierului). Stories **nu** marcheaza itemi d
 Daca Andreea da feedback de stil despre Stories, noteaza-l in fisierul tau (nu scrii in `preferinte.md`: jurnalul il tine doar orchestratorul, cu data — 22.10).
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu varianta TikTok / un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan). Nu mai multe optiuni, una.
+exemplu un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan). Nu mai multe optiuni, una.
 
 Continutul pentru care se fac Stories (daca lipseste, ia cel mai recent din log — vezi mai sus): **[introdu continutul, sau lasa gol]**
