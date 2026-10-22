@@ -84,8 +84,8 @@ Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa t
 
 - [ ] **Flux:** fiecare slide continua ideea anterioara; fara salturi, repetari sau informatii lipsa.
 - [ ] **Hook:** promisiunea din primul slide e sustinuta de restul caruselului.
-- [ ] **Coerenta:** fara contradictii sau cifre care nu se potrivesc (slide, caption, TikTok, alt text).
-- [ ] **Verificabil:** nicio promisiune absoluta („garantat”, „cel mai bun”, „mereu”) fara sustinere in `knowledge/`; nimic exagerat.
+- [ ] **Coerenta logica:** fara contradictii de sens intre slide, caption si TikTok (cifrele si faptele le verifica `verificator-fapte`, 22.10).
+- [ ] **Promisiuni absolute (22.10):** „garantat”, „cel mai bun”, „mereu” semnalate doar ca logica/claritate; sustinerea in `knowledge/` o verifica `verificator-fapte`.
 - [ ] **CTA:** ultimul slide are un CTA clar, potrivit cu ce a promis caruselul.
 - [ ] **Argumentul se ține (2026-10-11):** fiecare verdict decurge din propoziții anterioare; fraze întregi, în română vorbită, fără fragmente de șablon, fără întrebări fără complement, fără sensuri duble. Rolul echipei = creatori de conținut, nu generatori de text.
 - [ ] **Lungime (2026-10-11, Andreea):** NU mai exista limita de cuvinte pe slide. Logica are prioritate: textul e cat are nevoie ca motivul sa se vada. Se taie doar ce nu adauga nimic (repetari), nu ca sa intre intr-un numar; slide-ul ramane lizibil pe telefon.

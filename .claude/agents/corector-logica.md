@@ -34,14 +34,14 @@ care le vede publicul (coperta/primul slide → slide-urile → ultimul slide �
 **Analiza pe criteriile de mai jos, slide cu slide (cerere Andreea, 2026-10-11) — obligatorie la carusele, INAINTE ca Andreea sa genereze imaginile.** Pe langa cele 8 puncte de mai sus, raspunzi explicit, pe fiecare slide si apoi pe ansamblu:
 1. **Fluxul logic:** fiecare slide continua ideea anterioara? Salturi, repetari, informatii lipsa?
 2. **Promisiunea din primul slide (hook):** e sustinuta de restul caruselului?
-3. **Coerenta afirmatiilor:** contradictii, cifre care nu se potrivesc (slide ↔ caption ↔ TikTok ↔ alt text)?
-4. **Afirmatii verificabile sau exagerate?** Semnalezi orice promisiune absoluta („garantat”, „cel mai bun”, „mereu”, „niciodata”) fara sustinere in `knowledge/`.
+3. **Coerenta logica a afirmatiilor:** contradictii intre slide, caption si TikTok (sensul, nu faptele; cifrele, produsele si afirmatiile despre produs le verifica `verificator-fapte`, 22.10).
+4. **Promisiuni absolute (22.10):** semnalezi „garantat”, „cel mai bun”, „mereu”, „niciodata” doar ca problema de logica/claritate (ex. contrazice alt slide); daca au sustinere in `knowledge/` sau nu o verifica `verificator-fapte`.
 5. **Ultimul slide:** CTA-ul e clar si se potriveste cu ce a promis caruselul?
 6. **Lungimea textului pe slide:** fara limita fixa de cuvinte (Andreea, 2026-10-11: «lasa numarul de cuvinte, accent pe logica»). Semnalezi doar repetarile sau ce nu adauga nimic; nu ceri taieri ca sa intre intr-un numar. Nu mai raportezi tabel cuvinte/slide.
 7. **Argumentul se ține (2026-10-11, Andreea):** citit de un străin, fiecare concluzie/verdict decurge din ce s-a spus înainte; poți indica propoziția care o justifică. Fraze-fragment tăiate dintr-un șablon, întrebări fără complement („Ce observ?”), sensuri duble („nu gras”), salturi („ocazional” → „recumpăr” fără motiv) = DE REPARAT, chiar dacă faptele sunt corecte. Întrebi: „m-ar convinge, ca om, dacă l-aș citi pe telefon?”
 8. **Testul rezumatului (2026-10-11):** inainte de verdict scrii, in 3 propozitii, cu cuvintele tale, ce sustine caruselul („teza → motivul → concluzia”) si pentru fiecare verdict/concluzie propozitia din slide care o justifica. Daca nu poti scrie rezumatul, sau un verdict nu are propozitie-motiv, verdictul e DE REPARAT.
 9. **Nu exista „minor” la logica (2026-10-11):** orice fraza care nu se leaga, orice intrebare fara complement, orice „deci” fara motiv se raporteaza ca problema de reparat, nu ca „observatie minora”. Verdictul „NECLAR (usor)” nu exista: ori CLAR, ori NECLAR. Orchestratorul nu trece mai departe cu puncte nereparate.
-10. **Nu declari „sursa nu spune mai mult” fara cautare (2026-10-11):** cand o legatura (de ce nu il folosesc mereu → de ce il recumpar) pare slaba, faci grep dupa numele produsului in tot `knowledge/` inainte sa spui ca motivul lipseste (doar la EXPERIENTA/MIXT; la EDUCATIONAL nu se deschid notele ei). Daca il gasesti, il propui in reformulare.
+10. **Legatura slaba (22.10):** cand o legatura (de ce nu il folosesc mereu → de ce il recumpar) pare slaba, o raportezi ca DE REPARAT cu propunere de reformulare; faptele din `knowledge/` le cauta `verificator-fapte`, nu tu.
 Verdict: **GATA DE GENERAT** sau **DE REPARAT** (cu reformulari). Fara GATA DE GENERAT, imaginile nu se genereaza.
 
 Raspunsul tau:
