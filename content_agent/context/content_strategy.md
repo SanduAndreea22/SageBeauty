@@ -10,7 +10,7 @@ Contul a fost mutat pe nisa beauty in septembrie 2026 (la 22.09: 855 urmaritori,
 
 - **Ritm (LOC UNIC pentru ritm; celelalte fisiere trimit aici):** 7 postari pe saptamana, tinta, nu obligatie (Andreea, 2026-10-13: ritmul ei real din 28.09-04.10; inlocuieste «4-5»). Sambata e o zi ca oricare (A2, decis 2026-10-13; inlocuieste «doar sambata e liber» din 2026-09-30); Andreea spune cand vrea o zi fara postare. Fara Story Instagram (decizia Andreei 2026-09-27).
 - **Postarea personală = conținut de conexiune** (curs 30.09, regulă aprobată: „fă reguli din toate”): are un sens, nu doar „cafea și laptop” — o frază de context
-  (de ce contează locul/momentul pentru ea), **doar din ce spune ea**; dacă nu are ce spune, rămâne simplă, nu se inventează.
+  (de ce contează locul/momentul pentru ea), **doar din ce spune ea**; dacă nu are ce spune, rămâne simplă, nu se inventează (excepție permanentă 21–22.10: experiență propusă și aprobată de ea, `CLAUDE.md`, «Dezvoltare, nu inventie»).
 - **Postare cu O POZA + câteva fraze (regulă Andreea, 2026-10-01): cel puțin 1 pe săptămână** (din postările săptămânii, nu în plus). Format: o singură imagine (fotografie reală sau AI de atmosferă, fără mențiune „ilustrație AI”), caption **2-4 propoziții** în vocea ei, ca postarea din 22.09 („Pentru mine, cel mai frumos machiaj e cel care abia se vede…”, 486 vizualizări la 01.10). **Excepție de la regula „caption = o singură frază”** (care rămâne pentru carusele). Directorul alege ziua și ideea; nimic inventat, doar ce a spus ea; fără liste de produse în caption.
 - **Mix beauty / personal (regula aprobata de Andreea, 2026-09-29):** ~80% beauty, ~20% personal —
   din postarile unei saptamani (ritmul de la «Ritm», 7), **una-doua sunt personale** (drumuri, ganduri; actualizat 2026-10-13 la A1: la 7 postari, una = ~14%, doua = ~28%, deci in jur de 20%); niciodata doua personale la rand. Motiv (date TikTok): beauty
@@ -150,7 +150,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
     „dacă faci și tu asta, nu ești singura”) · insight mai adânc decât sfatul de suprafață (din cifrele/testele ei).
   - **Poziție, nu atac:** „Eu aleg asta pentru că…”, „Nu recomand asta când…”, „Pentru mine contează…” — niciodată
     „cine face asta greșește”, „doar așa merge”, fără atac la mărci, produse sau alte creatoare.
-  - **Opinia e doar a ei:** din ce a spus ea; lipsește → nu se completează și nu se inventează.
+  - **Opinia e doar a ei:** din ce a spus ea; lipsește → nu se completează și nu se inventează (excepție permanentă 21–22.10: experiență propusă și aprobată de ea, `CLAUDE.md`, «Dezvoltare, nu inventie»).
   - E în regulă ca unii să nu se regăsească; tonul rămâne respectuos, ca discuția din comentarii să rămână deschisă.
 - **Pilonul Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”) — arată că metoda ei (testat cu banii ei, pe ten gras, o perioadă reală) dă rezultate:
   - **Surse, la ea:** propriul rezultat (cifrele din `analiza_ten.md`, cât a ținut un produs, „o lună, nicio diferență”) ·

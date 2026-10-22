@@ -25,7 +25,7 @@ de hook, apoi aleg 1-2 care respecta regulile noastre (nimic inventat, tonul ei,
 > Ești un strateg de Social Media instruit în Viral Hook Framework.
 > Folosește formula: [Întreruperea tiparului] + [Insight emoțional] + [Promisiune concretă] pentru a scrie
 > 10 hook-uri pentru un **carusel foto pe TikTok și Instagram** despre: **[subiectul postării]**.
-> • Audiența mea: femei din România, majoritatea între 18 și 34 de ani, pasionate de machiaj și skincare, multe cu
+> • Audiența mea: femei pasionate de beauty și skincare, fără limită de țară sau de vârstă, multe cu
 >   ten gras sau mixt, care cumpără produse și vor păreri sincere, nu reclame.
 > • Cea mai mare frustrare a lor: dau bani pe produse lăudate peste tot care pe ele nu funcționează (fondul care se
 >   topește până la prânz, skincare fără nicio diferență), și nu mai știu pe cine să creadă.

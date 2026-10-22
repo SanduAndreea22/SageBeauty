@@ -115,7 +115,7 @@ Se pot ajusta **doar Jo 22 – Du 25**. Date la 22.10 (dacă există capturile):
 ## 7. Propuneri care cer aprobarea ei explicită (NU sunt în plan)
 
 - **[DE APROBAT] Final „Urmărește-mă pentru partea 2” într-o postare.** **BLOCANT — CONFLICT REGULI: propunerea (cerere de urmărire peste întrebarea finală) vs `tone_of_voice.md` linia 39 („nu se adaugă alte cereri peste ele”) și `verificare.md` linia 43 („salvează + urmărește + intră pe link în aceeași postare = pică”).** Dacă „partea 2” ar fi pe imagine, se bate și cu GRESELI 10. Nu aleg eu; orchestratorul i-o spune. Dacă o aprobă: excepție scrisă, măsurată prin urmăriri noi la 48h ca [H].
-- **[DE APROBAT] Un nou test de reclamă plătită:** propus [R] abia după retro, pe cel mai bun educațional organic, 10 RON/1 zi (ca 16.10: 9,87 RON, 444 atinși, 3 urmăriri), audiența ei (reper: femei 18–65; 18–34 dacă setarea există, de verificat), cu fila Audiență a reclamei la final. Se repetă doar dacă ≥3 urmăriri pentru ≤10 RON **și** publicul atins e majoritar femei. Plătit ≠ organic. Alt buget doar cu acordul ei.
+- **[DE APROBAT] Un nou test de reclamă plătită:** propus [R] abia după retro, pe cel mai bun educațional organic, 10 RON/1 zi (ca 16.10: 9,87 RON, 444 atinși, 3 urmăriri), audiența ei (femei pasionate de beauty, skincare, fără limită de țară sau de vârstă, 22.10), cu fila Audiență a reclamei la final. Se repetă doar dacă ≥3 urmăriri pentru ≤10 RON **și** publicul atins e majoritar femei. Plătit ≠ organic. Alt buget doar cu acordul ei.
 - **[DE APROBAT]** planul în ansamblu, tema Jo 22, alegerea ideii Du 25, pragurile din secțiunile 4 și 6 (propuse de mine).
 
 ## 8. Date lipsă și calendarul actualizărilor / măsurătorilor

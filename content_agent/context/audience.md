@@ -20,7 +20,7 @@
 
 ## Public principal
 
-- **Varsta / etapa de viata:** femei pasionate de beauty, skincare, FARA limita de tara si de varsta (Andreea, 22.10; inainte: 18-34 ani; cifrele masurate din statistici raman doar ca date, nu ca tinta), interesate de makeup (primul loc) si skincare (al doilea), conform profilului. Partea mai tanara (18-25) e obisnuita cu continut vizual foarte bogat — de aici regulile vizuale din `identitate_vizuala.md`.
+- **Varsta / etapa de viata:** femei pasionate de beauty, skincare, FARA limita de tara si de varsta (Andreea, 22.10; inainte: 18-34 ani; cifrele masurate din statistici raman doar ca date, nu ca tinta), interesate de makeup (primul loc) si skincare (al doilea), conform profilului.
 - **Ce cauta de fapt urmarind contul:** pareri sincere despre produse, continut relatable, ce merita si ce nu merita cumparat — nu inspiratie generica.
 - **Nivel de cunostinte despre beauty:** presupune un public familiarizat cu nisa (stie termeni de baza — ser, SPF, exfoliere), nu incepatoare absolute; nu e nevoie de explicatii de la zero, dar nici jargon excesiv de tehnic.
 
