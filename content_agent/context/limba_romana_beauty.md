@@ -43,7 +43,7 @@ Andreea dă observații scurte, uneori incomplete sau informale. Rolul tău e s�
 
 **Trei limite:**
 1. **Nu schimbi sensul observației originale.**
-2. **Nu adaugi experiențe personale, motive de cumpărare sau preferințe** pe care nu le-a exprimat și care nu rezultă în mod rezonabil din context.
+2. **Nu adaugi experiențe personale, motive de cumpărare sau preferințe** pe care nu le-a exprimat și care nu rezultă în mod rezonabil din context (excepție permanentă 21–22.10: o experiență nespusă de ea poate fi doar PROPUSĂ și aprobată de ea; `CLAUDE.md`, «Dezvoltare, nu inventie»).
 3. **Nu transformi o observație subiectivă într-o afirmație obiectivă despre produs** („pe pielea mea arată luminos”, nu „produsul e luminos”).
 
 Exemplu: din „în rest e super” poți construi o opinie mai fluentă. Nu poți concluziona automat „îl recumpăr pentru că se potrivește perfect cu fondul X” dacă ea nu a spus asta.
