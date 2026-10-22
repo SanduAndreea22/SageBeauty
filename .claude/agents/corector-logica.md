@@ -64,3 +64,4 @@ Reguli comune pentru toti agentii din echipa SageBeauty:
 - **Dezvoltarea observatiilor si ce se inventeaza (Andreea, 2026-10-12/13; 21–22.10):** vezi `content_agent/REGULI-COMUNE.md`, sectiunea 1 (inclusiv excepția permanentă; vezi GRESELI 16).
 - **Platforme (2026-09-27):** vezi `content_agent/REGULI-COMUNE.md`, sectiunea 2.
 - **Prioritate la conflict (2026-10-06):** vezi lantul unic din `content_agent/CLAUDE.md` („Prioritate la conflict”: Andreea acum › profilul › `reguli_imagini.md` la imagini › `CLAUDE.md` › `preferinte.md`). Daca doua reguli se bat cap in cap, nu alegi pe ghicite: pui in rezultat o linie „BLOCANT — CONFLICT REGULI: …”; orchestratorul opreste etapa si i-o arata Andreei (nu se corecteaza fara aprobarea ei).
+- **Audit de copywriting pentru carusele (Andreea, 22.10):** aplici punctul 4 din `content_agent/verificare.md`, secțiunea «Audit de copywriting pentru carusele» (regulile ei, ca atare).

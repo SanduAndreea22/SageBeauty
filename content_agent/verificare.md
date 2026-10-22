@@ -80,6 +80,38 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 
 ## 3b. Textul caruselului, inainte de generarea imaginilor (cerere Andreea, 2026-10-11)
 
+### Audit de copywriting pentru carusele (Andreea, 22.10 — regulile ei, textul ca atare)
+**Se aplică textului de pe fiecare slide al caruselului, înainte de imagini.** Cine verifică ce: punctul 1 și 2 = `evaluator-romana`; punctul 3 = `paznic-reguli` (și `agent-carusel` la scriere); punctul 4 = `corector-logica` (cu 4c din `context/limba_romana_beauty.md`); punctul 5 = `verificator-fapte`. `agent-carusel` le respectă de la scriere.
+
+**1. Corectitudine gramaticală și exprimare**
+- Identifică greșelile de gramatică, ortografie, punctuație și exprimare.
+- Verifică dacă textul sună natural, fluent și firesc în limba română.
+- Elimină repetițiile, formulările rigide și traducerile literale care nu sună natural.
+- Verifică scrierea corectă a denumirilor produselor, brandurilor, ingredientelor și termenilor din beauty.
+
+**2. Ton și stil editorial**
+- Verifică dacă textul are un ton feminin, modern, rafinat și specific universului beauty, fără să devină artificial sau exagerat de comercial.
+- Elimină clișeele, formulările generice și expresiile care sună ca o reclamă obișnuită.
+- Asigură un echilibru între un ton prietenos, informații utile și o prezentare estetică a produselor.
+
+**3. Consistență cu identitatea**
+- Verifică dacă toate textele susțin aceeași identitate vizuală și editorială.
+- Asigură coerența între carusele despre skincare, makeup, produse noi, recomandări, comparații și rutine de beauty.
+- Evită schimbările bruște de ton, de la elegant și informativ la agresiv comercial sau excesiv de familiar.
+- Verifică dacă mesajele se potrivesc unui brand de beauty content, nu unui magazin online sau unui brand care produce propriile cosmetice, dacă acest lucru nu este explicit.
+
+**4. Claritate și utilitate pentru cititoare**
+- Verifică dacă ideea fiecărui slide se înțelege din prima lectură.
+- Identifică formulările vagi, ambigue sau prea tehnice.
+- Asigură-te că cititoarea înțelege ce este produsul, ce caracteristici are și de ce ar putea fi relevant pentru ea.
+- Adaptează explicațiile la publicul interesat de machiaj și skincare, fără să presupui că toate cititoarele au cunoștințe avansate despre ingrediente sau tehnici.
+- Păstrează informațiile utile și elimină detaliile care nu contribuie la mesajul slide-ului.
+
+**5. Corectitudinea informațiilor despre beauty**
+- Verifică dacă afirmațiile despre ingrediente, formule, beneficii, mod de utilizare și rezultate sunt corecte și susținute de surse credibile, atunci când este necesar.
+- Nu inventa beneficii, ingrediente, concentrații, rezultate sau caracteristici ale produselor.
+
+
 - [ ] **Slide ca ecran (Andreea, 22.10):** fiecare titlu si text de slide se inteleg singure, fara imagine si fara slide-urile vecine; fara titluri-notita, adjective substantivate sau cuvinte scurtate (`context/limba_romana_beauty.md`, 4c; verifica `evaluator-romana` si `corector-logica`).
 
 Textele se verifica **inainte** ca Andreea sa genereze pozele (generarea costa timp; textul se repara ieftin). Analiza o face `corector-logica` pe criteriile de mai jos, slide cu slide (fisa lui), verdict GATA DE GENERAT / DE REPARAT (= CLAR / NECLAR; același verdict, două denumiri):

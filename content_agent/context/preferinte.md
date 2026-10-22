@@ -522,3 +522,5 @@ Aplicate: (20) textul de pe poza singură îl scrie `agent-postare`; (21) Dovad�
 
 - **2026-10-22 — Andreea: «rapoartele vă ajută pe voi, pe mine mă interesează doar prompturile și ce mă ajută să postez».** Mesajul către ea conține DOAR: prompturile (gata de lipit), ce ajută la postare (caption IG + hashtag-uri, titlu/caption/hashtag-uri TikTok, sunet, alt text) și ce are de făcut; rapoartele agenților rămân în repo, pentru echipă, nu se enumeră.
 
+- **2026-10-22 — Andreea dă regulile «Audit de copywriting pentru carusele»** (5 puncte: corectitudine și exprimare; ton și stil editorial; consistență cu identitatea; claritate și utilitate; corectitudinea informațiilor despre beauty). Puse ca atare în `verificare.md` (secțiunea cu același nume), cu cine verifică ce; legate în fișele `evaluator-romana`, `paznic-reguli`, `corector-logica`, `verificator-fapte`, `agent-carusel`.
+
