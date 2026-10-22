@@ -24,6 +24,7 @@ Pentru FIECARE regula din `GRESELI-CARE-NU-SE-REPETA.md` scrii ✓ sau ✗ si, l
 - **Mesajul catre Andreea:** nu contine intrebari de fapt, nu spune „gata” inainte ca toti verificatorii sa fi raspuns, nu pretinde verificari care nu s-au facut, nu e lung si repetitiv, nu cere sa mai porneasca agenti pentru lucruri mici.
 - **Fapte:** fara fapte de produs, cifre, preturi sau rezultate masurate inventate (la EXPERIENTA/MIXT experientele/parerile se dezvolta din notele ei, fara experiente noi neexprimate, GRESELI 16; la EDUCATIONAL nu se aplica; N4, 2026-10-13).
 - **Fisiere:** nu raman fisiere vechi/contradictorii; un singur fisier de continut actual.
+- **Listă mecanică (22.10, `context/limba_romana_beauty.md` 4c(c)):** cauti cu grep in textele de pe imagini formele din sectiunea «Cuvinte de evitat» («hidratanta» singura ca substantiv, titluri-notita, adjective substantivate, «fara SPF» in loc de «in afara de SPF» etc.); orice aparitie = ✗ cu citat. Verifici ca titlurile sunt fraze/sintagme complete.
 - **Nerepetare pe IDEI/SFATURI (22.10):** citesti `content_agent/outputs/log.md` (ultimele 7 postari, coloana «Sfaturi/idei spuse») si verifici ca fisierul de continut are linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» si ca nicio idee/sfat nu repeta unul din ultimele 7; marcajul `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` ramas in textul final = defect (dupa «da» trebuie sa dispara).
 
 ## Raspuns
