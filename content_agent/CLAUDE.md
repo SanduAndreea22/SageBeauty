@@ -44,7 +44,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 
 ## Reguli de continut (obligatoriu, pentru toti agentii)
 - **SELECȚIA INFORMAȚIILOR DUPĂ TIPUL DE CONȚINUT (Andreea, 2026-10-13) — obligatoriu, înaintea oricărei redactări.** **Pasul 0:** identifici TIPUL conținutului și scrii la începutul fișierului de livrare o „Fișă de surse”: `TIP: …` / `SURSE FOLOSITE (și rolul fiecăreia): …` / `SURSE EXCLUSE: …`. Dacă tipul nu e clar, agentul scrie în Fișă `TIP: NECLAR — de clarificat`, iar **orchestratorul o întreabă pe Andreea o dată, scurt** (excepție de la „fără întrebări”; agenții comunică doar prin fișiere); nu presupui.
-  1. **EXPERIENȚĂ** (recenzie, „dau note”, comparație de produse ale ei cu părerile ei (la «X vs Y» fără părerile ei: punctul 6), rutină, culise, postare personală): notele ei sunt sursa principală; le dezvolți în opinii naturale și coerente, fără concluzii sau experiențe neexprimate de ea (limitele din `GRESELI-CARE-NU-SE-REPETA.md`, regula 16; excepție permanentă 21–22.10: experiență nespusă = doar propusă și aprobată, vezi «Dezvoltare, nu inventie»).
+  1. **EXPERIENȚĂ** (recenzie, „dau note”, comparație de produse ale ei cu părerile ei (la «X vs Y» fără părerile ei: punctul 6), rutină, culise, postare personală): notele ei sunt sursa principală; le dezvolți în opinii naturale și coerente, fără concluzii sau experiențe neexprimate de ea (limitele din `GRESELI-CARE-NU-SE-REPETA.md`, regula 16; excepție permanentă 21–22.10: experiență nespusă = doar propusă și aprobată, vezi `REGULI-COMUNE.md`, sectiunea 1).
   2. **EDUCAȚIONAL** (explicație, sfat, „cum alegi”, mit contrazis, „răspuns” la o întrebare): pornești de la **tema, obiectivul și cerințele materialului**; folosești informații relevante pentru explicarea subiectului (cunoștințe generale acceptate sau fapte cu sursă din `research`; la «X vs Y» și listele de ingrediente date de ea, vezi punctul 6). **Nu preiei automat notele sau părerile ei** doar pentru că sunt disponibile în context.
   3. **Experiența ei într-un material educațional** intră doar dacă ea o cere explicit („include exemple din produsele ei”); brief-ul o poate include doar dacă ea a cerut-o (C2, 2026-10-13; profilul strategic §8). Faptul că are o părere despre un primer nu înseamnă că acea părere se folosește pentru a construi explicația despre primer.
   4. **Nu combini informații din surse sau contexte diferite** doar pentru că sunt disponibile. Fiecare informație are un rol clar în sarcina curentă (scris în Fișa de surse).
@@ -131,7 +131,7 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 | Intrebarea finala + fraza de trimitere | `context/tone_of_voice.md` („Caption IG”) |
 | Nerepetarea ideilor/sfaturilor (ultimele 7 postari) | `CLAUDE.md` („Reguli de continut”) |
 | Retusul local al unei litere pe imagine | `context/reguli_imagini.md` §4 |
-| Experienta/recenzia propusa si aprobata (exceptie permanenta) | `CLAUDE.md` („Dezvoltare, nu inventie”) |
+| Experienta/recenzia propusa si aprobata (exceptie permanenta) | `REGULI-COMUNE.md`, sectiunea 1 |
 
 Profilul strategic castiga si fata de locul unic (vezi „Prioritate la conflict”).
 
