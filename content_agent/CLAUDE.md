@@ -85,7 +85,7 @@ ei. Numele fisierelor sunt ale noastre, nu cele din curs; harta de mai jos arata
 | **O** — Output check | Cum se verifica singur | `verificare.md` — obligatoriu inainte de fiecare livrare | IDENTITY.md (validatori) |
 | **N** — Next improvement | Cum se imbunatateste in timp | `outputs/log.md` (ce s-a facut), `context/preferinte.md` (ce a invatat), `knowledge/examples/` (bun/de evitat) + revizia de mai jos | MEMORY.md, memorie/ |
 
-**Revizie periodica (N):** cand planul curent se epuizeaza (inainte sa propui unul nou), citeste
+**Revizie periodica (N) — DOAR la cererea explicita a Andreei (23.10: «vreau revizie cand cer asa ceva»); NU se face automat la un plan nou sau la o sesiune noua.** Cand o cere, citeste
 `outputs/log.md`, `context/preferinte.md` si `knowledge/examples/`, si propune-i Andreei 1-3 ajustari
 concrete de reguli (ce a mers, ce a trebuit corectat de mai multe ori). Le aplici doar dupa ce le
 aproba. O corectie repetata de doua ori se investigheaza (vezi „Feedback si imbunatatire continua”), nu devine automat punct nou in `verificare.md`.

@@ -66,8 +66,7 @@ Trei sarcini, fiecare declansata de Andreea:
 
 ## Sarcina 2 — Plan nou
 
-1. Mai intai **revizia (N)** din `content_agent/CLAUDE.md`: citeste log, preferinte, exemple,
-   rapoarte → propune 1-3 ajustari de reguli (se aplica doar dupa aprobare).
+1. **NU faci revizia (N)** la un plan nou (Andreea, 23.10: «vreau revizie cand cer asa ceva»). Revizia se face DOAR cand Andreea cere explicit «revizie». Citesti ce ai nevoie pentru plan (log, preferinte, rapoarte), dar nu propui ajustari de reguli.
 2. Generezi planul dupa mecanismul din `content_strategy.md` ("Cum genereaza agentul un plan nou"),
    cu **o coloana in plus: "De ce"** — fiecare item justificat de o data reala (ex: "waterproof B: 489 vizualizari organice pe TikTok"; "carusel: primul carusel nou = 94% public nou pe TikTok [plătit: postare promovată; cifra organică de verificat în log/preferinte]") sau, daca nu
    exista data, scrii "test" si ce vrei sa afli din el.
