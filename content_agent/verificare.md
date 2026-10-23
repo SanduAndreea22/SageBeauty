@@ -81,7 +81,7 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 ## 3b. Textul caruselului, inainte de generarea imaginilor (cerere Andreea, 2026-10-11)
 
 ### Audit de copywriting pentru carusele (Andreea, 22.10 — regulile ei, textul ca atare)
-**Se aplică textului de pe fiecare slide al caruselului, înainte de imagini. UN SINGUR agent face toate cele 11 verificări: `auditor-copywriting` (Andreea, 22.10: «vreau un agent să facă toate aceste verificări de la 1 la 11»).** `agent-carusel` le respectă de la scriere.
+**Se aplică textului de pe fiecare slide al caruselului ȘI textului fiecărei postări (poză + caption + TikTok; 23.10), înainte de imagini. UN SINGUR agent face toate cele 11 verificări: `auditor-copywriting` (Andreea, 22.10: «vreau un agent să facă toate aceste verificări de la 1 la 11»).** `agent-carusel` le respectă de la scriere.
 
 **1. Corectitudine gramaticală și exprimare**
 - Identifică greșelile de gramatică, ortografie, punctuație și exprimare.
