@@ -1,159 +1,79 @@
-# PLAN ACTIV Lu 19 – Du 25 octombrie 2026 — APROBAT de Andreea (17.10.2026: «Da aprob»)
+# PLAN ACTIV Lu 26.10 – Du 01.11.2026 — APROBAT de Andreea (23.10.2026: «da aprob»)
 
-> **Stare:** aprobat ca plan (cu pragurile propuse). **PROVIZORIU:** se actualizează la 20.10 (după portocaliu și blush la 48h) și se ajustează Jo 22 – Du 25 la retro 22.10. **Încă de decis de Andreea:** ~~tema de la Jo 22~~ **decisă 17.10: Jo 22 = «Blush vs bronzer: la ce e bun fiecare»** (Rare Beauty vs YSL rămâne doar când spune ea) · ideea personală de la Du 25 (D, C sau E) se decide mai târziu (Andreea: «Duminica vedem»). **Neaprobat explicit, nu e în plan:** «Urmărește-mă pentru partea 2» (conflict de reguli) și un nou test de reclamă. Planul v3 (15–21.10) a fost anulat de ea (17.10) și arhivat în `outputs/planuri/2026-10-15_10-21-v3-anulat-17-10.md`. Sursa: `outputs/rapoarte/2026-10-17-plan-19-25-octombrie-draft.md` (director).
+> **Aprobat:** planul în ansamblu și pragurile propuse la 48h. Alese de Andreea: Mi 28 = F «Am întrebat ChatGPT cum mă vede»; Vi 30 = D «Tutorialul de pe TikTok vs ce a ieșit pe fața mea» (momentul propus cere «da» explicit după hook, înainte de evaluator). Jo 29 depinde de citirea Experimentului 1 (pudra) din 27.10. Planul 19–25.10 e arhivat în `outputs/planuri/2026-10-19_10-25-plan-aprobat-17-10.md` (Du 25 pudră liberă vs compactă încă în curs). Sursa: `outputs/rapoarte/2026-10-23-plan-26-01-noiembrie-draft.md` (director). Itemii se fac pe rând, fără texte până cere Andreea.
 
-# Plan NOU Lu 19 – Du 25 octombrie 2026 — DRAFT v3 PROVIZORIU (director, 17.10.2026)
+> **Stare: DRAFT, neaprobat.** Devine aprobat doar când spune Andreea. Nu modifică `context/plan_continut.md`. Fără texte de postări, brief-uri sau prompturi de imagine. Fără revizie (N) și fără propuneri de reguli (nu a cerut-o). Etichete: [F] fapt din log/`knowledge/` · [C] calcul · [H] ipoteză · [R] recomandare · [LIPSĂ] lipsește · **[DE APROBAT]**.
+> Zilele verificate: 26.10.2026 = luni … 01.11.2026 = duminică.
 
-> **Stare: DRAFT, neaprobat.** Devine aprobat doar când spune Andreea. **PROVIZORIU** până la datele din secțiunea 8; se reface la 20.10. Nimic nu se publică, nu se scrie text, brief sau prompt de imagine acum.
-> **Corectura ei (17.10):** planul v3 (15–21.10) nu se mai aplică; spa Pinterest (Lu 19), analiza tenului (Ma 20) și ochi căzuți (Mi 21) NU intră. Planul e făcut de la zero. Cei trei itemi vechi: propun să rămână în `idei_in_asteptare.md` ca amânați, fără dată (nu am modificat fișierul; îl trece orchestratorul).
-> Etichete: [F] fapt din log/captură · [C] calcul al meu · [H] ipoteză · [R] recomandare · [LIPSĂ] date lipsă · **[DE APROBAT]** = cere acordul ei explicit.
+> **Fișa de surse (Pasul 0).** TIP: plan strategic (nu e conținut de postat). FOLOSITE: `log.md` (integral), planul activ 19–25.10 cu actualizarea din 23.10, raportul meu din 20.10 (`2026-10-20-plan-22-24-octombrie-draft.md`), `idei_in_asteptare.md`, profilul strategic, `content_strategy.md`, `tone_of_voice.md`, `hashtaguri.md`, `retro/2026-10-13.md` (singurul din folder; [LIPSĂ] retro 22.10, nu există fișier, deci nicio ajustare de acolo), `knowledge/despre_mine.md` (doar pentru ideile personale), `knowledge/produse_incercate.md` (note + grep, la itemii EXPERIENȚĂ). EXCLUSE: `preferinte.md`, cifrele plătite (reclama de 10 RON din 15–16.10 se citește separat), orice părere nouă a ei. Public: femei pasionate de beauty și skincare, fără limită de țară și vârstă.
 
-> **Fișa de surse (Pasul 0).** TIP: plan strategic (nu e conținut de postat). FOLOSITE: `log.md`, rapoartele 15.10 și 16.10, sinteza autoevaluărilor, `idei_in_asteptare.md`, `hashtaguri.md`, retro 13.10, profilul strategic, deciziile ei din mesaje. `knowledge/`: doar verificări țintite (existența materialului la itemii EXPERIENȚĂ). EXCLUSE: `preferinte.md` (necitit), planul v3 doar ca istoric, cifrele din postări promovate (reclama de 10 RON se citește separat).
+## 1. Cifre de pornire (doar organice, din log; nimic estimat)
+- TikTok final: fond portocaliu 534 viz./1 salvare · blush 303/0 · VS 304/1 · Supergoop 291/0 (84h) · fond-diferit 371/0 (60h); comentarii reale de la ne-prietene: 0 la toate [F].
+- Instagram final: portocaliu, blush, VS = 100% urmăritori, 0 salvări, 0 comentarii [F]; Glow Diary 197 viz., 0 salvări [F].
+- «Ordinea produselor» (TikTok, doar ~38 min, NU final): 206 viz., 9 aprecieri, 2 salvări [F].
+- [LIPSĂ] 48h: paleta (25.10), «Ordinea» final (25.10), anticearcăn (26.10), pudră = Experiment 1 (27.10); Supergoop și fond-diferit pe Instagram; fila Audiență. Căutat în `log.md`, `rapoarte/` (20.10), planul activ; nu cer altceva acum, doar capturile la datele din tabel.
+- [H] Tipare: toate cele 5 postări măsurate (EXP și EDU) au sub 2 salvări și 0 comentarii reale pe TikTok. Nu confirmă nicio direcție; un punct de date nu confirmă nimic (director 3c).
 
-## 1. Cadru
+## 2. Tabelul săptămânii
 
-- 7 itemi: **Lu 19, Ma 20, Mi 21, Jo 22, Vi 23, Sa 24, Du 25** (19.10.2026 = luni, verificat). Ritm 7 (țintă). TikTok + IG feed, „postat” = pe ambele. Fără reel/Story/Threads, fără Rare Beauty vs YSL (doar când spune ea), fără sondajul Story, fără schimbarea bio-ului IG, fără capturi de pe site Glow Diary fără slide-ul 2 schimbat.
-- **Ultimele 3 postări înainte de Lu 19 [F]:** fond portocaliu 16.10 (EXPERIENȚĂ, nuanța greșită), blush 17.10 (EDUCAȚIONAL), VS Fashion Show 18.10 (personală, de postat). Ordinea mea ține cont de ele (secțiunea 3).
-- **Format:** 5 carusele (text pe imagini, o frază în caption) + 2 postări cu O poză (Vi 23, Du 25; caption 2–4 propoziții). Niciun item nu e listă. Prima frază din caption IG = expresie căutabilă + un set din `hashtaguri.md`, max 5.
-- **Mix:** 3 EXPERIENȚĂ (Lu, Mi, Vi) · 3 EDUCAȚIONAL (Ma, Jo, Sa) · 1 EXPERIENȚĂ personală (Du). Alternare perfectă, personală 1, nevecină cu alta (ultima 18.10, 7 zile). **Experimente: 1** (Jo 22, X vs Y generic); max 1–2 respectat.
-- **Efort de imagini [C estimare]:** Lu ≈5 · Ma ≈6–8 · Mi ≈5 · Jo ≈6 · Vi 0–1 · Sa ≈6–8 · Du 0–1 → ≈ 29–35. **Ordine de tăiere:** Sa 24 → Jo 22 → Mi 21 (rămân Lu, Ma, Vi, Du).
-- **Retro 22.10** poate ajusta **doar Jo 22 – Du 25**. Lu 19, Ma 20, Mi 21 sunt deja în lucru; Mi 21 se poate totuși confirma/schimba la actualizarea din 20.10 (portocaliu și blush 48h există atunci).
+Ritm 7 (țintă). Formate: 5 carusele + 2 postări cu O poză (≥1 pe săptămână). Mix: 3 EXPERIENȚĂ · 3 EDUCAȚIONAL · 1 personală, în alternanță (ultimele: EXP 22, EXP 24, EDU 25; personală: 18.10). Pragurile sunt **[H, de aprobat]**, aceleași ca la 20.10: EXP ≥1 comentariu real (ne-prietenă) + ≥2 salvări TikTok; EDU ≥3 salvări + ≥2 distribuiri TikTok; personală ≥1 comentariu real + ≥304 viz. TikTok (VS) / ≥110 IG. Măsurare la 48h exact, TikTok și IG separat. Fiecare are și varianta TikTok.
 
-## 2. Cifre de pornire (organice, [F] din log; vârste diferite, nu se compară direct)
+| Zi | Format | Idee | TIP | De ce (date + indicator din profil) |
+|---|---|---|---|---|
+| **Lu 26** | carusel 4–5 | «Balsamul de buze cu nuanță pe care îl folosesc zilnic» (Dr. PAWPAW Tinted Peach Pink Balm, nota ei 10/10) | EXPERIENȚĂ — **EXPERIMENT 2** | Test: copertă cu produsul real în prim-plan, fără fața ei (cele 3 postări salvate de ea, profil §4, au poză de produs pe copertă [H]); ultimele 4 EXP/EDU cu fața pe copertă: 0–1 salvări [F]. Indicator: salvări + comentarii reale. Prag la Mi 28: EXP. Un punct nu confirmă nimic. Categorie nouă în ultimele 7 (buze). |
+| **Ma 27** | carusel 6–8 | «Ten gras sau deshidratat: nu e același lucru» | EDUCAȚIONAL | Skincare = tema secundară, pornind dintr-o problemă reală; problemele căutate au avut publicul potrivit pe TikTok (femei 86–94%, rapoarte 15–16.10) [F]. Indicator: salvări. Prag la Jo 29: EDU (fără distribuiri ca țintă unică). |
+| **Mi 28** | postare O poză + 2–4 propoziții | Personală, **ALES 23.10 (Andreea): F, «Am întrebat ChatGPT cum mă vede»** (alte idei: vezi secțiunea 3) | EXPERIENȚĂ personală | Ultima personală 18.10 (10 zile); regula ~20% personale; conexiune. Indicator: comentarii reale + vizite în profil → follow. Prag la Vi 30: personală. |
+| **Jo 29** | carusel 6–8 | «Bronzer vs contur: la ce e bun fiecare» — **condiționat de citirea Experimentului 1 din 27.10** | EDUCAȚIONAL | Idee amânată din 20.10 «după 27.10» (nu atinge blush-ul). Regula deja aprobată pentru X vs Y: dacă pudra (Du 25) trece pragul pe ambele → rămâne cu altă pereche; pe unul → rămâne cu un singur lucru schimbat; pe niciunul → **înlocuit cu «Ten gras sau deshidratat»** (mutat de la Ma 27, care devine «Dewy, satin sau mat») fără alt X vs Y generic. Indicator: salvări + distribuiri. Prag la Sa 31: EDU. |
+| **Vi 30** | **ALES 23.10 (Andreea): D, «Tutorialul de pe TikTok vs ce a ieșit pe fața mea».** Momentul propus rămâne `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`: «da» explicit se cere după hook, înainte de evaluator. A, B, C = nealese. Textul de mai jos e istoricul opțiunilor. **(era: [DE ALES] 1 din 4** (23.10: Andreea a respins pudra «făina», tonerul Glow Recipe, gelul Terre de Mars și highlighterul Kylie și a cerut «inventează ceva»; cele 4 de mai jos sunt NOI, nu din `idei_in_asteptare.md`, și sunt de tipuri diferite). Sunt doar idei de subiect/unghi: nicio experiență, produs, ingredient, cifră, preț sau rezultat nu e inventat. Faptele de la A, C vin doar din `research` (cu URL), nu le-am scris eu. Ultimele 7 (VS, Supergoop, fond-diferit, ordinea, paleta, anticearcăn, pudra) și restul săptămânii (balsam, gras/deshidratat, personală, bronzer/contur, dewy/satin/mat, sprâncene) verificate pe IDEI/SFATURI.<br><br>**A. [DE ALES] Carusel 5–6 slide-uri, EDUCAȚIONAL — «Borcănelul mic de pe ambalaj nu e decor»** (hook propus, Curiozitate: simbolul de pe ambalaj care arată cât timp poți folosi produsul după ce l-ai deschis; cum îl citești; ce se întâmplă cu produsele fără simbol). **De ce:** întrebare căutată constant de femeile care colecționează beauty (calendare, box-uri, truse mari, tema contului), iar «salvez ca să știu» e exact comportamentul care lipsește (toate postările măsurate final au sub 2 salvări, §1) [H]. **Nerepetare:** ultimele 7 ✓ (nimic despre termen de valabilitate/ambalaj); săptămâna: ⚠ risc mic cu Sa 31 (ambele «ce înseamnă pe etichetă»), așa că nu le punem una lângă alta fără să schimbăm unul. Surse: FOLOSITE tema + `research` ([F] cu URL, perioade doar dacă apar în sursă); EXCLUSE notele și produsele ei, cifrele de pe pachete, afirmații medicale (fără «provoacă infecții»). Prag la Du 01: EDU (≥3 salvări + ≥2 distribuiri TikTok, 48h).<br><br>**B. [DE ALES] Postare O poză + 2–4 propoziții, ÎNTREBARE CĂTRE COMUNITATE (nu e EDU, nu e recenzie) — «Ai voie să păstrezi un singur produs de makeup. Care rămâne?»** (hook propus, Adresare directă + alegere simplă, cum cere `tone_of_voice.md`). **De ce:** toate cele 5 postări măsurate final (§1) au 0 comentarii reale de la ne-prietene [F]; asta e singura idee care cere direct comentariul, cu o întrebare la care răspunzi din experiența ta fără expertiză (criteriul ei din 14.10). Makeup pe primul loc (profil §1). **Nerepetare:** ultimele 7 ✓ (24.10 «cumpăr din nou vs folosesc mai des» e despre recumpărare, aici e despre alegere sub constrângere; fără anticearcăn în exemple); săptămâna ✓. Poză: fața ei sau un cadru fără produse de marcă (echipa decide; nu cer poză de produs). Răspunsul ei la propria întrebare apare doar dacă îl dă ea; nu inventez unul. Surse: FOLOSITE doar întrebarea; EXCLUSE notele ei, orice produs numit. **Risc [H]:** «postare făcută pentru algoritm» (profil §9): întrebarea trebuie să fie reală, iar echipa răspunde în comentarii. Prag la Du 01: ≥3 comentarii reale de la ne-prietene (altfel nu se numără) + ≥2 salvări (48h).<br><br>**C. [DE ALES] Carusel 6–7 slide-uri, EDUCAȚIONAL — «Dupe-ul e același produs? Ce verifici înainte să-l cumperi»** (hook propus, Contraintuitiv/Mit contrazis: un dupe nu e nici «la fel», nici «o păcăleală»; criteriile de comparat: nuanță, finisaj, lista de ingrediente, ambalaj — fără mărci). **De ce:** «dupe» e termenul cel mai căutat și discutat între pasionatele de beauty pe TikTok, iar comparațiile sunt în profil §8 [H, de verificat de `research`]; are miez de dezbatere, deci poate aduce comentarii. **Nerepetare:** ultimele 7 ✓; săptămâna ⚠ medie: Jo 29 e deja o comparație (bronzer vs contur), așa că C înseamnă două «vs» în 2 zile; nu o recomand împreună cu Jo 29 decât dacă Jo 29 cade (condiționat de 27.10). Surse: `research`; EXCLUSE produsele și părerile ei, orice marcă sau pereche de produse numită, afirmații «e identic cu» fără sursă. Prag la Du 01: EDU.<br><br>**D. [DE ALES] Postare O poză + 2–4 propoziții, EXPERIENȚĂ PROPUSĂ, umor — «Tutorialul de pe TikTok vs ce a ieșit pe fața mea»** **[EXPERIENȚĂ PROPUSĂ — DE APROBAT]**: un moment în care a încercat un look după un tutorial și n-a ieșit ca în video; fără produs numit, fără motive și fără detalii nespuse de ea. **De ce:** umorul a avut un loc în feed (baby pink vs roșu, 29.09: 269 viz. TikTok din grilă [F]; nu are comentarii măsurate, deci nu spune nimic despre răspunsuri); formatul «așteptare vs realitate» se caută și se identifică ușor (Identificare). **Nerepetare:** ultimele 7 ✓ (nu e recenzie, ordine, nuanță); singura apropiere de postarea umoristică din 29.09, în afara ultimelor 7. Dacă Andreea spune «nu» la experiență, D cade (nu o înlocuiesc cu alta inventată). Surse: FOLOSITE doar momentul aprobat; EXCLUSE produse, note, prețuri. Prag la Du 01: EXP (≥1 comentariu real + ≥2 salvări TikTok, 48h).<br><br>**Mixul:** B și D păstrează 3 EDU / 3 EXP / 1 personală (B contează ca postare de comunitate, nu EDU). A sau C aduc un al 4-lea EDU (Ma 27, Jo 29, Sa 31 + Vi 30) și 2 EXP: schimb mixul în 4/2/1 DOAR dacă alege A sau C, pentru că ideea e mai bună decât un număr fix.<br><br>**Recomand B** [R]: răspunde direct la golul cel mai mare din log (0 comentarii reale pe toate cele 8 măsurate), nu cere nicio poză de produs, nu atinge nimic din ultimele 7 sau din restul săptămânii și ține mixul. Locul 2: A (cea mai salvabilă; se mută pe Du 01 sau Lu 02 dacă Sa 31 rămâne «decoder»). C doar dacă Jo 29 cade. D doar dacă vrea să aprobe momentul. |
+| **Sa 31** | carusel 6–8 | «Dewy, satin sau mat: ce înseamnă finisajul de pe etichetă» (rubrica «Beauty Decoder», idee triată 16.10) | EDUCAȚIONAL | Termeni căutabili și de salvat ca glosar; makeup pe primul loc. Indicator: salvări + distribuiri. Prag la Lu 02: EDU. |
+| **Du 01** | carusel 4–5 | «Culoarea care nu mi-a plăcut la început» (ABH Brow Powder Duo Ash Brown, nota ei 100/10: «inițial nu mi-a plăcut deloc culoarea… m-am îndrăgostit») | EXPERIENȚĂ | Poveste cu schimbare de părere, alt mecanism decât «folosesc mereu» / «recumpăr»; poza produsului în repo. Indicator: comentarii reale + salvări. Prag la Ma 03: EXP. |
 
-- TikTok: „Prea scump” 1.011 viz./22 aprecieri/5 salvări/2 distribuiri/90% femei (28h) · fond 23.09 1.545 viz./5 salvări (înainte de promovare) · fond portocaliu 533 viz./7 aprecieri/1 salvare/0 comentarii (~38h) · Glow Diary 271 viz./0 salvări (31h; șters de ea).
-- Instagram, 30 zile: 99 interacțiuni, 0 comentarii, 0 salvări. Glow Diary 197 viz., 1 apreciere, 0 salvări (51% din Povești). Fond portocaliu 92 viz., 2 aprecieri la ~17h, sub o postare obișnuită. Urmăritori IG 84,7% bărbați (15.10).
-- [F, PLĂTIT, separat] reclama 10 RON pe caruselul 23.09: 444 atinși, 5 salvări, 20 vizite, 3 urmăriri.
-- Ce spun rapoartele despre direcție [F]: probleme căutate și obiecții reale au publicul potrivit (femei 86–94% pe TikTok), listele și culisele („Glow Diary”) au mers cel mai slab. [H] de aceea planul are 3 educaționale căutabile + 3 experiențe cu un singur produs/o singură poveste, fără liste și fără culise de site.
-- [LIPSĂ] 48h pentru portocaliu, blush, primer, „Prea scump”, VS; fila Audiență (non-urmăritori).
+**Experimente: 2** (E1 = pudra de Du 25, măsurare 27.10; E2 = Lu 26). Ordinea de tăiere dacă e prea mult de imagini [C estimare ≈ 26–30 total]: Sa 31 → Jo 29 → Ma 27.
 
-## 3. Nerepetare față de log (ultimele 3 postări înaintea fiecărei zile)
+### Surse pe item (Pasul 0)
+- **Lu 26** FOLOSITE: `produse_incercate.md` (nota 10/10, hidratează, buze moi, nuanță frumoasă, «folosesc zilnic», «chiar face diferența»); `knowledge/poze/dr-pawpaw-tinted-peach-pink-balm.jpg`. EXCLUSE: prețuri, alte produse, orice folosire în afara buzelor, «recumpăr» (nespus). **Risc [H]:** apare în caruselul «Tested by Deea» (draft nepublicat, amânat de ea); dacă acela se reia, se bate. «Folosesc zilnic» e aproape de «o folosesc mereu» (22.10): centrul = hidratare + nuanță, nu «ce folosesc mereu».
+- **Ma 27** FOLOSITE: tema + obiectivul + `research` ([F] cu URL). EXCLUSE: notele ei, `analiza_ten.md`, cifrele 432/190/17/25, mărci. Fără afirmații medicale. **Risc mediu [H]:** «sebum» a apărut la 20.10 (fond-diferit); aici centrul = starea pielii, nu fondul; `verificator-fapte` recomandat (cercetările recente au avut pagini deschise doar din rezumate).
+- **Mi 28** FOLOSITE: doar materialul ei (`despre_mine.md`, `poze/personal/`). EXCLUSE: produse, note, beauty, orice nespus.
+- **Jo 29** FOLOSITE: `research`. EXCLUSE: notele/produsele ei, mărci, blush-ul ca miez. Fără «glisează» pe copertă (GRESELI 10).
+- **Vi 30** FOLOSITE: nota ei din 23.10 (`idei_in_asteptare.md`: ten cu sebum și deshidratat). EXCLUSE: motive sau mecanisme nespuse, cifre din analiza tenului, explicația liberă/compactă din 25.10. **Risc mediu [H]:** a doua postare cu pudră în 5 zile; mesajul trebuie să fie trăirea ei, nu diferențele (ceară/uleiuri/pulbere), nici «retușuri/geantă».
+- **Sa 31** FOLOSITE: `research`. EXCLUSE: notele ei, mărci. **Risc mediu [H]:** «glow» (Supergoop 19.10) și «finisaj» (pudra 25.10): se compară textul real cu cele două înainte de aviz.
+- **Du 01** FOLOSITE: `produse_incercate.md` (nota 100/10 și citatul ei despre culoare); `abh-brow-powder-duo-*.jpg`. EXCLUSE: Brow Freeze 100/10 «preferat absolut» (nota veche, dinaintea gelului Rare Beauty), prețuri, ordinea rutinei. Ultima postare despre sprâncene: 27.09 (în afara ultimelor 7).
 
-| Zi | Item | Ultimele 3 | Verdict |
-|---|---|---|---|
-| Lu 19 | Supergoop (SPF) | portocaliu, blush, VS | ✓ alt produs, altă categorie (skincare) |
-| Ma 20 | Fond arată diferit (EDU) | blush, VS, Supergoop | ✓ cu risc [H]: portocaliul (fond/nuanță) e al 4-lea înapoi; unghi diferit (finisaj/culoare după aplicare, nu nuanța greșită) |
-| Mi 21 | **ÎNLOCUIT (Andreea, 19.10, portocaliu sub prag): «Ordinea produselor contează?» (EDU)** | Supergoop, fond-diferit, VS | ✓ cu risc [H]: se atinge de Ma 20 slide 4 (straturi); unghi diferit: ORDINEA aplicării, nu timpul de absorbție. «Două AI-uri» → idei în așteptare |
-| Jo 22 | **APROBAT 20.10: Paleta de farduri pe care o folosesc mereu (EXP)** — înlocuiește Blush vs bronzer | Supergoop, fond-diferit, AI | ✓ cu risc [H]: blush 17.10 (5 zile), alt unghi (rolul fiecăruia) |
-| Vi 23 | Anticearcăn (EXP) | fond-diferit, AI, bronzer | ✓; ten/fond la 3 zile de Ma 20, alt produs și alt unghi (recumpărare) |
-| Sa 24 | **APROBAT 20.10: Pudră liberă vs compactă (EDU, Experiment 1)** — înlocuiește Machiaj încărcat | AI, bronzer, anticearcăn | ✓ unghi: straturi/ordine, nu un produs |
-| Du 25 | Personală | bronzer, anticearcăn, încărcat | ✓ ultima personală 18.10 |
+## 3. Postarea personală Mi 28 — 3 idei (orchestratorul o întreabă pe Andreea doar «care idee?»)
+Doar din `despre_mine.md` și `poze/personal/`; nimic nespus nu se adaugă.
+- **F. «Am întrebat ChatGPT cum mă vede»** — cele 12 răspunsuri (imaginea există; ea a fost de acord cu toate, 29.09; se spune că le-a generat ChatGPT). Întrebare finală către urmăritoare. **Recomand F [R]**: se răspunde ușor în comentarii, fără expertiză; «Două AI-uri» a fost scos, deci nu mai e vecin cu ea. Regula caption-ului: nu repetă textul de pe imagine.
+- **D. «Magazinul de rujuri pe care l-am desenat»** — LuxeGloss, făcut de ea în Figma; se spune doar ce se vede și ce a zis ea (motivul, data, scopul = nespuse).
+- **C. «Pijamalele mele (și tricoul cu matcha)»** — 3 seturi cu dungi, selfie-uri cu fața acoperită de telefon; «adoră matcha». Nimic despre unde le poartă sau de când.
+Dacă nu alege, Mi 28 rămâne gol și săptămâna merge cu 6; nu se inventează nimic. «Săgetător / harta astrală» rămâne în așteptare.
 
-## 4. Tabelul săptămânii (draft)
+## 4. Nerepetare față de ultimele 7 din log (IDEI și SFATURI, nu doar titluri)
+Ultimele 7: VS 18.10 · Supergoop 19.10 · fond-diferit 20.10 (sebum, timp, straturi, subton, lumină) · ordinea 21.10 («depinde», ordinea aplicării) · paleta 22.10 («o folosesc mereu», se blenduiește) · anticearcăn 24.10 («cumpăr din nou vs folosesc mai des», Estée, MAC) · pudră 25.10 (diferența liberă/compactă, aplicare, retușuri/geantă, folosite împreună, alegerea depinde de cum o folosești).
 
-Pentru toți: măsurare la **48h exact** (vârsta scrisă pe captură), TikTok + IG separat; pragurile sunt **[R] propuse, de aprobat odată cu planul**. Flux simplu la fiecare: hook (min. 5, alege directorul) → citirea orchestratorului → `evaluator-romana` → `corector-logica` → `paznic-reguli` → Andreea generează imaginile → `verificator-imagini` cu decupaje mărite (GRESELI 23–24). La EDUCAȚIONAL: `research` ([F] cu URL) înainte; `verificator-fapte` doar dacă decide orchestratorul.
-
-### Lu 19.10 — carusel 5 slide-uri — EXPERIENȚĂ
-- **Idee / titlu propus:** „Merită Supergoop Glowscreen SPF 30 pentru tenul care lucește deja?” (formularea ei din 14.10, `hashtaguri.md`). Un produs, verdictul ei.
-- **Surse:** FOLOSITE: `produse_incercate.md` ([F] „Îl recumpăr: Da”, textura, cum se absoarbe, glow subtil; notă completă). EXCLUSE: prețul, capturile Glow Diary, alte produse, orice dezavantaj nespus de ea (în notă nu e niciunul).
-- **Risc:** Supergoop a apărut ca exemplu pe slide 4 din Glow Diary (15.10); aici e părerea completă, alt unghi. Dacă directorul îl consideră prea aproape, se alege alt produs cu notă completă.
-- **De la Andreea:** poza produsului lipsește din repo; o trimite ca date sau textul numește produsul fără ambalaj pe imagine. Efort: mediu (≈5). Itemul cel mai rapid de pornit (nu cere `research`).
-- **Indicator:** comentarii reale + salvări. **Măsurare:** Mi 21. **Prag:** ≥3 salvări TikTok și ≥1 comentariu real. Reper: „Prea scump” 5/0. Set hashtag: 4 sau 2.
-
-### Ma 20.10 — carusel 6–8 slide-uri — EDUCAȚIONAL
-- **Idee / titlu propus:** „De ce fondul arată diferit după ce îl aplici” (idee ChatGPT triată EDU, 16.10). O singură problemă, cauze cu surse.
-- **Surse:** FOLOSITE: tema + obiectivul + `research`. EXCLUSE: notele/produsele ei (Clinique, Rare Beauty), mărcile, pozele de produs; copertă/final cu fața ei opțional.
-- **Nerepetare:** NU repetă „fondul se topește până la prânz” (23.09: persistență) și nici nuanța greșită (16.10). Rezervă dacă e prea aproape: „De ce machiajul arată încărcat” (Sa 24) mutat aici.
-- **De la Andreea:** nimic în afară de imagini. Efort: mediu–mare (≈6–8).
-- **Indicator:** salvări + non-urmăritori IG. **Măsurare:** Jo 22 (în ziua retro-ului). **Prag:** ≥3 salvări TikTok și ≥36% non-urmăritori IG. Reper: fond 23.09 5 salvări. Set hashtag: 3.
-
-### Mi 21.10 — **ÎNLOCUIT 19.10 (Andreea: «Da înlocuim»; portocaliu sub prag, regula de mai jos): «Ordinea produselor contează?», carusel EDUCAȚIONAL (skincare → SPF → primer → fond → fixare), scris de agent-carusel cu `research` înainte.** Itemul vechi, păstrat pentru istoric:
-### (vechi) Mi 21.10 — carusel 5 slide-uri — EXPERIENȚĂ (întrebare pentru comentarii)
-- **Idee / titlu propus:** „Două AI-uri, două păreri despre fața mea: cald sau rece?” Întrebare binară, cu fața pe copertă.
-- **Surse:** FOLOSITE: `profil_frumusete.md` (Makeup DNA, estimare AI), analiza de culori Vară Soft (`despre_mine.md`, `poze/analiza-culori-vara-soft-ai.png`), subton neutru (`profilul_meu.md`); totul spus ca „estimare AI”. EXCLUSE: povestea Clinique, fonduri/nuanțe de produs, paleta caldă ca regulă de machiaj (A6).
-- **Riscuri [H]:** aceeași mecanică ca portocaliul (întrebare simplă + fața pe copertă), care e acum sub prag; subtonul e atins de portocaliu și blush. **Se decide la actualizarea din 20.10** cu portocaliul la 48h: dacă e sub prag, itemul se înlocuiește cu „Ordinea produselor contează?” (EDU) sau altul din rezervă.
-- **De la Andreea:** nimic. Efort: mediu (≈5).
-- **Indicator:** comentarii reale. **Măsurare:** Vi 23. **Prag:** ≥3 comentarii reale (nu de la prietene) pe o platformă. Reper: fond 23.09 4 comentarii; IG 0 pe 30 de zile. Set hashtag: 3.
-
-### Jo 22.10 — **ÎNLOCUIT 20.10 (Andreea: «la toate 3 da»; regula nerepetării): «Paleta de farduri pe care o folosesc mereu» (Natasha Denona Mini, nota ei 10/10), EXPERIENȚĂ, carusel 4–5 slide-uri; brief complet în `outputs/rapoarte/2026-10-20-plan-22-24-octombrie-draft.md`; textul îl scrie agent-carusel.** Itemul vechi, pentru istoric: Blush vs bronzer (EDU, Experiment 1) → idei în așteptare («Bronzer vs contur», după 27.10).
-### (vechi) Jo 22.10 — carusel 6–8 slide-uri — EDUCAȚIONAL, EXPERIMENT 1
-- **Idee / titlu propus:** „Blush vs bronzer: la ce e bun fiecare” (X vs Y generic între tipuri de produs, ideea ei din 14.10). Alternative din aceeași listă: pudră liberă vs compactă, concealer vs corector colorat.
-- **Surse:** FOLOSITE: `research` ([F] cu URL). EXCLUSE: notele/părerile ei, mărcile, produsele ei; imagini generice. Format: copertă + un slide per produs + „la ce e bun” + întrebarea finală; modelul de design al ei = doar inspirație, cu paleta noastră.
-- **Conflict deja anunțat în `idei_in_asteptare.md`, de rezolvat la scriere:** fraza „swipe to see how they differ” din modelul ei contrazice GRESELI 10; adaptare: coperta fără „glisează”.
-- **EXPERIMENT 1.** Ipoteză [H]: o comparație „la ce e bun fiecare” se salvează și se trimite mai mult decât un ghid de alegere. **Prag la 48h (Sa 24):** ≥3 salvări + ≥2 distribuiri TikTok și ≥36% non-urmăritori IG. Reper: „Prea scump” 5 salvări/2 distribuiri. **Regulă:** ambele = încă un X vs Y generic cu altă pereche; unul = încă unul cu un singur lucru schimbat; niciunul = nu mai propun X vs Y generic (Rare Beauty vs YSL rămâne doar la cererea ei și ar ocupa acest slot). Un punct de date nu confirmă nimic (prag 3 postări, director 3c).
-- **De la Andreea:** acordul pe temă. Efort: mediu–mare (≈6; `research` + `verificator-fapte` recomandat). Set hashtag: 3.
-
-### Vi 23.10 — postare cu O poză + 2–4 propoziții — EXPERIENȚĂ — **APROBAT 20.10 (Andreea: «la toate 3 da»); lipsește numele anticearcănului MAC: Andreea îl dă; brief în `outputs/rapoarte/2026-10-20-plan-22-24-octombrie-draft.md`; întrebarea finală NU e «înainte/după fond» (era 21.10)**
-- **Idee / titlu propus:** „Anticearcănul pe care îl recumpăr și cel pe care îl folosesc de fapt” (idee din `idei_in_asteptare.md`, 02.10).
-- **Surse:** FOLOSITE: `produse_incercate.md`, intrările din 02.10 ([F]: Estée Double Wear îl recumpără, spune ea „nu crapă, nu am sebum, sunt hidratante”; mai des folosește un anticearcăn roz MAC sau Rodial Banana). Poza Estée Double Wear e în repo (`knowledge/poze/2026-10-02-estee-double-wear-concealer.jpg`). EXCLUSE: prețuri, observația „se estompează peste Rare Beauty vs MUP” (a fost în „Prea scump”, slide 5), orice motiv nespus.
-- **Cere nota ei (ca dată, nu întrebare):** numele exact al anticearcănului MAC ([DE CONFIRMAT]). Dacă nu vine, textul spune „un anticearcăn roz de la MAC”, exact cum a spus ea.
-- **Risc [H]:** aproape de „Prea scump” prin Estée; verificat în log la brief.
-- **Indicator:** comentarii reale + salvări. **Măsurare:** Du 25. **Prag:** ≥1 comentariu real și ≥2 salvări TikTok. Efort: mic–mediu (0–1 imagini). Set hashtag: 1 sau 4.
-
-### Sa 24.10 — **ÎNLOCUIT 20.10 (Andreea: «la toate 3 da»; regula nerepetării): «Pudră liberă vs compactă», carusel 6–8 slide-uri, EDUCAȚIONAL, EXPERIMENT 1; prag ≥3 salvări și ≥2 distribuiri pe TikTok; brief în `outputs/rapoarte/2026-10-20-plan-22-24-octombrie-draft.md`; textul îl scrie agent-carusel, cu `research` înainte.** Rezervă: «Fond vs BB/CC». «Machiaj încărcat» scos (repeta straturile/ordinea din 20–21.10).
-### (vechi) Sa 24.10 — carusel 5–6 slide-uri — EDUCAȚIONAL
-- **Idee / titlu propus:** „De ce machiajul arată încărcat chiar cu puține produse” (idee ChatGPT triată EDU, 16.10).
-- **Surse:** FOLOSITE: `research` ([F] cu URL). EXCLUSE: notele și produsele ei, mărcile. Copertă/final cu fața ei opțional.
-- **Nerepetare:** blush-ul (17.10) a spus „prea intens”; aici centrul = straturi, textură, ordine, nu intensitatea unui produs.
-- **De la Andreea:** nimic în afară de imagini. Efort: mediu (≈6–8).
-- **Indicator:** salvări + non-urmăritori IG. **Măsurare:** Lu 26. **Prag:** ≥3 salvări TikTok și ≥36% non-urmăritori IG. Set hashtag: 3.
-
-### Du 25.10 — postare cu O poză + 2–4 propoziții — EXPERIENȚĂ personală — [DE APROBAT: care idee?]
-- **Idei** (doar din `despre_mine.md` + `poze/personal/`): **D** „Magazinul de rujuri pe care l-am desenat” (LuxeGloss din Figma; legat de makeup; se spune doar ce se vede și ce a zis ea) · **C** „Pijamalele mele (și tricoul cu matcha)” · **E** „Săgetător: ce spune harta mea astrală” (doar semnele). Recomand **D** [R]. **F** (ChatGPT, 12 răspunsuri) nu acum: ar urma imediat după „Două AI-uri” (Mi 21).
-- **Surse:** FOLOSITE: doar materialul ei. EXCLUSE: produse, note, `analiza_ten`, orice beauty. Dacă nu alege: săptămâna merge cu 6; nu se inventează nimic.
-- **De la Andreea:** alegerea ideii. Efort: mic (0–1 imagini).
-- **Indicator:** comentarii reale + vizită → follow. **Măsurare:** Ma 27. **Prag:** ≥1 comentariu real și viz. ≥ Kong (IG 120) / ≥269 pe TikTok. Set hashtag: la brief.
-
-## 5. Blocuri (din raportul „fete pe Instagram”)
-
-- **Bloc A, deja testat (probleme/obiecții reale, căutabile):** Ma 20, Sa 24 (educaționale), Lu 19, Vi 23 (experiență cu un produs/o decizie).
-- **Bloc B, max 1–2 experimente:** Jo 22 = 1; Mi 21 e „test” fără număr. Candidate care cer aprobare, NU intră: final „Urmărește-mă…” (conflict, secțiunea 7); reclamă nouă; trecere TikTok → IG prin caption (decis: doar în bio).
-- **Bloc C, la cererea ei:** postarea personală Du 25. Story-ul cu sondaj: amânat de ea, nu intră.
-
-## 6. Regula de decizie la retro (Jo 22.10, la mijlocul săptămânii)
-
-Se pot ajusta **doar Jo 22 – Du 25**. Date la 22.10 (dacă există capturile): portocaliu 48h, blush 48h, VS 48h, primer 48h, „Prea scump” 48h, Supergoop 48h (21.10), eventual fond-diferit (22.10), fila Audiență. Fără cifre estimate; ce lipsește rămâne [LIPSĂ] și nu se decide.
-
-1. **Ghiduri căutabile (blush 17.10; primer 14.10):** blush ≥3 salvări TikTok **și** ≥36% non-urmăritori IG → Sa 24 rămâne, iar Vi 23 (anticearcăn) poate fi înlocuit cu un al treilea educațional dacă Andreea vrea mai mult educațional. Doar unul din două → Sa 24 rămâne cu un singur lucru schimbat (titlul sau expresia din prima frază). Niciunul **și** primerul sub 3 salvări → „ghidurile căutabile” nu mai sunt „cea mai bună direcție”: Sa 24 devine item de experiență + obiecție, iar decizia o ia Andreea.
-2. **Întrebare simplă pentru comentarii (portocaliu 18.10; AI-uri 23.10):** dacă portocaliul a rămas sub prag (≥3 comentarii reale ȘI ≥3 salvări) și „Două AI-uri” la 48h tot sub prag, mecanismul „întrebare simplă + fața pe copertă” nu se mai propune; întrebările finale rămân doar ca încheiere, nu ca miez.
-3. **Experiment 1 (X vs Y):** se citește la Sa 24, după retro; regula din item.
-4. **Fete pe IG (fila Audiență → Non-urmăritori):** cresc dar rămân mai ales bărbați → schimbăm *ce* postăm (spre subiecte cu 86–94% femei pe TikTok). Fete, dar vizită → follow mic (4 urmăriri la 100 vizite [C]) → doar propunere pe postările fixate/bio [DE APROBAT]; bio rămâne neschimbat.
-5. **IG salvări:** dacă după 3 postări tot 0 salvări (acum 0 peste tot), IG = vitrină, testele se citesc pe TikTok; se anunță Andreea.
-6. **Încredere:** un punct de date = [H]; confirmarea cere 3 postări cu același tipar (director 3c). Cifrele plătite nu intră.
-7. **Rezervă pentru înlocuiri:** „Ordinea produselor contează?”, „Cum alegi subtonul” (după blush), pudră liberă vs compactă, „3 lucruri de verificat înainte să recumperi un produs” (Testul de 3 întrebări), „F. Am întrebat ChatGPT cum mă vezi” (personală), „Merită…” cu alt produs cu notă completă.
-
-## 7. Propuneri care cer aprobarea ei explicită (NU sunt în plan)
-
-- **[DE APROBAT] Final „Urmărește-mă pentru partea 2” într-o postare.** **BLOCANT — CONFLICT REGULI: propunerea (cerere de urmărire peste întrebarea finală) vs `tone_of_voice.md` linia 39 („nu se adaugă alte cereri peste ele”) și `verificare.md` linia 43 („salvează + urmărește + intră pe link în aceeași postare = pică”).** Dacă „partea 2” ar fi pe imagine, se bate și cu GRESELI 10. Nu aleg eu; orchestratorul i-o spune. Dacă o aprobă: excepție scrisă, măsurată prin urmăriri noi la 48h ca [H].
-- **[DE APROBAT] Un nou test de reclamă plătită:** propus [R] abia după retro, pe cel mai bun educațional organic, 10 RON/1 zi (ca 16.10: 9,87 RON, 444 atinși, 3 urmăriri), audiența ei (femei pasionate de beauty, skincare, fără limită de țară sau de vârstă, 22.10), cu fila Audiență a reclamei la final. Se repetă doar dacă ≥3 urmăriri pentru ≤10 RON **și** publicul atins e majoritar femei. Plătit ≠ organic. Alt buget doar cu acordul ei.
-- **[DE APROBAT]** planul în ansamblu, tema Jo 22, alegerea ideii Du 25, pragurile din secțiunile 4 și 6 (propuse de mine).
-
-## 8. Date lipsă și calendarul actualizărilor / măsurătorilor
-
-| Lipsă / măsurare 48h | Când | Efect |
+| Item | Ce din ultimele 7 ar putea fi atins | Verdict |
 |---|---|---|
-| Fond portocaliu 48h (TikTok + IG) | Du 18.10 | decizia pentru Mi 21; regula 6.2 |
-| VS Fashion Show: de postat 18.10 | 18.10 | nerepetare Lu 19 |
-| Blush 48h: salvări TikTok, non-urmăritori IG, Audiență | Lu 19.10 | regula 6.1 (Sa 24) |
-| VS 48h | Ma 20.10 | reper personală (Du 25) |
-| Lu 19 Supergoop 48h | Mi 21.10 | reper pentru retro |
-| Ma 20 fond-diferit 48h | Jo 22.10 | regula 6.1 |
-| Mi 21 AI-uri 48h | Vi 23.10 | regula 6.2 |
-| Jo 22 X vs Y 48h (Experiment 1) | Sa 24.10 | regula din item |
-| Vi 23 anticearcăn / Sa 24 încărcat / Du 25 personală 48h | Du 25 / Lu 26 / Ma 27 | retro final ~29.10 |
-| Primer 48h (TikTok: doar captură ~66h; IG: nimic), „Prea scump” 48h (doar 12h și 28h) | cât mai repede | regula 6.1 |
-| Fila Audiență → Non-urmăritori, vizite în profil după fiecare postare | la fiecare 48h | regula 6.4 |
+| Lu 26 balsam | «folosesc mereu» (22.10), «folosesc mai des» (24.10) | ✓ alt produs, altă categorie; risc de ton marcat mai sus |
+| Ma 27 gras/deshidratat | sebum (20.10) | ✓ cu risc mediu, alt unghi (starea pielii) |
+| Mi 28 personală | VS 18.10 (alt subiect) | ✓ |
+| Jo 29 bronzer vs contur | blush 17.10 (în afara ultimelor 7), aplicare (25.10) | ✓ rolul fiecăruia, nu «cum aplici» |
+| Vi 30 «ca făina» | pudră 25.10 | ✓ cu risc mediu, mesaj diferit (trăirea ei) |
+| Sa 31 dewy/satin/mat | glow (19.10), finisaj (25.10) | ✓ cu risc mediu |
+| Du 01 culoarea | paleta 22.10 («culori superbe») | ✓ alt produs, alt mecanism (părere schimbată) |
+Subtonul, absorbția, ordinea straturilor și «recumpăr/cumpăr din nou» rămân interzise ca mesaje. Nu există repetare cerută explicit de Andreea, deci niciun BLOCANT de nerepetare.
 
-**Actualizările planului:** Du 18.10 (portocaliu) · Lu 19.10 (blush) · **Ma 20.10 seara: v4 cu VS și decizia pentru Mi 21** · Jo 22.10 retro + ajustare Jo 22 – Du 25. **Aprobare cerută cât mai repede pentru Lu 19 – Mi 21** (sunt itemi noi, neaprobați; Lu 19 nu cere `research`). Cererile de mai sus sunt date, nu întrebări; am căutat înainte în `log.md` (integral), `analiza-top5-vs-ultimele5`, `director-fete-pe-instagram` (GRESELI 18).
+## 5. Ce intră în așteptare / nu intră
+Rămân în `idei_in_asteptare.md`: «Fond vs BB/CC», «Testul de 3 întrebări» (după 29.10, ca să nu fie vecin cu «cumpăr din nou»), Huygens Lash Conditioner (fără poză în repo, deci nu poate fi item EXP), harta astrală, GoodieBox Q4 (fără nicio părere de la ea), «Două AI-uri», «Rare Beauty vs YSL» (doar când spune ea), sondajul Story. Fără reel, Story, Threads, «dau note». «Urmărește-mă pentru partea 2» nu intră (conflict rămas din 17.10, neaprobat).
 
-## 9. Revizie (N), propuneri NEAPLICATE
-1. Măsurare mereu la 48h exact, cu vârsta pe captură (în 16.10 doar 11 postări TikTok erau clasabile, la 28h–9 zile).
-2. Curățenia din `idei_in_asteptare.md`, propusă și la 13.10; acolo se adaugă ca amânați (fără dată): spa Pinterest, analiza tenului, ochi căzuți.
+## 6. Măsurători 48h în săptămână
+Mi 28 balsam · Jo 29 gras/deshidratat · Vi 30 personală · Sa 31 bronzer/contur · Du 01 «făina» · Lu 02 decoder · Ma 03 sprâncene. Înainte: 27.10 Experiment 1 (pudră), 25.10 paleta și «Ordinea», 26.10 anticearcăn. Capturile vin de la Andreea la aceste date; ce lipsește rămâne [LIPSĂ].
 
-## 10. Citit / necitit
+## 7. Citit / necitit
+**Citit integral:** `GRESELI-CARE-NU-SE-REPETA.md`, `REGULI-COMUNE.md`, `content_agent/CLAUDE.md`, `verificare.md`, `prompts/director_marketing.md`, profilul strategic, `outputs/log.md` (întreg, în două bucăți), `context/plan_continut.md`, `context/content_strategy.md`, `context/tone_of_voice.md`, `context/hashtaguri.md`, `outputs/idei_in_asteptare.md`, `outputs/retro/2026-10-13.md`, `rapoarte/2026-10-20-plan-22-24-octombrie-draft.md`, `knowledge/despre_mine.md`.
+**Citit parțial:** `knowledge/produse_incercate.md` (liniile 1–288 + grep «recump/preferat/nota»; liniile 289–426 doar prin grep), listă de fișiere din `knowledge/poze/` (primele 100 din 169).
+**Necitit:** `preferinte.md`, `brand.md`, `audience.md`, `identitate_vizuala.md`, `limba_romana_beauty.md`, `reguli_imagini.md`, restul rapoartelor din `outputs/rapoarte/` (am folosit log-ul și raportul din 20.10), textele caruselelor/postărilor recente (nerepetarea s-a făcut pe rândurile din log și pe coloana «Sfaturi/idei spuse», care există doar la ultimele 2 rânduri).
+**Verificare incompletă** (necitit + citire parțială): fără verdict final «APROBAT»; `paznic-reguli` nu a rulat (planul nu e conținut).
 
-**Citit integral:** `GRESELI-CARE-NU-SE-REPETA.md`, `content_agent/CLAUDE.md`, `instagram_brand_strategy_profile.md`, `prompts/director_marketing.md`, `context/plan_continut.md` (v3, doar ca istoric), `outputs/retro/2026-10-13.md` (singurul din folder), `2026-10-15-director-fete-pe-instagram.md`, `2026-10-16-analiza-top5-vs-ultimele5.md`, `autoevaluare-2026-10-16/SINTEZA.md`, `idei_in_asteptare.md`, `context/hashtaguri.md`, `outputs/log.md` (în bucăți, liniile 1–67, tot).
-**Citit parțial / țintit:** `produse_incercate.md` (grep + liniile 71–84), `analiza_ten.md`, `profil_frumusete.md`, `profilul_meu.md` (grep), `tone_of_voice.md` și `verificare.md` (doar liniile 39 / 43 și grep), `content_strategy.md` (grep „Ritm”, „Ce a mers”), `outputs/carusele/2026-10-15-glow-diary.md` (grep Supergoop).
-**Necitit:** `preferinte.md`, `brand.md`, `audience.md`, `limba_romana_beauty.md`, `reguli_imagini.md`, `despre_mine.md`, `verificare.md`/`tone_of_voice.md`/`content_strategy.md` integral, capturile .jpg.
-**Verificare incompletă** (ultimele două grupuri); fără verdict final. `paznic-reguli` nu a rulat.
+## 8. Reguli verificate
+GRESELI 1–4 ✓ · 5 ✓ (nicio întrebare de fapt către ea; «care idee?» e pusă de orchestrator) · 6/16 ✓ (nicio experiență, motiv, cifră sau preț inventat; la Vi 30 și Du 01 doar nota ei) · 7, 10 ✓ · 11/12/13–15/22 nu se aplică (fără texte de postări) · 17 ✓ (tip + surse folosite/excluse la fiecare item; EDU fără notele ei) · 18 ✓ (căutat în log, planul activ, raportul din 20.10 înainte de [LIPSĂ]) · 19–21 ✓ · 23–24 ✓ («verificare incompletă», nu «bun») · Platforme (TikTok + IG feed; fără Story/Threads) ✓ · Ritm 7 ✓ · Carusele + poze predominant ✓ · Fără reel / «dau note» ✓ · Max 1–2 experimente ✓ (2) · ≥1 postare cu O poză ✓ · Personale: 1, nevecină ✓ · Nerepetare pe idei/sfaturi vs ultimele 7 ✓ (secțiunea 4) · Pilonul Dovadă: nu se aplică · Plătit ≠ organic ✓ · Rezultate la 48h ✓ · Profil: fără PR presupus, fără «doar pentru algoritm» ✓ · Imagini: produsele EXP au poză în repo ✓, EDU generice ✓ · `plan_continut.md` neatins ✓ · Revizie/audit de reguli: nu a fost cerut, omis ✓ · **Conflicte reale de reguli: niciunul** (coperta fără față la Lu 26 e test, nu regulă: `verificare.md` §5b-IG).
 
-## 11. Reguli verificate
-GRESELI 1–4 ✓ · 5 ✓ (cereri = date; alegerea ideii permisă) · 6/16 ✓ (nicio experiență/cifră/preț de produs inventat; Supergoop și anticearcăn doar din note) · 7 ✓ · 10 ✓ (conflictul „partea 2” marcat; X vs Y fără „glisează”) · 11/12 nu se aplică (nu e conținut; paznicul la decizia orchestratorului) · 13–15, 22 nu se aplică (fără texte de postări) · 17 ✓ (surse folosite/excluse la fiecare item; EDU fără notele ei) · 18 ✓ · 19–21 ✓ · 23–24 ✓ («verificare incompletă», nu «bun») · Platforme ✓ · Ritm 7 ✓ · Max 1–2 experimente ✓ (1) · Nu două liste la rând ✓ (0 liste) · Personale: 1, nevecină ✓ · Nerepetare față de ultimele 3 (portocaliu 16.10, blush 17.10, VS 18.10), tabel în secțiunea 3, cu riscuri marcate · Calendar: zilele verificate (19.10.2026 = luni) ✓ · Platit ≠ organic ✓ · Rezultate la 48h ✓ · Profil: fără PR presupus, fără „doar pentru algoritm” ✓ · Rare Beauty vs YSL doar la cererea ei ✓ · Itemii vechi (spa, ten, ochi) scoși ✓ · Nimic aplicat/publicat ✓ · Conflicte: 1 BLOCANT („Urmărește-mă pentru partea 2”).
-
----
-
-## Actualizare 23.10 (Andreea) — ordinea ultimelor zile; la sfârșitul planului, nu se citește peste tabelul de mai sus
-- **Jo 22 «Paleta de farduri pe care o folosesc mereu»:** postată **Vineri 23.10** (nu Joi 22.10). Măsurare 48h = 25.10.
-- **Vi 23 (postarea cu anticearcănele Estée Lauder + MAC, O poză):** mutată pe **Sâmbătă 24.10** (mâine). Măsurare 48h = 26.10.
-- **Sa 24 «Pudră liberă vs compactă» (EDU, Experiment 1):** mutată pe **Duminică 25.10**. Măsurare 48h = 27.10.
-- **Du 25 (personală):** nu mai are item; ideea (D/C/E) rămâne în `idei_in_asteptare.md`.
+## Next
+Aprobi planul pentru 26.10 – 01.11 (pragurile propuse, Experimentul 2 și alegerea ideii pentru Mi 28 rămân de confirmat)?
