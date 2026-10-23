@@ -175,3 +175,6 @@ Nu intră în plan până nu alege ea (plan 22.10). Etichete: **EDU** = educați
 - **«Două AI-uri, două păreri despre fața mea: cald sau rece?» (Mi 21, scos 19.10):** întrebare binară cu fața pe copertă; scos fiindcă portocaliul (aceeași mecanică) a rămas sub prag. Se reia doar la cererea ei sau după retro.
 
 - **«Bronzer vs contur» (scos din Jo 22, 20.10):** nu atinge blush-ul; se reia după 27.10. **«Machiaj încărcat» (Sa 24, scos 20.10):** repeta straturile/ordinea din Ma 20 și Mi 21; nu se reia fără unghi complet nou. **«Huygens Lash Conditioner» (rezervă Jo 22):** nota 8,7/10, fără poză în repo.
+
+- **Idee (23.10, din nota ei):** «Pudra compactă mă face să arăt ca făina» (EXPERIENȚĂ; ten cu sebum și deshidratat). Doar din cuvintele ei; fără motive sau mecanisme inventate; produsul/marca îl dă ea. După caruselul «Pudră liberă vs compactă» (24.10), ca să nu repete.
+
