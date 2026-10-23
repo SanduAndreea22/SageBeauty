@@ -14,11 +14,11 @@ Pudra liberă lasă, de obicei, un aspect mai fin, aproape transparent pe piele.
 
 ## Ecran 4
 La ce e bună pudra compactă.
-Pudra compactă e, de obicei, mai practică pentru ce îți mai pui peste zi, ca să-ți reîmprospătezi machiajul: încape ușor și se varsă mai greu în geantă. Se aplică cu puful din cutiuță sau cu o pensulă și poți pune puțină, doar unde ai nevoie. Dacă pui prea multă pudră compactă, poate arăta ca un strat gros pe piele.
+Pudra compactă e, de obicei, mai practică pentru retușurile de peste zi: încape ușor în geantă și se varsă mai greu. Se aplică cu puful din cutiuță sau cu o pensulă și poți pune puțină, doar unde ai nevoie. Dacă pui prea multă pudră compactă, poate arăta ca un strat gros pe piele.
 
 ## Ecran 5
 Nu ești obligată să alegi una singură.
-Pudra liberă și pudra compactă au roluri diferite, așa că unele femei le folosesc pe amândouă: pe cea liberă acasă, pe cea compactă pentru ce își mai pun peste zi, ca să-și reîmprospăteze machiajul.
+Pudra liberă și pudra compactă au roluri diferite, așa că unele femei le folosesc pe amândouă: pe cea liberă acasă, pe cea compactă pentru retușuri peste zi.
 
 ## Ecran 6
 Tipul de ten nu decide singur ce pudră alegi.
@@ -28,8 +28,8 @@ Pentru tenul gras, pudra liberă este adesea recomandată, dar și pudra compact
 Pudra liberă și pudra compactă, pe scurt.
 De obicei:
 Pudra liberă: aspect fin, aproape transparent pe piele; mai puțin practică atunci când ești plecată de acasă.
-Pudra compactă: practică pentru ce îți mai pui peste zi, ca să-ți reîmprospătezi machiajul; încape ușor în geantă.
-Cele două pudre: unele femei le folosesc pe amândouă, pe cea liberă acasă și pe cea compactă ca să-și reîmprospăteze machiajul peste zi.
+Pudra compactă: practică pentru retușuri peste zi; încape ușor în geantă.
+Împreună: unele femei le folosesc pe amândouă, pe cea liberă acasă și pe cea compactă pentru retușuri peste zi.
 Alegerea pudrei: contează formula pudrei și cantitatea, nu doar tipul de ten.
 
 ## Ecran 8 (final)
