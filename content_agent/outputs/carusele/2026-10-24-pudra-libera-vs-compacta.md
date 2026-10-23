@@ -5,19 +5,19 @@
 - **SURSE FOLOSITE (rol):**
   - `outputs/rapoarte/2026-10-20-plan-22-24-octombrie-draft.md`, itemul Sa 24 (brief): titlul, unghiul (tipul de produs și la ce e bun fiecare), ce NU intră, o singură acțiune (răspunsul la întrebarea finală), fără «glisează».
   - `context/plan_continut.md` (Sa 24.10: aprobat de Andreea 20.10, «la toate 3 da»).
-  - `outputs/rapoarte/2026-10-23-research-pudra-libera-vs-compacta.md`: toate faptele. **Limită anunțată de `research`: nicio pagină-sursă nu a putut fi deschisă; tot ce e mai jos este [O] / NEVERIFICAT pe pagina originală.** De aceea textele spun «în general», «de obicei», «poate», «de multe ori»; nu au cifre, mărci, nume de specialiști, «dermatolog», inhalare/Health Canada, mecanisme [H] sau mituri neconfirmate.
+  - `outputs/rapoarte/2026-10-23-research-pudra-libera-vs-compacta.md`: toate faptele. **Limită anunțată de `research`: nicio pagină-sursă nu a putut fi deschisă; tot ce e mai jos este [O] / NEVERIFICAT pe pagina originală.** De aceea textele păstrează prudența («în general», «de obicei», «poate», «de multe ori»), cel mult UNA dintre ele pe ecran (Andreea, 24.10: după evaluator); nu au cifre, mărci, nume de specialiști, «dermatolog», inhalare/Health Canada, mecanisme [H] sau mituri neconfirmate.
   - `outputs/log.md` (integral) și `context/haine_folosite.md`: nerepetare idei/sfaturi (ultimele 7), hook, haine, sunete; suprafețe/sunete verificate cu căutare în `outputs/`.
   - `andreea-referinta-fata.jpg`: doar fața și părul, pentru imaginile 1 și 8 (A7: fața poate apărea la educațional).
   - `context/hashtaguri.md`: `#MakeupRomania` (setul 3), `#BeautyCommunity` (setul 4); `#PudraLibera`, `#PudraCompacta`, `#MakeupBasics` sunt specifice temei.
   - `outputs/carusele/2026-10-21-ordinea-produselor.md`: doar ca MODEL de format al fișierului și ca să NU repet ideile (ordinea, straturile).
 - **SURSE EXCLUSE:** `knowledge/*` (inclusiv `produse_incercate.md`), `preferinte.md`, orice produs, notă sau părere a Andreei; din research: cifra «zinc stearat 4–8%», anecdota despre «dermatolog» (nu se atribuie nimănui), talcul / «înfundă porii» / inhalarea / Health Canada, «fără talc = sigur», «baking ≥2 minute» (tehnică), mat vs luminos pe formă ([H]), absorbția/sebumul ca mecanism, ordinea sau fixarea ca idee (19–23.10), «pe ce zone se pune» (25.09), poze de produs și mărci.
 - **EXPERIENȚE PROPUSE:** nu.
-- Notă: `audience.md` spune «nu începătoare absolute»; brieful cere să fie înțeles și de începătoare. Nu e conflict de reguli: explic scurt termenii de bază (pulbere, carcasă, retușuri), fără jargon.
+- Notă: `audience.md` spune «nu începătoare absolute»; brieful cere să fie înțeles și de începătoare. Nu e conflict de reguli: explic scurt termenii de bază (pulbere, cutiuță, ce îți pui peste zi pentru a-ți reîmprospăta machiajul), fără jargon («retușuri», «carcasă», «difuz», «translucid» scoase la 24.10, după evaluatorul de română).
 
 ## Argumentul (3 propoziții)
 1. **Teza:** pudra liberă și pudra compactă sunt în general același fel de pudră în două forme, iar fiecare are un rol, așa că nu e o competiție cu un câștigător.
-2. **Motivul (cunoștințe generale + [O] din research, toate NEVERIFICAT pe pagină, formulate prudent):** liberă = pulbere uscată, de obicei finisaj mai difuz, mai puțin practică în mișcare; compactă = presată cu ingrediente care o țin unită, practică la retușuri; tipul de ten nu hotărăște singur (sfaturile diferă la ten uscat), deci de multe ori contează mai mult formula și cantitatea decât tipul de ten, iar unii le folosesc pe amândouă.
-3. **Concluzia:** cititoarea ține minte «liberă = finisaj difuz, compactă = retușuri» și știe că nu există o regulă fixă pe tip de ten, apoi spune ce are ea în trusă.
+2. **Motivul (cunoștințe generale + [O] din research, toate NEVERIFICAT pe pagină, formulate prudent):** liberă = pulbere uscată, de obicei aspect mai fin, aproape transparent pe piele, mai puțin practică atunci când ești plecată de acasă; compactă = presată cu ingrediente care o țin unită, practică pentru ce îți mai pui peste zi; tipul de ten nu decide singur (sfaturile diferă la ten uscat), deci de multe ori contează mai mult formula pudrei și cantitatea decât tipul de ten, iar unele femei le folosesc pe amândouă.
+3. **Concluzia:** cititoarea ține minte «liberă = aspect fin, aproape transparent; compactă = ce îți pui peste zi» și știe că nu există o regulă fixă pe tip de ten, apoi spune ce are ea în trusă.
 
 ## Variante de hook (6; directorul alege; tipul diferă de ultimele 2 din log: Curiozitate 22.10 și 21.10, Confesiv 23.10)
 Toate permise la EDUCAȚIONAL (A15). Fiecare e livrat de slide-urile de mai jos.
