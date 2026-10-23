@@ -30,6 +30,7 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 20.10 | De ce fondul arată diferit (draft) | pulover subțire din tricot albastru-cobalt, decolteu rotund (copertă + slide 8) |
 | 21.10 | Ordinea produselor contează? (draft) | bluză din bumbac fucsia (roz intens, mat), decolteu rotund (copertă + slide 8) |
 | 22.10 | Paleta de farduri pe care o folosesc mereu (draft) | bluză din bumbac portocaliu ars (culoarea dovleacului copt), decolteu rotund (copertă + slide 5) |
+| 24.10 | Pudră liberă vs compactă (draft) | bluză din bumbac violet-ametist (mov saturat), decolteu rotund (copertă + slide 8) |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
 Lista de culori „încă nefolosite” nu se mai ține aici (toate cele propuse au fost luate). Culorile luate sunt in tabelul de mai sus. La alegere: citești tabelul de mai sus și alegi o haină și o culoare care nu apar. (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
