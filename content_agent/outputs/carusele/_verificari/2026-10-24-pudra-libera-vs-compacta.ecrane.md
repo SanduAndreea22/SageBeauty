@@ -10,7 +10,7 @@ Ce deosebește pudra liberă de pudra compactă.
 
 ## Ecran 3
 La ce e bună pudra liberă.
-Pudra liberă lasă, de obicei, un aspect mai fin, aproape transparent pe piele. Se aplică cu o pensulă mare sau cu un burete, în cantitate mică. Nu toate pudrele libere se simt grele pe piele. Când ești plecată de acasă, pudra liberă e mai puțin practică, pentru că se poate vărsa mai ușor în geantă.
+Pudra liberă lasă, de obicei, un aspect mai fin, aproape transparent pe piele. Se aplică cu o pensulă mare sau cu un burete, în cantitate mică. Când ești plecată de acasă, pudra liberă e mai puțin practică, pentru că se poate vărsa mai ușor în geantă.
 
 ## Ecran 4
 La ce e bună pudra compactă.
@@ -22,7 +22,7 @@ Pudra liberă și pudra compactă au roluri diferite, așa că unele femei le fo
 
 ## Ecran 6
 Tipul de ten nu decide singur ce pudră alegi.
-Pentru tenul gras, pudra liberă este adesea recomandată, dar și pudra compactă poate fi potrivită. Pentru tenul uscat, sfaturile diferă: unii recomandă pudra compactă, alții spun că există și pudre libere potrivite. De aceea nu există o regulă fixă: de multe ori contează mai mult formula pudrei și cantitatea decât tipul de ten.
+Pentru tenul gras, pudra liberă este adesea recomandată, dar și pudra compactă poate fi potrivită. Pentru tenul uscat, sfaturile diferă: unii recomandă pudra compactă, alții spun că există și pudre libere potrivite. De aceea nu există o regulă fixă. Pe lângă tipul de ten, contează și formula pudrei (ce conține) și cât de multă pui.
 
 ## Ecran 7
 Pudra liberă și pudra compactă, pe scurt.
@@ -36,7 +36,7 @@ Alegerea pudrei: contează formula pudrei și cantitatea, nu doar tipul de ten.
 Tu ce pudră ai în trusa de machiaj: liberă, compactă sau amândouă?
 
 ## TikTok
-Titlu: Două pudre, două roluri: care e a ta? 🤎
+Titlu: Două pudre, două roluri: pe care le ai tu? 🤎
 Caption: Liberă, compactă sau amândouă: ce pudră ai tu în trusa de machiaj?
 
 ## Instagram
