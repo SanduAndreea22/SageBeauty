@@ -6,7 +6,7 @@ Un ecran = un slide, exact ca pe imagine (titlu + text), fără note. Citește F
 
 ## Ecran 2
 Ce deosebește pudra liberă de pudra compactă.
-În general, pudra liberă și pudra compactă sunt același fel de pudră, în două forme. Pudra liberă e o pulbere uscată, măcinată foarte fin, ținută într-un borcan. Pudra compactă e presată într-o cutiuță și conține ingrediente precum ceara și uleiurile, care țin pulberea unită. Compoziția exactă diferă de la un produs la altul.
+În general, pudra liberă și pudra compactă sunt același fel de pudră, în două forme. Pudra liberă e o pulbere uscată, măcinată foarte fin, ținută într-un borcan. Pudra compactă e presată într-o cutiuță și conține ingrediente precum ceară și uleiuri, care țin pulberea unită. Compoziția exactă diferă de la un produs la altul.
 
 ## Ecran 3
 La ce e bună pudra liberă.
