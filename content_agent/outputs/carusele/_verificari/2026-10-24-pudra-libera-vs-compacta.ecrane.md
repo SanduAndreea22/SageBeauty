@@ -14,7 +14,7 @@ Pudra liberă lasă, de obicei, un aspect aproape transparent pe piele. Se aplic
 
 ## Ecran 4
 La ce e bună pudra compactă.
-Pudra compactă e, de obicei, mai practică decât cea liberă pentru retușurile de peste zi: încape în geantă și face mai puțină mizerie. Se aplică cu puful sau buretele din cutiuță sau cu o pensulă și poți pune puțină, doar unde ai nevoie. Dacă pui prea multă pudră compactă, poate arăta ca un strat gros pe piele.
+Pudra compactă e, de obicei, mai practică decât cea liberă pentru retușurile de peste zi: încape în geantă și face mai puțină mizerie. Se aplică cu puful sau buretele din cutiuță sau cu o pensulă, iar tu poți pune puțină, doar unde ai nevoie. Dacă pui prea multă pudră compactă, poate arăta ca un strat gros pe piele.
 
 ## Ecran 5
 Nu ești obligată să alegi una singură.
