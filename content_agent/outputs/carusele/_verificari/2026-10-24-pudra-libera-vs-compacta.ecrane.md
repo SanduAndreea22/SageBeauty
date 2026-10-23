@@ -22,7 +22,7 @@ Pudra liberă și pudra compactă au roluri diferite, așa că unele femei le fo
 
 ## Ecran 6
 Tipul de ten nu decide singur ce pudră alegi.
-Pentru tenul gras, pudra liberă este adesea recomandată, dar și pudra compactă poate fi potrivită. Pentru tenul uscat, sfaturile diferă: unii recomandă pudra compactă, alții spun că există și pudre libere potrivite. De aceea nu există o regulă fixă. Pe lângă tipul de ten, contează și formula pudrei (ce conține) și cât de multă pui.
+Pentru tenul gras, pudra liberă este adesea recomandată, dar și pudra compactă poate fi potrivită. Pentru tenul uscat, sfaturile diferă: unii recomandă pudra compactă, alții spun că există și pudre libere potrivite. De aceea nu există o regulă fixă. Pe lângă tipul de ten, contează și formula pudrei (ce conține).
 
 ## Ecran 7
 Pudra liberă și pudra compactă, pe scurt.
@@ -30,7 +30,7 @@ De obicei:
 Pudra liberă: aspect fin, aproape transparent pe piele; mai puțin practică atunci când ești plecată de acasă.
 Pudra compactă: practică pentru retușuri peste zi; încape ușor în geantă.
 Împreună: unele femei le folosesc pe amândouă, pe cea liberă acasă și pe cea compactă pentru retușuri peste zi.
-Alegerea pudrei: contează formula pudrei și cantitatea, nu doar tipul de ten.
+Alegerea pudrei: contează formula pudrei (ce conține), nu doar tipul de ten.
 
 ## Ecran 8 (final)
 Tu ce pudră ai în trusa de machiaj: liberă, compactă sau amândouă?
