@@ -1,0 +1,69 @@
+# Postare Vi 23.10 — anticearcănul pe care îl cumpăr din nou și cel pe care îl folosesc mai des (O poză + text scurt pe poză)
+
+## Fișa de surse (Pasul 0)
+- **TIP:** EXPERIENȚĂ (postare cu O poză, 2–4 propoziții; itemul Vi 23.10 din `plan_continut.md`, aprobat de Andreea 20.10; brief în `outputs/rapoarte/2026-10-20-plan-22-24-octombrie-draft.md`).
+- **SURSE FOLOSITE (rol):** `knowledge/produse_incercate.md` — notele din 02.10 (Estée Double Wear: o cumpără din nou; «nu crapă, nu am sebum, sunt hidratante», la ea; nu îl folosește mereu; mai des folosește anticearcănul roz MAC sau Rodial Banana) și intrarea din 20.10 (MAC Studio Fix 24HR Colour Corrector, Pink, 1,8 ml; pe pagină «corector lichid»): sursa principală. Pozele de referință: `2026-10-02-estee-double-wear-concealer.jpg` (a ei) și `mac-studio-fix-24hr-colour-corrector-pink-pagina-magazin.jpg` (de pe site, doar referință de ambalaj). `reguli_imagini.md` §2B. `log.md` (ultimele 7 postări), `haine_folosite.md` (nu apare nicio haină: poza nu are față).
+- **SURSE EXCLUSE:** prețuri (90/72 RON din captură și listele ei), observația «se estompează mai greu peste MUP / imediat peste Rare Beauty», orice motiv pentru care folosește MAC mai des decât Estée (NESPUS de ea), «înainte sau după fond», ordinea straturilor.
+- **EXPERIENȚE PROPUSE:** nu. Nicio experiență nespusă în text; motivul alegerii lui MAC nu apare nicăieri.
+
+## Variante de hook (min. 5; directorul alege)
+1. «Pe unul îl cumpăr din nou. Pe celălalt îl folosesc mai des.» (Confesiv/contrast) — **propus pentru poză, text exact mai jos**
+2. «Anticearcănul pe care îl cumpăr din nou nu e cel pe care îl folosesc mai des.» (Contraintuitiv)
+3. «Estée Lauder Double Wear: îl cumpăr din nou, dar nu e cel mai des folosit.» (Detaliu concret)
+4. «Două anticearcăne în trusa mea, două roluri diferite.» (Curiozitate; atenție: ultimele 2 postări au fost curiozitate, deci nu o recomand)
+5. «Îl cumpăr din nou, dar tot altul ajunge mai des pe față.» (Confesiv)
+6. «Cel roz de la MAC câștigă la folosit, Estée la cumpărat din nou.» (Specific; «câștigă» e jucăuș, dar ușor mai tare decât ce a spus: mai puțin recomandat)
+
+HOOK ales (recomandare pentru director): nr. 1, tip Confesiv/contrast (diferit de curiozitate 21–22.10 și de afirmație 19.10).
+
+## Text pe poză (scris de agent-postare; agent-poza/Andreea folosesc EXACT)
+Rând 1: **Pe unul îl cumpăr din nou.**
+Rând 2: **Pe celălalt îl folosesc mai des.**
+
+## Caption Instagram (3 propoziții)
+Estée Lauder Double Wear e anticearcănul pe care îl cumpăr din nou, dar mai des folosesc corectorul lichid roz MAC Studio Fix 24HR sau Rodial Banana Lowlighter. Pe pielea mea, Estée nu se crapă, nu mă lucește și e hidratant. Tu ai un anticearcăn pe care îl cumperi din nou, dar altul ajunge mai des pe față?
+
+Hashtag-uri (5): #anticearcan #EsteeLauder #MACCosmetics #MakeupRomania #BeautyFavorites
+
+Fără frază de trimitere (opțională). Emoji: 0.
+
+## Varianta TikTok (aceeași poză, photo mode)
+- **Titlu:** Estée Lauder sau MAC în trusa mea 🤍 (formulare diferită de textul de pe poză)
+- **Caption (2 propoziții, întrebarea inclusă):** Pe Estée Lauder Double Wear îl cumpăr din nou, dar mai des folosesc corectorul roz MAC. Tu ai un anticearcăn pe care îl cumperi din nou, dar altul ajunge mai des pe față?
+- **Hashtag-uri (4):** #anticearcan #EsteeLauder #MACCosmetics #MakeupRomania
+- **Sunet:** «Espresso» – Sabrina Carpenter **[DE APROBAT]** (existența o verifică Andreea în aplicație; volum mic; alternativă: sunet original). Nu e «Lovely Day» sau «Golden Hour»; nu e în niciun rând din log.
+- Fără comentariu fixat.
+
+## Creștere Instagram
+- Prima frază din caption: conține «anticearcăn», «Estée Lauder Double Wear», «MAC» (produse reale ale ei, în vocea ei).
+- **Alt text (imagine):** Două produse de machiaj pe un blat de travertin deschis, la lumină de fereastră: anticearcănul Estée Lauder Double Wear (tub transparent dreptunghiular cu capac auriu-șampanie) și corectorul lichid roz MAC Studio Fix 24HR (tub transparent cu capac negru, aplicatorul alături), cu textul «Pe unul îl cumpăr din nou. Pe celălalt îl folosesc mai des.» în treimea de sus.
+
+## Prompt de imagine (pentru ChatGPT; conversație NOUĂ; metoda B, `reguli_imagini.md` §2B; o singură imagine, 4:5)
+**Încarcă DOUĂ poze ca referință:** (1) `knowledge/poze/2026-10-02-estee-double-wear-concealer.jpg` (poza ta cu Estée); (2) `knowledge/poze/mac-studio-fix-24hr-colour-corrector-pink-pagina-magazin.jpg` (captura de pe site: produsul e doar referință de ambalaj; pagina, prețul și butoanele din captură NU trebuie să apară).
+
+Prompt (lipește-l după ce ai încărcat cele două poze):
+
+Păstrează EXACT cele 2 produse din cele două fotografii de referință, cu aceleași forme, culori, proporții și același scris pe ambalaj, fără să adaugi, să scoți sau să schimbi nimic la ele. Produsul 1 (din poza 1): tub transparent dreptunghiular, cu capac plat auriu-șampanie lucios, produs crem foarte deschis vizibil prin corp, cu textul vertical «ESTĒE LAUDER», «Double Wear», «Stay-in-Place Concealer», «Correcteur anti-cernes». Produsul 2 (din poza 2): tub subțire transparent cu capac negru și produs roz pal vizibil prin corp, cu textul vertical «MAC», «STUDIO FIX», «24HR COLOUR CORRECTOR», «CORRECTEUR COULEUR 24H», plus aplicatorul cu vârf moale roz pal lângă el, cu propriul capac negru, așezat alături. Schimbă DOAR fundalul: scoate prosopul gri și pagina de magazin și așază cele două produse culcate ușor în diagonală, unul lângă celălalt, fără să se atingă, pe un blat de travertin crem deschis, în prim-plan, aproape, cu lumină naturală de fereastră dinspre stânga, difuză, umbre moi, aspect de fotografie reală, nu de reclamă, fără alte obiecte în cadru. Fără fețe și fără mâini. În treimea de sus, pe două rânduri, adaugă în română, cu litere sans-serif curate, mari și bine lizibile, maro-roșcat închis: «Pe unul îl cumpăr din nou.» și dedesubt «Pe celălalt îl folosesc mai des.», fără alt text pe imagine. Pe ambalaje nu apare niciun alt cod, număr sau text în afara celor din fotografii. Stil ultrarealist, foarte detaliat, rezoluție 4K, 4:5, o singură imagine, nu colaj.
+
+**Lista de control cu diacritice (de confirmat MĂRIT, litera pe care o vede verificatorul):** «îl» (î) rândul 1; «cumpăr» (ă); «celălalt» (ă, ă); «îl» (î) rândul 2. Fără ș/ț/â în text. Text exact, cu punct la final pe fiecare rând. Mici pe ambalaj (nelistate ca exacte, decide Andreea): «Stay-in-Place», «Correcteur anti-cernes», «CORRECTEUR COULEUR 24H». Atenție: nu apar prețul (90/72 RON) sau textul paginii de magazin.
+
+## Lista frazelor la persoana I, cu sursă (EXPERIENȚĂ)
+- «Pe unul îl cumpăr din nou» / «Estée … îl cumpăr din nou» ← nota 02.10 («NORMAL» = îl recumpără).
+- «Pe celălalt îl folosesc mai des» / «mai des folosesc corectorul lichid roz MAC … sau Rodial Banana Lowlighter» ← nota 02.10 («mai des folosește un anticearcăn roz MAC sau Rodial Banana»); numele MAC ← intrarea 20.10 (pagina îl numește «corector lichid»; la ea e «anticearcăn roz»).
+- «Pe pielea mea, Estée nu se crapă, nu mă lucește și e hidratant» ← nota 02.10 «nu crapă, nu am sebum, sunt hidratante» (la ea; «nu am sebum» = nu mă lucește, sensul din `limba_romana_beauty.md`, exemplul 1). Formulat ca părere a ei, nu ca fapt despre produs.
+- «Tu ai un anticearcăn… altul ajunge mai des pe față?» = întrebare către cititoare, nu experiență.
+- Nu apare: motivul pentru care folosește MAC mai des; prețuri; «se estompează»; înainte/după fond.
+
+## Verificări făcute de mine
+- Nerepetare (ultimele 7 din log: 16.10 fond portocaliu, 17.10 blush, 18.10 VS, 19.10 Supergoop, 20.10 fond diferit, 21.10 ordinea, 22.10 paleta): ideea = «ce cumpăr din nou vs ce folosesc mai des», la un singur produs-pereche; nu spune ordinea, sebumul/absorbția, subtonul, straturile, «înainte/după fond». Întrebarea finală nu e «înainte sau după fond». Risc de oboseală (marcat de director în brief): mecanica «recumpăr» din Supergoop 19.10 și Estée în «Prea scump» 13.10 (propoziția despre «nu se crapă / nu mă lucește» reia o notă deja pe slide-ul din 13.10; dacă directorul o consideră repetare, se poate scoate propoziția 2, rămân 2 propoziții, minimul regulii).
+- Caption și poză: caption-ul nu repetă textul de pe poză (aduce numele produselor, nota ei despre Estée și întrebarea); GRESELI 22 respectat.
+- «cumpăr din nou» în loc de «recumpăr» (tabelul din `limba_romana_beauty.md`); «corector lichid» exact cum îl numește pagina; «anticearcăn» cum îl numește ea. Fără afirmații medicale, preț, ingredient, cifre.
+- Neverificat de mine (urmează în flux): evaluator-romana, corector-logica, verificator-fapte, paznic-reguli, aviz director; NEVERIFICAT: dacă referința MAC (captură de site, nu poza ei) dă un ambalaj fidel în ChatGPT; verificarea imaginii o face verificator-imagini, mărit.
+- Haine: nu se aplică (nicio persoană în poză); nimic de adăugat în `haine_folosite.md`.
+- Citit integral: GRESELI, REGULI-COMUNE, CLAUDE.md, prompt postare, prompt poză, verificare.md, limba_romana_beauty.md, tone_of_voice.md, reguli_imagini.md, profil, identitate_vizuală, haine_folosite, hashtaguri, good_posts, brief Vi 23, log.md. Țintit: `produse_incercate.md` (grep + liniile 380–426), `idei_in_asteptare.md` (grep), `plan_continut.md` (grep). Necitit: `brand.md`, `audience.md`, `content_strategy.md`, `preferinte.md` (jurnal, nicio regulă contradictorie) → **verificare incompletă**, fără verdict final.
+
+**Verificare:** ✅ pe punctele de text/surse enumerate; NEVERIFICAT: ambalajul MAC în imagine, restul fișierelor necitite de mai sus.
+
+Sfaturi/idei spuse: cumpăr din nou vs folosesc mai des; Estée Double Wear; corector roz MAC Studio Fix; Rodial Banana; întrebare «ce anticearcăn ajunge mai des pe față».
+
+Pasul următor: avizul directorului (hook), apoi evaluator-romana pe textul de pe poză și caption.
