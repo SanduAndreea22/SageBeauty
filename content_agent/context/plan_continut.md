@@ -149,3 +149,11 @@ Se pot ajusta **doar Jo 22 – Du 25**. Date la 22.10 (dacă există capturile):
 
 ## 11. Reguli verificate
 GRESELI 1–4 ✓ · 5 ✓ (cereri = date; alegerea ideii permisă) · 6/16 ✓ (nicio experiență/cifră/preț de produs inventat; Supergoop și anticearcăn doar din note) · 7 ✓ · 10 ✓ (conflictul „partea 2” marcat; X vs Y fără „glisează”) · 11/12 nu se aplică (nu e conținut; paznicul la decizia orchestratorului) · 13–15, 22 nu se aplică (fără texte de postări) · 17 ✓ (surse folosite/excluse la fiecare item; EDU fără notele ei) · 18 ✓ · 19–21 ✓ · 23–24 ✓ («verificare incompletă», nu «bun») · Platforme ✓ · Ritm 7 ✓ · Max 1–2 experimente ✓ (1) · Nu două liste la rând ✓ (0 liste) · Personale: 1, nevecină ✓ · Nerepetare față de ultimele 3 (portocaliu 16.10, blush 17.10, VS 18.10), tabel în secțiunea 3, cu riscuri marcate · Calendar: zilele verificate (19.10.2026 = luni) ✓ · Platit ≠ organic ✓ · Rezultate la 48h ✓ · Profil: fără PR presupus, fără „doar pentru algoritm” ✓ · Rare Beauty vs YSL doar la cererea ei ✓ · Itemii vechi (spa, ten, ochi) scoși ✓ · Nimic aplicat/publicat ✓ · Conflicte: 1 BLOCANT („Urmărește-mă pentru partea 2”).
+
+---
+
+## Actualizare 23.10 (Andreea) — ordinea ultimelor zile; la sfârșitul planului, nu se citește peste tabelul de mai sus
+- **Jo 22 «Paleta de farduri pe care o folosesc mereu»:** postată **Vineri 23.10** (nu Joi 22.10). Măsurare 48h = 25.10.
+- **Vi 23 (postarea cu anticearcănele Estée Lauder + MAC, O poză):** mutată pe **Sâmbătă 24.10** (mâine). Măsurare 48h = 26.10.
+- **Sa 24 «Pudră liberă vs compactă» (EDU, Experiment 1):** mutată pe **Duminică 25.10**. Măsurare 48h = 27.10.
+- **Du 25 (personală):** nu mai are item; ideea (D/C/E) rămâne în `idei_in_asteptare.md`.
