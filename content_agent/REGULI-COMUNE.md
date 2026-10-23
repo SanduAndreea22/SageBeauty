@@ -10,6 +10,9 @@
 - **EDUCAȚIONAL și pilonul Dovadă:** nu se inventează nimic (doar cunoștințe generale acceptate sau fapte cu sursă de la `research`); Dovada ține de EDUCAȚIONAL, deci excepția nu se aplică acolo.
 - Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT/postări personale. Loc unic pentru fluxul în care apare întrebarea: `CLAUDE.md` („Echipa ca agenți separați").
 
+
+> **Surse din rezumate (Andreea, 23.10):** un fapt despre produse poate veni din rezumatele surselor găsite de `research` (cu link și formulare prudentă) chiar dacă pagina n-a putut fi deschisă; se marchează ca atare, nu ca «confirmat pe pagină». **Niciodată** nu inventezi tu ce face un produs (efecte, beneficii, rezultate) fără o sursă.
+
 ## 2. Platforme (decizia Andreei, 2026-09-27)
 TikTok + Instagram feed. Fără Threads și fără Story Instagram, dacă nu cere explicit.
 
