@@ -534,3 +534,7 @@ Aplicate: (20) textul de pe poza singură îl scrie `agent-postare`; (21) Dovad�
 - **2026-10-23 — Andreea: «nu mai puneți iar auditorul… a făcut schimbările cum a zis, de ce să îl rulăm iar?».** După ce aplic doar sugestiile pe care le-a ales ea din raportul auditorului, NU mai rulez auditorul a doua oară; prompturile i se dau imediat după aplicarea deciziei ei.
 - **2026-10-23 — Andreea:** postarea de Joi 22.10 («Paleta de farduri pe care o folosesc mereu») a fost postată astăzi, 23.10; măsurarea la 48h = 25.10.
 - **2026-10-23 — Andreea:** programul se mută: postarea cu MAC (anticearcăn) se postează mâine, Sâmbătă 24.10; «Pudră liberă vs compactă» Duminică 25.10 (înlocuiește ideea D/C/E pentru Du 25).
+
+- **2026-10-24 — Andreea, plan 26.10–01.11:** aprobat («da aprob»), cu pragurile propuse la 48h; Mi 28 = F «Am întrebat ChatGPT cum mă vede», Vi 30 = D «Tutorialul de pe TikTok vs ce a ieșit pe fața mea» (momentul propus cere «da» explicit după hook); ea a cerut DOAR planul, fără revizie de reguli. Planul 19–25.10 e arhivat în `outputs/planuri/`.
+- **2026-10-24 — Andreea, caruselul Lu 26 (balsam Dr. PAWPAW):** la slide 4 a ales varianta B: «Îl folosesc zilnic și chiar simt diferența.» (în loc de «face diferența pentru mine»; «simt» e formulare a echipei, aprobată de ea). Slide 3: «pe buze» scos de echipă, redundant.
+- **2026-10-24 — Andreea:** auditorul de copywriting rulează LA FINAL, înainte să-i spun că e gata, ori de câte ori e carusel sau postare («De ce uitați mereu de el?»).
