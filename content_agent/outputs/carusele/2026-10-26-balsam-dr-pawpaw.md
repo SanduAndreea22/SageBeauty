@@ -35,7 +35,7 @@ Verificare nerepetare pe IDEI cu ultimele 7 (18.10 VS, 19.10 Supergoop, 20.10 fo
 - **E — Curiozitate** (răspunsul vine pe slide 2 și 3): «Balsamul de buze Dr. PAWPAW face două lucruri deodată.»
 - **F — Contraintuitiv:** «Un balsam de buze poate fi mai mult decât un balsam: al meu are și nuanță.»
 
-Tipuri diferite de ultimele 2 din log (anticearcăn = confesiv/contrast, pudră = «Înainte să faci X…»). Niciun «zilnic»/«mereu» pe copertă; fără «10/10 din 10». **Propunere, nu alegere: A** (se înțelege în 2 secunde, detaliu concret, promite exact ce livrează slide 2 și 3 și întrebarea din final). Alege directorul. Pe copertă am pus provizoriu A.
+Tipuri diferite de ultimele 2 din log (anticearcăn = confesiv/contrast, pudră = «Înainte să faci X…»). Niciun «zilnic»/«mereu» pe copertă; fără «10/10 din 10». **Propunere, nu alegere: A** (se înțelege în 2 secunde, detaliu concret, promite exact ce livrează slide 2 și 3 și întrebarea din final). Alege directorul. 
 
 ## Ce am citit
 Fișierele cerute (vezi raportul final). Haine: nu apar (fără persoană); `haine_folosite.md` nu se modifică.
