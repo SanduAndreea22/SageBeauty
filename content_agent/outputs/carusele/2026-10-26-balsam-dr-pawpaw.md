@@ -69,19 +69,19 @@ Păstrează EXACT produsul din fotografie: un singur tub de balsam de buze, cu a
 ## SLIDE 3 — COMPOZIȚIE: macro pe capac și partea de sus a etichetei
 **Imagine:**
 ```
-Păstrează EXACT produsul din fotografie: un singur tub de balsam de buze, cu aceeași formă, aceeași culoare corai-portocaliu spre teracotă (nu roz somon), același capac striat, aceeași bandă neagră în mijloc și același scris pe ambalaj, fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate textilul cu triunghiuri verzi și așază tubul pe un blat de marmură roz pudrat, mată, cu vene fine, fotografiat de aproape (macro), cu accent pe capacul striat și pe partea de sus a etichetei cu "Dr. PAWPAW", restul tubului ieșind ușor din cadru, cu lumină naturală de fereastră. O singură imagine, nu un colaj sau grid cu mai multe casete, format vertical 4:5, aspect de fotografie reală, nu de reclamă. Fără persoană și fără mâini în cadru, un singur tub, fără alte produse. Lasă liberă treimea de sus. Adaugă în treimea de sus, cu litere sans-serif, titlu îngroșat mare: "Balsamul Dr. PAWPAW are și o nuanță" și dedesubt, mai mic și mai subțire: "Pe lângă hidratare, îmi oferă o nuanță foarte frumoasă pe buze.", maro-roșcat închis, fără alt text. Pe ambalaj nu apare niciun alt cod, număr sau text în afara celor din fotografie.
+Păstrează EXACT produsul din fotografie: un singur tub de balsam de buze, cu aceeași formă, aceeași culoare corai-portocaliu spre teracotă (nu roz somon), același capac striat, aceeași bandă neagră în mijloc și același scris pe ambalaj, fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate textilul cu triunghiuri verzi și așază tubul pe un blat de marmură roz pudrat, mată, cu vene fine, fotografiat de aproape (macro), cu accent pe capacul striat și pe partea de sus a etichetei cu "Dr. PAWPAW", restul tubului ieșind ușor din cadru, cu lumină naturală de fereastră. O singură imagine, nu un colaj sau grid cu mai multe casete, format vertical 4:5, aspect de fotografie reală, nu de reclamă. Fără persoană și fără mâini în cadru, un singur tub, fără alte produse. Lasă liberă treimea de sus. Adaugă în treimea de sus, cu litere sans-serif, titlu îngroșat mare: "Balsamul Dr. PAWPAW are și o nuanță" și dedesubt, mai mic și mai subțire: "Pe lângă hidratare, îmi dă și o nuanță foarte frumoasă pe buze.", maro-roșcat închis, fără alt text. Pe ambalaj nu apare niciun alt cod, număr sau text în afara celor din fotografie.
 ```
-**Text pe imagine:** titlu «Balsamul Dr. PAWPAW are și o nuanță» + rând «Pe lângă hidratare, îmi oferă o nuanță foarte frumoasă pe buze.» — pozitie: treimea de sus.
-**Diacritice de confirmat:** «și» (ș), «nuanță» (ă, de două ori), «lângă» (â), «îmi» (î), «oferă» (ă), «frumoasă» (ă).
+**Text pe imagine:** titlu «Balsamul Dr. PAWPAW are și o nuanță» + rând «Pe lângă hidratare, îmi dă și o nuanță foarte frumoasă pe buze.» — pozitie: treimea de sus.
+**Diacritice de confirmat:** «și» (ș, de două ori: titlu și rând), «nuanță» (ă, de două ori), «lângă» (â), «îmi» (î), «dă» (ă), «frumoasă» (ă).
 **Notă:** la macro, scrisul mic de pe tub iese cel mai probabil neexact (vezi lista de la final); nu se arată culoarea balsamului pe buze și nu se desenează produs scos din tub (nespuse).
 
 ## SLIDE 4 — COMPOZIȚIE: tubul pe o poliță, în context mic (contrast mic / mare)
 **Imagine:**
 ```
-Păstrează EXACT produsul din fotografie: un singur tub de balsam de buze, cu aceeași formă, aceeași culoare corai-portocaliu spre teracotă (nu roz somon), același capac striat, aceeași bandă neagră în mijloc și același scris pe ambalaj, fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate textilul cu triunghiuri verzi și așază tubul în picioare pe o poliță îngustă de baie din aceeași marmură roz pudrat, mată, cu vene fine, în fața unui perete neted în nuanță nude, fotografiat din față, de la mică distanță, cu lumină naturală de fereastră. Tubul rămâne mic în cadru, cu mult spațiu liber în jurul lui. O singură imagine, nu un colaj sau grid cu mai multe casete, format vertical 4:5, aspect de fotografie reală, nu de reclamă. Fără persoană și fără mâini în cadru, un singur tub, fără alte produse sau obiecte. Lasă liberă treimea de sus. Adaugă în treimea de sus, cu litere sans-serif, titlu îngroșat mare: "Dr. PAWPAW Tinted Peach Pink Balm: un produs mic, dar cu un efect mare." și dedesubt, mai mic și mai subțire: "Îl folosesc zilnic și chiar face diferența pentru mine.", maro-roșcat închis, fără alt text. Pe ambalaj nu apare niciun alt cod, număr sau text în afara celor din fotografie.
+Păstrează EXACT produsul din fotografie: un singur tub de balsam de buze, cu aceeași formă, aceeași culoare corai-portocaliu spre teracotă (nu roz somon), același capac striat, aceeași bandă neagră în mijloc și același scris pe ambalaj, fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate textilul cu triunghiuri verzi și așază tubul în picioare pe o poliță îngustă de baie din aceeași marmură roz pudrat, mată, cu vene fine, în fața unui perete neted în nuanță nude, fotografiat din față, de la mică distanță, cu lumină naturală de fereastră. Tubul rămâne mic în cadru, cu mult spațiu liber în jurul lui. O singură imagine, nu un colaj sau grid cu mai multe casete, format vertical 4:5, aspect de fotografie reală, nu de reclamă. Fără persoană și fără mâini în cadru, un singur tub, fără alte produse sau obiecte. Lasă liberă treimea de sus. Adaugă în treimea de sus, cu litere sans-serif, titlu îngroșat mare: "Un produs mic, dar cu efect mare: balsamul Dr. PAWPAW." și dedesubt, mai mic și mai subțire: "Îl folosesc zilnic și chiar face diferența pentru mine.", maro-roșcat închis, fără alt text. Pe ambalaj nu apare niciun alt cod, număr sau text în afara celor din fotografie.
 ```
-**Text pe imagine:** titlu «Dr. PAWPAW Tinted Peach Pink Balm: un produs mic, dar cu un efect mare.» + rând «Îl folosesc zilnic și chiar face diferența pentru mine.» — pozitie: treimea de sus. («zilnic» apare o singură dată în tot setul, aici, ca detaliu.)
-**Diacritice de confirmat:** «Îl» (Î), «și» (ș), «diferența» (ț, ă).
+**Text pe imagine:** titlu «Un produs mic, dar cu efect mare: balsamul Dr. PAWPAW.» + rând «Îl folosesc zilnic și chiar face diferența pentru mine.» — pozitie: treimea de sus. («zilnic» apare o singură dată în tot setul, aici, ca detaliu.)
+**Diacritice de confirmat:** «Îl» (Î), «și» (ș), «diferența» (ț, ă). (Titlul nu are diacritice.)
 
 ## SLIDE 5 — ÎNTREBAREA — COMPOZIȚIE: flat lay de sus, tubul în diagonală, cu mult spațiu liber
 **Imagine:**
@@ -116,7 +116,7 @@ Cum e balsamul de buze Dr. PAWPAW Tinted Peach Pink Balm? Îți povestesc ce-mi 
 1. Tub de balsam de buze Dr. PAWPAW Tinted Peach Pink Balm, corai-portocaliu, în picioare pe un blat de marmură roz pudrat, cu titlul «Un balsam de buze care hidratează și are nuanță.»
 2. Tubul Dr. PAWPAW culcat în diagonală pe marmură roz pudrat, văzut de sus, cu textul despre buze moi și catifelate.
 3. Detaliu de aproape cu capacul striat și partea de sus a etichetei Dr. PAWPAW, cu textul despre nuanță.
-4. Tubul mic Dr. PAWPAW pe o poliță de baie din marmură roz, cu textul «un produs mic, dar cu un efect mare».
+4. Tubul mic Dr. PAWPAW pe o poliță de baie din marmură roz, cu textul «Un produs mic, dar cu efect mare: balsamul Dr. PAWPAW».
 5. Tubul Dr. PAWPAW văzut de sus, în diagonală, cu întrebarea despre balsamul de buze cu nuanță sau fără.
 
 ---
@@ -125,8 +125,8 @@ Cum e balsamul de buze Dr. PAWPAW Tinted Peach Pink Balm? Îți povestesc ce-mi 
 | Fraza (pe slide / caption) | Sursa |
 |---|---|
 | «îmi hidratează buzele» + «Le lasă moi și catifelate.» (sl. 2) | nota: «Hidratează extraordinar, lasă buzele moi și catifelate» («extraordinar» rescris cu ce face concret, cerut de brief) |
-| «îmi oferă o nuanță foarte frumoasă pe buze» (sl. 3) | nota: «oferă o nuanță foarte frumoasă» (părere, nu descriere de culoare) |
-| «un produs mic, dar cu un efect mare» (sl. 4) | nota: «Un produs mic, dar cu un efect mare» |
+| «îmi dă și o nuanță foarte frumoasă pe buze» (sl. 3) | nota: «oferă o nuanță foarte frumoasă» (părere, nu descriere de culoare; «dă» = «oferă», formulare vorbită) |
+| «Un produs mic, dar cu efect mare: balsamul Dr. PAWPAW» (sl. 4) | nota: «Un produs mic, dar cu un efect mare» (produsul numit explicit) |
 | «Îl folosesc zilnic și chiar face diferența pentru mine.» (sl. 4) | nota: «Îl folosesc zilnic și chiar face diferența» («pentru mine» = formulare ca părere a ei, nu adevăr universal) |
 | «Îți povestesc ce-mi place la el: hidratarea și nuanța» (caption) | nota (ce-i place) |
 | «Părerea mea despre…» (TikTok) | nota ei |
