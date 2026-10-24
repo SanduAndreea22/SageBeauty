@@ -1,5 +1,12 @@
 # Carusel — Balsamul Dr. PAWPAW Tinted Peach Pink Balm (item Lu 26.10, plan activ aprobat 23.10)
 
+## Aviz director (C3, 24.10.2026)
+- **Hook ales: A** — «Un balsam de buze care hidratează și are nuanță.» (Detaliu concret). **Motiv:** se înțelege în 2 secunde fără context, spune exact ce livrează slide 2 și 3 (hidratare, apoi nuanță) și promite același lucru ca întrebarea finală (cu nuanță sau fără), fără «zilnic»/«mereu»/«recumpăr»/«10/10» pe copertă.
+- **Celelalte:** C e întrebare pe copertă (ar concura cu întrebarea finală de pe slide 5); D dă din copertă slide 4 («mic, dar cu efect mare») și ar goli re-hook-ul; B lasă două puncte fără continuare clară; E și F sunt vagi («două lucruri deodată» / «mai mult decât un balsam»).
+- **Tip diferit de ultimele 2 din log** (23.10 anticearcăn = confesiv/contrast; 25.10 pudră = «Înainte să faci X, citește asta») ✓; potrivit pentru EXPERIENȚĂ (descrie produsul din nota ei; părerea ei stă pe slide 2–4, formulată «îmi»/«pentru mine») ✓.
+- **Idee și structură:** respectă brief-ul (`outputs/briefuri/2026-10-24-item-lu26-balsam.md`) și itemul Lu 26 din planul activ (carusel 4–5, EXPERIENȚĂ, Experiment 2: produs real pe copertă, fără fața ei, 5 slide-uri, întrebarea pe ultimul slide, «zilnic» o singură dată pe slide 4, fără NL Beauty/«Tested by Deea»/preț/experiență propusă) ✓. Nerepetare pe idei cu ultimele 7 ✓.
+- **AVIZ: DA.** Fără modificări în text: coperta rămâne cu varianta A, exact cum e scrisă. Nu dau al doilea aviz; avizul final = verdictul `paznic-reguli`.
+
 ## Fișa de surse (Pasul 0)
 - **TIP:** EXPERIENȚĂ (recenzie a unui produs al ei, cu nota ei).
 - **SURSE FOLOSITE (rol):**
