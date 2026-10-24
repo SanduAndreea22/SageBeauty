@@ -536,3 +536,4 @@ Aplicate: (20) textul de pe poza singură îl scrie `agent-postare`; (21) Dovad�
 - **2026-10-23 — Andreea:** programul se mută: postarea cu MAC (anticearcăn) se postează mâine, Sâmbătă 24.10; «Pudră liberă vs compactă» Duminică 25.10 (înlocuiește ideea D/C/E pentru Du 25).
 - **2026-10-23 — Andreea:** «vreau revizie când cer așa ceva». Revizia (N) nu mai pornește automat la «plan nou» sau la sesiune nouă; doar la cererea ei explicită. Modificat în `prompts/director_marketing.md` (Sarcina 2, pasul 1) și `CLAUDE.md` («Revizie periodică»).
 - **2026-10-24 — Andreea:** la «Paleta de farduri» a lăsat sedilele (ș cu sedilă pe slide 2, 4, 5): «nu se observă»; imaginile rămân neretușate. (Sedila pe imagini rămâne notată de verificator, dar ea decide.)
+- **2026-10-24 — Andreea:** «Postat» (Paleta de farduri), după verificarea imaginilor: publicată 24.10, nu 23.10 (corectat în log și plan).

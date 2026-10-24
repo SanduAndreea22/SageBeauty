@@ -153,7 +153,7 @@ GRESELI 1–4 ✓ · 5 ✓ (cereri = date; alegerea ideii permisă) · 6/16 ✓ 
 ---
 
 ## Actualizare 23.10 (Andreea) — ordinea ultimelor zile; la sfârșitul planului, nu se citește peste tabelul de mai sus
-- **Jo 22 «Paleta de farduri pe care o folosesc mereu»:** postată **Vineri 23.10** (nu Joi 22.10). Măsurare 48h = 25.10.
+- **Jo 22 «Paleta de farduri pe care o folosesc mereu»:** postată **Sâmbătă 24.10** (Andreea: «Postat», 24.10; nu Joi 22.10). Măsurare 48h = 26.10.
 - **Vi 23 (postarea cu anticearcănele Estée Lauder + MAC, O poză):** mutată pe **Sâmbătă 24.10** (mâine). Măsurare 48h = 26.10.
 - **Sa 24 «Pudră liberă vs compactă» (EDU, Experiment 1):** mutată pe **Duminică 25.10**. Măsurare 48h = 27.10.
 - **Du 25 (personală):** nu mai are item; ideea (D/C/E) rămâne în `idei_in_asteptare.md`.
