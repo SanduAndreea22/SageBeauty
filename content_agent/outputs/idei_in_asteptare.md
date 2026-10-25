@@ -178,3 +178,6 @@ Nu intră în plan până nu alege ea (plan 22.10). Etichete: **EDU** = educați
 
 - **Idee (23.10, din nota ei):** «Pudra compactă mă face să arăt ca făina» (EXPERIENȚĂ; ten cu sebum și deshidratat). Doar din cuvintele ei; fără motive sau mecanisme inventate; produsul/marca îl dă ea. După caruselul «Pudră liberă vs compactă» (24.10), ca să nu repete.
 
+
+## Încercare video (Andreea, 25.10) — doar notă, fără plan
+- Video de 10 s, generat în CapCut AI (cu filigran «CapCut AI»), cu un blush roz-coral într-o carcasă neagră pătrată cu oglindă (generat din poza produsului ei; marcă: nu se vede nicio marcă pe produs în poza ei), femeie blondă care aplică blush cu pensula. Fișierul a fost trimis de ea în conversația din 25.10 (nu e în repo). Decizia ei: «îl lăsăm pentru mai târziu, ca încercare». Generarea AI nu e o problemă (Andreea 25.10). Nu se postează și nu intră în plan până nu cere ea.
