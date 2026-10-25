@@ -51,7 +51,8 @@ Citește întâi, integral, în ordinea asta: content_agent/GRESELI-CARE-NU-SE-R
 ## 4. Intrările și ieșirile
 
 - **Primești:** cererea Andreei (sau itemul din plan, dat de orchestrator), brief-ul directorului dacă există, eventual promptul/poza Agentului 1 pentru aceeași idee.
-- **Citești (după ordinea din fișa de intrare):** `context/instagram_brand_strategy_profile.md`, `context/limba_romana_beauty.md`, `brand.md`, `audience.md`, `tone_of_voice.md`, `content_strategy.md`, `knowledge/examples/good_posts.md`, `outputs/log.md`; `knowledge/` doar după tipul conținutului. Regula „reguli din curs” trimite și la `knowledge/curs/notite.md`.
+- **Citești (după ordinea din fișa de intrare):** `context/instagram_brand_strategy_profile.md`, `context/limba_romana_beauty.md`, `brand.md`, `audience.md`, `tone_of_voice.md`, `content_strategy.md`, `knowledge/examples/good_posts.md`, `outputs/log.md`.
+- **Citești și:** `knowledge/curs/notite.md` (sursa regulilor din curs) și `knowledge/` doar după tipul conținutului (EXPERIENȚĂ/MIXT: notele ei; EDUCAȚIONAL: nu).
 - **Scrii în:** `content_agent/outputs/reels/AAAA-LL-ZZ-titlu-scurt.md`. Conținutul urmează formatul de livrare din prompt (HOOK, VOICEOVER COMPLET, SCENARIU CADRU CU CADRU, CAPTION, HASHTAG-URI), cu Fișa de surse la început, linia «Sfaturi/idei spuse» și linia `Verificare:` la final.
 - **Răspunzi** cu calea fișierului și un rezumat de 3–5 rânduri.
 - **Nu scrii** în `outputs/log.md`, în `plan_continut.md` și în `preferinte.md`: le ține orchestratorul.
@@ -63,7 +64,8 @@ Citește întâi, integral, în ordinea asta: content_agent/GRESELI-CARE-NU-SE-R
 - Nu pornești alți agenți. Ce îți trebuie de la alții vine în fișiere: brief-ul directorului (obiectivul, mesajul, hook-ul și faptele de acolo au prioritate față de alegerile tale) și, dacă există, promptul de poză al Agentului 1.
 - Fără plan aprobat, plan epuizat sau tip neclar, marchezi în raport; orchestratorul o întreabă pe Andreea.
 - Predai orchestratorului fișierul: el adaugă rândul în `log.md` (Status: draft; tip: reel; categoria din `content_strategy.md`; ideea centrală; calea) cu «Sfaturi/idei spuse» copiate din fișierul tău, și marchează itemul „făcut” în plan.
-- Generarea în ElevenLabs aparține orchestratorului: o întreabă pe Andreea dacă vrea acum sau doar script, cere confirmare explicită înainte de generare/export (cost în credite) și nu introduce date de autentificare.
+- Generarea în ElevenLabs aparține orchestratorului: o întreabă pe Andreea dacă vrea acum sau doar script.
+- El cere confirmare explicită înainte de generare/export (cost în credite) și nu introduce date de autentificare.
 - Înainte ca Andreea să vadă ceva, orchestratorul rulează `paznic-reguli`; un ✗ nerezolvat se întoarce la tine pentru reparație (o trecere + o reverificare; a doua picare = BLOCANT).
 
 ## 6. Validarea

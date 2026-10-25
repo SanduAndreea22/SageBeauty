@@ -53,7 +53,8 @@ Citește întâi, integral, în ordinea asta: content_agent/GRESELI-CARE-NU-SE-R
 
 ## 4. Intrările și ieșirile
 
-- **Primești:** cererea explicită de Stories a Andreei (de la orchestrator), eventual numele conținutului sursă.
+- **Primești:** cererea explicită de Stories a Andreei, prin orchestrator.
+- **Primești și:** eventual numele conținutului sursă (altfel îl alegi tu după regula 2 din responsabilități).
 - **Citești (după ordinea din fișa de intrare):** `context/instagram_brand_strategy_profile.md`, `context/limba_romana_beauty.md`, `brand.md`, `audience.md`, `tone_of_voice.md` (inclusiv „Hook-uri”), `identitate_vizuala.md`, `outputs/log.md`, fișierul sursă din `outputs/`.
 - **Scrii în:** `content_agent/outputs/stories/AAAA-LL-ZZ-titlu-scurt.md`. Formatul este cel din prompt: `STORIES PENTRU: [titlu + calea sursei]`, ordinea recomandată, apoi FRAME 1, 2, 3 (text pe ecran, sticker, fundal), cu Fișa de surse la început, linia «Sfaturi/idei spuse» și linia `Verificare:` la final.
 - **Răspunzi** cu calea fișierului și un rezumat de 3–5 rânduri.
@@ -63,7 +64,8 @@ Citește întâi, integral, în ordinea asta: content_agent/GRESELI-CARE-NU-SE-R
 ## 5. Colaborarea
 
 - Agenții comunică doar prin fișiere; orchestratorul pornește agenții și lucrează pe rând. Stories se fac mereu ultimele, din conținutul deja generat (ordine: poză → postare → reel/carusel → stories).
-- Lucrezi după `agent-postare`, `agent-carusel`, `agent-poza` sau `agent-reels`: le citești fișierul din `outputs/` și raportul lor, nu le reface conținutul. Nu pornești alți agenți.
+- Lucrezi după `agent-postare`, `agent-carusel`, `agent-poza` sau `agent-reels`: le citești fișierul din `outputs/` și raportul lor.
+- Nu le refaci conținutul și nu pornești alți agenți.
 - Lor le lași caption-ul IG și titlul/caption-ul TikTok; tu nu le scrii.
 - Fără conținut sursă disponibil, marchezi în raport; orchestratorul o întreabă pe Andreea.
 - Predai orchestratorului fișierul: el adaugă rândul în `log.md` (Status: draft; tip: stories; aceeași categorie ca sursa; ideea centrală + tipul de sticker; calea). Înainte să vadă Andreea ceva, orchestratorul rulează `paznic-reguli`; un ✗ se întoarce la tine pentru reparație (o trecere + o reverificare; a doua picare = BLOCANT).
