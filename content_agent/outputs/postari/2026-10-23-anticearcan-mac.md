@@ -83,20 +83,12 @@ Sfaturi/idei spuse (Varianta B): aceleași ca la Varianta A; nicio idee nouă.
 - Nu apare: Rodial; «dar» care promite motiv; motivul pentru care folosește MAC mai des (două constatări alăturate); calitățile lui Estée (scoase, M2); prețuri; «se estompează»; înainte/după fond.
 
 ## Verificări făcute de mine
-- Nerepetare (ultimele 7 din log: 16.10 fond portocaliu, 17.10 blush, 18.10 VS, 19.10 Supergoop, 20.10 fond diferit, 21.10 ordinea, 22.10 paleta): ideea = «ce cumpăr din nou vs ce folosesc mai des», la un singur produs-pereche; nu spune ordinea, sebumul/absorbția, subtonul, straturile, «înainte/după fond». Întrebarea finală nu e «înainte sau după fond». Risc de oboseală (marcat de director în brief): mecanica «recumpăr» din Supergoop 19.10. Propoziția despre «nu se crapă / nu mă lucește / hidratant» (nota deja spusă pe slide-ul din 13.10 și sebumul din 20.10) a fost SCOASĂ din caption la avizul directorului (M2, 23.10): caption-ul nu mai spune nimic despre calitățile lui Estée, deci nu repetă note, sebum sau hidratare; rămân 2 propoziții (minimul regulii).
-- Caption și poză: caption-ul nu repetă textul de pe poză (aduce numele produselor și întrebarea); GRESELI 22 respectat.
-- «cumpăr din nou» în loc de «recumpăr» (tabelul din `limba_romana_beauty.md`); «corector lichid» exact cum îl numește pagina; «anticearcăn» cum îl numește ea. Fără afirmații medicale, preț, ingredient, cifre.
-- Neverificat de mine (urmează în flux): evaluator-romana, corector-logica, verificator-fapte, paznic-reguli, aviz director; NEVERIFICAT: dacă referința MAC (captură de site, nu poza ei) dă un ambalaj fidel în ChatGPT; verificarea imaginii o face verificator-imagini, mărit.
-- Haine: nu se aplică (nicio persoană în poză); nimic de adăugat în `haine_folosite.md`.
-- Citit integral: GRESELI, REGULI-COMUNE, CLAUDE.md, prompt postare, prompt poză, verificare.md, limba_romana_beauty.md, tone_of_voice.md, reguli_imagini.md, profil, identitate_vizuală, haine_folosite, hashtaguri, good_posts, brief Vi 23, log.md. Țintit: `produse_incercate.md` (grep + liniile 380–426), `idei_in_asteptare.md` (grep), `plan_continut.md` (grep). Necitit: `brand.md`, `audience.md`, `content_strategy.md`, `preferinte.md` (jurnal, nicio regulă contradictorie) → **verificare incompletă**, fără verdict final.
+**Stare la 25.10:**
+- Text corectat după decizia Andreei (25.10): Estée = «concealer», MAC = «anticearcăn». Rodial nu apare. Nicio altă schimbare de sens; nimic inventat (păreri, motive, prețuri).
+- evaluator-romana: DE REPARAT → reparat (text pe poză varianta b, întrebarea fără «dar»); nereverificat de evaluator.
+- verificator-fapte: CORECT la denumiri; NEVERIFICAT: verificare incompletă (necitite: `REGULI-COMUNE.md`, `preferinte.md`, `log.md`).
+- Neverificat: ambalajul MAC în imagine (referință captură de site); imaginea o verifică `verificator-imagini`, mărit.
+- Urmează: paznic-reguli, auditor-copywriting (la final). Sunetul TikTok rămâne [DE APROBAT] (pentru Andreea).
+- Haine: nu se aplică în Varianta A (nicio persoană); Varianta B are bluza din `haine_folosite.md` (draft).
 
-**Verificare:** ✅ pe punctele de text/surse enumerate; NEVERIFICAT: ambalajul MAC în imagine, restul fișierelor necitite de mai sus.
-
-Sfaturi/idei spuse: cumpăr din nou vs folosesc mai des; Estée Double Wear; anticearcăn roz MAC Studio Fix; întrebare «pe ce anticearcăn îl folosești mai des» (fără sebum/hidratare/crăpare).
-
-Modificări aplicate după avizul directorului (23.10): M1 (hook într-o singură propoziție, virgulă, un singur punct) și M2 (propoziția despre Estée scoasă din caption IG). TikTok, melodia și hashtag-urile neschimbate.
-Alternative evaluator-romana aplicate (23.10): text pe poză cu referent («Un anticearcăn…»), categorii clarificate în caption IG (Rodial = iluminator de sub ochi, după sursă), «pe altul îl folosești mai des», titlu TikTok nou, caption TikTok cu «Anticearcănul Estée Lauder Double Wear».
-
-Reparații după corector (23.10 + cerința Andreei «ce caută Rodial?»): Rodial scos peste tot; «anticearcăn» pentru ambele produse (fără «corector»); fără «dar» care promite motiv: două constatări alăturate. Text pe poză, prompt de imagine, melodie, hashtag-uri IG neschimbate; ecrane.md actualizat.
-
-Pasul următor: reverificare corector-logica (o dată).
+Sfaturi/idei spuse: cumpăr din nou vs folosesc mai des; Estée Double Wear (concealer); anticearcăn roz MAC Studio Fix; întrebare «produs pentru cearcăne pe care îl cumperi mereu și un altul pe care îl folosești mai des» (fără sebum/hidratare/crăpare).
