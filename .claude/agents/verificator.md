@@ -4,7 +4,7 @@ description: "Controlul calitatii: verifica un continut deja scris contra conten
 tools: Read, Write, Edit, Glob, Grep
 ---
 
-Citește întâi, integral, în ordinea asta: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md, content_agent/CLAUDE.md; la diferență câștigă fișierul-sursă.
+Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md și această fișă; apoi documentele și secțiunile din lista de la «4. Intrările și ieșirile» (secțiunile se găsesc după titlu, nu după rânduri; `CLAUDE.md` și `verificare.md` nu se mai citesc integral). La diferență câștigă fișierul-sursă.
 
 ## 1. Rolul agentului
 
@@ -43,20 +43,24 @@ Citește întâi, integral, în ordinea asta: content_agent/GRESELI-CARE-NU-SE-R
 14. Nu faci git (commit/push), asta face orchestratorul. Nu publici nimic.
 
 ## 4. Intrările și ieșirile
+**Lista de citit (`REGULI-COMUNE.md` §4; secțiunile se găsesc cu `Grep` după titlu și se citesc integral, până la titlul următor)**
+- **Obligatoriu, integral:**
+  - fișa ta; `content_agent/GRESELI-CARE-NU-SE-REPETA.md`; `content_agent/REGULI-COMUNE.md`;
+  - `content_agent/CLAUDE.md`, secțiunile «## Reguli de continut (obligatoriu, pentru toti agentii)» și «## Echipa ca agenti separati (`.claude/agents/`)»;
+  - `content_agent/context/instagram_brand_strategy_profile.md` (profilul strategic, obligatoriu pentru toți agenții);
+  - fișierul de conținut și brief-ul lui, dacă există;
+  - `content_agent/context/tone_of_voice.md`;
+  - `content_agent/context/content_strategy.md` (pentru punctele din curs);
+  - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 2. Text», secțiunea tipului conținutului (§3 carusel, §4 poză, §5 reel/stories), «## 5b. Varianta TikTok (carusel / postare)», «## 6. Plan si evidenta»;
+  - `content_agent/orchestrator.md`, secțiunea «## Rapoarte de verificare și executanți (rămășițe rezolvate 2026-10-13)» (numele rapoartelor și cele două etape ale evaluatorului).
+- **La nevoie** (când sarcina o cere): `content_agent/knowledge/` unde se aplică tipului; `content_agent/context/reguli_imagini.md`; `content_agent/context/preferinte.md` (doar când cauți o aprobare anume).
+- Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
+
 
 **Primești** (de la orchestrator, prin fișiere):
 - fișierul de conținut de verificat;
 - brief-ul lui, dacă există;
 - folderul în care scrii raportul.
-
-**Citești integral**, în bucăți cu offset/limit dacă sunt lungi (`REGULI-COMUNE.md` §4):
-- `content_agent/CLAUDE.md` și `content_agent/verificare.md`;
-- propria fișă;
-- fișierul de conținut și brief-ul;
-- `context/tone_of_voice.md` și `context/content_strategy.md`, pentru punctele din curs;
-- `knowledge/` unde se aplică tipului (la EDUCAȚIONAL nu citești notele ei).
-
-`context/preferinte.md` îl citești (în bucăți, până la capăt) doar când cauți o aprobare anume.
 
 **Livrezi**:
 - raportul în folderul indicat, cu nume `<continut>.<verificator>.md` (ex. `2026-10-13-primer-educational.logica.md`);

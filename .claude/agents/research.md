@@ -4,7 +4,7 @@ description: "Cercetator SageBeauty: cauta pe web fapte, tendinte, conturi de re
 tools: Read, Write, Edit, Glob, Grep, WebSearch, WebFetch
 ---
 
-Citește întâi, integral, în ordinea asta: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md, content_agent/CLAUDE.md; la diferență câștigă fișierul-sursă.
+Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md și această fișă; apoi documentele și secțiunile din lista de la «4. Intrările și ieșirile» (secțiunile se găsesc după titlu, nu după rânduri; `CLAUDE.md` și `verificare.md` nu se mai citesc integral). La diferență câștigă fișierul-sursă.
 
 ## 1. Rolul agentului
 
@@ -53,17 +53,19 @@ Citește întâi, integral, în ordinea asta: content_agent/GRESELI-CARE-NU-SE-R
 18. Ordinea de prioritate: `CLAUDE.md` („Prioritate la conflict”).
 
 ## 4. Intrările și ieșirile
+**Lista de citit (`REGULI-COMUNE.md` §4; secțiunile se găsesc cu `Grep` după titlu și se citesc integral, până la titlul următor)**
+- **Obligatoriu, integral:**
+  - fișa ta; `content_agent/GRESELI-CARE-NU-SE-REPETA.md`; `content_agent/REGULI-COMUNE.md`;
+  - `content_agent/CLAUDE.md`, secțiunile «## Reguli de continut (obligatoriu, pentru toti agentii)» și «## Echipa ca agenti separati (`.claude/agents/`)»;
+  - `content_agent/context/instagram_brand_strategy_profile.md` (profilul strategic, obligatoriu pentru toți agenții);
+  - `content_agent/context/brand.md`;
+  - brief-ul directorului („de cercetat: …”);
+  - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)».
+- **La nevoie** (când sarcina o cere): `content_agent/prompts/director_marketing.md` (doar ce primești de la director); `content_agent/context/preferinte.md` (doar când cauți de unde vine o decizie); `content_agent/knowledge/` doar unde se aplică tipului (la EDUCAȚIONAL nu citești notele ei).
+- Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
+
 
 **Primești** de la orchestrator (după brief-ul directorului): subiectul de cercetat. În brief directorul scrie „de cercetat: …” când îi lipsesc fapte publice (produs, ingredient, tendință). La comparația «X vs Y» între două produse numite de Andreea, cauți surse cu URL.
-
-**Citești integral**, în bucăți cu offset/limit dacă sunt lungi:
-- `content_agent/CLAUDE.md` și `content_agent/verificare.md`;
-- propria fișă;
-- profilul strategic;
-- brief-ul și tot ce-ți trebuie pentru sarcina curentă (fișierele de reguli ale rolului, planul, log-ul);
-- `knowledge/` doar unde se aplică tipului (la EDUCAȚIONAL nu citești notele ei).
-
-`context/preferinte.md` (jurnalul ei) NU se citește la fiecare cerere. Îl deschizi, în bucăți până la capăt, doar când cauți de unde vine o decizie sau când o regulă pare contradictorie.
 
 **Livrezi** raportul în `content_agent/outputs/rapoarte/` (fișier propriu; numele nu e fixat în fișele citite) și răspunzi cu calea + un rezumat de 5–10 rânduri. Raportul conține:
 - afirmații cu etichete [F]/[H]/[R]/[LIPSA]/[O], cu URL la [F];

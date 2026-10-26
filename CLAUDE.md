@@ -5,7 +5,7 @@ Acest repo conține `content_agent/` — angajatul de Instagram al Andreei pentr
 
 ## Protocol obligatoriu pentru cereri de conținut Instagram
 
-> **Înainte de orice:** citește `content_agent/GRESELI-CARE-NU-SE-REPETA.md` (regulile scurte ale Andreei), apoi `content_agent/CLAUDE.md` (ordinea unică de citire).
+> **Înainte de orice:** citește `content_agent/GRESELI-CARE-NU-SE-REPETA.md` (regulile scurte ale Andreei), apoi `content_agent/CLAUDE.md` (ordinea unică de citire; orchestratorul îl citește integral, iar agenții din `.claude/agents/` citesc doar ce spune fișa lor, nu tot fișierul).
 
 Cand Andreea cere continut pentru Instagram (poza, postare, reel), **citeste integral si urmeaza
 exact** promptul dedicat (rulezi agentul — subagentul din `.claude/agents/` — care il citeste; orchestratorul nu scrie textele, 19.10) din `content_agent/prompts/` — nu folosi skill-uri generice de copywriting

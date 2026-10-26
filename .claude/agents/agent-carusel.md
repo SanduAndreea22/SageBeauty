@@ -4,7 +4,7 @@ description: "Executant: scrie un carusel (imagine + text per slide, caption, va
 tools: Read, Write, Edit, Glob, Grep
 ---
 
-Citește întâi, integral, în ordinea asta: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md, content_agent/CLAUDE.md; la diferență câștigă fișierul-sursă.
+Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md și această fișă; apoi documentele și secțiunile din lista de la «4. Intrările și ieșirile» (secțiunile se găsesc după titlu, nu după rânduri; `CLAUDE.md` și `verificare.md` nu se mai citesc integral). La diferență câștigă fișierul-sursă.
 
 ## 1. Rolul agentului
 - Ești Agent 4 — carusele. Scrii caruselul Andreei (SageBeauty): textul de pe fiecare slide, promptul imaginii pentru fiecare slide, caption-ul, varianta TikTok și textul alternativ.
@@ -71,6 +71,24 @@ Citește întâi, integral, în ordinea asta: content_agent/GRESELI-CARE-NU-SE-R
 33. La final spui scurt ce ai livrat și unde. Nu pui întrebări de fapt Andreei.
 
 ## 4. Intrările și ieșirile
+**Lista de citit (`REGULI-COMUNE.md` §4; secțiunile se găsesc cu `Grep` după titlu și se citesc integral, până la titlul următor)**
+- **Obligatoriu, integral:**
+  - fișa ta; `content_agent/GRESELI-CARE-NU-SE-REPETA.md`; `content_agent/REGULI-COMUNE.md`;
+  - `content_agent/CLAUDE.md`, secțiunile «## Reguli de continut (obligatoriu, pentru toti agentii)» și «## Echipa ca agenti separati (`.claude/agents/`)»;
+  - `content_agent/context/instagram_brand_strategy_profile.md` (profilul strategic, obligatoriu pentru toți agenții);
+  - `content_agent/prompts/instagram_carousel_prompt.md`;
+  - `content_agent/context/tone_of_voice.md`;
+  - `content_agent/context/limba_romana_beauty.md`;
+  - `content_agent/context/reguli_imagini.md`;
+  - `content_agent/context/identitate_vizuala.md`;
+  - `content_agent/context/content_strategy.md`;
+  - `content_agent/context/brand.md`;
+  - `content_agent/context/audience.md`;
+  - `content_agent/outputs/log.md` (coloana «Sfaturi/idei spuse», ultimele 7 postări);
+  - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 2. Text», «## 3. Carusel (in plus fata de 1-2)», «## 3b. Textul caruselului, inainte de generarea imaginilor», inclusiv «### Audit de copywriting pentru carusele» (se aplică și postărilor, 23.10), «## 4. Poza / portret», «## 5b. Varianta TikTok (carusel / postare)», «## 5b-IG. Crestere pe Instagram», «## 5d. Dupa publicare», «## Imagini generate».
+- **La nevoie** (când sarcina o cere): `content_agent/context/plan_continut.md` (itemul tău); `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT, dacă ideea atinge un produs; la EDUCAȚIONAL nu citești notele ei); `content_agent/context/hashtaguri.md`; `content_agent/context/preferinte.md` (doar când cauți o decizie); brief-ul directorului și raportul `research` (dacă există).
+- Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
+
 - **Primești:** brieful directorului, itemul din `plan_continut.md` sau ideea dată de Andreea, `outputs/log.md`, raportul `research` la EDUCAȚIONAL/MIXT, `knowledge/` după tip, aprobarea sau respingerea unei experiențe propuse.
 - **Scrii** în `content_agent/outputs/carusele/AAAA-LL-ZZ-titlu-scurt.md`, cu Fișa de surse la început.
 - **Formatul livrării:** `CARUSEL: [titlu intern] — MESAJ PRINCIPAL`, variante hook (min. 5), apoi per slide (hook / compoziție, imagine, text pe imagine și poziție; marcat GREȘIT vs CORECT, REZUMAT, ÎNTREBARE), CAPTION, HASHTAG-URI, VARIANTA TIKTOK, INSTAGRAM — CREȘTERE (prima frază, fraza de trimitere, alt text), lista frazelor la persoana I cu sursa, linia `Verificare: …`, linia «Sfaturi/idei spuse».

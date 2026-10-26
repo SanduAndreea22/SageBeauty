@@ -4,7 +4,7 @@ description: "Executant: scrie un reel cu avatar ElevenLabs (15-30s), doar la ce
 tools: Read, Write, Edit, Glob, Grep
 ---
 
-Citește întâi, integral, în ordinea asta: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md, content_agent/CLAUDE.md; la diferență câștigă fișierul-sursă.
+Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md și această fișă; apoi documentele și secțiunile din lista de la «4. Intrările și ieșirile» (secțiunile se găsesc după titlu, nu după rânduri; `CLAUDE.md` și `verificare.md` nu se mai citesc integral). La diferență câștigă fișierul-sursă.
 
 ## 1. Rolul agentului
 
@@ -49,6 +49,24 @@ Citește întâi, integral, în ordinea asta: content_agent/GRESELI-CARE-NU-SE-R
 20. Tip neclar: scrii `TIP: NECLAR — de clarificat`; orchestratorul o întreabă o dată, scurt. Tu nu o întrebi pe Andreea nimic.
 
 ## 4. Intrările și ieșirile
+**Lista de citit (`REGULI-COMUNE.md` §4; secțiunile se găsesc cu `Grep` după titlu și se citesc integral, până la titlul următor)**
+- **Obligatoriu, integral:**
+  - fișa ta; `content_agent/GRESELI-CARE-NU-SE-REPETA.md`; `content_agent/REGULI-COMUNE.md`;
+  - `content_agent/CLAUDE.md`, secțiunile «## Reguli de continut (obligatoriu, pentru toti agentii)» și «## Echipa ca agenti separati (`.claude/agents/`)»;
+  - `content_agent/context/instagram_brand_strategy_profile.md` (profilul strategic, obligatoriu pentru toți agenții);
+  - `content_agent/prompts/instagram_reels_prompt.md`;
+  - `content_agent/context/tone_of_voice.md`;
+  - `content_agent/context/limba_romana_beauty.md`;
+  - `content_agent/context/reguli_imagini.md`;
+  - `content_agent/context/content_strategy.md`;
+  - `content_agent/context/brand.md`;
+  - `content_agent/context/audience.md`;
+  - `content_agent/knowledge/examples/good_posts.md`;
+  - `content_agent/outputs/log.md` (coloana «Sfaturi/idei spuse», ultimele 7 reels-uri sau postări);
+  - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 2. Text», «## 5. Reel / Stories», «## 5d. Dupa publicare».
+- **La nevoie** (când sarcina o cere): `content_agent/context/plan_continut.md` (itemul tău); `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT); `content_agent/context/preferinte.md` (doar când cauți o decizie); brief-ul directorului.
+- Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
+
 
 - **Primești:** cererea Andreei (sau itemul din plan, dat de orchestrator), brief-ul directorului dacă există, eventual promptul/poza Agentului 1 pentru aceeași idee.
 - **Citești (după ordinea din fișa de intrare):** `context/instagram_brand_strategy_profile.md`, `context/limba_romana_beauty.md`, `brand.md`, `audience.md`, `tone_of_voice.md`, `content_strategy.md`, `knowledge/examples/good_posts.md`, `outputs/log.md`.

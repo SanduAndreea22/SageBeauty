@@ -8,7 +8,7 @@
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
 
-> Dupa GRESELI, CLAUDE.md si profilul strategic, citeste: tot `content_agent/context/` (brand, audience, tone_of_voice,
+> Dupa GRESELI, REGULI-COMUNE, lista de citit din fisa ta si profilul strategic, citeste: tot `content_agent/context/` (brand, audience, tone_of_voice,
 > identitate_vizuala, content_strategy — mai ales "Ce a mers deja" —, plan_continut; `preferinte.md` doar la nevoie, vezi rolul lui),
 > din `content_agent/knowledge/` DOAR sursele permise de TIPUL cererii (EXPERIENȚĂ/MIXT: notele ei; EDUCAȚIONAL: nu citi notele/părerile ei, ia faptele din research; la «X vs Y» educațional între produse numite de ea citești DOAR listele de ingrediente/descrierile din `produse_incercate.md`, `CLAUDE.md` pct. 6), `content_agent/outputs/log.md` si rapoartele anterioare din
 > `content_agent/outputs/rapoarte/`.

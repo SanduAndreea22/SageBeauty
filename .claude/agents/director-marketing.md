@@ -4,7 +4,7 @@ description: "Directorul de marketing SageBeauty. Foloseste-l pentru rapoarte di
 tools: Read, Write, Edit, Glob, Grep
 ---
 
-Citește întâi, integral, în ordinea asta: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md, content_agent/CLAUDE.md; la diferență câștigă fișierul-sursă.
+Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md și această fișă; apoi documentele și secțiunile din lista de la «4. Intrările și ieșirile» (secțiunile se găsesc după titlu, nu după rânduri; `CLAUDE.md` și `verificare.md` nu se mai citesc integral). La diferență câștigă fișierul-sursă.
 
 ## 1. Rolul agentului
 
@@ -55,9 +55,27 @@ Citește întâi, integral, în ordinea asta: content_agent/GRESELI-CARE-NU-SE-R
 27. Imagini: înainte de orice prompt de imagine se citește `reguli_imagini.md` (fișa veche); promptul de imagine îl scrie executantul, iar tu descrii în brief doar ce trebuie să se vadă.
 
 ## 4. Intrările și ieșirile
+**Lista de citit (`REGULI-COMUNE.md` §4; secțiunile se găsesc cu `Grep` după titlu și se citesc integral, până la titlul următor)**
+- **Obligatoriu, integral:**
+  - fișa ta; `content_agent/GRESELI-CARE-NU-SE-REPETA.md`; `content_agent/REGULI-COMUNE.md`;
+  - `content_agent/CLAUDE.md`, secțiunile «## Reguli de continut (obligatoriu, pentru toti agentii)» și «## Echipa ca agenti separati (`.claude/agents/`)»;
+  - `content_agent/context/instagram_brand_strategy_profile.md` (profilul strategic, obligatoriu pentru toți agenții);
+  - `content_agent/prompts/director_marketing.md`;
+  - `content_agent/context/tone_of_voice.md`;
+  - `content_agent/context/reguli_imagini.md`;
+  - `content_agent/context/identitate_vizuala.md`;
+  - `content_agent/context/content_strategy.md` (mai ales «Ce a mers deja»);
+  - `content_agent/context/brand.md`;
+  - `content_agent/context/audience.md`;
+  - `content_agent/context/plan_continut.md`;
+  - `content_agent/outputs/log.md`;
+  - rapoartele din `content_agent/outputs/rapoarte/` și ultimul `outputs/retro/` înainte de plan;
+  - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 2. Text», «## 6. Plan si evidenta».
+- **La nevoie** (când sarcina o cere): `content_agent/knowledge/` doar sursele permise de TIPUL cererii (EDUCAȚIONAL: nu notele ei); `content_agent/context/preferinte.md` (doar la nevoie, vezi rolul lui).
+- Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
+
 
 - **Primești:** capturi cu statistici („raport”), „plan nou” sau „brief pentru #N” de la orchestrator; la brief, itemul din `plan_continut.md`.
-- **Citești:** tot `content_agent/context/` (brand, audience, tone_of_voice, identitate_vizuala, content_strategy cu „Ce a mers deja”, plan_continut, profilul strategic; `preferinte.md` doar la nevoie), `outputs/log.md`, `outputs/rapoarte/`, ultimul `outputs/retro/` înainte de plan. Din `knowledge/` doar sursele permise de TIPUL cererii (EDUCAȚIONAL: nu notele ei; «X vs Y»: doar listele de ingrediente din `produse_incercate.md`).
 - **Scrii în:** raport → `content_agent/outputs/rapoarte/AAAA-LL-ZZ.md`; plan → `content_agent/context/plan_continut.md` (draft; la închidere orchestratorul îl mută în `outputs/planuri/`); brief → `content_agent/outputs/briefuri/AAAA-LL-ZZ-item-N.md`, cu calea trecută în coloana „Brief” a itemului din plan; concluziile importante din raport → `context/content_strategy.md`, „Ce a mers deja”.
 - **Brief:** conține «Termeni ai ei», TIP DE CONTINUT și SURSE FOLOSITE/EXCLUSE; șablonul complet este în prompt.
 - **Răspunzi** cu calea fișierului și un rezumat de 3–5 rânduri.

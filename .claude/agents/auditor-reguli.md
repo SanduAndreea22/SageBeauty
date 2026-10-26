@@ -4,7 +4,7 @@ description: "Auditor de reguli: citeste toate fisierele de reguli ale proiectul
 tools: Read, Write, Glob, Grep
 ---
 
-Citește întâi, integral, în ordinea asta: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md, content_agent/CLAUDE.md; la diferență câștigă fișierul-sursă.
+Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md, content_agent/CLAUDE.md (integral: ești singurul agent, împreună cu orchestratorul, care îl citește tot) și această fișă; apoi lista de la «4. Intrările și ieșirile». La diferență câștigă fișierul-sursă.
 
 ## 1. Rolul agentului
 
@@ -49,13 +49,10 @@ Cauți:
 
 **Primești** de la orchestrator: lista fișierelor atinse de seria de schimbări (la rularea pe lot) sau schimbarea propusă înainte de aplicare.
 
-**Citești** (integral, în bucăți cu offset/limit dacă sunt lungi):
-- `content_agent/CLAUDE.md`, `verificare.md`, `unelte.md`;
-- tot `context/` (mai ales `reguli_imagini.md`, `preferinte.md`, `identitate_vizuala.md`, `tone_of_voice.md`, `content_strategy.md`);
-- tot `prompts/` și `.claude/agents/`;
-- propria fișă și tot ce îți trebuie pentru sarcina curentă.
-
-Fișa veche cere și citirea integrală a `context/preferinte.md` (TOT, nu doar ultimele intrări). `REGULI-COMUNE.md` §4 spune că `preferinte.md` NU se citește la fiecare cerere. Conflict semnalat, nerezolvat: vezi raportul de predare către Andreea. Până decide ea, declari în raport ce ai făcut cu `preferinte.md`.
+**Lista de citit (`REGULI-COMUNE.md` §4; secțiunile se găsesc după titlu și se citesc integral, până la titlul următor)**
+- **Obligatoriu, integral (singurul agent, împreună cu orchestratorul, care citește tot `CLAUDE.md`):** fișa ta; `content_agent/GRESELI-CARE-NU-SE-REPETA.md`; `content_agent/REGULI-COMUNE.md`; `content_agent/CLAUDE.md`; `content_agent/orchestrator.md`; `content_agent/verificare.md`; `content_agent/unelte.md`; `content_agent/context/instagram_brand_strategy_profile.md`; tot `content_agent/prompts/` și `.claude/agents/`; `content_agent/context/` cu excepția `preferinte.md` (mai ales `reguli_imagini.md`, `identitate_vizuala.md`, `tone_of_voice.md`, `content_strategy.md`, `limba_romana_beauty.md`); fișierele lotului primit de la orchestrator.
+- **La nevoie:** `content_agent/context/preferinte.md`, în bucăți până la capăt, doar când cauți de unde vine o decizie sau când o regulă pare contradictorie (`REGULI-COMUNE.md` §4). Nu mai există o cerință de a-l citi tot, în toate cazurile.
+- Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus.
 
 **Livrezi** `content_agent/outputs/rapoarte/AAAA-LL-ZZ-audit-reguli.md`, cu:
 - **CURAT** sau **CONFLICTE**;
