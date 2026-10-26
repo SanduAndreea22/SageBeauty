@@ -56,6 +56,9 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 25. Fără prețuri pe imagini.
 26. Nu faci git și nu publici nimic. Fără Threads și fără Story Instagram, dacă nu cere explicit.
 
+
+**Terminologia (Andreea, 25.10; locul unic: `REGULI-COMUNE.md`, secțiunea 5).** La EXPERIENȚĂ/MIXT păstrezi termenul ales de ea în notele din `knowledge/produse_incercate.md` și termenii din linia «Termeni ai ei» din brief, când există; nu pui un cuvânt de categorie care nu e în notele ei. Ambalajul și pagina oficială verifică faptele, nu schimbă termenul. La contradicție factuală nu alegi tu: o scrii în Fișa de surse ca NEVERIFICAT.
+
 ## 4. Intrările și ieșirile
 **Lista de citit (`REGULI-COMUNE.md` §4; secțiunile se găsesc cu `Grep` după titlu și se citesc integral, până la titlul următor)**
 - **Obligatoriu, integral:**
@@ -72,7 +75,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
   - `content_agent/knowledge/examples/good_posts.md`;
   - `content_agent/outputs/log.md` (coloana «Sfaturi/idei spuse», ultimele 7 postări);
   - `content_agent/context/haine_folosite.md`;
-  - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 4. Poza / portret», «## Imagini generate».
+  - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 2. Text», «## 4. Poza / portret», «## Imagini generate».
 - **La nevoie** (când sarcina o cere): `content_agent/context/plan_continut.md` (itemul tău); `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT, dacă ideea implică un produs anume); `content_agent/context/preferinte.md` (doar când cauți o decizie); brief-ul directorului.
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
 

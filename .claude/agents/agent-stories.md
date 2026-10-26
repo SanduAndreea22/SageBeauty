@@ -51,6 +51,9 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 23. Nu faci git și nu publici nimic. Platforme: `REGULI-COMUNE.md`, secțiunea 2.
 24. Dacă două reguli se contrazic, scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport; nu alegi. Tip neclar: `TIP: NECLAR — de clarificat`.
 
+
+**Terminologia (Andreea, 25.10; locul unic: `REGULI-COMUNE.md`, secțiunea 5).** La EXPERIENȚĂ/MIXT păstrezi termenul ales de ea în notele din `knowledge/produse_incercate.md` și termenii din linia «Termeni ai ei» din brief, când există; nu pui un cuvânt de categorie care nu e în notele ei. Ambalajul și pagina oficială verifică faptele, nu schimbă termenul. La contradicție factuală nu alegi tu: o scrii în Fișa de surse ca NEVERIFICAT.
+
 ## 4. Intrările și ieșirile
 **Lista de citit (`REGULI-COMUNE.md` §4; secțiunile se găsesc cu `Grep` după titlu și se citesc integral, până la titlul următor)**
 - **Obligatoriu, integral:**

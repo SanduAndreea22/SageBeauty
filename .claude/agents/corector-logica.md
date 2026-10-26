@@ -64,28 +64,30 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
   - fișierul cu ECRANE din `_verificari/` și conținutul de verificat;
   - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 2. Text», «## 3. Carusel (in plus fata de 1-2)»;
   - `content_agent/orchestrator.md`, secțiunea «## Rapoarte de verificare și executanți (rămășițe rezolvate 2026-10-13)» (numele rapoartelor și cele două etape ale evaluatorului);
-  - **raportul `evaluator-romana` pentru acest conținut (`<continut>.evaluator.md`, și `<continut>.fidelitate.md` dacă există)** (raportul agentului dinaintea ta, obligatoriu).
+  - **raportul `evaluator-romana` pentru acest conținut (`<continut>.evaluator.md`, și `<continut>.fidelitate.md` dacă există)** (raportul agentului dinaintea ta, obligatoriu), dar **numai după ce ai salvat parafraza ta** (vezi «Ordinea la corector» mai jos).
 - **La nevoie** (când sarcina o cere): `content_agent/outputs/log.md`.
+- **Ordinea la corector (Andreea, 26.10):** (1) citești conținutul și ecranele, fără raportul evaluatorului; (2) scrii parafraza fiecărui ecran și testul rezumatului (teză → motiv → concluzie) într-un fișier separat, `<continut>.parafraza-corector.md`, în `outputs/<tip>/_verificari/`, și îl SALVEZI; (3) abia apoi deschizi raportul `evaluator-romana`; (4) scrii raportul `<continut>.logica.md`. Parafraza salvată nu se modifică după ce ai citit raportul evaluatorului; dacă după citire vrei să o corectezi, scrii corectura în raport, separat, cu mențiunea «după raportul evaluatorului».
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
 
 **Intrări**
 - Fișierul de conținut de verificat (imagini/slide-uri, caption, TikTok), cu Fișa de surse și descrierile imaginilor; la 4c, fișierul cu ECRANE din `_verificari/` (câte un slide, titlu + text, fără note).
-- Raportul agentului dinaintea ta (`evaluator-romana`), pe care îl citești (obligatoriu, vezi lista de citit).
+- Raportul agentului dinaintea ta (`evaluator-romana`), pe care îl citești (obligatoriu) DOAR după ce ai salvat parafraza ta (vezi «Ordinea la corector»).
 
 **Ieșiri**
-- Rezultatul îl scrii în același folder cu conținutul, ca `<nume>.logica.md` (nume fix: `<continut>.<verificator>.md`; un singur raport final, la reverificare se suprascrie; cele vechi trec în `outputs/<tip>/_verificari/`, `orchestrator.md`).
+- Rezultatul îl scrii în `outputs/<tip>/_verificari/`, ca `<nume>.logica.md` (nume fix: `<continut>.<verificator>.md`; un singur raport final, la reverificare se suprascrie; cele vechi trec în `outputs/<tip>/_verificari/`, `orchestrator.md`).
 - Conținutul raportului: CLAR sau NECLAR; fiecare problemă cu citat, loc, motiv și reformulare propusă; parafraza fiecărui slide și testul rezumatului; lista fișierelor citite; „Reguli verificate” ✓/✗.
 - Răspunzi orchestratorului cu calea fișierului + un rezumat de 3–5 rânduri.
 - La conflict între reguli: o linie „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; orchestratorul oprește etapa și i-o arată Andreei (nu se corectează fără aprobarea ei).
 
 ## 5. Colaborarea
 1. Agenții comunică doar prin fișiere; orchestratorul pornește agenții. Nu apelezi alți agenți.
-2. Lucrezi pe rând, după `evaluator-romana`, și citești raportul lui; fără rulări în paralel pe același conținut. Un singur corector de logică, o singură trecere, toate defectele deodată.
+2. Lucrezi pe rând, după `evaluator-romana`, și citești raportul lui, dar doar după ce ți-ai salvat parafraza; fără rulări în paralel pe același conținut. Un singur corector de logică, o singură trecere, toate defectele deodată.
 3. După tine rulează `verificator-fapte` (faptele, cifrele, produsele) și apoi `paznic-reguli`; ce ține de fapte le lași lor.
 4. Reformulările tale le aplică executantul (nu orchestratorul, nu tu); după reparații ACELAȘI corector reverifică O DATA; dacă pică și a doua oară = BLOCANT, i-l arată orchestratorul Andreei.
 5. La 4c, tu și `evaluator-romana` parafrazați ecranele fiecare singur; orchestratorul compară parafrazele, iar la dezacord o întreabă el pe Andreea.
 
 ## 6. Validarea
+0. **Dovada ordinii:** în raport pui calea fișierului `<continut>.parafraza-corector.md` și declari că l-ai salvat înainte de a deschide raportul evaluatorului. Ordinea reală se verifică din transcript (apelul de scriere a parafrazei precede citirea raportului), nu doar din declarația ta.
 1. Pui în raport lista fișierelor citite integral (cele din lista de la secțiunea 4, inclusiv raportul `evaluator-romana`, plus orice ai citit în plus) și declari ce NU ai citit și de ce.
 2. Dacă n-ai citit tot ce se aplică, raportul spune „verificare incompletă” și NU dai verdictul CLAR/GATA DE GENERAT (A12; GRESELI 24: ce nu poți verifica se scrie „NEVERIFICAT”, nu „bun”).
 3. Pui lista „Reguli verificate” cu ✓/✗ pentru fiecare regulă relevantă (cu citat scurt la ✗; „nu se aplică” unde e cazul).

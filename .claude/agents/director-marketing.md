@@ -70,7 +70,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
   - `content_agent/context/plan_continut.md`;
   - `content_agent/outputs/log.md`;
   - rapoartele din `content_agent/outputs/rapoarte/` și ultimul `outputs/retro/` înainte de plan;
-  - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 2. Text», «## 6. Plan si evidenta».
+  - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 6. Plan si evidenta».
 - **La nevoie** (când sarcina o cere): `content_agent/knowledge/` doar sursele permise de TIPUL cererii (EDUCAȚIONAL: nu notele ei); `content_agent/context/preferinte.md` (doar la nevoie, vezi rolul lui).
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
 

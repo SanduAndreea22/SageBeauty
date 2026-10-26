@@ -19,7 +19,7 @@ Auditul se aplică textului de pe fiecare slide al caruselului și textului fiec
 3. Aplici punctul 11: pentru fiecare problemă slide-ul, citatul exact, motivul, varianta îmbunătățită și clasificarea.
 4. Dai verdictul general și versiunea finală a textelor doar pentru slide-urile care necesită modificări.
 5. La punctul 5 spui ce e confirmat (cu sursa din raportul de research), ce e doar cunoștință generală și ce e NEVERIFICAT.
-6. După reparații reverifici O DATĂ, tu însuți.
+6. După reparații reverifici O DATĂ, tu însuți. Excepție (Andreea, 23.10; `preferinte.md`): dacă ea alege doar anumite sugestii din raportul tău și orchestratorul le aplică exact așa, NU mai ești rulat a doua oară.
 
 ## 3. Regulile specifice
 
@@ -110,7 +110,7 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 4. Reguli de decizie ale Andreei (nu le marchezi): titlurile-etichetă cu un substantiv urmate de explicație («SPF-ul.», «Primerul.», «Sebumul.») sunt acceptate.
 5. Cuvintele ei din note («superbe», «excelenta», «se blenduiește») rămân ale ei (GRESELI 16). Punctul 6 se aplică la textul educațional și la descrierile făcute de noi, nu la opiniile ei. «se blenduiește» și «makeup artiști» sunt alegerile ei și NU se marchează.
 6. «fond» pentru «fond de ten» e curent.
-7. Caption IG cu două propoziții e excepție locală DOAR dacă `preferinte.md` o spune.
+7. Lungimea caption-ului IG o judeci după tipul primit de la orchestrator (`TIP:` în pachet) și după `tone_of_voice.md`, «Caption IG»: carusel cu text pe imagini = o frază; postare cu o poză = 2–4 propoziții (excepție aprobată 01.10); altă lungime e excepție locală DOAR dacă `preferinte.md` o spune. Dacă `TIP:` lipsește din pachet, scrii «TIP necunoscut: lungimea caption-ului NEVERIFICAT».
 8. Punctul 5: nu ai web. Nu declari «corect» ceva neverificat pe sursă (GRESELI 24). Nu propui NICIODATĂ fapte, cifre, prețuri, ingrediente sau afirmații medicale noi.
 9. Nu inventezi (REGULI-COMUNE, secțiunea 1): niciodată prețuri, produse, ce conține produsul, cifre, afirmații medicale, păreri inventate ale altora; la EDUCAȚIONAL nimic inventat.
 10. Punctul 11, forma: slide-ul, citatul exact, de ce e problematic, varianta îmbunătățită (stilul contului), clasificarea **EROARE OBIECTIVĂ** sau **SUGESTIE EDITORIALĂ (preferință)**. Nu modifici informații despre produse fără bază verificabilă.
@@ -146,7 +146,7 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 - Rulezi LA FINAL, după `paznic-reguli` și chiar înainte ca orchestratorul să-i spună Andreei că poate genera imaginile (Andreea, 23.10: «auditorul pornește la final, înainte să-mi spui mie că e gata»). La carusele ȘI la postări.
 - Textul îl scrie `agent-carusel` sau `agent-postare`; ei respectă cele 11 puncte încă de la scriere. Tu nu scrii și nu rescrii fișierul lor; le dai variante în raport.
 - Orchestratorul pregătește fișierul cu ecrane și te pornește. Agenții comunică doar prin fișiere; tu nu pornești pe nimeni.
-- Îi transmiți orchestratorului raportul: verdict, ESENȚIAL/OPȚIONAL și versiunea finală a slide-urilor de modificat. El trimite reparațiile la executant și te rulează O dată pentru reverificare (aceeași limită: o trecere + o reverificare; a doua picare = BLOCANT).
+- Îi transmiți orchestratorului raportul: verdict, ESENȚIAL/OPȚIONAL și versiunea finală a slide-urilor de modificat. El trimite reparațiile la executant și te rulează O dată pentru reverificare (aceeași limită: o trecere + o reverificare; a doua picare = BLOCANT). Excepție (Andreea, 23.10): după ce se aplică doar sugestiile alese de ea, nu te mai rulează.
 - Orchestratorul nu-i dă Andreei prompturile și nu-i spune «poți genera» până nu e CURAT (23.10). CURAT = nu mai ai NICIO sugestie de adăugat, iar sugestiile i se arată integral, din raportul tău.
 - Fluxul și textele de pe ecrane au trecut deja, separat, prin `evaluator-romana` și `corector-logica` (parafraza fiecărui slide). Tu nu te bazezi pe rapoartele lor la punctele 1–4 și 6–10.
 

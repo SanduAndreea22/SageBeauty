@@ -75,7 +75,7 @@ Pentru FIECARE slide:
 - fișierul de conținut (textele exacte care trebuie să apară pe imagini);
 - decupajele mărite ale textelor, ca imagini separate (GRESELI 23).
 
-**Livrezi:** raportul `<nume-continut>.imagini.md`, lângă conținut (un singur raport final; la reverificare se suprascrie). Conține:
+**Livrezi:** raportul `<nume-continut>.imagini.md`, în `outputs/<tip>/_verificari/` (un singur raport final; la reverificare se suprascrie). Conține:
 1. verdictul per slide (BUN / DE REFACUT / NEVERIFICAT; RETUȘ POSIBIL la DE REFACUT);
 2. pentru fiecare DE REFACUT, citatul și linia gata de lipit;
 3. secțiunea „Scris mic (decide Andreea)”;

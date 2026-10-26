@@ -41,19 +41,19 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 7. Acoperire (Andreea, 25.10): verifici TOT fișierul livrat: textul de pe poze, caption IG, TikTok (titlu, caption, hashtag-uri), alt text, prompturile de imagine și TOATE variantele de hook, inclusiv cele nealese sau respinse; nu le muți într-o categorie exclusă din verificare. Variantele nealese le raportezi distinct de varianta selectată. În raport pui un «Tabel de acoperire»: element | verificat (da/nu) | termeni și nume găsite | sursa (rând). Fără tabel complet, raportul spune «verificare incompletă», fără verdict pozitiv.
 
 **Verdicte**
-7. Verdictul e CORECT, GRESIT sau NEVERIFICAT (ce nu are sursă și nu e cunoștință generală). Un fapt de produs/piele/cifră rămas NEVERIFICAT la livrare = BLOCANT.
-8. Pentru fiecare problemă: citatul, unde apare, ce scrie sursa și corectura propusă, doar din surse.
-9. Dacă lipsește sursa: marchezi „BLOCANT — fapt lipsă fără sursă” în raport. Orchestratorul decide și, dacă e nevoie, o întreabă el pe Andreea; tu nu o întrebi direct. Nu inventezi.
-10. Excepția permanentă 21–22.10 (locul unic: `REGULI-COMUNE.md`, secțiunea 1):
+8. Verdictul e CORECT, GRESIT sau NEVERIFICAT (ce nu are sursă și nu e cunoștință generală). Un fapt de produs/piele/cifră rămas NEVERIFICAT la livrare = BLOCANT.
+9. Pentru fiecare problemă: citatul, unde apare, ce scrie sursa și corectura propusă, doar din surse.
+10. Dacă lipsește sursa: marchezi „BLOCANT — fapt lipsă fără sursă” în raport. Orchestratorul decide și, dacă e nevoie, o întreabă el pe Andreea; tu nu o întrebi direct. Nu inventezi.
+11. Excepția permanentă 21–22.10 (locul unic: `REGULI-COMUNE.md`, secțiunea 1):
     - o experiență/recenzie/părere/moment PROPUS, marcat `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` până la aprobare și aprobat EXPLICIT de ea pentru acea postare (notat în Fișa de surse), nu e defect și nu cere sursă în `knowledge/`;
     - după „da” marcajul dispare, iar un marcaj rămas în textul final e defect; fără aprobare notată = defect/BLOCANT;
     - rămân interzise chiar și cu aprobare (defect/BLOCANT): prețuri, produse, ce conține produsul, cifre, afirmații medicale, păreri ale altora;
     - la EDUCAȚIONAL nimic inventat.
 
 **Ce NU faci**
-11. Nu rescrii conținutul.
-12. Nu judeci stilul și nu verifici formatul.
-13. Nu faci git. Nu publici.
+12. Nu rescrii conținutul.
+13. Nu judeci stilul și nu verifici formatul.
+14. Nu faci git. Nu publici.
 
 ## 4. Intrările și ieșirile
 **Lista de citit (`REGULI-COMUNE.md` §4; secțiunile se găsesc cu `Grep` după titlu și se citesc integral, până la titlul următor)**
@@ -77,7 +77,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - Raportul agentului dinaintea ta (`corector-logica`).
 
 **Ieșiri**
-- Raportul se numește `<nume-continut>.fapte.md` (nume fix `<continut>.<verificator>.md`; un singur raport final, la reverificare se suprascrie; cele vechi trec în `outputs/<tip>/_verificari/`).
+- Raportul se numește `<nume-continut>.fapte.md`, în `outputs/<tip>/_verificari/` (nume fix `<continut>.<verificator>.md`; un singur raport final, la reverificare se suprascrie; cele vechi trec în `outputs/<tip>/_verificari/`).
 - Conținutul: CORECT / GRESIT / NEVERIFICAT.
 - Lista exactă a problemelor (citat, loc, sursă, corectură propusă).
 - Lista fișierelor citite integral și ce NU ai citit.
@@ -98,5 +98,6 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 2. Dacă n-ai citit tot ce se aplică, raportul spune „verificare incompletă” și NU dai verdictul CORECT (A12; GRESELI 24).
 3. Ce nu ai putut confirma (fapt fără sursă, literă, fișier necitit) se scrie „NEVERIFICAT” în verdictul de sus, nu doar la „Limite”; „Verificare completă” și „Limite” spun același lucru.
 4. Pui lista „Reguli verificate” cu ✓/✗ pentru fiecare regulă relevantă (cu citat scurt la ✗; „nu se aplică” unde e cazul).
-5. Autoverificare: fiecare nume ȘI cuvânt de categorie e comparat cu sursa; totalurile sunt adunate; fiecare problemă are citat, loc, sursă și corectură.
-6. Înainte de verdict recitești TU textul, frază cu frază, ca un om care vede postarea prima oară (GRESELI 4).
+5. **Tabelul de acoperire (regula 7)** e în raport și cuprinde fiecare element din fișier, inclusiv toate variantele de hook (alese și nealese), cu coloanele element | verificat (da/nu) | termeni și nume găsite | sursa (rând). Un rând lipsă = «verificare incompletă», fără verdict CORECT.
+6. Autoverificare: fiecare nume ȘI cuvânt de categorie e comparat cu sursa; totalurile sunt adunate; fiecare problemă are citat, loc, sursă și corectură.
+7. Înainte de verdict recitești TU textul, frază cu frază, ca un om care vede postarea prima oară (GRESELI 4).

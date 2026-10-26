@@ -70,6 +70,9 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 32. Nu faci git și nu publici nimic. Feedbackul de stil sau vizual îl notezi în fișierul tău; nu scrii în `preferinte.md` și nu ajustezi reguli.
 33. La final spui scurt ce ai livrat și unde. Nu pui întrebări de fapt Andreei.
 
+
+**Terminologia (Andreea, 25.10; locul unic: `REGULI-COMUNE.md`, secțiunea 5).** La EXPERIENȚĂ/MIXT păstrezi termenul ales de ea în notele din `knowledge/produse_incercate.md` și termenii din linia «Termeni ai ei» din brief, când există; nu pui un cuvânt de categorie care nu e în notele ei. Ambalajul și pagina oficială verifică faptele, nu schimbă termenul. La contradicție factuală nu alegi tu: o scrii în Fișa de surse ca NEVERIFICAT.
+
 ## 4. Intrările și ieșirile
 **Lista de citit (`REGULI-COMUNE.md` §4; secțiunile se găsesc cu `Grep` după titlu și se citesc integral, până la titlul următor)**
 - **Obligatoriu, integral:**
@@ -85,7 +88,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
   - `content_agent/context/brand.md`;
   - `content_agent/context/audience.md`;
   - `content_agent/outputs/log.md` (coloana «Sfaturi/idei spuse», ultimele 7 postări);
-  - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 2. Text», «## 3. Carusel (in plus fata de 1-2)», «## 3b. Textul caruselului, inainte de generarea imaginilor», inclusiv «### Audit de copywriting pentru carusele» (se aplică și postărilor, 23.10), «## 4. Poza / portret», «## 5b. Varianta TikTok (carusel / postare)», «## 5b-IG. Crestere pe Instagram», «## 5d. Dupa publicare», «## Imagini generate».
+  - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 2. Text», «## 3. Carusel (in plus fata de 1-2)», «## 3b. Textul caruselului, inainte de generarea imaginilor», inclusiv «### Audit de copywriting pentru carusele» (se aplică și postărilor, 23.10), «## 4. Poza / portret», «## 5b. Varianta TikTok (carusel / postare)», «## 5b-IG. Crestere pe Instagram», «## 5d. Dupa publicare».
 - **La nevoie** (când sarcina o cere): `content_agent/context/plan_continut.md` (itemul tău); `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT, dacă ideea atinge un produs; la EDUCAȚIONAL nu citești notele ei); `content_agent/context/hashtaguri.md`; `content_agent/context/preferinte.md` (doar când cauți o decizie); brief-ul directorului și raportul `research` (dacă există).
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
 
@@ -104,7 +107,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - Dacă două reguli se bat cap în cap, nu alegi: scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport; orchestratorul i-o spune Andreei.
 
 ## 6. Validarea
-- Treci textul prin `content_agent/verificare.md` (§0, §1, §2, §3 carusel, §3b audit de copywriting, §4 imagini, §5b TikTok, §5b-IG, §5d, „Imagini generate”) și repari tot ce pică; livrezi cu linia `Verificare: ✅ …` (✅ doar dacă nu a rămas nimic NEVERIFICAT).
+- Treci textul prin `content_agent/verificare.md` (§0, §1, §2, §3 carusel, §3b audit de copywriting, §4 imagini, §5b TikTok, §5b-IG, §5d) și repari tot ce pică; livrezi cu linia `Verificare: ✅ …` (✅ doar dacă nu a rămas nimic NEVERIFICAT).
 - Verifici fiecare slide ca singur și testul „coperta + ultimul slide” (regulile 12 și 21), apoi „Test argument”: pentru fiecare verdict, propoziția care îl justifică.
 - În raport pui lista fișierelor citite integral și declari ce NU ai citit și de ce.
 - Pui lista „Reguli verificate” cu ✓ / ✗ (✗ cu citat scurt); la regulile care nu se aplică scrii „nu se aplică”.
