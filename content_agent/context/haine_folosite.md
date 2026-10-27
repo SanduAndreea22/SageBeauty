@@ -31,7 +31,7 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 21.10 | Ordinea produselor contează? (draft) | bluză din bumbac fucsia (roz intens, mat), decolteu rotund (copertă + slide 8) |
 | 22.10 | Paleta de farduri pe care o folosesc mereu (draft) | bluză din bumbac portocaliu ars (culoarea dovleacului copt), decolteu rotund (copertă + slide 5) |
 | 24.10 | Pudră liberă vs compactă (draft) | bluză din bumbac violet-ametist (mov saturat), decolteu rotund (copertă + slide 8) |
-| 25.10 | Concealer Estée vs anticearcăn MAC, Varianta B stil campanie (draft, încă negenerată) | bluză din bumbac gri-antracit, decolteu pătrat |
+| 25.10 | Concealer Estée vs anticearcăn MAC, Varianta B stil campanie (imagine generată de Andreea 27.10) | bluză din bumbac gri-antracit, decolteu pătrat |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
 Lista de culori „încă nefolosite” nu se mai ține aici (toate cele propuse au fost luate). Culorile luate sunt in tabelul de mai sus. La alegere: citești tabelul de mai sus și alegi o haină și o culoare care nu apar. (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
