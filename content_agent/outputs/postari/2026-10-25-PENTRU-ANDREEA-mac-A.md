@@ -11,7 +11,7 @@ Păstrează EXACT cele 2 produse din cele două fotografii de referință, cu ac
 
 
 ## Caption Instagram (3 propoziții)
-Cele două produse din poză sunt Estée Lauder Double Wear Stay-in-Place Concealer și MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Pe tubul MAC scrie «Colour Corrector», iar eu îi spun anticearcăn roz. Tu ai un produs pe care îl cumperi mereu și un altul pe care îl folosești mai des?
+Astea două sunt din trusa mea: Estée Lauder Double Wear Stay-in-Place Concealer și MAC Studio Fix 24HR Colour Corrector, nuanța Pink. MAC îl numește «Colour Corrector», dar eu îi spun anticearcăn roz. Care e produsul pe care îl cumperi din nou și care e cel pe care îl folosești mai des decât pe acesta?
 
 Hashtag-uri (5, limita): #anticearcan #concealer #EsteeLauder #MACCosmetics #MakeupRomania (#concealer a luat locul lui #BeautyFavorites, ca să nu depășească 5)
 
@@ -19,7 +19,7 @@ Fără frază de trimitere (opțională). Emoji: 0.
 
 ## Varianta TikTok (aceeași poză, photo mode)
 - **Titlu:** Concealerul Estée Lauder și anticearcănul roz MAC 🤍 (formulare diferită de textul de pe poză)
-- **Caption (2 propoziții, întrebarea inclusă):** Din trusa mea: Estée Lauder Double Wear Stay-in-Place Concealer și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Tu ai un produs pe care îl cumperi mereu și un altul pe care îl folosești mai des?
+- **Caption (2 propoziții, întrebarea inclusă):** Din trusa mea: Estée Lauder Double Wear Stay-in-Place Concealer și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Care e produsul pe care îl cumperi din nou și care e cel pe care îl folosești mai des decât pe acesta?
 - **Hashtag-uri (4, limita):** #anticearcan #concealer #EsteeLauder #MACCosmetics (#MakeupRomania scos pentru #concealer, ca să rămână 4)
 - **Sunet:** «Espresso» – Sabrina Carpenter **[DE APROBAT]** (existența o verifică Andreea în aplicație; volum mic; alternativă: sunet original). Nu e «Lovely Day» sau «Golden Hour»; nu e în niciun rând din log.
 - Fără comentariu fixat.
