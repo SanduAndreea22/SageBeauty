@@ -86,10 +86,10 @@ Sfaturi/idei spuse (Varianta B): aceleași ca la Varianta A; nicio idee nouă.
 ## Verificări făcute de mine
 **Stare la 25.10:**
 - Text corectat după decizia Andreei (25.10): Estée = «concealer», MAC = «anticearcăn». Rodial nu apare. Nicio altă schimbare de sens; nimic inventat (păreri, motive, prețuri).
-- evaluator-romana: DE REPARAT → reparat (text pe poză varianta b, întrebarea fără «dar»); nereverificat de evaluator.
-- verificator-fapte: CORECT la denumiri; NEVERIFICAT: verificare incompletă (necitite: `REGULI-COMUNE.md`, `preferinte.md`, `log.md`).
+- evaluator-romana (27.10, pe versiunea curentă): etapa 1 FLUENT (reverificat de două ori după reparații), etapa 2 FIDEL.
+- verificator-fapte (27.10): CORECT, tabel de acoperire complet (`_verificari/2026-10-23-anticearcan-mac.fapte.md`); rulat înainte de reformularea primei propoziții din caption IG (nu a văzut-o).
 - Neverificat: ambalajul MAC în imagine (referință captură de site); imaginea o verifică `verificator-imagini`, mărit.
-- Urmează: paznic-reguli, auditor-copywriting (la final). Sunetul TikTok rămâne [DE APROBAT] (pentru Andreea).
+- paznic-reguli (27.10): RESPECTAT pe texte, după reparația de ton; corector-logica CLAR; auditor-copywriting CURAT (raportul în `_verificari/`). Sunetul TikTok rămâne [DE APROBAT] (pentru Andreea).
 - Haine: Varianta A nu are persoană; Varianta B are bluza gri-antracit din `haine_folosite.md` (draft).
 - **Imaginea Varianta B (generată de Andreea 25.10, verificată mărit de orchestrator):** textul de pe poză e corect pentru VERSIUNEA VECHE a textului; «24HR» pe tubul MAC arată «24IIR»; Andreea: «lasă așa». **ATENȚIE: imaginea generată are textul VECHI («Un anticearcăn îl cumpăr din nou, celălalt îl folosesc mai des.»). Cu textul nou («Concealerul îl cumpăr din nou, / anticearcănul roz îl folosesc mai des.») trebuie REGENERATĂ** (promptul B de mai sus e deja actualizat); după regenerare se reverifică mărit.
 - **Reparație 27.10 (corector-logica, NECLAR):** (1) întrebarea finală, IG și TikTok: «mereu» → «din nou», formulată ca „care… și care…” (cere două nume); (2) IG propoziția 2: «Pe tubul MAC scrie «Colour Corrector», iar eu îi spun anticearcăn roz.» → «MAC îl numește «Colour Corrector», dar eu îi spun anticearcăn roz.» (referința clară, fără afirmație despre tub). Nimic nou ca fapt/motiv. Textul pe poză și titlul TikTok neschimbate.
