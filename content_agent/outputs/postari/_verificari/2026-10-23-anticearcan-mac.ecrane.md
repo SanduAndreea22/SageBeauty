@@ -6,11 +6,11 @@ Concealerul îl cumpăr din nou,
 anticearcănul roz îl folosesc mai des.
 
 ## Instagram, caption
-Concealerul și anticearcănul roz nu se înlocuiesc unul pe altul: concealerul acoperă, iar anticearcănul roz neutralizează o nuanță de pe piele și se pune de obicei înaintea concealerului. Eu le am pe amândouă în trusă. Tu le folosești împreună sau doar pe unul?
+Concealerul și anticearcănul roz nu se înlocuiesc unul pe altul: concealerul acoperă, iar anticearcănul roz neutralizează culoarea nedorită de pe piele și se pune de obicei înaintea concealerului. Eu le am pe amândouă în trusă. Tu le folosești împreună sau doar pe unul?
 
 Hashtag-uri IG: #anticearcan #concealer #EsteeLauder #MACCosmetics #MakeupRomania
 
 ## TikTok
 Titlu: Concealerul Estée Lauder și anticearcănul roz MAC 🤍
-Caption: Concealerul acoperă, iar anticearcănul roz neutralizează o nuanță de pe piele și se pune de obicei înaintea lui. Tu le folosești împreună sau doar pe unul?
+Caption: Concealerul acoperă, iar anticearcănul roz neutralizează culoarea nedorită de pe piele și se pune de obicei înaintea concealerului. Tu le folosești împreună sau doar pe unul?
 Hashtag-uri TikTok: #anticearcan #concealer #EsteeLauder #MACCosmetics
