@@ -1,52 +1,69 @@
-# Audit de copywriting — postarea «concealer Estée / anticearcăn MAC» (TIP: EXPERIENȚĂ, postare cu O poză)
+# Audit de copywriting — postarea «concealer Estée / anticearcăn MAC» (TIP: EXPERIENȚĂ, o poză cu text-hook; rulat 27.10)
 
 ## Textele care apar pe poze
-**Poza (text pe imagine, o propoziție pe două rânduri):**
+**Poză (o singură propoziție, două rânduri):**
 Concealerul îl cumpăr din nou,
 anticearcănul roz îl folosesc mai des.
 
-**Caption IG:** Astea două sunt din trusa mea: Estée Lauder Double Wear Stay-in-Place Concealer și MAC Studio Fix 24HR Colour Corrector, nuanța Pink. MAC îl numește «Colour Corrector», dar eu îi spun anticearcăn roz. Care e produsul pe care îl cumperi din nou și care e cel pe care îl folosești mai des decât pe acesta?
+**Instagram, caption:**
+Concealerul și anticearcănul roz nu se înlocuiesc unul pe altul: concealerul acoperă, iar anticearcănul roz neutralizează culoarea nedorită de pe piele și se pune de obicei înaintea concealerului. Eu le am pe amândouă în trusă. Tu le folosești împreună sau doar pe unul?
 Hashtag-uri IG: #anticearcan #concealer #EsteeLauder #MACCosmetics #MakeupRomania
 
-**TikTok:** Titlu: Concealerul Estée Lauder și anticearcănul roz MAC 🤍
-Caption: Din trusa mea: Estée Lauder Double Wear Stay-in-Place Concealer și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Care e produsul pe care îl cumperi din nou și care e cel pe care îl folosești mai des decât pe acesta?
+**TikTok:**
+Titlu: Concealerul Estée Lauder și anticearcănul roz MAC 🤍
+Caption: Concealerul acoperă, iar anticearcănul roz neutralizează culoarea nedorită de pe piele și se pune de obicei înaintea concealerului. Tu le folosești împreună sau doar pe unul?
 Hashtag-uri TikTok: #anticearcan #concealer #EsteeLauder #MACCosmetics
 
-## Parafraza (ce am înțeles, citit fiecare element singur)
-- Poza: concealerul (Estée) îl rebuy-ază; anticearcănul roz (MAC) îl ia mai des la folosit. Contrastul se înțelege din prima.
-- Caption IG: cele două produse sunt din trusa ei, cu numele complete; MAC îl numește «Colour Corrector», ea îi zice anticearcăn roz; apoi întreabă cititoarea care e produsul ei de recumpărat și care e cel pe care îl folosește mai des decât pe acesta (acesta = primul). Se înțelege.
-- TikTok: aceeași informație, mai scurtă; întrebarea intră în cele 2 propoziții.
+## Parafraza (ce am înțeles, fiecare element singur)
+- **Poză:** cumpără din nou concealerul; anticearcănul roz îl folosește mai des (decât concealerul). Clar, fără trimiteri la altceva.
+- **Caption IG:** concealerul și anticearcănul roz fac lucruri diferite (unul acoperă, celălalt neutralizează o culoare nedorită și de obicei se pune primul); ea le are pe amândouă; întreabă cititoarea dacă le folosește împreună sau doar unul. Clar. Completează poza, nu o repetă, nu o descrie. 3 propoziții (2–4 ✓), întrebare care se potrivește natural, o singură dată.
+- **TikTok:** același fapt general + aceeași întrebare, 2 propoziții (1–2 ✓), întrebarea intră în ele. Titlul (nume de produse) e diferit de textul din poză ✓.
 
 ## Probleme
-Nicio eroare obiectivă și nicio sugestie editorială de adăugat.
-- Slide/element: întrebarea din caption (IG și TikTok), «mai des decât pe acesta». Citită cu voce tare e puțin încărcată (două subordonate), dar «acesta» se leagă clar de «produsul pe care îl cumperi din nou», iar «mai des» are termen de comparație (reparat deja 27.10). Funcționează; nu se rescrie (regula de bază: nu rescrii ce funcționează).
-- Nu am repetat nicio observație decisă de Andreea: «anticearcăn» pentru MAC și «concealer» pentru Estée sunt cuvintele ei (REGULI-COMUNE §5); titlurile-etichetă sunt acceptate.
+Nicio EROARE OBIECTIVĂ la punctele 1–4 și 6–10. Nu am repetat nicio decizie a Andreei («anticearcăn»/«concealer» rămân termenii ei; titlul TikTok cu numele mărcilor e în regulă).
 
-## Punctul 5 — ce e confirmat, ce nu (sursele vin doar din extrasul Fișei de surse; fără web)
-- Estée Lauder Double Wear: o cumpără din nou; MAC roz îl folosește mai des. CONFIRMAT de notele ei din 02.10 (conform extrasului); observație personală, formulată ca atare, fără promisiuni.
-- Numele «Stay-in-Place Concealer»: de pe tub (ambalaj), conform extrasului.
-- Numele «MAC Studio Fix 24HR Colour Corrector, Pink»: din intrarea din 20.10 (pagina magazinului) și raportul research din 25.10; sursă din rezumat/pagină, neverificată de mine independent. «MAC îl numește Colour Corrector» e coerent cu această sursă.
-- Nicio afirmație despre ingrediente, efecte, textură, rezultate sau concentrații în text: nimic de verificat în plus și nimic de inventat. Nu propun fapte noi.
+**S1 — SUGESTIE EDITORIALĂ (preferință), opțională**
+- Slide/element: Caption IG, propoziția 1.
+- Citat: «Concealerul și anticearcănul roz nu se înlocuiesc unul pe altul: concealerul acoperă, iar anticearcănul roz neutralizează culoarea nedorită de pe piele și se pune de obicei înaintea concealerului.»
+- Motiv: ~30 de cuvinte într-o propoziție cu două puncte, cu «concealerul» de trei ori și «anticearcănul roz» de două ori; se citește greu pe telefon (punctele 1, 8). Nu e greșită.
+- Variantă (aceeași informație, doar tăiată în două): «Concealerul și anticearcănul roz nu se înlocuiesc unul pe altul. Concealerul acoperă, iar anticearcănul roz neutralizează culoarea nedorită de pe piele și se pune de obicei înaintea lui.» Cu «Eu le am pe amândouă în trusă.» și întrebarea rezultă 4 propoziții (limita 2–4 ✓). Dacă preferi propoziția întreagă așa cum e, e acceptabilă.
+- Clasificare: SUGESTIE EDITORIALĂ (preferință).
 
-## Lungimea caption-ului (TIP: EXPERIENȚĂ, postare cu o poză)
-Caption IG = 3 propoziții (în intervalul 2–4); întrebarea apare o singură dată; fără cerere dublă. Caption TikTok = 2 propoziții, întrebarea intră în ele. 5 hashtag-uri IG, 4 TikTok, 1 emoji. Caption-ul nu repetă textul de pe poză. În regulă.
+Observații verificate și lăsate neschimbate (funcționează): textul din poză (limpede, la persoana I, fără superlative); «Eu le am pe amândouă în trusă» (scurt, personal, nu adaugă motive; Fișa spune că le folosește pe amândouă); întrebarea finală (specifică, nu «ce părere aveți?»); CTA doar întrebarea, fără îndemn comercial; ton cald, fără reclamă, fără prețuri (brand: nu vinde nimic ✓).
 
-## Reguli verificate (11 puncte)
-1. Gramatică și exprimare ✓ (denumirile produselor consecvente; «îl cumpăr din nou» firesc)
-2. Ton și stil ✓ (fără clișee, fără ton de reclamă)
-3. Consistență cu identitatea ✓ (cont personal, «din trusa mea», nicio notă comercială)
-4. Claritate și utilitate ✓ (cititoarea află ce sunt produsele; explicația MAC/anticearcăn limpezește termenul)
-5. Corectitudinea informațiilor ✓ cu sursă din Fișă, cu limita de mai sus (fără web)
-6. Specificitate ✓ (numele complete și nuanța; nu s-au adăugat caracteristici neconfirmate)
-7. Fir narativ ✓ (poză = contrast, caption = identificare + întrebare; fără repetiții)
-8. Lizibilitate ✓ (poza: două rânduri scurte)
-9. Persuasiune și interes ✓ (comparație personală, nu recomandare de cumpărare)
-10. CTA ✓ (întrebare specifică subiectului, o singură dată; fără îndemn comercial)
-11. Verdict și corectare ✓ (nicio modificare necesară)
+## Punctul 5 — corectitudinea informațiilor (pe extrasul din Fișa de surse)
+- **Din notele ei (experiență, sursă principală per Fișă):** cumpără din nou concealerul Estée; folosește mai des anticearcănul roz MAC. Poza și caption-ul nu adaugă niciun motiv, preț sau rezultat. ✓ (la nivelul Fișei; nu am deschis notele, test orb).
+- **«concealerul acoperă»:** cunoștință generală acceptată, în Fișă marcată [O] din rezumate de căutare, nicio pagină deschisă → **NEVERIFICAT cu pagină** (de verificat de `verificator-fapte`/Andreea, cum scrie și Fișa).
+- **«anticearcănul roz neutralizează culoarea nedorită de pe piele și se pune de obicei înaintea concealerului»:** același statut, [O] din rezumate → **NEVERIFICAT cu pagină**. Se spune generic («culoarea nedorită», «de obicei»), fără să promită un rezultat; nu pretinde o tentă anume (cele nesusținute au fost lăsate afară, bine). Nu e prezentat ca tratament.
+- **«nu se înlocuiesc unul pe altul»:** concluzie logică din cele două roluri, nu o sursă separată; la fel NEVERIFICAT cu pagină. Nu propun nicio informație nouă.
+- Nicio promisiune absolută, niciun ingredient, nicio cifră, nicio afirmație medicală.
+- Termeni: «concealer» (Estée) și «anticearcăn» (MAC) sunt termenii ei, nu se marchează (REGULI-COMUNE §5).
 
-## Fișiere citite integral
-GRESELI-CARE-NU-SE-REPETA.md; REGULI-COMUNE.md; CLAUDE.md (secțiunile din fișă, primite în context); instagram_brand_strategy_profile.md; tone_of_voice.md; brand.md; limba_romana_beauty.md (Verificarea ca editor nativ, Cuvinte de evitat, Cuvinte ale Andreei, începutul și Procesul); verificare.md (§0, Audit de copywriting); orchestrator.md (secțiunea Rapoarte); fișierul cu ecrane; extrasul din Fișa de surse (DOAR pentru punctul 5, deschis după auditul punctelor 1–4 și 6–10).
-**Test orb:** fișierul de postare, notele și `preferinte.md` nu au fost deschise. Nu am citit nimic altceva din `outputs/postari/`. Fără web.
+## Reguli verificate (cele 11 puncte)
+1. Gramatică și exprimare: ✓ (fără greșeli; S1 doar despre lungime/repetiție; mărci scrise corect: Estée Lauder, MAC)
+2. Ton și stil: ✓ (prietenos, fără clișee de reclamă)
+3. Consistență cu identitatea: ✓ (cont de beauty content, nu magazin)
+4. Claritate: ✓ (fiecare element se înțelege singur; poza se înțelege și fără caption)
+5. Corectitudinea informațiilor: ✗ NEVERIFICAT cu pagină pentru faptele generale din caption (vezi mai sus); nimic inventat
+6. Specificitate: ✓ (nu atribuie caracteristici noi; diferența dintre produse e reală și precizată; fără adjective generice)
+7. Fir narativ: ✓ (poză → ce fac diferit → întrebare; nu repetă poza; se aplică în versiunea de o poză)
+8. Lizibilitate: ✓ cu S1 opțională (poza: o propoziție scurtă)
+9. Persuasiune/interes: ✓ (comparație informativă + opinie personală, separate; fără recomandare de cumpărare)
+10. CTA: ✓ (întrebare naturală, o singură dată, specifică)
+11. Verdict și corectare: ✓ (forma de mai sus; erori vs preferințe separate)
+Lungimea caption-ului (TIP: EXPERIENȚĂ, o poză cu text-hook, `tone_of_voice.md` 27.10): 3 propoziții ✓; nu descrie poza, nu repetă textul ✓.
 
-## VERDICT: CURAT
-ESENȚIAL: nimic de schimbat. OPȚIONAL: nimic. Versiunea finală: textele rămân exact cum sunt.
+## Verificare completă / Limite
+- Citite integral: `GRESELI-CARE-NU-SE-REPETA.md`, `REGULI-COMUNE.md`, pachetul cu ecrane, extrasul din Fișa de surse, `tone_of_voice.md`, `brand.md`, `instagram_brand_strategy_profile.md`, `limba_romana_beauty.md` (tot fișierul, inclusiv secțiunile cerute), `verificare.md` (§0 și «Audit de copywriting»), `orchestrator.md` (secțiunea rapoartelor); `CLAUDE.md` (secțiunile primite în context).
+- Test orb: la punctele 1–4 și 6–10 nu am deschis fișierul de conținut, notele ei și nicio altă sursă (doar pachetul). Nu am citit `preferinte.md` (nu a fost nevoie) și nicio altă fișă din `outputs/postari/`.
+- Nu am web. Faptele generale de la punctul 5 rămân **NEVERIFICAT cu pagină**; nu declar «corect».
+- Nu a apărut niciun conflict între reguli.
+
+## VERDICT: DE REPARAT (doar opțional) — 0 erori obiective; 1 sugestie editorială; punctul 5 NEVERIFICAT (pagini nedeschise)
+- **ESENȚIAL (de schimbat):** nimic.
+- **OPȚIONAL:** S1 (împărțirea primei propoziții din caption IG în două). Caption-ul TikTok și textul din poză rămân neschimbate.
+- **De verificat înainte de postare (Andreea / `verificator-fapte`):** cele două fapte generale din caption (concealerul acoperă; anticearcănul roz neutralizează culoarea nedorită și se pune de obicei înaintea concealerului), fiindcă vin doar din rezumate de căutare.
+
+## Versiunea finală (doar dacă se aplică S1)
+Caption IG: «Concealerul și anticearcănul roz nu se înlocuiesc unul pe altul. Concealerul acoperă, iar anticearcănul roz neutralizează culoarea nedorită de pe piele și se pune de obicei înaintea lui. Eu le am pe amândouă în trusă. Tu le folosești împreună sau doar pe unul?»
+Restul textelor: neschimbate.
