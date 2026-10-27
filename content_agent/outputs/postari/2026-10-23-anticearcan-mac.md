@@ -37,7 +37,7 @@ Rând 2: **anticearcănul roz îl folosesc mai des.**
 Regula din 27.10 (`tone_of_voice.md`, «Caption-ul când fotografia are deja textul-hook»): nu descrie poza, nu repetă textul de pe ea, adaugă informație pentru cititoare. Variantele vechi (A/B/C cu enumerări, întrebări) sunt înlocuite.
 
 **Text final IG (3 propoziții, 0 emoji):**
-Nu se înlocuiesc între ele: concealerul acoperă, iar un corector de culoare, cum e cel roz, contracarează o tentă de pe piele și se pune de obicei înaintea concealerului. Eu le am pe amândouă în trusă. Tu le folosești împreună sau doar pe unul?
+Concealerul și anticearcănul roz nu se înlocuiesc unul pe altul: concealerul acoperă, iar anticearcănul roz neutralizează o nuanță de pe piele și se pune de obicei înaintea concealerului. Eu le am pe amândouă în trusă. Tu le folosești împreună sau doar pe unul?
 
 **Marcaj fapte generale [O]:** prima propoziție = fapte generale [O], din rezumate de căutare, NECONFIRMATE cu pagină deschisă (research 27.10: Sculpted by Aimee, Clinique, NYX, SheerLuxe; MAC: se stratifică cu concealer/fond). Corectat față de varianta propusă: NU se afirmă că rozul neutralizează o tentă anume sau «sub ochi» (ghidurile dau roz pentru ten deschis cu cearcăne verzui/palide, peach pentru albastru/violet); ordinea e «de obicei», nu «mereu». «Corector de culoare» apare doar ca fapt general despre cel roz; termenul ei «anticearcăn» rămâne pe poză și în hashtag-uri. Propoziția 2 = persoana I (notele 02.10/20.10). Propoziția 3 = întrebare către cititoare.
 
@@ -47,7 +47,7 @@ Fără frază de trimitere (opțională). Emoji: 0.
 
 ## Varianta TikTok (aceeași poză, photo mode)
 - **Titlu:** Concealerul Estée Lauder și anticearcănul roz MAC 🤍 (formulare diferită de textul de pe poză)
-- **Caption (2 propoziții, întrebarea inclusă; Varianta 1 aleasă 27.10, aceeași idee și întrebare ca la IG; primul fragment = fapt general [O], neconfirmat cu pagină deschisă):** Concealerul acoperă, iar un corector de culoare, cum e cel roz, contracarează o tentă de pe piele și se pune de obicei înaintea lui. Tu le folosești împreună sau doar pe unul?
+- **Caption (2 propoziții, întrebarea inclusă; Varianta 1 aleasă 27.10, aceeași idee și întrebare ca la IG; primul fragment = fapt general [O], neconfirmat cu pagină deschisă):** Concealerul acoperă, iar anticearcănul roz neutralizează o nuanță de pe piele și se pune de obicei înaintea lui. Tu le folosești împreună sau doar pe unul?
 - **Hashtag-uri (4, limita):** #anticearcan #concealer #EsteeLauder #MACCosmetics (#MakeupRomania scos pentru #concealer, ca să rămână 4)
 - **Sunet:** «Espresso» – Sabrina Carpenter **[DE APROBAT]** (existența o verifică Andreea în aplicație; volum mic; alternativă: sunet original). Nu e «Lovely Day» sau «Golden Hour»; nu e în niciun rând din log.
 - Fără comentariu fixat.

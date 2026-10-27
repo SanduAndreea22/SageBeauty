@@ -1,57 +1,55 @@
-# Evaluator-romana, etapa 1 (test orb lingvistic) — postarea «concealer Estée / anticearcăn MAC»
-REVERIFICARE (a doua și ultima trecere, 27.10), după reparația cerută de raportul anterior. Intrare: doar fișierul cu ecrane. Raportul anterior este suprascris.
+# Evaluator-romana, etapa 1 (test orb lingvistic) — postarea «concealer Estée / anticearcăn MAC», versiunea 27.10
 
-## VERDICT ETAPA 1: FLUENT
-Etapa 2 (fidelitate) nu face parte din această rulare. Verdictul final ține cont și de ea.
+**VERDICT ETAPA 1: DE REPARAT** (3 puncte, toate în caption-uri; textul de pe poză e firesc). Etapa 2 (fidelitate) nu s-a rulat aici; verdictul final cere ambele etape pozitive.
 
-## Ecranul 1: textul de pe poză
-Text: „Concealerul îl cumpăr din nou, anticearcănul roz îl folosesc mai des.”
-- Parafraza: din două produse de machiaj, pe unul, concealerul, îl cumpără din nou, iar pe celălalt, anticearcănul roz, îl folosește mai des (decât pe primul). Înțeles fără să ghicesc; cele două produse apar în poză.
-- Nimic de rescris.
+Notă de aplicare: regula de rescriere „editor nativ” se aplică doar textului de pe poză; caption-urile IG/TikTok primesc testul orb obișnuit (propun alternative, nu verdict de „rescriere obligatorie” după regula 9 din fișă). Defectele de mai jos sunt totuși de ecran (pct. 4c: referent lipsă) și DUBIOASE (pct. 4b).
 
-## Ecranul 2: caption Instagram
-- Parafraza: pozele arată concealerul Estée Lauder Double Wear și corectorul de culoare MAC Studio Fix, nuanța Pink. Autoarea spune că MAC îl numește «Colour Corrector», dar ea îi zice anticearcăn roz. Întreabă cititoarea ce produs cumpără din nou și care e cel pe care îl folosește mai des decât pe acela.
-- Reparația cerută (comparativ fără termen de comparație) este făcută: „…mai des decât pe acesta?” are acum termen de comparație, iar „acesta” se leagă clar de produsul cumpărat din nou, din aceeași propoziție.
-- Nimic de rescris. Observație fără obligație (nu schimbă verdictul): fraza are trei „care/cel pe care”; dacă Andreea vrea mai ușor la citit, o variantă ar fi „Pe care îl cumperi din nou și pe care îl folosești mai des?”. Nu e defect, deci nu se cere.
+## 1. Textul de pe poză
+Citat: „Concealerul îl cumpăr din nou, anticearcănul roz îl folosesc mai des.”
+- Nimic de rescris. Sună spontan („îl cumpăr din nou” e varianta recomandată în ghid).
+- Parafraza: pe poză, autoarea spune că pe concealer îl cumpără din nou, iar anticearcănul roz îl folosește mai des (decât concealerul).
 
-## Ecranul 3: titlu TikTok
-„Concealerul Estée Lauder și anticearcănul roz MAC 🤍”
-- Parafraza: despre două produse, un concealer Estée Lauder și un anticearcăn roz MAC. Firesc, nimic de rescris.
+## 2. Caption Instagram
+Parafraza (ecran citit singur): concealerul acoperă; un corector de culoare, ca cel roz, neutralizează o nuanță de pe piele și se pune de obicei înainte de concealer; cele două nu se înlocuiesc; autoarea le are pe amândouă; întreabă dacă le folosești împreună sau doar pe unul.
 
-## Ecranul 4: caption TikTok
-- Parafraza: două produse din trusa autoarei (concealerul Estée Lauder Double Wear Stay-in-Place și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink), plus aceeași întrebare pentru cititoare.
-- Nimic de rescris. „Din trusa mea:” sună firesc; reparația la „mai des decât pe acesta” e aplicată și aici.
+Defecte:
+1. „Nu se înlocuiesc între ele:” → „Concealerul și anticearcănul roz nu se înlocuiesc unul pe altul:”. Motiv: „ele” fără referent în propoziția de deschidere; citit singur, caption-ul începe cu un pronume care nu spune la ce se referă (pct. 18 din fișă).
+2. „un corector de culoare, cum e cel roz, contracarează o tentă de pe piele” → „anticearcănul roz neutralizează o nuanță de pe piele”. Motiv: „contracarează o tentă” sună tradus/tehnic, nu spus unei prietene. DUBIOASĂ, cu alternativă.
+3. Terminologie, DUBIOASĂ: același produs apare ca „anticearcănul roz” (poză, titlu TikTok) și ca „un corector de culoare, cum e cel roz” (caption). Cititoarea poate înțelege trei produse în loc de două. În etapa 1 nu am acces la note: marchez, decizia este a Andreei; nu înlocuiesc eu termenul. Alternativă: același cuvânt în tot textul („anticearcănul roz”).
 
-## Marcaje DUBIOASĂ
-- „anticearcăn roz” pentru un corector de culoare: neschimbat. Termenul poate fi al Andreei (în etapa 1 nu am acces la note; decizia e a ei, `REGULI-COMUNE.md` §5). În text, categoriile sunt coerente: «concealer» pentru Estée și «anticearcăn» pentru MAC, fiecare pentru un singur produs; caption-ul IG explică de unde vine „anticearcăn”.
-- Nicio expresie figurată sau colocvială dubioasă. Fără cuvinte din „Cuvinte de evitat”. Fragmente `[CITAT SITE]`: nu există.
+Variantă propusă (doar dacă se adoptă punctele 1–3):
+„Concealerul și anticearcănul roz nu se înlocuiesc unul pe altul: concealerul acoperă, iar anticearcănul roz neutralizează o nuanță de pe piele și se pune de obicei înaintea concealerului. Eu le am pe amândouă în trusă. Tu le folosești împreună sau doar pe unul?”
 
-## Recitire finală
-Am recitit fiecare ecran, frază cu frază, ca prima dată. Nu rămâne nimic de rescris.
+Rămân neschimbate (firești): „Eu le am pe amândouă în trusă.”, „Tu le folosești împreună sau doar pe unul?”, „se pune de obicei înaintea concealerului”.
+
+## 3. TikTok
+Titlu: „Concealerul Estée Lauder și anticearcănul roz MAC 🤍” — firesc, produse numite explicit; nimic de rescris. Parafraza: despre concealerul de la Estée Lauder și anticearcănul roz de la MAC.
+
+Caption, parafraza: concealerul acoperă; un corector de culoare roz neutralizează o nuanță de pe piele și se pune de obicei înaintea concealerului; întreabă dacă le folosești împreună sau doar pe unul.
+- „un corector de culoare, cum e cel roz, contracarează o tentă de pe piele” → „anticearcănul roz neutralizează o nuanță de pe piele”. Motiv: aceleași două probleme ca la IG (puncte 2 și 3: „contracarează o tentă”; „corector de culoare” vs „anticearcăn roz”).
+- Varianta: „Concealerul acoperă, iar anticearcănul roz neutralizează o nuanță de pe piele și se pune de obicei înaintea lui. Tu le folosești împreună sau doar pe unul?”
+- „înaintea lui” are referent clar (concealerul) și rămâne. Hashtag-urile nu s-au evaluat lingvistic (nu sunt propoziții).
+
+## Cuvinte de evitat (listă din ghid)
+Nu apar: „hidratantă” singură, titluri-notiță, adjective substantivate, „fără SPF”. „recumpăr” nu apare (se folosește „îl cumpăr din nou”).
 
 ## Fișiere citite integral
-- `content_agent/GRESELI-CARE-NU-SE-REPETA.md`
-- `content_agent/REGULI-COMUNE.md`
-- `content_agent/context/limba_romana_beauty.md`
-- `content_agent/context/tone_of_voice.md`
-- `content_agent/context/instagram_brand_strategy_profile.md`
-- `content_agent/orchestrator.md`, secțiunea «Rapoarte de verificare și executanți» (rândurile 36–41)
-- `content_agent/CLAUDE.md`: primit integral în context la rulare (secțiunile «Reguli de conținut» și «Echipa ca agenți separați» acoperite)
-- Fișa mea (primită în prompt)
-- `outputs/postari/_verificari/2026-10-23-anticearcan-mac.ecrane.md` și raportul meu anterior (permise de cerere)
+`content_agent/GRESELI-CARE-NU-SE-REPETA.md`; `content_agent/REGULI-COMUNE.md`; fișa mea (primită în prompt); `content_agent/CLAUDE.md` (primit în context: citit, inclusiv secțiunile «Reguli de conținut» și «Echipa ca agenți separați»); `content_agent/context/instagram_brand_strategy_profile.md`; `content_agent/context/limba_romana_beauty.md`; `content_agent/context/tone_of_voice.md`; `content_agent/orchestrator.md`, secțiunea «Rapoarte de verificare și executanți» (rândurile 36–40); `content_agent/outputs/postari/_verificari/2026-10-23-anticearcan-mac.ecrane.md`.
+Citite în plus: nimic.
 
-## Ce NU am citit (intenționat)
-- Notele sursă, `knowledge/`, Fișa de surse și orice alt fișier din `outputs/postari/`: etapa 1 este test orb.
-- `verificare.md`, `context/preferinte.md`: nu sunt pe lista mea și nu au fost necesare.
+## Ce NU am citit (intenționat, test orb)
+Notele sursă, `knowledge/`, Fișa de surse, brief-ul, alte fișiere din `outputs/postari/`, `verificare.md`, `preferinte.md`. Consecință: nu am verificat fidelitatea și nu știu ce termen a ales Andreea pentru produsul roz (de aici DUBIOASĂ, nu decizie).
 
 ## Reguli verificate
-- ✓ Test orb: citit cu voce tare, ecran cu ecran; nimic nefiresc.
-- ✓ Calcuri din engleză, metafore, construcții eliptice, formule de formular: niciuna.
-- ✓ Editor nativ (textul de pe poză): nimic de rescris.
-- ✓ Slide ca ecran: fiecare ecran se înțelege singur; fără trimiteri la alt slide, fără „el”/„ele” fără referent.
-- ✓ Parafraza fiecărui ecran: scrisă mai sus.
-- ✓ Terminologie (REGULI-COMUNE §5): niciun cuvânt de categorie nu acoperă două produse; «anticearcăn roz» marcat doar ca observație.
-- ✓ „Cuvinte de evitat”: nicio formă.
-- ✓ Nu am adăugat fapte, experiențe sau verdicte.
-- Nu se aplică: `[CITAT SITE]`, etapa 2 (fidelitate), PASUL 0.
-- NEVERIFICAT: dacă «anticearcăn» este termenul ei editorial pentru acest produs (fără acces la note în etapa 1). Gramatica, logica și faptele (numele exacte ale produselor) nu sunt sarcina mea.
+- ✓ Test orb, voce tare: poza fluentă; ✗ caption IG „Nu se înlocuiesc între ele” (referent lipsă), ✗ „contracarează o tentă” (calc/tehnic)
+- ✓ Terminologie beauty din România: „concealer”, „anticearcăn”, „trusă” firești
+- ✗ Terminologie produs: „anticearcănul roz” vs „un corector de culoare, cum e cel roz” (același produs, două cuvinte de categorie; DUBIOASĂ, decide Andreea)
+- ✓ Nu am adăugat fapte, experiențe sau verdicte; ✓ ce era firesc nu s-a schimbat
+- ✓ Nu am ghicit sensul unei formulări ambigue; „mai des” (decât concealerul) citit din context, firesc
+- ✓ Slide/ecran singur: fiecare element are parafrază; ✗ doar „ele” din caption IG
+- ✓ Lista „Cuvinte de evitat”: nicio formă prezentă
+- Nu se aplică: `[CITAT SITE]` (niciun fragment marcat); fidelitate (etapa 2); reguli de logică/gramatică/fapte (în afara rolului)
+- Conflict de reguli: niciunul
+
+## Recitire finală
+Recitit cele 3 elemente (poză, caption IG, TikTok) propoziție cu propoziție ca la prima vedere; punctele de mai sus rămân.
