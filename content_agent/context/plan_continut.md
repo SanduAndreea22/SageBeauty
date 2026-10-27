@@ -50,6 +50,7 @@ Pentru toți: măsurare la **48h exact** (vârsta scrisă pe captură), TikTok +
 - **De ce:** [F] finisajul n-a fost miezul niciunei postări (log); publicul ei (femei pasionate de beauty) caută «ce înseamnă X»; indicator: salvări (un ghid de reținut), non-urmăritori IG.
 - **Nerepetare:** [H] risc moderat cu pudra (mat) și cu fond-diferit (20.10, «finisaj/culoare după aplicare»). **Unghi permis:** definiția fiecărui finisaj și când se potrivește; **fără regula «ten gras = mat»**, fiindcă pudra spune că tenul nu decide singur. Dacă directorul găsește la brief prea multă apropiere de pudră, se înlocuiește (rezervă: «Fond vs BB/CC»).
 - **De cercetat (la brief):** definițiile finisajelor, cu surse; nu există raport `research` pe temă. Prag [R]: ≥3 salvări TikTok. Efort ≈8.
+- **Brief:** `outputs/briefuri/2026-10-27-item-vi30-dewy-satin-mat.md` (27.10; verdict nerepetare: păstrare cu condiții, vezi brief).
 
 ### Sa 31.10 — carusel 4–5 slide-uri — EXPERIENȚĂ — Culise (criteriul ei) — brand — EXPERIMENT 2
 - **Idee:** «De ce 9,5 și nu 10»: Rodial Banana Lowlighter, nota ei 9,5 și motivul în cuvintele ei («se blenduiește mai greu»; `produse_incercate.md`, 06.10). Poza reală există (`knowledge/poze/rodial-banana-lowlighter.jpg`).
