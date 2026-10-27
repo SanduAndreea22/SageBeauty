@@ -113,6 +113,7 @@ Idei/sfaturi deja spuse (ultimele 7), de evitat: [din coloana «Sfaturi/idei spu
 Tip de hook recomandat: [din tone_of_voice.md + knowledge/curs/notite.md (tipuri de hook, formula intrerupere + insight emotional + promisiune concreta; generator: knowledge/curs/prompt_hookuri.md), diferit de ultimele 2 din log]
 TIP DE CONTINUT (obligatoriu): [EXPERIENTA / EDUCATIONAL / MIXT; daca nu e clar, scrii `TIP: NECLAR — de clarificat`; orchestratorul o intreaba pe Andreea, nu tu]
 SURSE FOLOSITE (cu rolul fiecareia) / SURSE EXCLUSE: [EXPERIENTA: notele ei din produse_incercate.md etc. | EDUCATIONAL: tema + obiectivul + cunostinte generale / [F] din `research`; notele si parerile ei EXCLUSE, doar daca «Experienta ei in continut = DA»]
+Termeni ai ei (doar EXPERIENTA/MIXT; la EDUCATIONAL nu se pune): [cuvintele de categorie si numele produselor exact cum le-a scris ea in notele din produse_incercate.md]
 Experienta ei in continut: [NU | DA, ceruta explicit de Andreea: ... ]
 Fapte/informatii de folosit (cu sursa): [doar cele cu rol clar in acest material; ex EXPERIENTA: "3 fonduri, 3 nuante: LN1 / 2 / 2 NBW → produse_incercate.md"; ex EDUCATIONAL: "primerul netezeste/aduce aderenta → [F] URL din research"]
 Intrebarea de final: [ce vrem sa ne raspunda publicul — la carusel apare pe ultimul slide; in caption doar daca fraza unica e chiar intrebarea; NU pe coperta/slide 2 (A4/N2, 2026-10-13; GRESELI 10, `verificare.md` „Retentie”)]
@@ -127,8 +128,7 @@ Salvezi in `outputs/briefuri/AAAA-LL-ZZ-item-N.md` si adaugi calea in coloana "B
 
 ## Verificare (Output check pentru director)
 
-- [ ] **La avizul de hook/idee:** continutul respecta regulile pilonului din brief (`content_strategy.md`) si punctele din curs din
-      `verificare.md` §2 (rolul postarii, incredere, educativ, culise, valori, dovada) — aprobate de Andreea 2026-09-30.
+- [ ] **La avizul de hook/idee:** continutul respecta regulile pilonului din brief (`content_strategy.md`).
 
 - [ ] Fiecare cifra din raport se vede intr-un screenshot trimis de Andreea — nimic estimat.
 - [ ] Fiecare item din plan are un "De ce" (data reala) sau e marcat "test".

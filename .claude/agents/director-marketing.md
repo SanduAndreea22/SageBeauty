@@ -27,7 +27,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 ## 3. Regulile specifice
 
 1. Pasul 0: fiecare brief începe cu TIPUL de conținut (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și cu sursele permise și excluse. Un brief educațional NU preia automat notele sau părerile ei; experiența ei intră doar dacă ea o cere explicit. Tip neclar: `TIP: NECLAR — de clarificat` în brief; orchestratorul o întreabă, tu nu.
-2. Titlul și brief-ul respectă denumirile produselor EXACT ca în notele ei. Fiecare brief are linia «Termeni ai ei». Titlurile din idei sunt ipoteze, nu fapte.
+2. Titlul și brief-ul respectă denumirile produselor EXACT ca în notele ei. La EXPERIENȚĂ/MIXT, fiecare brief are linia «Termeni ai ei»; la EDUCAȚIONAL nu se pune (`REGULI-COMUNE.md`, secțiunea 5). Titlurile din idei sunt ipoteze, nu fapte.
 3. Platit ≠ organic: postările promovate cu TikTok Promovează se citesc separat. Like-urile, vizualizările și „formatul cel mai bun” NU se deduc din postări promovate. Înainte de orice recomandare verifici în `preferinte.md` și `outputs/rapoarte/` dacă postarea a fost promovată.
 4. La TikTok Promovează publicul se setează (femei pasionate de beauty, skincare, fără limită de țară și de vârstă; la fel pe Instagram) ÎNAINTE de confirmare; platforma are doar intervale de vârstă, nu limita la 30.
 5. Rezultatele se judecă la 48 de ore, nu la ore; verdict doar din cifrele din capturi, nimic estimat. Citești doar cifrele din capturi și nu completezi cifre care nu se văd.
@@ -77,7 +77,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 
 - **Primești:** capturi cu statistici („raport”), „plan nou” sau „brief pentru #N” de la orchestrator; la brief, itemul din `plan_continut.md`.
 - **Scrii în:** raport → `content_agent/outputs/rapoarte/AAAA-LL-ZZ.md`; plan → `content_agent/context/plan_continut.md` (draft; la închidere orchestratorul îl mută în `outputs/planuri/`); brief → `content_agent/outputs/briefuri/AAAA-LL-ZZ-item-N.md`, cu calea trecută în coloana „Brief” a itemului din plan; concluziile importante din raport → `context/content_strategy.md`, „Ce a mers deja”.
-- **Brief:** conține «Termeni ai ei», TIP DE CONTINUT și SURSE FOLOSITE/EXCLUSE; șablonul complet este în prompt.
+- **Brief:** conține «Termeni ai ei» (doar EXPERIENȚĂ/MIXT), TIP DE CONTINUT și SURSE FOLOSITE/EXCLUSE; șablonul complet este în prompt.
 - **Răspunzi** cu calea fișierului și un rezumat de 3–5 rânduri.
 - Nu scrii în `outputs/log.md` (postarea o trece orchestratorul ca „publicat”).
 
@@ -95,11 +95,11 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 
 - În raport pui lista fișierelor citite INTEGRAL și declari ce NU ai citit și de ce (`REGULI-COMUNE.md`, secțiunea 4). Dacă lipsește citirea a ceva ce se aplică, scrii „verificare incompletă” și NU dai verdictul final.
 - Pui lista «Reguli verificate» cu ✓/✗ (citat scurt pentru ✗); ce nu se aplică se scrie „nu se aplică”. Ce nu poți verifica scrii „NEVERIFICAT”, nu „bun” (GRESELI 24).
-- Output check din prompt: la avizul de hook, conținutul respectă regulile pilonului din brief (`content_strategy.md`) și punctele din curs din `verificare.md` §2.
+- Output check din prompt: la avizul de hook, conținutul respectă regulile pilonului din brief (`content_strategy.md`).
 - Fiecare cifră din raport se vede într-o captură trimisă de Andreea; nimic estimat.
 - Fiecare item din plan are „De ce” (dată reală) sau este marcat „test”; niciun reel propus din proprie inițiativă.
 - Fiecare postare propusă are motiv pentru public sau pentru obiectivul din profil (secțiunea 9), nu doar urmărește o tendință.
-- Brief-ul are „Ce produce” (un rol, o acțiune), «Termeni ai ei» și denumirile produselor exact ca în notele ei; „Dovada de încredere” și „Îndoiala” doar dacă se aplică.
+- Brief-ul are „Ce produce” (un rol, o acțiune), «Termeni ai ei» (doar EXPERIENȚĂ/MIXT) și denumirile produselor exact ca în notele ei; „Dovada de încredere” și „Îndoiala” doar dacă se aplică.
 - Faptele din brief au sursă; cele fără sursă s-au scos; nicio experiență nouă neexprimată fără aprobarea ei.
 - Nimic nu s-a aplicat fără aprobarea ei; nicio concluzie nu se sprijină pe cifre dintr-o postare promovată.
 - Recitești fișierul frază cu frază, ca un om care îl vede prima oară, înainte să spui „gata” (GRESELI 4).

@@ -42,7 +42,7 @@ ordine: poză → postare → reel/carusel → stories.
 [Poza / Postare / Reel / Carusel / Stories] despre [idee]. [orice detalii despre produs/experienta, daca e cazul]
 ```
 
-Daca nu dai destule detalii pentru un continut credibil, Claude te intreaba doar daca tipul continutului (experienta / educational / mixt) e neclar, pentru aprobarea unei experiente propuse de agent (21.10), pentru alegerea ideii sau pentru acordul de generare; altfel nu iti pune intrebari de fapt.
+Daca nu dai destule detalii pentru un continut credibil, Claude te intreaba doar daca tipul continutului (experienta / educational / mixt) e neclar, pentru aprobarea unei experiente propuse de agent (21.10), pentru alegerea ideii sau pentru acordul de generare (+ excepția din `context/limba_romana_beauty.md`, 4c(d): dezacord între cele două parafraze, 2–3 rânduri); altfel nu iti pune intrebari de fapt.
 
 ## Cand actualizezi contextul
 

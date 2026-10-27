@@ -67,13 +67,13 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
   - `content_agent/knowledge/examples/good_posts.md`;
   - `content_agent/outputs/log.md` (coloana «Sfaturi/idei spuse», ultimele 7 reels-uri sau postări);
   - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 2. Text», «## 5. Reel / Stories», «## 5d. Dupa publicare».
-- **La nevoie** (când sarcina o cere): `content_agent/context/plan_continut.md` (itemul tău); `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT); `content_agent/context/preferinte.md` (doar când cauți o decizie); brief-ul directorului.
+- **La nevoie** (când sarcina o cere): `content_agent/context/plan_continut.md` (itemul tău); `content_agent/knowledge/curs/notite.md` (sursa regulilor din curs, doar când cauți o formulă anume); `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT); `content_agent/context/preferinte.md` (doar când cauți o decizie); brief-ul directorului.
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
 
 
 - **Primești:** cererea Andreei (sau itemul din plan, dat de orchestrator), brief-ul directorului dacă există, eventual promptul/poza Agentului 1 pentru aceeași idee.
-- **Citești (după ordinea din fișa de intrare):** `context/instagram_brand_strategy_profile.md`, `context/limba_romana_beauty.md`, `brand.md`, `audience.md`, `tone_of_voice.md`, `content_strategy.md`, `knowledge/examples/good_posts.md`, `outputs/log.md`.
-- **Citești și:** `knowledge/curs/notite.md` (sursa regulilor din curs) și `knowledge/` doar după tipul conținutului (EXPERIENȚĂ/MIXT: notele ei; EDUCAȚIONAL: nu).
+- **Citești:** lista de la începutul acestei secțiuni («Lista de citit»), nu o a doua listă.
+- **Citești și:** `knowledge/` doar după tipul conținutului (EXPERIENȚĂ/MIXT: notele ei; EDUCAȚIONAL: nu).
 - **Scrii în:** `content_agent/outputs/reels/AAAA-LL-ZZ-titlu-scurt.md`. Conținutul urmează formatul de livrare din prompt (HOOK, VOICEOVER COMPLET, SCENARIU CADRU CU CADRU, CAPTION, HASHTAG-URI), cu Fișa de surse la început, linia «Sfaturi/idei spuse» și linia `Verificare:` la final.
 - **Răspunzi** cu calea fișierului și un rezumat de 3–5 rânduri.
 - **Nu scrii** în `outputs/log.md`, în `plan_continut.md` și în `preferinte.md`: le ține orchestratorul.

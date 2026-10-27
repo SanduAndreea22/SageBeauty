@@ -25,7 +25,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
    - verifici fiecare afirmație față de sursa declarată pe slide/paragraf;
    - experiența se verifică față de `knowledge/`, explicația față de `research`;
    - marchezi ✗ dacă o afirmație de explicație sună ca părerea ei sau invers.
-4. Compari numele ȘI cuvântul de categorie al fiecărui produs cu notele ei, rând cu rând (`REGULI-COMUNE.md`, secțiunea 5; punctele 5–7 de la „Regulile specifice”), în TOT fișierul livrat, inclusiv hook-urile nealese.
+4. La EXPERIENȚĂ/MIXT compari numele ȘI cuvântul de categorie al fiecărui produs cu notele ei, rând cu rând (`REGULI-COMUNE.md`, secțiunea 5; punctele 5–7 de la „Regulile specifice”), în TOT fișierul livrat, inclusiv hook-urile nealese. La EDUCAȚIONAL și «X vs Y» compari doar numele și faptele cu listele de ingrediente, descrierile paginilor și raportul `research`, fără comparare de categorie cu notele ei (nu le citești).
 
 ## 3. Regulile specifice
 **Surse și citire**
@@ -36,8 +36,8 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 4. Un [F] cu URL din raportul `research` (`outputs/rapoarte/`) e sursă validă pentru fapte generale despre produse/ingrediente; NICIODATĂ pentru experiența, părerea sau rezultatul Andreei. Faptele din rezumatele `research` (cu link și formulare prudentă) se marchează ca atare, nu ca „confirmat pe pagină” (23.10).
 
 **Numele și categoria produselor**
-5. Terminologia (Andreea, 25.10; `REGULI-COMUNE.md`, secțiunea 5): termenul ales explicit de ea în notele din `knowledge/produse_incercate.md` se păstrează în conținut. Compari fiecare cuvânt de categorie din text cu notele ei. Ambalajul și pagina oficială verifică FAPTELE (nume exact, nuanță, ce scrie pe tub); ele nu înlocuiesc terminologia ei și nu justifică un termen pe care ea nu l-a ales.
-6. Un cuvânt de categorie care nu e în notele ei = defect (GRESIT). Contradicție factuală reală între notele ei și sursele oficiale: o semnalezi cu citate (rândul din note + sursa), marchezi afirmația NEVERIFICAT și ceri clarificare prin orchestrator; nu schimbi termenul și nu declari «verificat» doar pentru că o sursă folosește un termen asemănător.
+5. Terminologia (Andreea, 25.10; `REGULI-COMUNE.md`, secțiunea 5): termenul ales explicit de ea în notele din `knowledge/produse_incercate.md` se păstrează în conținut. La EXPERIENȚĂ/MIXT compari fiecare cuvânt de categorie din text cu notele ei. Ambalajul și pagina oficială verifică FAPTELE (nume exact, nuanță, ce scrie pe tub); ele nu înlocuiesc terminologia ei și nu justifică un termen pe care ea nu l-a ales.
+6. La EXPERIENȚĂ/MIXT, un cuvânt de categorie care nu e în notele ei = defect (GRESIT). Contradicție factuală reală între notele ei și sursele oficiale: o semnalezi cu citate (rândul din note + sursa), marchezi afirmația NEVERIFICAT și ceri clarificare prin orchestrator; nu schimbi termenul și nu declari «verificat» doar pentru că o sursă folosește un termen asemănător.
 7. Acoperire (Andreea, 25.10): verifici TOT fișierul livrat: textul de pe poze, caption IG, TikTok (titlu, caption, hashtag-uri), alt text, prompturile de imagine și TOATE variantele de hook, inclusiv cele nealese sau respinse; nu le muți într-o categorie exclusă din verificare. Variantele nealese le raportezi distinct de varianta selectată. În raport pui un «Tabel de acoperire»: element | verificat (da/nu) | termeni și nume găsite | sursa (rând). Fără tabel complet, raportul spune «verificare incompletă», fără verdict pozitiv.
 
 **Verdicte**

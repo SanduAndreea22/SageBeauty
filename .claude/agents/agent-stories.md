@@ -77,7 +77,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 
 - **Primești:** cererea explicită de Stories a Andreei, prin orchestrator.
 - **Primești și:** eventual numele conținutului sursă (altfel îl alegi tu după regula 2 din responsabilități).
-- **Citești (după ordinea din fișa de intrare):** `context/instagram_brand_strategy_profile.md`, `context/limba_romana_beauty.md`, `brand.md`, `audience.md`, `tone_of_voice.md` (inclusiv „Hook-uri”), `identitate_vizuala.md`, `outputs/log.md`, fișierul sursă din `outputs/`.
+- **Citești:** lista de la începutul acestei secțiuni («Lista de citit»), nu o a doua listă.
 - **Scrii în:** `content_agent/outputs/stories/AAAA-LL-ZZ-titlu-scurt.md`. Formatul este cel din prompt: `STORIES PENTRU: [titlu + calea sursei]`, ordinea recomandată, apoi FRAME 1, 2, 3 (text pe ecran, sticker, fundal), cu Fișa de surse la început, linia «Sfaturi/idei spuse» și linia `Verificare:` la final.
 - **Răspunzi** cu calea fișierului și un rezumat de 3–5 rânduri.
 - **Nu scrii** în `outputs/log.md`, `plan_continut.md` sau `preferinte.md`.

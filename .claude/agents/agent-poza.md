@@ -89,7 +89,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - Lucrezi pe rând, după agentul dinaintea ta, și îi citești raportul; agenții nu rulează în paralel pe același conținut.
 - Comunici doar prin fișiere; orchestratorul pornește agenții.
 - **Înaintea ta:** `director-marketing` (plan, brief); la o poză singură cu text, `agent-postare` îți lasă în fișier «Text pe poză: …».
-- **Ordinea la „pachet” (CLAUDE.md, „Rutare”):** poza → postare → reel/carusel → stories; postarea se poate referi la poza generată la primul pas.
+- **Ordinea la „pachet” (CLAUDE.md, „Rutare”):** poza → postare → reel/carusel → stories; postarea se poate referi la poza generată la primul pas. Excepție (22.10): la o poză singură cu text scurt, ordinea e postare → poză, pentru că textul de pe poză vine de la `agent-postare`.
 - **După tine:** verificările din fluxul orchestratorului (`paznic-reguli` înainte să primească Andreea ceva); Andreea generează imaginea; `verificator-imagini` o verifică mărită.
 - Dacă două reguli se bat cap în cap, nu alegi: scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport; orchestratorul i-o spune Andreei.
 
