@@ -1,22 +1,19 @@
-# Parafraza corectorului de logică — postarea «concealer Estée / anticearcăn MAC» (versiunea 27.10)
+# Parafraza corectorului de logică — reverificare 27.10 (scrisă și salvată ÎNAINTE de a deschide rapoartele evaluatorului)
 
-> Scrisă din fișierul de ecrane și Fișa de surse, ÎNAINTE de deschiderea rapoartelor `evaluator-romana`. Nu se modifică după citirea lor (corecturile, dacă există, merg în raport, cu mențiunea «după raportul evaluatorului»).
+Citit: doar fișierul cu ecrane + Fișa de surse, fără rapoartele evaluatorului. Fiecare element, singur.
 
-## Ecran 1 — poza (text exact: «Concealerul îl cumpăr din nou, / anticearcănul roz îl folosesc mai des.»)
-Parafraza unui străin: femeia spune despre două produse de machiaj: concealerul e cel pe care îl ia din nou când se termină; anticearcănul roz e cel pe care îl folosește mai des (față de concealer, înțeleg din construcția în oglindă). Nu spune de ce și nu spune dacă pe cel roz îl cumpără din nou. Se înțelege singură; „mai des” se compară firesc cu concealerul din primul rând.
+## Ecran 1 — textul de pe poză
+«Concealerul îl cumpăr din nou, anticearcănul roz îl folosesc mai des.»
+Parafraza (străin, fără context): are două produse; pe concealer îl cumpără iar când se termină, iar anticearcănul roz îl pune mai des. «Mai des» față de ce se subînțelege din prima jumătate (mai des decât concealerul); nu cere să ghicesc. «Îl», «îl» = fiecare se leagă de produsul din fața lui. Se înțelege singur.
 
-## Ecran 2 — caption IG
-Parafraza: cele două produse fac lucruri diferite, așa că unul nu îl poate înlocui pe celălalt: concealerul acoperă; cel roz anulează „o nuanță de pe piele” (nu știu care nuanță și ce înseamnă asta concret) și, de obicei, se pune înaintea concealerului. Ea le are pe amândouă în trusă. Pe mine mă întreabă dacă le folosesc împreună sau doar unul.
-Ce nu e clar fără să ghicesc: „neutralizează o nuanță de pe piele” — „nuanță” îmi sună a nuanță de fond de ten; nu știu ce culoare/tentă anulează.
-Legătura cu poza: caption-ul nu repetă poza, aduce diferența dintre produse; „Eu le am pe amândouă în trusă” decurge din „nu se înlocuiesc”; întrebarea decurge din ordine („se pune înaintea”) și din „amândouă”.
+## Ecran 2 — caption Instagram
+Parafraza: concealerul și anticearcănul roz fac lucruri diferite, deci unul nu ține locul celuilalt. Concealerul acoperă. Anticearcănul roz anulează o culoare care nu vrea să se vadă pe piele și, de obicei, se aplică primul, înainte de concealer. Ea le are pe amândouă în trusă. Mă întreabă dacă le folosesc împreună sau doar unul.
+Observații: nu repetă poza (aduce rolul fiecăruia). «Culoarea nedorită» e generică (nu spune care), dar rolul se înțelege: neutralizează o nuanță nedorită, apoi acoperă concealerul. «Se pune» are subiect clar (anticearcănul), «înaintea concealerului» are reper. Nicio contradicție cu poza: ea cumpără iar concealerul și folosește mai des anticearcănul, iar caption-ul spune că le are pe amândouă și nu se înlocuiesc. Întrebarea se răspunde dintr-un cuvânt-două («împreună» / «doar unul»).
 
 ## Ecran 3 — TikTok (titlu + caption)
-Titlu: Concealerul Estée Lauder și anticearcănul roz MAC 🤍 — se înțelege (numește produsele și mărcile).
-Caption, parafraza: concealerul acoperă; cel roz anulează „o nuanță de pe piele” și se pune de obicei înaintea „lui”. „Lui” = al concealerului, deduc din sens, dar subiectul propoziției e anticearcănul, deci pronumele se poate citi și ca „înaintea lui însuși”. Întrebarea se înțelege.
+Titlu: două produse numite: concealerul Estée Lauder și anticearcănul roz MAC. Se înțelege singur și nu repetă poza.
+Caption: același sens ca la IG, fără «Eu le am în trusă»; întrebarea la fel. «Se pune de obicei înaintea concealerului» — subiectul rămâne anticearcănul (reparat față de forma veche), nu mai poate fi citit ca «concealerul se pune înaintea…».
 
 ## Testul rezumatului (3 propoziții)
-1. Teza: concealerul și anticearcănul roz nu se înlocuiesc unul pe altul.
-2. Motivul: concealerul acoperă, iar anticearcănul roz anulează o nuanță de pe piele și se pune de obicei primul.
-3. Concluzia: ea le ține pe amândouă în trusă (cu cel roz folosit mai des, cel cu concealer recumpărat) și o întreabă pe cititoare cum le folosește.
-
-Propoziția-motiv pentru verdictul „nu se înlocuiesc”: «concealerul acoperă, iar anticearcănul roz neutralizează o nuanță de pe piele și se pune de obicei înaintea concealerului». Pentru „Eu le am pe amândouă în trusă”: aceeași propoziție (roluri diferite → ține ambele). Pentru întrebare: «se pune de obicei înaintea concealerului» (→ „împreună”) și «le am pe amândouă» (→ „doar pe unul”).
+Teza: concealerul și anticearcănul roz nu se înlocuiesc. Motivul: concealerul acoperă, anticearcănul roz neutralizează culoarea nedorită și se pune de obicei înainte. Concluzia: ea le are pe amândouă (cumpără iar concealerul, folosește mai des anticearcănul), iar tu spui dacă le folosești împreună sau doar unul.
+Propoziția-motiv pentru «nu se înlocuiesc»: «concealerul acoperă, iar anticearcănul roz neutralizează culoarea nedorită…» (au roluri diferite). Pentru «le am pe amândouă»: nu e verdict, e fapt personal care decurge din textul de pe poză.
