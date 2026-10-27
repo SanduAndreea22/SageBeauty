@@ -11,5 +11,5 @@ Agenți verificați: 15. Reguli/fișiere verificate: 13 fișiere de rol + secți
 
 # T2 — fișiere numite în fișă/prompt și absente de pe lista de citit
 
-- director-marketing: «produse_incercate.md» apare de 3 ori în fișă/prompt, dar nu e pe lista de citit
+- director-marketing: «produse_incercate.md» apare de 4 ori în fișă/prompt, dar nu e pe lista de citit
 - director-marketing: «despre_mine.md» apare de 3 ori în fișă/prompt, dar nu e pe lista de citit
