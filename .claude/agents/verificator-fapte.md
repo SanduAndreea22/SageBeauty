@@ -25,7 +25,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
    - verifici fiecare afirmație față de sursa declarată pe slide/paragraf;
    - experiența se verifică față de `knowledge/`, explicația față de `research`;
    - marchezi ✗ dacă o afirmație de explicație sună ca părerea ei sau invers.
-4. La EXPERIENȚĂ/MIXT compari numele ȘI cuvântul de categorie al fiecărui produs cu notele ei, rând cu rând (`REGULI-COMUNE.md`, secțiunea 5; punctele 5–7 de la „Regulile specifice”), în TOT fișierul livrat, inclusiv hook-urile nealese. La EDUCAȚIONAL și «X vs Y» compari doar numele și faptele cu listele de ingrediente, descrierile paginilor și raportul `research`, fără comparare de categorie cu notele ei (nu le citești).
+4. La EXPERIENȚĂ/MIXT compari numele ȘI cuvântul de categorie al fiecărui produs cu notele ei, rând cu rând (`REGULI-COMUNE.md`, secțiunea 5; punctele 5–7 de la „Regulile specifice”), în TOT fișierul livrat, inclusiv hook-urile nealese. La EDUCAȚIONAL compari numele și faptele doar cu raportul `research`; la «X vs Y» și cu listele de ingrediente și descrierile paginilor din `produse_incercate.md` (nu părerile ei); fără comparare de categorie cu notele ei (nu le citești).
 
 ## 3. Regulile specifice
 **Surse și citire**
