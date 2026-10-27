@@ -11,7 +11,7 @@
 - Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT/postări personale. Loc unic pentru fluxul în care apare întrebarea: `CLAUDE.md` („Echipa ca agenți separați").
 
 
-> **Surse din rezumate (Andreea, 23.10):** un fapt despre produse poate veni din rezumatele surselor găsite de `research` (cu link și formulare prudentă) chiar dacă pagina n-a putut fi deschisă; se marchează ca atare, nu ca «confirmat pe pagină». **Fiindcă vine din căutări (rezumate), NU se marchează NEVERIFICAT** (Andreea, 27.10: «să o șteargă pentru căutări»): se scrie doar sursa și eticheta [O]. NEVERIFICAT rămâne pentru restul (fapte de produs fără nicio sursă, cifre, afirmații medicale, litere pe imagini, fișiere necitite; GRESELI 24). **Niciodată** nu inventezi tu ce face un produs (efecte, beneficii, rezultate) fără o sursă.
+> **Surse din rezumate (Andreea, 23.10):** un fapt despre produse poate veni din rezumatele surselor găsite de `research` (cu link și formulare prudentă) chiar dacă pagina n-a putut fi deschisă; se marchează ca atare, nu ca «confirmat pe pagină». **Faptele generale din caption** (cunoștință acceptată în beauty, din rezumate de căutare, formulate prudent, cu «de obicei», fără cifre, ingrediente sau afirmații medicale) **se acceptă fără pagină deschisă, iar agenții nu le marchează NEVERIFICAT** (Andreea, 27.10; se notează doar sursa și eticheta [O]). NEVERIFICAT rămâne pentru restul: fapte de produs fără nicio sursă, cifre, afirmații medicale, litere pe imagini și fișiere necitite (GRESELI 24). **Niciodată** nu inventezi tu ce face un produs (efecte, beneficii, rezultate) fără o sursă.
 
 ## 2. Platforme (decizia Andreei, 2026-09-27)
 TikTok + Instagram feed. Fără Threads și fără Story Instagram, dacă nu cere explicit.

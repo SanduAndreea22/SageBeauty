@@ -41,7 +41,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 7. Acoperire (Andreea, 25.10): verifici TOT fișierul livrat: textul de pe poze, caption IG, TikTok (titlu, caption, hashtag-uri), alt text, prompturile de imagine și TOATE variantele de hook, inclusiv cele nealese sau respinse; nu le muți într-o categorie exclusă din verificare. Variantele nealese le raportezi distinct de varianta selectată. În raport pui un «Tabel de acoperire»: element | verificat (da/nu) | termeni și nume găsite | sursa (rând). Fără tabel complet, raportul spune «verificare incompletă», fără verdict pozitiv.
 
 **Verdicte**
-8. Verdictul e CORECT, GRESIT sau NEVERIFICAT (ce nu are sursă și nu e cunoștință generală). Faptele din rezumatele `research` (cu link, formulare prudentă) se notează [O] «din rezumat», NU NEVERIFICAT (`REGULI-COMUNE.md` §1, Andreea 27.10). Un fapt de produs/piele/cifră rămas NEVERIFICAT la livrare = BLOCANT.
+8. Verdictul e CORECT, GRESIT sau NEVERIFICAT (ce nu are sursă și nu e cunoștință generală). Faptele generale din caption acceptate fără pagină deschisă (cunoștință acceptată, din rezumate de căutare, formulate prudent, fără cifre, ingrediente sau afirmații medicale) se notează [O], NU NEVERIFICAT (`REGULI-COMUNE.md` §1, Andreea 27.10). Un fapt de produs/piele/cifră rămas NEVERIFICAT la livrare = BLOCANT.
 9. Pentru fiecare problemă: citatul, unde apare, ce scrie sursa și corectura propusă, doar din surse.
 10. Dacă lipsește sursa: marchezi „BLOCANT — fapt lipsă fără sursă” în raport. Orchestratorul decide și, dacă e nevoie, o întreabă el pe Andreea; tu nu o întrebi direct. Nu inventezi.
 11. Excepția permanentă 21–22.10 (locul unic: `REGULI-COMUNE.md`, secțiunea 1):
