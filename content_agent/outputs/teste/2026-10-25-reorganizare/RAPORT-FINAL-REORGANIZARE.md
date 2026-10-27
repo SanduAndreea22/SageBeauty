@@ -1,4 +1,4 @@
-# Raport final — reorganizarea citirii agenților (27.10.2026). STARE: NEVALIDATĂ
+# Raport final — reorganizarea citirii agenților (27.10.2026). STARE: PĂSTRATĂ, VALIDAREA COMPLETĂ RĂMÂNE DESCHISĂ
 Baza: `861c5bc` + corecturile din 27.10 (comise până la `e3b13f6`). Detalii: `T1-T7/`, `T7/REZUMAT-T7.md`, `T0/RAPORT-FINAL-T0.md`.
 
 ## 1. Criterii îndeplinite / neîndeplinite
@@ -37,3 +37,13 @@ M1 (`verificator-fapte` 4, EDUCAȚIONAL vs `produse_incercate`), M2 (`paznic-reg
 
 ## 3. Propuneri extra (nu aplicate, fără aprobare)
 Notarea C2/C3/C4/C9/P3 în `preferinte.md`; rularea corectorului și fără extras (D4); verificarea cauzei refuzului de scriere al auditorului; aliniere N3/N4; clarificarea Q4.
+
+## 4. Concluzia Andreei (27.10.2026), după verificările suplimentare
+- **Reorganizarea este păstrată.** Nu se modifică reguli sau fișe de agenți pe baza acestor verificări.
+- **Rezultate promițătoare:** reducere de ~39,5% a citirilor (5134 → 3106 rânduri Read; `verificare.md` 1130 → 261) și detectare mai bună a problemei «anticearcăn» la Estée (verificator-fapte și paznic o prind în T7).
+- **Validarea completă rămâne deschisă:** T5 nu a îndeplinit toate criteriile (fără CURAT; fișiere necitite integral și NEVERIFICAT, vezi secțiunea 2).
+- **Nerezolvate:**
+  - Diferența de detecție a corectorului (D4): T0 și controlul cu fișa veche `6e6faeb` (NECLAR, cu Fișa de surse și raportul evaluatorului) vs T7 cu fișa nouă (CLAR, atât cu extras, cât și fără). Extrasul/Fișa de surse nu o explică; ordinea citirii nu o explică; rămâne asocierea cu fișa nouă (citire parțială a `CLAUDE.md` și `verificare.md`), neconfirmată ca cauză. Limite: câte o rulare pe condiție; controlul a rulat ca agent general-purpose cu fișa veche pasată ca instrucțiuni.
+  - Cauza pentru care auditorul nu și-a salvat raportul în T7: NEVERIFICAT (nu a încercat niciun Write; rândurile 137 și 149 din fișa lui sunt identice cu baza; în T0 a scris raportul).
+- **Nu mai sunt necesare investigații suplimentare în această etapă.**
+- **Fișiere de test necomise (lăsate intenționat):** `T7/parafraza-corector-fara-extras.md`, `T7/logica-fara-extras.md`, `T7/parafraza-corector-control-6e6faeb.md`, `T7/logica-control-6e6faeb.md`.
