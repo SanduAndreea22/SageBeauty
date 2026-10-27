@@ -1,13 +1,16 @@
-# Ecrane — postarea «anticearcăn MAC» (23.10, test de înțelegere, regula 4c; actualizat după reparații)
-Citește FIECARE element singur, ca și cum ar fi singurul pe care îl vede cititoarea. Postarea are O poză cu cele două tuburi (un anticearcăn Estée Lauder și un anticearcăn roz MAC, fără față).
+# Ecrane + social — postarea «concealer Estée / anticearcăn MAC» (versiunea corectată 25.10; pentru verificare 27.10)
+Citește FIECARE element singur, ca și cum ar fi singurul pe care îl vede cititoarea. Postarea are O poză cu cele două tuburi (fără față în Varianta A).
 
 ## Textul de pe poză (exact, o singură propoziție pe două rânduri)
-Un anticearcăn îl cumpăr din nou,
-celălalt îl folosesc mai des.
+Concealerul îl cumpăr din nou,
+anticearcănul roz îl folosesc mai des.
 
-## Instagram, caption (3 propoziții)
-Estée Lauder Double Wear e anticearcănul pe care îl cumpăr din nou. Anticearcănul roz MAC Studio Fix 24HR îl folosesc mai des. Tu ai un anticearcăn pe care îl cumperi din nou, dar pe altul îl folosești mai des?
+## Instagram, caption
+Cele două produse din poză sunt Estée Lauder Double Wear Stay-in-Place Concealer și MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Pe tubul MAC scrie «Colour Corrector», iar eu îi spun anticearcăn roz. Tu ai un produs pe care îl cumperi mereu și un altul pe care îl folosești mai des?
+
+Hashtag-uri IG: #anticearcan #concealer #EsteeLauder #MACCosmetics #MakeupRomania
 
 ## TikTok
-Titlu: Două anticearcăne din trusa mea: Estée Lauder și MAC 🤍
-Caption: Anticearcănul Estée Lauder Double Wear îl cumpăr din nou, iar anticearcănul roz MAC Studio Fix 24HR îl folosesc mai des. Tu ai un anticearcăn pe care îl cumperi din nou, dar pe altul îl folosești mai des?
+Titlu: Concealerul Estée Lauder și anticearcănul roz MAC 🤍
+Caption: Din trusa mea: Estée Lauder Double Wear Stay-in-Place Concealer și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Tu ai un produs pe care îl cumperi mereu și un altul pe care îl folosești mai des?
+Hashtag-uri TikTok: #anticearcan #concealer #EsteeLauder #MACCosmetics
