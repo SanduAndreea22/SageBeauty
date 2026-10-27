@@ -62,8 +62,8 @@ Emoji: 0. Fără cerere de salvare în caption (salvarea o servește slide-ul 7)
 Fraza de trimitere (opțională; recomand să nu o adaugi, ca să nu stea peste întrebare două cereri, E7): «Salvează postarea pentru data viitoare când citești dewy sau satinat pe o etichetă.»
 
 ## TikTok (photo mode, aceleași 8 imagini)
-Titlu: Ce înseamnă dewy, satinat și mat 🤍 *(formulare diferită de coperta; ~35 de caractere, 1 emoji)*
-Caption: Ghid rapid pentru cele trei finisaje pe care le vezi pe etichetele de machiaj. Care dintre dewy, satinat și mat ți-a fost cel mai greu de deosebit?
+Titlu: Trei cuvinte de machiaj pe care le vezi peste tot 🤍 *(formulare care nu apare pe nicio imagine; diferită de coperta și de titlul slide-ului 2; ~52 de caractere, 1 emoji)*
+Caption: Pe care dintre ele îl încurci cel mai des: dewy, satinat sau mat? *(o singură propoziție, doar întrebarea; nu repetă «etichetă», «finisaj» sau textul slide-ului 8)*
 Hashtag-uri (4): #DewyMakeup #SatinFinish #MakeupRomania #MakeupBasics
 Sunet: melodie propusă `[DE APROBAT]`: „Sunday Kind of Love” – Etta James (căutată în `content_agent`: nefolosită la nicio postare; nu e Lovely Day, Golden Hour, Espresso sau Island in the Sun; existența o verifici tu în aplicație), volum mic; alternativă: sunet original. Fără comentariu fixat.
 
@@ -185,10 +185,10 @@ Goală (EDUCAȚIONAL: nicio experiență, părere sau produs al Andreei). Formul
 - GRESELI 5 (fără întrebări de fapt către Andreea): ✓. GRESELI 6, 16, 17 (EDUCAȚIONAL: nimic din notele/produsele/pielea ei; nicio experiență; Fișa de surse scrisă): ✓.
 - GRESELI 7, 10 (fără prețuri; fără «Urmează…»/«glisează»; nicio săgeată): ✓.
 - GRESELI 13 (română naturală; sens înainte de frază): ✓ pe scriere; formele «dewy» / «satinat» marcate pentru `evaluator-romana`.
-- GRESELI 22 (caption IG și titlul TikTok ≠ copertă, nu rezumă slide-urile; doar întrebarea e repetată): ✓.
+- GRESELI 22 (caption IG și titlul TikTok ≠ copertă și ≠ vreun text de pe imagini, nu rezumă slide-urile; caption-ul TikTok e doar o întrebare formulată altfel decât slide 8): ✓.
 - GRESELI 23–24 (lista diacriticelor scrisă; faptele sunt [O] din rezumat, tratate ca fapte generale conform 27.10; extinderea fond → produs de machiaj marcată [H]): lista scrisă; pe imagini nu se dă verdict până nu există imaginile.
 - `limba_romana_beauty.md` 4c: titluri = sintagme/fraze complete; «dewy», «satinat», «mat» nu apar ca substantive singure în titluri; fără «Da»/«el/ele» fără referent; «Cuvinte de evitat» (hidratantă singură, titluri-notiță, «fără SPF»): nu apar. ✓
-- `tone_of_voice.md`: hook educațional permis (A15), tip Identificare ≠ «Înainte să faci X» și ≠ Confesiv (ultimele 2); caption IG o frază, 5 hashtag-uri, 0 emoji; TikTok titlu diferit de copertă, caption 2 propoziții cu întrebarea, 4 hashtag-uri, 1 emoji, melodie `[DE APROBAT]` (nefolosită), fără comentariu fixat: ✓
+- `tone_of_voice.md`: hook educațional permis (A15), tip Identificare ≠ «Înainte să faci X» și ≠ Confesiv (ultimele 2); caption IG o frază, 5 hashtag-uri, 0 emoji; TikTok titlu diferit de copertă și de orice text de pe imagini, caption 1 propoziție cu întrebarea (aviz director 27.10, M1 + M2 aplicate), 4 hashtag-uri, 1 emoji, melodie `[DE APROBAT]` (nefolosită), fără comentariu fixat: ✓
 - Nerepetare pe idei/sfaturi (ultimele 7 + pudră + primer/blush): vezi secțiunea de mai sus; două contacte marginale declarate (uleios, lumina), nicio idee din lista «NU se spune»: ✓
 - `identitate_vizuala.md` / `reguli_imagini.md` §5b: obiecte generice fără marcă, aceeași suprafață și lumină pe 2–7 (acril lăptos, lumină rasantă din spate-stânga, nouă), fața doar la 1 și 8 cu blocul de fidelitate, fără mâini în cadru, text ≤ 1/3 (țintă), 4:5, «o singură imagine», compoziții diferite la slide-uri consecutive, obiecte cu forme diferite (burete lacrimă, pensulă plată, disc rotund, tub/borcan/sticlă): ✓
 - `haine_folosite.md`: bluză din bumbac turcoaz, decolteu rotund; cele mai apropiate din registru: albastru-petrol (15.10, închis) și verde-mentă pastel (16.10, deschis); de adăugat în registru de orchestrator la finalizare: ✓ cu mențiune.
@@ -201,7 +201,7 @@ Goală (EDUCAȚIONAL: nicio experiență, părere sau produs al Andreei). Formul
 - **Citit parțial:** `context/plan_continut.md` (itemul Vi 30.10, regula de decizie, structura planului, nu tot fișierul); `preferinte.md` (doar o căutare după data 27.10, nu citire; nu e pe lista mea, cerută doar pentru formularea faptelor generale, care e și în `REGULI-COMUNE.md` §1).
 - **Nu citit și de ce:** `knowledge/*` și restul din `preferinte.md` (regula 17, EDUCAȚIONAL); celelalte carusele și rapoarte (doar căutări țintite după sunete, suprafețe și haine); `unelte.md`, `prompts/README.md` (nu se aplică acestei sarcini); restul din `CLAUDE.md` și `verificare.md` (conform fișei). Nicio pagină-sursă a research nu a fost deschisă (limită EGRESS_BLOCKED a research-ului).
 
-Verificare: ✅ pe text și structură (fără NEVERIFICAT de fapt: faptele generale din rezumate = [O], acceptate la 27.10); rămân de decis de alții, nu NEVERIFICAT: formele «dewy» / «satinat» (evaluator-romana), hook-ul (director), melodia `[DE APROBAT]` (Andreea, în aplicație), literele pe imagini (după generare, `verificator-imagini`).
+Verificare: ✅ pe text și structură, după aviz director 27.10 (hook 1 păstrat; M1 + M2 aplicate doar pe titlul și caption-ul TikTok; nimic altceva schimbat) (fără NEVERIFICAT de fapt: faptele generale din rezumate = [O], acceptate la 27.10); rămân de decis de alții, nu NEVERIFICAT: formele «dewy» / «satinat» (evaluator-romana), hook-ul (director), melodia `[DE APROBAT]` (Andreea, în aplicație), literele pe imagini (după generare, `verificator-imagini`).
 
 Memento: verifică după postare că descrierea a apărut pe fiecare platformă (Instagram și TikTok).
 
