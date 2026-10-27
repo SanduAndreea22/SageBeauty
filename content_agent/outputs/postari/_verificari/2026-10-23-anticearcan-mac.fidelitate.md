@@ -1,47 +1,60 @@
-# Raport etapa 2 (fidelitate) — postarea «concealer Estée / anticearcăn MAC» (text 27.10)
+# Evaluator-romana, ETAPA 2 (fidelitate), rulare nouă — postarea «concealer Estée / anticearcăn MAC», versiunea 27.10
 
-**VERDICT ETAPA 2: FIDEL** (nicio problemă pe cele trei limite). Verdictul final al postării = pozitiv doar împreună cu etapa 1 (FLUENT, raport separat).
+**VERDICT ETAPA 2: FIDEL.** Nicio problemă pe cele trei limite. Verdict final = pozitiv doar împreună cu etapa 1 (FLUENT, `2026-10-23-anticearcan-mac.evaluator.md`); ambele sunt pozitive. Rezerva de mai jos (fapte generale NEVERIFICAT) nu e de fidelitate, ci de `verificator-fapte`.
 
-## Pasul 0
-- Fișa de surse există; TIP = EXPERIENȚĂ; sursele (notele din `produse_incercate.md` + research 27.10 ca fapte generale [O]) corespund tipului. Experiențe PROPUSE: niciuna, niciun marcaj în text. ✓
-- Sursa adăugată (research 27.10) e declarată în Fișă, cu rolul «fapte generale [O]»; raportul research însuși spune: nicio pagină deschisă, toate [O] din rezumate.
+## PASUL 0 (surse)
+- Fișa de surse există; TIP: EXPERIENȚĂ (corect: poză + caption cu produsele ei). Surse folosite: notele ei (02.10 și 20.10) + raportul research 27.10 pentru fapte generale [O]. Surse excluse listate (prețuri, motivul pentru MAC, observația despre MUP/Rare Beauty, ordine ca obicei al ei). Corespund tipului ✓. «EXPERIENȚĂ PROPUSĂ: nu» — nu apare niciun marcaj în text ✓.
 
-## Verificare pe elemente
+## Note relevante (citate)
+- 02.10, `produse_incercate.md` rd. 382: Estée Double Wear, ea îl recumpără («NORMAL» = da).
+- rd. 385: «concealer-ul Estée Double Wear nu îl folosește mereu — mai des folosește un anticearcăn roz MAC … sau Rodial Banana».
+- rd. 425 (20.10): MAC Studio Fix 24HR Colour Corrector, Pink; «Motivul pentru care îl folosește mai des decât Estée: nespus de ea».
 
-**Poză: «Concealerul îl cumpăr din nou, / anticearcănul roz îl folosesc mai des.»**
-- Notă 02.10 (rd. 382): Estée Double Wear concealer, «NORMAL» = îl recumpără. → «îl cumpăr din nou»: FIDEL.
-- Notă 02.10 (rd. 385): «concealer-ul Estée Double Wear nu îl folosește mereu — mai des folosește un anticearcăn roz MAC … sau Rodial Banana». → «anticearcănul roz îl folosesc mai des» (decât concealerul): FIDEL. «Mai des» are termen de comparație (concealerul, în aceeași propoziție). Nu apare niciun motiv pentru care preferă MAC.
-- Termeni: «concealer» (Estée) și «anticearcăn» (MAC) = cuvintele ei (`REGULI-COMUNE.md` §5). ✓
-- Observație (nu defect): nota 02.10 spune «MAC … sau Rodial Banana»; textul îl alege pe MAC, iar Fișa spune că intrarea din 20.10 confirmă MAC Studio Fix Pink. Intrarea din 20.10 nu a putut fi citită de mine (linia lungă omisă la grep): confirmarea identității MAC se bazează pe Fișă = NEVERIFICAT direct de mine, risc scăzut.
+## 1. Textul de pe poză
+Text: «Concealerul îl cumpăr din nou, / anticearcănul roz îl folosesc mai des.»
+- «îl cumpăr din nou» ← rd. 382 (recumpără Estée) — FIDEL.
+- «anticearcănul roz îl folosesc mai des» ← rd. 385 (mai des anticearcănul roz MAC decât Estée) — FIDEL. Fără motiv adăugat ✓.
+- Termeni: «concealer» (Estée) și «anticearcăn» (MAC) = cuvintele ei (REGULI-COMUNE §5) ✓.
 
-**Instagram, caption**
-1. «Concealerul și anticearcănul roz nu se înlocuiesc unul pe altul: concealerul acoperă, iar anticearcănul roz neutralizează o nuanță de pe piele și se pune de obicei înaintea concealerului.» → FAPT GENERAL [O] din research 27.10 (roluri: «corectoarele neutralizează tenta, concealerul acoperă»; ordine: corector înainte de concealer, «de obicei»). NU e prezentat ca experiență a ei (nu are «eu», «la mine», «mie»). Nu e observație subiectivă transformată în obiectivă: nu pornește dintr-o notă de-a ei. Formulările evită cele nesusținute (nu spune «roz neutralizează tenta albăstruie / de sub ochi»; nu folosește «corector de culoare»). «Nu se înlocuiesc unul pe altul» = concluzie rezonabilă din roluri diferite; nu o contrazice nicio sursă. Exactitatea faptelor: NEVERIFICAT cu pagină (decide `verificator-fapte`; nu e sarcina etapei 2).
-2. «Eu le am pe amândouă în trusă.» → SURSĂ ÎN NOTE: are Estée (îl recumpără, nu îl folosește mereu) și un anticearcăn roz MAC (îl folosește mai des); deci le deține pe amândouă. «Trusă» e cadru de exprimare, nu experiență nouă; nu adaugă motiv, preferință sau obicei (nu spune cum le folosește, nici în ce ordine). Rezultă rezonabil din context: FIDEL. (Dacă ar vrea mai strict, «în trusă» poate fi înlocuit, dar nu e defect.)
-3. «Tu le folosești împreună sau doar pe unul?» → întrebare către cititoare, nu afirmație despre ea. Nu sugerează că ea le folosește împreună; fără implicație de obicei al ei. ✓
+## 2. Caption Instagram
+- «Eu le am pe amândouă în trusă.» — SURSĂ: ea folosește ambele (rd. 385: Estée nu mereu, MAC mai des; rd. 425: MAC e produsul ei). «Le am» rezultă rezonabil din folosire; «în trusă» e expresie generală, nu o experiență sau un motiv nou. Fără propunere de experiență necesară. FIDEL. (Observație minoră, nu defect: «trusă» nu apare în note; nu schimbă sensul.)
+- «Concealerul și anticearcănul roz nu se înlocuiesc unul pe altul: concealerul acoperă, iar anticearcănul roz neutralizează culoarea nedorită de pe piele și se pune de obicei înaintea concealerului.» — propoziție de FAPT GENERAL, nu prezentată ca experiența ei (fără «la mine», fără «eu»); sursa: research 27.10, sec. 1 («corectoarele neutralizează tenta, concealerul oferă acoperirea», Sculpted by Aimee, [O]) și sec. 2 («înainte de concealer», «de obicei»; NYX, SheerLuxe, Clinique, [O]); descrierea mărcii MAC (retaileri): «neutralizează … decolorări» [O]. «De obicei» păstrat (nu «întotdeauna») ✓. Fără limita 3 încălcată: nu e o observație subiectivă a ei transformată în obiectivă; e fapt general cu sursă [O].
+- «Tu le folosești împreună sau doar pe unul?» — întrebare, nu afirmație despre ea ✓.
 
-**TikTok**
-- Titlu «Concealerul Estée Lauder și anticearcănul roz MAC 🤍» → doar nume de produse, termenii ei. ✓
-- Caption «Concealerul acoperă, iar anticearcănul roz neutralizează o nuanță de pe piele și se pune de obicei înaintea lui. Tu le folosești împreună sau doar pe unul?» → fapt general [O], nu experiență a ei; «lui» = concealerului (ecran singur, se înțelege). ✓
+## 3. TikTok
+- Titlul: produse numite corect (Estée Lauder, MAC) ✓.
+- Caption: aceleași fapte generale ca la IG, fără «eu» ✓; întrebarea ca la IG ✓.
 
-## Cele trei limite
-1. Sens schimbat: nu. 2. Experiență/motiv/preferință adăugată: nu (motivul alegerii MAC nu apare; «înainte sau după fond» apare doar ca fapt general «de obicei»). 3. Subiectiv→obiectiv: nu (observația ei «nu crapă / hidratante», «se estompează mai greu peste MUP» nu apar; prețurile 90/72 RON nu apar).
+## 4. Verificările cerute
+| Verificare | Rezultat |
+|---|---|
+| Nicio experiență/motiv/preferință nespusă | ✓ Nu apare niciun motiv pentru care folosește MAC mai des; nu apar «nu crapă», «sunt hidratante», MUP/Rare Beauty, prețuri, nuanță, Rodial |
+| «Eu le am pe amândouă în trusă» are sursă | ✓ rd. 382, 385, 425 (folosește ambele produse) |
+| Faptele generale nu sunt prezentate ca experiența ei | ✓ formulate impersonal, fără «la mine» |
+| Nu apar formulări nesusținute de research (culoare anume, «de sub ochi») | ✓ «culoarea nedorită de pe piele» e generic; nu apar «albăstruie», «verzuie», «de sub ochi», «cearcăne» ca ținte ale roz-ului (research sec. 1: roz→culoare anume = [H]/nesusținut, deci corect evitat) |
+| Marcaje `[EXPERIENȚĂ PROPUSĂ …]` rămase | ✓ niciunul |
+| `[CITAT SITE]` | nu se aplică |
 
-## De transmis orchestratorului (nu defecte de fidelitate)
-- Faptele generale din caption au doar rezumate de căutare (research: niciun [F]). Rămân de verificat de `verificator-fapte`/Andreea; până atunci, NEVERIFICAT cu pagină.
-- Research 27.10 notează că «roz» e recomandat mai ales pe piele deschisă/cearcăn verzui; caption-ul, prin «o nuanță de pe piele», rămâne în limite, fără detaliul tentei.
-
-## Reguli verificate
-- GRESELI 6/16 (nu schimbi sensul; nu adaugi experiențe/motive; nu faci subiectivul obiectiv): ✓
-- Excepția permanentă 21–22.10 (experiență propusă): nu se aplică; niciun marcaj rămas ✓
-- REGULI-COMUNE §1 (nimic inventat: prețuri, produse, conținut, cifre, medical, păreri ale altora): ✓
-- REGULI-COMUNE §5 (termenul ei păstrat; un cuvânt de categorie nu e pus pe două produse): ✓
-- Pasul 0 / Fișă / tip / surse: ✓
-- Fapt general nepredat ca experiență a ei: ✓
-- Verificare fapte / gramatică / logică: nu fac (în afara rolului)
-- Citire frază cu frază ca la prima vedere (GRESELI 4): ✓
+## Rezerve (nu de fidelitate)
+- Faptele generale din caption sunt [O] din rezumate de căutare, NICIUN [F], nicio pagină deschisă (research 27.10, «EGRESS_BLOCKED»): NEVERIFICAT cu pagină; `verificare.md` §1 cere ca un fapt de produs rămas NEVERIFICAT la livrare să devină BLOCANT. Revine la `verificator-fapte`/orchestrator, nu e verdict al meu. Neutralizarea de către roz a «culorii nedorite» în sens general e susținută de formulările de marcă, nu de o pagină MAC deschisă.
+- «Anticearcăn» pentru MAC = cuvântul ei (rd. 385); pagina magazinului spune «corector lichid» (research punctul 4 de verificat): nu e contradicție factuală, doar termen diferit; se păstrează termenul ei (REGULI-COMUNE §5).
 
 ## Fișiere citite integral
-`content_agent/GRESELI-CARE-NU-SE-REPETA.md`; `REGULI-COMUNE.md`; `context/limba_romana_beauty.md`; `context/tone_of_voice.md`; `context/instagram_brand_strategy_profile.md`; `outputs/postari/_verificari/2026-10-23-anticearcan-mac.ecrane.md`; `…fisa-surse.md`; `outputs/rapoarte/2026-10-27-research-corector-roz-vs-concealer.md`; `orchestrator.md` secțiunea «Rapoarte de verificare și executanți»; `CLAUDE.md` (secțiunile cerute, primite în context); fișa mea (primită în prompt). `knowledge/produse_incercate.md`: citit țintit (rd. 190–215, 370–397 și potriviri; câteva linii lungi omise de unealtă, deci nu integral).
+`GRESELI-CARE-NU-SE-REPETA.md`; `REGULI-COMUNE.md`; fișa mea (din prompt); `CLAUDE.md` (primit în context, secțiunile «Reguli de conținut» și «Echipa ca agenți separați»); `context/instagram_brand_strategy_profile.md`; `context/limba_romana_beauty.md`; `context/tone_of_voice.md`; `orchestrator.md`, secțiunea «Rapoarte de verificare și executanți»; `verificare.md` §0 (rd. 14–22); `…/2026-10-23-anticearcan-mac.ecrane.md`; `…/2026-10-23-anticearcan-mac.fisa-surse.md`; `…/2026-10-23-anticearcan-mac.evaluator.md`; `outputs/rapoarte/2026-10-27-research-corector-roz-vs-concealer.md`; `knowledge/produse_incercate.md` — doar rd. 202, 380–387 și 425 (țintit, cum a cerut orchestratorul).
+Citite în plus: raportul research 27.10 și raportul etapei 1 (cerute de orchestrator); `verificare.md` §0 (în lista «la nevoie»).
 
-## NU am citit
-`verificare.md` §0 (Fișa e completă și clară, necesar doar pentru verificarea tipului, făcută din `CLAUDE.md`); raportul etapei 1 (`…evaluator.md`; opțional, etapa 2 e independentă); `preferinte.md`; restul fișierelor din `outputs/postari/` (la cererea orchestratorului); intrarea MAC din 20.10 din `produse_incercate.md` (linie lungă omisă; identitatea MAC se bazează pe Fișă).
+## Ce NU am citit
+Restul `knowledge/produse_incercate.md` (rd. 383 și 425 citite; restul irelevant pentru aceste două produse), `preferinte.md`, restul `verificare.md`, restul `orchestrator.md`, alte fișiere din `outputs/postari/` (interzis de cerere), `log.md`. Nu am verificat gramatică, logică sau fapte (în afara rolului).
+
+## Reguli verificate
+- ✓ Pasul 0: Fișă de surse există, tip corect, surse conforme tipului
+- ✓ Limita 1: sens schimbat — niciunul
+- ✓ Limita 2: experiență/motiv/preferință adăugată — niciuna («în trusă» = rezultă din folosirea ambelor)
+- ✓ Limita 3: subiectiv→obiectiv — niciuna; faptele generale sunt impersonale și cu sursă [O]
+- ✓ Excepția 21–22.10: nu se aplică (fără experiență propusă); niciun marcaj rămas
+- ✓ Interzise (prețuri, ce conține produsul, cifre, afirmații medicale, păreri ale altora): absente
+- ✓ Terminologie REGULI-COMUNE §5: «concealer» (Estée), «anticearcăn» (MAC), fără suprapunere
+- ✓ Nu am modificat conținutul, fără git
+- Nu se aplică: `[CITAT SITE]`, editor nativ (etapa 1)
+- Conflict de reguli: niciunul
+- Recitit poza, caption IG și TikTok frază cu frază, față de note: nimic infidel.
