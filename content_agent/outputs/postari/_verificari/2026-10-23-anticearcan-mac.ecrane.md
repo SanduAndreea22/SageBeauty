@@ -1,4 +1,4 @@
-# Ecrane + social — postarea «concealer Estée / anticearcăn MAC» (versiunea corectată 25.10, reparată 27.10 după corector)
+# Ecrane + social — postarea «concealer Estée / anticearcăn MAC» (versiunea 27.10, caption nou după regula de caption și varianta aleasă de Andreea)
 Citește FIECARE element singur, ca și cum ar fi singurul pe care îl vede cititoarea. Postarea are O poză cu cele două tuburi (fără față în Varianta A).
 
 ## Textul de pe poză (exact, o singură propoziție pe două rânduri)
@@ -6,11 +6,11 @@ Concealerul îl cumpăr din nou,
 anticearcănul roz îl folosesc mai des.
 
 ## Instagram, caption
-Astea două sunt din trusa mea: Estée Lauder Double Wear Stay-in-Place Concealer și MAC Studio Fix 24HR Colour Corrector, nuanța Pink. MAC îl numește «Colour Corrector», dar eu îi spun anticearcăn roz. Care e produsul pe care îl cumperi din nou și care e cel pe care îl folosești mai des decât pe acesta?
+Nu se înlocuiesc între ele: concealerul acoperă, iar un corector de culoare, cum e cel roz, contracarează o tentă de pe piele și se pune de obicei înaintea concealerului. Eu le am pe amândouă în trusă. Tu le folosești împreună sau doar pe unul?
 
 Hashtag-uri IG: #anticearcan #concealer #EsteeLauder #MACCosmetics #MakeupRomania
 
 ## TikTok
 Titlu: Concealerul Estée Lauder și anticearcănul roz MAC 🤍
-Caption: Din trusa mea: Estée Lauder Double Wear Stay-in-Place Concealer și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Care e produsul pe care îl cumperi din nou și care e cel pe care îl folosești mai des decât pe acesta?
+Caption: Concealerul acoperă, iar un corector de culoare, cum e cel roz, contracarează o tentă de pe piele și se pune de obicei înaintea lui. Tu le folosești împreună sau doar pe unul?
 Hashtag-uri TikTok: #anticearcan #concealer #EsteeLauder #MACCosmetics
