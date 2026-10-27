@@ -6,7 +6,7 @@ Concealerul îl cumpăr din nou,
 anticearcănul roz îl folosesc mai des.
 
 ## Instagram, caption
-Cele două produse din poză sunt Estée Lauder Double Wear Stay-in-Place Concealer și MAC Studio Fix 24HR Colour Corrector, nuanța Pink. MAC îl numește «Colour Corrector», dar eu îi spun anticearcăn roz. Care e produsul pe care îl cumperi din nou și care e cel pe care îl folosești mai des decât pe acesta?
+Astea două sunt din trusa mea: Estée Lauder Double Wear Stay-in-Place Concealer și MAC Studio Fix 24HR Colour Corrector, nuanța Pink. MAC îl numește «Colour Corrector», dar eu îi spun anticearcăn roz. Care e produsul pe care îl cumperi din nou și care e cel pe care îl folosești mai des decât pe acesta?
 
 Hashtag-uri IG: #anticearcan #concealer #EsteeLauder #MACCosmetics #MakeupRomania
 
