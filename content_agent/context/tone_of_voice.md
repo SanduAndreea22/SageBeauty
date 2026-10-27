@@ -39,6 +39,14 @@ Singurul loc unde e scrisa lungimea caption-ului; celelalte fisiere trimit aici.
 - **Intrebarea finala si fraza de trimitere (E7, 2026-10-13; locul unic):** carusel — intrebarea finala pe ULTIMUL slide; in caption doar daca fraza unica e chiar intrebarea (niciodata pe coperta/slide 2); postare cu o poza — in caption, o singura data; fraza de trimitere e OPTIONALA peste tot; nu se adauga alte cereri peste ele (salveaza + urmareste + intra pe link in aceeasi postare = pica).
 - **Excepția caruselului de recenzie de produs (caption de 2 propoziții, a doua spune ce primește: ce-i place, cum arată, dacă l-ar recumpăra) RĂMÂNE, exceptată de la regula de mai jos (Andreea, 16.10: «conflict 2 da», citit ca «rămâne excepția»).**
 - **Caption-ul și descrierea nu repetă textul de pe imagini (Andreea, 16.10; locul unic):** nici textul copertei, nici un rezumat al slide-urilor (cine a văzut caruselul nu primește nimic nou). Caption-ul/descrierea aduce altceva: contextul sau motivul pentru care merită salvat; **întrebarea finală POATE fi repetată în caption/caption-ul TikTok (Andreea, 16.10, varianta a la conflictul întrebare finală vs regula 22), dar nu coperta și nu un rezumat al slide-urilor.** **Se aplică doar când imaginile au text pe ele (carusel, poză cu text). La postarea cu o poză fără text pe imagine și la reels (Andreea, 16.10: «nu apare niciun alt scris în afară de descriere») nu există ce repeta: caption-ul poate începe cu hook-ul.** Titlul TikTok (photo mode) e scurt și într-o formulare DIFERITĂ de cea de pe copertă; hook-ul (varianta aleasă de director) rămâne pe copertă.
+- **Caption-ul la postarea cu O singură poză care are deja textul-hook pe ea (Andreea, 27.10; locul unic al regulii; principiul: caption-ul completează mesajul din poză, nu îl repetă; nu se aplică la carusel, unde rămân regulile lui):**
+  1. În mod obișnuit are 2–4 propoziții.
+  2. Nu descrie fotografia și nu repetă textul deja afișat pe ea.
+  3. Continuă sau dezvoltă ideea din fotografie și adaugă valoare pentru cititoare, printr-o informație relevantă sau o legătură firească cu produsul ori experiența prezentată.
+  4. Poate include un CTA sau o întrebare când se potrivesc natural; nu sunt obligatorii în fiecare caption.
+  5. Nu se aplică mecanic formula «hook + CTA»: cele 2–4 propoziții formează un mesaj coerent și firesc.
+  6. Dacă informațiile disponibile (notele ei, brief, `research`) nu permit dezvoltarea ideii fără repetiții sau invenții, agentul semnalează problema în fișier («caption fără material suficient») în loc să forțeze textul.
+  7. În acest caz «prima propoziție din caption e hook-ul» NU se aplică: hook-ul e pe poză (la poza singură fără text-hook rămâne valabilă regula de mai sus, caption-ul poate începe cu hook-ul).
 - Caption-urile deja aprobate raman neschimbate.
 
 ## Hook-uri (coperta caruselului / primul frame de Story / prima linie din caption DOAR unde nu repetă textul de pe imagini, GRESELI 22)

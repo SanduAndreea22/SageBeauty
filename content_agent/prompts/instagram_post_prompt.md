@@ -53,7 +53,7 @@ au prioritate fata de alegerile tale.
 Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
 
 1. **Un caption** (lungime: `tone_of_voice.md`, „Caption IG” — regula unica, fara cifre repetate aici; la o fraza hook-ul si intrebarea sunt deja pe imagini; ton direct si cald). **Prima
-   propozitie e hook-ul** — scrie-o prima, dupa tipurile si regulile din sectiunea "Hook-uri" din
+   propozitie e hook-ul** (exceptie, 27.10: la postarea cu O singura poza care are deja textul-hook pe ea, caption-ul NU incepe cu hook, ci completeaza mesajul din poza, fara sa-l repete; regula centrala: `tone_of_voice.md`, „Caption IG”) — scrie-o prima, dupa tipurile si regulile din sectiunea "Hook-uri" din
    `context/tone_of_voice.md`. E singurul rand vizibil in feed inainte de "...mai mult" — trebuie sa trezeasca curiozitatea.
    Un singur mesaj principal pe postare; postarea ofera ceva concret (un sfat, o comparatie, un
    rezultat vizibil). Maximum 2-3 emoji in tot caption-ul.
@@ -78,7 +78,7 @@ Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
 VARIANTE HOOK (minimum 5, directorul alege): [1…5]
 HOOK: [tipul folosit — identificare/curiozitate/mit contrazis/adresare directa/detaliu concret]
 
-[Caption — incepe cu hook-ul]
+[Caption — incepe cu hook-ul; daca poza singura are deja textul-hook: completeaza mesajul din poza, regula din `tone_of_voice.md`, „Caption IG”]
 
 [Intrebare finala, daca regula o cere]
 
