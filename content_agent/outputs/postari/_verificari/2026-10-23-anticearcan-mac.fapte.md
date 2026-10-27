@@ -1,99 +1,107 @@
-# Verificator-fapte — postarea «concealer Estée / anticearcăn MAC» (versiunea curentă, 27.10)
+# Verificator-fapte — postarea «concealer Estée / anticearcăn MAC» (versiunea curentă 27.10, caption IG/TikTok Varianta 1, aleasă de Andreea)
 
-**VERDICT: CORECT** (verificare completă pentru ce se aplică unei postări EXPERIENȚĂ cu O poză). Nicio afirmație GRESITĂ. Nicio afirmație rămasă NEVERIFICAT ca fapt de produs/piele/cifră. Nu există BLOCANT și nici conflict de reguli.
-Două semnale informative (nu defecte) sunt la «Semnale pentru orchestrator». Sunetul TikTok «Espresso» rămâne `[DE APROBAT]` (decizia ei, nu fapt).
+**VERDICT: CORECT**, cu o precizare de nivel de dovadă. Nicio afirmație GRESITĂ. Nicio afirmație NEVERIFICATĂ în sensul regulii («fapt fără sursă și fără cunoștință generală»). Nu e BLOCANT și nu e conflict de reguli.
+**Precizare (GRESELI 24, spusă și la «Limite»):** cele 3 fapte generale din caption au susținere doar din rezumate de căutare (research 27.10: toate [O], niciun [F], nicio pagină deschisă). Le declar CORECTE fiindcă (a) rezumatele concordă între ele, au link și formulare prudentă, iar `REGULI-COMUNE.md` §1 (nota 23.10) le acceptă ca sursă marcată ca atare, și (b) sunt cunoștință generală acceptată în nișa beauty. Ele NU sunt «confirmate pe pagină». Raportul acesta le trece ca «[O] + cunoștință generală», nu ca «[F]».
+Toate cuvintele verdictului de sus și cele din «Limite» spun același lucru.
 
-## Răspunsurile la cele două întrebări speciale
+## 1. Cele patru afirmații generale din caption (IG propoziția 1; TikTok propoziția 1)
 
-### 1. «MAC îl numește «Colour Corrector»» (caption IG, propoziția 2) — CORECT
-- Sursa 1, ambalajul: în captura paginii magazinului (`knowledge/poze/mac-studio-fix-24hr-colour-corrector-pink-pagina-magazin.jpg`, citită vizual) tubul are tipărit pe corp «MAC / STUDIO FIX / 24HR COLOUR CORRECTOR / CORRECTEUR COULEUR 24H». Numele îl tipărește deci chiar MAC pe produs.
-- Sursa 2, pagina magazinului din aceeași captură: titlul «MAC Cosmetics Studio Fix 24HR Colour Corrector», sub el «corector lichid», cu breadcrumb «Machiaj / Ten / Corector lichid» și «culoare Pink 1,8 ml».
-- Sursa 3, nota ei: `produse_incercate.md` rd. 425 (20.10): «MAC Cosmetics Studio Fix 24HR Colour Corrector, culoare Pink, 1,8 ml — pe pagină apare ca «corector lichid»». Ea a confirmat produsul cu «Asta e».
-- Sursa 4, research (`outputs/rapoarte/2026-10-25-research-estee-concealer-mac-corector.md` §2): «[O] Numele oficial MAC: «Studio Fix 24HR Colour Corrector»». Este din rezumat de căutare, pagina oficială nu a putut fi deschisă; o marchez ca rezumat [O], nu «confirmat pe pagină». Nu e nevoie de ea, fiindcă ambalajul din captură confirmă singur.
-- Concluzie: propoziția nu e o afirmație despre poza ei a tubului. Se sprijină pe ambalajul și pagina de magazin. Ortografia «Colour» (britanică) e cea de pe tub.
-- A doua jumătate, «dar eu îi spun anticearcăn roz»: cuvântul ei, `produse_incercate.md` rd. 385: «un anticearcăn roz MAC». Decizia ei din 25.10 e și în `REGULI-COMUNE.md` §5 («anticearcăn» pentru MAC Studio Fix). ✓ Nu adaugă nicio experiență sau motiv.
+Text IG: «Concealerul și anticearcănul roz nu se înlocuiesc unul pe altul: concealerul acoperă, iar anticearcănul roz neutralizează culoarea nedorită de pe piele și se pune de obicei înaintea concealerului.»
+Text TikTok: «Concealerul acoperă, iar anticearcănul roz neutralizează culoarea nedorită de pe piele și se pune de obicei înaintea concealerului.»
 
-### 2. «24-Hour» lipsește din numele Estée în text — NU e problemă de fapt
-- Pe tubul ei (`2026-10-02-estee-double-wear-concealer.jpg`, citit vizual; `produse_incercate.md` rd. 383) scrie «ESTĒE LAUDER / Double Wear / Stay-in-Place Concealer / Correcteur anti-cernes». Nu scrie «24-Hour» pe tub.
-- Textul («Estée Lauder Double Wear Stay-in-Place Concealer») e exact numele de pe tub. Promptul de imagine descrie același text, deci textul și imaginea se potrivesc.
-- Numele din notele ei (rd. 202: «Double Wear Stay-in-Place 24-Hour Concealer, nuanța 1N») e numele de pe pagina de magazin. Research: Beauty Bay are «…24-Hour Concealer» [O], iar Sephora.ro are «Double Wear Stay-in-Place - Concealer» [O]. Ambele variante circulă și se referă la același produs. Lipsa lui «24-Hour» nu face numele fals. «Double Wear Stay-in-Place» îl deosebește de «Radiant» și de «Flawless Wear SPF 10».
-- Recomandare: nu adăuga «24-Hour» în text. Ar face numele diferit de ce se vede pe tub și în poză.
-- Singura corectură de coerență, internă, în Fișă: la «Creștere Instagram» (rd. 50), «numele complet» → «numele de pe tub». Nu se atinge conținutul livrat.
+| # | Afirmație | Clasa | Sursa (raport research 27.10 `2026-10-27-research-corector-roz-vs-concealer.md`) și motivul | Verdict |
+|---|---|---|---|---|
+| 1 | «concealerul acoperă» | (a) + (b) | Rd. 15: «corectoarele neutralizează tenta, concealerul oferă acoperirea» (rezumat Sculpted by Aimee); rd. 17: concealerul «acoperă/uniformizează și deschide luminozitatea». Și (b): e definiția de bază a unui concealer; nimeni din nișă nu o contestă. | CORECT [O] |
+| 2 | «anticearcănul roz neutralizează culoarea nedorită de pe piele» | (a) + (b) | Rd. 15 (Sculpted by Aimee: corectoarele neutralizează tenta; Clinique: corectarea împiedică tentele nedorite să se vadă), rd. 17 («contracarează o tentă opusă lor pe roata culorilor»), rd. 27–28 (marcă și retaileri: «neutralizează subtonuri», Pink «neutralizează cearcăne, roșeață, decolorări»). Și (b): principiul corectării culorii (culoare opusă anulează culoarea nedorită) e cunoștință generală. Formularea e generică: nu numește nicio culoare anume, deci nu intră în zona nesusținută din rd. 18 [H] («roz pentru albastru/violet» nu e susținut). «Nedorită» nu e în research cuvânt cu cuvânt, dar e parafraza naturală a «tentă opusă / subton» și nu adaugă nimic factual. Se aplică și produsului ei, care se numește chiar «Colour Corrector» pe tub (captura MAC, citită vizual). | CORECT [O] |
+| 3 | «se pune de obicei înaintea concealerului» | (a) + (b) | Rd. 21: «Confirmată de toate rezumatele» (NYX, Sculpted by Aimee, SheerLuxe «always before concealer», Clinique); rd. 23: formularea corectă e «de obicei», nu «întotdeauna». Textul spune exact «de obicei». Și (b): ordinea corector → concealer e predată peste tot. | CORECT [O] |
+| 4 | «nu se înlocuiesc unul pe altul» (teza) | (a) + (b) | Concluzia rolurilor din 1–3 (rd. 15: concealerul lucrează pe luminozitate/acoperire, corectorul pe subton; SheerLuxe). Nu e afirmație nouă, e consecința lor. | CORECT [O] |
 
-## Tabel de acoperire (fiecare element al fișierului)
+Nu e afirmație medicală (nimic despre cearcăne ca stare a pielii, tratament sau rezultat). Nu sunt cifre, prețuri, ingrediente.
+**Formulare mai prudentă?** Textul de acum e deja cea mai prudentă formă susținută de surse («de obicei», fără culoare anume, fără «sub ochi», fără «corector de culoare»). Nu recomand schimbarea. Ce NU ar fi susținut: «roz anulează tenta albăstruie / de sub ochi» (rd. 18), «echilibrează» ca promisiune a mărcii (descrierea Pink a MAC e tăiată în research, rd. 26 [LIPSA]), «mereu înainte».
+**Ce ar trece faptele din [O] în [F] (opțional, nu blochează):** Andreea (sau orchestratorul, dacă are rețea) deschide una din paginile din research: MAC https://www.maccosmetics.co.uk/studio-fix-colour-corrector-hub (descrierea completă Pink) sau Sculpted by Aimee https://help.sculptedbyaimee.com/what-is-a-colour-corrector-and-how-does-it-work-1207787 (roluri) și SheerLuxe https://sheerluxe.com/beauty/make-up/how-to-use-colour-corrector (ordine). Dacă pagina MAC contrazice «neutralizează o culoare» (improbabil: produsul se numește Colour Corrector), propoziția se reface; altfel nimic de schimbat.
+
+## 2. Afirmațiile despre Andreea (`knowledge/produse_incercate.md`, citit integral, rd. 1–425)
+- «Concealerul îl cumpăr din nou» (poză): rd. 382 («NORMAL» = îl recumpără; concealerul Estée Double Wear). ✓
+- «anticearcănul roz îl folosesc mai des» (poză): rd. 385 («Estée nu îl folosește mereu — mai des folosește un anticearcăn roz MAC … sau Rodial Banana»); produsul MAC = rd. 425 («Asta e»). Textul nu spune «cel mai des» și nu exclude Rodial. ✓
+- Caption IG propoziția 2 «Eu le am pe amândouă în trusă»: «le am pe amândouă» ← rd. 202 (Estée: «ador»), rd. 385 și 425 (le folosește). «în trusă» nu e cuvânt din notele ei; rezultă rezonabil din context (le folosește la machiaj; «trusa» e și în hook 4 și în caption TikTok al Fișei). Nu schimbă sensul și nu adaugă motiv/experiență (GRESELI 16 ✓). Observație, nu defect: dacă se vrea strict literal, «Eu le am pe amândouă» e suficient.
+- Faptul general (prop. 1) e separat de experiență (prop. 2) prin propoziții diferite, fără «eu» în faptul general. Verificat ca la MIXT (verificare.md §0): nicio explicație nu sună ca părerea ei și invers. ✓
+- Motivul pentru care folosește MAC mai des: nu apare nicăieri (nespus, rd. 425). ✓ Nicio experiență propusă, niciun marcaj `[EXPERIENȚĂ PROPUSĂ…]` rămas. ✓
+
+## 3. Nume produse, categorie, hashtag-uri, titlu TikTok
+- **Estée:** «ESTĒE LAUDER / Double Wear / Stay-in-Place Concealer / Correcteur anti-cernes» pe tub (poza ei `2026-10-02-estee-double-wear-concealer.jpg`, citită vizual acum); notele: rd. 202, 383. «Concealer» = cuvântul ei și al tubului. ✓
+- **MAC:** «MAC / STUDIO FIX / 24HR COLOUR CORRECTOR / CORRECTEUR COULEUR 24H», pagină «MAC Cosmetics Studio Fix 24HR Colour Corrector», «corector lichid», «culoare Pink 1,8 ml» (captura magazinului, citită vizual acum); rd. 425. «Anticearcăn roz» = cuvântul ei (rd. 385; decizia 25.10, `REGULI-COMUNE.md` §5). ✓ Nu e contradicție factuală blocantă: pagina spune «corector lichid», ea spune «anticearcăn»; termenul ei se păstrează, iar caption-ul nu mai afirmă nimic despre denumire.
+- **Titlu TikTok** «Concealerul Estée Lauder și anticearcănul roz MAC 🤍»: ambele nume corecte; categoriile identice cu poza și caption-ul. ✓
+- **Hashtag-uri IG** #anticearcan #concealer #EsteeLauder #MACCosmetics #MakeupRomania; **TikTok** #anticearcan #concealer #EsteeLauder #MACCosmetics: toate corespund produselor (brandul «MAC Cosmetics» e numele de pe pagină). ✓
+- Un singur cuvânt de categorie pentru ambele produse: nu (Estée = concealer, MAC = anticearcăn). ✓
+
+## 4. Coerența între texte
+Poză, caption IG, titlu + caption TikTok, alt text (A și B), hashtag-uri, prompturi A și B: aceleași nume, aceeași categorie pe produs, aceeași întrebare («Tu le folosești împreună sau doar pe unul?»); faptele din prop. 1 sunt identice IG/TikTok (IG are în plus teza «nu se înlocuiesc»). Alt text B: bluză gri-antracit cu decolteu pătrat, tuburi, text pe poză = prompt B. Niciun alt produs, număr sau categorie. ✓
+
+## 5. Tabel de acoperire
 | Element | Verificat | Termeni și nume găsite | Sursa (rând) |
 |---|---|---|---|
-| Titlu fișier + Fișa de surse (PASUL 0) | da | EXPERIENȚĂ; surse folosite/excluse/propuse: nu | notele rd. 382, 385, 425; tip potrivit |
-| Hook 1 (ales) | da | «Concealerul… cumpăr din nou», «anticearcănul roz… mai des» | rd. 382 (NORMAL = recumpără), rd. 385 |
-| Hook 2 (nealeas) | da | «Concealerul… cumpăr din nou nu e produsul… folosesc mai des» | rd. 382, 385 |
-| Hook 3 (nealeas) | da | «Estée Lauder Double Wear Stay-in-Place Concealer» | tub; rd. 383, 202 |
-| Hook 4 (nealeas) | da | «un concealer și un anticearcăn roz în trusa mea» | rd. 385; ea deține ambele (rd. 202, 425) |
-| Hook 5 (nealeas) | da | fără nume de categorie | rd. 382, 385 |
-| Hook 6 (nealeas) | da | «Cel roz de la MAC… Estée»; «câștigă» e ton, nu fapt | rd. 385, 425 |
-| Variantele a–d (text pe poză) | da | «concealer» (a, b, c, d); «anticearcăn roz» (a, b, d); «cel roz» (c, fără cuvânt de categorie) | rd. 385; terminologie REGULI-COMUNE §5 |
-| Text final pe poză (b), 2 rânduri | da | «Concealerul», «anticearcănul roz» | rd. 382, 385 |
-| Caption IG, propoziția 1 | da | «Estée Lauder Double Wear Stay-in-Place Concealer», «MAC Studio Fix 24HR Colour Corrector, nuanța Pink» | tub Estée; ambalaj și pagină MAC; rd. 425 |
-| Caption IG, propoziția 2 | da | «MAC îl numește «Colour Corrector», dar eu îi spun anticearcăn roz» | ambalaj MAC; rd. 385, 425 |
-| Caption IG, propoziția 3 (întrebare) | da | «produsul… cumperi din nou… folosești mai des decât pe acesta», fără fapt de produs | nu se aplică sursă; coerent cu poza |
-| Hashtag-uri IG (5) | da | #anticearcan #concealer #EsteeLauder #MACCosmetics #MakeupRomania; 5 = limita | coerent cu produsele |
-| TikTok, titlu | da | «Concealerul Estée Lauder», «anticearcănul roz MAC» | rd. 382, 385 |
-| TikTok, caption (2 propoziții) | da | numele complete identice cu IG; «nuanța Pink»; întrebarea identică cu IG | tub; rd. 425 |
-| TikTok, hashtag-uri (4) | da | #anticearcan #concealer #EsteeLauder #MACCosmetics; 4 = limita | coerent |
-| TikTok, sunet «Espresso» – Sabrina Carpenter | da | piesă reală (cunoștință generală); «nu e în log»: grep în `log.md` = 0 rezultate pentru Espresso/Sabrina/Lovely Day/Golden Hour | `log.md`; marcat [DE APROBAT] de ea |
-| Alt text (B și A) | da | «concealerul Estée Lauder Double Wear (tub transparent dreptunghiular, capac auriu-șampanie)», «anticearcănul roz MAC Studio Fix 24HR (tub transparent subțire, capac negru)», A: travertin | tub Estée (poză); captura MAC (capac negru, tub transparent, produs roz); prompt A și B |
-| Creștere IG (prima frază, «anticearcăn» în a doua) | da | aceleași nume | idem |
-| Prompt imagine A | da | «ESTĒE LAUDER», «Double Wear», «Stay-in-Place Concealer», «Correcteur anti-cernes»; «MAC», «STUDIO FIX», «24HR COLOUR CORRECTOR», «CORRECTEUR COULEUR 24H»; aplicator roz pal cu capac negru; fără preț | rd. 383; poza paginii MAC și poza tubului Estée, citite vizual |
-| Prompt imagine B + lista de control | da | aceleași texte de ambalaj; cutiile fără scris (nu se inventează); text pe poză = b | idem; 4 diacritice recalculate corect |
-| Lista frazelor la persoana I | da | «cumpăr din nou»; «mai des» | rd. 382, 385 |
-| Verificări / «Sfaturi/idei spuse» | da | coerent cu textul; vezi semnalele de mai jos | — |
+| Fișa de surse (PASUL 0) | da | EXPERIENȚĂ; sursă adăugată 27.10 = research [O] pentru faptele generale, cu rol declarat; surse excluse listate | `verificare.md` §0; vezi nota de tip mai jos |
+| Hook 1 (ales) | da | «Concealerul… cumpăr din nou», «anticearcănul roz… mai des» | `produse_incercate.md` rd. 382, 385 |
+| Hook 2 (nealeas) | da | «Concealerul pe care îl cumpăr din nou nu e produsul pe care îl folosesc mai des» | rd. 382, 385 |
+| Hook 3 (nealeas) | da | «Estée Lauder Double Wear Stay-in-Place Concealer» | tub; rd. 383 |
+| Hook 4 (nealeas) | da | «un concealer și un anticearcăn roz în trusa mea» | rd. 385, 425 |
+| Hook 5 (nealeas) | da | fără cuvânt de categorie | rd. 382, 385 |
+| Hook 6 (nealeas) | da | «Cel roz de la MAC câștigă la folosit, Estée la cumpărat din nou»; «câștigă» = ton | rd. 385, 425 |
+| Variante text pe poză a–d | da | «Un concealer»/«Concealerul», «anticearcănul roz», «pe cel roz» (c), «Concealerul Estée… anticearcănul roz MAC» (d) | rd. 382, 385 |
+| Text final pe poză (b, 2 rânduri) | da | «Concealerul îl cumpăr din nou, / anticearcănul roz îl folosesc mai des.» | rd. 382, 385 |
+| Caption IG, prop. 1 (fapte generale) | da | patru afirmații din §1 | research 27.10 rd. 15, 17, 21, 23, 27–28 |
+| Caption IG, prop. 2 | da | «Eu le am pe amândouă în trusă» | rd. 202, 385, 425 |
+| Caption IG, prop. 3 (întrebare) | da | fără fapt de produs | — |
+| Hashtag-uri IG (5) | da | 5 nume, corecte | rd. 425, tub |
+| Titlu TikTok | da | «Concealerul Estée Lauder», «anticearcănul roz MAC» | rd. 382, 385 |
+| Caption TikTok (2 prop.) | da | aceleași fapte ca IG prop. 1; aceeași întrebare | research 27.10 |
+| Hashtag-uri TikTok (4) | da | 4 nume, corecte | idem |
+| Sunet «Espresso» – Sabrina Carpenter | nu (decizia ei, [DE APROBAT]) | piesă; nu e fapt de produs | existența o verifică Andreea în aplicație |
+| Alt text (B și A) | da | «concealerul Estée Lauder Double Wear (tub transparent dreptunghiular, capac auriu-șampanie)», «anticearcănul roz MAC Studio Fix 24HR (tub transparent subțire, capac negru)»; A: travertin | pozele tuburilor (citite vizual); rd. 383; prompt A/B |
+| Creștere IG (prima frază) | da | «concealerul», «anticearcănul roz» | idem |
+| Prompt imagine A | da | texte de ambalaj: «ESTĒE LAUDER», «Double Wear», «Stay-in-Place Concealer», «Correcteur anti-cernes»; «MAC», «STUDIO FIX», «24HR COLOUR CORRECTOR», «CORRECTEUR COULEUR 24H»; aplicator roz pal cu capac negru | pozele de referință, citite vizual; rd. 383 |
+| Prompt imagine B + lista de control | da | aceleași texte; cutii fără scris; 4 diacritice (î, ă, ă, î) numărate corect | idem |
+| Lista frazelor la persoana I | da | vezi §2 | rd. 382, 385 |
+| Verificări / «Sfaturi/idei spuse» | da | coerente cu textul curent | — |
+Variantele nealese (hook 2–6, text a/c/d) raportate distinct: nicio greșeală de nume sau categorie.
 
-**Variante nealese (hook 2–6, text a/c/d):** nicio greșeală de nume sau categorie. Categoriile sunt peste tot Estée = concealer, MAC = anticearcăn, sau fără cuvânt de categorie.
+## 6. Date și evidență
+- Titlul «Vi 23.10»: 23.10.2026 e vineri ✓. `log.md` rd. 63: status «draft», NEPOSTAT, data nestabilită de ea ✓ (publicat vs draft corespunde).
+- Rd. 63 din `log.md` e învechit față de fișier (nu e defect de conținut; de actualizat de orchestrator): întrebarea înregistrată e cea veche («Care e produsul pe care îl cumperi din nou…»), iar «Sfaturi/idei spuse» nu conține ideile caption-ului nou (roluri concealer/anticearcăn, ordine de aplicare). Rd. 96 din fișierul de conținut spune încă «verificator-fapte (27.10): CORECT… rulat înainte de reformularea primei propoziții»; acest raport îl înlocuiește.
 
-## Coerența între texte
-Numele, nuanța și cuvintele de categorie sunt identice în poză, IG, titlul și captionul TikTok, alt text și hashtag-uri. Nu există altă categorie, alt număr sau alt produs. Estée = «concealer» peste tot. MAC = «anticearcăn (roz)» peste tot, iar în IG explicat prin «MAC îl numește Colour Corrector». Niciun cuvânt de categorie nu e folosit pentru ambele produse.
+## 7. Cele 3 reguli noi (`verificare.md` §1) și restul
+- Fără afirmații medicale: ✓ (niciuna; efectul e descris ca rol cosmetic, cu «de obicei»).
+- Ingrediente/texturi/beneficii plauzibile și cu susținere: ✓ (niciun ingredient/textură; beneficiile = cele 4 afirmații din §1, [O] + cunoștință generală).
+- «De verificat» = NEVERIFICAT: aplicat; nu am trecut ca «bun» nimic fără sursă. Singurul nivel redus de dovadă (lipsa [F]) e declarat sus.
+- Prețuri/cifre: niciun preț sau cifră în text (90/72 RON excluse; «24HR» e din numele produsului). ✓
+- Expertiză: textul nu pretinde autoritate profesională («ca makeup artist» etc.). ✓
 
-## Afirmații despre Andreea
-- «Concealerul îl cumpăr din nou»: rd. 382 («NORMAL» = îl recumpără). ✓
-- «anticearcănul roz îl folosesc mai des»: rd. 385 («Estée nu îl folosește mereu — mai des folosește un anticearcăn roz MAC sau Rodial Banana»). Textul compară MAC cu Estée, ca nota. Nu spune «cel mai des» și nu exclude Rodial. ✓
-- Motivul pentru MAC: nu apare nicăieri, ca în notă (rd. 425: nespus). ✓
-- Nicio experiență propusă; niciun marcaj `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` în text. ✓
+## 8. Semnale pentru orchestrator (nu sunt defecte de fapte; nu cer clarificare)
+1. **Tip:** Fișa spune EXPERIENȚĂ, dar caption-ul conține o parte explicativă (research). E separată pe propoziții și are rolul declarat în Fișă, deci verificarea de tip MIXT a trecut; nu e defect. Dacă vrea consecvență, Fișa poate spune «EXPERIENȚĂ (cu fapte generale în caption, [O])».
+2. **Repetarea ideilor (nu e rolul meu, pentru `paznic-reguli`):** `log.md` rd. 81 are postarea TikTok «Ordinea produselor» (23.10, 8 slide-uri). Propoziția «se pune de obicei înaintea concealerului» e un sfat de ordine de aplicare. Poate cere compararea pe idei cu ultimele 7 postări (CLAUDE.md, «Nu repeta…»).
+3. **Imaginea:** generată cu textul vechi; trebuie regenerată cu textul curent, apoi `verificator-imagini` mărit (în prima generare «24HR» a ieșit «24IIR»). Nu e verificare de fapte de text.
+4. `context/haine_folosite.md` rd. 34 (din raportul anterior, neredeschis acum) ar avea «Anticearcăn Estée vs MAC»; cuvânt respins pentru Estée în registru, nu în text. Neverificat de mine acum; de ochit la ocazie.
 
-## Cele 3 reguli noi (`verificare.md` §1)
-- Afirmații medicale: niciuna. ✓
-- Ingrediente/texturi/beneficii: niciunul menționat în text. Calitățile lui Estée (nu crapă etc.) sunt scoase. ✓
-- «De verificat» = NEVERIFICAT: niciun fapt rămas așa în text. ✓
-- Prețuri și cifre: niciun preț sau cifră în text. Cele 90/72 RON sunt excluse, iar promptul interzice explicit prețul. Singura cifră e «24HR», din numele produsului. ✓
-
-## Semnale pentru orchestrator (nu defecte; nu cer clarificare nouă)
-1. **Tensiune factuală de terminologie, deja decisă de Andreea (25.10).** Pagina magazinului numește MAC «corector lichid» (rd. 425 + captura), iar marca «Colour Corrector». Research §4 notează [H] că «anticearcăn» ar fi inexact pentru MAC. Ea îl numește «anticearcăn roz» (rd. 385). Conform `REGULI-COMUNE.md` §5 termenul ei se păstrează, iar ambalajul și pagina verifică doar faptele. Caption-ul IG spune deschis «MAC îl numește Colour Corrector, dar eu îi spun anticearcăn». Poza, titlul TikTok și captionul TikTok folosesc «anticearcănul roz» direct, ca termen al ei, fără acest «eu îi spun». Nu e o afirmație falsă din text și nu o declar NEVERIFICAT. Orchestratorul poate menționa asta când îi prezintă Andreei varianta finală, dacă vrea.
-2. **Rânduri vechi în fișiere de evidență (nu în conținutul livrat):**
-   - `outputs/log.md` rd. 63: întrebarea înregistrată e cea veche («Tu ai un produs pe care îl cumperi mereu…»). Starea imaginii se contrazice în același rând: «Varianta A cu text nou… verificată» vs. «Varianta B generată 25.10, text VECHI, de regenerat». Fișierul de conținut (rd. 94) spune clar că imaginea are textul VECHI și trebuie regenerată. Statusul «draft / NEPOSTAT / data nestabilită de ea» e coerent cu fișierul. Rândul din log trebuie actualizat de orchestrator.
-   - `context/haine_folosite.md` rd. 34 spune «Anticearcăn Estée vs MAC»: cuvântul «anticearcăn» pentru Estée e cuvântul respins (§5). E în registru, nu în text; de corectat la ocazie.
-   - În fișierul de conținut, secțiunea «Verificări făcute de mine» (rd. 90) conține încă «verificator-fapte: … verificare incompletă». Această linie se înlocuiește cu raportul de față.
-3. **Pentru imaginea regenerată (nu e fapt de text; îl face `verificator-imagini`):** pe tubul MAC din prima generare «24HR» a ieșit «24IIR» (rd. 94, ea: «lasă așa»). Pe tubul Estée litera e «ESTĒE» (cu bară), după nota rd. 383.
-
-## Reguli verificate
-- PASUL 0 (Fișa de surse: tip, surse folosite/excluse, corespondența cu tipul): ✓
-- Produse, nuanțe, ortografie (Estée Lauder, Double Wear, Stay-in-Place, MAC, Studio Fix 24HR Colour Corrector, Pink): ✓
-- Terminologie `REGULI-COMUNE.md` §5: Estée = «concealer» (notele rd. 382/202 și tubul), MAC = «anticearcăn» (rd. 385): ✓
-- Un cuvânt de categorie al agentului, absent din notele ei: niciunul: ✓
-- Numere/totaluri: nu există totaluri; 5 și 4 hashtag-uri corespund; 3 propoziții IG, 2 TikTok: ✓
+## Reguli verificate (✓/✗)
+- PASUL 0 (Fișa, tip, surse potrivite tipului, surse excluse): ✓
+- Produse, nuanță, ortografie (Estée Lauder, Double Wear, Stay-in-Place, MAC, Studio Fix 24HR Colour Corrector, Pink): ✓
+- Terminologie `REGULI-COMUNE.md` §5 (Estée = concealer, MAC = anticearcăn; niciun cuvânt de categorie pus de agent): ✓
+- Numere/totaluri: nu există totaluri; 5 și 4 hashtag-uri, 3 prop. IG, 2 prop. TikTok corespund: ✓
 - Afirmații despre Andreea față de `knowledge/`: ✓
-- Coerență între texte: ✓
-- Fapte despre produse: nicio afirmație de efect sau ingredient: ✓ (nu se aplică în rest)
-- Date: titlul «Vi 23.10» = vineri (01.10 = joi, `produse_incercate.md`/log); statusul draft/NEPOSTAT corespunde `log.md`: ✓ (rd. 63 stale, vezi mai sus)
+- Fapte generale cu sursă: ✓ ([O] + cunoștință generală, nu [F])
+- Coerența între texte: ✓
+- Date, publicat vs draft: ✓
 - Cele 3 reguli noi: ✓
-- Excepția permanentă 21–22.10: nicio experiență propusă, niciun marcaj rămas: ✓
-- Prețuri/produse/cifre/medical interzise: ✓ (niciuna)
-- Recitirea frază cu frază (GRESELI 4): ✓ (poză; IG, 3 propoziții; titlu și caption TikTok)
-- Nu rescriu, nu judec stilul/formatul: ✓
-- BLOCANT / CONFLICT REGULI: nu există.
+- Excepția permanentă 21–22.10: ✓ (nicio experiență propusă, niciun marcaj)
+- Prețuri/produse/cifre/medical interzise: ✓
+- Tabel de acoperire complet: ✓
+- Recitirea frază cu frază înainte de verdict (GRESELI 4): ✓ (poză; IG 3 propoziții; titlu și caption TikTok)
+- BLOCANT / CONFLICT REGULI: niciunul.
 
 ## Fișiere citite
-- **Integral:** `GRESELI-CARE-NU-SE-REPETA.md`, `REGULI-COMUNE.md`, fișa `verificator-fapte.md`, `context/instagram_brand_strategy_profile.md`, `knowledge/produse_incercate.md` (în bucăți, rd. 1–426), fișierul de conținut, `…logica.md`, raportul research `2026-10-25-research-estee-concealer-mac-corector.md`.
-- **Secțiuni:** `verificare.md` §0 și §1; `orchestrator.md` «Rapoarte de verificare și executanți»; `CLAUDE.md` «Reguli de conținut» și «Echipa ca agenți separați» (primit integral în context).
-- **Verificate vizual:** poza tubului Estée (`2026-10-02-estee-double-wear-concealer.jpg`) și captura paginii MAC (`mac-studio-fix-24hr-colour-corrector-pink-pagina-magazin.jpg`).
-- **Căutări țintite (Grep, nu citire integrală):** `log.md` (rd. 63, Espresso/Sabrina), `haine_folosite.md` (rd. 34).
-- **Citit în plus:** nimic în afara listei, în afară de cele două poze de ambalaj și căutările de mai sus.
-- **NU am citit:** `preferinte.md` (nu am căutat o aprobare: nicio experiență propusă; decizia 25.10 e atestată în `REGULI-COMUNE.md` §5 și în Fișă), `despre_mine.md`, `analiza_ten.md`, `profilul_meu.md` (nicio afirmație despre viața/ten a ei care să o ceară), `log.md` integral, alte fișiere din `outputs/postari/` (instrucțiunea orchestratorului). Aceste lipsuri nu afectează verdictul: toate afirmațiile despre ea sunt acoperite de `produse_incercate.md`.
-- **Limită declarată:** paginile oficiale MAC/Estée nu au putut fi deschise de `research` (doar rezumate [O]). Pentru cele două denumiri am folosit ambalajul din poze și captura de magazin, nu rezumatele. Prin urmare «MAC îl numește Colour Corrector» are sursă primară în repo.
+- **Integral:** `GRESELI-CARE-NU-SE-REPETA.md`; `REGULI-COMUNE.md`; fișa (din prompt); `context/instagram_brand_strategy_profile.md`; fișierul de conținut `outputs/postari/2026-10-23-anticearcan-mac.md`; `…logica.md` (corector-logica, CLAR); raportul research `outputs/rapoarte/2026-10-27-research-corector-roz-vs-concealer.md`; `knowledge/produse_incercate.md` (rd. 1–425, în bucăți).
+- **Secțiuni:** `verificare.md` §0 și §1; `orchestrator.md` «Rapoarte de verificare și executanți»; `CLAUDE.md` «Reguli de conținut» și «Echipa ca agenți separați» (primit în context).
+- **Vizual:** captura MAC (`knowledge/poze/mac-studio-fix-24hr-colour-corrector-pink-pagina-magazin.jpg`) și poza tubului Estée (`knowledge/poze/2026-10-02-estee-double-wear-concealer.jpg`).
+- **Doar căutări țintite / un rând:** `outputs/log.md` rd. 63 și căutări (nu integral).
+- **NU am citit:** `context/preferinte.md` (nicio aprobare de căutat: nicio experiență propusă), `despre_mine.md`, `analiza_ten.md`, `profilul_meu.md` (nicio afirmație despre viața/tenul ei care să le ceară), raportul research din 25.10 (nu era în cerere; numele MAC/Estée le-am verificat pe ambalaj), alte fișiere din `outputs/postari/` (cerere). Aceste lipsuri nu schimbă verdictul.
+- **Limite (aceeași concluzie ca la verdict):** paginile oficiale/retailer nu au fost deschise de nimeni (research 27.10: [O] din rezumate; eu nu am web). Faptele generale sunt CORECTE ca [O] + cunoștință generală, nu confirmate pe pagină.
