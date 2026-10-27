@@ -1,19 +1,22 @@
-# Parafraza corector-logica (reverificare 27.10) — postarea «concealer Estée / anticearcăn MAC»
-Scrisă din ecrane, ÎNAINTE de a deschide rapoartele evaluatorului. Citit fiecare element singur, ca de o cititoare care nu o cunoaște pe Andreea.
+# Parafraza corectorului de logică — postarea «concealer Estée / anticearcăn MAC» (versiunea 27.10)
 
-## Ecran 1 — poza (singurul text de pe imagine)
-Text: «Concealerul îl cumpăr din nou, / anticearcănul roz îl folosesc mai des.»
-Ce înțeleg: autoarea are două produse. Pe primul, concealerul, îl cumpără din nou când se termină. Pe al doilea, anticearcănul roz, îl folosește mai des (decât pe concealer, fiindcă propoziția le pune față în față). Nu spune de ce și nu spune că nu l-ar cumpăra și pe al doilea. Cele două afirmații sunt pe axe diferite (recumpărare / frecvență), dar fiecare e clară. Nu am descrierea imaginii în fișierul de ecrane, deci cine e „concealerul” și cine „anticearcănul roz” pe poză (care tub) nu se poate confirma din text: NEVERIFICAT la punctul 6.
+> Scrisă din fișierul de ecrane și Fișa de surse, ÎNAINTE de deschiderea rapoartelor `evaluator-romana`. Nu se modifică după citirea lor (corecturile, dacă există, merg în raport, cu mențiunea «după raportul evaluatorului»).
 
-## Ecran 2 — caption Instagram
-Text: numește cele două produse din poză (Estée Lauder Double Wear Stay-in-Place Concealer; MAC Studio Fix 24HR Colour Corrector, nuanța Pink). Spune că MAC îl numește «Colour Corrector», dar ea îi spune anticearcăn roz. Apoi întreabă: «Care e produsul pe care îl cumperi din nou și care e cel pe care îl folosești mai des decât pe acesta?»
-Ce înțeleg: mi se cere să dau două nume: produsul pe care îl cumpăr din nou și un alt produs pe care îl folosesc mai des decât pe primul. «Acesta» = «produsul pe care îl cumperi din nou», singurul substantiv întreg din propoziție la care se poate lega comparația; «cel» e subiectul comparației, deci nu poate fi și termenul ei. «îl» din «MAC îl numește» = produsul MAC. Se răspunde cu două cuvinte («X și Y»). Oglindește poza: recumpărat / folosit mai des decât acela.
+## Ecran 1 — poza (text exact: «Concealerul îl cumpăr din nou, / anticearcănul roz îl folosesc mai des.»)
+Parafraza unui străin: femeia spune despre două produse de machiaj: concealerul e cel pe care îl ia din nou când se termină; anticearcănul roz e cel pe care îl folosește mai des (față de concealer, înțeleg din construcția în oglindă). Nu spune de ce și nu spune dacă pe cel roz îl cumpără din nou. Se înțelege singură; „mai des” se compară firesc cu concealerul din primul rând.
 
-## Ecran 3 — TikTok (titlu, caption)
-Titlu: «Concealerul Estée Lauder și anticearcănul roz MAC 🤍» = cele două produse, clar.
-Caption: «Din trusa mea: [cele două produse, cu nume]. Care e produsul pe care îl cumperi din nou și care e cel pe care îl folosești mai des decât pe acesta?»
-Ce înțeleg: aceeași întrebare ca la IG. «Acesta» = «produsul pe care îl cumperi din nou», din aceeași propoziție. Singur, fără caption IG: se înțelege.
+## Ecran 2 — caption IG
+Parafraza: cele două produse fac lucruri diferite, așa că unul nu îl poate înlocui pe celălalt: concealerul acoperă; cel roz anulează „o nuanță de pe piele” (nu știu care nuanță și ce înseamnă asta concret) și, de obicei, se pune înaintea concealerului. Ea le are pe amândouă în trusă. Pe mine mă întreabă dacă le folosesc împreună sau doar unul.
+Ce nu e clar fără să ghicesc: „neutralizează o nuanță de pe piele” — „nuanță” îmi sună a nuanță de fond de ten; nu știu ce culoare/tentă anulează.
+Legătura cu poza: caption-ul nu repetă poza, aduce diferența dintre produse; „Eu le am pe amândouă în trusă” decurge din „nu se înlocuiesc”; întrebarea decurge din ordine („se pune înaintea”) și din „amândouă”.
+
+## Ecran 3 — TikTok (titlu + caption)
+Titlu: Concealerul Estée Lauder și anticearcănul roz MAC 🤍 — se înțelege (numește produsele și mărcile).
+Caption, parafraza: concealerul acoperă; cel roz anulează „o nuanță de pe piele” și se pune de obicei înaintea „lui”. „Lui” = al concealerului, deduc din sens, dar subiectul propoziției e anticearcănul, deci pronumele se poate citi și ca „înaintea lui însuși”. Întrebarea se înțelege.
 
 ## Testul rezumatului (3 propoziții)
-Teză: din trusa ei, un concealer și un anticearcăn roz sunt produsele de care vorbește. Motiv: pe primul îl cumpără din nou, pe al doilea îl folosește mai des. Concluzie/cerere: tu care ai, ca perechi, produsul de recumpărat și cel folosit mai des decât acela?
-Nu există verdict sau concluzie în afara acestei perechi de observații; fiecare e justificată de propoziția ei din poză.
+1. Teza: concealerul și anticearcănul roz nu se înlocuiesc unul pe altul.
+2. Motivul: concealerul acoperă, iar anticearcănul roz anulează o nuanță de pe piele și se pune de obicei primul.
+3. Concluzia: ea le ține pe amândouă în trusă (cu cel roz folosit mai des, cel cu concealer recumpărat) și o întreabă pe cititoare cum le folosește.
+
+Propoziția-motiv pentru verdictul „nu se înlocuiesc”: «concealerul acoperă, iar anticearcănul roz neutralizează o nuanță de pe piele și se pune de obicei înaintea concealerului». Pentru „Eu le am pe amândouă în trusă”: aceeași propoziție (roluri diferite → ține ambele). Pentru întrebare: «se pune de obicei înaintea concealerului» (→ „împreună”) și «le am pe amândouă» (→ „doar pe unul”).
