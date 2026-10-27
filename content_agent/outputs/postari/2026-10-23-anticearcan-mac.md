@@ -33,14 +33,15 @@ Rând 1: **Concealerul îl cumpăr din nou,**
 Rând 2: **anticearcănul roz îl folosesc mai des.**
 
 ## Caption Instagram — REscris 27.10 (Andreea: «Nu are logică»); 3 variante, A = RECOMANDATĂ (aleasă mai jos)
-**A (3 propoziții, ALEASĂ):** Astea sunt cele două din trusa mea: concealerul Estée Lauder Double Wear Stay-in-Place și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Sunt două produse la care mă întorc, doar că în feluri diferite. Tu ce produs de make-up cumperi din nou?
+Andreea (27.10): «Nu trebuie să descri ce e în poză.» Variantele de mai sus (A/B/C vechi, care enumerau produsele) sunt ÎNLOCUITE; numele complete sunt pe tuburi și în hashtag-uri. Caption-ul aduce doar o legătură scurtă și întrebarea.
+**A (2 propoziții, ALEASĂ):** Concealer sau anticearcăn, la mine au locuri diferite în trusă. Tu ce concealer sau anticearcăn cumperi din nou?
 
-**B (2 propoziții):** Din trusa mea, cele din poză: concealerul Estée Lauder Double Wear Stay-in-Place și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Tu ce produs de make-up folosești cel mai des?
+**B (1 propoziție):** Tu ce concealer sau anticearcăn cumperi din nou?
 
-**C (3 propoziții):** În poză țin concealerul Estée Lauder Double Wear Stay-in-Place și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Mă întorc la amândouă, dar nu în același fel. Tu ai un produs de make-up pe care l-ai cumpărat deja de mai multe ori?
+**C (1 propoziție):** Concealer sau anticearcăn, pe care îl iei tu cel mai des în mână?
 
 **Text final IG (= A):**
-Astea sunt cele două din trusa mea: concealerul Estée Lauder Double Wear Stay-in-Place și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Sunt două produse la care mă întorc, doar că în feluri diferite. Tu ce produs de make-up cumperi din nou?
+Concealer sau anticearcăn, la mine au locuri diferite în trusă. Tu ce concealer sau anticearcăn cumperi din nou?
 
 Hashtag-uri (5, limita): #anticearcan #concealer #EsteeLauder #MACCosmetics #MakeupRomania (#concealer a luat locul lui #BeautyFavorites, ca să nu depășească 5)
 
@@ -48,13 +49,13 @@ Fără frază de trimitere (opțională). Emoji: 0.
 
 ## Varianta TikTok (aceeași poză, photo mode)
 - **Titlu:** Concealerul Estée Lauder și anticearcănul roz MAC 🤍 (formulare diferită de textul de pe poză)
-- **Caption (2 propoziții, întrebarea inclusă; rescris 27.10, aceeași întrebare ca la IG A):** Din trusa mea: concealerul Estée Lauder Double Wear Stay-in-Place și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Tu ce produs de make-up cumperi din nou?
+- **Caption (2 propoziții, întrebarea inclusă; rescris 27.10, aceeași întrebare ca la IG A):** Concealer sau anticearcăn, la mine au locuri diferite în trusă. Tu ce concealer sau anticearcăn cumperi din nou?
 - **Hashtag-uri (4, limita):** #anticearcan #concealer #EsteeLauder #MACCosmetics (#MakeupRomania scos pentru #concealer, ca să rămână 4)
 - **Sunet:** «Espresso» – Sabrina Carpenter **[DE APROBAT]** (existența o verifică Andreea în aplicație; volum mic; alternativă: sunet original). Nu e «Lovely Day» sau «Golden Hour»; nu e în niciun rând din log.
 - Fără comentariu fixat.
 
 ## Creștere Instagram
-- Prima frază din caption (rescris 27.10): conține «concealerul Estée Lauder Double Wear Stay-in-Place» și «anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink».
+- Prima frază din caption (rescris 27.10): conține «concealer» și «anticearcăn» (cuvintele de căutare); numele complete ale produselor sunt pe tuburi și în hashtag-uri (#EsteeLauder, #MACCosmetics).
 - **Alt text (imagine, Varianta B):** O femeie blondă cu părul lung ondulat, într-o bluză gri-antracit cu decolteu pătrat, ține în câte o mână concealerul Estée Lauder Double Wear (tub transparent dreptunghiular cu capac auriu-șampanie) și anticearcănul roz MAC Studio Fix 24HR (tub transparent subțire cu capac negru), în fața unui fundal cald roz-bej, cu satin șampanie și două cutii simple în prim-plan; în treimea de sus, textul «Concealerul îl cumpăr din nou, anticearcănul roz îl folosesc mai des.» (pe două rânduri). (Alt text pentru Varianta A, fără persoană: două tuburi pe un blat de travertin deschis, aceleași produse, același text.)
 
 ## Prompt de imagine (pentru ChatGPT; conversație NOUĂ; metoda B, `reguli_imagini.md` §2B; o singură imagine, 4:5)
