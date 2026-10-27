@@ -32,8 +32,15 @@ O singură propoziție, așezată pe două rânduri doar ca aspect în pagină:
 Rând 1: **Concealerul îl cumpăr din nou,**
 Rând 2: **anticearcănul roz îl folosesc mai des.**
 
-## Caption Instagram (3 propoziții)
-Astea două sunt din trusa mea: Estée Lauder Double Wear Stay-in-Place Concealer și MAC Studio Fix 24HR Colour Corrector, nuanța Pink. MAC îl numește «Colour Corrector», dar eu îi spun anticearcăn roz. Care e produsul pe care îl cumperi din nou și care e cel pe care îl folosești mai des decât pe acesta?
+## Caption Instagram — REscris 27.10 (Andreea: «Nu are logică»); 3 variante, A = RECOMANDATĂ (aleasă mai jos)
+**A (3 propoziții, ALEASĂ):** Astea sunt cele două din trusa mea: concealerul Estée Lauder Double Wear Stay-in-Place și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Sunt două produse la care mă întorc, doar că în feluri diferite. Tu ce produs de make-up cumperi din nou?
+
+**B (2 propoziții):** Din trusa mea, cele din poză: concealerul Estée Lauder Double Wear Stay-in-Place și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Tu ce produs de make-up folosești cel mai des?
+
+**C (3 propoziții):** În poză țin concealerul Estée Lauder Double Wear Stay-in-Place și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Mă întorc la amândouă, dar nu în același fel. Tu ai un produs de make-up pe care l-ai cumpărat deja de mai multe ori?
+
+**Text final IG (= A):**
+Astea sunt cele două din trusa mea: concealerul Estée Lauder Double Wear Stay-in-Place și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Sunt două produse la care mă întorc, doar că în feluri diferite. Tu ce produs de make-up cumperi din nou?
 
 Hashtag-uri (5, limita): #anticearcan #concealer #EsteeLauder #MACCosmetics #MakeupRomania (#concealer a luat locul lui #BeautyFavorites, ca să nu depășească 5)
 
@@ -41,13 +48,13 @@ Fără frază de trimitere (opțională). Emoji: 0.
 
 ## Varianta TikTok (aceeași poză, photo mode)
 - **Titlu:** Concealerul Estée Lauder și anticearcănul roz MAC 🤍 (formulare diferită de textul de pe poză)
-- **Caption (2 propoziții, întrebarea inclusă):** Din trusa mea: Estée Lauder Double Wear Stay-in-Place Concealer și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Care e produsul pe care îl cumperi din nou și care e cel pe care îl folosești mai des decât pe acesta?
+- **Caption (2 propoziții, întrebarea inclusă; rescris 27.10, aceeași întrebare ca la IG A):** Din trusa mea: concealerul Estée Lauder Double Wear Stay-in-Place și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Tu ce produs de make-up cumperi din nou?
 - **Hashtag-uri (4, limita):** #anticearcan #concealer #EsteeLauder #MACCosmetics (#MakeupRomania scos pentru #concealer, ca să rămână 4)
 - **Sunet:** «Espresso» – Sabrina Carpenter **[DE APROBAT]** (existența o verifică Andreea în aplicație; volum mic; alternativă: sunet original). Nu e «Lovely Day» sau «Golden Hour»; nu e în niciun rând din log.
 - Fără comentariu fixat.
 
 ## Creștere Instagram
-- Prima frază din caption: conține numele complet «Estée Lauder Double Wear Stay-in-Place Concealer» și MAC Studio Fix 24HR; «anticearcăn» (cuvânt de căutare) în a doua, pentru MAC.
+- Prima frază din caption (rescris 27.10): conține «concealerul Estée Lauder Double Wear Stay-in-Place» și «anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink».
 - **Alt text (imagine, Varianta B):** O femeie blondă cu părul lung ondulat, într-o bluză gri-antracit cu decolteu pătrat, ține în câte o mână concealerul Estée Lauder Double Wear (tub transparent dreptunghiular cu capac auriu-șampanie) și anticearcănul roz MAC Studio Fix 24HR (tub transparent subțire cu capac negru), în fața unui fundal cald roz-bej, cu satin șampanie și două cutii simple în prim-plan; în treimea de sus, textul «Concealerul îl cumpăr din nou, anticearcănul roz îl folosesc mai des.» (pe două rânduri). (Alt text pentru Varianta A, fără persoană: două tuburi pe un blat de travertin deschis, aceleași produse, același text.)
 
 ## Prompt de imagine (pentru ChatGPT; conversație NOUĂ; metoda B, `reguli_imagini.md` §2B; o singură imagine, 4:5)
@@ -95,6 +102,7 @@ Sfaturi/idei spuse (Varianta B): aceleași ca la Varianta A; nicio idee nouă.
 - **Reparație 27.10 (corector-logica, NECLAR):** (1) întrebarea finală, IG și TikTok: «mereu» → «din nou», formulată ca „care… și care…” (cere două nume); (2) IG propoziția 2: «Pe tubul MAC scrie «Colour Corrector», iar eu îi spun anticearcăn roz.» → «MAC îl numește «Colour Corrector», dar eu îi spun anticearcăn roz.» (referința clară, fără afirmație despre tub). Nimic nou ca fapt/motiv. Textul pe poză și titlul TikTok neschimbate.
 - **Reparație a doua 27.10 (evaluator-romana etapa 1, DE REPARAT: «mai des» fără termen de comparație):** întrebarea IG și TikTok: «…și care e cel pe care îl folosești mai des?» → «…și care e cel pe care îl folosești mai des decât pe acesta?». Păstrează «din nou» / «mai des» (cerința corector-logica: oglindește poza, cere două produse) și nu devine superlativ («cel mai des», propunerea evaluatorului, ar fi schimbat sensul de pe poză: mai des decât celălalt, nu mai des decât toate). Reverificare cerută: evaluator-romana (naturalețea lui «decât pe acesta») și corector-logica.
 - **Reparație 27.10 (paznic-reguli ✗-1, ton):** doar prima propoziție din caption IG, povestită în loc de etichetă: «Cele două produse din poză sunt …» → «Astea două sunt din trusa mea: …» (aceleași nume de produse; „din trusa mea” e deja în caption-ul TikTok și în notele ei că le are; niciun fapt nou). Restul caption-ului neschimbat. Verificatorii au rulat pe versiunea de dinainte de această propoziție; decide orchestratorul dacă reface lanțul.
+- **Rescriere 27.10 (Andreea: «Nu îmi place descrierea la Instagram. Nu are logică.»):** caption IG (varianta A) și TikTok: nume → ce leagă produsele («mă întorc la ele, în feluri diferite») → întrebare simplă cu un singur răspuns. Andreea (27.10): «De ce ar interesa pe cineva că eu numesc pe MAC anticearcăn?», deci nicio propoziție despre terminologie în caption (verificat: în A, B, C și TikTok «anticearcăn» apare doar ca nume firesc al produsului). Scoase: explicația «Colour Corrector / îi spun anticearcăn» și întrebarea cu două nume. Frazele la persoana I noi: «Sunt două produse la care mă întorc, doar că în feluri diferite» ← notele 02.10 + 20.10 (le folosește pe amândouă: unul recumpărat, celălalt mai des; fără motiv nou). Lanțul de verificatori rulat pe textul vechi; decide orchestratorul dacă îl reface.
 - Caption IG și TikTok rescrise 25.10 (GRESELI 22): nu mai repetă cele două afirmații de pe poză; aduc numele complete ale produselor, iar la IG și cum le spune ea MAC-ului; întrebarea finală neschimbată.
 
 Sfaturi/idei spuse: cumpăr din nou vs folosesc mai des; Estée Double Wear (concealer); anticearcăn roz MAC Studio Fix; întrebare «produsul pe care îl cumperi din nou / cel pe care îl folosești mai des» (fără sebum/hidratare/crăpare).
