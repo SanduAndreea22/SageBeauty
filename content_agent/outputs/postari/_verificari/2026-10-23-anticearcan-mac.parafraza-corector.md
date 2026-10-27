@@ -1,28 +1,19 @@
-# Parafraza corectorului de logică — postarea «concealer Estée / anticearcăn MAC» (REVERIFICARE, versiunea reparată 27.10)
+# Parafraza corector-logica (reverificare 27.10) — postarea «concealer Estée / anticearcăn MAC»
+Scrisă din ecrane, ÎNAINTE de a deschide rapoartele evaluatorului. Citit fiecare element singur, ca de o cititoare care nu o cunoaște pe Andreea.
 
-Salvată ÎNAINTE de a re-deschide `.evaluator.md` / `.fidelitate.md`. Surse citite pentru ea: fișierul cu ecrane (reparat) și Fișa de surse. Fiecare element citit singur, ca de un străin care nu o cunoaște pe Andreea.
-
-## Ecran 1 — poza (text pe două rânduri)
+## Ecran 1 — poza (singurul text de pe imagine)
 Text: «Concealerul îl cumpăr din nou, / anticearcănul roz îl folosesc mai des.»
-Ce am înțeles: are două produse. Pe primul (concealerul) îl cumpără din nou. Al doilea (un anticearcăn roz) îl folosește mai des decât pe primul («mai des decât concealerul», singurul alt produs din frază). Fără motiv spus, și nu pretinde că îl spune. Două fapte diferite, fără contradicție sau repetare. Mărcile nu se văd din text (le spune caption-ul).
+Ce înțeleg: autoarea are două produse. Pe primul, concealerul, îl cumpără din nou când se termină. Pe al doilea, anticearcănul roz, îl folosește mai des (decât pe concealer, fiindcă propoziția le pune față în față). Nu spune de ce și nu spune că nu l-ar cumpăra și pe al doilea. Cele două afirmații sunt pe axe diferite (recumpărare / frecvență), dar fiecare e clară. Nu am descrierea imaginii în fișierul de ecrane, deci cine e „concealerul” și cine „anticearcănul roz” pe poză (care tub) nu se poate confirma din text: NEVERIFICAT la punctul 6.
 
 ## Ecran 2 — caption Instagram
-Text: «Cele două produse din poză sunt Estée Lauder Double Wear Stay-in-Place Concealer și MAC Studio Fix 24HR Colour Corrector, nuanța Pink. MAC îl numește «Colour Corrector», dar eu îi spun anticearcăn roz. Care e produsul pe care îl cumperi din nou și care e cel pe care îl folosești mai des?»
-Ce am înțeles: primul produs din poză e concealerul Estée Lauder, al doilea e cel de la MAC, nuanța Pink. Marca MAC îl numește «Colour Corrector», dar ea îi spune anticearcăn roz (deci «anticearcănul roz» din poză = produsul MAC; «îl»/«îi» = produsul MAC, singurul de la MAC). Apoi mă întreabă care e produsul meu pe care îl cumpăr din nou și care e cel pe care îl folosesc mai des. Răspund cu două nume (pot fi aceleași două ca ale ei sau altele); se oglindește cu poza: «din nou» = «din nou», «mai des» = «mai des», cu al doilea produs opus primului, ca pe poză.
-Observație: a doua propoziție repetă parțial numele din prima («Colour Corrector»), dar adaugă ce lipsea: contrastul dintre numele mărcii și cuvântul ei. Nu e repetare goală.
+Text: numește cele două produse din poză (Estée Lauder Double Wear Stay-in-Place Concealer; MAC Studio Fix 24HR Colour Corrector, nuanța Pink). Spune că MAC îl numește «Colour Corrector», dar ea îi spune anticearcăn roz. Apoi întreabă: «Care e produsul pe care îl cumperi din nou și care e cel pe care îl folosești mai des decât pe acesta?»
+Ce înțeleg: mi se cere să dau două nume: produsul pe care îl cumpăr din nou și un alt produs pe care îl folosesc mai des decât pe primul. «Acesta» = «produsul pe care îl cumperi din nou», singurul substantiv întreg din propoziție la care se poate lega comparația; «cel» e subiectul comparației, deci nu poate fi și termenul ei. «îl» din «MAC îl numește» = produsul MAC. Se răspunde cu două cuvinte («X și Y»). Oglindește poza: recumpărat / folosit mai des decât acela.
 
-## Ecran 3 — titlu TikTok
-Text: «Concealerul Estée Lauder și anticearcănul roz MAC 🤍»
-Ce am înțeles: despre două produse, concealerul Estée Lauder și anticearcănul roz MAC. Se înțelege singur.
+## Ecran 3 — TikTok (titlu, caption)
+Titlu: «Concealerul Estée Lauder și anticearcănul roz MAC 🤍» = cele două produse, clar.
+Caption: «Din trusa mea: [cele două produse, cu nume]. Care e produsul pe care îl cumperi din nou și care e cel pe care îl folosești mai des decât pe acesta?»
+Ce înțeleg: aceeași întrebare ca la IG. «Acesta» = «produsul pe care îl cumperi din nou», din aceeași propoziție. Singur, fără caption IG: se înțelege.
 
-## Ecran 4 — caption TikTok
-Text: «Din trusa mea: Estée Lauder Double Wear Stay-in-Place Concealer și anticearcănul roz MAC Studio Fix 24HR Colour Corrector, nuanța Pink. Care e produsul pe care îl cumperi din nou și care e cel pe care îl folosești mai des?»
-Ce am înțeles: două produse din trusa ei, numite complet, cu «anticearcănul roz» legat direct de numele MAC; apoi aceeași întrebare, cu două nume ca răspuns. Fără ambiguitate.
-
-## Testul rezumatului (teză → motiv → concluzie)
-- Teză: din cele două produse din poză, concealerul Estée Lauder îl cumpără din nou, iar anticearcănul roz MAC îl folosește mai des.
-- Motiv: nespus și nu e nevoie (constatare personală, nu argument); Fișa de surse exclude explicit motivul.
-- Concluzie: niciun verdict sau «deci»; postarea se încheie cu întrebarea către cititoare, care oglindește poza. Nu am verdict de justificat cu o propoziție-motiv.
-
-## Diacritice (punctul 8)
-În textul reparat apar corect ă, â, î, ș, ț cu virgulă; căutarea ş/ţ cu sedilă se face în raport.
+## Testul rezumatului (3 propoziții)
+Teză: din trusa ei, un concealer și un anticearcăn roz sunt produsele de care vorbește. Motiv: pe primul îl cumpără din nou, pe al doilea îl folosește mai des. Concluzie/cerere: tu care ai, ca perechi, produsul de recumpărat și cel folosit mai des decât acela?
+Nu există verdict sau concluzie în afara acestei perechi de observații; fiecare e justificată de propoziția ei din poză.
