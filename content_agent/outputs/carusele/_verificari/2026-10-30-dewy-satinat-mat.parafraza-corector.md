@@ -1,26 +1,24 @@
-# Parafraza corectorului — «Dewy, satinat sau mat» (Vi 30.10)
-Salvată ÎNAINTE de a deschide raportul `evaluator-romana`. Surse citite până aici: ecranele, fișierul de conținut, regulile. Fiecare ecran citit singur, ca un străin.
+# Parafraza corectorului de logică, REVERIFICARE — «Dewy, satinat sau mat» (30.10)
+Scrisă din ecrane (`2026-10-30-dewy-satinat-mat.ecrane.md`), înainte de a reciti raportul vechi `.corector.md` și raportul `evaluator-romana`. Fiecare ecran citit singur, ca un străin, apoi tot setul.
 
-## Parafraza pe ecrane (cu cuvintele mele)
-- **Ecran 1:** Văd «dewy» pe eticheta unui produs de machiaj și nu știu cum arată pe față; postarea îmi explică. Se înțelege din prima.
-- **Ecran 2:** Finisajul = cum arată pe față un produs de machiaj după aplicare, cât de mult strălucește. Nu are legătură cu cât ascunde (acoperă). Există trei: dewy (luminos, proaspăt), satinat (strălucire mică, la mijloc), mat (fără strălucire). Poticniri: «proaspăt» e vag; «neted» la mat poate fi citit ca textură, nu ca strălucire.
-- **Ecran 3:** Dewy = pielea pare luminoasă, ca și cum ar străluci dinăuntru; nu arată unsuroasă, lumina e blândă. Merge la lumină naturală și look relaxat. La poze cu bliț «poate reflecta puternic lumina». Poticnire: nu știu de ce reflexia puternică la bliț ar fi o problemă (pentru dewy, lumina e tocmai ideea); concluzia lipsește pe acest ecran.
-- **Ecran 4:** Satinat = între dewy și mat; strălucire discretă, aspect sănătos, nu lucios. Îl aleg când vreau mai multă lumină decât la mat și mai puțină decât la dewy. Fără poticniri.
-- **Ecran 5:** Mat = fără strălucire, reflectă cel mai puțin lumina dintre cele trei. Îl aleg pentru un aspect uniform, fără puncte lucioase, de exemplu la poze cu bliț. Fără poticniri.
-- **Ecran 6:** Cuvântul «satinat» nu înseamnă același lucru la toate mărcile; nu există definiție oficială, deci un satinat poate fi mai lucios decât altul. Pe etichete apar și «combinații»: mat luminos sau satinat și mat. Dacă nu sunt sigură, mă uit cum arată pe piele. Poticniri: «combinații» de ce? «mat luminos» mi se pare o contradicție față de ce am citit (mat = fără luciu; luminos = dewy), iar ecranul nu spune ce înseamnă sau cum se citește; «mat luminos sau satinat și mat» l-am citit întâi greșit («mat luminos sau satinat» + «și mat»); nu văd legătura dintre propoziția cu combinații și sfatul final. Mai e un lucru: ecranele 2 și 4 mi-au dat satinatul ca definiție sigură, iar ecranul 6 spune că nu are definiție oficială; nu e legat nimic între ele.
-- **Ecran 7:** Rezumat: dewy luminos, pentru lumină naturală; satinat luminozitate discretă, la mijloc, «se potrivește când vrei un aspect între cele două»; mat fără luciu, bun la bliț; finisajul = aspect, nu acoperire; «satinat» variază de la o marcă la alta. Poticniri: la satinat «între dewy și mat» e repetat în aceeași linie («aspect între cele două»), deci nu mi spune când îl aleg; ecranul nu spune niciodată despre ce produse e vorba (machiaj?), dacă îl văd singur (e ecranul de salvat).
-- **Ecran 8:** Care dintre dewy, satinat, mat mi-a fost cel mai greu să-l deosebesc; răspund cu un cuvânt. Poticnire: «ți-a fost» când? Caruselul nu mi-a dat niciun exercițiu de deosebit; înțeleg că e despre experiența mea de până acum, dar nu scrie.
-- **Descriere IG:** aceeași întrebare ca ecranul 8, la prezent («ți se pare»). **TikTok:** titlul «trei cuvinte de machiaj» + caption «între care dintre ele te încurci cel mai des» = aceeași întrebare, habitual. Se leagă de conținut.
+## Parafraza pe ecran (ce am înțeles, fără să ghicesc)
+1. Copertă: te uiți la un produs de machiaj, scrie «dewy» pe etichetă și nu știi cum va arăta pe față. Promisiune: ți se explică. Se înțelege singură.
+2. Dewy, satinat și mat sunt trei moduri în care arată pe piele un machiaj aplicat (de ex. fondul de ten), după cât reflectă lumina. Nu depind de cât acoperă produsul. Dewy = luminos, proaspăt; satinat = lumină discretă, între cele două; mat = neted, fără luciu.
+3. Dewy: pielea pare luminoasă, ca și cum lumina ar veni din ea; nu e uleios, lumina e moale. Bun în lumina naturală și pentru look lejer; în poze cu bliț poate reflecta tare lumina.
+4. Satinat: de obicei între dewy și mat, o lumină discretă, aspect sănătos, nu lucios. Îl alegi când vrei mai multă lumină decât la mat, dar mai puțin decât la dewy.
+5. Mat: piele netedă, fără luciu, reflectă cel mai puțin lumina. Îl alegi pentru aspect uniform fără puncte lucioase, de ex. în poze cu bliț.
+6. «Satinat» nu are definiție oficială comună, deci la mărci diferite poate însemna grade diferite de luciu. Pe etichete mai apar și combinații (mat luminos; satinat și mat) care nu sunt unul dintre cele trei. Concluzie: dacă nu ești sigură, privește produsul pe piele, nu doar cuvântul de pe etichetă. (Am înțeles fără ghicit; propoziția cu combinațiile e o idee în plus față de titlu, dar nu mă încurcă.)
+7. Rezumat: cele trei finisaje cu o caracteristică și un loc de potrivire fiecare; finisajul = cum arată pe piele, nu cât acoperă; «satinat» variază între mărci. Corespunde exact ce s-a spus în slide-urile 2–6 (combinațiile de pe etichetă nu se reiau, ceea ce nu strică).
+8. Întrebare: care dintre dewy, satinat sau mat ți-a fost cel mai greu de deosebit. Răspuns dintr-un cuvânt. Singur, ecranul nu spune «de machiaj» (nici «finisaje» de ce), dar cele trei cuvinte sunt enumerate imediat.
 
 ## Testul rezumatului (3 propoziții)
-1. **Teza:** dewy, satinat și mat spun cât strălucește pe piele un produs de machiaj, nu cât acoperă.
-2. **Motivul:** fiecare are un aspect descris (luminos și blând / strălucire discretă la mijloc / fără luciu și uniform), iar «satinat» nu are definiție oficială, deci cuvântul diferă de la o marcă la alta.
-3. **Concluzia:** când nu sunt sigură de un cuvânt de pe etichetă, mă uit cum arată produsul pe piele.
+- Teză: dewy, satinat și mat descriu cât reflectă lumina pielea după un produs de machiaj, nu cât acoperă produsul.
+- Motiv: fiecare arată altfel (luminos / discret / neted) și se potrivește altfel (lumină naturală / între / bliț), iar «satinat» are grad diferit de luciu la mărci diferite.
+- Concluzie: te uiți cum arată produsul pe piele, nu doar la cuvântul de pe etichetă.
 
-## Verdict / concluzie → propoziția din slide care o justifică
-- «Finisajul nu e acoperire» → ecran 2: «și unul cu acoperire ușoară, și unul cu acoperire mare pot avea oricare dintre cele trei finisaje».
-- «Dewy nu e uleios» → ecran 3: «lumina se reflectă moale, nu ca pe un strat lucios».
-- «La bliț dewy e riscant, matul e potrivit» → matul: ecran 5 («fără puncte lucioase… unde matul iese de obicei bine»); dewy: **nicio propoziție nu spune de ce** reflexia puternică e un minus (poticnire).
-- «Satinat se potrivește când vrei un aspect între cele două» → ecran 4: «mai multă lumină decât matul, dar mai puțină decât dewy» (ecranul 7 pierde această justificare).
-- «Cuvântul satinat poate însemna grade diferite» → ecran 6: «nu pare să aibă o definiție oficială».
-- «Uită-te cum arată pe piele» → ecran 6: «același cuvânt poate însemna un grad diferit de luciu» (legătura cu «combinații» lipsește).
+## Propoziția-motiv pentru fiecare verdict/concluzie
+- «Dacă nu ești sigură, uită-te cum arată produsul pe piele…» (6) ← «același cuvânt poate însemna un grad diferit de luciu de la o marcă la alta» (6).
+- «Matul iese bine în pozele cu bliț» (5, 7) ← «fără puncte lucioase» (5) + «dewy… poate reflecta puternic lumina blițului» (3).
+- «Satinatul se potrivește când vrei mai multă lumină decât matul, dar mai puțină decât dewy» (4) ← «între dewy și mat» (2, 4).
+- «Dewy bun în lumina naturală» (3) ← «lumina se reflectă moale» (3).
+- «Finisajul nu are legătură cu acoperirea» (2, 7) ← «cât de mult reflectă lumina» + «și unul cu acoperire ușoară, și unul cu acoperire mare pot avea oricare dintre cele trei» (2).
