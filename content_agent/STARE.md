@@ -1,0 +1,35 @@
+# STARE — ce e deschis ACUM (citește-mă primul, după GRESELI-CARE-NU-SE-REPETA.md)
+
+> Un singur loc cu starea curentă, ca nicio sesiune să nu pornească de la zero. **Se actualizează la sfârșitul fiecărui bloc de lucru**, comis și urcat pe `main` (Andreea, 28.10: «totul se pune pe main»). Detaliile stau în fișierele trimise de aici; aici doar ce se face și ce așteaptă. Ultima actualizare: **28.10.2026**.
+
+## Planul săptămânii (27.10–02.11, aprobat; `context/plan_continut.md`)
+| Zi | Item | Stare |
+|---|---|---|
+| Ma 27 | Estée vs MAC (postare) | publicat 27.10; TikTok la ~28h: 277 viz., 0 salvări, 0 comentarii (măsurătoare timpurie) |
+| Mi 28 | Carusel pudră liberă vs compactă | imagini gata și verificate BUN; de postat (starea «postat» o spune Andreea) |
+| Jo 29 | liber în plan; propus: reel Merit seara (test de oră) | reel Merit: prompturi gata, video generat de ea în CapCut, de verificat înainte de postare |
+| Vi 30 | Carusel «Dewy, satinat sau mat» | text gata și verificat complet; **imaginile negenerate** |
+| Sa 31 | Carusel «De ce 9,5 și nu 10» (Banana) | text gata și verificat complet; **imaginile negenerate** |
+| Du 01 | LIBER (decizia ei, 28.10) | — |
+| Lu 02 | Carusel educațional, condiționat de cifrele pudrei | de decis după capturile la 48h |
+
+## Așteaptă de la Andreea
+- Imaginile pentru finisaje (8) și pentru Banana (5): le generează în ChatGPT, mi le trimite, `verificator-imagini`.
+- Joi 29.10 după 5:00: capturile pentru MAC (TikTok «Spectatori» + IG), apoi analiza măsurătorilor.
+- Ce postează joi (reel Merit sau Alix Avien) și când; «postat» pentru pudră.
+
+## Reeluri (cerute explicit de ea, 28.10; fluxul ei: ChatGPT grilă 5×3 → video în CapCut/Gemini)
+- Merit Flush Balm: `outputs/reels/2026-10-28-merit-flush-balm.md` (PROMPT A + PROMPT B). Nuanța «Cheeky» nu se scrie.
+- Blush Alix Avien (videoul de referință): `outputs/reels/2026-10-28-alix-avien-blush.md` (doar caption + hashtag-uri; nuanța necunoscută).
+- Exemplele ei: `knowledge/examples/` (prompt Tarte, grila, videoul, promptul care a mers). **Când exemplul ei și interpretarea mea se bat, câștigă exemplul ei.**
+
+## Decizii recente (jurnal complet: `context/preferinte.md`)
+- «Tu», niciodată «dumneavoastră» (Andreea are 26 de ani).
+- Totul se pune pe `main`; ce nu e comis și urcat se pierde când sesiunea se închide.
+- Fără ghilimele pe cuvintele puse în evidență în textele de pe imagini.
+- Nu pune pe Andreea să aleagă între multe variante: decide, spune ce ai ales și de ce; întreb doar ce ține de ea.
+- Ce spune ea (nota, explicația) intră direct; ce nu a spus se propune cu marcaj și «da» explicit.
+- Înainte să-i ceri ceva, caută în fișiere (`log.md`, `preferinte.md`, `knowledge/`): poate l-a trimis deja.
+
+## Unde e ce
+`outputs/log.md` = jurnalul conținutului și al măsurătorilor · `context/plan_continut.md` = planul activ · `outputs/briefuri/`, `outputs/carusele/`, `outputs/reels/` (+ `_verificari/`) · `knowledge/` = produse, poze reale, exemple.

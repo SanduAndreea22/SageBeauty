@@ -3,6 +3,12 @@
 Acest repo conține `content_agent/` — angajatul de Instagram al Andreei pentru brandul SageBeauty
 (prompt-uri de poze AI, postări, reels cu voiceover ElevenLabs).
 
+## Continuitate între sesiuni (Andreea, 28.10)
+
+- **Înainte de orice:** citește `content_agent/STARE.md` (ce e deschis acum). Nu cere Andreei lucruri pe care le-a trimis deja: caută întâi în `content_agent/outputs/log.md`, `content_agent/context/preferinte.md` și `content_agent/knowledge/`.
+- **Tot ce-ți dă Andreea** (exemple de prompt, poze, capturi, decizii) se salvează imediat în repo (`knowledge/examples/`, `knowledge/poze/`, `outputs/log.md`, `context/preferinte.md`), se comite și **se urcă pe `main`**, nu doar pe branch-ul sesiunii.
+- La sfârșitul fiecărui bloc de lucru actualizezi `content_agent/STARE.md` (starea planului, ce așteaptă de la ea, decizii noi), comis și urcat pe `main`.
+
 ## Protocol obligatoriu pentru cereri de conținut Instagram
 
 > **Înainte de orice:** citește `content_agent/GRESELI-CARE-NU-SE-REPETA.md` (regulile scurte ale Andreei), apoi `content_agent/CLAUDE.md` (ordinea unică de citire; orchestratorul îl citește integral, iar agenții din `.claude/agents/` citesc doar ce spune fișa lor, nu tot fișierul).
