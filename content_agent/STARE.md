@@ -8,7 +8,7 @@
 | Zi | Item | Stare |
 |---|---|---|
 | Ma 27 | Estée vs MAC (postare) | publicat 27.10; TikTok la ~28h: 277 viz., 0 salvări, 0 comentarii (măsurătoare timpurie) |
-| Mi 28 | Carusel pudră liberă vs compactă | imagini gata și verificate BUN; de postat (starea «postat» o spune Andreea) |
+| Mi 28 | Carusel pudră liberă vs compactă | **POSTAT 28.10 pe Instagram și TikTok** (confirmat de ea); capturi la 48h = Vi 30.10 |
 | Jo 29 | liber în plan; propus: reel Merit seara (test de oră) | reel Merit: prompturi gata, video generat de ea în CapCut, de verificat înainte de postare |
 | Vi 30 | Carusel «Dewy, satinat sau mat» | text gata și verificat complet; **imaginile negenerate** |
 | Sa 31 | Carusel «De ce 9,5 și nu 10» (Banana) | text gata și verificat complet; **imaginile negenerate** |
@@ -18,7 +18,8 @@
 ## Așteaptă de la Andreea
 - Imaginile pentru finisaje (8) și pentru Banana (5): le generează în ChatGPT, mi le trimite, `verificator-imagini`.
 - Joi 29.10 după 5:00: capturile pentru MAC (TikTok «Spectatori» + IG), apoi analiza măsurătorilor.
-- Ce postează joi (reel Merit sau Alix Avien) și când; «postat» pentru pudră.
+- Ce postează joi (reel Merit sau Alix Avien) și când.
+- Vi 30.10: capturile pudrei la 48h (TikTok «Prezentare generală» + «Spectatori», Instagram), din care se decide itemul Lu 02.11.
 
 ## Reeluri (cerute explicit de ea, 28.10; fluxul ei: ChatGPT grilă 5×3 → video în CapCut/Gemini)
 - Merit Flush Balm: `outputs/reels/2026-10-28-merit-flush-balm.md` (PROMPT A + PROMPT B). Nuanța «Cheeky» nu se scrie.

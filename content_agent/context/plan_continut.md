@@ -9,7 +9,7 @@
 | Zi | Item | Făcut? | Postat? |
 |---|---|---|---|
 | Ma 27.10 | Estée vs MAC (postare O poză) | da | **da**, 27.10, TikTok + Instagram |
-| Mi 28.10 | Carusel pudră liberă vs compactă | da (text + 8 imagini verificate BUN) | **nu**, de confirmat de Andreea |
+| Mi 28.10 | Carusel pudră liberă vs compactă | da (text + 8 imagini verificate BUN) | **da**, 28.10, Instagram + TikTok (confirmat de Andreea; măsurare 48h = Vi 30.10) |
 | Jo 29.10 | liber în plan (propus: reel Merit seara) | reel Merit: prompturi gata, video generat de ea, de verificat | nu |
 | Vi 30.10 | Carusel «Dewy, satinat sau mat» | text gata și verificat; imagini negenerate | nu |
 | Sa 31.10 | Carusel «De ce 9,5 și nu 10» (Banana) | text gata și verificat; imagini negenerate | nu |
