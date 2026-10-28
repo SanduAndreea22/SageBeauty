@@ -4,7 +4,6 @@
 1. **În ChatGPT** (conversație nouă) încarci 3 poze: `merit-flush-balm-produs-clar.jpg` (poza clară, referința principală pentru produs), `merit-flush-balm-cheeky.jpg` (doar pentru capacul transparent, care apare în casetele 12 și 15; cutia albastră din ea nu trebuie să apară în nicio casetă; fundalul cu leopard și ambalajul argintiu din ea nu se folosesc) și `andreea-referinta-fata.jpg` (fața ta). Lipești **PROMPT A**. Primești o singură imagine-grilă, 5 coloane × 3 rânduri = 15 casete.
 2. **Verifici grila** înainte să mergi mai departe, cu lista «După grilă» de mai jos: banda aurie, litere «MERIT», culoarea balsamului față de poza clară, fața, degetele. Dacă ceva e greșit, regenerezi grila cu același prompt, într-o conversație nouă.
 3. **În Gemini** încarci grila (și, dacă acceptă mai multe imagini, poza clară și poza feței) și lipești **PROMPT B**. Gemini face un video de 10 secunde care arată fiecare dintre cele 15 poze din colaj, pe rând, în ordine (stânga → dreapta, sus → jos), fiecare pe tot ecranul, fără chenare albe, ușor animată, cu exact același conținut ca în poză. Nu inventează scene noi și nu schimbă ordinea. Tranzițiile sunt line, iar fiecare poză are o micromișcare continuă (apropiere lentă, păr, lumină, sclipire discretă pe macro-uri).
-   *Notă:* videoul tău de referință are ~5 scene lungi, iar PROMPT B cere toate cele 15 poze, deci ritmul va fi mai rapid decât în referință. Dacă preferi ritmul din referință, folosești **PROMPT B2** (5 poze alese, ~2 s fiecare, aceeași grilă încărcată). Atenție: B2 folosește casetele 2 (macro produs), 6 (tu cu produsul lângă față), 8 (aplicare pe obraz), 9 (macro piele pe obraz) și 15 (final), alese după ce arată fiecare în PROMPT A; dacă grila ta iese altfel, spui ce casete vrei.
 4. **Verifici videoul** cu lista «După video»: culoarea balsamului, banda aurie și «MERIT», fața, degetele, fără text sau alte obiecte. Dacă culoarea balsamului nu seamănă cu produsul tău real, spui tu care e cea corectă.
 
 ## FIȘA DE SURSE (Pasul 0)
@@ -97,38 +96,6 @@ No new scenes, no objects or people that are not in the photographs. Do not rear
 
 The 15 photographs of the contact sheet take priority over all generic styling instructions. Fidelity to each photograph is more important than artistic reinterpretation.
 
-## PROMPT B2 — alternativă pentru Gemini, ritm lent ca în videoul tău de referință (5 poze alese din grilă, ~2 s fiecare; încarci aceeași grilă)
-
-The uploaded image is a contact sheet of 15 separate photographs (5 columns × 3 rows, thin white borders between them, numbered in reading order left to right, top to bottom). Create an exactly 10-second, vertical 9:16 video that uses ONLY these 5 photographs, one after another, in this order: photograph 2 (row 1, column 2: macro of the balm dome), photograph 6 (row 2, column 1: the woman holding the open jar beside her face), photograph 8 (row 2, column 3: the woman applying color to her cheek), photograph 9 (row 2, column 4: macro of the skin on her cheek), then photograph 15 (row 3, column 5: the final product shot). Each photograph fills the whole frame and is shown exactly as it is in the contact sheet, only gently animated. Do not invent new scenes.
-
-REFERENCE IMAGE PRIORITY: The photographs in the uploaded contact sheet are the absolute and only source of truth: the same woman, the same product, the same composition, the same colors and lighting as in each photograph. The video must not add, change, rearrange or reinterpret anything. If the clear product photograph is also uploaded, it is the reference only for the product's shape, proportions, colors and the "MERIT" lettering.
-
-SHOT ORDER AND TIMING: Photograph 2 for about 1.6 seconds, photograph 6 for about 2.4 seconds, photograph 8 for about 2.0 seconds, photograph 9 for about 1.6 seconds, and photograph 15, the final product shot, for about 2.4 seconds until the end of the video, clear and stable. Do not use the other 10 photographs, do not repeat any and do not add any other.
-
-HOW EACH PHOTOGRAPH IS SHOWN: Crop each photograph to a vertical 9:16 full frame, keeping its subject centered, with no white borders and no grid visible. Each long shot has fine, continuous, natural micro-movement, with exactly the same content as in the photograph: a slow smooth push-in, hair moving very slightly, soft light gliding across the surface, a discreet sparkle on the macro close-ups, a small natural movement (a blink, a breath, a slight head or hand movement). Camera movement is smooth and fluid, never jerky. Transitions are smooth: a soft dissolve or morph, not hard cuts. The rhythm is slow, fluid and cinematic.
-
-PRODUCT IDENTITY AND DETAILS (as in the photographs):
-- Short, wide, round cosmetic jar with a smooth rounded balm dome.
-- The balm color exactly as in the photographs.
-- Thin cream / ivory inner ring under the dome.
-- Wide gold / champagne outer band with the word "MERIT" as shown in the photographs.
-- The transparent domed lid appears only in the photographs where it appears, clear and transparent.
-- Preserve exact proportions, geometry, materials, colors and logo placement. No new branding, no added packaging components.
-
-MODEL:
-The same woman as in the photographs, with the identical face, hairstyle, makeup and lime-green cotton top in every shot. Keep her exact facial features unchanged: no stylization, no beautification, no smoothing, no beauty-filter effect, realistic skin texture. Hands exactly as in the photographs, with exactly five fingers.
-
-TECHNICAL REQUIREMENTS:
-Exactly 10 seconds. Vertical 9:16. Photorealistic, natural color grading, the same soft, clean, luminous look as in the photographs. Exactly 5 shots in the specified order, each filling the whole frame, with smooth transitions and smooth camera movement.
-
-AUDIO:
-Soft premium beauty-campaign music, delicate touch ASMR, subtle gentle whooshes. No dialogue, no voiceover.
-
-STRICT NEGATIVE CONSTRAINTS:
-No new scenes, no objects or people that are not in the photographs. Do not rearrange, repeat or add photographs; do not use any photograph other than the 5 named. No grid lines, white borders, collage or split-screen in the result: the output is a single full-frame video. No text, subtitles, letters, watermarks or captions anywhere except the word "MERIT" exactly as on the product. No box or cardboard packaging with printed text. No other product, jar, compact, brush or mirror. No other lid than the clear domed lid. No duplicate jars. No altered product geometry or distorted lettering. No extra or missing fingers. No changing model identity or outfit. No artificial skin texture. No leopard print or silver mirrored packaging.
-
-The 5 chosen photographs take priority over all generic styling instructions. Fidelity to each photograph is more important than artistic reinterpretation.
-
 ## CAPTION (propunere scurtă, reelul nu cere caption fix; [DE APROBAT]) — fără culoare, fără nuanță
 IG: Borcănelul cu bandă aurie: Merit Flush Balm, blush-ul meu. Tu ce nuanță de blush alegi de obicei? 🌸
 TikTok (1–2 propoziții, întrebarea inclusă): Merit Flush Balm, blush-ul meu, într-un video scurt. Tu ce nuanță de blush alegi de obicei?
@@ -150,7 +117,7 @@ SUNET [DE APROBAT]: «Put Your Records On» – Corinne Bailey Rae (aprobat de e
 3. Fără grilă, chenare albe, colaj, split-screen, cutie sau text pe ecran; «MERIT» corect pe bandă.
 4. Produsul fidel pozelor: culoarea balsamului și banda aurie rămân aceleași în tot videoul; un singur borcan.
 5. Fața aceeași, același păr și aceeași bluză în toate cadrele; degete corecte (5), fără piele artificială.
-5b. Tranziții line (dissolve/morph, nu tăieturi dure), mișcare de cameră lină, fără sacadări; fiecare poză are micromișcare naturală (apropiere lentă, păr, lumină); ritm fluid, cinematic. La PROMPT B2: exact 5 cadre (casetele 2, 6, 8, 9, 15), în ordine, cel final ține până la 10 s.
+5b. Tranziții line (dissolve/morph, nu tăieturi dure), mișcare de cameră lină, fără sacadări; fiecare poză are micromișcare naturală (apropiere lentă, păr, lumină); ritm fluid, cinematic.
 6. Sunet fără dialog.
 
 ## NEVERIFICAT / puncte de confirmat
@@ -171,7 +138,7 @@ SUNET [DE APROBAT]: «Put Your Records On» – Corinne Bailey Rae (aprobat de e
 - «Cheeky» nicăieri în text postabil: ✓ (reparația 5).
 - Corecturi mecanice 28.10 (paznic v2): capac în casetele 12 și 15; cutia exclusă explicit în PROMPT A (prioritate + interdicții), în PROMPT B și în ambele liste de verificat: ✓.
 - PROMPT B rescris 28.10 (decizia Andreei): colaj de 15 poze separate, fiecare afișată pe rând, în ordine, pe tot ecranul, fără scene noi, fără chenare; interdicții (grilă, cutie, text în afară de «MERIT», obiecte noi) și lista «După video» actualizate: ✓.
-- PROMPT B ajustat 28.10 la stilul videoului de referință (tranziții line, micromișcare continuă, cameră lină, ritm fluid) + PROMPT B2 cu 5 casete (2, 6, 8, 9, 15), cu toate interdicțiile, fidelitatea produsului/feței și «fără cutie»: ✓. Produsul din videoul ei de referință (blush compact negru) nu e Merit: doar ritmul și look-ul.
+- PROMPT B ajustat 28.10 la stilul videoului de referință (tranziții line, micromișcare continuă, cameră lină, ritm fluid), fidelitatea produsului/feței și «fără cutie»: ✓. Produsul din videoul ei de referință (blush compact negru) nu e Merit: doar ritmul și look-ul.
 - Persoana I: «blush-ul meu» (caption) = `produse_incercate.md` rândul 19 (produsul e al ei).
 - Mesajele către Andreea cu «tu»: ✓. Nu am publicat și nu am generat nimic.
 - Neciti: `plan_continut.md` (ideea nu vine din plan), `knowledge/curs/notite.md`. Citit în plus: raportul paznicului, nota și imaginea exemplului grilă.
