@@ -13,7 +13,7 @@ Mat: neted, fără luciu.
 
 ## Ecran 3
 Cum arată finisajul dewy și când se potrivește.
-Finisajul dewy lasă pielea luminoasă și proaspătă, ca și cum lumina ar veni din ea. Dewy nu înseamnă un aspect uleios: lumina se reflectă moale, nu ca pe un strat lucios. Dewy se potrivește bine în lumina naturală și când vrei un aspect lejer, natural. În pozele cu bliț, în schimb, poate reflecta puternic lumina blițului și poate ieși mai lucios.
+Finisajul dewy lasă pielea luminoasă și proaspătă, ca și cum lumina ar veni din ea. Dewy nu înseamnă un aspect uleios: lumina se reflectă moale, nu ca pe un strat lucios. Dewy se potrivește bine în lumina naturală și când vrei un aspect lejer, natural. În pozele cu bliț, în schimb, poate reflecta puternic lumina blițului.
 
 ## Ecran 4
 Cum arată finisajul satinat și când se potrivește.
@@ -25,7 +25,7 @@ Finisajul mat lasă pielea netedă și fără luciu. Dintre cele trei, matul ref
 
 ## Ecran 6
 Cuvântul satinat de pe etichetă nu înseamnă același lucru la toate mărcile.
-Finisajul satinat nu pare să aibă o definiție oficială, valabilă pentru toate mărcile. De aceea, același cuvânt poate însemna un grad diferit de luciu de la o marcă la alta. Pe etichete găsești și combinații. De pildă: mat luminos sau satinat și mat. Dacă nu ești sigură, uită-te cum arată produsul pe piele, nu doar la cuvântul de pe etichetă.
+Finisajul satinat nu pare să aibă o definiție oficială, valabilă pentru toate mărcile. De aceea, același cuvânt poate însemna un grad diferit de luciu de la o marcă la alta. Pe etichete găsești și combinații de termeni, care nu coincid cu cele trei finisaje. De pildă: mat luminos; satinat și mat. Dacă nu ești sigură, uită-te cum arată produsul pe piele, nu doar la cuvântul de pe etichetă.
 
 ## Ecran 7
 Cele trei finisaje de machiaj, pe scurt.
