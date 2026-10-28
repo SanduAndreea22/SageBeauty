@@ -5,6 +5,18 @@
 
 > **Fișa de surse (Pasul 0).** TIP: plan strategic (nu e conținut de postat). FOLOSITE: `log.md` (integral), planul 19–25.10, profilul strategic, `content_strategy.md`, `idei_in_asteptare.md`, `hashtaguri.md`, retro 13.10, `produse_incercate.md` și `despre_mine.md` (doar existența notelor/materialului la itemii EXPERIENȚĂ și personal), `preferinte.md` (doar căutare 25–27.10). EXCLUSE: cifrele plătite (reclama de 10 RON), orice părere nouă a ei, itemii scoși de ea (spa Pinterest, analiza tenului, ochi căzuți, «Două AI-uri», «Dau note — Tested by Deea», Rare Beauty vs YSL: doar când spune ea).
 
+## Stare de execuție (se actualizează când Andreea spune «postat»; aceeași stare în `outputs/log.md`, coloana Status)
+| Zi | Item | Făcut? | Postat? |
+|---|---|---|---|
+| Ma 27.10 | Estée vs MAC (postare O poză) | da | **da**, 27.10, TikTok + Instagram |
+| Mi 28.10 | Carusel pudră liberă vs compactă | da (text + 8 imagini verificate BUN) | **nu**, de confirmat de Andreea |
+| Jo 29.10 | liber în plan (propus: reel Merit seara) | reel Merit: prompturi gata, video generat de ea, de verificat | nu |
+| Vi 30.10 | Carusel «Dewy, satinat sau mat» | text gata și verificat; imagini negenerate | nu |
+| Sa 31.10 | Carusel «De ce 9,5 și nu 10» (Banana) | text gata și verificat; imagini negenerate | nu |
+| Du 01.11 | liber (decizia ei, 28.10) | — | — |
+| Lu 02.11 | Carusel educațional, condiționat de pudră | nu (așteaptă cifrele pudrei) | nu |
+| în afara planului | Reel Merit; reel blush Alix Avien (cerute de ea, 28.10) | prompturi/caption-uri gata | nu |
+
 ## 1. Cadru
 - 27.10.2026 = marți [C]. Ritm: 7 = țintă, nu obligație. **Planul are 6 itemi + Jo 29 liber** (în 19–25.10 s-au postat 4 [F]; două postări gata de text, MAC și pudra, sunt încă nepostate; contul nu e un job, `brand.md`).
 - TikTok + IG feed, fiecare item are ambele variante. Fără reel/Story/Threads. Hashtag-uri: seturi din `hashtaguri.md`, max 5.

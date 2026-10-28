@@ -4,7 +4,7 @@
 
 > **28.10, Andreea: «Gata și săptămâna asta cu crearea».** Crearea de texte și prompturi pe 27.10–02.11 e încheiată (MAC, pudră, finisaje, Banana, reeluri Merit și Alix Avien: toate făcute). De acum pe săptămâna asta rămân doar: imaginile (ea le generează, eu le verific), postările (ea), capturile de joi 29.10 și analiza măsurătorilor. Itemul Lu 02.11 se alege după cifrele pudrei, nu se scrie înainte.
 
-## Planul săptămânii (27.10–02.11, aprobat; `context/plan_continut.md`)
+## Planul săptămânii (27.10–02.11, aprobat; starea «făcut/postat» pe zile = tabelul din `context/plan_continut.md`, se ține acolo)
 | Zi | Item | Stare |
 |---|---|---|
 | Ma 27 | Estée vs MAC (postare) | publicat 27.10; TikTok la ~28h: 277 viz., 0 salvări, 0 comentarii (măsurătoare timpurie) |
