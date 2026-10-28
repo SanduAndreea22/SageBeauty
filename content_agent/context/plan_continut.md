@@ -1,6 +1,6 @@
 # PLAN ACTIV Ma 27.10 – Lu 02.11.2026 — APROBAT de Andreea (27.10.2026: «Da aprob planul»)
 
-> **Stare: APROBAT (Andreea, 27.10.2026: «Da aprob planul»).** Nespuse separat de ea: Jo 29 (liber, cum propune planul) și ideea personală pentru Du 01.11 (orchestratorul o întreabă «care idee?» înainte de Du 01.11). Fără revizie (N): nu a cerut-o. Planul 19–25.10 (ÎNCHEIAT) e arhivat în `outputs/planuri/2026-10-19_10-25-plan-aprobat-incheiat.md`.
+> **Stare: APROBAT (Andreea, 27.10.2026: «Da aprob planul»).** Nespusă separat de ea: Jo 29 (liber, cum propune planul). Du 01.11 = liber (decizia ei, 28.10: «cred că lăsăm liber duminica»); nu mai e nimic de întrebat despre ideea personală. Fără revizie (N): nu a cerut-o. Planul 19–25.10 (ÎNCHEIAT) e arhivat în `outputs/planuri/2026-10-19_10-25-plan-aprobat-incheiat.md`.
 > Etichete: [F] fapt din log/captură · [C] calcul · [H] ipoteză · [R] recomandare · [LIPSĂ] date lipsă · **[DE APROBAT]** = cere acordul ei.
 
 > **Fișa de surse (Pasul 0).** TIP: plan strategic (nu e conținut de postat). FOLOSITE: `log.md` (integral), planul 19–25.10, profilul strategic, `content_strategy.md`, `idei_in_asteptare.md`, `hashtaguri.md`, retro 13.10, `produse_incercate.md` și `despre_mine.md` (doar existența notelor/materialului la itemii EXPERIENȚĂ și personal), `preferinte.md` (doar căutare 25–27.10). EXCLUSE: cifrele plătite (reclama de 10 RON), orice părere nouă a ei, itemii scoși de ea (spa Pinterest, analiza tenului, ochi căzuți, «Două AI-uri», «Dau note — Tested by Deea», Rare Beauty vs YSL: doar când spune ea).
@@ -18,11 +18,11 @@
 | în afara planului | Reel Merit; reel blush Alix Avien (cerute de ea, 28.10) | prompturi/caption-uri gata | nu |
 
 ## 1. Cadru
-- 27.10.2026 = marți [C]. Ritm: 7 = țintă, nu obligație. **Planul are 6 itemi + Jo 29 liber** (în 19–25.10 s-au postat 4 [F]; două postări gata de text, MAC și pudra, sunt încă nepostate; contul nu e un job, `brand.md`).
-- TikTok + IG feed, fiecare item are ambele variante. Fără reel/Story/Threads. Hashtag-uri: seturi din `hashtaguri.md`, max 5.
-- **Mix:** 2 EXPERIENȚĂ (Ma, Sa) · 3 EDUCAȚIONAL (Mi, Vi, Lu) · 1 personală (Du) → beauty 5/6, personal 1/6 [C]. **Tip principal:** creștere = Mi, Vi, Lu; brand = Ma, Sa, Du. **Formate:** 3 carusele educaționale + 1 carusel experiență (Sa) + 2 postări cu O poză (Ma, Du).
-- **Piloni** (clasificarea mea, din log) [C]: ultimele 7 postări publicate (16–24.10) = Educație 3 (blush, fond, ordinea), Dovadă/review 3 (portocaliu, Supergoop, paleta), conexiune 1 (VS). **Valori: ultima 13.10 («Prea scump»); Culise: ultima 15.10 (Glow Diary).** Planul: Educație ×3, Dovadă ×1 (Ma), Culise ×1 (Sa), conexiune ×1 (Du). Valori rămâne gol: materialul ei (note, motive) e deja folosit în «Prea scump» și «Note mici»; nu inventez.
-- **Efort de imagini** [C estimare]: Ma ≈1 (regenerare) · Mi 8 · Vi ≈8 · Sa ≈5 · Du 0–1 · Lu ≈8 → ≈30. **Ordinea de tăiere:** Lu 02 → Vi 30 → Sa 31 (rămân Ma, Mi, Du).
+- 27.10.2026 = marți [C]. Ritm: 7 = țintă, nu obligație. **Planul are 5 itemi (Ma, Mi, Vi, Sa, Lu) + Jo 29 și Du 01.11 libere** (Du 01.11: decizia ei, 28.10) (în 19–25.10 s-au postat 4 [F]; două postări gata de text, MAC și pudra, sunt încă nepostate; contul nu e un job, `brand.md`).
+- TikTok + IG feed, fiecare item are ambele variante. Fără Story/Threads. **Reeluri în afara planului: Merit și Alix Avien, cerute explicit de ea 28.10** (nu sunt itemi de plan; vezi tabelul «Stare de execuție»). Hashtag-uri: seturi din `hashtaguri.md`, max 5.
+- **Mix:** 2 EXPERIENȚĂ (Ma, Sa) · 3 EDUCAȚIONAL (Mi, Vi, Lu) · 0 personale (Du 01.11 liber, decizia ei 28.10) → beauty 5/5, personal 0/5 [C]; abatere de la ~80/20 dată de decizia ei. **Tip principal:** creștere = Mi, Vi, Lu; brand = Ma, Sa. **Formate:** 3 carusele educaționale + 1 carusel experiență (Sa) + 1 postare cu O poză (Ma).
+- **Piloni** (clasificarea mea, din log) [C]: ultimele 7 postări publicate (16–24.10) = Educație 3 (blush, fond, ordinea), Dovadă/review 3 (portocaliu, Supergoop, paleta), conexiune 1 (VS). **Valori: ultima 13.10 («Prea scump»); Culise: ultima 15.10 (Glow Diary).** Planul: Educație ×3, Dovadă ×1 (Ma), Culise ×1 (Sa); conexiune ×0 (Du 01.11 liber). Valori rămâne gol: materialul ei (note, motive) e deja folosit în «Prea scump» și «Note mici»; nu inventez.
+- **Efort de imagini** [C estimare]: Ma ≈1 (făcut) · Mi 8 · Vi ≈8 · Sa ≈5 · Du 0 (liber) · Lu ≈8 → ≈30. **Ordinea de tăiere:** Lu 02 → Vi 30 → Sa 31 (rămân Ma, Mi).
 
 ## 2. Cifre (organice, [F] din log; vârste diferite, doar orientativ)
 | Postare | TikTok | Instagram |
@@ -45,7 +45,7 @@ Pentru toți: măsurare la **48h exact** (vârsta scrisă pe captură), TikTok +
 ### Ma 27.10 — postare O poză + 2–4 propoziții — EXPERIENȚĂ — Dovadă — brand — REPORNIRE (text gata)
 - **Idee:** concealerul Estée Lauder Double Wear (îl cumpără din nou) vs anticearcănul roz MAC Studio Fix 24HR (îl folosește mai des). Text final corectat 25.10 în `outputs/postari/2026-10-23-anticearcan-mac.md`. Termenii ei se păstrează: Estée = «concealer», MAC = «anticearcăn» (`REGULI-COMUNE.md` §5).
 - **De ce:** [F] comentarii reale = 0 la 6/6 postări; întrebarea finală a postării («cumperi mereu un produs și folosești mai des altul?») cere un răspuns din experiență proprie. Indicator din profil: comentarii reale + salvări.
-- **Stare:** [F] imaginea trebuie regenerată cu hook-ul corectat; data o stabilește ea. Efort ≈1. Nerepetare: motivul pentru care MAC e folosit mai des e nespus și rămâne nespus.
+- **Stare:** [F] imaginea regenerată; postarea publicată 27.10 pe Instagram și TikTok (log, preferinte 27.10). Efort ≈1 (făcut). Nerepetare: motivul pentru care MAC e folosit mai des e nespus și rămâne nespus.
 - **Prag [R]:** ≥1 comentariu de la o ne-prietenă și ≥2 salvări TikTok. Măsurare: Jo 29 (dacă se postează azi).
 
 ### Mi 28.10 — carusel 8 slide-uri — EDUCAȚIONAL — Educație — creștere — EXPERIMENT 1 (text gata)
@@ -69,7 +69,7 @@ Pentru toți: măsurare la **48h exact** (vârsta scrisă pe captură), TikTok +
 - **De ce:** [F] Culise nu mai apare din 15.10; verdictele simple (Supergoop, portocaliu) au avut 0 comentarii reale. **Ipoteză [H]:** motivul din spatele unei note (criteriul) strânge mai multe comentarii decât un verdict. **Prag:** ≥2 comentarii reale (ne-prietene) pe o platformă; reper 0 la 6/6. Un punct de date nu confirmă (prag 3 postări).
 - **Riscuri de verificat la brief [H]:** (a) nota ei spune și «se aplică ușor», și «se blenduiește mai greu»: textul nu le transformă în fapt obiectiv; (b) în postarea publicată 01.10 («glow») Banana apare ca «concealer», în note ca «iluminator sub ochi / complexion enhancer»: termenul ei din note se păstrează, iar verificator-fapte semnalează dacă diferă; (c) «se blenduiește» a mai apărut la Natasha Denona (24.10), în sens opus: fără «mereu/mai des» (MAC 27.10, paleta 24.10 au folosit deja cadrul «folosesc mai des»); (d) același motiv e în caruselul «Tested by Deea» (nepublicat, pus pe pauză de ea): dacă ea îl reia, se bat.
 - Efort ≈5. Distanță de MAC: 4 zile (aceeași zonă, sub ochi).
-- **Brief:** `outputs/briefuri/2026-10-28-item-sa31-banana-95.md` (28.10; verdict nerepetare: păstrare cu condiții; explicații propuse `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, Andreea 28.10: «puteți să inventați voi o explicație»).
+- **Brief:** `outputs/briefuri/2026-10-28-item-sa31-banana-95.md` (28.10; verdict nerepetare: păstrare cu condiții; explicația pentru 9,5 vs 10 este a ei (Andreea 28.10: «nu intră imediat… mai mult timp cu buretele sau cu pensula»), nu `[EXPERIENȚĂ PROPUSĂ]`; reformulată cu acordul ei, slide 4 aprobat de ea).
 
 ### Du 01.11 — LIBER (decizia Andreei, 28.10: «cred că lăsăm liber duminica»); ideile personale F / D / C rămân în rezervă, nu se pun în plan
 > Era: postare O poză + 2–4 propoziții — personală — conexiune — brand — [DE APROBAT: care idee?] (nu mai e de aprobat).
@@ -92,7 +92,7 @@ Pentru toți: măsurare la **48h exact** (vârsta scrisă pe captură), TikTok +
 | Mi pudră | ✓ idei: liberă/compactă, ceară/uleiuri, retușuri; fără suprapunere cu ordinea (fixare) |
 | Vi finisaj | ✓ cu risc [H] marcat mai sus |
 | Sa Banana | ✓ cu 4 riscuri marcate mai sus |
-| Du personală | ✓ nimic similar (Kong 04.10, VS 18.10) |
+| Du 01.11 | nu se aplică: liber (decizia ei, 28.10) |
 | Lu | ✓ vezi condiția; risc față de MAC marcat |
 
 ## 5. Regula de decizie (Vi 30.10 – Sa 31.10)
@@ -127,7 +127,7 @@ Pentru toți: măsurare la **48h exact** (vârsta scrisă pe captură), TikTok +
 **Citit integral:** `GRESELI-CARE-NU-SE-REPETA.md`, `REGULI-COMUNE.md`, `prompts/director_marketing.md`, `outputs/log.md` (82 rânduri), planul 19–25.10, `instagram_brand_strategy_profile.md`, `content_strategy.md`, `tone_of_voice.md`, `brand.md`, `audience.md`, `identitate_vizuala.md`, `reguli_imagini.md`, `outputs/retro/2026-10-13.md` (singurul retro), `idei_in_asteptare.md`, `outputs/rapoarte/2026-10-25-plan-reorganizare-citire-agenti.md`, `despre_mine.md`, `hashtaguri.md`; `CLAUDE.md` (secțiunile «Reguli de conținut» și «Echipa ca agenți separați», primite în context); `verificare.md` §0, §1, §6. **Parțial:** `produse_incercate.md` (rândurile 1–125, 156–267, 374–425), `outputs/rapoarte/2026-10-20-plan-22-24-octombrie-draft.md` (primele 60 rânduri), `preferinte.md` (doar grep 25–27.10 și «trusă»). **Necitit:** celelalte rapoarte din `outputs/rapoarte/` (audituri, research, analize din 15–17.10), capturile .jpg, `limba_romana_beauty.md` (nu e pe lista mea). **Verificare incompletă** (rapoartele necitite); fără verdict final, `paznic-reguli` nu a rulat.
 
 ## 10. Reguli verificate
-GRESELI 1–4 ✓ · 5 ✓ (doar «care idee?» către orchestrator) · 6/16 ✓ (nicio experiență, cifră sau preț inventat; Banana și MAC doar din note) · 7 ✓ · 10 ✓ · 11–15, 22 nu se aplică (fără texte) · 17 ✓ (surse folosite/excluse; EDU fără notele ei) · 18 ✓ (căutare declarată în secțiunea 8) · 19–21 ✓ · 23–24 ✓ («verificare incompletă», nu «bun») · Platit ≠ organic ✓ · Rezultate la 48h ✓ · Ritm 7 țintă (6 + 1 liber, justificat) ✓ · Max 1–2 experimente (2) ✓ · Mix ~80/20 (5/1) ✓ · Personală nu la rând ✓ · O poză ≥1/săptămână ✓ (Ma, Du) · Un singur tip principal per item ✓ · Reels/«dau note» nepropuse ✓ · Fără revizie ✓ · Nimic aplicat/publicat ✓ · Conflicte noi: niciunul.
+GRESELI 1–4 ✓ · 5 ✓ (doar «care idee?» către orchestrator) · 6/16 ✓ (nicio experiență, cifră sau preț inventat; Banana și MAC doar din note) · 7 ✓ · 10 ✓ · 11–15, 22 nu se aplică (fără texte) · 17 ✓ (surse folosite/excluse; EDU fără notele ei) · 18 ✓ (căutare declarată în secțiunea 8) · 19–21 ✓ · 23–24 ✓ («verificare incompletă», nu «bun») · Platit ≠ organic ✓ · Rezultate la 48h ✓ · Ritm 7 țintă (6 + 1 liber, justificat) ✓ · Max 1–2 experimente (2) ✓ · Mix: 5 beauty / 0 personale (Du 01.11 liber, decizia ei 28.10; abatere de la ~80/20) ✓ · Personală nu la rând ✓ · O poză ≥1/săptămână ✓ (Ma, Du) · Un singur tip principal per item ✓ · Reels/«dau note» nepropuse ✓ · Fără revizie ✓ · Nimic aplicat/publicat ✓ · Conflicte noi: niciunul.
 
 **Pasul următor:** aprobi planul (inclusiv pragurile și ordinea Ma–Mi)? După «da», trec la brief pentru primul item care cere unul (Vi 30, finisaj; Sa 31, Banana).
 
