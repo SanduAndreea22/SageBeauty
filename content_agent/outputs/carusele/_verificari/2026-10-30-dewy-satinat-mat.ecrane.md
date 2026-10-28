@@ -13,7 +13,7 @@ Mat: neted, fără luciu.
 
 ## Ecran 3
 Cum arată finisajul dewy și când se potrivește.
-Finisajul dewy lasă pielea luminoasă și proaspătă, ca și cum lumina ar veni din ea. Dewy nu înseamnă un aspect uleios: la dewy lumina se reflectă moale, iar pielea uleioasă pare acoperită de un strat lucios. Dewy se potrivește bine în lumina naturală și când vrei un aspect lejer, natural. În pozele cu bliț, în schimb, poate reflecta puternic lumina blițului.
+Finisajul dewy lasă pielea luminoasă și proaspătă, ca și cum lumina ar veni din ea. Dewy nu înseamnă un aspect uleios: lumina se reflectă moale, nu ca pe un strat lucios. Dewy se potrivește bine în lumina naturală și când vrei un aspect lejer, natural. În pozele cu bliț, în schimb, poate reflecta puternic lumina blițului.
 
 ## Ecran 4
 Cum arată finisajul satinat și când se potrivește.
