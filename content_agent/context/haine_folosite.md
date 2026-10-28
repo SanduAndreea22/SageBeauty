@@ -34,6 +34,7 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 25.10 | Concealer Estée vs anticearcăn MAC, Varianta B stil campanie (imagine generată de Andreea 27.10) | bluză din bumbac gri-antracit, decolteu pătrat |
 | 28.10 | Reel Merit Flush Balm (draft, prompt video) | bluză din bumbac verde-lime (verde-gălbui aprins), decolteu rotund |
 | 30.10 | Dewy, satinat sau mat (draft) | bluză din bumbac turcoaz (verde-albăstrui saturat, ca apa de mare), decolteu rotund (copertă + slide 8) |
+| 31.10 | De ce 9,5 și nu 10 — Rodial Banana Lowlighter (draft) | bluză din bumbac roșu-mac (roșu curat, aprins, ca floarea de mac), decolteu rotund (copertă + slide 5) |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
 Lista de culori „încă nefolosite” nu se mai ține aici (toate cele propuse au fost luate). Culorile luate sunt in tabelul de mai sus. La alegere: citești tabelul de mai sus și alegi o haină și o culoare care nu apar. (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
