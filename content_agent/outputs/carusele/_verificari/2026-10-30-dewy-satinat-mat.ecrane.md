@@ -25,7 +25,7 @@ Finisajul mat lasă pielea netedă și fără luciu. Dintre cele trei, matul ref
 
 ## Ecran 6
 Cuvântul satinat de pe etichetă nu înseamnă același lucru la toate mărcile.
-Finisajul satinat nu pare să aibă o definiție oficială, valabilă pentru toate mărcile. De aceea, același cuvânt poate însemna un grad diferit de luciu de la o marcă la alta. Pe etichete găsești și combinații, de pildă efect satinat și mat sau mat luminos. Dacă nu ești sigură, uită-te cum arată produsul pe piele, nu doar la cuvântul de pe etichetă.
+Finisajul satinat nu pare să aibă o definiție oficială, valabilă pentru toate mărcile. De aceea, același cuvânt poate însemna un grad diferit de luciu de la o marcă la alta. Pe etichete găsești și combinații. De pildă: mat luminos sau satinat și mat. Dacă nu ești sigură, uită-te cum arată produsul pe piele, nu doar la cuvântul de pe etichetă.
 
 ## Ecran 7
 Cele trei finisaje, pe scurt.
