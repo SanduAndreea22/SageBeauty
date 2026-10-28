@@ -1,7 +1,7 @@
 # Reel — Merit Flush Balm (flux grilă: ChatGPT → Gemini, 10 s; v2, 28.10)
 
 ## CUM SE FOLOSEȘTE (pentru tine, Andreea)
-1. **În ChatGPT** (conversație nouă) încarci 3 poze: `merit-flush-balm-produs-clar.jpg` (poza clară, referința principală pentru produs), `merit-flush-balm-cheeky.jpg` (doar pentru capacul transparent; fundalul cu leopard și ambalajul argintiu din ea nu se folosesc) și `andreea-referinta-fata.jpg` (fața ta). Lipești **PROMPT A**. Primești o singură imagine-grilă, 5 coloane × 3 rânduri = 15 casete.
+1. **În ChatGPT** (conversație nouă) încarci 3 poze: `merit-flush-balm-produs-clar.jpg` (poza clară, referința principală pentru produs), `merit-flush-balm-cheeky.jpg` (doar pentru capacul transparent, care apare în casetele 12 și 15; cutia albastră din ea nu trebuie să apară în nicio casetă; fundalul cu leopard și ambalajul argintiu din ea nu se folosesc) și `andreea-referinta-fata.jpg` (fața ta). Lipești **PROMPT A**. Primești o singură imagine-grilă, 5 coloane × 3 rânduri = 15 casete.
 2. **Verifici grila** înainte să mergi mai departe, cu lista «După grilă» de mai jos: banda aurie, litere «MERIT», culoarea balsamului față de poza clară, fața, degetele. Dacă ceva e greșit, regenerezi grila cu același prompt, într-o conversație nouă.
 3. **În Gemini** încarci grila (și, dacă acceptă mai multe imagini, poza clară și poza feței) și lipești **PROMPT B**. Gemini face videoul de 10 secunde, în ordinea casetelor: stânga → dreapta, sus → jos.
 4. **Verifici videoul** cu lista «După video»: culoarea balsamului, banda aurie și «MERIT», fața, degetele, fără text sau alte obiecte. Dacă culoarea balsamului nu seamănă cu produsul tău real, spui tu care e cea corectă.
@@ -10,7 +10,7 @@
 - **TIP:** EXPERIENȚĂ-lite (produs al ei, doar prezentare vizuală, fără păreri; decizia orchestratorului 28.10). Cerere explicită de reel a Andreei, 28.10; nu din planul de conținut.
 - **SURSE FOLOSITE (și rolul lor):**
   - `knowledge/poze/merit-flush-balm-produs-clar.jpg` = referința PRINCIPALĂ pentru produs: formă, proporții, culoare, «MERIT».
-  - `knowledge/poze/merit-flush-balm-cheeky.jpg` = doar capacul transparent (singurul loc unde se vede). Cutia nu mai apare în grilă. Fundalul din ea (leopard, ambalaj argintiu) e exclus.
+  - `knowledge/poze/merit-flush-balm-cheeky.jpg` = doar capacul transparent (singurul loc unde se vede; apare în casetele 12 și 15). Cutia (blue-grey, cu text) nu apare în nicio casetă. Fundalul din ea (leopard, ambalaj argintiu) e exclus.
   - `knowledge/poze/andreea-referinta-fata.jpg` = față și păr (bloc de fidelitate, `identitate_vizuala.md`).
   - `knowledge/examples/2026-10-26-exemplu-prompt-reel-tarte.md` = structura promptului (prioritatea referinței, identitate produs, stil, model, cerințe tehnice, audio, interdicții).
   - `knowledge/examples/2026-10-28-exemplu-grila-storyboard-chatgpt.md` + `.png` = fluxul (grilă 5×3 → video). Produsul din exemplu (blush compact negru, cu oglindă și pensulă) NU e Merit: doar formatul.
@@ -23,14 +23,14 @@
 
 Create ONE single image: a storyboard contact sheet laid out as a grid of exactly 5 columns × 3 rows (15 equal frames), separated by thin white borders, in a landscape 3:2 format. It is a working sheet for a beauty video, one continuous consistent shoot. Every frame must keep its subject centered so it can later be cropped to vertical 9:16.
 
-REFERENCE IMAGE PRIORITY: IMAGE 1 (the clear product photo) is the absolute source of truth for the product: its shape, proportions, colors and the "MERIT" lettering. IMAGE 2 is used ONLY for the transparent domed lid. IMAGE 3 is the reference for the woman's face. The leopard-print fabric and the silver mirrored packaging visible in the background of IMAGE 2 are NOT part of the product and must NOT appear anywhere. Preserve the exact physical appearance of the product in every frame that shows it.
+REFERENCE IMAGE PRIORITY: IMAGE 1 (the clear product photo) is the absolute source of truth for the product: its shape, proportions, colors and the "MERIT" lettering. IMAGE 2 is used ONLY for the transparent domed lid; the blue-grey cardboard box with its printed text must NOT appear in any panel. IMAGE 3 is the reference for the woman's face. The leopard-print fabric and the silver mirrored packaging visible in the background of IMAGE 2 are NOT part of the product and must NOT appear anywhere. Preserve the exact physical appearance of the product in every frame that shows it.
 
 PRODUCT IDENTITY AND DETAILS (the MERIT Flush Balm):
 - Short, wide, round cosmetic jar, exactly as in IMAGE 1.
 - The balm is a smooth rounded dome; the balm color is exactly as in IMAGE 1.
 - A thin cream / ivory inner ring sits directly under the dome.
 - A wide outer gold / champagne band with the word "MERIT" as shown in IMAGE 1 (capital letters, centered on the band, same tone).
-- The transparent, glossy, domed lid appears only as seen in IMAGE 2 and only in frame 12; it must be clear and transparent, never colored or opaque.
+- The transparent, glossy, domed lid appears only as seen in IMAGE 2 and only in frames 12 and 15; it must be clear and transparent, never colored or opaque.
 - Preserve exact proportions, geometry, materials, colors and logo placement. Do not invent new branding or add packaging components.
 
 VISUAL STYLE:
@@ -60,7 +60,7 @@ ROW 3
 15. (row 3, column 5) Final hero frame: the open MERIT jar centered on the soft nude background, band facing the camera, the transparent domed lid resting beside it. Sharp and stable.
 
 STRICT NEGATIVE CONSTRAINTS:
-No text or letters anywhere in the frames except the word "MERIT" exactly as in IMAGE 1. No other product, jar, compact, stick, tube or brand. No black compact blush, no mirror, no brush, no powder. No other lid than the clear domed lid from IMAGE 2. No duplicate jars within a frame. No distorted lettering. No extra or missing fingers. No leopard print and no silver mirrored packaging. No changing model identity or outfit between frames. No artificial skin texture. No watermarks, no captions, no frame numbers.
+No text or letters anywhere in the frames except the word "MERIT" exactly as in IMAGE 1. No other product, jar, compact, stick, tube or brand. No black compact blush, no mirror, no brush, no powder. No other lid than the clear domed lid from IMAGE 2. The blue-grey cardboard box with its printed text must NOT appear in any panel. No duplicate jars within a frame. No distorted lettering. No extra or missing fingers. No leopard print and no silver mirrored packaging. No changing model identity or outfit between frames. No artificial skin texture. No watermarks, no captions, no frame numbers.
 
 The uploaded product references must take priority over all generic styling instructions. Product fidelity is more important than artistic reinterpretation.
 
@@ -93,7 +93,7 @@ AUDIO:
 Soft premium beauty-campaign music, delicate touch ASMR, subtle gentle whooshes. No dialogue, no voiceover.
 
 STRICT NEGATIVE CONSTRAINTS:
-No text, subtitles, letters, watermarks or captions anywhere except the word "MERIT" exactly as on the product. No grid lines, white borders or split-screen: the output is a single full-frame video. No other product, jar, compact, brush or mirror. No other lid than the clear domed lid. No duplicate jars. No altered product geometry or distorted lettering. No extra or missing fingers. No changing model identity or outfit. No artificial skin texture. No leopard print or silver mirrored packaging. No unrelated objects.
+No text, subtitles, letters, watermarks or captions anywhere except the word "MERIT" exactly as on the product. No grid lines, white borders or split-screen: the output is a single full-frame video. No other product, jar, compact, brush or mirror. No other lid than the clear domed lid. No box or cardboard packaging with printed text. No duplicate jars. No altered product geometry or distorted lettering. No extra or missing fingers. No changing model identity or outfit. No artificial skin texture. No leopard print or silver mirrored packaging. No unrelated objects.
 
 Product fidelity and the woman's identity take priority over all generic styling instructions.
 
@@ -111,10 +111,10 @@ SUNET [DE APROBAT]: «Put Your Records On» – Corinne Bailey Rae (aprobat de e
 3. Cuvântul «MERIT» scris corect (M-E-R-I-T) pe bandă; niciun alt text, număr sau literă în casete.
 4. Culoarea balsamului față de poza clară și față de produsul real (poza cu cutia îl arată mai închis; ce e corect decizi tu); roșeața de pe obraz în aceeași familie de culoare.
 5. Aceeași femeie în toate casetele cu față, fața seamănă cu referința; aceeași bluză verde-lime; degete: exact 5.
-6. Niciun leopard, ambalaj argintiu, pensulă, oglindă, blush negru sau alt capac decât cel transparent din caseta 12; fără al doilea borcan într-un cadru.
+6. Niciun leopard, ambalaj argintiu, pensulă, oglindă, blush negru sau alt capac decât cel transparent din casetele 12 și 15; fără cutia albastru-ardezie cu text în nicio casetă; fără al doilea borcan într-un cadru.
 **După video (Gemini):**
 1. Exact 10 secunde, 9:16, ordinea casetelor respectată, ultimul cadru = produsul, stabil.
-2. Fără grilă, chenare albe sau text pe ecran; «MERIT» corect pe bandă.
+2. Fără grilă, chenare albe, cutie sau text pe ecran; «MERIT» corect pe bandă.
 3. Culoarea balsamului și banda aurie rămân aceleași în tot videoul.
 4. Fața aceeași, același păr și aceeași bluză în toate cadrele; degete corecte, fără piele artificială.
 5. Sunet fără dialog.
@@ -135,6 +135,7 @@ SUNET [DE APROBAT]: «Put Your Records On» – Corinne Bailey Rae (aprobat de e
 - §5 reel: față de «15–30 s, doar avatar, text pe ecran, voiceover»: nu se aplică; decizia Andreei 28.10 (grilă → video de 10 s, fără text, fără voiceover). Nu e BLOCANT.
 - Imagini: ✓ produs real din poze, fundal exclus, fără poză reală ca rezervă; bloc de fidelitate a fețelor în PROMPT A (+ ref. în B).
 - «Cheeky» nicăieri în text postabil: ✓ (reparația 5).
+- Corecturi mecanice 28.10 (paznic v2): capac în casetele 12 și 15; cutia exclusă explicit în PROMPT A (prioritate + interdicții), în PROMPT B și în ambele liste de verificat: ✓.
 - Persoana I: «blush-ul meu» (caption) = `produse_incercate.md` rândul 19 (produsul e al ei).
 - Mesajele către Andreea cu «tu»: ✓. Nu am publicat și nu am generat nimic.
 - Neciti: `plan_continut.md` (ideea nu vine din plan), `knowledge/curs/notite.md`. Citit în plus: raportul paznicului, nota și imaginea exemplului grilă.
