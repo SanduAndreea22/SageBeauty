@@ -146,3 +146,6 @@ Verificare: ✅ punctele aplicabile; rămân NEVERIFICAT: culoarea balsamului (d
 Verifică după postare că descrierea a apărut pe fiecare platformă.
 
 **Pasul următor:** generezi grila în ChatGPT cu PROMPT A și cele 3 poze, o verifici cu lista «După grilă», apoi o dai lui Gemini cu PROMPT B.
+
+## Grila generată (28.10, Andreea): `2026-10-28-merit-grila-chatgpt.png`
+Verificată de orchestrator pe casete decupate și mărite: 5×3 = 15 casete cu cadre albe; produsul seamănă cu poza clară (dom roz-trandafiriu, inel crem, bandă aurie); «MERIT» scris corect în casetele 1, 3, 6, 7, 12, 14, 15; blush clar vizibil pe obraz în casetele 8, 9, 10, 11; aceeași femeie și bluză verde-lime în toate casetele cu față; fără cercei; degete plauzibile în casetele 6, 7, 8, 13, 14. De urmărit: pe capacul transparent (casetele 12 și 15) se văd semne minuscule lângă vârf (posibil reflexii); culoarea exactă a balsamului față de produsul real, fața față de poza ei și banda mată/lucioasă rămân NEVERIFICAT, de confirmat de Andreea.
