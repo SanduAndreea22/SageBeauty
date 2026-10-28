@@ -49,11 +49,11 @@ ROW 1
 ROW 2
 6. (row 2, column 1) The woman holds the open jar beside her face, the "MERIT" band facing the camera.
 7. (row 2, column 2) Close-up of her fingertip lightly touching the surface of the balm dome. Realistic hand, exactly five fingers.
-8. (row 2, column 3) Close-up of her applying a soft flush of color to her cheekbone with her fingertips. The flush matches the balm color from IMAGE 1.
-9. (row 2, column 4) Extreme macro of natural skin on the cheek with that soft color, visible pores, no smoothing.
+8. (row 2, column 3) Close-up of her applying a soft flush of color to her cheekbone with her fingertips. A clearly visible flush in exactly the balm color from IMAGE 1 appears on her cheekbone: visibly colored, not just shiny.
+9. (row 2, column 4) Extreme macro of natural skin on the cheek with that clearly visible flush of color, visible pores, no smoothing, no wet or oily shine.
 10. (row 2, column 5) The woman with her eyes lowered, touching the other cheek gently with her fingertips.
 ROW 3
-11. (row 3, column 1) Portrait with her head turned about 30 degrees, a subtle calm smile, color visible on both cheeks.
+11. (row 3, column 1) Portrait with her head turned about 30 degrees, a subtle calm smile, a clearly visible flush of color on both cheeks.
 12. (row 3, column 2) Floating product composition: the single jar and its transparent domed lid beside it, on the soft nude background.
 13. (row 3, column 3) The woman resting her chin lightly on her hand (exactly five fingers), soft gaze into the camera.
 14. (row 3, column 4) She holds the open jar near her chin, the "MERIT" band facing the camera, lower half of her face visible.
@@ -75,9 +75,9 @@ Start with an extreme macro shot of the balm dome and its cream inner ring, reve
 
 Transition to a close-up portrait of the blonde woman holding the open MERIT jar beside her face. Add a gentle camera push-in and natural hair movement (about 3 seconds).
 
-Show her fingertip lightly touching the balm, followed by the woman gently applying the blush to her cheek with her fingertips, so that the soft color of the balm becomes visible on her cheek (about 2 seconds).
+Show her fingertip lightly touching the balm, followed by the woman gently applying the blush to her cheek with her fingertips, so that a clearly visible flush in the exact color of the balm appears on her cheekbone, visibly colored and not just shiny (about 2 seconds).
 
-Cut to an extreme close-up of her glowing cheek, highlighting the soft pink color, natural skin texture, and a natural luminous finish, not wet or oily (about 1.5 seconds).
+Cut to an extreme close-up of her glowing cheek, highlighting the clearly visible flush of the balm color on her cheekbone, natural skin texture, and a natural luminous finish with no wet, oily or glossy shine (about 1.5 seconds).
 
 Show a close-up of the jar in her hand, with the gold band and the word MERIT facing the camera, a smooth camera orbit and soft reflections on the gold band (about 1 second).
 
@@ -90,7 +90,7 @@ CONSISTENCY:
 Maintain the same blonde woman and facial features throughout, in the same lime-green cotton top. Preserve the original MERIT jar: smooth rounded balm dome, thin cream inner ring, wide gold/champagne band with the word MERIT, and the balm color exactly as in the photographs. Keep the product realistic and consistent.
 
 IMPORTANT:
-Animate the scenes with natural movement. Do not display the uploaded collage as a static grid. Do not add extra people, text, logos, or watermarks (the only text allowed is the word MERIT exactly as on the product). Exactly five fingers on each hand. No jewelry or earrings. Avoid distorted hands, faces, or packaging.
+Animate the scenes with natural movement. Do not display the uploaded collage as a static grid. Do not add extra people, text, logos, or watermarks (the only text allowed is the word MERIT exactly as on the product). After the application, the balm color must stay clearly visible on her cheeks in every following shot. Exactly five fingers on each hand. No jewelry or earrings. Avoid distorted hands, faces, or packaging.
 
 AUDIO:
 Elegant, soft luxury beauty music with subtle makeup application sounds.
