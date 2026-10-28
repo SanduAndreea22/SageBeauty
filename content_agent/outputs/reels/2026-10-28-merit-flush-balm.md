@@ -71,26 +71,26 @@ Create a luxury beauty commercial using the uploaded image as visual inspiration
 FORMAT: Vertical 9:16, 10 seconds, photorealistic, premium beauty advertising.
 
 SCENE AND MOTION:
-Start with an extreme macro shot of the balm dome and its cream inner ring, revealing the smooth texture with soft, elegant lighting.
+Start with an extreme macro shot of the balm dome and its cream inner ring, revealing the smooth texture with soft, elegant lighting (about 1.5 seconds).
 
-Transition to a close-up portrait of the blonde woman holding the open MERIT jar beside her face. Add a gentle camera push-in and natural hair movement.
+Transition to a close-up portrait of the blonde woman holding the open MERIT jar beside her face. Add a gentle camera push-in and natural hair movement (about 3 seconds).
 
-Show her fingertip lightly touching the balm, followed by the woman gently applying the blush to her cheek with her fingertips.
+Show her fingertip lightly touching the balm, followed by the woman gently applying the blush to her cheek with her fingertips, so that the soft color of the balm becomes visible on her cheek (about 2 seconds).
 
-Cut to an extreme close-up of her glowing cheek, highlighting the soft color, natural skin texture, and luminous finish.
+Cut to an extreme close-up of her glowing cheek, highlighting the soft pink color, natural skin texture, and a natural luminous finish, not wet or oily (about 1.5 seconds).
 
-Show a close-up of the jar in her hand, with the gold band and the word MERIT facing the camera, a smooth camera orbit and soft reflections on the gold band.
+Show a close-up of the jar in her hand, with the gold band and the word MERIT facing the camera, a smooth camera orbit and soft reflections on the gold band (about 1 second).
 
-Finish with a beautiful beauty portrait of the woman holding the jar beside her face, looking directly into the camera with a subtle smile.
+Finish with a beautiful beauty portrait of the woman holding the jar beside her face, looking directly into the camera with a subtle smile (about 1 second).
 
 VISUAL STYLE:
-High-end luxury beauty campaign, soft pink and champagne tones, elegant studio lighting, realistic skin texture, sophisticated makeup, shallow depth of field, macro cinematography, smooth camera movements, cinematic transitions, premium editorial photography.
+High-end luxury beauty campaign, soft pink and champagne tones, warm golden bokeh lights in the softly blurred background, elegant studio lighting, realistic skin texture, sophisticated makeup, shallow depth of field, macro cinematography, smooth camera movements, cinematic transitions, premium editorial photography.
 
 CONSISTENCY:
 Maintain the same blonde woman and facial features throughout, in the same lime-green cotton top. Preserve the original MERIT jar: smooth rounded balm dome, thin cream inner ring, wide gold/champagne band with the word MERIT, and the balm color exactly as in the photographs. Keep the product realistic and consistent.
 
 IMPORTANT:
-Animate the scenes with natural movement. Do not display the uploaded collage as a static grid. Do not add extra people, text, logos, or watermarks (the only text allowed is the word MERIT exactly as on the product). Exactly five fingers on each hand. Avoid distorted hands, faces, or packaging.
+Animate the scenes with natural movement. Do not display the uploaded collage as a static grid. Do not add extra people, text, logos, or watermarks (the only text allowed is the word MERIT exactly as on the product). Exactly five fingers on each hand. No jewelry or earrings. Avoid distorted hands, faces, or packaging.
 
 AUDIO:
 Elegant, soft luxury beauty music with subtle makeup application sounds.
