@@ -2,6 +2,8 @@
 
 > Un singur loc cu starea curentă, ca nicio sesiune să nu pornească de la zero. **Se actualizează la sfârșitul fiecărui bloc de lucru**, comis și urcat pe `main` (Andreea, 28.10: «totul se pune pe main»). Detaliile stau în fișierele trimise de aici; aici doar ce se face și ce așteaptă. Ultima actualizare: **28.10.2026**.
 
+> **28.10, Andreea: «Gata și săptămâna asta cu crearea».** Crearea de texte și prompturi pe 27.10–02.11 e încheiată (MAC, pudră, finisaje, Banana, reeluri Merit și Alix Avien: toate făcute). De acum pe săptămâna asta rămân doar: imaginile (ea le generează, eu le verific), postările (ea), capturile de joi 29.10 și analiza măsurătorilor. Itemul Lu 02.11 se alege după cifrele pudrei, nu se scrie înainte.
+
 ## Planul săptămânii (27.10–02.11, aprobat; `context/plan_continut.md`)
 | Zi | Item | Stare |
 |---|---|---|
