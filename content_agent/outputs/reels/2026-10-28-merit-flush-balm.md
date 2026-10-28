@@ -3,7 +3,7 @@
 ## CUM SE FOLOSEȘTE (pentru tine, Andreea)
 1. **În ChatGPT** (conversație nouă) încarci 3 poze: `merit-flush-balm-produs-clar.jpg` (poza clară, referința principală pentru produs), `merit-flush-balm-cheeky.jpg` (doar pentru capacul transparent, care apare în casetele 12 și 15; cutia albastră din ea nu trebuie să apară în nicio casetă; fundalul cu leopard și ambalajul argintiu din ea nu se folosesc) și `andreea-referinta-fata.jpg` (fața ta). Lipești **PROMPT A**. Primești o singură imagine-grilă, 5 coloane × 3 rânduri = 15 casete.
 2. **Verifici grila** înainte să mergi mai departe, cu lista «După grilă» de mai jos: banda aurie, litere «MERIT», culoarea balsamului față de poza clară, fața, degetele. Dacă ceva e greșit, regenerezi grila cu același prompt, într-o conversație nouă.
-3. **În Gemini** încarci grila (și, dacă acceptă mai multe imagini, poza clară și poza feței) și lipești **PROMPT B**. PROMPT B e scris scurt, în formatul promptului tău de video: 6 scene în ordine, care împreună cuprind toate cele 15 poze din colaj (stânga → dreapta, sus → jos). Gemini face un video de 10 secunde cu mișcare naturală (apropiere lentă, păr, lumină, orbită lină), fără să afișeze colajul ca grilă statică și fără chenare albe. Fiecare dintre cele 15 poze trebuie să apară, în ordine.
+3. **În Gemini** încarci grila (și, dacă acceptă mai multe imagini, poza clară și poza feței) și lipești **PROMPT B**. PROMPT B e copiat după promptul tău care a produs videoul de referință: 6 scene în ordine, cu produsul Merit în loc de blush-ul compact negru; grila e doar «inspirație vizuală», nu se cere ca fiecare poză să apară. Gemini face un video de 10 secunde, legat, cu mișcare naturală, fără să afișeze colajul ca grilă statică.
 4. **Verifici videoul** cu lista «După video»: culoarea balsamului, banda aurie și «MERIT», fața, degetele, fără text sau alte obiecte. Dacă culoarea balsamului nu seamănă cu produsul tău real, spui tu care e cea corectă.
 
 ## FIȘA DE SURSE (Pasul 0)
@@ -64,36 +64,36 @@ No text or letters anywhere in the frames except the word "MERIT" exactly as in 
 
 The uploaded product references must take priority over all generic styling instructions. Product fidelity is more important than artistic reinterpretation.
 
-## PROMPT B — pentru Gemini (video; încarci grila, + poza clară și poza feței dacă acceptă)
+## PROMPT B — pentru Gemini (video; încarci grila; copiat după promptul tău care a produs videoul de referință, cu produsul schimbat)
 
-Create a luxury beauty commercial using the uploaded image (a collage of 15 photographs) as visual inspiration for a MERIT Flush Balm blush campaign.
+Create a luxury beauty commercial using the uploaded image as visual inspiration for a MERIT Flush Balm blush campaign.
 
 FORMAT: Vertical 9:16, 10 seconds, photorealistic, premium beauty advertising.
 
-SCENE AND MOTION (follow the 15 photographs of the collage in reading order, left to right, top to bottom; about 0.65 seconds per photograph; every photograph must appear, none skipped):
-Start with extreme macro shots of the balm dome and its cream inner ring, then of the gold/champagne band with the word MERIT (photographs 1–3), with soft light gliding and a discreet sparkle.
+SCENE AND MOTION:
+Start with an extreme macro shot of the balm dome and its cream inner ring, revealing the smooth texture with soft, elegant lighting.
 
-Transition to a close-up portrait of the woman looking into the camera, an extreme macro of her eye, then the woman holding the open jar beside her face (photographs 4–6), with a gentle camera push-in and natural hair movement.
+Transition to a close-up portrait of the blonde woman holding the open MERIT jar beside her face. Add a gentle camera push-in and natural hair movement.
 
-Show her fingertip lightly touching the balm dome, followed by her gently applying color to her cheek with her fingertips (photographs 7–8).
+Show her fingertip lightly touching the balm, followed by the woman gently applying the blush to her cheek with her fingertips.
 
-Show an extreme close-up of the skin on her cheek with natural texture, then her with eyes lowered, touching her other cheek (photographs 9–10).
+Cut to an extreme close-up of her glowing cheek, highlighting the soft color, natural skin texture, and luminous finish.
 
-Show a portrait with her head turned and a subtle smile, then the single jar with its transparent domed lid floating beside it with a smooth camera orbit, then her resting her chin lightly on her hand (photographs 11–13).
+Show a close-up of the jar in her hand, with the gold band and the word MERIT facing the camera, a smooth camera orbit and soft reflections on the gold band.
 
-Show her holding the jar near her chin with the MERIT band facing the camera, and finish with the final product shot: the open jar centered with the transparent domed lid beside it, sharp and stable until the end (photographs 14–15).
+Finish with a beautiful beauty portrait of the woman holding the jar beside her face, looking directly into the camera with a subtle smile.
 
 VISUAL STYLE:
-Clean, luminous, high-end beauty campaign, soft warm nude and powder-pink tones with champagne reflections, soft studio lighting, realistic skin texture, shallow depth of field, macro cinematography, smooth camera movements, cinematic transitions.
+High-end luxury beauty campaign, soft pink and champagne tones, elegant studio lighting, realistic skin texture, sophisticated makeup, shallow depth of field, macro cinematography, smooth camera movements, cinematic transitions, premium editorial photography.
 
 CONSISTENCY:
-Maintain the same woman, with her exact facial features, hairstyle and lime-green cotton top, in every shot. Keep the MERIT jar exactly as in the photographs: smooth rounded balm dome, thin cream inner ring, wide gold/champagne band with the word MERIT, the balm color exactly as in the photographs. No other product.
+Maintain the same blonde woman and facial features throughout, in the same lime-green cotton top. Preserve the original MERIT jar: smooth rounded balm dome, thin cream inner ring, wide gold/champagne band with the word MERIT, and the balm color exactly as in the photographs. Keep the product realistic and consistent.
 
 IMPORTANT:
-Animate the scenes with natural movement and connect them into ONE continuous, flowing commercial: smooth match cuts and soft morph transitions, each shot flowing naturally into the next, the same soft lighting, background and color grading throughout; it must not look like a slideshow of separate photographs. Do not display the uploaded collage as a static grid. Every one of the 15 photographs must appear, in order, with its own content. Do not add extra people, text, logos, or watermarks. The only text allowed is the word MERIT exactly as on the product. No box or packaging with printed text. Exactly five fingers on each hand. Avoid distorted hands, faces, or packaging.
+Animate the scenes with natural movement. Do not display the uploaded collage as a static grid. Do not add extra people, text, logos, or watermarks (the only text allowed is the word MERIT exactly as on the product). Exactly five fingers on each hand. Avoid distorted hands, faces, or packaging.
 
 AUDIO:
-Elegant, soft luxury beauty music with subtle touch and makeup application sounds. No dialogue.
+Elegant, soft luxury beauty music with subtle makeup application sounds.
 
 ## CAPTION (propunere scurtă, reelul nu cere caption fix; [DE APROBAT]) — fără culoare, fără nuanță
 IG: Borcănelul cu bandă aurie: Merit Flush Balm, blush-ul meu. Tu ce nuanță de blush alegi de obicei? 🌸
@@ -111,7 +111,7 @@ SUNET [DE APROBAT]: «Put Your Records On» – Corinne Bailey Rae (aprobat de e
 5. Aceeași femeie în toate casetele cu față, fața seamănă cu referința; aceeași bluză verde-lime; degete: exact 5.
 6. Niciun leopard, ambalaj argintiu, pensulă, oglindă, blush negru sau alt capac decât cel transparent din casetele 12 și 15; fără cutia albastru-ardezie cu text în nicio casetă; fără al doilea borcan într-un cadru.
 **După video (Gemini):**
-1. Exact 10 secunde, 9:16; toate cele 15 poze apar în ordine (stânga → dreapta, sus → jos), în cele 6 scene din PROMPT B; nicio poză sărită; ultima (produsul cu capacul transparent alături) ține până la final, clară și stabilă.
+1. Exact 10 secunde, 9:16; cele 6 scene din PROMPT B apar în ordine și sunt legate între ele (nu slideshow); ultima scenă (portretul cu borcanul lângă față) ține până la final.
 2. Mișcare naturală (apropiere lentă, păr, lumină, orbită lină), tranziții line, fără sacadări; ritm fluid, cinematic.
 3. Fără grilă statică, chenare albe, colaj sau split-screen în video; fără cutie, text sau siglă în afară de «MERIT» exact pe bandă; fără persoane sau obiecte în plus.
 4. Produsul fidel pozelor: dom, inel crem, bandă aurie/șampanie; culoarea balsamului rămâne aceeași în tot videoul; un singur borcan, niciun alt produs.
