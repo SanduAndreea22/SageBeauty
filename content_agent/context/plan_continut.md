@@ -58,7 +58,8 @@ Pentru toți: măsurare la **48h exact** (vârsta scrisă pe captură), TikTok +
 - **Riscuri de verificat la brief [H]:** (a) nota ei spune și «se aplică ușor», și «se blenduiește mai greu»: textul nu le transformă în fapt obiectiv; (b) în postarea publicată 01.10 («glow») Banana apare ca «concealer», în note ca «iluminator sub ochi / complexion enhancer»: termenul ei din note se păstrează, iar verificator-fapte semnalează dacă diferă; (c) «se blenduiește» a mai apărut la Natasha Denona (24.10), în sens opus: fără «mereu/mai des» (MAC 27.10, paleta 24.10 au folosit deja cadrul «folosesc mai des»); (d) același motiv e în caruselul «Tested by Deea» (nepublicat, pus pe pauză de ea): dacă ea îl reia, se bat.
 - Efort ≈5. Distanță de MAC: 4 zile (aceeași zonă, sub ochi).
 
-### Du 01.11 — postare O poză + 2–4 propoziții — personală — conexiune — brand — [DE APROBAT: care idee?]
+### Du 01.11 — LIBER (decizia Andreei, 28.10: «cred că lăsăm liber duminica»); ideile personale F / D / C rămân în rezervă, nu se pun în plan
+> Era: postare O poză + 2–4 propoziții — personală — conexiune — brand — [DE APROBAT: care idee?] (nu mai e de aprobat).
 - **Idei** (doar din `despre_mine.md` + `poze/personal/`; ultima personală 18.10, VS):
   - **F. «Am întrebat ChatGPT cum mă vede»** — 12 răspunsuri generate de AI, toate confirmate de ea ca ale ei (`chatgpt-cum-ma-vezi-12-intrebari.png`, 29.09); se prezintă ca răspuns AI, iar întrebarea finală cere răspunsuri de la public. **Recomand F [R]:** singura care invită natural la comentarii (indicatorul care lipsește).
   - **D. «Magazinul de rujuri pe care l-am desenat»** — LuxeGloss din Figma, 5 capturi reale; se spune doar ce se vede și ce a zis ea (link cu makeup-ul).
@@ -94,7 +95,7 @@ Pentru toți: măsurare la **48h exact** (vârsta scrisă pe captură), TikTok +
 
 ## 7. Propuneri care cer acordul ei (NU sunt în plan)
 - **[DE APROBAT]** planul în ansamblu și pragurile din secțiunea 3 (propuse de mine).
-- **[DE APROBAT]** care idee personală (F / D / C) pentru Du 01.11 — o întreabă orchestratorul.
+- ~~**[DE APROBAT]** care idee personală (F / D / C) pentru Du 01.11~~ — REZOLVAT 28.10: Du 01.11 rămâne liber.
 - **[DE APROBAT]** ordinea Ma–Mi (MAC, apoi pudră) și dacă Jo 29 rămâne liber.
 - Nu propun: reclamă plătită nouă (dacă ea o vrea, publicul se setează înainte: femei pasionate de beauty, skincare, fără limită de țară și de vârstă), invitație PR (contactul îl dă ea; bio-ul are deja «PR: DM»), «Urmărește-mă pentru partea 2» (conflict de reguli rămas nealeas), reels, «dau note».
 
