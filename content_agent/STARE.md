@@ -8,7 +8,7 @@
 | Zi | Item | Stare |
 |---|---|---|
 | Ma 27 | Estée vs MAC (postare) | publicat 27.10; TikTok la ~28h: 277 viz., 0 salvări, 0 comentarii (măsurătoare timpurie) |
-| Mi 28 | Carusel pudră liberă vs compactă | **POSTAT 28.10 pe Instagram și TikTok** (confirmat de ea); capturi la 48h = Vi 30.10 |
+| Mi 28 | Carusel pudră liberă vs compactă | **POSTAT 28.10, ora 18:14, pe Instagram și TikTok** (confirmat de ea); capturi la 48h = Vi 30.10 după 18:14 |
 | Jo 29 | liber în plan; propus: reel Merit seara (test de oră) | reel Merit: prompturi gata, video generat de ea în CapCut, de verificat înainte de postare |
 | Vi 30 | Carusel «Dewy, satinat sau mat» | text gata și verificat complet; **imaginile negenerate** |
 | Sa 31 | Carusel «De ce 9,5 și nu 10» (Banana) | text gata și verificat complet; **imaginile negenerate** |
