@@ -90,7 +90,7 @@ CONSISTENCY:
 Maintain the same woman, with her exact facial features, hairstyle and lime-green cotton top, in every shot. Keep the MERIT jar exactly as in the photographs: smooth rounded balm dome, thin cream inner ring, wide gold/champagne band with the word MERIT, the balm color exactly as in the photographs. No other product.
 
 IMPORTANT:
-Animate the scenes with natural movement. Do not display the uploaded collage as a static grid. Every one of the 15 photographs must appear, in order, with its own content. Do not add extra people, text, logos, or watermarks. The only text allowed is the word MERIT exactly as on the product. No box or packaging with printed text. Exactly five fingers on each hand. Avoid distorted hands, faces, or packaging.
+Animate the scenes with natural movement and connect them into ONE continuous, flowing commercial: smooth match cuts and soft morph transitions, each shot flowing naturally into the next, the same soft lighting, background and color grading throughout; it must not look like a slideshow of separate photographs. Do not display the uploaded collage as a static grid. Every one of the 15 photographs must appear, in order, with its own content. Do not add extra people, text, logos, or watermarks. The only text allowed is the word MERIT exactly as on the product. No box or packaging with printed text. Exactly five fingers on each hand. Avoid distorted hands, faces, or packaging.
 
 AUDIO:
 Elegant, soft luxury beauty music with subtle touch and makeup application sounds. No dialogue.
