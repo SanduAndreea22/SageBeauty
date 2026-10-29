@@ -198,14 +198,3 @@ Nu intră în plan până nu alege ea (plan 22.10). Etichete: **EDU** = educați
 | Prompturile «Ce fată ești? Alege cutia» (15.10) | `outputs/poze/2026-10-15-cutii-ce-fata-esti-prompt.md` | prompturi; fără rând în `log.md` [F]; publicarea nu apare nicăieri [LIPSĂ] | nealeasă într-un plan; legată de sondajul Pink / Orange / Brown | doar la cererea ei |
 | GoodieBox Q4 (cutia primită 19.10) | — (nu există fișier; doar rezervă în planul 27.10) | nicio părere de la ea [LIPSĂ] | ar fi listă «ce e în cutie», iar listele merg slab pe TikTok | doar la cererea ei și cu părerea ei |
 | «Cum alegi subtonul» | — (nu există fișier; acoperit parțial de blush 17.10, slide 6, și de «Rece, cald sau neutru» de mai sus) | idee, nepornită | neprogramat; risc de repetare cu blush 17.10 | doar la cererea ei, cu unghi nou față de slide 6 din blush |
-
-## Idei de campanii vizuale pe domenii (date de Andreea, 29.10.2026; salvate exact cum le-a scris)
-Andreea: «Astea sunt idei. Salvează-le undeva să nu le pierdem.» Forma lor (campanie vizuală / concept publicitar, câte una pe domeniu) seamănă cu promptul de video din 28.10 («Create a luxury beauty commercial…»). Ce anume vrea să facă cu ele (serie, portofoliu, conținut) nu a spus: **[LIPSĂ]**. Nu intră în planul SageBeauty până nu cere ea; doar prima se potrivește nișei beauty a contului.
-
-- 💄 BEAUTY: o campanie vizuală pentru lansarea unui blush premium.
-- 👗 FASHION: un editorial de campanie pentru o colecție nouă.
-- ☕ FOOD & BEVERAGE: o campanie publicitară pentru un brand de cafea de specialitate.
-- 🏨 HOSPITALITY: o campanie vizuală pentru un hotel boutique.
-- 🧴 SKINCARE: o campanie pentru lansarea unui ser premium.
-- ⌚ LUXURY: un concept publicitar pentru un brand de accesorii.
-- 📱 TECH: o campanie creativă pentru lansarea unei aplicații.
