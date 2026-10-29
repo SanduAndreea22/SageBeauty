@@ -8,7 +8,7 @@
 ## Stare de execuție (se actualizează când Andreea spune «postat»; aceeași stare în `outputs/log.md`, coloana Status)
 | Zi | Item | Făcut? | Postat? |
 |---|---|---|---|
-| Ma 27.10 | Estée vs MAC (postare O poză) | da | **da**, 27.10, TikTok + Instagram |
+| Ma 27.10 | Estée vs MAC (postare O poză) | da | **da**, 27.10, TikTok + Instagram; rezultat final: TikTok 285 viz., 0 salvări, 0 comentarii; Instagram 60 viz., 100% urmăritori; prag (≥1 comentariu real + ≥2 salvări) NEATINS |
 | Mi 28.10 | Carusel pudră liberă vs compactă | da (text + 8 imagini verificate BUN) | **da**, 28.10, Instagram + TikTok (confirmat de Andreea; măsurare 48h = Vi 30.10) |
 | Jo 29.10 | liber în plan (propus: reel Merit seara) | reel Merit: prompturi gata, video generat de ea, de verificat | nu |
 | Vi 30.10 | Carusel «Dewy, satinat sau mat» | text gata și verificat; imagini negenerate | nu |
