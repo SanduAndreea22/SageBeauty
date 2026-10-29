@@ -575,3 +575,4 @@ Aplicate: (20) textul de pe poza singură îl scrie `agent-postare`; (21) Dovad�
 - **2026-10-29 — Andreea: «Da, cel cu Alix Avien».** Confirmat: reel-ul postat azi (TikTok + Instagram reel de probă) e cel cu blush-ul Alix Avien.
 - **2026-10-30 (00:00) — Andreea a trimis TikTok MAC «Prezentare generală» (~55h): 285 viz., 4 aprecieri, 0 comentarii, 0 distribuiri, 0 salvări.** Măsurarea finală MAC completă: TikTok + Instagram (60 viz.). Pragul din plan neatins. Trecut în log și plan.
 - **2026-10-29 — Andreea: «Acum 23:30»:** înțeles ca ora postării reel-ului Alix Avien (TikTok + Instagram reel de probă), 29.10 ~23:30; 48h = Sa 31.10 ~23:30. Dacă a însemnat altceva, se corectează.
+- **2026-10-29 — Andreea: «Ok. Mâine»:** imaginile pentru caruselul de finisaje (Vi 30.10) le generează mâine; rămâne postarea de vineri.

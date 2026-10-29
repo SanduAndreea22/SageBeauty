@@ -16,6 +16,7 @@
 | Lu 02 | Carusel educațional, condiționat de cifrele pudrei | de decis după capturile la 48h |
 
 ## Așteaptă de la Andreea
+- **29.10 (târziu), Andreea: imaginile pentru finisaje le generează «mâine» (Vi 30.10)**; caruselul rămâne în plan pe Vi 30. Ordinea: generează → trimite → verific mărit → postează.
 - Imaginile pentru finisaje (8) și pentru Banana (5): le generează în ChatGPT, mi le trimite, `verificator-imagini`.
 - Joi 29.10 după 17:01: capturile pentru MAC la 48h (TikTok «Spectatori» + IG), apoi analiza măsurătorilor.
 - Sâmbătă 31.10 după ~23:30: capturile reel-ului Alix Avien la 48h (postat 29.10 ~23:30): TikTok «Prezentare generală» + «Spectatori», Instagram reel de probă cu fila Audiență.
