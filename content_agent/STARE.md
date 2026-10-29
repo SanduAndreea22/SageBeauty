@@ -18,7 +18,7 @@
 ## Așteaptă de la Andreea
 - Imaginile pentru finisaje (8) și pentru Banana (5): le generează în ChatGPT, mi le trimite, `verificator-imagini`.
 - Joi 29.10 după 17:01: capturile pentru MAC la 48h (TikTok «Spectatori» + IG), apoi analiza măsurătorilor.
-- Ce postează joi (reel Merit sau Alix Avien) și când.
+- Sâmbătă 31.10 după ~23:30: capturile reel-ului Alix Avien la 48h (postat 29.10 ~23:30): TikTok «Prezentare generală» + «Spectatori», Instagram reel de probă cu fila Audiență.
 - Vi 30.10: capturile pudrei la 48h (TikTok «Prezentare generală» + «Spectatori», Instagram), din care se decide itemul Lu 02.11.
 
 ## Reeluri (cerute explicit de ea, 28.10; fluxul ei: ChatGPT grilă 5×3 → video în CapCut/Gemini)
