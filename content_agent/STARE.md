@@ -7,9 +7,9 @@
 ## Planul săptămânii (27.10–02.11, aprobat; starea «făcut/postat» pe zile = tabelul din `context/plan_continut.md`, se ține acolo)
 | Zi | Item | Stare |
 |---|---|---|
-| Ma 27 | Estée vs MAC (postare) | publicat 27.10; TikTok la ~28h: 277 viz., 0 salvări, 0 comentarii (măsurătoare timpurie) |
+| Ma 27 | Estée vs MAC (postare) | publicat 27.10 (~17:01); TikTok la ~16h: 277 viz., 0 salvări, 0 comentarii (măsurătoare timpurie); capturile la 48h: Jo 29.10 după 17:01 |
 | Mi 28 | Carusel pudră liberă vs compactă | **POSTAT 28.10, ora 18:14, pe Instagram și TikTok** (confirmat de ea); capturi la 48h = Vi 30.10 după 18:14 |
-| Jo 29 | liber în plan; propus: reel Merit seara (test de oră) | reel Merit: prompturi gata, video generat de ea în CapCut, de verificat înainte de postare |
+| Jo 29 | liber în plan; propus: reel Merit seara | reel Merit: prompturi gata, video generat de ea în CapCut, de verificat înainte de postare |
 | Vi 30 | Carusel «Dewy, satinat sau mat» | text gata și verificat complet; **imaginile negenerate** |
 | Sa 31 | Carusel «De ce 9,5 și nu 10» (Banana) | text gata și verificat complet; **imaginile negenerate** |
 | Du 01 | LIBER (decizia ei, 28.10) | — |
@@ -17,7 +17,7 @@
 
 ## Așteaptă de la Andreea
 - Imaginile pentru finisaje (8) și pentru Banana (5): le generează în ChatGPT, mi le trimite, `verificator-imagini`.
-- Joi 29.10 după 5:00: capturile pentru MAC (TikTok «Spectatori» + IG), apoi analiza măsurătorilor.
+- Joi 29.10 după 17:01: capturile pentru MAC la 48h (TikTok «Spectatori» + IG), apoi analiza măsurătorilor.
 - Ce postează joi (reel Merit sau Alix Avien) și când.
 - Vi 30.10: capturile pudrei la 48h (TikTok «Prezentare generală» + «Spectatori», Instagram), din care se decide itemul Lu 02.11.
 
