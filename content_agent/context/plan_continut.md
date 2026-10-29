@@ -16,7 +16,7 @@
 | Du 01.11 | liber (decizia ei, 28.10) | — | — |
 | Lu 02.11 | Carusel educațional, condiționat de pudră | nu (așteaptă cifrele pudrei) | nu |
 | în afara planului | Reel Merit (cerut de ea, 28.10) | prompturi gata; video în lucru, de verificat | nu |
-| în afara planului | Reel blush Alix Avien (cerut de ea, 28.10) | da (caption-uri gata) | **da, doar pe TikTok, 29.10** (presupus «celălalt video», [DE CONFIRMAT]); Instagram: nu |
+| în afara planului | Reel blush Alix Avien (cerut de ea, 28.10) | da (caption-uri gata) | **da, 29.10: TikTok + Instagram ca «Reel de probă»** (presupus «celălalt video», [DE CONFIRMAT]) |
 
 ## 1. Cadru
 - 27.10.2026 = marți [C]. Ritm: 7 = țintă, nu obligație. **Planul are 5 itemi (Ma, Mi, Vi, Sa, Lu) + Jo 29 și Du 01.11 libere** (Du 01.11: decizia ei, 28.10) (în 19–25.10 s-au postat 4 [F]; două postări gata de text, MAC și pudra, sunt încă nepostate; contul nu e un job, `brand.md`).
