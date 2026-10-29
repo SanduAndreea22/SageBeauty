@@ -15,7 +15,8 @@
 | Sa 31.10 | Carusel «De ce 9,5 și nu 10» (Banana) | text gata și verificat; imagini negenerate | nu |
 | Du 01.11 | liber (decizia ei, 28.10) | — | — |
 | Lu 02.11 | Carusel educațional, condiționat de pudră | nu (așteaptă cifrele pudrei) | nu |
-| în afara planului | Reel Merit; reel blush Alix Avien (cerute de ea, 28.10) | prompturi/caption-uri gata | nu |
+| în afara planului | Reel Merit (cerut de ea, 28.10) | prompturi gata; video în lucru, de verificat | nu |
+| în afara planului | Reel blush Alix Avien (cerut de ea, 28.10) | da (caption-uri gata) | **da, doar pe Instagram, 29.10** (presupus «celălalt video», [DE CONFIRMAT]); TikTok: nu |
 
 ## 1. Cadru
 - 27.10.2026 = marți [C]. Ritm: 7 = țintă, nu obligație. **Planul are 5 itemi (Ma, Mi, Vi, Sa, Lu) + Jo 29 și Du 01.11 libere** (Du 01.11: decizia ei, 28.10) (în 19–25.10 s-au postat 4 [F]; două postări gata de text, MAC și pudra, sunt încă nepostate; contul nu e un job, `brand.md`).

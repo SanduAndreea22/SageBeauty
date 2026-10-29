@@ -9,7 +9,7 @@
 |---|---|---|
 | Ma 27 | Estée vs MAC (postare) | publicat 27.10 (~17:01); TikTok la ~16h: 277 viz., 0 salvări, 0 comentarii (măsurătoare timpurie); capturile la 48h: Jo 29.10 după 17:01 |
 | Mi 28 | Carusel pudră liberă vs compactă | **POSTAT 28.10, ora 18:14, pe Instagram și TikTok** (confirmat de ea); capturi la 48h = Vi 30.10 după 18:14 |
-| Jo 29 | liber în plan; propus: reel Merit seara | reel Merit: prompturi gata, video generat de ea în CapCut, de verificat înainte de postare |
+| Jo 29 | liber în plan; Andreea a postat reel-ul cu Alix Avien pe Instagram (nu Merit) | reel Merit: prompturi gata, video generat de ea în CapCut, de verificat înainte de postare |
 | Vi 30 | Carusel «Dewy, satinat sau mat» | text gata și verificat complet; **imaginile negenerate** |
 | Sa 31 | Carusel «De ce 9,5 și nu 10» (Banana) | text gata și verificat complet; **imaginile negenerate** |
 | Du 01 | LIBER (decizia ei, 28.10) | — |
@@ -23,7 +23,7 @@
 
 ## Reeluri (cerute explicit de ea, 28.10; fluxul ei: ChatGPT grilă 5×3 → video în CapCut/Gemini)
 - Merit Flush Balm: `outputs/reels/2026-10-28-merit-flush-balm.md` (PROMPT A + PROMPT B). Nuanța «Cheeky» nu se scrie.
-- Blush Alix Avien (videoul de referință): `outputs/reels/2026-10-28-alix-avien-blush.md` (doar caption + hashtag-uri; nuanța necunoscută).
+- Blush Alix Avien (videoul de referință): `outputs/reels/2026-10-28-alix-avien-blush.md` (doar caption + hashtag-uri; nuanța necunoscută). **Postat 29.10 pe Instagram (doar IG; presupus, de confirmat).**
 - Exemplele ei: `knowledge/examples/` (prompt Tarte, grila, videoul, promptul care a mers). **Când exemplul ei și interpretarea mea se bat, câștigă exemplul ei.**
 
 ## Decizii recente (jurnal complet: `context/preferinte.md`)
