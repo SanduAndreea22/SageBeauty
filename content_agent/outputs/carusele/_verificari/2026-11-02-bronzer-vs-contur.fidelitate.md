@@ -1,10 +1,7 @@
-# Evaluator română, ETAPA 2 (fidelitate): «Bronzer vs contur» (Lu 02.11), runda 1
+# Evaluator română, ETAPA 2 (fidelitate): «Bronzer vs contur» (Lu 02.11), stare curentă
 
-Raport scris de `evaluator-romana`, salvat de orchestrator, condensat. Surse: brief + research V2.
+Un singur raport, suprascris la reverificare. Salvat de orchestrator, condensat.
 
-## VERDICT: NEFIDEL, minor (sens neschimbat, nicio experiență adăugată)
-- **D1 ecr. 7:** rândul 2 «are ton rece sau neutru» fără «de obicei» (sursa: «în general»; ecr. 4 îl are) → adaugă «de obicei» (sau un rând separat «De obicei, bronzerul are ton cald, iar conturul rece sau neutru»). Rândul 3 «doar un efect optic» → «Conturul e un efect optic» («doar» nu e în sursă).
-- **D2 ecr. 6 + prompt imagine 6:** «bine blenduit pe margini» → «bine blenduit» (sursa: «neamestecat», nu «pe margini»). «blenduit» rămâne [DE APROBAT].
-- Reformulările din rundele 1–2 («efect optic», «aduce un aspect cald», «De obicei…», «unele magazine vând un singur produs pentru ambele, stick de contur și bronzer», «uneori vândute») = FIDELE. Tabelul «Rolul fiecărei informații» ecr. 5: adaugă pct. 5 și 8 din V2 pe lângă pct. 9.
-- Observație (nu fidelitate): caption TikTok cu alegere între două opțiuni deviază de la brief («întrebarea finală fără alegere predefinită»); decide orchestratorul/paznicul.
-- După D1–D2: etapa 1 se rulează din nou, oarbă, pe textul modificat.
+Runda 1: NEFIDEL minor (D1 ecr. 7 «de obicei» lipsă / «doar»; D2 ecr. 6 «pe margini») → reparate.
+Reverificare (o dată, același evaluator): **FIDEL**. D1, D2 rezolvate; «așa că» din ecr. 6 are sursă în V1 pct. 3 (+ V2 pct. 3); «culoare» în loc de «ton», «imită umbra», ecr. 5 reordonat = fidele (V1 pct. 5; V2 pct. 5, 8, 9). Fără experiență/motiv adăugat. Observație: caption TikTok doar cu trimiterea = abatere de la brief/C7, decide Andreea.
+Retușurile ulterioare: ecr. 5 «Fiecare are și alte denumiri… se mai numește pudră bronzantă, iar conturul, contouring» (V1 pct. 5 / V2 pct. 9) și ecr. 7 «contur care nu e bine blenduit» (V2 pct. 7) = în limitele surselor.
