@@ -17,7 +17,7 @@
 
 ## DE FĂCUT: planul pentru 03.11–09.11 (notat 30.10, la cererea Andreei)
 - **Nu există încă un plan pentru săptămâna 03.11–09.11.** Planul curent (27.10–02.11) se încheie Lu 02.11. Când se epuizează, directorul propune un plan nou ca CIORNĂ (folosește măsurătorile MAC/pudră/reeluri din `outputs/log.md`, raportul `outputs/rapoarte/2026-10-30-masuratori-si-decizie-lu02.md` și `outputs/idei_in_asteptare.md`); devine plan doar după «da» de la Andreea. Nu se scrie conținut pentru 03.11+ până nu e aprobat.
-- Brief-ul pentru Lu 02.11 («Primer vs spray fixator») continuă, fiind în planul curent aprobat.
+- **Lu 02.11 (decizie 30.10):** «Primer vs spray fixator» NU a trecut Testul perechii (o singură diferență reală fără ordine; se bate cu primerul 13.10; `outputs/carusele/_verificari/2026-11-02-primer-vs-spray-fixator.test-pereche.md`). Andreea: «Alegi voi» → ales «De ce se strânge anticearcănul în jurul ochilor» (alternativa din plan, problemă concretă ca fondul din 23.09), cu fraza de trimitere păstrată; NU mai e test curat cu o singură variabilă (se schimbă și formatul). Risc de verificat în brief: a treia postare despre zona de sub ochi în 6 zile (MAC 27.10, Banana 31.10).
 
 ## Așteaptă de la Andreea
 - **29.10 (târziu), Andreea: imaginile pentru finisaje le generează «mâine» (Vi 30.10)**; caruselul rămâne în plan pe Vi 30. Ordinea: generează → trimite → verific mărit → postează.
