@@ -37,7 +37,7 @@
 - Exemplele ei: `knowledge/examples/` (prompt Tarte, grila, videoul, promptul care a mers). **Când exemplul ei și interpretarea mea se bat, câștigă exemplul ei.**
 
 ## Decizii recente (jurnal complet: `context/preferinte.md`)
-- **Nerepetare = nu facem un ȘIR pe aceeași temă** (ex. 3 zile la rând doar bronzer sau doar ordinea produselor); o idee/un sfat poate reveni după o pauză sau într-un alt subiect (Andreea, 30.10; clarificare în `content_agent/CLAUDE.md`). Nuanță, ordine, formule se pot folosi dacă apar în rezumatele `research`.
+- **Nerepetare = să nu se repete TEMA (nu anumite fraze)**, adică nu facem un ȘIR pe aceeași temă (ex. 3 zile la rând doar bronzer sau doar ordinea produselor); o idee/un sfat poate reveni după o pauză sau într-un alt subiect (Andreea, 30.10; clarificare în `content_agent/CLAUDE.md`). Nuanță, ordine, formule se pot folosi dacă apar în rezumatele `research`.
 - «Tu», niciodată «dumneavoastră» (Andreea are 26 de ani).
 - Totul se pune pe `main`; ce nu e comis și urcat se pierde când sesiunea se închide.
 - Fără ghilimele pe cuvintele puse în evidență în textele de pe imagini.
