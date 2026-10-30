@@ -1,48 +1,47 @@
-# Ecrane — «Bronzer vs contur» (carusel EDUCAȚIONAL, Lu 02.11; versiune după avizul directorului; test de înțelegere, regula 4c)
+# Ecrane — «Bronzer vs contur» (carusel EDUCAȚIONAL, Lu 02.11; versiune după avizul directorului și raportul evaluatorului; test de înțelegere, regula 4c)
 Un ecran = un slide, exact ca pe imagine (titlu + text), fără note. Citește FIECARE ecran singur, ca și cum ar fi singurul pe care îl vede cititoarea (regula 4c, 22.10).
 
 ## Ecran 1 (copertă)
 Bronzerul și conturul feței nu sunt același lucru.
 
 ## Ecran 2
-Ce urmărește bronzerul și ce urmărește conturul feței.
-Bronzerul urmărește un aspect cald, ca de piele ușor bronzată, după zile petrecute la soare. Conturul feței urmărește umbra: adaugă dimensiune și poate face trăsăturile să pară mai definite.
+Ce efect are bronzerul și ce efect are conturul feței.
+Bronzerul aduce un aspect cald, ca după câteva zile la soare. Conturul creează umbră: dă relief și poate face trăsăturile să pară mai bine definite.
 
 ## Ecran 3
 Ce face bronzerul pe față.
-Bronzerul se pune pe zonele în care ar bate soarele, de exemplu pe pomeți și pe frunte, ca fața să pară încălzită. Are, în general, un ton cald, auriu sau teracotă. Pus pe toată fața, poate arăta artificial.
+Bronzerul se pune pe zonele în care ar bate soarele, de exemplu pe pomeți și pe frunte, ca fața să aibă un aspect cald. De obicei are un ton cald, spre auriu sau teracotă. Pus pe toată fața, poate arăta artificial.
 
 ## Ecran 4
 Ce face conturul feței.
-Conturul feței imită umbra și se pune pe zonele în care ar cădea umbra, de exemplu sub pomeți, pe tâmple și pe linia maxilarului. Are, în general, un ton rece sau neutru. Conturul feței e o iluzie optică: poate face fața să pară mai definită, dar nu îi schimbă structura.
+Conturul imită umbra și se pune pe zonele în care ar cădea umbra, de exemplu sub pomeți, pe tâmple și pe linia maxilarului. De obicei are un ton rece sau neutru. E un efect optic: poate face fața să pară mai definită, dar nu îi schimbă structura.
 
 ## Ecran 5
-În magazine, bronzerul și conturul feței apar uneori împreună.
-Bronzerul se numește și pudră bronzantă. Conturul feței se numește și contur, conturare sau contouring. Unele magazine vând chiar un singur produs sub ambele nume, de exemplu un stick de contur și bronzer.
+În magazine, bronzerul și conturul feței apar uneori ca un singur produs.
+Bronzerul se numește și pudră bronzantă. Conturul apare și sub numele de conturare sau contouring. Unele magazine vând un singur produs care se numește și bronzer, și contur, de exemplu un stick pentru contur și bronzer.
 
 ## Ecran 6
-Ce poate ieși prost cu bronzerul și cu conturul feței.
-Un bronzer cald, folosit ca umbră, poate ieși portocaliu. Umbra reală nu e caldă. Conturul feței poate lăsa linii dure dacă nu e estompat. Un bronzer sau un contur al feței prea închis poate lăsa pete și un aspect murdar.
+Ce poate merge prost cu bronzerul și cu conturul feței.
+Un bronzer cald, folosit ca umbră, poate ieși portocaliu. În realitate, umbra nu are ton cald. Conturul poate lăsa linii dure dacă nu e bine blenduit pe margini. Un bronzer sau un contur prea închis la culoare poate lăsa pete și un aspect murdar.
 
 ## Ecran 7
 Bronzerul și conturul feței, pe scurt.
-În general:
-Bronzerul: căldură, ca de piele bronzată; ton cald; zone în care ar bate soarele.
-Conturul feței: umbră și definire; ton rece sau neutru; zone în care ar cădea umbra.
-Limite: bronzerul pe toată fața poate arăta artificial; conturul feței e o iluzie optică și nu schimbă structura feței.
-Ce poate ieși prost: umbre portocalii, linii dure, pete.
+Bronzerul dă căldură, ca de piele bronzată, se pune unde ar bate soarele și are, de obicei, ton cald.
+Conturul creează umbră și relief, se pune unde ar cădea umbra și are ton rece sau neutru.
+Ține minte: bronzerul pus pe toată fața poate arăta artificial, iar conturul e un efect optic și nu schimbă structura feței.
+Ce poate merge prost: umbre portocalii, linii dure și pete.
 
 ## Ecran 8 (final)
-Ce credeai tu că face bronzerul, până să afli diferența dintre el și conturul feței?
+Ce credeai că face bronzerul înainte să afli diferența dintre el și contur?
 
 ## Instagram — descriere (fraza de trimitere, [DE APROBAT] de Andreea)
-Trimite postarea unei prietene care vrea să afle ce face bronzerul și ce face conturul feței.
+Trimite postarea unei prietene care se întreabă ce diferență e între bronzer și contur.
 
 ## TikTok — titlu
 Bronzer vs contur: căldură sau umbră? 🤎
 
 ## TikTok — caption (varianta cu două propoziții)
-Cum ți-ai explicat până acum ce face bronzerul? Trimite postarea unei prietene care vrea să afle ce face bronzerul și ce face conturul feței.
+Dintre bronzer și contur, pe care l-ai încerca prima dată? Trimite postarea unei prietene care se întreabă ce diferență e între bronzer și contur.
 
 ## TikTok — caption (varianta doar cu trimiterea)
-Trimite postarea unei prietene care vrea să afle ce face bronzerul și ce face conturul feței.
+Trimite postarea unei prietene care se întreabă ce diferență e între bronzer și contur.
