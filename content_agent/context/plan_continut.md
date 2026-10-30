@@ -7,6 +7,8 @@
 
 > **De făcut (notat 30.10, Andreea: «încă nu avem planul»):** planul pentru 03.11–09.11 nu există; directorul îl propune ca ciornă după Lu 02.11, aprobare Andreea. Până atunci nu se pornește conținut pentru 03.11+. Detalii: `STARE.md`.
 
+> **Lu 02.11 (30.10, orchestrator, Andreea: «alegi voi»): fără carusel educațional.** «Primer vs spray fixator», «De ce se strânge anticearcănul» și «Bronzer vs contur» au picat poarta de material (rămâne o singură diferență, ~4–5 slide-uri, nu 8). Lu 02.11 = liber în planul de creare; opțional: reel Merit, dacă videoul iese bine și e verificat. Experimentul 1b (fraza de trimitere) trece în planul 03–09.11. Rândul «Lu 02.11» din tabelul de mai jos și linia «Implicit» de la Lu 02.11 sunt depășite de această notă.
+
 ## Stare de execuție (se actualizează când Andreea spune «postat»; aceeași stare în `outputs/log.md`, coloana Status)
 | Zi | Item | Făcut? | Postat? |
 |---|---|---|---|

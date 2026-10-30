@@ -15,6 +15,9 @@
 | Du 01 | LIBER (decizia ei, 28.10) | — |
 | Lu 02 | Carusel educațional, condiționat de cifrele pudrei | de decis după capturile la 48h |
 
+## Lu 02.11 (decizie 30.10, orchestrator, «alegi voi»): FĂRĂ carusel educațional
+- Trei subiecte au picat poarta de material: «Primer vs spray fixator», «De ce se strânge anticearcănul» (abandonat de director) și «Bronzer vs contur» (`outputs/carusele/_verificari/2026-11-02-bronzer-vs-contur.test-pereche.md`): fără ordine, nuanță și tehnică (deja spuse sau interzise) rămâne o singură diferență, material pentru ~4–5 slide-uri, nu 8. Nu forțăm un carusel subțire. **Lu 02.11 = liber în planul de creare; opțional: reel Merit, dacă videoul iese bine și e verificat.** Experimentul 1b (fraza de trimitere) trece în planul 03–09.11, pe un subiect cu material suficient.
+
 ## DE FĂCUT: planul pentru 03.11–09.11 (notat 30.10, la cererea Andreei)
 - **Nu există încă un plan pentru săptămâna 03.11–09.11.** Planul curent (27.10–02.11) se încheie Lu 02.11. Când se epuizează, directorul propune un plan nou ca CIORNĂ (folosește măsurătorile MAC/pudră/reeluri din `outputs/log.md`, raportul `outputs/rapoarte/2026-10-30-masuratori-si-decizie-lu02.md` și `outputs/idei_in_asteptare.md`); devine plan doar după «da» de la Andreea. Nu se scrie conținut pentru 03.11+ până nu e aprobat.
 - **Lu 02.11 (decizie 30.10):** «Primer vs spray fixator» NU a trecut Testul perechii (o singură diferență reală fără ordine; se bate cu primerul 13.10; `outputs/carusele/_verificari/2026-11-02-primer-vs-spray-fixator.test-pereche.md`). Andreea: «Alegi voi» → ales «De ce se strânge anticearcănul în jurul ochilor» (alternativa din plan, problemă concretă ca fondul din 23.09), cu fraza de trimitere păstrată; NU mai e test curat cu o singură variabilă (se schimbă și formatul). Risc de verificat în brief: a treia postare despre zona de sub ochi în 6 zile (MAC 27.10, Banana 31.10).
