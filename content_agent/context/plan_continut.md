@@ -5,6 +5,8 @@
 
 > **Fișa de surse (Pasul 0).** TIP: plan strategic (nu e conținut de postat). FOLOSITE: `log.md` (integral), planul 19–25.10, profilul strategic, `content_strategy.md`, `idei_in_asteptare.md`, `hashtaguri.md`, retro 13.10, `produse_incercate.md` și `despre_mine.md` (doar existența notelor/materialului la itemii EXPERIENȚĂ și personal), `preferinte.md` (doar căutare 25–27.10). EXCLUSE: cifrele plătite (reclama de 10 RON), orice părere nouă a ei, itemii scoși de ea (spa Pinterest, analiza tenului, ochi căzuți, «Două AI-uri», «Dau note — Tested by Deea», Rare Beauty vs YSL: doar când spune ea).
 
+> **De făcut (notat 30.10, Andreea: «încă nu avem planul»):** planul pentru 03.11–09.11 nu există; directorul îl propune ca ciornă după Lu 02.11, aprobare Andreea. Până atunci nu se pornește conținut pentru 03.11+. Detalii: `STARE.md`.
+
 ## Stare de execuție (se actualizează când Andreea spune «postat»; aceeași stare în `outputs/log.md`, coloana Status)
 | Zi | Item | Făcut? | Postat? |
 |---|---|---|---|

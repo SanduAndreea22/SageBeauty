@@ -15,6 +15,10 @@
 | Du 01 | LIBER (decizia ei, 28.10) | — |
 | Lu 02 | Carusel educațional, condiționat de cifrele pudrei | de decis după capturile la 48h |
 
+## DE FĂCUT: planul pentru 03.11–09.11 (notat 30.10, la cererea Andreei)
+- **Nu există încă un plan pentru săptămâna 03.11–09.11.** Planul curent (27.10–02.11) se încheie Lu 02.11. Când se epuizează, directorul propune un plan nou ca CIORNĂ (folosește măsurătorile MAC/pudră/reeluri din `outputs/log.md`, raportul `outputs/rapoarte/2026-10-30-masuratori-si-decizie-lu02.md` și `outputs/idei_in_asteptare.md`); devine plan doar după «da» de la Andreea. Nu se scrie conținut pentru 03.11+ până nu e aprobat.
+- Brief-ul pentru Lu 02.11 («Primer vs spray fixator») continuă, fiind în planul curent aprobat.
+
 ## Așteaptă de la Andreea
 - **29.10 (târziu), Andreea: imaginile pentru finisaje le generează «mâine» (Vi 30.10)**; caruselul rămâne în plan pe Vi 30. Ordinea: generează → trimite → verific mărit → postează.
 - Imaginile pentru finisaje (8) și pentru Banana (5): le generează în ChatGPT, mi le trimite, `verificator-imagini`.
