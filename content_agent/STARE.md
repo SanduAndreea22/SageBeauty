@@ -15,7 +15,9 @@
 | Du 01 | LIBER (decizia ei, 28.10) | — |
 | Lu 02 | Carusel educațional, condiționat de cifrele pudrei | de decis după capturile la 48h |
 
-## Lu 02.11 (decizie 30.10, orchestrator, «alegi voi»): FĂRĂ carusel educațional
+## **ANULAT 30.10 (Andreea: «Stai puțin… poți folosi nuanță, ordine, formule dacă sunt găsite în rezumate pe research»):** interdicțiile din briefuri (nuanță, ordine, formule, tehnică) NU sunt absolute: se pot folosi când apar în rezumatele `research` ([O]). Testul perechii se refă cu material complet; Lu 02.11 revine pe «Bronzer vs contur» (research v2 fără interdicții, apoi Test și text), cu fraza de trimitere. Nerepetarea față de postările vechi rămâne de declarat, dar o suprapunere de IDEI cunoscută e acceptată de ea pe aceste teme. Textul de mai jos e istoric.
+
+## (istoric) Lu 02.11 (decizie 30.10, orchestrator, «alegi voi»): FĂRĂ carusel educațional
 - Trei subiecte au picat poarta de material: «Primer vs spray fixator», «De ce se strânge anticearcănul» (abandonat de director) și «Bronzer vs contur» (`outputs/carusele/_verificari/2026-11-02-bronzer-vs-contur.test-pereche.md`): fără ordine, nuanță și tehnică (deja spuse sau interzise) rămâne o singură diferență, material pentru ~4–5 slide-uri, nu 8. Nu forțăm un carusel subțire. **Lu 02.11 = liber în planul de creare; opțional: reel Merit, dacă videoul iese bine și e verificat.** Experimentul 1b (fraza de trimitere) trece în planul 03–09.11, pe un subiect cu material suficient.
 
 ## DE FĂCUT: planul pentru 03.11–09.11 (notat 30.10, la cererea Andreei)
