@@ -87,6 +87,7 @@ Pentru toți: măsurare la **48h exact** (vârsta scrisă pe captură), TikTok +
 - **Regula din Experimentul 1** (aprobată 20.10): ambele praguri atinse → încă un X vs Y generic cu altă pereche (propus: «Primer vs spray fixator»; risc de verificat: primer 13.10 și ordinea 21.10; alternativă «Fond vs BB/CC», dar fondul e deja subiect în 5 postări) · un singur prag → același format cu UN singur lucru schimbat · niciunul → nu mai propun X vs Y generic.
 - **Implicit** (fără captură sau niciun prag): «De ce se strânge anticearcănul în jurul ochilor» (Glow Diary Investigates, 16.10; problemă căutată, nu X vs Y). [H] risc: 6 zile după MAC, același produs-zonă; fără notele ei, fără produsele ei.
 - **De ce:** [F] două ghiduri căutabile din trei au dat 0 salvări; itemul se alege după dată reală, nu după intuiție. Prag [R]: ≥3 salvări TikTok. Efort ≈8.
+- **Brief:** `outputs/briefuri/2026-10-30-item-lu02-primer-vs-spray-fixator.md` (30.10; Andreea 30.10: «Da, pornește brief-ul pentru luni»: «Primer vs spray fixator», același format ca pudra, UN singur lucru schimbat = fraza de trimitere în caption `[DE APROBAT]`; prag distribuiri ≥2 ȘI salvări ≥3 TikTok la 48h; verdict nerepetare: păstrare cu condiții + «Testul perechii» după `research`; dacă iese doar «înainte vs după» = înlocuire, rezerva «Fond vs BB/CC»).
 
 ## 4. Nerepetare față de log (ultimele 7: portocaliu 16, blush 17, VS 18, Supergoop 19, fond 20, ordinea 21, paleta 22) și față de cele două postări gata
 | Item | Verdict |
