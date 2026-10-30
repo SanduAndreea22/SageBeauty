@@ -61,6 +61,7 @@ folosesti direct, fara sa consumi un item din el (vezi "Cand Andreea da o tema e
 - **Retentie:** in medie se vad doar ~2 din 8 slide-uri la caruselele lungi (23.09: 2,1/8; „Prea scump” 13.10: 2,5/8, ≈31%); slide-ul 2 trebuie sa fie util singur (regula aplicata).
 - **Rezultatele se judeca la ~48h**, nu la cateva ore; vizualizarile vin din postari noi (ritmul conteaza).
 - **PLATIT ≠ organic:** „Dau note BelleBox” (9,3% like) si fondul promovat NU se folosesc ca dovada (CORECTURA 2026-10-02); „Dau note” nu are inca o cifra organica buna.
+- **X vs Y generic, pudră 28.10 (TikTok, ~50h, organic):** 570 viz., 3 salvări, 0 distribuiri, 1 comentariu real [F]; un singur prag din două atins; un punct de date, nu tipar [H]. Detalii: `outputs/rapoarte/2026-10-30-masuratori-si-decizie-lu02.md`.
 - **TikTok vs Instagram:** pe TikTok ajunge publicul tinta (femei pasionate de beauty, skincare, fara limita de tara/varsta, 22.10); postarile Instagram raman la cercul existent (la 29.09: 850 urmaritori, 84,7% barbati; fila Audienta lipsea). Formularea „TikTok = crestere, IG = vitrina” NU mai e regula (RESPINS 29.09).
 
 ## Idei venite din comentarii (pentru planul urmator)
