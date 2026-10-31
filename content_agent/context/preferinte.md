@@ -597,3 +597,5 @@ Aplicate: (20) textul de pe poza singură îl scrie `agent-postare`; (21) Dovad�
 - **2026-10-31 (Andreea, despre «Plan IA» TikTok):** sfaturile (inclusiv cele pe Rocket League) sunt idei din postările altor creatori, fiindcă ea are toate subiectele setate la fel, fără favorite. Deci nu reflectă contul SageBeauty și nu se folosesc ca recomandare pentru el.
 
 - **2026-10-31 (Andreea: «Acum e bine»):** a setat subiectele din TikTok (captură în `knowledge/examples/tiktok-plan-ia-2026-10-31/setari-subiecte-tiktok.jpg`): «Mai mult» la Modă și frumusețe, Stil de viață, Umor și Conținut generat de IA; restul «Implicit». Sfaturile «Plan IA» de acum încolo ar trebui să fie mai apropiate de beauty (de văzut la următoarele).
+
+- **2026-10-31 (Andreea):** «Cred că postez întâi Dew azi... și mâine Banana»: finisajele azi (Sa 31.10), Banana mâine (Du 01.11), bronzer luni 02.11 (neschimbat). Statusul în `log.md` rămâne «draft» până confirmă ea postarea și ora.
