@@ -595,3 +595,5 @@ Aplicate: (20) textul de pe poza singură îl scrie `agent-postare`; (21) Dovad�
 - **2026-10-31 (Andreea: «Sfaturi de la tiktok»):** 4 capturi din «Plan IA» TikTok (tema skincares) salvate în `knowledge/examples/` și trecute în `outputs/idei_in_asteptare.md`; fără acțiune până cere ea.
 
 - **2026-10-31 (Andreea, despre «Plan IA» TikTok):** sfaturile (inclusiv cele pe Rocket League) sunt idei din postările altor creatori, fiindcă ea are toate subiectele setate la fel, fără favorite. Deci nu reflectă contul SageBeauty și nu se folosesc ca recomandare pentru el.
+
+- **2026-10-31 (Andreea: «Acum e bine»):** a setat subiectele din TikTok (captură în `knowledge/examples/tiktok-plan-ia-2026-10-31/setari-subiecte-tiktok.jpg`): «Mai mult» la Modă și frumusețe, Stil de viață, Umor și Conținut generat de IA; restul «Implicit». Sfaturile «Plan IA» de acum încolo ar trebui să fie mai apropiate de beauty (de văzut la următoarele).
