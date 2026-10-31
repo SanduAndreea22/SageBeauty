@@ -15,7 +15,7 @@
 | Ma 27.10 | Estée vs MAC (postare O poză) | da | **da**, 27.10, TikTok + Instagram; rezultat final: TikTok 285 viz., 0 salvări, 0 comentarii; Instagram 60 viz., 100% urmăritori; prag (≥1 comentariu real + ≥2 salvări) NEATINS |
 | Mi 28.10 | Carusel pudră liberă vs compactă | da (text + 8 imagini verificate BUN) | **da**, 28.10, Instagram + TikTok (confirmat de Andreea; măsurare 48h = Vi 30.10) |
 | Jo 29.10 | liber în plan (propus: reel Merit seara) | reel Merit: prompturi gata, video generat de ea, de verificat | nu |
-| Vi 30.10 | Carusel «Dewy, satinat sau mat» | text gata și verificat; 8 imagini verificate BUN (31.10) | **da**, Sa 31.10 la 14:46 (mutat de pe Vi 30.10; Andreea 31.10; platformele nespecificate; măsurare 48h = Lu 02.11 ~14:46) |
+| Vi 30.10 | Carusel «Dewy, satinat sau mat» | text gata și verificat; 8 imagini verificate BUN (31.10) | **da**, Sa 31.10 la 14:46 (mutat de pe Vi 30.10; Andreea 31.10; Instagram + TikTok; măsurare 48h = Lu 02.11 ~14:46) |
 | Sa 31.10 | Carusel «De ce 9,5 și nu 10» (Banana) | text gata și verificat; imagini negenerate | nu |
 | Du 01.11 | liber (decizia ei, 28.10) | — | — |
 | Lu 02.11 | Carusel educațional, condiționat de pudră | nu (așteaptă cifrele pudrei) | nu |
