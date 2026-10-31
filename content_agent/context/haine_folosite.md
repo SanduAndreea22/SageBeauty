@@ -35,6 +35,7 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 28.10 | Reel Merit Flush Balm (draft, prompt video) | bluză din bumbac verde-lime (verde-gălbui aprins), decolteu rotund |
 | 30.10 | Dewy, satinat sau mat (draft) | bluză din bumbac turcoaz (verde-albăstrui saturat, ca apa de mare), decolteu rotund (copertă + slide 8) |
 | 31.10 | De ce 9,5 și nu 10 — Rodial Banana Lowlighter (draft) | bluză din bumbac roșu-mac (roșu curat, aprins, ca floarea de mac), decolteu rotund (copertă + slide 5) |
+| 02.11 | Bronzer vs contur (draft) | bluză din bumbac albastru-pudră (powder blue, pastel prăfuit, mat, mai deschis și mai puțin cenușiu decât gri-albăstrui 07.10 și albastru-cer 01.10), decolteu rotund (copertă + slide 8) |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
 Lista de culori „încă nefolosite” nu se mai ține aici (toate cele propuse au fost luate). Culorile luate sunt in tabelul de mai sus. La alegere: citești tabelul de mai sus și alegi o haină și o culoare care nu apar. (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)

@@ -47,3 +47,7 @@
 
 ## Unde e ce
 `outputs/log.md` = jurnalul conținutului și al măsurătorilor · `context/plan_continut.md` = planul activ · `outputs/briefuri/`, `outputs/carusele/`, `outputs/reels/` (+ `_verificari/`) · `knowledge/` = produse, poze reale, exemple.
+
+
+## 31.10: carusel Lu 02.11 «Bronzer vs contur» (EDUCAȚIONAL, 8 slide-uri)
+Text final, verificat prin tot lanțul (fișier: `outputs/carusele/2026-11-02-bronzer-vs-contur.md`, rapoarte în `_verificari/`). **Așteaptă de la Andreea:** aprobarea frazei de trimitere (varianta A), acordul pentru caption TikTok doar cu trimiterea (abatere de la C7), cuvântul «blenduit», sunetul «Electric Feel»; apoi generează cele 8 imagini (1 și 8 cu poza de referință), eu le verific mărite înainte de postare. Haina (bluză albastru-pudră) e în `context/haine_folosite.md`; rând în `log.md` (draft).

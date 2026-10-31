@@ -17,8 +17,8 @@ Ce face conturul feței.
 Conturul imită umbra și se pune pe zonele în care ar cădea umbra, de exemplu sub pomeți, pe tâmple și pe linia maxilarului. De obicei are o culoare rece sau neutră. E un efect optic: poate face fața să pară mai definită, dar nu îi schimbă structura.
 
 ## Ecran 5
-Chiar dacă efectele sunt diferite, unele magazine vând bronzerul și conturul feței într-un singur produs.
-Unele magazine vând un singur produs pentru ambele, de exemplu un stick de contur și bronzer. Fiecare are și alte denumiri: bronzerul se mai numește pudră bronzantă, iar conturul, contouring.
+Efectele sunt diferite, dar uneori le găsești într-un singur produs.
+De exemplu, un stick de contur și bronzer. Cele două au și alte denumiri: bronzerul se mai numește pudră bronzantă, iar conturul, contouring.
 
 ## Ecran 6
 Ce poate merge prost cu bronzerul și cu conturul feței.
@@ -30,7 +30,7 @@ Bronzerul dă căldură, ca de piele bronzată, și se pune unde ar bate soarele
 Conturul imită umbra: dă relief și se pune unde ar cădea umbra.
 De obicei, bronzerul are o culoare caldă, iar conturul una rece sau neutră.
 Ține minte: bronzerul pus pe toată fața poate arăta nenatural. Conturul e un efect optic și nu schimbă structura feței.
-Ce poate merge prost: bronzer folosit ca umbră (iese portocaliu), contur care nu e bine blenduit (linii dure), produs prea închis la culoare (pete).
+Ce poate merge prost: bronzer folosit ca umbră (poate ieși portocaliu), contur care nu e bine blenduit (linii dure), produs prea închis la culoare (pete).
 
 ## Ecran 8 (final)
 Ce credeai că face bronzerul înainte să afli diferența dintre el și contur?
