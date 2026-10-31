@@ -591,3 +591,5 @@ Aplicate: (20) textul de pe poza singură îl scrie `agent-postare`; (21) Dovad�
 - **2026-10-31 (Andreea: «Aprob tot»):** caruselul Lu 02.11 «Bronzer vs contur»: aprobate fraza de trimitere (varianta A), caption TikTok doar cu trimiterea (excepție de la C7, acordată), cuvântul «blenduit» (rămâne) și sunetul «Electric Feel» – MGMT. Marcajele `[DE APROBAT]` din fișier înlocuite cu «APROBAT de Andreea, 31.10».
 
 - **2026-10-31 (Andreea: «Lasăm așa, e ok ș»):** slide 2 din «Banana 9,5» (Sa 31.10) rămâne cu «blenduieşte» scris cu sedilă (ş), nu cu virgulă; decizia ei, ca la 24.10 (paleta). Restul slide-ului 2 verificat BUN (flaconul cu textul mic corect după regenerare). Rămân de primit slide 3, 4, 5.
+
+- **2026-10-31 (Andreea: «Sfaturi de la tiktok»):** 4 capturi din «Plan IA» TikTok (tema skincares) salvate în `knowledge/examples/` și trecute în `outputs/idei_in_asteptare.md`; fără acțiune până cere ea.
