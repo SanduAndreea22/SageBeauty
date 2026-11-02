@@ -18,7 +18,7 @@
 | Vi 30.10 | Carusel «Dewy, satinat sau mat» | text gata și verificat; 8 imagini verificate BUN (31.10) | **da**, Sa 31.10 la 14:46 (mutat de pe Vi 30.10; Andreea 31.10; Instagram + TikTok; măsurare 48h = Lu 02.11 ~14:46) |
 | Sa 31.10 | Carusel «De ce 9,5 și nu 10» (Banana) | text gata și verificat; 5 imagini verificate BUN (31.10) | **da**, Lu 02.11 la 12:50 (mutat de pe Sa 31.10; Instagram + TikTok; Andreea 02.11; măsurare 48h = Mi 04.11 ~12:50) |
 | Du 01.11 | liber (decizia ei, 28.10) | — | — |
-| Lu 02.11 | Carusel educațional, condiționat de pudră | nu (așteaptă cifrele pudrei) | nu |
+| Lu 02.11 → Ma 03.11 | Carusel educațional «Bronzer vs contur» (condiția pudrei a trecut; text aprobat 31.10) | text gata, verificat și aprobat; imagini de generat | nu (mutat pe Ma 03.11, Andreea 02.11; Banana a luat Lu 02.11) |
 | în afara planului | Reel Merit (cerut de ea, 28.10) | prompturi gata; video în lucru, de verificat | nu |
 | în afara planului | Reel blush Alix Avien (cerut de ea, 28.10) | da (caption-uri gata) | **da, 29.10: TikTok + Instagram ca «Reel de probă»** (videoul cu Alix Avien, confirmat de Andreea 29.10) |
 
