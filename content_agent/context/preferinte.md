@@ -599,3 +599,5 @@ Aplicate: (20) textul de pe poza singură îl scrie `agent-postare`; (21) Dovad�
 - **2026-10-31 (Andreea: «Acum e bine»):** a setat subiectele din TikTok (captură în `knowledge/examples/tiktok-plan-ia-2026-10-31/setari-subiecte-tiktok.jpg`): «Mai mult» la Modă și frumusețe, Stil de viață, Umor și Conținut generat de IA; restul «Implicit». Sfaturile «Plan IA» de acum încolo ar trebui să fie mai apropiate de beauty (de văzut la următoarele).
 
 - **2026-10-31 (Andreea):** «Cred că postez întâi Dew azi... și mâine Banana»: finisajele azi (Sa 31.10), Banana mâine (Du 01.11), bronzer luni 02.11 (neschimbat). Statusul în `log.md` rămâne «draft» până confirmă ea postarea și ora.
+
+- **2026-11-02 (Andreea):** «Mai bine pornim mâine directorul pentru plan»: planul următor se face Ma 03.11, nu azi; ciorna se aprobă de ea.
