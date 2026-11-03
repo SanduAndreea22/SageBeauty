@@ -32,7 +32,7 @@ Dacă un concealer nu se estompează peste fondul de ten, cauza poate fi combina
 2. De obicei, apa și siliconul nu se amestecă, iar eu am folosit același concealer peste două fonduri de ten: peste unul s-a estompat mai greu, peste celălalt imediat.
 3. Înainte să dai vina pe concealer, uită-te la fondul de sub el (și la ingredientele celor două produse) și încearcă un strat subțire, tamponat.
 
-**Test argument:** (a) «poate să fie combinația» ← «de obicei apa și siliconul nu se amestecă» (research §1.1) + observația ei (nota 29.09); (b) «indiciul -cone nu e sigur» ← «multe produse cu silicon conțin și apă» (§1.3); (c) «În rest, concealerul e super» ← clarificarea 02.10; (d) «Dacă tot nu merge, poate fi combinația» ← slide 2; (e) «ajută un strat subțire» ← §3 (surse multiple, medie). Niciun verdict fără propoziția lui.
+**Test argument:** (a) «poate să fie combinația» ← «de obicei apa și siliconul nu se amestecă» (research §1.1) + observația ei (nota 29.09); (b) «indiciul -cone nu e sigur» ← «multe produse cu silicon conțin și apă» (§1.3); (c) «În rest, concealerul e super» ← clarificarea 02.10; (d) «Dacă tot nu se estompează, poate că pur și simplu cele două produse nu se potrivesc» ← slide 2 + observația ei de la slide 3; (e) «ajută un strat subțire» ← §3 (surse multiple, medie). Niciun verdict fără propoziția lui.
 
 ## Variante hook (min. 5; director alege)
 - **H1 — Curiozitate/Adresare:** «Dacă concealerul nu se estompează, verifică întâi fondul de ten.» (titlul din plan; **recomandat**: se înțelege în 2 secunde, situația o recunoaște pe loc)
@@ -60,7 +60,7 @@ Rol: răspunsul complet; se înțelege singur. Imagine generică, ilustrativă (
 - «De obicei, apa și siliconul nu se amestecă. Dacă unul dintre produse e pe bază de apă și celălalt pe bază de silicon, concealerul poate să nu se mai estompeze bine peste fond.»
 - «Nu e o regulă fără excepții, iar rezultatul depinde și de produsele pe care le folosești.»
 - «Începe prin a te uita la lista de ingrediente de pe fondul de ten și de pe concealer. Ingredientele care se termină cu -cone sunt de obicei silicon, dar indiciul nu e sigur, pentru că multe produse cu silicon conțin și apă.»
-**Diacritice de confirmat:** să (ă), estompeze (ă), fondul, și (ș), siliconul, amestecă (ă), bază (ă, x2), mai, regulă (ă), excepții (ț), depinde, ingrediente, în (î), conțin (ț), sunt, sigur, pentru că (ă).
+**Diacritice de confirmat:** să (ă), estompeze (ă), fondul, și (ș), siliconul, amestecă (ă), bază (ă, x2), mai, regulă (ă), excepții (ț), depinde, Începe (Î), ingrediente, termină (ă), conțin (ț), sunt, sigur, pentru că (ă), produsele pe care le folosești (ș).
 
 ## SLIDE 3 — COMPOZIȚIE: produse pe blat (re-hook prin conținut: același concealer, două rezultate)
 Slide 3 = experiența ei (notele 29.09 / 02.10). Poza Rare Beauty nu există: fondul Rare Beauty apare doar în text.
@@ -72,7 +72,7 @@ Slide 3 = experiența ei (notele 29.09 / 02.10). Poza Rare Beauty nu există: fo
 - «Peste fondul de ten MUP Liquid Waterproof (2 NBW), concealerul nu prea rezonează și s-a estompat mai greu.»
 - «Peste fondul de ten Rare Beauty True to Myself (2 Fair Warm) se estompa imediat.»
 - «În rest, concealerul e super. Atât am observat eu când am folosit fondurile, nu e un test.»
-**Diacritice de confirmat:** Același (ă), două (ă), Am folosit, nuanța (ț, ă), rezonează (ă), și (ș), estompat, mai greu, În (Î), rest, Estée (é, ca pe ambalaj), concealerul, Atât (â nu: „Atât” are â? nu; litera de confirmat: ă în „Atât” = nu; fără diacritic), observat, când (â), fondurile.
+**Diacritice de confirmat:** Același (ă), două (ă), Am folosit, nuanța (ț, ă), rezonează (ă), și (ș), estompat, mai greu, În (Î), rest, Estée (é, ca pe ambalaj), concealerul, Atât (â), observat, când (â), fondurile.
 **Scris mic pe ambalaje** (nu se promite exact): „Correcteur anti-cernes”, „Professional Series”, „30ml 1.0FL.Oz.” — decide Andreea.
 
 ## SLIDE 4 — COMPOZIȚIE: mână în acțiune (tamponare)
@@ -81,9 +81,9 @@ Imagine ilustrativă a tehnicii (nu e rezultat al ei; produs generic fără marc
 «Format vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Plan apropiat, de sus-lateral: o mână ține un burete de machiaj roz-bej, ușor umed, și tamponează, cu mișcări mici, un strat subțire de produs cremos bej pe dosul celeilalte mâini, așezată pe un blat de lemn de stejar deschis, mat. Cinci degete bine formate pe fiecare mână, unghii scurte, naturale. Fără față în cadru, fără ambalaje sau etichete, fără text pe obiecte. Lumină naturală de fereastră, caldă-neutră, tonuri nude și piersică, piele cu textură reală. În treimea de sus rămâne un fundal liniștit crem-roz estompat pentru text. Adaugă în zona liberă de sus, cu maro-roșcat închis, sans-serif curat: titlul îngroșat și dedesubt textul de mai jos, exact, fără alte cuvinte.»
 **Text pe imagine** — poziție: treimea de sus, titlu îngroșat + 2 paragrafe:
 - Titlu: «Ce poți încerca dacă un concealer tot nu se estompează peste fondul de ten»
-- «De obicei ajută un strat subțire de concealer, nu unul gros. Pentru marginile concealerului, tamponează cu un burete umed sau cu o pensulă pufoasă, nu freca: frecarea poate scoate din nou la iveală zona pe care ai acoperit-o.»
-- «Dacă tot nu merge, poate fi combinația dintre concealer și fondul de ten.»
-**Diacritice de confirmat:** poți (ț), estompează (ă), subțire (ț), Pentru, tamponează (ă), nu freca, iveală (ă), acoperit-o, Dacă (ă), combinația (ț).
+- «De obicei ajută un strat subțire de concealer, nu unul gros. Pentru marginile concealerului, tamponează cu un burete umed sau cu o pensulă pufoasă, nu freca: frecarea poate dezveli din nou zona pe care ai acoperit-o.»
+- «Dacă tot nu se estompează, poate că pur și simplu cele două produse nu se potrivesc.»
+**Diacritice de confirmat:** poți (ț), estompează (ă, de 2 ori), subțire (ț), Pentru, tamponează (ă), nu freca, dezveli, acoperit-o, Dacă (ă), și (ș), potrivesc.
 
 ## SLIDE 5 (ultimul) — ÎNTREBARE — COMPOZIȚIE: față 3/4, zâmbet
 **Imagine (prompt ChatGPT, conversație NOUĂ, încarci `andreea-referinta-fata.jpg`):**
@@ -103,7 +103,7 @@ Imagine ilustrativă a tehnicii (nu e rezultat al ei; produs generic fără marc
 #concealer #fonddeten #MakeupRomania #BeautyRomania #BeautyCommunity
 
 ## VARIANTA TIKTOK (aceleași imagini, photo mode)
-**Titlu:** Același concealer, două fonduri, rezultate diferite 🤍 (≈53 caractere; formulare diferită de copertă)
+**Titlu:** Un concealer bun nu se potrivește cu orice fond de ten 🤍 (≈56 caractere; frază întreagă; nu repetă coperta și niciun titlu de slide)
 **Caption:** Ce concealer nu s-a estompat la tine și peste ce fond de ten?
 **Hashtag-uri (4):** #concealer #fonddeten #makeuptips #beautytok
 **Sunet:** „Sunday Morning” – Maroon 5 `[DE APROBAT]` (existența o verifică Andreea în aplicație; volum mic); alternativă: sunet original. Fără comentariu fixat.
