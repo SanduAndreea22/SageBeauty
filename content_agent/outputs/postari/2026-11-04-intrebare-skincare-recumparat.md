@@ -21,12 +21,12 @@
 1. **Identificare:** Ai terminat un produs de skincare și știi deja că îl cumperi din nou.
 2. **Identificare:** Unele produse de skincare le cumperi o dată, iar pe altele le tot cumperi din nou.
 3. **Adresare directă:** Pentru tine, care ai cumpărat același produs de skincare de mai multe ori, am o singură întrebare.
-4. **Adresare directă:** Tu, care ai cumpărat același produs de skincare a doua oară, spune-mi care e.
+4. **Adresare directă (nealeasă):** Tu, care ai cumpărat același produs de skincare a doua oară, spune-mi care e.
 5. **Identificare:** Pe raftul tău de skincare, un produs a ajuns să fie cumpărat iar și iar.
 
 **Recomandare:** 1 (se înțelege în sub 2 secunde, conține «produs de skincare», pregătește întrebarea fără să o repete). Variantele 3 și 4 anunță deja întrebarea, deci ar cere schimbarea frazei 2 din caption.
 
-**HOOK ales (propus):** varianta 1 — Identificare.
+**HOOK ales de director:** varianta 1 (aviz DA, 03.11) — Identificare.
 
 ## Caption Instagram
 Ai terminat un produs de skincare și știi deja că îl cumperi din nou. Un produs cumpărat iar și iar arată mai bine ce merită banii decât ce e în trend.
@@ -36,7 +36,7 @@ Care e produsul de skincare pe care l-ai cumpărat de mai multe ori și care mer
 (4 propoziții; întrebarea o singură dată; fără fraza de trimitere, ca să nu adaug a doua acțiune; 0 emoji.)
 
 **Hashtag-uri (5):** #SkincareReviews #WorthTheHype #BeautyFavorites #SkincareRoutine #BeautyRomania
-*(seturile 2 și 4 din `hashtaguri.md` + #BeautyRomania din setul 1, ca singurul de comunitate românească; clusterul e diferit de ultimele postări, care au folosit seturi de makeup: Banana 31.10, finisaje 30.10, bronzer 02.11.)*
+*(seturile 2 și 4 din `hashtaguri.md` + #BeautyRomania din setul 1, ca singurul de comunitate românească; clusterul e diferit de ultimele postări, care au folosit seturi de makeup: Banana 02.11, finisaje 31.10, bronzer 03.11.)*
 
 ## Idee de vizual
 O singură imagine 4:5, **fără text pe ea**, fără față, fără mărci: o suprafață de skincare cu 4 flacoane și tuburi generice, fără etichetă, într-o lumină de fereastră. Poza are un singur mesaj: «produse pe care cineva le tot cumpără», fără să arate un produs anume.
@@ -51,7 +51,7 @@ Patru produse de skincare fără etichetă: un flacon, un tub, un borcan și un 
 
 ## VARIANTA TIKTOK (aceeași imagine, photo mode)
 **Titlu:** Există un produs pe care îl cumperi iar și iar 🧴
-*(frază întreagă, ~43 de caractere cu emoji, 1 emoji; nu repetă întrebarea din caption și nu e hook-ul din caption.)*
+*(frază întreagă, ~48 de caractere cu emoji, 1 emoji; nu repetă întrebarea din caption și nu e hook-ul din caption.)*
 **Caption:** Care e produsul de skincare pe care l-ai cumpărat de mai multe ori și care merită cel mai mult banii? Scrie-mi în comentarii doar numele lui.
 **Hashtag-uri (4):** #SkincareReviews #WorthTheHype #BeautyFavorites #BeautyCommunity
 **Sunet:** `[DE APROBAT]` „Better Together” – Jack Johnson (calm, volum mic; nu e în lista de evitat din brief; existența o verifică Andreea în aplicație). Alternativă: sunet original.
@@ -68,12 +68,12 @@ Nu există. Caption-ul nu spune nimic despre experiențele, produsele sau părer
 ## Reguli verificate
 - GRESELI 1 ✓ (fiecare propoziție decurge din precedenta: situația, apoi ce contează, apoi întrebarea) · 2 ✓ · 3 ✓ (fraza de trimitere și propoziția Glow Diary lăsate afară pentru că n-au sens pentru cititoare aici) · 4 ✓ (recitit frază cu frază) · 5 ✓ (nicio întrebare de fapt către Andreea) · 6/16 ✓ (nicio experiență, produs, cifră sau preț inventate; nicio experiență propusă) · 7 ✓ (nu e text pe imagine) · 10 nu se aplică · 13/15 ✓ («cumperi din nou», nu «recumpăr») · 17 ✓ (Pasul 0 scris, surse excluse) · 18 ✓ (log citit pe idei, nu doar titluri) · 19 ✓ · 20 ✓ · 21 ✓ · 22 nu se aplică (poza nu are text) · 23/24 ✓ (nu e text pe imagine; nimic de verificat mărit, nimic marcat «bun» fără verificare).
 - REGULI-COMUNE §1 ✓ · §2 ✓ (doar TikTok + Instagram; fără Threads/Story) · §3 ✓ (publicul: fără limită de țară sau vârstă) · §5 nu se aplică (niciun produs numit).
-- Hook: ✓ tip Identificare, diferit de ultimele 2 (afirmație/contraintuitiv 02–03.11; Specific 02.11); ✓ prima propoziție e hook-ul (poza nu are text-hook); ✓ în mai puțin de 2 secunde; ✓ hook-ul și ultimul rând promit același lucru (produsul cumpărat din nou).
-- Caption: ✓ 4 propoziții (2–4); ✓ întrebarea o singură dată în IG; ✓ o singură acțiune (răspunde în comentariu); ✓ 5 hashtag-uri; ✓ 0 emoji în IG, 1 în titlul TikTok; ✓ fără «voi»/«dumneavoastră», doar «tu»; ✓ fără «ce părere aveți?»; ✓ fără cliseele interzise; ✓ fără «scump/ieftin», prețuri sau cifre.
+- Hook: ✓ tip Identificare, diferit de ultimele 2 (afirmație/contraintuitiv 02–03.11; Specific 02.11); ✓ prima propoziție e hook-ul (poza nu are text-hook); ✓ în mai puțin de 2 secunde; ✓ hook-ul și ultimul rând promit același lucru (hook: «îl cumperi din nou»; caption: «Un produs cumpărat iar și iar…» și întrebarea «Care e produsul… cel mai mult banii?»).
+- Caption: ✓ 4 propoziții (2–4); ✓ întrebarea o singură dată în IG; ✓ o singură acțiune («Scrie-mi în comentarii doar numele lui»); ✓ 5 hashtag-uri; ✓ 0 emoji în IG, 1 în titlul TikTok; ✓ fără «voi»/«dumneavoastră», doar «tu»; ✓ fără «ce părere aveți?»; ✓ fără cliseele interzise; ✓ fără «scump/ieftin», prețuri sau cifre.
 - Nerepetare ideilor din ultimele 7 (log): ✓ (nu spune «produsul preferat / folosit zilnic», «cumpăr din nou vs folosesc mai des», «prea scump», ordinea straturilor, SPF cu glow, bronzer, Banana).
 - Nu doar pentru algoritm: ✓ întrebarea are motiv (obiectiv: comentarii reale; reper: salvări) și sună ca o prietenă, nu ca sondaj.
 - Poza: ✓ prompt complet, 4:5, 4K, fără text, fără mărci, fără față, lumină naturală, paletă din profil, textură reală (imperfecțiuni ale materialelor); ✓ nu propune poza reală ca rezervă; fața nu apare, deci `haine_folosite.md` nu se completează.
-- TikTok: ✓ titlu frază întreagă, ~43 caractere (≤45), 1 emoji, diferit de hook și de întrebarea din caption; ✓ caption 2 propoziții cu întrebarea; ✓ 4 hashtag-uri; ✓ sunet `[DE APROBAT]`, nu e în lista de evitat; ✓ fără comentariu fixat.
+- TikTok: ✓ titlu «Există un produs pe care îl cumperi iar și iar 🧴»: frază întreagă, 1 emoji, diferit de hook și de întrebarea din caption (lungime ~48 caractere cu emoji, peste ținta de ~45 a coordonatorului, sub limita de ~60 din regulă); ✓ caption 2 propoziții cu întrebarea «Care e produsul… cel mai mult banii?» și «în comentarii»; ✓ 4 hashtag-uri; ✓ sunet `[DE APROBAT]`, nu e în lista de evitat; ✓ fără comentariu fixat.
 - Nu livrez Threads/Story ✓. Git și publicare: nu le fac.
 
 **Fișiere citite integral:** GRESELI, REGULI-COMUNE, brief, instagram_post_prompt, instagram_photo_prompt, tone_of_voice, instagram_brand_strategy_profile, reguli_imagini, hashtaguri, limba_romana_beauty, identitate_vizuala, good_posts, brand, audience; din `CLAUDE.md` secțiunile din fișa mea (cele două cerute, citite din contextul primit); din `verificare.md` secțiunile §0, §1, §2, §4, §5b, §5b-IG, §5d, «Imagini generate»; `log.md` citit pe segmente (rândurile 1–45, 46–79, 80–109, adică tot); `content_strategy.md` doar primele 75 de rânduri (ritm, mix, plan, ce a mers; restul — rotația de teme, generarea planului — nu se aplică unei postări din plan deja briefuite). `despre_mine.md` doar secțiunea Glow Diary. Nu am citit `produse_incercate.md`, `analiza_ten.md` și `plan_continut.md` (brief-ul exclude notele ei și conține deja itemul).
@@ -81,7 +81,5 @@ Nu există. Caption-ul nu spune nimic despre experiențele, produsele sau părer
 Verificare: ✅ nicio afirmație de produs, cifră sau preț; nimic NEVERIFICAT; nicio experiență propusă. (Existența melodiei rămâne la Andreea, `[DE APROBAT]`.)
 
 Sfaturi/idei spuse: întrebare către public despre produsul de skincare cumpărat de mai multe ori; un produs cumpărat iar și iar arată mai bine ce merită banii decât trendul; fără sfat, fără produse, fără prețuri.
-
-**Pas următor:** directorul alege hook-ul (recomandat 1) și dă avizul; apoi `evaluator-romana` (etapa 1 oarbă).
 
 **Memento pentru Andreea:** Verifică dacă descrierea a apărut pe fiecare platformă după postare.
