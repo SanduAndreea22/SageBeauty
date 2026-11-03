@@ -19,7 +19,7 @@ Concealerul în sine e super; am schimbat doar fondul de ten. Atât am observat 
 
 ## Ecran 4
 Ce poți încerca dacă un concealer tot nu se estompează peste fondul de ten
-Un strat subțire de concealer, nu unul gros, de obicei ajută, chiar dacă nu schimbă combinația de produse. Pentru marginile concealerului, tamponează cu un burete umed sau cu o pensulă pufoasă, nu freca: frecarea poate dezveli din nou zona pe care ai acoperit-o.
+Un strat subțire de concealer, nu unul gros, ajută de obicei, chiar dacă produsele rămân aceleași. Pentru marginile concealerului, tamponează cu un burete umed sau cu o pensulă pufoasă, nu freca: frecarea poate dezveli din nou zona pe care ai acoperit-o.
 Dacă tot nu se estompează, poate că pur și simplu cele două produse nu se potrivesc.
 
 ## Ecran 5 (final)
@@ -29,7 +29,7 @@ Ce concealer nu s-a estompat la tine peste ce fond de ten? Scrie-mi în comentar
 Ți s-a întâmplat ca un concealer bun să nu se estompeze peste un anumit fond de ten? 🤍
 
 ## TikTok — titlu
-Un concealer bun poate să nu meargă cu orice fond de ten 🤍
+Uneori un concealer bun nu se potrivește cu fondul 🤍
 
 ## TikTok — caption
 Ce concealer nu s-a estompat la tine și peste ce fond de ten?
