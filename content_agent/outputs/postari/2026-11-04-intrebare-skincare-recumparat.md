@@ -13,7 +13,7 @@
 - **Nerepetare:** bronzer 02–03.11 (hook afirmație/contraintuitiv), Banana 02.11 (hook Specific), «produsul preferat / folosit zilnic» (24.10, 27.10, 02.11), «cumpăr din nou vs folosesc mai des» (27.10) — postarea de azi nu spune niciun sfat și nu numește produse; întreabă ce a cumpărat publicul, nu ce preferă ea.
 
 ## Argument în 3 propoziții
-1. Un produs de skincare cumpărat a doua oară arată ce a meritat banii mai bine decât orice trend.
+1. Un produs de skincare cumpărat din nou arată ce a meritat banii mai bine decât orice trend.
 2. Postarea nu dă un sfat și nu recomandă nimic: cere publicului un singur nume.
 3. Un nume se scrie în câteva secunde, deci e ușor să răspunzi, iar răspunsurile spun ce recumpără oamenii.
 
@@ -29,7 +29,7 @@
 **HOOK ales (propus):** varianta 1 — Identificare.
 
 ## Caption Instagram
-Ai terminat un produs de skincare și știi deja că îl cumperi din nou. Aici contează mai puțin ce e în trend și mai mult ce ai cumpărat a doua oară.
+Ai terminat un produs de skincare și știi deja că îl cumperi din nou. Mai mult decât ce e în trend, contează ce ai luat din nou.
 
 Ce produs de skincare ai cumpărat de mai multe ori și chiar merită banii? Scrie-mi doar numele lui.
 
@@ -50,8 +50,8 @@ Fotografie foarte realistă, de viață reală, nu generată vizibil de AI, form
 Patru produse de skincare fără etichetă, un flacon, un tub, un borcan și un flacon cu picurător, pe o poliță roz pudrat, lângă o fereastră cu lumină naturală.
 
 ## VARIANTA TIKTOK (aceeași imagine, photo mode)
-**Titlu:** Skincare cumpărat de mai multe ori: care? 🧴
-*(41 de caractere, 1 emoji; formulare diferită de hook-ul din caption.)*
+**Titlu:** Există un produs pe care îl cumperi mereu 🧴
+*(frază întreagă, ~43 de caractere cu emoji, 1 emoji; nu repetă întrebarea din caption și nu e hook-ul din caption.)*
 **Caption:** Ce produs de skincare ai cumpărat de mai multe ori și chiar merită banii? Scrie-mi doar numele lui.
 **Hashtag-uri (4):** #SkincareReviews #WorthTheHype #BeautyFavorites #BeautyCommunity
 **Sunet:** `[DE APROBAT]` „Better Together” – Jack Johnson (calm, volum mic; nu e în lista de evitat din brief; existența o verifică Andreea în aplicație). Alternativă: sunet original.
@@ -68,19 +68,19 @@ Nu există. Caption-ul nu spune nimic despre experiențele, produsele sau părer
 ## Reguli verificate
 - GRESELI 1 ✓ (fiecare propoziție decurge din precedenta: situația, apoi ce contează, apoi întrebarea) · 2 ✓ · 3 ✓ (fraza de trimitere și propoziția Glow Diary lăsate afară pentru că n-au sens pentru cititoare aici) · 4 ✓ (recitit frază cu frază) · 5 ✓ (nicio întrebare de fapt către Andreea) · 6/16 ✓ (nicio experiență, produs, cifră sau preț inventate; nicio experiență propusă) · 7 ✓ (nu e text pe imagine) · 10 nu se aplică · 13/15 ✓ («cumperi din nou», nu «recumpăr») · 17 ✓ (Pasul 0 scris, surse excluse) · 18 ✓ (log citit pe idei, nu doar titluri) · 19 ✓ · 20 ✓ · 21 ✓ · 22 nu se aplică (poza nu are text) · 23/24 ✓ (nu e text pe imagine; nimic de verificat mărit, nimic marcat «bun» fără verificare).
 - REGULI-COMUNE §1 ✓ · §2 ✓ (doar TikTok + Instagram; fără Threads/Story) · §3 ✓ (publicul: fără limită de țară sau vârstă) · §5 nu se aplică (niciun produs numit).
-- Hook: ✓ tip Identificare, diferit de ultimele 2 (afirmație/contraintuitiv 02–03.11; Specific 02.11); ✓ prima propoziție e hook-ul (poza nu are text-hook); ✓ în mai puțin de 2 secunde; ✓ hook-ul și ultimul rând promit același lucru (produsul cumpărat a doua oară).
+- Hook: ✓ tip Identificare, diferit de ultimele 2 (afirmație/contraintuitiv 02–03.11; Specific 02.11); ✓ prima propoziție e hook-ul (poza nu are text-hook); ✓ în mai puțin de 2 secunde; ✓ hook-ul și ultimul rând promit același lucru (produsul cumpărat din nou).
 - Caption: ✓ 4 propoziții (2–4); ✓ întrebarea o singură dată în IG; ✓ o singură acțiune (răspunde în comentariu); ✓ 5 hashtag-uri; ✓ 0 emoji în IG, 1 în titlul TikTok; ✓ fără «voi»/«dumneavoastră», doar «tu»; ✓ fără «ce părere aveți?»; ✓ fără cliseele interzise; ✓ fără «scump/ieftin», prețuri sau cifre.
 - Nerepetare ideilor din ultimele 7 (log): ✓ (nu spune «produsul preferat / folosit zilnic», «cumpăr din nou vs folosesc mai des», «prea scump», ordinea straturilor, SPF cu glow, bronzer, Banana).
 - Nu doar pentru algoritm: ✓ întrebarea are motiv (obiectiv: comentarii reale; reper: salvări) și sună ca o prietenă, nu ca sondaj.
 - Poza: ✓ prompt complet, 4:5, 4K, fără text, fără mărci, fără față, lumină naturală, paletă din profil, textură reală (imperfecțiuni ale materialelor); ✓ nu propune poza reală ca rezervă; fața nu apare, deci `haine_folosite.md` nu se completează.
-- TikTok: ✓ titlu ≤60 caractere, 1 emoji, diferit de hook; ✓ caption 2 propoziții cu întrebarea; ✓ 4 hashtag-uri; ✓ sunet `[DE APROBAT]`, nu e în lista de evitat; ✓ fără comentariu fixat.
+- TikTok: ✓ titlu frază întreagă, ~43 caractere (≤45), 1 emoji, diferit de hook și de întrebarea din caption; ✓ caption 2 propoziții cu întrebarea; ✓ 4 hashtag-uri; ✓ sunet `[DE APROBAT]`, nu e în lista de evitat; ✓ fără comentariu fixat.
 - Nu livrez Threads/Story ✓. Git și publicare: nu le fac.
 
 **Fișiere citite integral:** GRESELI, REGULI-COMUNE, brief, instagram_post_prompt, instagram_photo_prompt, tone_of_voice, instagram_brand_strategy_profile, reguli_imagini, hashtaguri, limba_romana_beauty, identitate_vizuala, good_posts, brand, audience; din `CLAUDE.md` secțiunile din fișa mea (cele două cerute, citite din contextul primit); din `verificare.md` secțiunile §0, §1, §2, §4, §5b, §5b-IG, §5d, «Imagini generate»; `log.md` citit pe segmente (rândurile 1–45, 46–79, 80–109, adică tot); `content_strategy.md` doar primele 75 de rânduri (ritm, mix, plan, ce a mers; restul — rotația de teme, generarea planului — nu se aplică unei postări din plan deja briefuite). `despre_mine.md` doar secțiunea Glow Diary. Nu am citit `produse_incercate.md`, `analiza_ten.md` și `plan_continut.md` (brief-ul exclude notele ei și conține deja itemul).
 
 Verificare: ✅ nicio afirmație de produs, cifră sau preț; nimic NEVERIFICAT; nicio experiență propusă. (Existența melodiei rămâne la Andreea, `[DE APROBAT]`.)
 
-Sfaturi/idei spuse: întrebare către public despre produsul de skincare cumpărat de mai multe ori; nu contează trendul, contează ce cumperi a doua oară; fără sfat, fără produse, fără prețuri.
+Sfaturi/idei spuse: întrebare către public despre produsul de skincare cumpărat de mai multe ori; nu contează trendul, contează ce ai luat din nou; fără sfat, fără produse, fără prețuri.
 
 **Pas următor:** directorul alege hook-ul (recomandat 1) și dă avizul; apoi `evaluator-romana` (etapa 1 oarbă).
 
