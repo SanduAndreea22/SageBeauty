@@ -35,7 +35,7 @@ Care e un produs de skincare pe care l-ai cumpărat de mai multe ori? Scrie-mi �
 
 (4 propoziții; întrebarea o singură dată; fără fraza de trimitere, ca să nu adaug a doua acțiune; 0 emoji.)
 
-**Hashtag-uri (5):** #SkincareReviews #WorthTheHype #BeautyFavorites #SkincareRoutine #BeautyRomania
+**Hashtag-uri (5):** #SkincareReviews #BeautyFavorites #SkincareRoutine #BeautyRomania
 *(seturile 2 și 4 din `hashtaguri.md` + #BeautyRomania din setul 1, ca singurul de comunitate românească; clusterul e diferit de ultimele postări, care au folosit seturi de makeup: Banana 02.11, finisaje 31.10, bronzer 03.11.)*
 
 ## Idee de vizual
@@ -53,7 +53,7 @@ Patru produse de skincare fără etichetă: un flacon, un tub, un borcan și un 
 **Titlu:** Există un produs pe care îl cumperi iar și iar 🧴
 *(frază întreagă, ~48 de caractere cu emoji, 1 emoji; nu repetă întrebarea din caption și nu e hook-ul din caption.)*
 **Caption:** Care e un produs de skincare pe care l-ai cumpărat de mai multe ori? Scrie-mi în comentarii doar numele lui.
-**Hashtag-uri (4):** #SkincareReviews #WorthTheHype #BeautyFavorites #BeautyCommunity
+**Hashtag-uri (4):** #SkincareReviews #BeautyFavorites #BeautyCommunity
 **Sunet:** `[DE APROBAT]` „Better Together” – Jack Johnson (calm, volum mic; nu e în lista de evitat din brief; existența o verifică Andreea în aplicație). Alternativă: sunet original.
 Fără comentariu fixat.
 
