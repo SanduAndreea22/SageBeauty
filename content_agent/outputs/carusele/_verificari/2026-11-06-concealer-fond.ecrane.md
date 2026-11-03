@@ -15,7 +15,7 @@ Același concealer, două fonduri de ten diferite
 Am folosit concealerul Estée Lauder Double Wear, nuanța 1N, peste două fonduri de ten.
 Peste fondul de ten MUP Liquid Waterproof (nuanța 2 NBW), concealerul nu prea rezonează cu el și s-a estompat mai greu.
 Peste Rare Beauty True to Myself (nuanța 2 Fair Warm) se estompa imediat.
-Concealerul în sine e super; am schimbat doar fondul de ten. Atât am observat eu când am folosit fondurile, nu e un test.
+Concealerul în sine e super. Atât am observat eu când am folosit fondurile, nu e un test.
 
 ## Ecran 4
 Ce poți încerca dacă un concealer tot nu se estompează peste fondul de ten
