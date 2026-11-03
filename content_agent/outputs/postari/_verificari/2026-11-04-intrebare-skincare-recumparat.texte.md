@@ -4,13 +4,13 @@ Poza nu are text. Citește fiecare bucată singură, ca și cum ar fi singura pe
 ## Instagram: caption
 Ai terminat un produs de skincare și știi deja că îl cumperi din nou. Mă interesează mai mult ce cumperi iar și iar decât ce e în trend.
 
-Care e un produs de skincare pe care l-ai cumpărat de mai multe ori? Scrie-mi în comentarii doar numele lui.
+Ce produs de skincare ai cumpărat de mai multe ori? Scrie-mi în comentarii doar numele lui.
 
 ## Instagram: alt text
-Patru produse de skincare fără etichetă: un flacon, un tub, un borcan și un flacon cu picurător, pe o poliță roz pudrat, lângă o fereastră cu lumină naturală.
+Patru produse de skincare fără etichetă: un flacon cu pompiță, un tub, un borcan și un flacon cu picurător, pe o poliță roz pudrat, lângă o fereastră cu lumină naturală.
 
 ## TikTok: titlu
-Există un produs pe care îl cumperi iar și iar 🧴
+Produsul de skincare pe care îl cumperi iar și iar 🧴
 
 ## TikTok: caption
-Care e un produs de skincare pe care l-ai cumpărat de mai multe ori? Scrie-mi în comentarii doar numele lui.
+Ce produs de skincare ai cumpărat de mai multe ori? Scrie-mi în comentarii doar numele lui.

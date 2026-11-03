@@ -13,3 +13,5 @@ Versiunea finală: caption IG «Ai terminat un produs de skincare și știi deja
 | Auditor copywriting | DE REPARAT, doar editorial: aplicat #WorthTheHype scos (contrazice mesajul); opționale neaplicate: titlu TikTok, «Ce produs…», alt text cu pompiță | versiunea finală |
 
 Declarat cinstit: întrebarea finală simplificată («Care e un produs… ?») și hashtag-urile nu au trecut prin evaluator/corector după schimbare, doar prin auditor (ultimul pas). «Chiar merită banii» din ideea ei din 14.10 a fost scos; poate reveni dacă ea vrea.
+
+**03.11 (Andreea: «Aplică toate»):** sugestiile auditorului aplicate: 1 (#WorthTheHype scos), 2 (întrebarea «Ce produs de skincare ai cumpărat de mai multe ori?»), 4 (titlu TikTok «Produsul de skincare pe care îl cumperi iar și iar 🧴»), 5 (alt text cu «flacon cu pompiță»); 3 = fără schimbare (recomandarea auditorului). Control mecanic Grep; fără altă rulare de verificatori (regula 23.10).
