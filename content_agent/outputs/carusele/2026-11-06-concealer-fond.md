@@ -45,9 +45,9 @@ Niciunul nu e Specific sau afirmație (ultimele 2 din log). H3 și H6 spun răsp
 
 ---
 
-## SLIDE 1 (coperta) — HOOK: Curiozitate/Adresare (varianta alesă de director; mai jos H1) — COMPOZIȚIE: prim-plan față
+## SLIDE 1 (coperta) — HOOK: Curiozitate/Adresare (H1, ales de director; aviz DA CU MODIFICĂRI, 4 modificări aplicate) — COMPOZIȚIE: prim-plan față
 **Imagine (prompt ChatGPT, conversație NOUĂ, încarci `andreea-referinta-fata.jpg`):**
-«Portret vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Păstrează exact trăsăturile mele din fotografia de referință. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Prim-plan de la umeri în sus, privesc spre cameră, expresie calmă, ușor întrebătoare. Port o bluză din bumbac gri-perlat deschis, cu decolteu rotund. În spate, un perete mat terracotta pal (lut ars deschis), neted, fără obiecte. Lumină naturală de fereastră, difuză, din stânga, tonuri nude și piersică; piele cu pori vizibili și textură reală, nu airbrushed. Fără mâini în cadru. În treimea de sus și până spre mijloc rămâne zonă liberă, curată, pentru text. Adaugă în partea de sus, aliniat la stânga, cu litere mari îngroșate sans-serif, alb cald/crem, cu umbră fină pentru contrast: „Dacă concealerul nu se estompează, verifică întâi fondul de ten.” Fără alt text pe imagine.»
+«Portret vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Păstrează exact trăsăturile mele din fotografia de referință. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Prim-plan de la umeri în sus, privesc spre cameră, expresie calmă, ușor întrebătoare. Port o bluză din bumbac culoarea scorțișoarei (maro-roșcat călduț, mai deschis și mai roșcat decât ciocolata), cu decolteu rotund. În spate, un perete mat verde-eucalipt pal (verde-cenușiu deschis), neted, fără obiecte. Lumină naturală de fereastră, difuză, din stânga, tonuri nude și piersică; piele cu pori vizibili și textură reală, nu airbrushed. Fără mâini în cadru. În treimea de sus și până spre mijloc rămâne zonă liberă, curată, pentru text. Adaugă în partea de sus, aliniat la stânga, cu litere mari îngroșate sans-serif, alb cald/crem, cu umbră fină pentru contrast: „Dacă concealerul nu se estompează, verifică întâi fondul de ten.” Fără alt text pe imagine.»
 **Text pe imagine:** «Dacă concealerul nu se estompează, verifică întâi fondul de ten.» — poziție: partea de sus, aliniat la stânga, peste perete.
 **Diacritice de confirmat:** Dacă (ă), estompează (ă), întâi (â, î).
 
@@ -59,7 +59,7 @@ Rol: răspunsul complet; se înțelege singur. Imagine generică, ilustrativă (
 - Titlu: «De ce un concealer poate să nu se estompeze peste fondul de ten»
 - «De obicei, apa și siliconul nu se amestecă. Dacă unul dintre produse e pe bază de apă și celălalt pe bază de silicon, concealerul poate să nu se mai estompeze bine peste fond.»
 - «Nu e o regulă fără excepții, iar rezultatul depinde și de produsele concrete.»
-- «Prima verificare: lista de ingrediente de pe ambele produse. Cuvintele care se termină în „-cone” sunt de obicei silicon, dar indiciul nu e sigur, pentru că multe produse cu silicon conțin și apă.»
+- «Prima verificare: lista de ingrediente de pe fondul de ten și de pe concealer. Cuvintele care se termină în „-cone” sunt de obicei silicon, dar indiciul nu e sigur, pentru că multe produse cu silicon conțin și apă.»
 **Diacritice de confirmat:** să (ă), estompeze (ă), fondul, și (ș), siliconul, amestecă (ă), bază (ă, x2), mai, regulă (ă), excepții (ț), depinde, ingrediente, în (î), conțin (ț), sunt, sigur, pentru că (ă).
 
 ## SLIDE 3 — COMPOZIȚIE: produse pe blat (re-hook prin conținut: același concealer, două rezultate)
@@ -81,13 +81,13 @@ Imagine ilustrativă a tehnicii (nu e rezultat al ei; produs generic fără marc
 «Format vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Plan apropiat, de sus-lateral: o mână ține un burete de machiaj roz-bej, ușor umed, și tamponează, cu mișcări mici, un strat subțire de produs cremos bej pe dosul celeilalte mâini, așezată pe un blat de lemn de stejar deschis, mat. Cinci degete bine formate pe fiecare mână, unghii scurte, naturale. Fără față în cadru, fără ambalaje sau etichete, fără text pe obiecte. Lumină naturală de fereastră, caldă-neutră, tonuri nude și piersică, piele cu textură reală. În treimea de sus rămâne un fundal liniștit crem-roz estompat pentru text. Adaugă în zona liberă de sus, cu maro-roșcat închis, sans-serif curat: titlul îngroșat și dedesubt textul de mai jos, exact, fără alte cuvinte.»
 **Text pe imagine** — poziție: treimea de sus, titlu îngroșat + 2 paragrafe:
 - Titlu: «Ce poți încerca dacă un concealer tot nu se estompează peste fondul de ten»
-- «De obicei ajută un strat subțire de concealer, nu unul gros. Tamponează cu un burete umed sau cu o pensulă pufoasă, în loc să freci: frecarea poate descoperi din nou zona.»
+- «De obicei ajută un strat subțire de concealer, nu unul gros. Pentru marginile concealerului, tamponează cu un burete umed sau cu o pensulă pufoasă, nu freca: frecarea poate scoate din nou la iveală zona pe care ai acoperit-o.»
 - «Dacă tot nu merge, poate fi combinația dintre concealer și fondul de ten.»
-**Diacritice de confirmat:** poți (ț), estompează (ă), subțire (ț), Tamponează (ă), să (ă), frecarea, poate descoperi (ă nu; „descoperi”), în (î), loc, Dacă (ă), combinația (ț), dintre, nu unul gros.
+**Diacritice de confirmat:** poți (ț), estompează (ă), subțire (ț), Pentru, tamponează (ă), nu freca, iveală (ă), acoperit-o, Dacă (ă), combinația (ț).
 
 ## SLIDE 5 (ultimul) — ÎNTREBARE — COMPOZIȚIE: față 3/4, zâmbet
 **Imagine (prompt ChatGPT, conversație NOUĂ, încarci `andreea-referinta-fata.jpg`):**
-«Portret vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Păstrează exact trăsăturile mele din fotografia de referință. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Plan mediu, ușor din lateral (3/4), capul întors spre cameră, privire complice, zâmbet mic. Aceeași bluză din bumbac gri-perlat deschis, cu decolteu rotund, și același perete mat terracotta pal ca la coperta caruselului. Lumină naturală de fereastră, difuză, tonuri nude și piersică, piele cu pori și textură reală. Fără mâini în cadru. În treimea de jos rămâne zonă liberă pentru text. Adaugă în partea de jos, centrat, litere mari îngroșate sans-serif, alb cald/crem, cu umbră fină: „Ce concealer nu s-a estompat la tine peste ce fond de ten? Scrie-mi în comentarii.” Fără alt text.»
+«Portret vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Păstrează exact trăsăturile mele din fotografia de referință. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Plan mediu, ușor din lateral (3/4), capul întors spre cameră, privire complice, zâmbet mic. Aceeași bluză din bumbac culoarea scorțișoarei (maro-roșcat călduț), cu decolteu rotund, și același perete mat verde-eucalipt pal ca la coperta caruselului. Lumină naturală de fereastră, difuză, tonuri nude și piersică, piele cu pori și textură reală. Fără mâini în cadru. În treimea de jos rămâne zonă liberă pentru text. Adaugă în partea de jos, centrat, litere mari îngroșate sans-serif, alb cald/crem, cu umbră fină: „Ce concealer nu s-a estompat la tine peste ce fond de ten? Scrie-mi în comentarii.” Fără alt text.»
 **Text pe imagine:** «Ce concealer nu s-a estompat la tine peste ce fond de ten? Scrie-mi în comentarii.» — poziție: treimea de jos, centrat. `[DE APROBAT]` formularea întrebării (finală, o singură acțiune).
 **Diacritice de confirmat:** estompat (nu are), Scrie-mi, în (î), comentarii. (Fără ă/â/ș/ț în afară de «în».)
 
@@ -97,14 +97,14 @@ Imagine ilustrativă a tehnicii (nu e rezultat al ei; produs generic fără marc
 ---
 
 ## CAPTION IG (o singură frază)
-Ți s-a întâmplat ca un concealer bun să nu se estompeze peste fondul de ten, care și peste ce fond? 🤍
+Ți s-a întâmplat ca un concealer bun să nu se estompeze peste un anumit fond de ten? 🤍
 
 ## HASHTAG-URI (5)
 #concealer #fonddeten #MakeupRomania #BeautyRomania #BeautyCommunity
 
 ## VARIANTA TIKTOK (aceleași imagini, photo mode)
 **Titlu:** Același concealer, două fonduri, rezultate diferite 🤍 (≈53 caractere; formulare diferită de copertă)
-**Caption:** Un concealer bun poate să nu se estompeze peste un anumit fond de ten. Ce concealer nu s-a estompat la tine și peste ce fond?
+**Caption:** Ce concealer nu s-a estompat la tine și peste ce fond de ten?
 **Hashtag-uri (4):** #concealer #fonddeten #makeuptips #beautytok
 **Sunet:** „Sunday Morning” – Maroon 5 `[DE APROBAT]` (existența o verifică Andreea în aplicație; volum mic); alternativă: sunet original. Fără comentariu fixat.
 
@@ -112,14 +112,14 @@ Imagine ilustrativă a tehnicii (nu e rezultat al ei; produs generic fără marc
 **Prima frază din caption:** conține «concealer» și «fondul de ten», cuvintele pe care le caută publicul; fără liste de produse în caption.
 **Fraza de trimitere (opțională, `[DE APROBAT]`):** «Trimite postarea unei prietene căreia un concealer nu i se estompează.» Notă: brieful cere O SINGURĂ acțiune (întrebarea); recomand să nu o folosim. Dacă se folosește, stă separat, nu în fraza unică a caption-ului, o singură dată.
 **Alt text (câte unul pe imagine):**
-1. Andreea, în prim-plan, într-o bluză gri-perlat deschis, pe un perete terracotta pal, cu textul „Dacă concealerul nu se estompează, verifică întâi fondul de ten.”
+1. Andreea, în prim-plan, într-o bluză culoarea scorțișoarei, pe un perete verde-eucalipt pal, cu textul „Dacă concealerul nu se estompează, verifică întâi fondul de ten.”
 2. Două dungi cremoase bej-piersică, una lucioasă și una mată, pe o sticlă, deasupra titlului „De ce un concealer poate să nu se estompeze peste fondul de ten”.
 3. Concealerul Estée Lauder Double Wear Stay-in-Place și fondul de ten MUP Liquid Waterproof Foundation, unul lângă altul pe un blat de lemn deschis, sub textul despre același concealer peste două fonduri, MUP și Rare Beauty.
 4. O mână tamponează cu un burete de machiaj umed un strat subțire de produs pe dosul celeilalte mâini, sub titlul despre ce poți încerca dacă un concealer nu se estompează.
 5. Andreea, în plan mediu, zâmbind spre cameră, cu întrebarea „Ce concealer nu s-a estompat la tine peste ce fond de ten?”
 
 ## Livrare imagini
-Fiecare slide = o cerere separată în ChatGPT, o conversație nouă, un prompt, o imagine (mai multe prompturi într-un mesaj = risc de colaj). Slide 3: încarci ambele poze din `knowledge/poze/`. Haina de adăugat în `haine_folosite.md` după aprobare: bluză din bumbac gri-perlat deschis, decolteu rotund (copertă + slide 5); fundal: perete terracotta pal. Suprafața produselor (slide 3–4): blat de stejar deschis, mat (nouă față de ultimele postări).
+Fiecare slide = o cerere separată în ChatGPT, o conversație nouă, un prompt, o imagine (mai multe prompturi într-un mesaj = risc de colaj). Slide 3: încarci ambele poze din `knowledge/poze/`. Haina de adăugat în `haine_folosite.md` după aprobare: bluză din bumbac culoarea scorțișoarei (maro-roșcat călduț, mai deschis și mai roșcat decât maro-ciocolata 25.09), decolteu rotund (copertă + slide 5); fundal: perete verde-eucalipt pal (nu gri, nu turcoaz). Suprafața produselor (slide 3–4): blat de stejar deschis, mat (nouă față de ultimele postări).
 
 ## Frazele la persoana I și sursa lor
 - «Am folosit concealerul Estée Lauder Double Wear, nuanța 1N, peste două fonduri de ten.» ← `produse_incercate.md`, 29.09 + 02.10 (produs confirmat)
