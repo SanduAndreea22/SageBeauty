@@ -88,7 +88,7 @@ Imagine ilustrativă a tehnicii (nu e rezultat al ei; produs generic fără marc
 ## SLIDE 5 (ultimul) — ÎNTREBARE — COMPOZIȚIE: față 3/4, zâmbet
 **Imagine (prompt ChatGPT, conversație NOUĂ, încarci `andreea-referinta-fata.jpg`):**
 «Portret vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Păstrează exact trăsăturile mele din fotografia de referință. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Plan mediu, ușor din lateral (3/4), capul întors spre cameră, privire complice, zâmbet mic. Port o bluză din bumbac culoarea scorțișoarei (maro-roșcat călduț, mai deschis și mai roșcat decât ciocolata), cu decolteu rotund. În spate, un perete mat verde-eucalipt pal (verde-cenușiu deschis), neted, fără obiecte. Lumină naturală de fereastră, difuză, tonuri nude și piersică, piele cu pori și textură reală. Fără mâini în cadru. În treimea de jos rămâne zonă liberă pentru text. Adaugă în partea de jos, centrat, litere mari îngroșate sans-serif, alb cald/crem, cu umbră fină: „Ce concealer nu s-a estompat la tine peste ce fond de ten? Scrie-mi în comentarii.” Fără alt text.»
-**Text pe imagine:** «Ce concealer nu s-a estompat la tine peste ce fond de ten? Scrie-mi în comentarii.» — poziție: treimea de jos, centrat. `[DE APROBAT]` formularea întrebării (finală, o singură acțiune).
+**Text pe imagine:** «Ce concealer nu s-a estompat la tine peste ce fond de ten? Scrie-mi în comentarii.» — poziție: treimea de jos, centrat. (întrebarea finală, o singură acțiune; formularea o decide echipa).
 **Diacritice de confirmat:** estompat (nu are), Scrie-mi, în (î), comentarii. (Fără ă/â/ș/ț în afară de «în».)
 
 **Test coperta + ultimul slide:** «Dacă concealerul nu se estompează, verifică întâi fondul de ten.» + «Ce concealer nu s-a estompat la tine peste ce fond de ten? Scrie-mi în comentarii.» → se înțeleg singure și promit același lucru (concealer + fond).
@@ -110,7 +110,7 @@ Imagine ilustrativă a tehnicii (nu e rezultat al ei; produs generic fără marc
 
 ## INSTAGRAM — CREȘTERE
 **Prima frază din caption:** conține «concealer» și «fondul de ten», cuvintele pe care le caută publicul; fără liste de produse în caption.
-**Fraza de trimitere (opțională, `[DE APROBAT]`):** «Trimite postarea unei prietene căreia un concealer nu i se estompează.» Notă: brieful cere O SINGURĂ acțiune (întrebarea); recomand să nu o folosim. Dacă se folosește, stă separat, nu în fraza unică a caption-ului, o singură dată.
+**Fraza de trimitere (NU se folosește: decizia orchestratorului, o singură acțiune = întrebarea):** «Trimite postarea unei prietene căreia un concealer nu i se estompează.» Notă: brieful cere O SINGURĂ acțiune (întrebarea); recomand să nu o folosim. Dacă se folosește, stă separat, nu în fraza unică a caption-ului, o singură dată.
 **Alt text (câte unul pe imagine):**
 1. Andreea, în prim-plan, într-o bluză culoarea scorțișoarei, pe un perete verde-eucalipt pal, cu textul „Dacă concealerul nu se estompează, verifică întâi fondul de ten.”
 2. Două dungi cremoase bej-piersică, una lucioasă și una mată, pe o sticlă, sub titlul „De ce un concealer poate să nu se estompeze peste fondul de ten”.
