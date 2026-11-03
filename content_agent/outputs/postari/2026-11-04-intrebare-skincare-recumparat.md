@@ -9,11 +9,11 @@
   - `context/hashtaguri.md` (seturile 2 și 4) și `knowledge/examples/good_posts.md` (etalon de stil).
 - **SURSE EXCLUSE:** `produse_incercate.md` și orice notă sau părere a ei despre un produs; `analiza_ten.md`; prețuri; mărci; orice experiență nouă; `research` (nu e cerut).
 - **EXPERIENTE PROPUSE: nu.** Nicio întrebare către Andreea în lanț.
-- **Nota Glow Diary:** propoziția despre câmpul «Îl recumpăr?» NU intră în caption, pentru că ar adăuga a doua intenție (brief: «întrebarea e miezul»). Dacă directorul o vrea, rămâne o singură variantă de context, fără invitație să intre pe site: «Pe Glow Diary, pagina fiecărui produs are un câmp „Îl recumpăr?”.» (fapt din `despre_mine.md`; în acest caz `verificator-fapte` are de verificat o propoziție).
+- **Nota Glow Diary:** propoziția despre câmpul «Îl recumpăr?» NU intră în caption, pentru că ar adăuga a doua intenție (brief: «întrebarea e miezul»). Decizie: rămâne afară.
 - **Nerepetare:** bronzer 02–03.11 (hook afirmație/contraintuitiv), Banana 02.11 (hook Specific), «produsul preferat / folosit zilnic» (24.10, 27.10, 02.11), «cumpăr din nou vs folosesc mai des» (27.10) — postarea de azi nu spune niciun sfat și nu numește produse; întreabă ce a cumpărat publicul, nu ce preferă ea.
 
 ## Argument în 3 propoziții
-1. Un produs de skincare cumpărat iar și iar arată mai bine ce merită banii decât ce e în trend.
+1. Postarea întreabă ce cumpără oamenii iar și iar, nu ce e în trend (interesul postării, nu un adevăr general).
 2. Postarea nu dă un sfat și nu recomandă nimic: cere publicului un singur nume.
 3. Un nume se scrie în câteva secunde, deci e ușor să răspunzi, iar răspunsurile spun ce recumpără oamenii.
 
@@ -29,7 +29,7 @@
 **HOOK ales de director:** varianta 1 (aviz DA, 03.11) — Identificare.
 
 ## Caption Instagram
-Ai terminat un produs de skincare și știi deja că îl cumperi din nou. Un produs cumpărat iar și iar arată mai bine ce merită banii decât ce e în trend.
+Ai terminat un produs de skincare și știi deja că îl cumperi din nou. Mă interesează mai mult ce cumperi iar și iar decât ce e în trend.
 
 Care e produsul de skincare pe care l-ai cumpărat de mai multe ori și care merită cel mai mult banii? Scrie-mi în comentarii doar numele lui.
 
@@ -63,7 +63,7 @@ Fără comentariu fixat.
 - **Alt text:** vezi mai sus (o singură imagine).
 
 ## Frazele la persoana I, cu sursa
-Nu există. Caption-ul nu spune nimic despre experiențele, produsele sau părerile ei; «Scrie-mi în comentarii doar numele lui» este adresare către public, nu o experiență.
+Una: «Mă interesează mai mult ce cumperi iar și iar decât ce e în trend.» Sursa: brief 03.11, mesajul principal («ne interesează ce recumpără oamenii, nu ce e în trend»); exprimă interesul postării, nu o experiență, un produs sau un adevăr general. Caption-ul nu spune nimic altceva despre experiențele, produsele sau părerile ei; «Scrie-mi în comentarii doar numele lui» este adresare către public, nu o experiență.
 
 ## Reguli verificate
 - GRESELI 1 ✓ (fiecare propoziție decurge din precedenta: situația, apoi ce contează, apoi întrebarea) · 2 ✓ · 3 ✓ (fraza de trimitere și propoziția Glow Diary lăsate afară pentru că n-au sens pentru cititoare aici) · 4 ✓ (recitit frază cu frază) · 5 ✓ (nicio întrebare de fapt către Andreea) · 6/16 ✓ (nicio experiență, produs, cifră sau preț inventate; nicio experiență propusă) · 7 ✓ (nu e text pe imagine) · 10 nu se aplică · 13/15 ✓ («cumperi din nou», nu «recumpăr») · 17 ✓ (Pasul 0 scris, surse excluse) · 18 ✓ (log citit pe idei, nu doar titluri) · 19 ✓ · 20 ✓ · 21 ✓ · 22 nu se aplică (poza nu are text) · 23/24 ✓ (nu e text pe imagine; nimic de verificat mărit, nimic marcat «bun» fără verificare).
@@ -80,6 +80,6 @@ Nu există. Caption-ul nu spune nimic despre experiențele, produsele sau părer
 
 Verificare: ✅ nicio afirmație de produs, cifră sau preț; nimic NEVERIFICAT; nicio experiență propusă. (Existența melodiei rămâne la Andreea, `[DE APROBAT]`.)
 
-Sfaturi/idei spuse: întrebare către public despre produsul de skincare cumpărat de mai multe ori; un produs cumpărat iar și iar arată mai bine ce merită banii decât trendul; fără sfat, fără produse, fără prețuri.
+Sfaturi/idei spuse: întrebare către public despre produsul de skincare cumpărat de mai multe ori; interesul postării: ce cumperi iar și iar, nu ce e în trend; fără sfat, fără produse, fără prețuri.
 
 **Memento pentru Andreea:** Verifică dacă descrierea a apărut pe fiecare platformă după postare.

@@ -58,8 +58,8 @@ Rol: răspunsul complet; se înțelege singur. Imagine generică, ilustrativă (
 **Text pe imagine** — poziție: zona de sus (două treimi), titlu îngroșat + paragrafe aerisite:
 - Titlu: «De ce un concealer poate să nu se estompeze peste fondul de ten»
 - «De obicei, apa și siliconul nu se amestecă. Dacă unul dintre produse e pe bază de apă și celălalt pe bază de silicon, concealerul poate să nu se mai estompeze bine peste fond.»
-- «Nu e o regulă fără excepții, iar rezultatul depinde și de produsele concrete.»
-- «Prima verificare: lista de ingrediente de pe fondul de ten și de pe concealer. Cuvintele care se termină în „-cone” sunt de obicei silicon, dar indiciul nu e sigur, pentru că multe produse cu silicon conțin și apă.»
+- «Nu e o regulă fără excepții, iar rezultatul depinde și de produsele pe care le folosești.»
+- «Începe prin a te uita la lista de ingrediente de pe fondul de ten și de pe concealer. Ingredientele care se termină cu -cone sunt de obicei silicon, dar indiciul nu e sigur, pentru că multe produse cu silicon conțin și apă.»
 **Diacritice de confirmat:** să (ă), estompeze (ă), fondul, și (ș), siliconul, amestecă (ă), bază (ă, x2), mai, regulă (ă), excepții (ț), depinde, ingrediente, în (î), conțin (ț), sunt, sigur, pentru că (ă).
 
 ## SLIDE 3 — COMPOZIȚIE: produse pe blat (re-hook prin conținut: același concealer, două rezultate)
@@ -71,8 +71,8 @@ Slide 3 = experiența ei (notele 29.09 / 02.10). Poza Rare Beauty nu există: fo
 - «Am folosit concealerul Estée Lauder Double Wear, nuanța 1N, peste două fonduri de ten.»
 - «Peste fondul de ten MUP Liquid Waterproof (2 NBW), concealerul nu prea rezonează și s-a estompat mai greu.»
 - «Peste fondul de ten Rare Beauty True to Myself (2 Fair Warm) se estompa imediat.»
-- «În rest, concealerul e super. Asta am văzut eu folosindu-le, nu e un test.»
-**Diacritice de confirmat:** Același (ă), două (ă), Am folosit, nuanța (ț, ă), rezonează (ă), și (ș), estompat, mai greu, În (Î), rest, Estée (é, ca pe ambalaj), concealerul, văzut (ă).
+- «În rest, concealerul e super. Atât am observat eu când am folosit fondurile, nu e un test.»
+**Diacritice de confirmat:** Același (ă), două (ă), Am folosit, nuanța (ț, ă), rezonează (ă), și (ș), estompat, mai greu, În (Î), rest, Estée (é, ca pe ambalaj), concealerul, Atât (â nu: „Atât” are â? nu; litera de confirmat: ă în „Atât” = nu; fără diacritic), observat, când (â), fondurile.
 **Scris mic pe ambalaje** (nu se promite exact): „Correcteur anti-cernes”, „Professional Series”, „30ml 1.0FL.Oz.” — decide Andreea.
 
 ## SLIDE 4 — COMPOZIȚIE: mână în acțiune (tamponare)
@@ -126,7 +126,7 @@ Fiecare slide = o cerere separată în ChatGPT, o conversație nouă, un prompt,
 - «…concealerul nu prea rezonează și s-a estompat mai greu» (MUP) ← 29.09 («nu prea rezonează… la textură», «mai greu»), 02.10 («nu rezonează cu fondul MUP»); «textură» omis intenționat
 - «…se estompa imediat» (Rare Beauty) ← 29.09
 - «În rest, concealerul e super.» ← 02.10 («în rest e super»)
-- «Asta am văzut eu folosindu-le, nu e un test.» ← nota «observația ei din folosire, nu un test controlat» (29.09)
+- «Atât am observat eu când am folosit fondurile, nu e un test.» ← nota «observația ei din folosire, nu un test controlat» (29.09)
 - «Scrie-mi în comentarii» = adresare, nu experiență.
 - Argument, propoziția 2 («eu am folosit…»): aceeași sursă.
 
