@@ -52,7 +52,7 @@ Patru produse de skincare fără etichetă: un flacon, un tub, un borcan și un 
 ## VARIANTA TIKTOK (aceeași imagine, photo mode)
 **Titlu:** Există un produs pe care îl cumperi iar și iar 🧴
 *(frază întreagă, ~43 de caractere cu emoji, 1 emoji; nu repetă întrebarea din caption și nu e hook-ul din caption.)*
-**Caption:** Ce produs de skincare ai cumpărat de mai multe ori și chiar merită banii? Scrie-mi doar numele lui.
+**Caption:** Care e produsul de skincare pe care l-ai cumpărat de mai multe ori și care merită cel mai mult banii? Scrie-mi în comentarii doar numele lui.
 **Hashtag-uri (4):** #SkincareReviews #WorthTheHype #BeautyFavorites #BeautyCommunity
 **Sunet:** `[DE APROBAT]` „Better Together” – Jack Johnson (calm, volum mic; nu e în lista de evitat din brief; existența o verifică Andreea în aplicație). Alternativă: sunet original.
 Fără comentariu fixat.
@@ -63,7 +63,7 @@ Fără comentariu fixat.
 - **Alt text:** vezi mai sus (o singură imagine).
 
 ## Frazele la persoana I, cu sursa
-Nu există. Caption-ul nu spune nimic despre experiențele, produsele sau părerile ei; «Scrie-mi doar numele lui» este adresare către public, nu o experiență.
+Nu există. Caption-ul nu spune nimic despre experiențele, produsele sau părerile ei; «Scrie-mi în comentarii doar numele lui» este adresare către public, nu o experiență.
 
 ## Reguli verificate
 - GRESELI 1 ✓ (fiecare propoziție decurge din precedenta: situația, apoi ce contează, apoi întrebarea) · 2 ✓ · 3 ✓ (fraza de trimitere și propoziția Glow Diary lăsate afară pentru că n-au sens pentru cititoare aici) · 4 ✓ (recitit frază cu frază) · 5 ✓ (nicio întrebare de fapt către Andreea) · 6/16 ✓ (nicio experiență, produs, cifră sau preț inventate; nicio experiență propusă) · 7 ✓ (nu e text pe imagine) · 10 nu se aplică · 13/15 ✓ («cumperi din nou», nu «recumpăr») · 17 ✓ (Pasul 0 scris, surse excluse) · 18 ✓ (log citit pe idei, nu doar titluri) · 19 ✓ · 20 ✓ · 21 ✓ · 22 nu se aplică (poza nu are text) · 23/24 ✓ (nu e text pe imagine; nimic de verificat mărit, nimic marcat «bun» fără verificare).
@@ -80,7 +80,7 @@ Nu există. Caption-ul nu spune nimic despre experiențele, produsele sau părer
 
 Verificare: ✅ nicio afirmație de produs, cifră sau preț; nimic NEVERIFICAT; nicio experiență propusă. (Existența melodiei rămâne la Andreea, `[DE APROBAT]`.)
 
-Sfaturi/idei spuse: întrebare către public despre produsul de skincare cumpărat de mai multe ori; nu contează trendul, contează ce ai luat din nou; fără sfat, fără produse, fără prețuri.
+Sfaturi/idei spuse: întrebare către public despre produsul de skincare cumpărat de mai multe ori; un produs cumpărat iar și iar arată mai bine ce merită banii decât trendul; fără sfat, fără produse, fără prețuri.
 
 **Pas următor:** directorul alege hook-ul (recomandat 1) și dă avizul; apoi `evaluator-romana` (etapa 1 oarbă).
 
