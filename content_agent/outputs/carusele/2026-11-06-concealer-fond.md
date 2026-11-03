@@ -1,0 +1,155 @@
+# Carusel Vi 06.11 — «Concealer–fond» (brief #Vi06, 03.11.2026) — DRAFT pentru director
+
+## Fișa de surse (Pasul 0)
+**TIP: MIXT** (după brief: experiență = observația ei cu același concealer peste două fonduri; subiect = de ce se poate întâmpla și ce poți verifica).
+
+**SURSE FOLOSITE (rol):**
+- `knowledge/produse_incercate.md`, secțiunea «Combinații fond de ten + concealer» (29.09) + clarificarea 02.10 (produs confirmat: Estée Lauder Double Wear Stay-in-Place 24-Hour Concealer, 1N) + numele/nuanțele fondurilor (MUP Liquid Waterproof Foundation, Professional Series, 2 NBW; Rare Beauty True to Myself, 2 Fair Warm). **Slide 3 (experiența ei) = doar aceste note.** Căutat după «Estée», «MUP», «Rare Beauty» în tot `knowledge/` (grep): nu există alt motiv al combinației; motivul tehnic NU e în notele ei (nota însăși spune că nu e confirmat).
+- Raportul `research` 03.11 (`outputs/rapoarte/2026-11-03-research-concealer-fond.md`) = singura sursă pentru slide 2 și 4, toate [O] din rezumate, formulate cu «de obicei» / «poate»: §1.1 (apa și siliconul nu se amestecă), §1.2 (sursele nu sunt de acord cât de strictă e regula), §1.3 («-cone» = indiciu, nu sigur), §3 (strat subțire; tamponare, nu frecare; burete umed/pensulă pufoasă).
+- Pozele reale `2026-10-02-estee-double-wear-concealer.jpg` și `2026-10-02-mup-liquid-waterproof-foundation.jpg` (referință pentru slide 3, citite din poză); `andreea-referinta-fata.jpg` (copertă și final).
+- `outputs/log.md` (nerepetare), `haine_folosite.md`, `hashtaguri.md`.
+
+**SURSE EXCLUSE:** părerile ei despre YSL, MAC, Banana, Supergoop; «Estée: îl cumpăr din nou»; cât folosește Estée; `analiza_ten.md`; prețuri; cum au ajuns produsele la ea; motivul tehnic «la ea»; orice afirmație despre baza (apă/silicon) a produselor ei.
+
+**EXPERIENTE PROPUSE: nu.** Nicio experiență nouă; slide 3 conține doar ce a spus ea.
+
+**Ce NU afirm (conform instrucțiunii):**
+- Nimic despre baza Estée Lauder Double Wear, MUP Liquid Waterproof și Rare Beauty True to Myself (research: nicio listă «conform mărcii»; slide 2 e general și nu e legat de cazul ei).
+- Fond waterproof/matifiant ca cauză, «cât s-a așezat fondul», test pe zonă mică, «alt instrument», «așteaptă câteva secunde»: fără sursă bună, **nu apar** pe slide-uri. (Burete/pensulă apar doar ca mod de tamponare, din sursa pașilor.)
+- «Textură» din nota ei («nu prea rezonează… la textură») e **omisă intenționat** pe slide 3: brieful interzice textura ca explicație (MUP e mai subțire decât Rare Beauty și totuși s-a estompat mai greu). Rămân doar cuvintele «nu prea rezonează» și «mai greu».
+- Termeni: «concealer» (nu «anticearcăn»); «fond de ten»; «fondul MUP» / «fondul Rare Beauty» după prima apariție completă.
+
+**NEVERIFICAT / de știut:** [O] din research vin din bloguri/forumuri, fără sursă științifică (acceptat la fapte generale prudente, REGULI-COMUNE §1, nota 27.10). Poza Rare Beauty [LIPSĂ] → pe imagini apare doar ca nume, nu desenat.
+
+## Material subțire — spus deschis
+Faptele sigure ajung pentru **5 slide-uri**, nu pentru 6. Un al 6-lea (rezumat) ar repeta slide-urile 2 și 4, iar rezumatul se pune doar la 6+; alte puncte (fond waterproof, timp de așezare, test pe zonă mică, alt instrument) n-au sursă și nu le-am inventat. Caruselul e scurt intenționat.
+
+## CARUSEL: «Concealer–fond» — MESAJ PRINCIPAL
+Dacă un concealer nu se estompează peste fondul de ten, cauza poate fi combinația dintre cele două produse, nu concealerul; ea a văzut asta cu același concealer peste două fonduri.
+
+## Argument în 3 propoziții
+1. Dacă un concealer nu se estompează peste fondul de ten, cauza poate să fie combinația dintre cele două produse, nu concealerul în sine.
+2. De obicei, apa și siliconul nu se amestecă, iar eu am folosit același concealer peste două fonduri de ten: peste unul s-a estompat mai greu, peste celălalt imediat.
+3. Înainte să dai vina pe concealer, uită-te la fondul de sub el (și la ingredientele celor două produse) și încearcă un strat subțire, tamponat.
+
+**Test argument:** (a) «poate să fie combinația» ← «de obicei apa și siliconul nu se amestecă» (research §1.1) + observația ei (nota 29.09); (b) «indiciul -cone nu e sigur» ← «multe produse cu silicon conțin și apă» (§1.3); (c) «În rest, concealerul e super» ← clarificarea 02.10; (d) «Dacă tot nu merge, poate fi combinația» ← slide 2; (e) «ajută un strat subțire» ← §3 (surse multiple, medie). Niciun verdict fără propoziția lui.
+
+## Variante hook (min. 5; director alege)
+- **H1 — Curiozitate/Adresare:** «Dacă concealerul nu se estompează, verifică întâi fondul de ten.» (titlul din plan; **recomandat**: se înțelege în 2 secunde, situația o recunoaște pe loc)
+- **H2 — Identificare:** «Concealerul nu se estompează peste fondul de ten? Poate nu el e problema.»
+- **H3 — Curiozitate (cu experiența ei):** «Același concealer s-a estompat imediat peste un fond de ten și greu peste altul.»
+- **H4 — Aud mereu că X, dar…:** «Zici că ai un concealer prost, dar poate nu el e problema.»
+- **H5 — Identificare:** «Concealerul tău face urme peste fondul de ten? Verifică înainte să-l arunci.» (atenție: «arunci» sugerează o acțiune; mai slab)
+- **H6 — Curiozitate:** «Concealerul bun poate să nu se estompeze peste un anumit fond de ten.»
+Niciunul nu e Specific sau afirmație (ultimele 2 din log). H3 și H6 spun răspunsul din prima; H1/H2/H4 lasă curiozitate.
+
+---
+
+## SLIDE 1 (coperta) — HOOK: Curiozitate/Adresare (varianta alesă de director; mai jos H1) — COMPOZIȚIE: prim-plan față
+**Imagine (prompt ChatGPT, conversație NOUĂ, încarci `andreea-referinta-fata.jpg`):**
+«Portret vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Păstrează exact trăsăturile mele din fotografia de referință. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Prim-plan de la umeri în sus, privesc spre cameră, expresie calmă, ușor întrebătoare. Port o bluză din bumbac gri-perlat deschis, cu decolteu rotund. În spate, un perete mat terracotta pal (lut ars deschis), neted, fără obiecte. Lumină naturală de fereastră, difuză, din stânga, tonuri nude și piersică; piele cu pori vizibili și textură reală, nu airbrushed. Fără mâini în cadru. În treimea de sus și până spre mijloc rămâne zonă liberă, curată, pentru text. Adaugă în partea de sus, aliniat la stânga, cu litere mari îngroșate sans-serif, alb cald/crem, cu umbră fină pentru contrast: „Dacă concealerul nu se estompează, verifică întâi fondul de ten.” Fără alt text pe imagine.»
+**Text pe imagine:** «Dacă concealerul nu se estompează, verifică întâi fondul de ten.» — poziție: partea de sus, aliniat la stânga, peste perete.
+**Diacritice de confirmat:** Dacă (ă), estompează (ă), întâi (â, î).
+
+## SLIDE 2 — COMPOZIȚIE: macro textură (două formule cremoase pe sticlă)
+Rol: răspunsul complet; se înțelege singur. Imagine generică, ilustrativă (fără marcă, fără produsele ei; nu e dovadă de rezultat).
+**Imagine (prompt ChatGPT, conversație NOUĂ):**
+«Format vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Macro: pe o sticlă transparentă așezată pe un blat de lemn de stejar deschis, două dungi cremoase bej-piersică, una mai lucioasă și una mată, una lângă alta, cu marginea dintre ele neamestecată; textură reală, cu relief fin. Fără ambalaje, fără etichete, fără text sau cifre pe obiecte. Lumină naturală de fereastră, caldă-neutră, tonuri nude, roz pudrat și piersică, realism. Cele două dungi ocupă treimea de jos a cadrului; deasupra rămâne un fundal liniștit, estompat, crem-roz deschis, curat, pentru text. Adaugă în zona liberă de sus, cu maro-roșcat închis, sans-serif curat: titlul îngroșat „De ce un concealer poate să nu se estompeze peste fondul de ten” și dedesubt, mai subțire, textul de mai jos, exact, fără alte cuvinte.»
+**Text pe imagine** — poziție: zona de sus (două treimi), titlu îngroșat + paragrafe aerisite:
+- Titlu: «De ce un concealer poate să nu se estompeze peste fondul de ten»
+- «De obicei, apa și siliconul nu se amestecă. Dacă unul dintre produse e pe bază de apă și celălalt pe bază de silicon, concealerul poate să nu se mai estompeze bine peste fond.»
+- «Nu e o regulă fără excepții, iar rezultatul depinde și de produsele concrete.»
+- «Prima verificare: lista de ingrediente de pe ambele produse. Cuvintele care se termină în „-cone” sunt de obicei silicon, dar indiciul nu e sigur, pentru că multe produse cu silicon conțin și apă.»
+**Diacritice de confirmat:** să (ă), estompeze (ă), fondul, și (ș), siliconul, amestecă (ă), bază (ă, x2), mai, regulă (ă), excepții (ț), depinde, ingrediente, în (î), conțin (ț), sunt, sigur, pentru că (ă).
+
+## SLIDE 3 — COMPOZIȚIE: produse pe blat (re-hook prin conținut: același concealer, două rezultate)
+Slide 3 = experiența ei (notele 29.09 / 02.10). Poza Rare Beauty nu există: fondul Rare Beauty apare doar în text.
+**Imagine (metoda §2B, conversație NOUĂ, încarci ambele poze: concealerul Estée Lauder și fondul MUP; scris din pozele citite):**
+«Format vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Păstrează EXACT cele 2 produse din cele două fotografii (concealerul Estée Lauder Double Wear Stay-in-Place, tub transparent cu capac auriu, din prima fotografie; fondul de ten MUP Liquid Waterproof Foundation, Professional Series, 30 ml, flacon cu pompiță neagră, din a doua), cu aceleași forme, culori, proporții și același scris pe ambalaj, fără să adaugi, să scoți sau să schimbi nimic la ele. Scoate mâna, prosopul gri, masa și tot fundalul din fotografii. Așază cele două produse, în picioare, unul lângă altul, în treimea de jos a cadrului pe un blat de lemn de stejar deschis, mat, cu lumină naturală de fereastră, caldă-neutră; în spate un perete crem-cald mat, neted, estompat, cu zonă liberă mare deasupra pentru text. Pe ambalaje nu apare niciun alt cod, număr sau text în afara celor din fotografii. Adaugă în zona liberă de sus, cu maro-roșcat închis, sans-serif curat: titlul îngroșat și dedesubt textul de mai jos, exact, fără alte cuvinte.»
+**Text pe imagine** — poziție: zona de sus (peste perete), titlu îngroșat + paragrafe scurte:
+- Titlu: «Același concealer, două fonduri de ten diferite»
+- «Am folosit concealerul Estée Lauder Double Wear, nuanța 1N, peste două fonduri de ten.»
+- «Peste fondul de ten MUP Liquid Waterproof (2 NBW), concealerul nu prea rezonează și s-a estompat mai greu.»
+- «Peste fondul de ten Rare Beauty True to Myself (2 Fair Warm) se estompa imediat.»
+- «În rest, concealerul e super. Asta am văzut eu folosindu-le, nu e un test.»
+**Diacritice de confirmat:** Același (ă), două (ă), Am folosit, nuanța (ț, ă), rezonează (ă), și (ș), estompat, mai greu, În (Î), rest, Estée (é, ca pe ambalaj), concealerul, văzut (ă).
+**Scris mic pe ambalaje** (nu se promite exact): „Correcteur anti-cernes”, „Professional Series”, „30ml 1.0FL.Oz.” — decide Andreea.
+
+## SLIDE 4 — COMPOZIȚIE: mână în acțiune (tamponare)
+Imagine ilustrativă a tehnicii (nu e rezultat al ei; produs generic fără marcă).
+**Imagine (prompt ChatGPT, conversație NOUĂ):**
+«Format vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Plan apropiat, de sus-lateral: o mână ține un burete de machiaj roz-bej, ușor umed, și tamponează, cu mișcări mici, un strat subțire de produs cremos bej pe dosul celeilalte mâini, așezată pe un blat de lemn de stejar deschis, mat. Cinci degete bine formate pe fiecare mână, unghii scurte, naturale. Fără față în cadru, fără ambalaje sau etichete, fără text pe obiecte. Lumină naturală de fereastră, caldă-neutră, tonuri nude și piersică, piele cu textură reală. În treimea de sus rămâne un fundal liniștit crem-roz estompat pentru text. Adaugă în zona liberă de sus, cu maro-roșcat închis, sans-serif curat: titlul îngroșat și dedesubt textul de mai jos, exact, fără alte cuvinte.»
+**Text pe imagine** — poziție: treimea de sus, titlu îngroșat + 2 paragrafe:
+- Titlu: «Ce poți încerca dacă un concealer tot nu se estompează peste fondul de ten»
+- «De obicei ajută un strat subțire de concealer, nu unul gros. Tamponează cu un burete umed sau cu o pensulă pufoasă, în loc să freci: frecarea poate descoperi din nou zona.»
+- «Dacă tot nu merge, poate fi combinația dintre concealer și fondul de ten.»
+**Diacritice de confirmat:** poți (ț), estompează (ă), subțire (ț), Tamponează (ă), să (ă), frecarea, poate descoperi (ă nu; „descoperi”), în (î), loc, Dacă (ă), combinația (ț), dintre, nu unul gros.
+
+## SLIDE 5 (ultimul) — ÎNTREBARE — COMPOZIȚIE: față 3/4, zâmbet
+**Imagine (prompt ChatGPT, conversație NOUĂ, încarci `andreea-referinta-fata.jpg`):**
+«Portret vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Păstrează exact trăsăturile mele din fotografia de referință. Nu modifica, nu stiliza și nu înfrumuseța trăsăturile. Nu schimba forma feței, ochii, sprâncenele, nasul, buzele, maxilarul, pomeții, proporțiile sau textura naturală a pielii. Păstrează imperfecțiunile și particularitățile reale ale feței, fără netezire, simetrizare sau efect de „beauty filter”. Plan mediu, ușor din lateral (3/4), capul întors spre cameră, privire complice, zâmbet mic. Aceeași bluză din bumbac gri-perlat deschis, cu decolteu rotund, și același perete mat terracotta pal ca la coperta caruselului. Lumină naturală de fereastră, difuză, tonuri nude și piersică, piele cu pori și textură reală. Fără mâini în cadru. În treimea de jos rămâne zonă liberă pentru text. Adaugă în partea de jos, centrat, litere mari îngroșate sans-serif, alb cald/crem, cu umbră fină: „Ce concealer nu s-a estompat la tine peste ce fond de ten? Scrie-mi în comentarii.” Fără alt text.»
+**Text pe imagine:** «Ce concealer nu s-a estompat la tine peste ce fond de ten? Scrie-mi în comentarii.» — poziție: treimea de jos, centrat. `[DE APROBAT]` formularea întrebării (finală, o singură acțiune).
+**Diacritice de confirmat:** estompat (nu are), Scrie-mi, în (î), comentarii. (Fără ă/â/ș/ț în afară de «în».)
+
+**Test coperta + ultimul slide:** «Dacă concealerul nu se estompează, verifică întâi fondul de ten.» + «Ce concealer nu s-a estompat la tine peste ce fond de ten? Scrie-mi în comentarii.» → se înțeleg singure și promit același lucru (concealer + fond).
+**Fiecare slide, citit singur:** 1 = sfat de verificat; 2 = de ce poate apărea și prima verificare (ingrediente); 3 = observația ei cu același concealer peste două fonduri; 4 = ce încerci dacă tot nu se estompează; 5 = întrebare numită exact. Fără «el/ele/da» fără referent.
+
+---
+
+## CAPTION IG (o singură frază)
+Ți s-a întâmplat ca un concealer bun să nu se estompeze peste fondul de ten, care și peste ce fond? 🤍
+
+## HASHTAG-URI (5)
+#concealer #fonddeten #MakeupRomania #BeautyRomania #BeautyCommunity
+
+## VARIANTA TIKTOK (aceleași imagini, photo mode)
+**Titlu:** Același concealer, două fonduri, rezultate diferite 🤍 (≈53 caractere; formulare diferită de copertă)
+**Caption:** Un concealer bun poate să nu se estompeze peste un anumit fond de ten. Ce concealer nu s-a estompat la tine și peste ce fond?
+**Hashtag-uri (4):** #concealer #fonddeten #makeuptips #beautytok
+**Sunet:** „Sunday Morning” – Maroon 5 `[DE APROBAT]` (existența o verifică Andreea în aplicație; volum mic); alternativă: sunet original. Fără comentariu fixat.
+
+## INSTAGRAM — CREȘTERE
+**Prima frază din caption:** conține «concealer» și «fondul de ten», cuvintele pe care le caută publicul; fără liste de produse în caption.
+**Fraza de trimitere (opțională, `[DE APROBAT]`):** «Trimite postarea unei prietene căreia un concealer nu i se estompează.» Notă: brieful cere O SINGURĂ acțiune (întrebarea); recomand să nu o folosim. Dacă se folosește, stă separat, nu în fraza unică a caption-ului, o singură dată.
+**Alt text (câte unul pe imagine):**
+1. Andreea, în prim-plan, într-o bluză gri-perlat deschis, pe un perete terracotta pal, cu textul „Dacă concealerul nu se estompează, verifică întâi fondul de ten.”
+2. Două dungi cremoase bej-piersică, una lucioasă și una mată, pe o sticlă, deasupra titlului „De ce un concealer poate să nu se estompeze peste fondul de ten”.
+3. Concealerul Estée Lauder Double Wear Stay-in-Place și fondul de ten MUP Liquid Waterproof Foundation, unul lângă altul pe un blat de lemn deschis, sub textul despre același concealer peste două fonduri, MUP și Rare Beauty.
+4. O mână tamponează cu un burete de machiaj umed un strat subțire de produs pe dosul celeilalte mâini, sub titlul despre ce poți încerca dacă un concealer nu se estompează.
+5. Andreea, în plan mediu, zâmbind spre cameră, cu întrebarea „Ce concealer nu s-a estompat la tine peste ce fond de ten?”
+
+## Livrare imagini
+Fiecare slide = o cerere separată în ChatGPT, o conversație nouă, un prompt, o imagine (mai multe prompturi într-un mesaj = risc de colaj). Slide 3: încarci ambele poze din `knowledge/poze/`. Haina de adăugat în `haine_folosite.md` după aprobare: bluză din bumbac gri-perlat deschis, decolteu rotund (copertă + slide 5); fundal: perete terracotta pal. Suprafața produselor (slide 3–4): blat de stejar deschis, mat (nouă față de ultimele postări).
+
+## Frazele la persoana I și sursa lor
+- «Am folosit concealerul Estée Lauder Double Wear, nuanța 1N, peste două fonduri de ten.» ← `produse_incercate.md`, 29.09 + 02.10 (produs confirmat)
+- «…concealerul nu prea rezonează și s-a estompat mai greu» (MUP) ← 29.09 («nu prea rezonează… la textură», «mai greu»), 02.10 («nu rezonează cu fondul MUP»); «textură» omis intenționat
+- «…se estompa imediat» (Rare Beauty) ← 29.09
+- «În rest, concealerul e super.» ← 02.10 («în rest e super»)
+- «Asta am văzut eu folosindu-le, nu e un test.» ← nota «observația ei din folosire, nu un test controlat» (29.09)
+- «Scrie-mi în comentarii» = adresare, nu experiență.
+- Argument, propoziția 2 («eu am folosit…»): aceeași sursă.
+
+## Reguli verificate (✓/✗)
+- GRESELI 1–4 (logică, prietenă, fără mecanic, recitit frază cu frază) ✓
+- GRESELI 5 (nicio întrebare de fapt către ea) ✓
+- GRESELI 6/16 (nimic inventat; doar notele ei; motivul tehnic neatribuit cazului ei) ✓
+- GRESELI 7 (fără prețuri; fără limită de cuvinte) ✓
+- GRESELI 10 (fără «Urmează…») ✓
+- GRESELI 13/15 (limbă firească) ✓ — cuvânt de verificat de evaluator: «estompeze»/«estompează» (cuvântul ei, păstrat); «tamponează» (verb de beauty uzual)
+- GRESELI 17 (Pasul 0, MIXT cu surse pe slide) ✓
+- GRESELI 22 (caption nu repetă coperta/slide-urile; titlul TikTok diferit) ✓
+- GRESELI 23/24 (litere pe imagini: lista dată; NEVERIFICAT până la verificarea mărită) — în așteptare
+- REGULI-COMUNE §1 (rezumate [O], «de obicei»/«poate», fără ingrediente/medical) ✓; §5 (concealer, fără «anticearcăn») ✓
+- Fișă pct. 12 (slide singur) ✓; 15 (hook scurt, tip permis) ✓; 16 (caption o frază, 5 hashtag-uri, 1 emoji) ✓; 17 (o acțiune) ✓; 18–21 (5 slide-uri, copertă, re-hook = slide 3, fără rezumat sub 6 slide-uri, fir) ✓; 22–29 (imagine reală pe slide, compoziții diferite, 4:5, „o singură imagine”, text în prompt, produse reale din poze, fără mâini cu fața, mâini doar la slide 4 cu «cinci degete») ✓; 30 (TikTok) ✓ (sunet `[DE APROBAT]`); 31 (alt text, cuvinte-cheie) ✓
+- Fapte despre produsele ei: **nu afirm nimic despre bază** ✓; waterproof / așezare / test zonă mică / alt instrument / așteptare: absente ✓
+- Audit copywriting 11 puncte: aplicat la scriere (specificitate produse, fără superlative, CTA unic) ✓; verdictul final îl dă `auditor-copywriting`
+- Nerepetare: «apă-silicon» din primerul 13.10 apare ca ghid general, nu mesaj singur, cu «de obicei»; fără ordine, fără sebum, fără acoperire/neutralizare MAC, fără zona de sub ochi ✓
+
+**Verificare:** text ✅ pe sursele de mai sus; NEVERIFICAT: literele de pe imagini (după generare), existența melodiei. Verificare parțial incompletă la `log.md`: rândurile lungi nu s-au afișat în Grep, deci «Sfaturi/idei spuse» ale ultimelor 7 postări le-am luat din brief, nu din log.
+
+**Citit integral:** GRESELI, REGULI-COMUNE, brief, research, prompt carusel, profil strategic, tone_of_voice, limba_romana_beauty, reguli_imagini, identitate_vizuala, content_strategy, brand, audience, CLAUDE.md (secțiunile cerute, primit în context), haine_folosite, hashtaguri, verificare.md §0–§5d, pozele Estée și MUP, plan_continut (doar rândurile Vi 06), `produse_incercate.md` (secțiunea relevantă + grep). **Nu am citit:** `preferinte.md` (nu s-a cerut), restul `produse_incercate.md`, `knowledge/curs/`.
+
+Sfaturi/idei spuse: concealer–fond compatibilitate; apă vs silicon (general, prudent); indiciul «-cone»; strat subțire; tamponare, nu frecare
+
+Memento: verifică dacă descrierea a apărut pe fiecare platformă după postare.
