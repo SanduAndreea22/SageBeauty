@@ -5,11 +5,11 @@
 - **SURSE FOLOSITE (cu rol):**
   - brief `outputs/briefuri/2026-11-03-item-mi04-intrebare-skincare.md`: obiectiv, mesaj, întrebarea (ideea ei din 14.10), tipuri de hook recomandate, lista de sunete de evitat;
   - `outputs/log.md` (ultimele 7 postări): doar nerepetare;
-  - `knowledge/despre_mine.md`, «Glow Diary»: doar faptul că pagina unui produs are câmpul «Îl recumpăr?» (**nu e folosit în caption**, vezi nota de mai jos);
   - `context/hashtaguri.md` (seturile 2 și 4) și `knowledge/examples/good_posts.md` (etalon de stil).
-- **SURSE EXCLUSE:** `produse_incercate.md` și orice notă sau părere a ei despre un produs; `analiza_ten.md`; prețuri; mărci; orice experiență nouă; `research` (nu e cerut).
+- **SURSE EXCLUSE:** `knowledge/despre_mine.md`, «Glow Diary» (câmpul «Îl recumpăr?» nu intră în postare, vezi nota de mai jos); `produse_incercate.md` și orice notă sau părere a ei despre un produs; `analiza_ten.md`; prețuri; mărci; orice experiență nouă; `research` (nu e cerut).
 - **EXPERIENTE PROPUSE: nu.** Nicio întrebare către Andreea în lanț.
 - **Nota Glow Diary:** propoziția despre câmpul «Îl recumpăr?» NU intră în caption, pentru că ar adăuga a doua intenție (brief: «întrebarea e miezul»). Decizie: rămâne afară.
+- **Nota întrebare:** ideea ei din 14.10 avea «chiar merită banii»; scos pentru claritatea firului (corector); poate reveni dacă Andreea vrea.
 - **Nerepetare:** bronzer 02–03.11 (hook afirmație/contraintuitiv), Banana 02.11 (hook Specific), «produsul preferat / folosit zilnic» (24.10, 27.10, 02.11), «cumpăr din nou vs folosesc mai des» (27.10) — postarea de azi nu spune niciun sfat și nu numește produse; întreabă ce a cumpărat publicul, nu ce preferă ea.
 
 ## Argument în 3 propoziții
@@ -31,7 +31,7 @@
 ## Caption Instagram
 Ai terminat un produs de skincare și știi deja că îl cumperi din nou. Mă interesează mai mult ce cumperi iar și iar decât ce e în trend.
 
-Care e produsul de skincare pe care l-ai cumpărat de mai multe ori și care merită cel mai mult banii? Scrie-mi în comentarii doar numele lui.
+Care e un produs de skincare pe care l-ai cumpărat de mai multe ori? Scrie-mi în comentarii doar numele lui.
 
 (4 propoziții; întrebarea o singură dată; fără fraza de trimitere, ca să nu adaug a doua acțiune; 0 emoji.)
 
@@ -52,7 +52,7 @@ Patru produse de skincare fără etichetă: un flacon, un tub, un borcan și un 
 ## VARIANTA TIKTOK (aceeași imagine, photo mode)
 **Titlu:** Există un produs pe care îl cumperi iar și iar 🧴
 *(frază întreagă, ~48 de caractere cu emoji, 1 emoji; nu repetă întrebarea din caption și nu e hook-ul din caption.)*
-**Caption:** Care e produsul de skincare pe care l-ai cumpărat de mai multe ori și care merită cel mai mult banii? Scrie-mi în comentarii doar numele lui.
+**Caption:** Care e un produs de skincare pe care l-ai cumpărat de mai multe ori? Scrie-mi în comentarii doar numele lui.
 **Hashtag-uri (4):** #SkincareReviews #WorthTheHype #BeautyFavorites #BeautyCommunity
 **Sunet:** `[DE APROBAT]` „Better Together” – Jack Johnson (calm, volum mic; nu e în lista de evitat din brief; existența o verifică Andreea în aplicație). Alternativă: sunet original.
 Fără comentariu fixat.
@@ -66,14 +66,14 @@ Fără comentariu fixat.
 Una: «Mă interesează mai mult ce cumperi iar și iar decât ce e în trend.» Sursa: brief 03.11, mesajul principal («ne interesează ce recumpără oamenii, nu ce e în trend»); exprimă interesul postării, nu o experiență, un produs sau un adevăr general. Caption-ul nu spune nimic altceva despre experiențele, produsele sau părerile ei; «Scrie-mi în comentarii doar numele lui» este adresare către public, nu o experiență.
 
 ## Reguli verificate
-- GRESELI 1 ✓ (fiecare propoziție decurge din precedenta: situația, apoi ce contează, apoi întrebarea) · 2 ✓ · 3 ✓ (fraza de trimitere și propoziția Glow Diary lăsate afară pentru că n-au sens pentru cititoare aici) · 4 ✓ (recitit frază cu frază) · 5 ✓ (nicio întrebare de fapt către Andreea) · 6/16 ✓ (nicio experiență, produs, cifră sau preț inventate; nicio experiență propusă) · 7 ✓ (nu e text pe imagine) · 10 nu se aplică · 13/15 ✓ («cumperi din nou», nu «recumpăr») · 17 ✓ (Pasul 0 scris, surse excluse) · 18 ✓ (log citit pe idei, nu doar titluri) · 19 ✓ · 20 ✓ · 21 ✓ · 22 nu se aplică (poza nu are text) · 23/24 ✓ (nu e text pe imagine; nimic de verificat mărit, nimic marcat «bun» fără verificare).
+- GRESELI 1 ✓ (fiecare propoziție decurge din precedenta: situația, apoi ce contează, apoi întrebarea) · 2 ✓ · 3 ✓ (fraza de trimitere și propoziția Glow Diary lăsate afară pentru că n-ar adăuga nimic pentru cititoare aici) · 4 ✓ (recitit frază cu frază) · 5 ✓ (nicio întrebare de fapt către Andreea) · 6/16 ✓ (nicio experiență, produs, cifră sau preț inventate; nicio experiență propusă) · 7 ✓ (nu e text pe imagine) · 10 nu se aplică · 13/15 ✓ («cumperi din nou», nu «recumpăr») · 17 ✓ (Pasul 0 scris, surse excluse) · 18 ✓ (log citit pe idei, nu doar titluri) · 19 ✓ · 20 ✓ · 21 ✓ · 22 nu se aplică (poza nu are text) · 23/24 ✓ (nu e text pe imagine; nimic de verificat mărit, nimic marcat «bun» fără verificare).
 - REGULI-COMUNE §1 ✓ · §2 ✓ (doar TikTok + Instagram; fără Threads/Story) · §3 ✓ (publicul: fără limită de țară sau vârstă) · §5 nu se aplică (niciun produs numit).
-- Hook: ✓ tip Identificare, diferit de ultimele 2 (afirmație/contraintuitiv 02–03.11; Specific 02.11); ✓ prima propoziție e hook-ul (poza nu are text-hook); ✓ în mai puțin de 2 secunde; ✓ hook-ul și ultimul rând promit același lucru (hook: «îl cumperi din nou»; caption: «Mă interesează mai mult ce cumperi iar și iar…» și întrebarea «Care e produsul… cel mai mult banii?»).
+- Hook: ✓ tip Identificare, diferit de ultimele 2 (afirmație/contraintuitiv 02–03.11; Specific 02.11); ✓ prima propoziție e hook-ul (poza nu are text-hook); ✓ în mai puțin de 2 secunde; ✓ hook-ul și ultimul rând promit același lucru (hook: «îl cumperi din nou»; caption: «Mă interesează mai mult ce cumperi iar și iar…» și întrebarea «Care e un produs de skincare pe care l-ai cumpărat de mai multe ori?»).
 - Caption: ✓ 4 propoziții (2–4); ✓ întrebarea o singură dată în IG; ✓ o singură acțiune («Scrie-mi în comentarii doar numele lui»); ✓ 5 hashtag-uri; ✓ 0 emoji în IG, 1 în titlul TikTok; ✓ fără «voi»/«dumneavoastră», doar «tu»; ✓ fără «ce părere aveți?»; ✓ fără cliseele interzise; ✓ fără «scump/ieftin», prețuri sau cifre.
 - Nerepetare ideilor din ultimele 7 (log): ✓ (nu spune «produsul preferat / folosit zilnic», «cumpăr din nou vs folosesc mai des», «prea scump», ordinea straturilor, SPF cu glow, bronzer, Banana).
 - Nu doar pentru algoritm: ✓ întrebarea are motiv (obiectiv: comentarii reale; reper: salvări) și sună ca o prietenă, nu ca sondaj.
 - Poza: ✓ prompt complet, 4:5, 4K, fără text, fără mărci, fără față, lumină naturală, paletă din profil, textură reală (imperfecțiuni ale materialelor); ✓ nu propune poza reală ca rezervă; fața nu apare, deci `haine_folosite.md` nu se completează.
-- TikTok: ✓ titlu «Există un produs pe care îl cumperi iar și iar 🧴»: frază întreagă, 1 emoji, diferit de hook și de întrebarea din caption (lungime ~48 caractere cu emoji, peste ținta de ~45 a coordonatorului, sub limita de ~60 din regulă); ✓ caption 2 propoziții cu întrebarea «Care e produsul… cel mai mult banii?» și «în comentarii»; ✓ 4 hashtag-uri; ✓ sunet `[DE APROBAT]`, nu e în lista de evitat; ✓ fără comentariu fixat.
+- TikTok: ✓ titlu «Există un produs pe care îl cumperi iar și iar 🧴»: frază întreagă, 1 emoji, diferit de hook și de întrebarea din caption (lungime ~48 caractere cu emoji, peste ținta de ~45 a coordonatorului, sub limita de ~60 din regulă); ✓ caption 2 propoziții cu întrebarea «Care e un produs de skincare pe care l-ai cumpărat de mai multe ori?» și «în comentarii»; ✓ 4 hashtag-uri; ✓ sunet `[DE APROBAT]`, nu e în lista de evitat; ✓ fără comentariu fixat.
 - Nu livrez Threads/Story ✓. Git și publicare: nu le fac.
 
 **Fișiere citite integral:** GRESELI, REGULI-COMUNE, brief, instagram_post_prompt, instagram_photo_prompt, tone_of_voice, instagram_brand_strategy_profile, reguli_imagini, hashtaguri, limba_romana_beauty, identitate_vizuala, good_posts, brand, audience; din `CLAUDE.md` secțiunile din fișa mea (cele două cerute, citite din contextul primit); din `verificare.md` secțiunile §0, §1, §2, §4, §5b, §5b-IG, §5d, «Imagini generate»; `log.md` citit pe segmente (rândurile 1–45, 46–79, 80–109, adică tot); `content_strategy.md` doar primele 75 de rânduri (ritm, mix, plan, ce a mers; restul — rotația de teme, generarea planului — nu se aplică unei postări din plan deja briefuite). `despre_mine.md` doar secțiunea Glow Diary. Nu am citit `produse_incercate.md`, `analiza_ten.md` și `plan_continut.md` (brief-ul exclude notele ei și conține deja itemul).
