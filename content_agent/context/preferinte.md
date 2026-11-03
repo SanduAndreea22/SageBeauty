@@ -601,3 +601,5 @@ Aplicate: (20) textul de pe poza singură îl scrie `agent-postare`; (21) Dovad�
 - **2026-10-31 (Andreea):** «Cred că postez întâi Dew azi... și mâine Banana»: finisajele azi (Sa 31.10), Banana mâine (Du 01.11), bronzer luni 02.11 (neschimbat). Statusul în `log.md` rămâne «draft» până confirmă ea postarea și ora.
 
 - **2026-11-02 (Andreea):** «Mai bine pornim mâine directorul pentru plan»: planul următor se face Ma 03.11, nu azi; ciorna se aprobă de ea.
+
+- **2026-11-03 (Andreea):** «de ce să fie joi postare personală când am zis clar că astea ar trebui sâmbăta sau duminica». **Regulă permanentă: postările personale (non-beauty) se pun doar sâmbăta sau duminica.** Sursa veche: 13.10 «mută ori sâmbăta ori duminica» (personala a trecut de joi pe duminică). Directorul a pus personala pe Jo 05 în ciorna 04.11–10.11, deci ciorna se refăcut.
