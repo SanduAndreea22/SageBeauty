@@ -13,7 +13,7 @@
 - **Nerepetare:** bronzer 02–03.11 (hook afirmație/contraintuitiv), Banana 02.11 (hook Specific), «produsul preferat / folosit zilnic» (24.10, 27.10, 02.11), «cumpăr din nou vs folosesc mai des» (27.10) — postarea de azi nu spune niciun sfat și nu numește produse; întreabă ce a cumpărat publicul, nu ce preferă ea.
 
 ## Argument în 3 propoziții
-1. Un produs de skincare cumpărat din nou arată ce a meritat banii mai bine decât orice trend.
+1. Un produs de skincare cumpărat iar și iar arată mai bine ce merită banii decât ce e în trend.
 2. Postarea nu dă un sfat și nu recomandă nimic: cere publicului un singur nume.
 3. Un nume se scrie în câteva secunde, deci e ușor să răspunzi, iar răspunsurile spun ce recumpără oamenii.
 
@@ -29,9 +29,9 @@
 **HOOK ales (propus):** varianta 1 — Identificare.
 
 ## Caption Instagram
-Ai terminat un produs de skincare și știi deja că îl cumperi din nou. Mai mult decât ce e în trend, contează ce ai luat din nou.
+Ai terminat un produs de skincare și știi deja că îl cumperi din nou. Un produs cumpărat iar și iar arată mai bine ce merită banii decât ce e în trend.
 
-Ce produs de skincare ai cumpărat de mai multe ori și chiar merită banii? Scrie-mi doar numele lui.
+Care e produsul de skincare pe care l-ai cumpărat de mai multe ori și care merită cel mai mult banii? Scrie-mi în comentarii doar numele lui.
 
 (4 propoziții; întrebarea o singură dată; fără fraza de trimitere, ca să nu adaug a doua acțiune; 0 emoji.)
 
@@ -47,10 +47,10 @@ Fotografie foarte realistă, de viață reală, nu generată vizibil de AI, form
 *(Nu e nevoie de poză de referință: produsele sunt generice, nu ale ei. Fără text pe imagine, deci nu se verifică litere; `verificator-imagini` verifică doar absența oricărui scris.)*
 
 ## Alt text (Instagram)
-Patru produse de skincare fără etichetă, un flacon, un tub, un borcan și un flacon cu picurător, pe o poliță roz pudrat, lângă o fereastră cu lumină naturală.
+Patru produse de skincare fără etichetă: un flacon, un tub, un borcan și un flacon cu picurător, pe o poliță roz pudrat, lângă o fereastră cu lumină naturală.
 
 ## VARIANTA TIKTOK (aceeași imagine, photo mode)
-**Titlu:** Există un produs pe care îl cumperi mereu 🧴
+**Titlu:** Există un produs pe care îl cumperi iar și iar 🧴
 *(frază întreagă, ~43 de caractere cu emoji, 1 emoji; nu repetă întrebarea din caption și nu e hook-ul din caption.)*
 **Caption:** Ce produs de skincare ai cumpărat de mai multe ori și chiar merită banii? Scrie-mi doar numele lui.
 **Hashtag-uri (4):** #SkincareReviews #WorthTheHype #BeautyFavorites #BeautyCommunity
