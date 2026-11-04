@@ -5,7 +5,7 @@ TIP: EXPERIENȚĂ (postare personală, conexiune)
 SURSE FOLOSITE (rol):
 - `outputs/briefuri/2026-11-04-item-sa07-chatgpt-cum-ma-vede.md` — brief, prioritar (obiectiv, întrebare, hook recomandat, ce nu se spune).
 - `knowledge/despre_mine.md`, rândul `chatgpt-cum-ma-vezi-12-intrebari.png` (sursa principală): cele 12 răspunsuri sunt generate de ChatGPT; Andreea (29.09): «e de acord cu tot», cu atribuirea că le-a generat ChatGPT. Singurul fapt al ei folosit: «sunt de acord cu toate».
-- `knowledge/poze/personal/chatgpt-cum-ma-vezi-12-intrebari.png` — imaginea postării (privită direct; grid 3×4, 12 panouri).
+- `knowledge/poze/personal/chatgpt-cum-ma-vezi-12-intrebari-blonda.png` (1199×1312) și `…-blonda-4x5.png` (1080×1350) — imaginea postării: grid nou, cu ea blondă, trimis de Andreea (înlocuiește grid-ul vechi cu păr castaniu); 12 panouri.
 - `outputs/log.md` (ultimele 7 postări, tipuri de hook, sunete folosite), `context/hashtaguri.md`, `context/reguli_imagini.md`, `tone_of_voice.md`, `limba_romana_beauty.md`, `good_posts.md` (doar stil).
 SURSE EXCLUSE: `produse_incercate.md`, `analiza_ten.md`, Makeup DNA, analiza «Vară Soft», harta astrală, Kong, pijamale, Figma, prețuri, orice produs; `research` (nu se aplică).
 EXPERIENTE PROPUSE: nu (scoase la avizul directorului; caption-ul are 2 propoziții).
@@ -32,17 +32,18 @@ Hashtag-uri IG (4): #ChatGPT #ChatGPTtrend #BeautyCommunity #BeautyRomania
 (`hashtaguri.md` are doar seturi pentru recenzii/produse; #BeautyCommunity (setul 4) și #BeautyRomania (setul 1) sunt din fișier, #ChatGPT și #ChatGPTtrend sunt de subiect. Adăugat #BeautyRomania la avizul directorului.)
 
 ## Idee de vizual
-Poza reală, nu se generează nimic și nu se scrie prompt: `knowledge/poze/personal/chatgpt-cum-ma-vezi-12-intrebari.png` (grid 3×4, 12 panouri, raport ≈ 2:3, 1024×1536).
-- **Versiunea 4:5 EXISTĂ:** `knowledge/poze/personal/chatgpt-cum-ma-vezi-12-intrebari-4x5.png` (grid-ul întreg pe fundal crem-roz). Pentru TikTok (photo mode): 2:3 întreg, fără decupaj.
-- **Verificare mărită (orchestrator, GRESELI 23):** ș/ț din celelalte panouri citite mărit (panoul 1: «muncește», «și», «își», «construiește», cu virgulă). **Panoul 12, «tău»: litere amestecate (verificat mărit) = DE REFĂCUT; informare pentru Andreea: retuș local sau lasă așa. Decide ea.**
-- **Panoul 1:** fața diferă de poza de referință (păr castaniu); decizia ei.
-- Observații (nu blochează, decide Andreea): ecran laptop cu «Lana Del Rey», sigla Apple (panoul 12), cana «FOCUS PLAN BUILD».
+Poza reală, nu se generează nimic și nu se scrie prompt: `knowledge/poze/personal/chatgpt-cum-ma-vezi-12-intrebari-blonda.png` (grid nou cu ea blondă, 12 panouri, 1199×1312; înlocuiește grid-ul vechi).
+- **Versiunea 4:5 pentru Instagram EXISTĂ:** `knowledge/poze/personal/chatgpt-cum-ma-vezi-12-intrebari-blonda-4x5.png` (1080×1350; grid-ul întreg pe fundal crem-roz, benzi sus/jos). Pentru TikTok (photo mode): imaginea întreagă `…-blonda.png`, fără decupaj.
+- **Panoul 1:** ea blondă, cu bluza cu dungi din poza de referință (aceeași persoană ca în carusele).
+- **Verificare mărită (orchestrator, GRESELI 23):** panourile mărite citite, fără litere amestecate; panoul 12 «Ești în drumul tău și o să ajungi departe!» e lizibil. Ș/ț din multe cuvinte din corpul textului par cu sedilă (ş/ţ), ca la Banana 31.10; decizia ei: lăsat.
+- Alt textul rămâne adevărat față de imagine: portret (1), culoare (2, «Roz pudrat + bej»), melodie (5), floare (6, bujor roz), anotimp (7, «TOAMNĂ»), animal (10, pisică), citat (11). Întrebarea «ce floare ai fi» = panoul 6.
+- **De semnalat pentru Andreea (nu blochează, decide ea):** în panoul 9 apare ambalajul «DIOR Miss Dior» (alegerea ChatGPT, nu a ei); sigla Apple pe laptop în panoul 12; «Lana Del Rey – Young and Beautiful» în panoul 5.
 
 ## VARIANTA TIKTOK (photo mode, aceeași imagine)
 Titlu: Ce a zis ChatGPT despre mine 🌸  (31 de caractere, formulare diferită de hook și de textele din imagine)
 Caption: Răspunsurile din poză sunt de la ChatGPT, iar eu sunt de acord cu toate. Ce floare ai fi tu, într-un singur cuvânt?
 Hashtag-uri (4): #ChatGPT #ChatGPTtrend #AItrend #BeautyCommunity
-Sunet: «Pink Moon» – Nick Drake `[DE APROBAT]` (căutat în `outputs/`: nefolosit; calm, volum mic; existența o verifică Andreea în aplicație). Alternativă: sunet original. «Summertime Sadness» nu e propus.
+Sunet: «Pink Moon» – Nick Drake `[DE APROBAT]` (căutat în `outputs/`: nefolosit; calm, volum mic; existența o verifică Andreea în aplicație). Alternativă: sunet original.
 Fără comentariu fixat.
 
 ## INSTAGRAM — CREȘTERE
@@ -60,6 +61,6 @@ ChatGPT a descris-o în 12 răspunsuri; de acord cu toate; întrebare: ce floare
 ## Reguli verificate
 GRESELI 1–4 ✓ (recitit frază cu frază) · 5 ✓ (nicio întrebare către ea) · 6/16 ✓ (doar «de acord cu tot»; nicio experiență propusă, niciun marcaj rămas) · 7 ✓ · 10 ✓ · 11 ✓ · 13 ✓ (sens → frază) · 17 ✓ (Fișa de surse) · 22 ✓ (caption nu repetă textul de pe imagine; titlul TikTok diferit) · 23–24 ✓ (literele marcate NEVERIFICAT, lăsate verificatorului) · REGULI-COMUNE §1 ✓ (fără fapte despre viața ei, produse, cifre, prețuri, medical, păreri ale altora), §2 ✓ (fără Threads/Story), §3 ✓ («tu»), §5 nu se aplică (fără produse) · Tipul de hook ≠ Identificare/Curiozitate/afirmație (ultimele 3) ✓ · Nerepetare vs ultimele 7 (nu e sfat; fără culori/nuanțe/produse) ✓ · Max 5 hashtag-uri IG (4), TikTok 3–5 (4) ✓ · Emoji: IG 0, TikTok 1 ✓ · Caption IG 2–4 propoziții (2) ✓ · Prima frază = hook (poza are text, dar nu are text-hook: titlurile panourilor nu sunt hook) ✓ · Poză: fără generare, fără prompt (poză reală) ✓.
 
-Verificare: ✅ pe text. Director DA CU MODIFICĂRI (hook = varianta 1, aplicat); evaluator etapa 1 FIRESC, etapa 2 FIDEL; corector CLAR; fapte CORECT; paznic RESPECTAT după curățare. Rămân la Andreea: sunetul «Pink Moon» (existența, în aplicație), panoul 12 «tău» (retuș sau lasă), fața din panoul 1.
+Verificare: ✅ pe text. Director DA CU MODIFICĂRI (hook = varianta 1, aplicat); evaluator etapa 1 FIRESC, etapa 2 FIDEL; corector CLAR; fapte CORECT; paznic RESPECTAT după curățare. Imagine nouă (grid blond, 4:5 gata): panourile mărite citite de orchestrator, fără litere amestecate; ş/ţ cu sedilă lăsate (decizia ei). Rămân la Andreea: sunetul «Pink Moon» (existența, în aplicație) și de semnalat: «DIOR Miss Dior» (panoul 9), sigla Apple (panoul 12), «Young and Beautiful» (panoul 5).
 
 Verifică dacă descrierea a apărut pe fiecare platformă după postare.
