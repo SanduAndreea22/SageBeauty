@@ -11,12 +11,12 @@ SURSE EXCLUSE: `produse_incercate.md`, `analiza_ten.md`, Makeup DNA, analiza «V
 EXPERIENTE PROPUSE: nu (scoase la avizul directorului; caption-ul are 2 propoziții).
 
 ## Argument (3 propoziții)
-1. ChatGPT a răspuns la 12 întrebări despre mine, iar eu sunt de acord cu toate.
+1. ChatGPT a răspuns la 12 întrebări despre mine, iar eu sunt de acord cu toate răspunsurile.
 2. Postarea nu cere nimic în plus: nu trebuie să încerci trendul, doar să răspunzi.
 3. Întrebarea: un singur lucru dintre cele 12 (floarea), la care se răspunde dintr-un cuvânt.
 
 ## VARIANTE HOOK (minimum 5; directorul alege)
-1. ChatGPT a răspuns la 12 întrebări despre mine, iar eu sunt de acord cu toate. — Specific **(recomandat; folosit în caption)**
+1. ChatGPT a răspuns la 12 întrebări despre mine, iar eu sunt de acord cu toate răspunsurile. — Specific **(recomandat; folosit în caption)**
 2. 12 răspunsuri de la ChatGPT despre mine și la niciunul nu am zis «nu». — Specific
 3. Răspunsurile sunt ale ChatGPT, dar le semnez pe toate 12. — Detaliu concret
 4. Am întrebat ChatGPT cum mă vede și am primit 12 răspunsuri. — Specific (formularea din `despre_mine.md`; apropiată de titlul panoului 1, deci a doua alegere)
@@ -24,7 +24,7 @@ EXPERIENTE PROPUSE: nu (scoase la avizul directorului; caption-ul are 2 propozi�
 HOOK: Specific (numărul 12; nu Identificare, Curiozitate/Adresare, afirmație/contraintuitiv sau Confesiv). Hook-ul nu copiază titlurile panourilor.
 
 ## Caption Instagram
-ChatGPT a răspuns la 12 întrebări despre mine, iar eu sunt de acord cu toate. Acum te întreb eu pe tine: ce floare ai fi, într-un singur cuvânt?
+ChatGPT a răspuns la 12 întrebări despre mine, iar eu sunt de acord cu toate răspunsurile. Acum te întreb eu pe tine: ce floare ai fi, într-un singur cuvânt?
 
 Întrebarea finală (una singură): «ce floare ai fi, într-un singur cuvânt?» — despre cititoare, un subiect din cele 12 (floarea), răspuns dintr-un cuvânt; diferită de Jo 05 (produs de skincare cumpărat de mai multe ori) și Vi 06 (concealer–fond); nu cere pas în plus. Fără fraza de trimitere. Caption-ul nu descrie poza și nu repetă titlurile/răspunsurile din panouri; aduce atribuirea (răspunsurile sunt ale ChatGPT) și întrebarea. Notă: «ce floare» apare și în titlul panoului 6; întrebarea finală poate fi repetată (`tone_of_voice.md`, regula din 16.10).
 
@@ -39,18 +39,18 @@ Poza reală, nu se generează nimic și nu se scrie prompt: `knowledge/poze/pers
 
 ## VARIANTA TIKTOK (photo mode, aceeași imagine)
 Titlu: Ce a zis ChatGPT despre mine 🌸  (31 de caractere, formulare diferită de hook și de textele din imagine)
-Caption: Răspunsurile sunt ale ChatGPT, iar eu sunt de acord cu toate. Ce floare ai fi tu, într-un singur cuvânt?
+Caption: Răspunsurile din poză sunt de la ChatGPT, iar eu sunt de acord cu toate. Ce floare ai fi tu, într-un singur cuvânt?
 Hashtag-uri (4): #ChatGPT #ChatGPTtrend #AItrend #BeautyCommunity
 Sunet: «Pink Moon» – Nick Drake `[DE APROBAT]` (căutat în `outputs/`: nefolosit; calm, volum mic; existența o verifică Andreea în aplicație). Alternativă: sunet original. «Summertime Sadness» nu e propus.
 Fără comentariu fixat.
 
 ## INSTAGRAM — CREȘTERE
-Prima frază din caption: «ChatGPT a răspuns la 12 întrebări despre mine, iar eu sunt de acord cu toate.» (cuvintele-cheie: ChatGPT, 12 întrebări; doar din faptele ei)
+Prima frază din caption: «ChatGPT a răspuns la 12 întrebări despre mine, iar eu sunt de acord cu toate răspunsurile.» (cuvintele-cheie: ChatGPT, 12 întrebări; doar din faptele ei)
 Fraza de trimitere: nu există (decizie brief: o singură acțiune, comentariul).
-Alt text: Colaj de 12 panouri cu răspunsurile date de ChatGPT despre mine: un portret, o culoare, o melodie, o floare, un anotimp, un animal și un citat.
+Alt text: Colaj de 12 panouri cu răspunsurile date de ChatGPT despre mine, printre care un portret, o culoare, o melodie, o floare, un anotimp, un animal și un citat.
 
 ## Fraze la persoana I și sursa lor
-- «iar eu sunt de acord cu toate» — `despre_mine.md`, Andreea 29.09 («e de acord cu tot»), cu atribuirea răspunsurilor la ChatGPT.
+- «iar eu sunt de acord cu toate răspunsurile» — `despre_mine.md`, Andreea 29.09 («e de acord cu tot»), cu atribuirea răspunsurilor la ChatGPT.
 - «Acum te întreb eu pe tine…» — nu e experiență; e întrebarea către cititoare.
 
 ## Sfaturi/idei spuse
