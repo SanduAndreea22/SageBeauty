@@ -28,8 +28,8 @@ ChatGPT a răspuns la 12 întrebări despre mine, iar eu sunt de acord cu toate.
 
 Întrebarea finală (una singură): «ce floare ai fi, într-un singur cuvânt?» — despre cititoare, un subiect din cele 12 (floarea), răspuns dintr-un cuvânt; diferită de Jo 05 (produs de skincare cumpărat de mai multe ori) și Vi 06 (concealer–fond); nu cere pas în plus. Fără fraza de trimitere. Caption-ul nu descrie poza și nu repetă titlurile/răspunsurile din panouri; aduce atribuirea (răspunsurile sunt ale ChatGPT) și întrebarea. Notă: «ce floare» apare și în titlul panoului 6; întrebarea finală poate fi repetată (`tone_of_voice.md`, regula din 16.10).
 
-Hashtag-uri IG (3): #ChatGPT #ChatGPTtrend #BeautyCommunity
-(`hashtaguri.md` are doar seturi pentru recenzii/produse, niciunul pentru acest subiect; am luat #BeautyCommunity din setul 4 și două hashtag-uri de subiect, în afara fișierului. Nu repetă clusterul din ultimele postări.)
+Hashtag-uri IG (4): #ChatGPT #ChatGPTtrend #BeautyCommunity #BeautyRomania
+(`hashtaguri.md` are doar seturi pentru recenzii/produse; #BeautyCommunity (setul 4) și #BeautyRomania (setul 1) sunt din fișier, #ChatGPT și #ChatGPTtrend sunt de subiect. Adăugat #BeautyRomania la avizul directorului.)
 
 ## Idee de vizual
 Poza reală, nu se generează nimic și nu se scrie prompt: `knowledge/poze/personal/chatgpt-cum-ma-vezi-12-intrebari.png` (grid 3×4, 12 panouri, raport ≈ 2:3, 1024×1536).
@@ -51,17 +51,16 @@ Alt text: Colaj de 12 panouri cu răspunsurile date de ChatGPT despre mine: un p
 
 ## Fraze la persoana I și sursa lor
 - «iar eu sunt de acord cu toate» — `despre_mine.md`, Andreea 29.09 («e de acord cu tot»), cu atribuirea răspunsurilor la ChatGPT.
-- «A fost amuzant să văd cum mă descrie un AI.» — `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` (alternativă: «Mi-a plăcut cum a ieșit.»); fără sursă în note.
 - «Acum te întreb eu pe tine…» — nu e experiență; e întrebarea către cititoare.
 
 ## Sfaturi/idei spuse
 ChatGPT a descris-o în 12 răspunsuri; de acord cu toate; întrebare: ce floare ai fi (nu e sfat de beauty).
 
 ## Reguli verificate
-GRESELI 1–4 ✓ (recitit frază cu frază) · 5 ✓ (nicio întrebare de fapt; doar aprobarea propunerii, prin orchestrator) · 6/16 ✓ (doar «de acord cu tot»; reacția în plus propusă, marcată, max 2) · 7 ✓ · 10 ✓ · 11 ✓ · 13 ✓ (sens → frază) · 17 ✓ (Fișa de surse) · 22 ✓ (caption nu repetă textul de pe imagine; titlul TikTok diferit) · 23–24 ✓ (literele marcate NEVERIFICAT, lăsate verificatorului) · REGULI-COMUNE §1 ✓ (fără fapte despre viața ei, produse, cifre, prețuri, medical, păreri ale altora), §2 ✓ (fără Threads/Story), §3 ✓ («tu»), §5 nu se aplică (fără produse) · Tipul de hook ≠ Identificare/Curiozitate/afirmație (ultimele 3) ✓ · Nerepetare vs ultimele 7 (nu e sfat; fără culori/nuanțe/produse) ✓ · Max 5 hashtag-uri IG (3), TikTok 3–5 (4) ✓ · Emoji: IG 0, TikTok 1 ✓ · Caption IG 2–4 propoziții (3 cu propunerea, 2 fără) ✓ · Prima frază = hook (poza are text, dar nu are text-hook: titlurile panourilor nu sunt hook) ✓ · Poză: fără generare, fără prompt (poză reală) ✓.
+GRESELI 1–4 ✓ (recitit frază cu frază) · 5 ✓ (nicio întrebare către ea) · 6/16 ✓ (doar «de acord cu tot»; nicio experiență propusă, niciun marcaj rămas) · 7 ✓ · 10 ✓ · 11 ✓ · 13 ✓ (sens → frază) · 17 ✓ (Fișa de surse) · 22 ✓ (caption nu repetă textul de pe imagine; titlul TikTok diferit) · 23–24 ✓ (literele marcate NEVERIFICAT, lăsate verificatorului) · REGULI-COMUNE §1 ✓ (fără fapte despre viața ei, produse, cifre, prețuri, medical, păreri ale altora), §2 ✓ (fără Threads/Story), §3 ✓ («tu»), §5 nu se aplică (fără produse) · Tipul de hook ≠ Identificare/Curiozitate/afirmație (ultimele 3) ✓ · Nerepetare vs ultimele 7 (nu e sfat; fără culori/nuanțe/produse) ✓ · Max 5 hashtag-uri IG (4), TikTok 3–5 (4) ✓ · Emoji: IG 0, TikTok 1 ✓ · Caption IG 2–4 propoziții (2) ✓ · Prima frază = hook (poza are text, dar nu are text-hook: titlurile panourilor nu sunt hook) ✓ · Poză: fără generare, fără prompt (poză reală) ✓.
 
-Verificare: ✅ pe text; rămân NEVERIFICAT: literele de pe imagine (de verificat mărit de `verificator-imagini`), existența sunetului «Pink Moon» (Andreea, în aplicație) și aprobarea propunerii marcate.
+Verificare: ✅ pe text; rămân NEVERIFICAT: literele de pe imagine (de verificat mărit de `verificator-imagini`), existența sunetului «Pink Moon» (Andreea, în aplicație). Aviz director: DA CU MODIFICĂRI, hook = varianta 1; modificările aplicate.
 
 Verifică dacă descrierea a apărut pe fiecare platformă după postare.
 
-Pasul următor: directorul alege hook-ul și dă avizul; apoi orchestratorul o întreabă pe Andreea despre propunerea marcată.
+Pasul următor: `evaluator-romana` (test orb) pe fișierul `_verificari/2026-11-07-chatgpt-cum-ma-vede.texte.md`.
