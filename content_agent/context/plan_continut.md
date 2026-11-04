@@ -15,7 +15,7 @@
 | Mi 04.11 → Jo 05.11 | Postare-întrebare skincare (mutată pe Jo 05 pentru că Mi 04 a fost bronzerul; «Da» Andreea 04.11) | brief: `outputs/briefuri/2026-11-03-item-mi04-intrebare-skincare.md`; text verificat și gata (1 imagine de generat) | nu |
 | Jo 05.11 (plan vechi) | Balsamurile de buze | ies din plan, rămân la idei (cel mai slab item; «Da» Andreea 04.11) | — |
 | Vi 06.11 | Carusel «Concealer–fond» (MIXT) | brief: `outputs/briefuri/2026-11-03-item-vi06-concealer-fond.md` | nu |
-| Sa 07.11 | Personală «Am întrebat ChatGPT cum mă vede» (Experiment 3) | brief: la cerere | nu |
+| Sa 07.11 | Personală «Am întrebat ChatGPT cum mă vede» (Experiment 3) | brief: `outputs/briefuri/2026-11-04-item-sa07-chatgpt-cum-ma-vede.md` (04.11) | nu |
 | Du 08.11 | LIBER (singura zi liberă) | — | — |
 | Lu 09.11 | A: Blush guide / B: Tatcha (condiționat de bronzer) | brief: după decizia de Vi 06 | nu |
 | Ma 10.11 | «Rutina mea pe zone: ochi» (cere material de la ea) | brief: la cerere | nu |
