@@ -8,8 +8,7 @@ SURSE FOLOSITE (rol):
 - `knowledge/poze/personal/chatgpt-cum-ma-vezi-12-intrebari.png` — imaginea postării (privită direct; grid 3×4, 12 panouri).
 - `outputs/log.md` (ultimele 7 postări, tipuri de hook, sunete folosite), `context/hashtaguri.md`, `context/reguli_imagini.md`, `tone_of_voice.md`, `limba_romana_beauty.md`, `good_posts.md` (doar stil).
 SURSE EXCLUSE: `produse_incercate.md`, `analiza_ten.md`, Makeup DNA, analiza «Vară Soft», harta astrală, Kong, pijamale, Figma, prețuri, orice produs; `research` (nu se aplică).
-EXPERIENTE PROPUSE: «A fost amuzant să văd cum mă descrie un AI.» (IG, în caption) / alternativă la ea: «Mi-a plăcut cum a ieșit.» — aprobă una sau nici una; fără ele caption-ul rămâne valid (2 propoziții). Nimic altceva propus.
-Nicio propunere nu atinge fapte despre viața ei (pisică, mâncare, parfum, anotimp), produse, cifre sau medical.
+EXPERIENTE PROPUSE: nu (scoase la avizul directorului; caption-ul are 2 propoziții).
 
 ## Argument (3 propoziții)
 1. ChatGPT a răspuns la 12 întrebări despre mine, iar eu sunt de acord cu toate.
@@ -25,9 +24,7 @@ Nicio propunere nu atinge fapte despre viața ei (pisică, mâncare, parfum, ano
 HOOK: Specific (numărul 12; nu Identificare, Curiozitate/Adresare, afirmație/contraintuitiv sau Confesiv). Hook-ul nu copiază titlurile panourilor.
 
 ## Caption Instagram
-ChatGPT a răspuns la 12 întrebări despre mine, iar eu sunt de acord cu toate. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] A fost amuzant să văd cum mă descrie un AI. Acum te întreb eu pe tine: ce floare ai fi, într-un singur cuvânt?
-
-(Fără marcaj, dacă propunerea nu e aprobată: «ChatGPT a răspuns la 12 întrebări despre mine, iar eu sunt de acord cu toate. Acum te întreb eu pe tine: ce floare ai fi, într-un singur cuvânt?»)
+ChatGPT a răspuns la 12 întrebări despre mine, iar eu sunt de acord cu toate. Acum te întreb eu pe tine: ce floare ai fi, într-un singur cuvânt?
 
 Întrebarea finală (una singură): «ce floare ai fi, într-un singur cuvânt?» — despre cititoare, un subiect din cele 12 (floarea), răspuns dintr-un cuvânt; diferită de Jo 05 (produs de skincare cumpărat de mai multe ori) și Vi 06 (concealer–fond); nu cere pas în plus. Fără fraza de trimitere. Caption-ul nu descrie poza și nu repetă titlurile/răspunsurile din panouri; aduce atribuirea (răspunsurile sunt ale ChatGPT) și întrebarea. Notă: «ce floare» apare și în titlul panoului 6; întrebarea finală poate fi repetată (`tone_of_voice.md`, regula din 16.10).
 
