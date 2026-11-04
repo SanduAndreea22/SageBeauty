@@ -1,12 +1,14 @@
 # Postare Mi 04.11.2026 — întrebare către public: ce produs de skincare ai cumpărat de mai multe ori
 
 ## Fișa de surse (Pasul 0)
-- **TIP: EXPERIENȚĂ** (formă: întrebare către public; nicio părere și niciun produs al ei; răspunsul ei personal intră doar dacă îl cere ea).
+- **TIP: EXPERIENȚĂ** (formă: întrebare către public; nicio părere și niciun produs al ei în TEXT; produsul ei real apare doar în imagine, vezi mai jos; răspunsul ei personal intră doar dacă îl cere ea).
 - **SURSE FOLOSITE (cu rol):**
   - brief `outputs/briefuri/2026-11-03-item-mi04-intrebare-skincare.md`: obiectiv, mesaj, întrebarea (ideea ei din 14.10), tipuri de hook recomandate, lista de sunete de evitat;
   - `outputs/log.md` (ultimele 7 postări): doar nerepetare;
-  - `context/hashtaguri.md` (seturile 2 și 4) și `knowledge/examples/good_posts.md` (etalon de stil).
-- **SURSE EXCLUSE:** `knowledge/despre_mine.md`, «Glow Diary» (câmpul «Îl recumpăr?» nu intră în postare, vezi nota de mai jos); `produse_incercate.md` și orice notă sau părere a ei despre un produs; `analiza_ten.md`; prețuri; mărci; orice experiență nouă; `research` (nu e cerut).
+  - `context/hashtaguri.md` (seturile 2 și 4) și `knowledge/examples/good_posts.md` (etalon de stil);
+  - **poza reală a ei** `knowledge/poze/gosh-apa-micelara-125ml-aproape-goala.jpg` (GOSH Skin Care Micellar Cleansing Water 125 ml, aproape goală, și un disc de bumbac folosit): **sursă permisă DOAR pentru imagine** (decizia Andreei, 04.11: imaginea postării-întrebare folosește produsul real din poza ei). Nu e sursă pentru text.
+- **SURSE EXCLUSE:** `knowledge/despre_mine.md`, «Glow Diary» (câmpul «Îl recumpăr?» nu intră în postare, vezi nota de mai jos); `produse_incercate.md` și orice notă sau părere a ei despre un produs (în el apare «apa micelară GOSH: e super bună», 23.09: **neutilizat în text**); `analiza_ten.md`; prețuri; mărci și nume de produs în text (caption, TikTok, hashtag-uri, alt text de produs aparte: doar alt textul descrie produsul văzut); orice experiență nouă; `research` (nu e cerut). **Nu se afirmă nicăieri în text că ea recumpără produsul din imagine** (nespus de ea).
+- **Deviere de la brief, acordată de Andreea (04.11):** brief-ul cerea produse generice fără etichetă și fără mărci; imaginea folosește acum produsul ei real (marcă vizibilă). Textele postării nu se schimbă.
 - **EXPERIENTE PROPUSE: nu.** Nicio întrebare către Andreea în lanț.
 - **Nota Glow Diary:** propoziția despre câmpul «Îl recumpăr?» NU intră în caption, pentru că ar adăuga a doua intenție (brief: «întrebarea e miezul»). Decizie: rămâne afară.
 - **Nota întrebare:** ideea ei din 14.10 avea «chiar merită banii»; scos pentru claritatea firului (corector); poate reveni dacă Andreea vrea.
