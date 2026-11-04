@@ -1,4 +1,4 @@
-# Postare Sa 07.11 — «ChatGPT mi-a dat 12 răspunsuri despre mine» (postare personală, O poză reală, EXPERIMENT 3)
+# Postare Sa 07.11 — «ChatGPT mi-a spus 12 lucruri despre mine» (postare personală, O poză reală, EXPERIMENT 3)
 
 ## Fișa de surse (Pasul 0)
 TIP: EXPERIENȚĂ (postare personală, conexiune)
@@ -11,12 +11,12 @@ SURSE EXCLUSE: `produse_incercate.md`, `analiza_ten.md`, Makeup DNA, analiza «V
 EXPERIENTE PROPUSE: nu (scoase la avizul directorului; caption-ul are 2 propoziții).
 
 ## Argument (3 propoziții)
-1. ChatGPT mi-a dat 12 răspunsuri despre mine, iar eu sunt de acord cu toate.
+1. ChatGPT mi-a spus 12 lucruri despre mine, iar eu sunt de acord cu toate.
 2. Postarea nu cere nimic în plus: nu trebuie să încerci trendul, doar să răspunzi.
 3. Întrebarea: un singur lucru dintre cele 12 (floarea), la care se răspunde dintr-un cuvânt.
 
 ## VARIANTE HOOK (minimum 5; directorul alege)
-1. ChatGPT mi-a dat 12 răspunsuri despre mine, iar eu sunt de acord cu toate. — Specific **(recomandat; folosit în caption)**
+1. ChatGPT mi-a spus 12 lucruri despre mine, iar eu sunt de acord cu toate. — Specific **(recomandat; folosit în caption)**
 2. 12 răspunsuri de la ChatGPT despre mine și la niciunul nu am zis «nu». — Specific
 3. Răspunsurile sunt ale ChatGPT, dar le semnez pe toate 12. — Detaliu concret
 4. Am întrebat ChatGPT cum mă vede și am primit 12 răspunsuri. — Specific (formularea din `despre_mine.md`; apropiată de titlul panoului 1, deci a doua alegere)
@@ -24,7 +24,7 @@ EXPERIENTE PROPUSE: nu (scoase la avizul directorului; caption-ul are 2 propozi�
 HOOK: Specific (numărul 12; nu Identificare, Curiozitate/Adresare, afirmație/contraintuitiv sau Confesiv). Hook-ul nu copiază titlurile panourilor.
 
 ## Caption Instagram
-ChatGPT mi-a dat 12 răspunsuri despre mine, iar eu sunt de acord cu toate. Acum te întreb eu pe tine: ce floare ai fi, într-un singur cuvânt?
+ChatGPT mi-a spus 12 lucruri despre mine, iar eu sunt de acord cu toate. Acum te întreb eu pe tine: ce floare ai fi, într-un singur cuvânt?
 
 Întrebarea finală (una singură): «ce floare ai fi, într-un singur cuvânt?» — despre cititoare, un subiect din cele 12 (floarea), răspuns dintr-un cuvânt; diferită de Jo 05 (produs de skincare cumpărat de mai multe ori) și Vi 06 (concealer–fond); nu cere pas în plus. Fără fraza de trimitere. Caption-ul nu descrie poza și nu repetă titlurile/răspunsurile din panouri; aduce atribuirea (răspunsurile sunt ale ChatGPT) și întrebarea. Notă: «ce floare» apare și în titlul panoului 6; întrebarea finală poate fi repetată (`tone_of_voice.md`, regula din 16.10).
 
@@ -47,7 +47,7 @@ Sunet: «Pink Moon» – Nick Drake `[DE APROBAT]` (căutat în `outputs/`: nefo
 Fără comentariu fixat.
 
 ## INSTAGRAM — CREȘTERE
-Prima frază din caption: «ChatGPT mi-a dat 12 răspunsuri despre mine, iar eu sunt de acord cu toate.» (cuvintele-cheie: ChatGPT, 12 răspunsuri; doar din faptele ei)
+Prima frază din caption: «ChatGPT mi-a spus 12 lucruri despre mine, iar eu sunt de acord cu toate.» (cuvintele-cheie: ChatGPT, 12 răspunsuri; doar din faptele ei)
 Fraza de trimitere: nu există (decizie brief: o singură acțiune, comentariul).
 Alt text: Colaj de 12 panouri cu răspunsurile date de ChatGPT despre mine, printre care un portret, o culoare, o melodie, o floare, un anotimp, un animal și un citat.
 
