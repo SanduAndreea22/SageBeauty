@@ -33,9 +33,10 @@ Hashtag-uri IG (4): #ChatGPT #ChatGPTtrend #BeautyCommunity #BeautyRomania
 
 ## Idee de vizual
 Poza reală, nu se generează nimic și nu se scrie prompt: `knowledge/poze/personal/chatgpt-cum-ma-vezi-12-intrebari.png` (grid 3×4, 12 panouri, raport ≈ 2:3, 1024×1536).
-- **De pregătit (orchestrator, nu regenerare):** versiune 4:5 pentru Instagram cu grid-ul ÎNTREG, micșorat și centrat pe fundal crem-roz, cu benzi laterale (la 4:5 direct s-ar tăia rândurile 1 și 12). Pentru TikTok (photo mode): 2:3/9:16 întreg, fără decupaj.
-- **Pentru `verificator-imagini` (text mărit, GRESELI 23):** textele tuturor panourilor cuvânt cu cuvânt, cu litera ă/â/î/ș/ț VĂZUTĂ pe decupaj. Cuvinte de confirmat: ți (3), primăvară/Primăvara (4, 7), răcoroasă, speranță, bujor, delicată, puternică, ești, tău, și (12), ajungi, departe. NEVERIFICAT de mine: literele din «tău și» (panoul 12) nu se văd clar la rezoluția mea; la fel «ț/ș» din panourile 3, 4 și 12. Nu declar nimic «bun».
-- Observații (nu blochează, decide Andreea): ecran laptop cu «Lana Del Rey», sigla Apple (panoul 12), cana «FOCUS PLAN BUILD»; panoul 1 = față de femeie, de comparat cu `andreea-referinta-fata.jpg`.
+- **Versiunea 4:5 EXISTĂ:** `knowledge/poze/personal/chatgpt-cum-ma-vezi-12-intrebari-4x5.png` (grid-ul întreg pe fundal crem-roz). Pentru TikTok (photo mode): 2:3 întreg, fără decupaj.
+- **Verificare mărită (orchestrator, GRESELI 23):** ș/ț din celelalte panouri citite mărit (panoul 1: «muncește», «și», «își», «construiește», cu virgulă). **Panoul 12, «tău»: litere amestecate (verificat mărit) = DE REFĂCUT; informare pentru Andreea: retuș local sau lasă așa. Decide ea.**
+- **Panoul 1:** fața diferă de poza de referință (păr castaniu); decizia ei.
+- Observații (nu blochează, decide Andreea): ecran laptop cu «Lana Del Rey», sigla Apple (panoul 12), cana «FOCUS PLAN BUILD».
 
 ## VARIANTA TIKTOK (photo mode, aceeași imagine)
 Titlu: Ce a zis ChatGPT despre mine 🌸  (31 de caractere, formulare diferită de hook și de textele din imagine)
@@ -59,8 +60,6 @@ ChatGPT a descris-o în 12 răspunsuri; de acord cu toate; întrebare: ce floare
 ## Reguli verificate
 GRESELI 1–4 ✓ (recitit frază cu frază) · 5 ✓ (nicio întrebare către ea) · 6/16 ✓ (doar «de acord cu tot»; nicio experiență propusă, niciun marcaj rămas) · 7 ✓ · 10 ✓ · 11 ✓ · 13 ✓ (sens → frază) · 17 ✓ (Fișa de surse) · 22 ✓ (caption nu repetă textul de pe imagine; titlul TikTok diferit) · 23–24 ✓ (literele marcate NEVERIFICAT, lăsate verificatorului) · REGULI-COMUNE §1 ✓ (fără fapte despre viața ei, produse, cifre, prețuri, medical, păreri ale altora), §2 ✓ (fără Threads/Story), §3 ✓ («tu»), §5 nu se aplică (fără produse) · Tipul de hook ≠ Identificare/Curiozitate/afirmație (ultimele 3) ✓ · Nerepetare vs ultimele 7 (nu e sfat; fără culori/nuanțe/produse) ✓ · Max 5 hashtag-uri IG (4), TikTok 3–5 (4) ✓ · Emoji: IG 0, TikTok 1 ✓ · Caption IG 2–4 propoziții (2) ✓ · Prima frază = hook (poza are text, dar nu are text-hook: titlurile panourilor nu sunt hook) ✓ · Poză: fără generare, fără prompt (poză reală) ✓.
 
-Verificare: ✅ pe text; rămân NEVERIFICAT: literele de pe imagine (de verificat mărit de `verificator-imagini`), existența sunetului «Pink Moon» (Andreea, în aplicație). Aviz director: DA CU MODIFICĂRI, hook = varianta 1; modificările aplicate.
+Verificare: ✅ pe text. Director DA CU MODIFICĂRI (hook = varianta 1, aplicat); evaluator etapa 1 FIRESC, etapa 2 FIDEL; corector CLAR; fapte CORECT; paznic RESPECTAT după curățare. Rămân la Andreea: sunetul «Pink Moon» (existența, în aplicație), panoul 12 «tău» (retuș sau lasă), fața din panoul 1.
 
 Verifică dacă descrierea a apărut pe fiecare platformă după postare.
-
-Pasul următor: `evaluator-romana` (test orb) pe fișierul `_verificari/2026-11-07-chatgpt-cum-ma-vede.texte.md`.
