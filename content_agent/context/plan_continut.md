@@ -14,7 +14,7 @@
 | Ma 03.11 (plan vechi) | Carusel «Bronzer vs contur» (Experiment 1b) | da (text aprobat 31.10; 8 imagini verificate BUN 02.11) | **da**, Mi 04.11 la 15:38 (nu s-a postat Ma 03.11: «n-am avut timp»), Instagram + TikTok; **48h = Vi 06.11 ~15:38** |
 | Mi 04.11 → Jo 05.11 | Postare-întrebare skincare (mutată pe Jo 05 pentru că Mi 04 a fost bronzerul; «Da» Andreea 04.11) | brief: `outputs/briefuri/2026-11-03-item-mi04-intrebare-skincare.md`; text verificat; imagine cu produs real GOSH | **da**, Jo 05.11 la 15:13 (Instagram + TikTok); **48h = Sa 07.11 ~15:13** |
 | Jo 05.11 (plan vechi) | Balsamurile de buze | ies din plan, rămân la idei (cel mai slab item; «Da» Andreea 04.11) | — |
-| Vi 06.11 | Carusel «Concealer–fond» (MIXT) | brief: `outputs/briefuri/2026-11-03-item-vi06-concealer-fond.md` | nu |
+| Vi 06.11 | Carusel «Concealer–fond» (MIXT) | brief: `outputs/briefuri/2026-11-03-item-vi06-concealer-fond.md`; 5 imagini acceptate | **da**, Vi 06.11 la 20:38 (Instagram + TikTok); **24h = Sa 07 ~20:38, 48h = Du 08 ~20:38** |
 | Sa 07.11 | Personală «Am întrebat ChatGPT cum mă vede» (Experiment 3) | brief: `outputs/briefuri/2026-11-04-item-sa07-chatgpt-cum-ma-vede.md` (04.11) | nu |
 | Du 08.11 | LIBER (singura zi liberă) | — | — |
 | Lu 09.11 | A: Blush guide / B: Tatcha (condiționat de bronzer) | brief: după decizia de Vi 06 | nu |
