@@ -47,12 +47,12 @@ Sunet: «Pink Moon» – Nick Drake `[DE APROBAT]` (căutat în `outputs/`: nefo
 Fără comentariu fixat.
 
 ## INSTAGRAM — CREȘTERE
-Prima frază din caption: «ChatGPT mi-a spus 12 lucruri despre mine, iar eu sunt de acord cu toate.» (cuvintele-cheie: ChatGPT, 12 răspunsuri; doar din faptele ei)
+Prima frază din caption: «ChatGPT mi-a spus 12 lucruri despre mine, iar eu sunt de acord cu toate.» (cuvintele-cheie: ChatGPT, 12 lucruri; doar din faptele ei)
 Fraza de trimitere: nu există (decizie brief: o singură acțiune, comentariul).
 Alt text: Colaj de 12 panouri cu răspunsurile date de ChatGPT despre mine, printre care un portret, o culoare, o melodie, o floare, un anotimp, un animal și un citat.
 
 ## Fraze la persoana I și sursa lor
-- «iar eu sunt de acord cu toate răspunsurile» — `despre_mine.md`, Andreea 29.09 («e de acord cu tot»), cu atribuirea răspunsurilor la ChatGPT.
+- «iar eu sunt de acord cu toate» — `despre_mine.md`, Andreea 29.09 («e de acord cu tot»), cu atribuirea răspunsurilor la ChatGPT.
 - «Acum te întreb eu pe tine…» — nu e experiență; e întrebarea către cititoare.
 
 ## Sfaturi/idei spuse
