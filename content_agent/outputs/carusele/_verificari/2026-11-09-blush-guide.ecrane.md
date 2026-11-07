@@ -7,40 +7,39 @@ Blush: cremă vs. lichid vs. pudră
 
 ## Ecran 2
 Ce face blush-ul cremă și ce dezavantaj are
-Blush-ul cremă are o textură moale și cremoasă, iar de obicei dă un aspect natural și luminos, mai luminos decât al blush-ului pudră.
-Dezavantaj: blush-ul cremă se poate estompa după câteva ore, iar aspectul luminos poate ajunge prea lucios.
+Blush-ul cremă are o textură moale, iar de obicei dă un aspect natural și luminos, mai luminos decât al blush-ului pudră.
+Dezavantaj: blush-ul cremă se poate estompa în timp, iar aspectul luminos poate ajunge prea lucios.
 
 ## Ecran 3
 Ce face blush-ul lichid și ce dezavantaj are
-Blush-ul lichid e fluid și aproape că nu se simte pe piele. Dă un aspect proaspăt și radiant și poate ține mult. Culoarea poate fi de la discretă până la intensă.
-Dezavantaj: blush-ul lichid se usucă repede pe piele, așa că ai puțin timp să-l întinzi cum vrei.
+Blush-ul lichid e fluid și aproape că nu se simte pe piele. Dă un aspect proaspăt și radiant și poate ține mult timp. Culoarea poate fi de la discretă până la intensă.
+Dezavantaj: blush-ul lichid se usucă de obicei repede pe piele, așa că ai puțin timp să-l întinzi cum vrei.
 
 ## Ecran 4
 Ce face blush-ul pudră și ce dezavantaj are
-Blush-ul pudră are de obicei un finisaj mat sau satinat și ține mai mult decât blush-ul cremă.
-Dezavantaj: un blush pudră mat poate părea plat.
+Blush-ul pudră are de obicei un finisaj mat sau satinat și, în general, ține mai mult decât blush-ul cremă.
+Dezavantaj: un blush pudră mat poate părea plat, fără nicio strălucire.
 
 ## Ecran 5
-Cum poți alege formula de blush după efectul pe care îl vrei
+Cum alegi formula de blush după efectul dorit
 Aspect luminos, proaspăt: blush cremă sau blush lichid.
 Aspect mat sau satinat: blush pudră.
-Culoare care poate merge de la discretă la intensă: blush lichid.
-Alege efectul pe care îl vrei. Apoi uită-te și la dezavantajul formulei alese.
+După ce ai ales efectul, vezi dacă poți trăi cu dezavantajul formulei.
 
 ## Ecran 6
 Pe scurt: efectul și dezavantajul fiecărei formule de blush
 Blush cremă: aspect luminos și natural. Dezavantaj: se poate estompa în timp și poate ajunge prea lucios.
-Blush lichid: aspect proaspăt și radiant, cu culoare de la discretă la intensă. Dezavantaj: se usucă repede, așa că ai puțin timp să-l întinzi cum vrei.
-Blush pudră: de obicei aspect mat sau satinat. Dezavantaj: dacă e mat, poate părea plat.
+Blush lichid: aspect proaspăt și radiant, cu culoare de la discretă la intensă. Dezavantaj: se usucă de obicei repede, așa că ai puțin timp să-l întinzi cum vrei.
+Blush pudră: de obicei aspect mat sau satinat. Dezavantaj: dacă e mat, poate părea plat, fără nicio strălucire.
 
 ## Ecran 7 (final)
-Ce formulă de blush n-ai folosit încă, dar ai vrea să încerci? Scrie-mi în comentarii.
+Ce formulă de blush ai vrea să încerci: cremă, lichid sau pudră? Scrie-mi în comentarii.
 
 ## Instagram — descriere
 Trimite postarea unei prietene care nu e sigură ce formulă de blush să aleagă 🤍
 
 ## TikTok — titlu
-Trei formule de blush și ce schimbă fiecare pe obraji 🌸
+Cum alegi între blush cremă, lichid și pudră 🌸
 
 ## TikTok — caption
-Ce formulă de blush n-ai folosit încă, dar ai vrea să încerci? Trimite postarea unei prietene care nu e sigură ce formulă de blush să aleagă.
+Ce formulă de blush ai vrea să încerci: cremă, lichid sau pudră? Trimite postarea unei prietene care nu e sigură ce formulă de blush să aleagă.
