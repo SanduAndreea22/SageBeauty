@@ -17,7 +17,7 @@
 | Vi 06.11 | Carusel «Concealer–fond» (MIXT) | brief: `outputs/briefuri/2026-11-03-item-vi06-concealer-fond.md`; 5 imagini acceptate | **da**, Vi 06.11 la 20:38 (Instagram + TikTok); **24h = Sa 07 ~20:38, 48h = Du 08 ~20:38** |
 | Sa 07.11 | Personală «Am întrebat ChatGPT cum mă vede» (Experiment 3) | brief: `outputs/briefuri/2026-11-04-item-sa07-chatgpt-cum-ma-vede.md` (04.11) | nu |
 | Du 08.11 | LIBER (singura zi liberă) | — | — |
-| Lu 09.11 | A: Blush guide / B: Tatcha (condiționat de bronzer) | brief: după decizia de Vi 06 | nu |
+| Lu 09.11 | Blush guide: cremă vs lichid vs pudră (A aleasă de Andreea 07.11; B scoasă) | brief: `outputs/briefuri/2026-11-07-item-lu09-blush-guide.md` (07.11); Exp. 1b runda 2: UN lucru schimbat = caption TikTok cu întrebare + trimitere | nu |
 | Ma 10.11 | «Rutina mea pe zone: ochi» (cere material de la ea) | brief: la cerere | nu |
 
 ## 1. Cadru
@@ -41,7 +41,7 @@
 - Banana (02.11) și Bronzer (03.11): în așteptare, nimic estimat.
 
 ## 3. Experimente (maximum 1 nou; 1b și 2 deschise din planul trecut)
-- **Experimentul 1b (bronzer, Ma 03.11):** același format ca pudra, cu UN singur lucru schimbat (fraza de trimitere). **Prag [R]:** ≥3 salvări ȘI ≥2 distribuiri TikTok la 48h (Jo 05). Regula aprobată: ambele → încă un X vs Y cu altă pereche (Lu 09 A) · un singur prag → același format cu UN singur lucru schimbat, ales de director din cifre (Vi 06) · niciunul → nu se mai propune X vs Y generic (Lu 09 B).
+- **Experimentul 1b (bronzer, postat Mi 04.11 15:38):** același format ca pudra, cu UN singur lucru schimbat (fraza de trimitere). **REZULTAT FINAL (~53h): un singur prag atins** (TikTok 882 viz., 12 salvări = atins, 0 distribuiri = neatins; IG 65 viz., 100% urmăritori). **Runda 2 = Lu 09 (blush guide):** un singur lucru schimbat, caption TikTok cu întrebare + trimitere. **Prag [R]:** ≥3 salvări ȘI ≥2 distribuiri TikTok la 48h. Regula aprobată: ambele → încă un X vs Y cu altă pereche (Lu 09 A) · un singur prag → același format cu UN singur lucru schimbat, ales de director din cifre (Vi 06) · niciunul → nu se mai propune X vs Y generic (Lu 09 B).
 - **Experimentul 2 (Banana, 02.11):** motivul din spatele unei note strânge mai multe comentarii decât un verdict. **Prag:** ≥2 comentarii reale (ne-prietene) pe o platformă la 48h (Mi 04 ~12:50). Reper: 1 din 10 postări măsurate (pudra).
 - **Experimentul 3 (NOU, Sa 07.11):** o postare personală cu invitație la răspuns. Ipoteză [H]: când întrebarea e chiar conținutul postării (poza e un chestionar la care se răspunde într-un cuvânt), vin mai multe comentarii reale decât la carusele cu întrebarea doar la final. **Prag [R]:** ≥2 comentarii de la ne-prietene (TikTok sau Instagram) la 48h exact; comentariile prietenelor («Prieteni») și spam-ul nu se numără. **Limită [H]:** schimbă și subiectul și formatul. Mi 04 (postare-întrebare) = al doilea punct pe aceeași ipoteză, citit cu același prag, nu experiment separat. Un punct de date nu confirmă nimic (3 postări pentru [H] → fapt).
 
@@ -72,10 +72,11 @@ Pentru toți: măsurare la **48h exact**, TikTok + IG separat. Flux simplu la fi
 
 ### Du 08.11 — LIBER (singura zi liberă a săptămânii)
 
-### Lu 09.11 — CONDIȚIONAT de Experimentul 1b (decizie Vi 06)
-- **A. «Blush guide: cremă vs lichid vs pudră» — carusel 8 slide-uri — EDUCAȚIONAL — Educație — creștere (dacă bronzerul atinge măcar un prag).** Ideea ei din 31.10 (`knowledge/examples/2026-10-31-idee-blush-guide-simonavbeauty.jpg`: doar formatul). Unghi nou față de «Cum îți alegi blush-ul» 17.10: comparație directă formulă cu formulă, o singură întrebare. Efort ≈ 8. Dacă decizia vine Vi 06 seara și nu ajunge timpul: Ma 10.
-- **B. «Tatcha The Dewy Skin Cream: o recumpăr» — postare O poză — EXPERIENȚĂ — Dovadă (dacă bronzerul nu atinge niciun prag).** Din `produse_incercate.md` («Îl recumpăr: Da», mesaj direct al ei 02.10; «mai ales iarna»). Doar cuvintele ei. Poza Tatcha: [LIPSĂ] separat (de căutat în `poze/sephora-calendar/`). Efort 1.
-- **Brief:** după decizia de Vi 06.
+### Lu 09.11 — «Blush guide: cremă vs lichid vs pudră» — carusel 8 slide-uri — EDUCAȚIONAL — Educație — creștere — **A ALEASĂ de Andreea (07.11); B (Tatcha) SCOASĂ**
+- **Stare:** Experimentul 1b = un singur prag atins (TikTok bronzer, ~53h: 882 viz., 12 salvări, 0 distribuiri, 0 comentarii; IG 65 viz., 100% urmăritori; log 2026-11-02). Regula aprobată: «un singur prag → același format cu UN singur lucru schimbat». **Lucrul schimbat (ales de director, 07.11): caption-ul TikTok cu DOUĂ propoziții, întrebarea finală + fraza de trimitere** (regula C7), în loc de «doar trimiterea» ca la bronzer; punct de decis pentru Andreea, odată cu fraza `[DE APROBAT]`. Coperta fără față (formatul ei de referință) nu se numără ca schimbare.
+- **Idee:** a ei, 31.10 (`knowledge/examples/2026-10-31-idee-blush-guide-simonavbeauty.jpg`: doar formatul). Unghi nou față de «Cum îți alegi blush-ul» 17.10: formulă cu formulă, ce face, ce nu face, când alegi una după efectul dorit. Imagini: generice fotorealiste (recomandat) sau produsele ei dacă le numește ea (decizia ei, varianta B din brief). Efort ≈ 7–8.
+- **Poartă:** Testul triplei după `research`; dacă pică → «BLOCANT — ÎNLOCUIRE», orchestratorul i-o spune Andreei (B nu mai e automat disponibilă). **Termen:** text pentru aprobare Sa 07 seara, imagini Du 08, postare Lu 09; dacă nu încape, Ma 10 (nu comprimăm).
+- **Brief:** `outputs/briefuri/2026-11-07-item-lu09-blush-guide.md` (07.11).
 
 ### Ma 10.11 — postare O poză + 2–4 fraze — «Rutina mea pe zone: ochi» — EXPERIENȚĂ — Culise — brand — **CERE MATERIAL DE LA EA**
 - Din `idei_in_asteptare.md` (5b) și `produse_incercate.md` (Natasha Denona 10/10, NL Beauty Eye Pencil «Tears of My Ex» 8/10). Rutina (mascara, unde pune creionul) NU e în note: îi trebuie **poza cu produsele de ochi + 2 propoziții** de la ea. **Fără ele, Ma 10 cade pe B (Tatcha)**, dacă nu a fost folosit la Lu 09.
