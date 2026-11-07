@@ -13,30 +13,30 @@ Blush lichid: aspect proaspăt, cu culoare de la discretă la intensă, dar se u
 Blush pudră: aspect mat sau satinat, fin, dar poate părea plat.
 
 ## Ecran 3
-Ce face blush-ul cremă și ce nu poate face
+Ce face blush-ul cremă și ce dezavantaj are
 Blush-ul cremă are o textură moale, cremoasă, și de obicei dă un aspect natural și luminos, mai luminos decât al blush-ului pudră.
 Dezavantaj: blush-ul cremă se poate estompa după câteva ore, iar aspectul luminos poate ajunge prea lucios.
 
 ## Ecran 4
-Ce face blush-ul lichid și ce nu poate face
+Ce face blush-ul lichid și ce dezavantaj are
 Blush-ul lichid e fluid și foarte ușor pe piele. Dă un aspect proaspăt și radiant și poate ține mult. Culoarea poate fi de la discretă până la intensă.
 Dezavantaj: blush-ul lichid se usucă repede, iar produsul poate fi foarte pigmentat.
 
 ## Ecran 5
-Ce face blush-ul pudră și ce nu poate face
-De obicei, blush-ul pudră are un finisaj mat sau satinat, cu aspect fin, și ține mai mult decât blush-ul cremă.
+Ce face blush-ul pudră și ce dezavantaj are
+Blush-ul pudră are un finisaj mat sau satinat, cu aspect fin, și ține mai mult decât blush-ul cremă.
 Dezavantaj: un blush pudră mat poate părea plat și fără viață.
 
 ## Ecran 6
 Cum alegi formula de blush după efectul pe care îl vrei
-De obicei, formula se alege așa, după efectul dorit:
-Aspect luminos, proaspăt: blush cremă sau blush lichid.
-Aspect mat, fin: blush pudră.
+Alegi formula după efectul dorit:
+Aspect luminos, proaspăt: de obicei blush cremă sau blush lichid.
+Aspect mat, fin: de obicei blush pudră.
 Aspect discret, ca o rumeneală naturală pe obraji: blush lichid foarte fluid.
 Culoare intensă: blush lichid.
 
 ## Ecran 7
-Pe scurt: ce face fiecare formulă de blush și ce nu poate face
+Pe scurt: ce face fiecare formulă de blush și ce dezavantaj are
 Blush cremă: luminos și natural. Dezavantaj: se poate estompa în timp și poate ajunge prea lucios.
 Blush lichid: proaspăt, de la discret la intens. Dezavantaj: se usucă repede, iar produsul poate fi foarte pigmentat.
 Blush pudră: mat sau satinat, fin. Dezavantaj: dacă e mat, poate părea plat.
