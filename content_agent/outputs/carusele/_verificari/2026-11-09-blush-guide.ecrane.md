@@ -19,19 +19,18 @@ Dezavantaj: blush-ul cremă se poate estompa după câteva ore, iar aspectul lum
 
 ## Ecran 4
 Ce face blush-ul lichid și ce dezavantaj are
-Blush-ul lichid e fluid și aproape fără greutate pe piele. Dă un aspect proaspăt și radiant și poate ține mult. Culoarea poate fi de la discretă până la intensă.
+Blush-ul lichid e fluid și aproape că nu se simte pe piele. Dă un aspect proaspăt și radiant și poate ține mult. Culoarea poate fi de la discretă până la intensă.
 Dezavantaj: blush-ul lichid se usucă repede, iar produsul poate fi foarte pigmentat.
 
 ## Ecran 5
 Ce face blush-ul pudră și ce dezavantaj are
-De obicei, blush-ul pudră are un finisaj mat sau satinat, cu aspect fin, și, în general, ține mai mult decât blush-ul cremă.
+Blush-ul pudră are de obicei un finisaj mat sau satinat, fin, și ține mai mult decât blush-ul cremă.
 Dezavantaj: un blush pudră mat poate părea plat și fără viață.
 
 ## Ecran 6
 Cum poți alege formula de blush după efectul pe care îl vrei
-Poți alege formula după efectul pe care îl vrei:
-Aspect luminos, proaspăt: de obicei blush cremă sau blush lichid.
-Aspect mat, fin: de obicei blush pudră.
+Aspect luminos, proaspăt: blush cremă sau blush lichid.
+Aspect mat, fin: blush pudră.
 Aspect discret, ca o rumeneală naturală pe obraji: de obicei un blush lichid foarte fluid.
 Culoare intensă: blush lichid.
 
@@ -40,7 +39,7 @@ Pe scurt: ce face fiecare formulă de blush și ce dezavantaj are
 Blush cremă: luminos și natural. Dezavantaj: se poate estompa în timp și poate ajunge prea lucios.
 Blush lichid: proaspăt, de la discret la intens. Dezavantaj: se usucă repede, iar produsul poate fi foarte pigmentat.
 Blush pudră: de obicei mat sau satinat, fin. Dezavantaj: dacă e mat, poate părea plat.
-De obicei, alegi după efectul dorit: luminos (cremă sau lichid), mat (pudră), culoare intensă (lichid).
+Poți alege după efectul dorit: luminos (cremă sau lichid), mat (pudră), culoare intensă (lichid).
 
 ## Ecran 8 (final)
 Ce formulă de blush n-ai încercat încă, dar ai vrea să încerci? Scrie-mi în comentarii.
