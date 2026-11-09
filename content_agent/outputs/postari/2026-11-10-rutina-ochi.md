@@ -34,7 +34,7 @@ Tipuri permise la EXPERIENȚĂ; niciunul nu e Identificare, Curiozitate sau Spec
 ## Caption Instagram (FINAL; A, B, C aprobate de Andreea, 09.11)
 Rutina mea pentru ochi are un singur pas: Avant Eye Cream. La machiaj, în schimb, am multe produse.
 
-Tu cum faci pentru ochi: mai mulți pași sau, ca mine, un singur produs?
+Tu cum îți îngrijești ochii: mai mulți pași sau, ca mine, un singur produs?
 
 (3 propoziții; întrebarea o singură dată; fără fraza de trimitere; 0 emoji. Fără efecte, fără «preferat», fără «zilnic», fără sfat.)
 
@@ -64,7 +64,7 @@ Tub negru mat Avant (Daily Dark Circles Defense Niacinamide Eye Cream SPF 30), �
 
 ## VARIANTA TIKTOK (aceeași imagine, photo mode)
 **Titlu:** Pentru ochi, la mine e un singur produs 🤍 *(~39 de caractere, 1 emoji; formulare diferită de hook; imaginea n-are text.)*
-**Caption:** La machiaj, în schimb, am multe produse. Tu cum faci pentru ochi: mai mulți pași sau un singur produs?
+**Caption:** La machiaj, în schimb, am multe produse. Tu cum îți îngrijești ochii: mai mulți pași sau un singur produs?
 *(2 propoziții, întrebarea inclusă; prima propoziție = C, aprobată 09.11. Modificat la avizul directorului: «un singur» nu se mai repetă.)*
 **Hashtag-uri (4):** #Avant #EyeCream #SkincareRoutine #BeautyCommunity
 **Sunet:** `[DE APROBAT]` „Dandelions” – Ruth B. (căutat în repo: nefolosit la nicio postare; nu e în lista de evitat din brief și nici «Pink Moon»; calm, volum mic; existența o verifică Andreea în aplicație). Alternativă: sunet original.
@@ -100,6 +100,6 @@ rutină pentru ochi = un singur produs (Avant); contrast cu machiajul (multe pro
 `prompts/instagram_photo_prompt.md` citit integral (la final).
 **Nu am citit:** `.claude/agents/agent-postare.md` ca fișier (fișa mi-a fost dată în cerere), `plan_continut.md`, `produse_incercate.md`, `preferinte.md`, `haine_folosite.md` (brief-ul conține itemul, rândul Avant și nota ei; fără persoane în imagine), `log.md` rândurile 1–59 și 74–94 (nu privesc ultimele 7 postări). **Verificare incompletă** pe aceste puncte (nu dau verdict final pozitiv); `content_strategy.md` după rândul 150 nu se aplică unei postări briefuite.
 
-Verificare: ✅ pe text, cu rezerve: A, B, C aprobate de Andreea la 09.11, marcajele șterse; sunetul «Dandelions» e `[DE APROBAT]`; scrisul mic de pe tub e NEVERIFICAT până la imaginea generată; `produse_incercate.md` neverificat direct (doar prin brief).
+Verificare: ✅ pe text. Rezultate lanț (09.11): evaluator-romana etapa 2 FIDEL, corector-logica CLAR, verificator-fapte CORECT, hashtag #AvantSkincare scos (înlocuit cu #Avant). Rezerve: A, B, C aprobate de Andreea la 09.11, marcajele șterse; sunetul «Dandelions» e `[DE APROBAT]`; scrisul mic de pe tub e NEVERIFICAT până la imaginea generată; `produse_incercate.md` neverificat direct (doar prin brief).
 
 **Memento pentru Andreea:** Verifică dacă descrierea a apărut pe fiecare platformă după postare.

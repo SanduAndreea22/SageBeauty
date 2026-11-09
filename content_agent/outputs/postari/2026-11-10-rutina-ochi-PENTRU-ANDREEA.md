@@ -13,13 +13,13 @@ Ce contează pe imagine: numele mare «avant» și «Daily Dark Circles Defense�
 ## Instagram
 Descriere: Rutina mea pentru ochi are un singur pas: Avant Eye Cream. La machiaj, în schimb, am multe produse.
 
-Tu cum faci pentru ochi: mai mulți pași sau, ca mine, un singur produs?
+Tu cum îți îngrijești ochii: mai mulți pași sau, ca mine, un singur produs?
 Hashtag-uri (5): #EyeCream #Avant #IngrijireaTenului #SkincareRoutine #BeautyRomania
 Alt text: Tub negru mat Avant (Daily Dark Circles Defense Niacinamide Eye Cream SPF 30), în picioare pe o poliță roz pudrat, lângă o fereastră cu lumină naturală.
 
 ## TikTok (photo mode, aceeași imagine)
 Titlu: Pentru ochi, la mine e un singur produs 🤍
-Caption: La machiaj, în schimb, am multe produse. Tu cum faci pentru ochi: mai mulți pași sau un singur produs?
+Caption: La machiaj, în schimb, am multe produse. Tu cum îți îngrijești ochii: mai mulți pași sau un singur produs?
 Hashtag-uri (4): #Avant #EyeCream #SkincareRoutine #BeautyCommunity
 Sunet: `[DE APROBAT]` „Dandelions” – Ruth B. (existența o verifici tu în aplicație), volum mic; alternativă: sunet original. Fără comentariu fixat.
 
