@@ -1,13 +1,13 @@
 # Texte postare
 
 ## Instagram, descriere
-Rutina mea pentru ochi are un singur pas: produsul Avant. La machiaj am multe produse.
+Rutina mea pentru ochi are un singur pas: Avant Eye Cream. La machiaj, în schimb, am multe produse.
 
-Tu ce ai pentru ochi: o rutină întreagă sau, ca mine, un singur produs?
+Tu cum faci pentru ochi: mai mulți pași sau, ca mine, un singur produs?
 
 #EyeCream #AvantSkincare #IngrijireaTenului #SkincareRoutine #SkincareRomania
 
 ## TikTok
-Titlu: Pentru ochi, la mine e simplu 🤍
-Caption: La machiaj am multe produse. Tu ce ai pentru ochi: o rutină întreagă sau un singur produs?
+Titlu: Pentru ochi, la mine e un singur produs 🤍
+Caption: La machiaj, în schimb, am multe produse. Tu cum faci pentru ochi: mai mulți pași sau un singur produs?
 Hashtag-uri: #Avant #EyeCream #SkincareRoutine #BeautyCommunity
