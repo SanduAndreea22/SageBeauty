@@ -20,7 +20,7 @@
 
 ## VARIANTE HOOK (minimum 5; directorul alege)
 Tipuri permise la EXPERIENȚĂ; niciunul nu e Identificare, Curiozitate sau Specific (ultimele 3 din log: 05.11, 06.11, 07.11).
-1. **Confesiv (recomandat; A+B):** Rutina mea pentru ochi are un singur pas: Avant.
+1. **Confesiv (recomandat; A+B):** Rutina mea pentru ochi are un singur pas: produsul Avant. *(forma cu «produsul» după evaluator etapa 1, 09.11: «Avant» singur era eliptic; «cremă de ochi» nu se folosește, cuvântul ei e «Avant».)*
 2. **Detaliu concret (A):** Pentru ochi nu folosesc decât Avant.
 3. **Confesiv (C):** La machiaj am multe produse, pentru ochi am unul singur. *(variantă nealeasă; în caption C e scurtat la «La machiaj am multe produse.»)*
 4. **Adevărul despre X (A+B):** Adevărul despre rutina mea pentru ochi: un singur produs, Avant.
@@ -31,7 +31,7 @@ Tipuri permise la EXPERIENȚĂ; niciunul nu e Identificare, Curiozitate sau Spec
 **HOOK folosit în caption:** varianta 1 — tip Confesiv (aleasă de director, aviz APROBAT CU MODIFICĂRI, 09.11; modificările 1 și 2 aplicate: C scurtat, orientarea tubului din referință).
 
 ## Caption Instagram (FINAL; A, B, C aprobate de Andreea, 09.11)
-Rutina mea pentru ochi are un singur pas: Avant. La machiaj am multe produse.
+Rutina mea pentru ochi are un singur pas: produsul Avant. La machiaj am multe produse.
 
 Tu ce ai pentru ochi: o rutină întreagă sau, ca mine, un singur produs?
 
@@ -68,7 +68,7 @@ Tub negru mat Avant (Daily Dark Circles Defense Niacinamide Eye Cream SPF 30), c
 Fără comentariu fixat.
 
 ## INSTAGRAM — CREȘTERE
-- **Prima frază din caption:** «Rutina mea pentru ochi are un singur pas: Avant.» (cuvinte-cheie: rutina, ochi, Avant; doar din faptele ei.)
+- **Prima frază din caption:** «Rutina mea pentru ochi are un singur pas: produsul Avant.» (cuvinte-cheie: rutina, ochi, Avant; doar din faptele ei.)
 - **Fraza de trimitere:** niciuna (întrebarea e deja invitația la răspuns; o a doua cerere ar încărca postarea).
 - **Alt text:** vezi mai sus (o singură imagine).
 
