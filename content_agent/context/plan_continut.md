@@ -81,7 +81,7 @@ Pentru toți: măsurare la **48h exact**, TikTok + IG separat. Flux simplu la fi
 ### Ma 10.11 — postare O poză + 2–4 fraze — «Rutina mea pe zone: ochi» — EXPERIENȚĂ — Culise — brand — **CERE MATERIAL DE LA EA**
 - Din `idei_in_asteptare.md` (5b) și `produse_incercate.md` (Natasha Denona 10/10, NL Beauty Eye Pencil «Tears of My Ex» 8/10). Rutina (mascara, unde pune creionul) NU e în note: îi trebuie **poza cu produsele de ochi + 2 propoziții** de la ea. **Fără ele, Ma 10 cade pe B (Tatcha)**, dacă nu a fost folosit la Lu 09.
 - **Caz dublu (bronzer fără prag ȘI fără material pentru ochi):** B ajunge la un singur loc, celălalt rămâne fără item. Atunci propun în ciornă nouă (Vi 06) un înlocuit din materialele ei; nu inventez. A doua zi liberă ar fi nevoie de acordul ei (regula: maxim una).
-- **Risc [H]:** paleta 24.10 (17 zile); eyeliner 1/10 din Note mici (28.09) nu se reia ca mesaj; «ochi căzuți» scos de ea. Efort 1–2. **Brief:** la cerere.
+- **Risc [H]:** paleta 24.10 (17 zile); eyeliner 1/10 din Note mici (28.09) nu se reia ca mesaj; «ochi căzuți» scos de ea. Efort 1–2. **Brief:** `outputs/briefuri/2026-11-09-item-ma10-rutina-ochi.md` (09.11; poză + fraze, produs: Avant).
 
 ## 5. Nerepetare față de log (ultimele 7: ordinea 23.10, paleta 24.10, MAC 27.10, pudră 28.10, finisaje 31.10, Banana 02.11, bronzer 03.11)
 | Item | Verdict |
