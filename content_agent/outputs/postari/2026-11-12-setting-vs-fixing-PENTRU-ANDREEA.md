@@ -11,7 +11,7 @@ Ce contează pe imagine: textul de sus, cuvânt cu cuvânt: «Vezi setting spray
 
 # Pachet de postare
 ## Instagram
-Descriere: Nu există o definiție unică pentru setting spray și fixing spray: unele surse le folosesc pentru același tip de produs, iar altele le deosebesc după ce promite fiecare. „Setting spray” apare adesea chiar pe ambalaj, iar în magazinele din România același tip de produs se numește de obicei „spray de fixare” sau „spray fixator”. De aceea, uită-te pe etichetă la ce promite produsul: un cuvânt din titlu nu garantează singur ce face. Tu credeai că „setting spray” și „fixing spray” sunt două feluri diferite de produs?
+Descriere: Nu există o definiție unică pentru setting spray și fixing spray: unele surse le folosesc pentru același tip de produs, iar altele spun că diferența stă în ce promite produsul, nu în cuvânt. „Setting spray” apare adesea chiar pe ambalaj, iar în magazinele din România același tip de produs se numește de obicei „spray de fixare” sau „spray fixator”. De aceea, uită-te pe etichetă la ce promite produsul: un cuvânt din titlu nu garantează singur ce face. Tu credeai că „setting spray” și „fixing spray” sunt două feluri diferite de produs?
 Hashtag-uri (5): #SettingSpray #FixingSpray #SprayFixator #FixareaMachiajului #BeautyRomania
 Alt text: Două flacoane de spray pentru fixarea machiajului, unul scurt și roz, celălalt înalt și translucid, pe un blat de marmură crem, sub titlul «Vezi setting spray și fixing spray și nu ești sigură dacă e același produs.»
 
