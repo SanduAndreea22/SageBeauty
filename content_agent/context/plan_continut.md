@@ -23,7 +23,7 @@
 | Ma 10.11 (plan vechi) | «Rutina mea pe zone: ochi» (Avant) | `outputs/briefuri/2026-11-09-item-ma10-rutina-ochi.md`; EXPERIENȚĂ; în lucru; lanț până Ma 10 ~11:00, altfel se mută pe Mi 11 | nu |
 | **Mi 11** | **LIBER** | — | — |
 | Jo 12 | Setting spray vs fixing spray («despre cuvinte») | `outputs/briefuri/2026-11-09-item-jo12-setting-vs-fixing.md` (09.11); `research` pe termeni de cerut | nu |
-| Vi 13 | Dimineața mea: 30 de minute, 1–2 pentru skincare | brief la cerere | nu |
+| Vi 13 | Dimineața mea: 30 de minute, 1–2 pentru skincare | `outputs/briefuri/2026-11-09-item-vi13-dimineata-mea.md` (09.11); EXPERIENȚĂ; text pentru aprobare Jo 12 seara | nu |
 | Sa 14 | Personală «Am întrebat ChatGPT cum mă vede» (Exp. 3) | text și prompturi gata (`outputs/postari/2026-11-07-chatgpt-cum-ma-vede*.md`) | nu |
 | Du 15 | Haul «Black Friday, but make it beauty» pe TikTok | brief la cerere | nu |
 | Lu 16 | Carusel EDU ales după citirea blush guide | brief la cerere, după decizia din Mi 11 | nu |
