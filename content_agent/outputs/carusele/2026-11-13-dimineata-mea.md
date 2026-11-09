@@ -34,7 +34,7 @@ CARUSEL: Dimineața mea — MESAJ PRINCIPAL: dimineața am de obicei cam 30 de m
 
 **Test argument:** (1) «de obicei cam 30» și «foarte puțin timp liber» ← rândul «Dimineața», 24.09; (2) «cam 20 pentru îmbrăcat și machiaj» ← «Rămân 20..pentru îmbrac, machiat», 24.09; «1–2 minute pentru skincare, realist» ← aceeași notă; propoziția leagă cifrele cu «iar» (alăturare), nu cu «așa că», deci nu pretinde o socoteală pe care nota n-o face; (3) «cifra mea de acum» ← nu garantăm că e actuală (notele sunt din septembrie): de aceea slide-urile spun «de obicei / cam», iar Andreea aprobă textul; «vreau să știu» = întrebarea postării (acțiunea unică din brief). Niciun verdict fără propoziția lui.
 
-## Variante de hook (6; recomandat: H1; directorul alege)
+## Variante de hook (6; **hook ales de director: H4**, aviz APROBAT CU MODIFICĂRI, aplicate: coperta cu H4, bluză verde-pin, slide 5 cadru strâns)
 Doar cifrele ei; niciun «Înainte să faci X…», niciun Confesiv, niciun «sistemul care a înlocuit X».
 1. **H1 — Specific (recomandat de brief):** «Dimineața am 30 de minute, iar pentru skincare îmi rămân 1–2.»
 2. **H2 — Specific, altă formă:** «Din 30 de minute de dimineață, pentru skincare îmi rămân 1–2.»
@@ -43,19 +43,19 @@ Doar cifrele ei; niciun «Înainte să faci X…», niciun Confesiv, niciun «si
 5. **H5 — Identificare:** «Dacă dimineața nu ai timp pentru atâția pași de skincare, nu ești singura.»
 6. **H6 — Adresare directă:** «Pentru cele care dimineața au foarte puțin timp pentru skincare:»
 
-**Notă pentru director (compromis real):** H1 și H2 pun pe copertă și cifra 30, și 1–2, deci slide 4 repetă coperta (punctul 7 din audit: repetiție). Ele sunt totuși cele mai puternice (Specific, credibil, forma recomandată în brief); motivul de swipe rămâne «unde se duc minutele» (slide 3). H4 evită repetiția (copertă care lasă deschis «unde se duc», slide 4 livrează 1–2), dar e mai slabă în sine. Textul slide-ului 4 e scris să nu depindă de hook-ul ales. Coperta din prompturi poartă H1; dacă directorul alege altă variantă, se înlocuiește textul dintre ghilimele și lista de litere de la slide 1.
+**Hook ales: H4 (Curiozitate), fără semn de întrebare.** Coperta lasă deschis «unde se duc», slide 2–3 răspund, slide 4 livrează 1–2, deci nu repetă coperta.
 
 ## Texte pe imagini (5 slide-uri)
-Sensul fiecărei propoziții, înainte de frază: (1) dimineața am 30 de minute și 1–2 dintre ele îmi rămân pentru skincare; (2) de obicei am cam 30 de minute dimineața, dar foarte puțin din ele e timp liber; (3) cam 20 de minute se duc pe îmbrăcat și machiaj, cele mai multe din minutele dimineții; (4) pentru skincare îmi rămân, realist, cam 1–2 minute; încă încerc să-mi fac o rutină; (5) cititoarea spune câte minute îi rămân dimineața pentru skincare.
+Sensul fiecărei propoziții, înainte de frază: (1) vreau să arăt unde se duc cele 30 de minute ale dimineții mele; (2) de obicei am cam 30 de minute dimineața, dar foarte puțin din ele e timp liber; (3) cam 20 de minute se duc pe îmbrăcat și machiaj, cele mai multe din minutele dimineții; (4) pentru skincare îmi rămân, realist, cam 1–2 minute; încă încerc să-mi fac o rutină; (5) cititoarea spune câte minute îi rămân dimineața pentru skincare.
 
-1. **Copertă (generată, cu fața ei; ceas de masă estompat în fundal):** **Text:** «Dimineața am 30 de minute, iar pentru skincare îmi rămân 1–2.» — poziție: treimea de sus, aliniat la stânga; cifrele «30» și «1–2» în terracotta cald, restul maro-roșcat închis.
+1. **Copertă (generată, cu fața ei; ceas de masă estompat în fundal):** **Text:** «Unde se duc cele 30 de minute ale dimineții mele.» — poziție: treimea de sus, aliniat la stânga; cifra «30» în terracotta cald, restul maro-roșcat închis.
 2. **Titlu:** «Dimineața am de obicei cam 30 de minute.» **Text:** «Foarte puțin din ele e timp liber.» *(imagine: ceas de masă rotund)*
 3. **Titlu:** «Cam 20 de minute se duc pe îmbrăcat și pe machiaj.» **Text:** «Acolo se duc cele mai multe dintre minutele dimineții.» *(imagine: oglindă ovală + trusă de machiaj generică)*
 4. **Titlu:** «Pentru skincare îmi rămân, realist vorbind, cam 1–2 minute.» **Text:** «Încă încerc să-mi fac o rutină de dimineață.» `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` *(imagine: clepsidră cu foarte puțin nisip sus; nicio acțiune, niciun produs)*
 5. **Final (ÎNTREBARE; fereastră cu lumina dimineții):** «Câte minute îți rămân dimineața pentru skincare? Scrie-mi un număr în comentarii.»
 
-**Test coperta + ultimul slide:** «Dimineața am 30 de minute, iar pentru skincare îmi rămân 1–2.» + «Câte minute îți rămân dimineața pentru skincare? Scrie-mi un număr în comentarii.» → se înțeleg singure; amândouă promit același lucru: timpul de dimineață pentru skincare.
-**Fiecare slide, citit singur (parafraza mea):** 2 = dimineața are de obicei cam 30 de minute și puțin din ele e liber; 3 = cam 20 de minute merg pe îmbrăcat și machiaj, cele mai multe din dimineață; 4 = pentru skincare rămân cam 1–2 minute, iar autoarea încă încearcă să-și facă o rutină de dimineață («ele»/«el»/«la mine» fără referent: niciunul; «ele» din slide 2 se leagă de «30 de minute» din titlul aceluiași slide); 5 = câte minute are cititoarea dimineața pentru skincare, răspuns cu un număr.
+**Test coperta + ultimul slide:** «Unde se duc cele 30 de minute ale dimineții mele.» + «Câte minute îți rămân dimineața pentru skincare? Scrie-mi un număr în comentarii.» → se înțeleg singure; amândouă vorbesc despre timpul dimineții (copertă: cele 30 de minute ale ei; final: minutele cititoarei pentru skincare).
+**Fiecare slide, citit singur (parafraza mea):** 1 = arată unde se duc cele 30 de minute ale dimineții autoarei; 2 = dimineața are de obicei cam 30 de minute și puțin din ele e liber; 3 = cam 20 de minute merg pe îmbrăcat și machiaj, cele mai multe din dimineață; 4 = pentru skincare rămân cam 1–2 minute, iar autoarea încă încearcă să-și facă o rutină de dimineață («ele»/«el»/«la mine» fără referent: niciunul; «ele» din slide 2 se leagă de «30 de minute» din titlul aceluiași slide); 5 = câte minute are cititoarea dimineața pentru skincare, răspuns cu un număr.
 **Cuvinte-fir:** «dimineața» + «minute» pe tot setul; «skincare» (nu «îngrijirea pielii»); «îmbrăcat» și «machiaj»; «rutină» doar în sensul «încerc să-mi fac».
 
 ## Instagram
@@ -70,7 +70,7 @@ Hashtag-uri (4): #skincare #dimineata #makeupromania #beautytok
 Sunet: `[DE APROBAT]` „Sunrise” – Norah Jones (căutat cu grep în tot `content_agent/`: nefolosit la nicio postare; nu e în lista de evitat din brief și nici Dandelions / Sweet Disposition / Pink Moon / Bloom; existența o verifică Andreea în aplicație; volum mic); alternativă: sunet original. Fără comentariu fixat.
 
 ## Alt text (câte unul pe imagine)
-1. Andreea, cu bluză roz-mov pal, privește spre cameră lângă o fereastră cu lumină de dimineață, pe un perete alb-cald; în fundal, estompat, un ceas de masă; deasupra scrie „Dimineața am 30 de minute, iar pentru skincare îmi rămân 1–2.”
+1. Andreea, cu bluză verde închis, privește spre cameră lângă o fereastră cu lumină de dimineață, pe un perete alb-cald; în fundal, estompat, un ceas de masă; deasupra scrie „Unde se duc cele 30 de minute ale dimineții mele.”
 2. Un ceas de masă rotund, crem, pe un blat de lemn deschis, în lumina dimineții; scrie că dimineața are de obicei cam 30 de minute și că foarte puțin din ele e timp liber.
 3. O oglindă ovală și o trusă de machiaj deschisă pe un blat de lemn deschis, cu o cămașă albă pe un umeraș în fundal; scrie că cam 20 de minute se duc pe îmbrăcat și machiaj.
 4. O clepsidră de sticlă cu foarte puțin nisip rămas sus, pe un blat de lemn deschis; scrie că pentru skincare îmi rămân cam 1–2 minute și că încă încerc să-mi fac o rutină de dimineață.
