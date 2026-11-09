@@ -1,7 +1,7 @@
 # Texte postare
 
 ## Instagram, descriere
-Rutina mea pentru ochi are un singur pas: Avant. La machiaj am multe produse.
+Rutina mea pentru ochi are un singur pas: produsul Avant. La machiaj am multe produse.
 
 Tu ce ai pentru ochi: o rutină întreagă sau, ca mine, un singur produs?
 

@@ -13,7 +13,7 @@ Ce contează pe imagine: numele mare «avant» și «Daily Dark Circles Defense 
 
 # Pachet de postare
 ## Instagram
-Descriere: Rutina mea pentru ochi are un singur pas: Avant. La machiaj am multe produse.
+Descriere: Rutina mea pentru ochi are un singur pas: produsul Avant. La machiaj am multe produse.
 
 Tu ce ai pentru ochi: o rutină întreagă sau, ca mine, un singur produs?
 Hashtag-uri (5): #EyeCream #AvantSkincare #IngrijireaTenului #SkincareRoutine #SkincareRomania
