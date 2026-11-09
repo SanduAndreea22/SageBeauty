@@ -9,9 +9,9 @@
   - poza produsului `knowledge/poze/goodiebox-calendar/2026-10-01-goodiebox-calendar-zi-10-avant-eye-cream-spf30.jpg` (citită): **referință pentru imagine, nu imaginea postată**; de pe ea am luat numele de pe ambalaj;
   - `outputs/log.md` (ultimele 7 postări: coloana «Sfaturi/idei spuse», tipurile de hook), `context/hashtaguri.md`, `knowledge/examples/good_posts.md` (doar stil).
 - **SURSE EXCLUSE:** notele ei despre alte produse de ochi (Natasha Denona, NL Beauty Eye Pencil, Banana Lowlighter, MAC, ABH Liquid Liner); rutina de machiaj; mascara; prețuri; orice fapt despre ce conține sau ce face produsul (ingredientele de pe tub nu se citează în text); cum a ajuns produsul la ea (nespus); `research` (nu se aplică).
-- **EXPERIENTE PROPUSE:** A «Pentru ochi nu folosesc decât Avant.» · B «Rutina mea pentru ochi are un singur pas.» · C «La machiaj am multe produse.» (formă finală după avizul directorului 09.11; forma inițială: «La machiaj am multe produse, pentru ochi am unul singur.») / **da/nu de la Andreea, una câte una, pe forma finală**. În caption, A și B sunt unite într-o propoziție care păstrează sensul ambelor (vezi mai jos); C e propoziție separată.
+- **EXPERIENTE PROPUSE: experiență propusă, aprobată de Andreea, 09.11** (sursa: Andreea, 09.11: «Aprob A B și C», pe forma finală): A «Pentru ochi nu folosesc decât Avant.» · B «Rutina mea pentru ochi are un singur pas.» · C «La machiaj am multe produse.» (formă finală după avizul directorului 09.11; forma inițială era «La machiaj am multe produse, pentru ochi am unul singur.»). În caption, A și B sunt unite într-o propoziție care păstrează sensul ambelor; C e propoziție separată. Marcajele au fost șterse din textul final.
 - **Terminologie (REGULI-COMUNE §5):** «Avant», cum spune ea; fără «anticearcăn», «concealer» sau «cremă de ochi» (traducere pusă de agent). Numele complet de pe tub apare doar în alt text, ca descriere a ce se vede.
-- **Material suficient?** Da, pentru 2–3 propoziții: hook (A+B) + C + întrebarea. Dacă B sau C primesc «nu», caption-ul scade (variante la «Caption», mai jos), dar nu se umple cu efecte. Dacă A primește «nu», postarea se oprește (decizia 1 din brief).
+- **Material suficient?** Da, pentru 3 propoziții: hook (A+B) + C + întrebarea, toate aprobate de Andreea la 09.11.
 
 ## Argument în 3 propoziții
 1. Pentru ochi, rutina mea e un singur produs, Avant.
@@ -30,19 +30,12 @@ Tipuri permise la EXPERIENȚĂ; niciunul nu e Identificare, Curiozitate sau Spec
 **Recomandare:** varianta 1 — se înțelege în sub 2 secunde, conține «rutina», «ochi» și «Avant» (cuvintele pe care le-ar căuta publicul, doar din faptele ei), nu promite efecte și pregătește întrebarea («un singur pas» → «un singur produs»). Varianta 3 e a doua alegere (contrastul).
 **HOOK folosit în caption:** varianta 1 — tip Confesiv (aleasă de director, aviz APROBAT CU MODIFICĂRI, 09.11; modificările 1 și 2 aplicate: C scurtat, orientarea tubului din referință).
 
-## Caption Instagram (varianta completă, A + B + C aprobate)
-Rutina mea pentru ochi are un singur pas: Avant. [EXPERIENȚĂ PROPUSĂ — DE APROBAT: A + B] La machiaj am multe produse. [EXPERIENȚĂ PROPUSĂ — DE APROBAT: C, formă finală după avizul directorului 09.11: «La machiaj am multe produse.»; înainte: «La machiaj am multe produse, pentru ochi am unul singur.» Sensul contrastului e același; «un singur» rămâne doar în hook și în întrebare.]
+## Caption Instagram (FINAL; A, B, C aprobate de Andreea, 09.11)
+Rutina mea pentru ochi are un singur pas: Avant. La machiaj am multe produse.
 
 Tu ce ai pentru ochi: o rutină întreagă sau, ca mine, un singur produs?
 
 (3 propoziții; întrebarea o singură dată; fără fraza de trimitere; 0 emoji. Fără efecte, fără «preferat», fără «zilnic», fără sfat.)
-
-**Variante după răspunsul ei (marcajul dispare la «da»; la «nu» scot/rescriu propoziția respectivă):**
-- **B «nu», A și C «da»:** «Pentru ochi nu folosesc decât Avant. La machiaj am multe produse.» + întrebarea (3 propoziții).
-- **C «nu», A și B «da»:** «Rutina mea pentru ochi are un singur pas: Avant.» + întrebarea (2 propoziții, minimul permis).
-- **B și C «nu», A «da»:** «Pentru ochi nu folosesc decât Avant.» + întrebarea (2 propoziții).
-- **A «nu»:** postarea pe ochi se oprește (brief, decizia 1); nu rescriu pe alt unghi fără decizie nouă.
-- Întrebarea rămâne la toate variantele; «ca mine» din ea se sprijină pe A (și pe B).
 
 **Hashtag-uri IG (5):** #EyeCream #AvantSkincare #IngrijireaTenului #SkincareRoutine #SkincareRomania
 *(Avant și zona ochilor, specifice temei; #IngrijireaTenului din setul 2 din `hashtaguri.md`; #SkincareRomania = singurul de comunitate românească. Clusterul diferă de 04.11 (#SkincareReviews #BeautyFavorites #SkincareRoutine #BeautyRomania) și de 07.11 (#ChatGPT… #BeautyCommunity #BeautyRomania); #SkincareRoutine apare și la 04.11, singur, ca tag de temă. Fără hashtag-uri generice uriașe.)*
@@ -69,7 +62,7 @@ Tub negru mat Avant (Daily Dark Circles Defense Niacinamide Eye Cream SPF 30), c
 ## VARIANTA TIKTOK (aceeași imagine, photo mode)
 **Titlu:** Pentru ochi, la mine e simplu 🤍 *(~31 de caractere, 1 emoji; diferit de hook și de întrebare; imaginea n-are text.)*
 **Caption:** La machiaj am multe produse. Tu ce ai pentru ochi: o rutină întreagă sau un singur produs?
-*(2 propoziții, întrebarea inclusă; prima propoziție = C în forma finală, intră doar dacă C e aprobată; fără C, caption-ul e doar întrebarea. Modificat la avizul directorului: «un singur» nu se mai repetă.)*
+*(2 propoziții, întrebarea inclusă; prima propoziție = C, aprobată 09.11. Modificat la avizul directorului: «un singur» nu se mai repetă.)*
 **Hashtag-uri (4):** #Avant #EyeCream #SkincareRoutine #BeautyCommunity
 **Sunet:** `[DE APROBAT]` „Dandelions” – Ruth B. (căutat în repo: nefolosit la nicio postare; nu e în lista de evitat din brief și nici «Pink Moon»; calm, volum mic; existența o verifică Andreea în aplicație). Alternativă: sunet original.
 Fără comentariu fixat.
@@ -80,8 +73,8 @@ Fără comentariu fixat.
 - **Alt text:** vezi mai sus (o singură imagine).
 
 ## Frazele la persoana I, cu sursa
-- «Rutina mea pentru ochi are un singur pas: Avant.» — propusă (A+B); baza: nota ei 03.11 «Eu nu folosesc decât Avant. Nu știu ce să zic de rutină»; «pentru ochi» e citirea zonei din context. **[propusă, de aprobat]**
-- «La machiaj am multe produse.» — propusă (C, formă finală după aviz; TikTok: aceeași); faptul «multe produse de machiaj» rezultă din trusa ei (brief). **[propusă, de aprobat]**
+- «Rutina mea pentru ochi are un singur pas: Avant.» — A+B; baza: nota ei 03.11 «Eu nu folosesc decât Avant. Nu știu ce să zic de rutină»; «pentru ochi» e citirea zonei din context. **Aprobată de Andreea, 09.11.**
+- «La machiaj am multe produse.» — C (formă finală după aviz; TikTok: aceeași); faptul «multe produse de machiaj» rezultă din trusa ei (brief). **Aprobată de Andreea, 09.11.**
 - «…sau, ca mine, un singur produs?» (întrebarea) — se sprijină pe A/B.
 - Niciun fapt despre produs, frecvență, durată, motiv sau efect.
 
@@ -89,23 +82,23 @@ Fără comentariu fixat.
 rutină pentru ochi = un singur produs (Avant); contrast cu machiajul (multe produse); întrebare: rutină întreagă sau un singur produs; fără sfat, fără efecte.
 
 ## Reguli verificate
-- GRESELI 1 ✓ (hook → contrast → întrebare; fiecare propoziție decurge din precedenta) · 2 ✓ · 3 ✓ (fără fraza de trimitere: n-ar adăuga nimic) · 4 ✓ (recitit frază cu frază: «un singur pas: Avant» → «La machiaj am multe produse.» (contrast) → întrebarea cu «un singur produs»; «un singur» apare acum doar în hook și în întrebare, nu și în propoziția 2) · 5 ✓ (nicio întrebare de fapt; doar aprobarea A–C, care e excepție) · 6/16 ✓ (nimic neaprobat intră nemarcat; fără frecvență, durată, motiv, efect) · 7 ✓ (fără prețuri; fără text adăugat pe imagine) · 10 nu se aplică · 13 ✓ · 17 ✓ (Pasul 0, tip EXPERIENȚĂ, surse excluse) · 18 ✓ (căutat în log, brief, poza produsului) · 19–21 ✓ · 22 ✓ (poza fără text: caption-ul poate începe cu hook) · 23–24 ✓ (litere pe imagine: lista de mai sus; nimic declarat «bun» fără verificare, imaginea nu e generată).
-- REGULI-COMUNE §1 ✓ (experiențe doar propuse și marcate; fără produse/ingrediente/cifre/prețuri/medical/păreri ale altora; fără «cu banii mei»/«PR») · §2 ✓ · §3 ✓ («tu») · §5 ✓ (termenul ei «Avant»; fără «anticearcăn», «concealer», «cremă de ochi»; «Dark Circles» și «SPF 30» doar în numele de pe tub, în alt text și în prompt, nu ca promisiune; nicio contradicție factuală între note și ambalaj).
+- GRESELI 1 ✓ (hook → contrast → întrebare; fiecare propoziție decurge din precedenta) · 2 ✓ · 3 ✓ (fără fraza de trimitere: n-ar adăuga nimic) · 4 ✓ (recitit frază cu frază: «un singur pas: Avant» → «La machiaj am multe produse.» (contrast) → întrebarea cu «un singur produs»; «un singur» apare acum doar în hook și în întrebare, nu și în propoziția 2) · 5 ✓ (nicio întrebare de fapt; doar aprobarea A–C, care e excepție) · 6/16 ✓ (nimic neaprobat intră în text; fără frecvență, durată, motiv, efect) · 7 ✓ (fără prețuri; fără text adăugat pe imagine) · 10 nu se aplică · 13 ✓ · 17 ✓ (Pasul 0, tip EXPERIENȚĂ, surse excluse) · 18 ✓ (căutat în log, brief, poza produsului) · 19–21 ✓ · 22 ✓ (poza fără text: caption-ul poate începe cu hook) · 23–24 ✓ (litere pe imagine: lista de mai sus; nimic declarat «bun» fără verificare, imaginea nu e generată).
+- REGULI-COMUNE §1 ✓ (experiențele A, B, C aprobate explicit de Andreea la 09.11, marcajele șterse; fără produse/ingrediente/cifre/prețuri/medical/păreri ale altora; fără «cu banii mei»/«PR») · §2 ✓ · §3 ✓ («tu») · §5 ✓ (termenul ei «Avant»; fără «anticearcăn», «concealer», «cremă de ochi»; «Dark Circles» și «SPF 30» doar în numele de pe tub, în alt text și în prompt, nu ca promisiune; nicio contradicție factuală între note și ambalaj).
 - Hook: ✓ Confesiv, diferit de ultimele 3 (Identificare 05.11, Curiozitate 06.11, Specific 07.11) și de ultimele 2; ✓ prima propoziție din caption e hook-ul; ✓ hook-ul și întrebarea promit același lucru (un singur produs); ✓ fără clickbait, fără «preferat».
 - Caption: ✓ 3 propoziții (2–4) în varianta completă; ✓ întrebare o singură dată, specifică (rutină întreagă sau un singur produs), nu «ce părere aveți?»; ✓ o singură acțiune (răspunsul la întrebare); ✓ 5 hashtag-uri; ✓ 0 emoji IG, 1 în titlul TikTok; ✓ «tu», nu «voi»; ✓ fără clișee; ✓ fără cifre/prețuri.
 - Nerepetare vs ultimele 7 (finisaje 30.10, Banana 31.10, bronzer 02.11, ce recumpără 04.11, concealer–fond 06.11, ChatGPT 07.11, haul 08.11): ✓ nu spune sfat, nu repetă «cumpăr din nou/merită», «preferat/zilnic», anticearcăn; ✓ risc de zonă (sub ochi, a patra în ~2 săptămâni) separat prin unghi: skincare, un produs, fără notă și fără «de ce».
 - Nu doar pentru algoritm: ✓ motiv pentru public (simplitate, sinceritate) și pentru obiectiv (comentarii reale, punct de date Experiment 3).
 - Poza: ✓ orientarea tubului păstrată din referință (citită: aproape vertical, ușor înclinat spre dreapta, capacul în jos; «culcat, în diagonală» eliminat) · ✓ metoda `reguli_imagini.md` §2B (din poza încărcată, «Păstrează EXACT… Schimbă DOAR fundalul», «niciun alt cod, număr sau text»); ✓ 4:5, 4K, lumină naturală, paletă din profil, textură reală; ✓ fără față, fără text, fără prețuri; ✓ sacoșa «10», panglicile și covorul scoase; ✓ nu propun poza reală ca rezervă; ✓ nota «încarci poza produsului ca referință».
 - TikTok: ✓ titlu scurt cu 1 emoji, diferit de hook; ✓ caption 2 propoziții cu întrebarea; ✓ 4 hashtag-uri; ✓ sunet `[DE APROBAT]`, nefolosit; ✓ fără comentariu fixat. Threads/Story: nu livrez ✓. Git și publicare: nu le fac.
-- **Lista de control ă â î ș ț (refăcută 09.11, după aviz; pe imagine nu e text românesc):** caption IG complet: «întreagă» (î, ă), «rutină» (ă, în întrebare; în hook e «Rutina», fără diacritic); alt text: «poliță» (ț, ă), «lângă» (â, ă). Caption TikTok: «întreagă» (î, ă), «rutină» (ă); titlul TikTok fără diacritice. Doar în variantele pe răspunsuri (cu A): «decât» (â). Niciun ș în textele de publicat. Verificarea literelor pe imagine nu se aplică (pe tub nu e text românesc).
+- **Lista de control ă â î ș ț (refăcută 09.11, după aviz; pe imagine nu e text românesc):** caption IG complet: «întreagă» (î, ă), «rutină» (ă, în întrebare; în hook e «Rutina», fără diacritic); alt text: «poliță» (ț, ă), «lângă» (â, ă). Caption TikTok: «întreagă» (î, ă), «rutină» (ă); titlul TikTok fără diacritice. Niciun «decât» în textele de publicat (A e în hook doar ca sens). Niciun ș în textele de publicat. Verificarea literelor pe imagine nu se aplică (pe tub nu e text românesc).
 - Terminologie: ✓ «Avant»; numele complet doar ca descriere de imagine.
 
 **Fișiere citite integral:** GRESELI, REGULI-COMUNE, brief Ma 10, `instagram_post_prompt.md`, `tone_of_voice.md`, `reguli_imagini.md`, `limba_romana_beauty.md`, `identitate_vizuala.md`, `instagram_brand_strategy_profile.md`, `brand.md`, `audience.md`, `good_posts.md`, `hashtaguri.md`, modelele 04.11 și 07.11 (+ PENTRU-ANDREEA 07.11), poza produsului; din `CLAUDE.md` secțiunile primite în context («Reguli de conținut», «Echipa ca agenți separați»); din `verificare.md` §0, §1, §2, §4, §5b, §5b-IG, §5d, «Imagini generate»; `log.md` rândurile 60–73 și 95–123 (ultimele 7 postări și statisticile recente); `content_strategy.md` rândurile 1–150.
 `prompts/instagram_photo_prompt.md` citit integral (la final).
 **Nu am citit:** `.claude/agents/agent-postare.md` ca fișier (fișa mi-a fost dată în cerere), `plan_continut.md`, `produse_incercate.md`, `preferinte.md`, `haine_folosite.md` (brief-ul conține itemul, rândul Avant și nota ei; fără persoane în imagine), `log.md` rândurile 1–59 și 74–94 (nu privesc ultimele 7 postări). **Verificare incompletă** pe aceste puncte (nu dau verdict final pozitiv); `content_strategy.md` după rândul 150 nu se aplică unei postări briefuite.
 
-Verificare: ✅ pe text, cu rezerve: 3 propoziții de experiență (A, B, C) rămân `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` până răspunde Andreea; sunetul «Dandelions» e `[DE APROBAT]`; scrisul mic de pe tub e NEVERIFICAT până la imaginea generată; `produse_incercate.md` neverificat direct (doar prin brief).
+Verificare: ✅ pe text, cu rezerve: A, B, C aprobate de Andreea la 09.11, marcajele șterse; sunetul «Dandelions» e `[DE APROBAT]`; scrisul mic de pe tub e NEVERIFICAT până la imaginea generată; `produse_incercate.md` neverificat direct (doar prin brief).
 
-**Pasul următor propus:** orchestratorul o întreabă pe Andreea da/nu la A, B, C (C în forma finală «La machiaj am multe produse.»), apoi șterg marcajele și lanțul continuă (evaluator-romana).
+**Pasul următor propus:** `evaluator-romana` etapa 1 pe `_verificari/2026-11-10-rutina-ochi.texte.md` (test orb).
 
 **Memento pentru Andreea:** Verifică dacă descrierea a apărut pe fiecare platformă după postare.
