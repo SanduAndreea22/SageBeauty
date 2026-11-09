@@ -5,7 +5,7 @@ Rutina mea pentru ochi are un singur pas: Avant Eye Cream. La machiaj, în schim
 
 Tu cum faci pentru ochi: mai mulți pași sau, ca mine, un singur produs?
 
-#EyeCream #AvantSkincare #IngrijireaTenului #SkincareRoutine #SkincareRomania
+#EyeCream #Avant #IngrijireaTenului #SkincareRoutine #BeautyRomania
 
 ## TikTok
 Titlu: Pentru ochi, la mine e un singur produs 🤍
