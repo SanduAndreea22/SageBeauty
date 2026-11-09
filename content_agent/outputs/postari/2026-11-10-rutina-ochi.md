@@ -10,7 +10,8 @@
   - `outputs/log.md` (ultimele 7 postări: coloana «Sfaturi/idei spuse», tipurile de hook), `context/hashtaguri.md`, `knowledge/examples/good_posts.md` (doar stil).
 - **SURSE EXCLUSE:** notele ei despre alte produse de ochi (Natasha Denona, NL Beauty Eye Pencil, Banana Lowlighter, MAC, ABH Liquid Liner); rutina de machiaj; mascara; prețuri; orice fapt despre ce conține sau ce face produsul (ingredientele de pe tub nu se citează în text); cum a ajuns produsul la ea (nespus); `research` (nu se aplică).
 - **EXPERIENTE PROPUSE: experiență propusă, aprobată de Andreea, 09.11** (sursa: Andreea, 09.11: «Aprob A B și C», pe forma finală): A «Pentru ochi nu folosesc decât Avant.» · B «Rutina mea pentru ochi are un singur pas.» · C «La machiaj am multe produse.» (formă finală după avizul directorului 09.11; forma inițială era «La machiaj am multe produse, pentru ochi am unul singur.»). În caption, A și B sunt unite într-o propoziție care păstrează sensul ambelor; C e propoziție separată. Marcajele au fost șterse din textul final.
-- **Terminologie (REGULI-COMUNE §5):** «Avant», cum spune ea; fără «anticearcăn», «concealer» sau «cremă de ochi» (traducere pusă de agent). Numele complet de pe tub apare doar în alt text, ca descriere a ce se vede.
+- **Terminologie (REGULI-COMUNE §5):** «Avant», cum spune ea; fără «anticearcăn», «concealer» sau «cremă de ochi» (traducere pusă de agent). «Eye Cream» din caption e din numele de pe tub și din nota ei «Avant Eye Cream SPF 30» (verificator-fapte confirmă), nu o traducere; «SPF 30» nu apare în caption. Numele complet de pe tub apare în rest doar în alt text, ca descriere a ce se vede.
+- **Clarificări de formulare după evaluator etapa 1 și corector-logica (09.11), NU experiențe noi; sensul lui A, B, C (aprobate de Andreea) rămâne:** (1) hook: «…un singur pas: Avant Eye Cream.»; (2) C cu conectorul «în schimb»: «La machiaj, în schimb, am multe produse.»; (3) întrebarea: «Tu cum faci pentru ochi: mai mulți pași sau, ca mine, un singur produs?»; (4) titlul TikTok «Pentru ochi, la mine e un singur produs 🤍» și caption-ul TikTok adaptat. Hashtag #AvantSkincare: păstrat; decide verificator-fapte dacă e contrazis.
 - **Material suficient?** Da, pentru 3 propoziții: hook (A+B) + C + întrebarea, toate aprobate de Andreea la 09.11.
 
 ## Argument în 3 propoziții
@@ -20,7 +21,7 @@
 
 ## VARIANTE HOOK (minimum 5; directorul alege)
 Tipuri permise la EXPERIENȚĂ; niciunul nu e Identificare, Curiozitate sau Specific (ultimele 3 din log: 05.11, 06.11, 07.11).
-1. **Confesiv (recomandat; A+B):** Rutina mea pentru ochi are un singur pas: produsul Avant. *(forma cu «produsul» după evaluator etapa 1, 09.11: «Avant» singur era eliptic; «cremă de ochi» nu se folosește, cuvântul ei e «Avant».)*
+1. **Confesiv (recomandat; A+B):** Rutina mea pentru ochi are un singur pas: Avant Eye Cream. *(«Avant» singur era eliptic (evaluator etapa 1); «produsul Avant» nu se înțelegea singur (evaluator + corector); «Avant Eye Cream» = numele de pe tub și din nota ei, nu «cremă de ochi».)*
 2. **Detaliu concret (A):** Pentru ochi nu folosesc decât Avant.
 3. **Confesiv (C):** La machiaj am multe produse, pentru ochi am unul singur. *(variantă nealeasă; în caption C e scurtat la «La machiaj am multe produse.»)*
 4. **Adevărul despre X (A+B):** Adevărul despre rutina mea pentru ochi: un singur produs, Avant.
@@ -31,9 +32,9 @@ Tipuri permise la EXPERIENȚĂ; niciunul nu e Identificare, Curiozitate sau Spec
 **HOOK folosit în caption:** varianta 1 — tip Confesiv (aleasă de director, aviz APROBAT CU MODIFICĂRI, 09.11; modificările 1 și 2 aplicate: C scurtat, orientarea tubului din referință).
 
 ## Caption Instagram (FINAL; A, B, C aprobate de Andreea, 09.11)
-Rutina mea pentru ochi are un singur pas: produsul Avant. La machiaj am multe produse.
+Rutina mea pentru ochi are un singur pas: Avant Eye Cream. La machiaj, în schimb, am multe produse.
 
-Tu ce ai pentru ochi: o rutină întreagă sau, ca mine, un singur produs?
+Tu cum faci pentru ochi: mai mulți pași sau, ca mine, un singur produs?
 
 (3 propoziții; întrebarea o singură dată; fără fraza de trimitere; 0 emoji. Fără efecte, fără «preferat», fără «zilnic», fără sfat.)
 
@@ -60,22 +61,22 @@ Păstrează EXACT produsul din fotografie: un tub subțire, negru mat, cu un cap
 Tub negru mat Avant (Daily Dark Circles Defense Niacinamide Eye Cream SPF 30), culcat pe o poliță roz pudrat, lângă o fereastră cu lumină naturală.
 
 ## VARIANTA TIKTOK (aceeași imagine, photo mode)
-**Titlu:** Pentru ochi, la mine e simplu 🤍 *(~31 de caractere, 1 emoji; diferit de hook și de întrebare; imaginea n-are text.)*
-**Caption:** La machiaj am multe produse. Tu ce ai pentru ochi: o rutină întreagă sau un singur produs?
+**Titlu:** Pentru ochi, la mine e un singur produs 🤍 *(~39 de caractere, 1 emoji; formulare diferită de hook; imaginea n-are text.)*
+**Caption:** La machiaj, în schimb, am multe produse. Tu cum faci pentru ochi: mai mulți pași sau un singur produs?
 *(2 propoziții, întrebarea inclusă; prima propoziție = C, aprobată 09.11. Modificat la avizul directorului: «un singur» nu se mai repetă.)*
 **Hashtag-uri (4):** #Avant #EyeCream #SkincareRoutine #BeautyCommunity
 **Sunet:** `[DE APROBAT]` „Dandelions” – Ruth B. (căutat în repo: nefolosit la nicio postare; nu e în lista de evitat din brief și nici «Pink Moon»; calm, volum mic; existența o verifică Andreea în aplicație). Alternativă: sunet original.
 Fără comentariu fixat.
 
 ## INSTAGRAM — CREȘTERE
-- **Prima frază din caption:** «Rutina mea pentru ochi are un singur pas: produsul Avant.» (cuvinte-cheie: rutina, ochi, Avant; doar din faptele ei.)
+- **Prima frază din caption:** «Rutina mea pentru ochi are un singur pas: Avant Eye Cream.» (cuvinte-cheie: rutina, ochi, Avant, Eye Cream; doar din faptele ei.)
 - **Fraza de trimitere:** niciuna (întrebarea e deja invitația la răspuns; o a doua cerere ar încărca postarea).
 - **Alt text:** vezi mai sus (o singură imagine).
 
 ## Frazele la persoana I, cu sursa
-- «Rutina mea pentru ochi are un singur pas: produsul Avant.» — A+B; baza: nota ei 03.11 «Eu nu folosesc decât Avant. Nu știu ce să zic de rutină»; «pentru ochi» e citirea zonei din context. A+B aprobate de Andreea, 09.11, în forma «…un singur pas: Avant.»; **«produsul» e o clarificare de formulare** (evaluator etapa 1, 09.11; «Avant» singur era eliptic; «cremă de ochi» exclus: REGULI-COMUNE §5), nu schimbă sensul; Andreea o vede în mesajul orchestratorului.
-- «La machiaj am multe produse.» — C (formă finală după aviz; TikTok: aceeași); faptul «multe produse de machiaj» rezultă din trusa ei (brief). **Aprobată de Andreea, 09.11.**
-- «…sau, ca mine, un singur produs?» (întrebarea) — se sprijină pe A/B.
+- «Rutina mea pentru ochi are un singur pas: Avant Eye Cream.» — A+B; baza: nota ei 03.11 «Eu nu folosesc decât Avant» și «Avant Eye Cream SPF 30» din notele ei; «pentru ochi» e citirea zonei din context. A+B aprobate de Andreea, 09.11, în forma «…un singur pas: Avant.»; **«Eye Cream» e o clarificare de formulare** (evaluator etapa 1 și corector-logica, 09.11; numele de pe tub, nu o traducere), nu schimbă sensul; Andreea o vede în mesajul orchestratorului.
+- «La machiaj, în schimb, am multe produse.» — C (aprobată 09.11 ca «La machiaj am multe produse.»; «în schimb» = conector, clarificare de formulare, același sens; TikTok: aceeași); faptul «multe produse de machiaj» rezultă din trusa ei (brief).
+- «Tu cum faci pentru ochi: mai mulți pași sau, ca mine, un singur produs?» (întrebarea; la TikTok fără «ca mine») — adresare către cititoare; «ca mine» se sprijină pe A/B.
 - Niciun fapt despre produs, frecvență, durată, motiv sau efect.
 
 ## Sfaturi/idei spuse
