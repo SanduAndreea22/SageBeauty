@@ -102,6 +102,4 @@ rutină pentru ochi = un singur produs (Avant); contrast cu machiajul (multe pro
 
 Verificare: ✅ pe text, cu rezerve: A, B, C aprobate de Andreea la 09.11, marcajele șterse; sunetul «Dandelions» e `[DE APROBAT]`; scrisul mic de pe tub e NEVERIFICAT până la imaginea generată; `produse_incercate.md` neverificat direct (doar prin brief).
 
-**Pasul următor propus:** `evaluator-romana` etapa 1 pe `_verificari/2026-11-10-rutina-ochi.texte.md` (test orb).
-
 **Memento pentru Andreea:** Verifică dacă descrierea a apărut pe fiecare platformă după postare.
