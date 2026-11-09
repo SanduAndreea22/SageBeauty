@@ -11,12 +11,12 @@ Ce contează pe imagine: textul de sus, cuvânt cu cuvânt: «Ai văzut setting 
 
 # Pachet de postare
 ## Instagram
-Descriere: Nu există o definiție unică pentru setting spray și fixing spray: unele surse le folosesc pentru acest tip de produs, iar altele spun că diferența ține de ce promite produsul, nu de denumire. Setting spray apare adesea chiar pe ambalaj, iar în magazinele din România acest tip de produs se numește de obicei spray de fixare sau spray fixator. De aceea, uită-te pe etichetă la ce promite produsul: denumirea singură nu-ți spune ce face produsul. Tu credeai că setting spray și fixing spray sunt două feluri diferite de produs?
+Descriere: Nu există o definiție unică pentru setting spray și fixing spray: unele surse le folosesc pentru același produs, iar altele spun că diferența ține de ce promite produsul, nu de denumire. Setting spray apare adesea chiar pe ambalaj, iar în magazinele din România acest tip de produs se numește de obicei spray de fixare sau spray fixator. De aceea, uită-te pe etichetă la ce promite produsul: denumirea singură nu-ți spune ce face. Tu credeai că setting spray și fixing spray sunt două feluri diferite de produs?
 Hashtag-uri (5): #SettingSpray #FixingSpray #SprayFixator #FixareaMachiajului #BeautyRomania
 Alt text: Două flacoane de spray pentru fixarea machiajului, unul scurt și roz, celălalt înalt și translucid, pe un blat de marmură crem, sub titlul «Ai văzut setting spray și fixing spray și nu știi dacă sunt același produs?»
 
 ## TikTok (photo mode, aceeași imagine)
-Titlu: Setting, fixing sau fixator: ce scrie pe etichetă? 🧴
+Titlu: Setting spray sau fixing spray: ce scrie pe etichetă? 🧴
 Caption: Nu toți spun același lucru despre setting spray și fixing spray: sunt același produs sau nu? Tu credeai că sunt două feluri diferite?
 Hashtag-uri (4): #SettingSpray #FixingSpray #SprayFixator #BeautyTok
 Sunet: `[DE APROBAT]` „Sweet Disposition” – The Temper Trap (existența o verifici tu în aplicație), volum mic; alternativă: sunet original. Fără comentariu fixat.
