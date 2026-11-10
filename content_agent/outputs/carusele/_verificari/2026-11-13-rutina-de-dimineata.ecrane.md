@@ -1,7 +1,7 @@
 # Ecrane — Rutina de dimineață (6 slide-uri; oglinda EXACTĂ a textelor de pe imagini, versiunea cu toate propozițiile propuse)
 
 ## Ecran 1
-Pentru cele care nu știu ce pași de piele sunt esențiali dimineața:
+Pentru cele care nu știu ce pași de îngrijire a pielii sunt esențiali dimineața:
 Rutina de dimineață: cei 3 pași de bază
 
 ## Ecran 2
@@ -15,18 +15,18 @@ De obicei, crema hidratantă ajută pielea să-și păstreze hidratarea.
 
 ## Ecran 4
 Pasul 3 al rutinei de dimineață: SPF-ul
-Sursele medicale numesc SPF-ul cel mai important pas al dimineții și îl pun ultimul dintre produsele de îngrijire.
-Un SPF din alt produs (cremă, fond) nu înlocuiește un SPF separat pentru față, potrivit unei clinici.
-SPF-ul e pasul pe care încerc să nu-l sar.
+Potrivit surselor medicale, SPF-ul e cel mai important pas al dimineții și se pune ultimul dintre produsele de îngrijire.
+Potrivit unei clinici, un SPF dintr-un alt produs (cremă, fond) nu îl înlocuiește pe cel separat pentru față.
+SPF-ul e pasul peste care încerc să nu sar.
 
 ## Ecran 5
 Rutina de dimineață de bază, pe scurt
 1. Curățarea feței: îndepărtează ce s-a adunat peste noapte.
 2. Crema hidratantă: de obicei, ajută pielea să-și păstreze hidratarea.
 3. SPF-ul: cel mai important pas al dimineții, potrivit surselor medicale.
-De obicei, serul și alte adaosuri sunt opționale.
+De obicei, serul și alți pași suplimentari sunt opționali.
 
 ## Ecran 6
-Dimineața am puțin timp, așa că rutina de piele trebuie să fie scurtă.
+Dimineața am puțin timp, așa că rutina de skincare trebuie să fie scurtă.
 Încerc să-mi fac o rutină de dimineață, dar nu-mi iese întotdeauna.
-Pe care dintre cei trei pași de bază din rutina de dimineață îl uiți sau îl sari cel mai des? Scrie-mi în comentarii.
+Pe care dintre pașii de bază (curățarea, crema hidratantă, SPF-ul) îl uiți sau sari peste el cel mai des dimineața? Scrie-mi în comentarii.
