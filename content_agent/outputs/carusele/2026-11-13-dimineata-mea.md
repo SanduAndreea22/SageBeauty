@@ -149,7 +149,7 @@ Format vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe caset
 2. «Dimineața am cam 30 de minute la dispoziție.» (slide 2) ← aceeași notă.
 3. «Din ele, timp liber îmi rămâne foarte puțin.» (slide 2) ← aceeași notă («practic foarte puțin timp liber din ele»).
 4. «Cam 20 de minute se duc pe îmbrăcat și pe machiaj.» (slide 3) ← 24.09: «Raman 20..pentru imbrac, machiat».
-5. «Restul se duce pe altele.» (slide 3) ← deducție aritmetică din nota (20 din ~30); nu adaugă fapt nou.
+5. «Restul se duce pe altele.» (slide 3) ← nota 24.09: «restul din cele ~30 de minute se duc pe altele» (fraza e a ei); nu leagă cifra 1–2 de «rest».
 6. «Pentru skincare îmi rămân, de fapt, cam 1–2 minute.» (slide 4) ← 24.09 («realist: 1-2 minute pentru skincare»; «realist» e cuvântul ei, «de fapt» e clarificare de formulare).
 7. «Încă încerc să-mi fac o rutină de dimineață.» (slide 4) ← **PROPUSĂ** (A): nota din 23.09 spune «vrea să-și facă o rutină, dar nu-i iese»; «încă» o duce în prezent. `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`.
 8. «Câte minute îți rămân dimineața pentru skincare?» (slide 5) ← întrebare către public, nu experiență.
