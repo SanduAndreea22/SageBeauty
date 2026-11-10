@@ -59,7 +59,7 @@ Emoji: 1 (🤍).
 Titlu: Baza skincare-ului de dimineață ☀️
 Caption (2 propoziții): Pe care dintre pașii de bază ai rutinei de dimineață îl uiți sau sari peste el cel mai des? Scrie-mi în comentarii.
 Hashtag-uri (4): #skincareroutine #rutinadedimineata #ingrijireatenului #beautytok
-Sunet: „Three Little Birds” – Bob Marley & The Wailers (existența o verifici tu în aplicație), volum mic; alternativă: sunet original. Fără comentariu fixat.
+Sunet [DE APROBAT]: „Three Little Birds” – Bob Marley & The Wailers (existența o verifici tu în aplicație), volum mic; alternativă: sunet original. Fără comentariu fixat.
 
 ## Text alternativ (lipești la Setări avansate → Scrie textul alternativ, câte unul pe imagine)
 1. Andreea, într-o bluză albă, privește direct spre cameră, pe un perete roz-prăfuit, în lumina de dimineață de la fereastră; deasupra scrie „Pentru cele care nu știu ce pași de îngrijire a pielii sunt esențiali dimineața:” și „Rutina de dimineață: cei 3 pași de bază”.
