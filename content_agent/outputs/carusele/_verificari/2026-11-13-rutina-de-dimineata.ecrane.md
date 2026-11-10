@@ -16,11 +16,11 @@ De obicei, crema hidratantă ajută pielea să-și păstreze hidratarea.
 ## Ecran 4
 Pasul 3 al rutinei de dimineață: SPF-ul
 Potrivit unor surse medicale, SPF-ul e cel mai important pas al dimineții și se pune ultimul dintre produsele de îngrijire.
-Potrivit unei clinici, SPF-ul din alte produse (de exemplu un fond) nu îl înlocuiește pe cel separat pentru față.
+O clinică precizează că SPF-ul din alte produse (de exemplu un fond) nu îl înlocuiește pe cel separat pentru față.
 SPF-ul e pasul peste care încerc să nu sar.
 
 ## Ecran 5
-Rutina de dimineață de bază, pe scurt
+Cei 3 pași de bază ai dimineții, pe scurt
 1. Curățarea feței: de obicei, îndepărtează ce s-a adunat peste noapte.
 2. Crema hidratantă: de obicei, ajută pielea să-și păstreze hidratarea.
 3. SPF-ul: cel mai important pas al dimineții, potrivit unor surse medicale.
