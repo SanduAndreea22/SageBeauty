@@ -1,4 +1,6 @@
-# Rutina de dimineață (de bază) — carusel de 5 slide-uri, plan Vi 13.11, brief #Vi13 (rescris 10.11) — DRAFT, texte scrise, imagini negenerate
+# Rutina de dimineață (de bază) — carusel de 6 slide-uri (5 + rezumat separat, la aviz director), plan Vi 13.11, brief #Vi13 (rescris 10.11) — DRAFT, texte scrise, imagini negenerate
+
+> **Aviz director: APROBAT CU MODIFICĂRI, aplicate.** Hook ales: H1. Modificări: (a) 6 slide-uri (slide 5 = rezumat cu obiecte generice, fără fața ei; slide 6 = fața ei + propozițiile propuse + întrebarea); (b) «De obicei» la crema hidratantă (slide 3 și rezumat); (c) caption IG «ai rutinei de skincare de dimineață»; (d) titlu TikTok «Baza skincare-ului de dimineață ☀️»; (e) «Scrie-mi în comentarii.» păstrat, decide evaluatorul; «înainte de machiaj» scos de la slide 4 (suprapunere 21.10).
 
 CARUSEL: Rutina de dimineață — MESAJ PRINCIPAL: o rutină de dimineață de bază înseamnă trei pași cu rol clar (curățarea, crema hidratantă, SPF-ul); serul și restul sunt adaosuri.
 
@@ -13,7 +15,7 @@ CARUSEL: Rutina de dimineață — MESAJ PRINCIPAL: o rutină de dimineață de 
 
 **SURSE EXCLUSE:** `analiza_ten.md`, `profilul_meu.md`, `despre_mine.md`, `preferinte.md`; cifrele 30 / 20 / 1–2 din nota 24.09 (blocate de ea, 10.11); draftul `2026-11-13-dimineata-mea*.md` (NU reutilizat: nici cifre, nici propoziția A, nici melodia «Sunrise»); Avant / ochi (Ma 10); orice produs pe nume, mărci, ingrediente (nici «antioxidant»), cifre (SPF, minute, procente), afirmații medicale, specialiști pe nume.
 
-**EXPERIENTE PROPUSE:** [EXPERIENȚĂ PROPUSĂ — DE APROBAT] 1. «Dimineața am puțin timp, așa că rutina de piele trebuie să fie scurtă.» (slide 5; temei: nota 24.09, fără cifre) · 2. «Încerc să-mi fac o rutină de dimineață, dar nu-mi iese întotdeauna.» (slide 5, înaintea întrebării; temei: nota 23.09, are ~7 săptămâni, de aceea propusă) · 3. «SPF-ul e pasul pe care încerc să nu-l sar.» (slide 4; preferință NOUĂ, fără produs, fără «în fiecare zi») / nu. **Fiecare slide rămâne întreg dacă ea spune «nu» la oricare**: rândul se scoate și nimic altceva nu se mută (vezi «Fără propoziții propuse»). Aprobare: neprimită. Orchestratorul o întreabă după hook; după «da» notează data aici și în `preferinte.md`, iar eu șterg marcajul.
+**EXPERIENTE PROPUSE:** [EXPERIENȚĂ PROPUSĂ — DE APROBAT] 1. «Dimineața am puțin timp, așa că rutina de piele trebuie să fie scurtă.» (slide 6; temei: nota 24.09, fără cifre) · 2. «Încerc să-mi fac o rutină de dimineață, dar nu-mi iese întotdeauna.» (slide 6, înaintea întrebării; temei: nota 23.09, are ~7 săptămâni, de aceea propusă) · 3. «SPF-ul e pasul pe care încerc să nu-l sar.» (slide 4; preferință NOUĂ, fără produs, fără «în fiecare zi») / nu. **Fiecare slide rămâne întreg dacă ea spune «nu» la oricare**: rândul se scoate și nimic altceva nu se mută (vezi «Fără propoziții propuse»). Aprobare: neprimită. Orchestratorul o întreabă după hook; după «da» notează data aici și în `preferinte.md`, iar eu șterg marcajul.
 
 **Nerepetare (log, ultimele 7: Jo 12 setting/fixing, Ma 10 ochi/Avant, blush guide 09.11, haul 08.11, concealer–fond 06.11, întrebare skincare 05.11, bronzer 04.11):** niciun miez repetat. Atingeri declarate: (a) 22.09 «5 pași pentru o rutină» (curățare, ser, hidratare, SPF, consecvență): aici unghiul e DIMINEAȚA, lista de bază, rolul fiecărui pas; fără «5 pași», fără «consecvență», fără «și iarna / cu nori», fără «curățare de două ori pe zi»; serul apare doar ca adaos opțional, într-o jumătate de propoziție; (b) 21.10 «Ordinea contează?»: ordinea apare doar ca numerotare a pașilor și ca poziție a SPF-ului (cerută de brief), fără «de ce contează», straturi, texturi, absorbție; (c) Ma 10 «rutina cu un singur pas / Avant»: nu apare «un singur pas», «puțini», «un singur produs», niciun produs; propoziția 1 vorbește despre timp scurt, nu despre număr de pași.
 
@@ -26,7 +28,7 @@ Scos mental: ordinea straturilor, absorbția, ingredientele, mărcile, cifrele, 
 - **Cremă hidratantă** — rol: ajută pielea să-și păstreze hidratarea (presa RO [O, medie-joasă], Dr. Max). DA, dar cel mai subțire din cei trei (o singură propoziție; nu aduc «bariera» și nici mitul «ten gras», ca să nu repet 22.09 și ca să nu urc o sursă slabă).
 - **SPF** — rol: cel mai important pas al dimineții, ultimul dintre produsele de îngrijire, înainte de machiaj (Cleveland Clinic, Mayo, AAD [F, înaltă], din rezumat); plus nuanța clinicii despre SPF din alt produs. DA.
 - **Opțional** (ca idee în plus, dacă ea respinge toate cele 3 propoziții): ser și alte adaosuri opționale (Cleveland Clinic [F]; tonic/alte adaosuri [O, medie]). DA.
-**Rezultat: DA pe toți trei + 1 idee în plus. Nu e BLOCANT. 5 slide-uri.**
+**Rezultat: DA pe toți trei + 1 idee în plus. Nu e BLOCANT. 6 slide-uri (la aviz).**
 
 ## Argumentul (3 propoziții)
 1. O rutină de dimineață de bază înseamnă trei pași, fiecare cu rolul lui: curățarea, crema hidratantă și SPF-ul.
@@ -43,9 +45,9 @@ Niciun «un singur pas», «puțini pași», ordine, marcă, ingredient, cifră,
 4. **H4 — Contraintuitiv:** «Ce contează într-o rutină de dimineață nu e cât adaugi, ci ce nu lipsește.»
 5. **H5 — Oprește-te din X dacă vrei Y:** «Oprește-te din a-ți încărca dimineața cu produse noi, dacă încă nu știi care e baza.»
 6. **H6 — Oprește-te din X dacă vrei Y:** «Oprește-te din a complica rutina de dimineață, dacă vrei să știi ce e esențial.»
-**Notă pentru director:** brieful cerea minimum 4 tipuri, iar cererea de livrare a limitat tipurile la cele trei de mai sus; «Mit contrazis» nu poate fi folosit (niciun mit nu e confirmat de o sursă deschisă, research pct. 5.3). Am rămas la 3 tipuri, 6 variante. **Recomandare: H1** (cea mai clară în 2 secunde; numește publicul; are «dimineața» și «pași de piele»; coperta o completează cu «Rutina de dimineață: cei 3 pași de bază»). Hook-ul nu promite nimic ce slide-urile nu dau.
+**Notă pentru director:** brieful cerea minimum 4 tipuri, iar cererea de livrare a limitat tipurile la cele trei de mai sus; «Mit contrazis» nu poate fi folosit (niciun mit nu e confirmat de o sursă deschisă, research pct. 5.3). Am rămas la 3 tipuri, 6 variante. **HOOK ALES DE DIRECTOR: H1** (aviz 10.11). **Recomandare: H1** (cea mai clară în 2 secunde; numește publicul; are «dimineața» și «pași de piele»; coperta o completează cu «Rutina de dimineață: cei 3 pași de bază»). Hook-ul nu promite nimic ce slide-urile nu dau.
 
-## Texte pe imagini (5 slide-uri)
+## Texte pe imagini (6 slide-uri)
 Sens înainte de frază: (2) curățare: de obicei blândă, scoate ce s-a adunat peste noapte; depinde de ten, uneori ajunge apa; (3) crema hidratantă ajută pielea să-și păstreze hidratarea; (4) SPF: cel mai important pas al dimineții, ultimul dintre cele de îngrijire; o clinică spune că SPF-ul din alt produs nu-l înlocuiește pe cel separat; (5) lista pe scurt + adaosurile opționale + întrebarea: pe care dintre cei trei pași îl uiți sau îl sari.
 **Cuvinte-fir:** «pas» + «rutina de dimineață» pe tot setul; «curățarea feței», «crema hidratantă», «SPF-ul». Fără «el/ele/da/la mine» fără referent. Fără săgeți, fără «Urmează».
 
@@ -58,18 +60,21 @@ Subtitlu, dedesubt, mai mic, terracotta cald: «Rutina de dimineață: cei 3 pa�
 *(imagine: flacon generic cu pompă de spumă; poziție text: treimea de sus, stânga)*
 
 **3. Titlu:** «Pasul 2 al rutinei de dimineață: crema hidratantă»
-**Text:** «Crema hidratantă ajută pielea să-și păstreze hidratarea.»
+**Text:** «De obicei, crema hidratantă ajută pielea să-și păstreze hidratarea.»
 *(imagine: borcan generic de cremă, văzut de sus; text: treimea de sus, stânga)*
 
 **4. (re-hook prin conținut: pasul pe care sursele îl numesc cel mai important, cu o nuanță neașteptată)** **Titlu:** «Pasul 3 al rutinei de dimineață: SPF-ul»
-**Text:** «Sursele medicale numesc SPF-ul cel mai important pas al dimineții și îl pun ultimul dintre produsele de îngrijire, înainte de machiaj.» / «Un SPF din alt produs (cremă, fond) nu înlocuiește un SPF separat pentru față, potrivit unei clinici.» / [EXPERIENȚĂ PROPUSĂ — DE APROBAT] «SPF-ul e pasul pe care încerc să nu-l sar.»
+**Text:** «Sursele medicale numesc SPF-ul cel mai important pas al dimineții și îl pun ultimul dintre produsele de îngrijire.» / «Un SPF din alt produs (cremă, fond) nu înlocuiește un SPF separat pentru față, potrivit unei clinici.» / [EXPERIENȚĂ PROPUSĂ — DE APROBAT] «SPF-ul e pasul pe care încerc să nu-l sar.»
 *(imagine: tub generic de SPF, nivelul blatului; text: treimea de sus, stânga)*
 
-**5. Rezumat + întrebare (cu fața ei):** **Titlu:** «Rutina de dimineață de bază, pe scurt»
-**Text:** «1. Curățarea feței: îndepărtează ce s-a adunat peste noapte.» / «2. Crema hidratantă: ajută pielea să-și păstreze hidratarea.» / «3. SPF-ul: cel mai important pas al dimineții, potrivit surselor medicale.» / «De obicei, serul și alte adaosuri sunt opționale.» / [EXPERIENȚĂ PROPUSĂ — DE APROBAT] «Dimineața am puțin timp, așa că rutina de piele trebuie să fie scurtă.» / [EXPERIENȚĂ PROPUSĂ — DE APROBAT] «Încerc să-mi fac o rutină de dimineață, dar nu-mi iese întotdeauna.» / «Pe care dintre cei trei pași de bază din rutina de dimineață îl uiți sau îl sari cel mai des? Scrie-mi în comentarii.»
-*(imagine: fața ei, 3/4, privire complice; text: treimea de sus, peste perete, mic și lizibil; dacă nu încape, se micșorează fontul, nu se taie cuvinte)*
+**5. Rezumat (pentru salvare; obiecte generice, FĂRĂ fața ei):** **Titlu:** «Rutina de dimineață de bază, pe scurt»
+**Text:** «1. Curățarea feței: îndepărtează ce s-a adunat peste noapte.» / «2. Crema hidratantă: de obicei, ajută pielea să-și păstreze hidratarea.» / «3. SPF-ul: cel mai important pas al dimineții, potrivit surselor medicale.» / «De obicei, serul și alte adaosuri sunt opționale.»
+*(imagine: cele trei obiecte generice împreună, aceeași scenă ca 2–4; text: treimea de sus, stânga)*
 
-**Fără propoziții propuse (dacă ea spune «nu» la toate trei), slide 4:** primele două propoziții de mai sus; **slide 5:** titlul, cele patru rânduri, întrebarea. Rămâne educațional, fără «eu».
+**6. Final (cu fața ei):** [EXPERIENȚĂ PROPUSĂ — DE APROBAT] «Dimineața am puțin timp, așa că rutina de piele trebuie să fie scurtă.» / [EXPERIENȚĂ PROPUSĂ — DE APROBAT] «Încerc să-mi fac o rutină de dimineață, dar nu-mi iese întotdeauna.» / «Pe care dintre cei trei pași de bază din rutina de dimineață îl uiți sau îl sari cel mai des? Scrie-mi în comentarii.»
+*(imagine: fața ei, 3/4, privire complice; text: treimea de sus, peste perete; «Scrie-mi în comentarii.» păstrat, decide evaluatorul)*
+
+**Fără propoziții propuse (dacă ea spune «nu» la toate trei):** slide 4 = primele două propoziții; slide 6 = doar întrebarea. Rămâne educațional, fără «eu».
 
 **Fiecare slide, citit singur (parafraza mea):** 1 = pentru cine nu știe ce pași de piele contează dimineața, rutina de dimineață are 3 pași de bază; 2 = primul pas e curățarea feței, de obicei blândă, scoate ce s-a adunat în somn; depinde de ten, uneori ajunge apa; 3 = al doilea pas e crema hidratantă, ajută pielea să-și păstreze hidratarea; 4 = al treilea pas e SPF-ul: sursele medicale îl numesc cel mai important pas al dimineții și îl pun ultimul dintre cele de îngrijire; potrivit unei clinici, SPF-ul dintr-o cremă sau dintr-un fond nu înlocuiește un SPF separat; (propus) autoarea încearcă să nu-l sară; 5 = lista pe scurt, serul și adaosurile sunt opționale; (propus) autoarea are puțin timp și încearcă o rutină care nu-i iese mereu; întrebare: care dintre cei trei pași îl uiți sau îl sari cel mai des dimineața. Fără pronume fără referent: «îl pun» (4) = SPF-ul, din aceeași propoziție; «îl uiți / îl sari» (5) = pasul din aceeași întrebare.
 **Test copertă + ultimul slide:** «Pentru cele care nu știu ce pași de piele sunt esențiali dimineața: Rutina de dimineață: cei 3 pași de bază» + «Pe care dintre cei trei pași de bază din rutina de dimineață îl uiți sau îl sari cel mai des? Scrie-mi în comentarii.» → se înțeleg singure; același cuvânt «pași» și «rutina de dimineață».

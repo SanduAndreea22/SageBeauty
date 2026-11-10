@@ -45,4 +45,4 @@ Lista de culori „încă nefolosite” nu se mai ține aici (toate cele propuse
 - Verifici în `outputs/log.md`, `outputs/idei_in_asteptare.md` și planul activ din `plan_continut.md`: aceeași idee/mesaj principal nu revine în ultimele 7 postări (idee/sfat, `CLAUDE.md`; tip de hook: ultimele 2) și nu se reia ca subiect fără unghi nou.
 - Cifrele/faptele folosite ca argument central (ex. **17/25 hidratare**, folosit pe 30.09) nu se repetă ca ideea principală a altei postări imediat după.
 | 09.11 | Blush guide (postat 09.11 14:53) | bluză din bumbac albastru-oțel (albastru-gri închis, mat), decolteu barcă, pe perete bej-nisip (slide final) |
-| 13.11 | Dimineața mea (draft) | bluză din bumbac verde-pin (verde de brad, mat); aproape de smarald 13.10 (tricot fin) (copertă) |
+| 13.11 | Rutina de dimineață (draft) | bluză din bumbac alb pur (alb optic, mat), decolteu rotund (copertă + slide final); verde-pin eliberat (era pentru draftul «Dimineața mea», în așteptare) |
