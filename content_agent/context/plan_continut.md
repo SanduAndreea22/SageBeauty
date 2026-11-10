@@ -23,7 +23,7 @@
 | Ma 10.11 (plan vechi) | «Rutina mea pe zone: ochi» (Avant) | `outputs/briefuri/2026-11-09-item-ma10-rutina-ochi.md`; EXPERIENȚĂ; în lucru; lanț până Ma 10 ~11:00, altfel se mută pe Mi 11 | nu |
 | **Mi 11** | **LIBER** | — | — |
 | Jo 12 | Setting spray vs fixing spray («despre cuvinte») | `outputs/briefuri/2026-11-09-item-jo12-setting-vs-fixing.md` (09.11); `research` pe termeni de cerut | nu |
-| Vi 13 | Dimineața mea: 30 de minute, 1–2 pentru skincare | `outputs/briefuri/2026-11-09-item-vi13-dimineata-mea.md` (09.11); EXPERIENȚĂ; text pentru aprobare Jo 12 seara | nu |
+| Vi 13 | **«Rutina de dimineață» (de bază)** — înlocuit la cererea ei (10.11) | `outputs/briefuri/2026-11-10-item-vi13-rutina-de-dimineata.md` (10.11); MIXT (subiect + 2–3 propoziții PROPUSE, de aprobat de ea); `research` pe 1 punct; text pentru aprobare Mi 11 / Jo 12 dimineața. «Dimineața mea» (30/20/1–2) → `idei_in_asteptare.md` | nu |
 | Sa 14 | Personală «Am întrebat ChatGPT cum mă vede» (Exp. 3) | text și prompturi gata (`outputs/postari/2026-11-07-chatgpt-cum-ma-vede*.md`) | nu |
 | Du 15 | Haul «Black Friday, but make it beauty» pe TikTok | brief la cerere | nu |
 | Lu 16 | Carusel EDU ales după citirea blush guide | brief la cerere, după decizia din Mi 11 | nu |
@@ -35,7 +35,7 @@
 | Ma 10 (plan vechi) | «Rutina pe zone: ochi» (Avant) | EXPERIENȚĂ | Culise · brand | 14–16 |
 | Mi 11 | LIBER | — | — | — |
 | Jo 12 | Setting spray vs fixing spray: același produs? (poză + 3–4 fraze) | EDUCAȚIONAL | Educație · creștere | 14–16 |
-| Vi 13 | Dimineața mea: 30 de minute, din care 1–2 pentru skincare (carusel 5 slide-uri) | EXPERIENȚĂ | Culise/conexiune · brand | 14–16 |
+| Vi 13 | «Rutina de dimineață» de bază (carusel 5 slide-uri; înlocuiește «Dimineața mea», cererea ei 10.11) | MIXT (subiect + experiențe propuse) | Educație (cu fir de Culise) · creștere | 14–16 |
 | Sa 14 | Personală «Am întrebat ChatGPT cum mă vede» | EXPERIENȚĂ (personală) | Culise/conexiune · brand | 14–16 |
 | Du 15 | Haul «Black Friday, but make it beauty» pe TikTok (poza reală din 08.11; fără păreri, fără prețuri) | EXPERIENȚĂ-lite | Culise · brand | 14–16 |
 | Lu 16 | Carusel EDU condiționat de blush guide (fond de ten vs BB/CC dacă ≥1 prag) | EDUCAȚIONAL | Educație · creștere | 14–16 |
@@ -45,10 +45,10 @@
 
 ### Detalii pe item (ce nu e în ciornă se scrie la brief; aici doar ce trebuie știut ca să nu se piardă)
 - **Jo 12:** idee a ei (05.11), unghi «despre cuvinte», nu Tarte vs One/Size ca produse. Poză + 3–4 fraze; indicator din profil: salvări; `research` DOAR pe termeni (setting/fixing/spray fixator, englezism vs română), fără produse, ingrediente, cifre, medical; Testul perechii adaptat la cuvinte înainte de text (dacă pică: BLOCANT — ÎNLOCUIRE). Risc [H]: pudră 28.10, finisaje 31.10.
-- **Vi 13:** idee aprobată 27.09 (#4 din `idei_in_asteptare.md`), din `produse_incercate.md` (24.09): ~30 min dimineața, ~20 pentru îmbrăcat + machiaj, 1–2 min pentru skincare; despre TIMP, nu ordine. Nu se scrie ca rutină stabilă. Fără research, fără experiment. Risc [H]: culisele cu capturi (15.10) au fost cea mai slabă postare TikTok.
+- **Vi 13 (înlocuit 10.11, cererea ei: «postare intitulată „Rutina de dimineață”, ceva de bază», apoi «nu neapărat educațională… puteți inventa»):** MIXT. Subiect = 3 pași de bază (curățare, cremă, SPF) cu rolul lor, `research` pe UN punct; experiență = max. 3 propoziții PROPUSE (timp scurt dimineața; încearcă o rutină, nu-i iese mereu; SPF-ul e pasul pe care încearcă să nu-l sară), marcate, aprobate de ea una câte una; fără produse numite, fără cifre, fără minute. Fără experiment nou. Riscuri [H]: carusel 22.09 «5 pași» (aceeași zonă), Ma 10 «un singur pas», ordinea 21.10; Jo 12 și Vi 13 consecutive Educație (cererea ei prevalează). «Dimineața mea» (30/20/1–2; cifre blocate) rămâne în `idei_in_asteptare.md`, nealterată.
 - **Sa 14 (Experiment 3):** ipoteză [H] — când întrebarea e chiar conținutul, vin mai multe comentarii reale. **Prag [R]:** ≥2 comentarii de la ne-prietene (TikTok sau Instagram) la 48h exact; prietenele («Prieteni») și spam-ul nu se numără. Citiri: 24h = Du 15, 48h = Lu 16. De reverificat doar: sunetul «Pink Moon» (îl verifică ea), că textul nu pomenește «Sa 07», decizia pe panoul 12 și pe fața din panoul 1 (STARE 04.11). Mutată din Sa 07 cu acordul ei (09.11).
 - **Du 15:** poza reală `knowledge/poze/2026-11-08-black-friday-haul-dior-rare-beauty-tarte-sephora.jpg`; lipsește varianta TikTok (titlu + 1–2 propoziții + 3–5 hashtag-uri + sunet [DE APROBAT]), o scrie agent-postare cu lanț scurt. Risc [H]: aceleași mărci ca blush guide 09.11. Cade dacă ziua liberă devine Du 15.
-- **Lu 16:** regula aprobată pentru Exp. 1b runda 2 (prag ≥3 salvări ȘI ≥2 distribuiri TikTok la 48h): ambele → încă un X vs Y cu altă pereche · un singur prag → același format cu UN singur lucru schimbat · niciunul → nu se mai propune X vs Y generic; atunci Lu 16 se schimbă cu un item EXPERIENȚĂ din notele ei (Vi 13), propus într-o ciornă nouă. Citirea 48h a blush guide = Mi 11 după ora postării; decizia în aceeași seară. Research (fond vs BB/CC) doar după decizie, apoi Testul perechii.
+- **Lu 16:** regula aprobată pentru Exp. 1b runda 2 (prag ≥3 salvări ȘI ≥2 distribuiri TikTok la 48h): ambele → încă un X vs Y cu altă pereche · un singur prag → același format cu UN singur lucru schimbat · niciunul → nu se mai propune X vs Y generic; atunci Lu 16 se schimbă cu un item EXPERIENȚĂ din notele ei, propus într-o ciornă nouă (fostul candidat «Dimineața mea» a trecut la idei în așteptare, 10.11). Citirea 48h a blush guide = Mi 11 după ora postării; decizia în aceeași seară. Research (fond vs BB/CC) doar după decizie, apoi Testul perechii.
 - **Ma 17 (Experiment 4, NOU, de confirmat la brief-ul Ma 17, NEPORNIT):** format dat de ea (14.10): un singur produs testat de ea; prima imagine = întrebarea + produsul + o promisiune; interior: ce i-a plăcut, ce nu, verdictul ei. Produsul se alege la brief din notele cu verdict complet (candidați: Huda Easy Blur; Terre de Mars Reddition, cu risc: apare în «Prea scump» 13.10). Ipoteză [H]: întrebarea mutată în copertă aduce mai multe comentarii reale. **Prag [R]:** ≥2 comentarii reale de la ne-prietene la 48h = Jo 19; reper 1 din 7. Ce NU se schimbă: format carusel, EXPERIENȚĂ, ora 14–16. Fără prețuri pe imagini.
 
 ## Experimente (limita 1–2 noi; aici 1 nou, condiționat)
@@ -60,20 +60,20 @@
 | Blush guide Lu 09 | Ma 10 | **Mi 11 → decide Lu 16** |
 | Ma 10 ochi | Mi 11 | Jo 12 |
 | Jo 12 spray | Vi 13 | Sa 14 |
-| Vi 13 dimineața | Sa 14 | Du 15 |
+| Vi 13 rutina de dimineață | Sa 14 | Du 15 |
 | Sa 14 ChatGPT | Du 15 | **Lu 16 (Exp. 3)** |
 | Du 15 haul | Lu 16 | Ma 17 |
 | Lu 16 carusel | Ma 17 | Mi 18 |
 | Ma 17 Merită banii | Mi 18 | **Jo 19 (Exp. 4)** |
 
 ## Research cerut (doar pentru itemii din plan; pornește orchestratorul)
-Jo 12: termeni setting/fixing/spray fixator (brief gata). Lu 16: fond vs BB/CC, doar după decizia din Mi 11. Ceilalți: niciun research.
+Jo 12: termeni setting/fixing/spray fixator (brief gata). **Vi 13: UN punct (pașii de bază dimineața; brief gata, 10.11).** Lu 16: fond vs BB/CC, doar după decizia din Mi 11. Ceilalți: niciun research.
 
 ## Date lipsă [LIPSĂ]
 Postarea-întrebare 05.11 la 48h; haul IG 24h; paleta 24.10 pe TikTok; **pozele separate Tarte și One/Size** (le trimite ea); ora exactă a blush guide; rând de log pentru blush guide; sunetele (Pink Moon etc.) neconfirmate.
 
 ## Nerepetare față de ultimele 7 (finisaje 31.10, Banana 02.11, bronzer 04.11, întrebare 05.11, concealer–fond 06.11, haul 08.11, blush 09.11)
-Verdictele sunt în ciornă (§7): toți itemii ✓, cu riscuri de zonă marcate (ochi, spray/pudră/finisaj, haul/blush, fond/concealer–fond, «merită» MAC 27.10). Nicio temă la două zile consecutive: ochi · liber · spray · rutina dimineață · personală · haul · fond/BB · verdict produs.
+Verdictele sunt în ciornă (§7): toți itemii ✓, cu riscuri de zonă marcate (ochi, spray/pudră/finisaj, haul/blush, fond/concealer–fond, «merită» MAC 27.10). Nicio temă la două zile consecutive: ochi · liber · spray · rutina de dimineață (de bază, înlocuit 10.11; risc față de 22.09 «5 pași» și Ma 10) · personală · haul · fond/BB · verdict produs.
 
 ## Reguli verificate (la promovare, 09.11)
 GRESELI 1–4 ✓ · 5 ✓ (întrebările către ea sunt de alegere/confirmare, nu de fapt) · 6/16 ✓ (nimic inventat) · 17 ✓ (tip la fiecare item) · 18 ✓ · 24 ✓ · Personale doar Sa/Du, niciodată două la rând ✓ (o singură personală) · Maxim o zi liberă ✓ · Platit ≠ organic ✓ · Max 1–2 experimente noi (1, nepornit) ✓ · Reels/«dau note»/revizie nepropuse ✓ · Platforme doar IG feed + TikTok ✓ · Nimic publicat, nimic aplicat fără aprobarea ei ✓ (deciziile 1, 3, 4 sunt implicite, notate ca atare) · Conflicte: 1 (imagini Jo 12, mai sus). **Verificare incompletă** (vezi ciorna §9); `paznic-reguli` nu a rulat pe plan.
