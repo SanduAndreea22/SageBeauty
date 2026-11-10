@@ -9,7 +9,7 @@ Din ele, timp liber îmi rămâne foarte puțin.
 
 ## Slide 3
 Cam 20 de minute se duc pe îmbrăcat și pe machiaj.
-Cea mai mare parte din timp se duce acolo.
+Restul se duce pe altele.
 
 ## Slide 4 (versiunea cu A)
 Pentru skincare îmi rămân, de fapt, cam 1–2 minute.
