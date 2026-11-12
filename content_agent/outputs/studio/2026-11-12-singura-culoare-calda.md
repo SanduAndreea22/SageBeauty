@@ -76,7 +76,7 @@ Fără promisiune de rezultat sau de nuanță, fără părere a altora, fără s
 culoare caldă într-o lume gri; noiembrie ca scenă; gest mic din geantă; tub teracotă; pawpaw = papaya
 
 ## Verificare
-Verificare: parțială (actualizată 12.11 după coperta aleasă, cele 3 observații ale `creative-director` și reparațiile `evaluator-romana` etapa 1: copertă «a șters», ecran 2 «pe telefon… stins», ecran 3 «E singurul», ecran 4 «se poate folosi în mai multe feluri» / «Din ce se scrie despre el…», caption TikTok «din geantă iese un tub teracotă»; calificarea «din ce se scrie» păstrată pentru faptul [O]). Texte scrise și verificate de autor; rămân verificările echipei (evaluator-romana, corector-logica, verificator-fapte, paznic-reguli, auditor-copywriting). NEVERIFICAT: faptele de produs sunt [O] «conform surselor» (pagina oficială nu a putut fi accesată de `research`).
+Verificare: parțială (actualizată 12.11 după coperta aleasă, cele 3 observații ale `creative-director` și reparațiile `evaluator-romana` etapa 1, reverificare: ecran 3 «tub de culoare teracotă»; ecran 4 «Se spune că se poate folosi și pe buze, și pe obraji.» (zvon/sursă [O] păstrat, nu fapt); caption TikTok «scot din geantă un tub de culoare teracotă», adăugat ca propoziția 4 la EXPERIENȚE PROPUSE). Texte scrise și verificate de autor; rămân verificările echipei (evaluator-romana, corector-logica, verificator-fapte, paznic-reguli, auditor-copywriting). NEVERIFICAT: faptele de produs sunt [O] «conform surselor» (pagina oficială nu a putut fi accesată de `research`).
 Memento: verifică dacă descrierea a apărut pe fiecare platformă după postare.
 
 ## Reguli verificate
