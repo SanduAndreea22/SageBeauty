@@ -13,7 +13,7 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
 
 ## VARIANTE TEXT DE COPERTĂ (min. 5; NU aleg eu, alege `creative-director`)
 1. O zi de noiembrie fără nicio culoare.
-2. Noiembrie a luat toată culoarea din zi.
+2. Noiembrie a șters toată culoarea din zi.
 3. Cerul gri, trotuarul gri, ecranul gri. Ți se pare cunoscut?
 4. În noiembrie, lumea din jur se face gri.
 5. Cât de gri poate fi o zi de noiembrie?
@@ -22,26 +22,26 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
 ## SLIDE-URI (4)
 
 **Slide 1 — COPERTĂ (recunoașterea)**
-- Text pe imagine: Noiembrie a luat toată culoarea din zi. *(varianta 2, aleasă de `creative-director`; poziție și stil: `visual-designer`)*
+- Text pe imagine: Noiembrie a șters toată culoarea din zi. *(varianta 2, aleasă de `creative-director`; poziție și stil: `visual-designer`)*
 
 **Slide 2 — Scena 1, gri**
 - Titlu: O zi de noiembrie, în trei momente.
 - Text:
   Dimineața, cerul e gri și geamul e aburit.
   Pe drum, mă uit în jur și tot ce văd e gri.
-  La pauză, mă uit pe ecran și lumea de acolo e la fel de stinsă.
+  La pauză, mă uit pe telefon și tot ce văd acolo e la fel de stins.
 
 **Slide 3 — Scena 2, gestul**
 - Titlu: Un gest mic într-o zi gri.
 - Text:
   Scot din geantă un tub teracotă.
-  Este singurul lucru cald din toată ziua.
+  E singurul lucru cald din toată ziua.
 
 **Slide 4 — Informația + întrebarea**
 - Titlu: Dr. PAWPAW Tinted Peach Pink Balm
 - Text:
-  Pe tub scrie „multi-use”, adică pentru mai multe utilizări.
-  Conform surselor, se folosește pe buze și pe obraji.
+  Pe tub scrie „multi-use”, adică se poate folosi în mai multe feluri.
+  Din ce se scrie despre el, se poate folosi și pe buze, și pe obraji.
   „Pawpaw” este alt nume pentru papaya.
   Culoarea tubului nu spune cum arată pe piele: nuanța se vede diferit de la o persoană la alta.
   Ce culoare te încălzește în zilele gri de noiembrie?
@@ -54,15 +54,15 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
 
 ## VARIANTA TIKTOK (photo mode, aceleași imagini)
 - **Titlu (max ~60 caractere, 1 emoji, diferit de coperta):** Singura culoare caldă dintr-o zi gri 🧡
-- **Caption (2 propoziții, întrebarea intră în ele):** Într-o zi de noiembrie, un tub teracotă scos din geantă apare în cadru. Ce culoare te încălzește pe tine când totul e gri?
+- **Caption (2 propoziții, întrebarea intră în ele):** Într-o zi de noiembrie, din geantă iese un tub teracotă. Ce culoare te încălzește pe tine când totul e gri?
 - **Hashtag-uri (4):** #BeautyRomania #MakeupRomania #BeautyCommunity #DrPawpaw
 - **Sunet:** sunet original [DE ALES de Andreea la postare]; nicio melodie propusă. Fără comentariu fixat.
 
 ## EXPERIENȚE PROPUSE (marcaje doar aici; în textele publicate nu apar)
 Produs: Dr. PAWPAW Tinted Peach Pink Balm; semnalat de `creative-director` ca fiind în `knowledge/produse_incercate.md`; eu nu am citit notele ei și nu le-am folosit. Fiecare propoziție la persoana I, scenă imaginată:
 1. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Pe drum, mă uit în jur și tot ce văd e gri.” (slide 2)
-2. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „La pauză, mă uit pe ecran și lumea de acolo e la fel de stinsă.” (slide 2)
-3. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Scot din geantă un tub teracotă.” (slide 3; gestul tubului scos din geantă; propoziția nu s-a schimbat, s-a schimbat doar titlul slide-ului: acum «Un gest mic într-o zi gri.»; a doua frază, «Este singurul lucru cald din toată ziua.», nu e la persoana I)
+2. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „La pauză, mă uit pe telefon și tot ce văd acolo e la fel de stins.” (slide 2)
+3. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Scot din geantă un tub teracotă.” (slide 3; gestul tubului scos din geantă; propoziția nu s-a schimbat, s-a schimbat doar titlul slide-ului: acum «Un gest mic într-o zi gri.»; a doua frază, «E singurul lucru cald din toată ziua.», nu e la persoana I)
 Fără promisiune de rezultat sau de nuanță, fără părere a altora, fără studii sau statistici. Aprobarea campaniei de către Andreea = confirmarea că sunt ale ei.
 
 ## Etichete fapt / interpretare (doar aici, nu în text)
@@ -75,7 +75,7 @@ Fără promisiune de rezultat sau de nuanță, fără părere a altora, fără s
 culoare caldă într-o lume gri; noiembrie ca scenă; gest mic din geantă; tub teracotă; pawpaw = papaya
 
 ## Verificare
-Verificare: parțială (actualizată 12.11 după coperta aleasă și cele 3 observații ale `creative-director`). Texte scrise și verificate de autor; rămân verificările echipei (evaluator-romana, corector-logica, verificator-fapte, paznic-reguli, auditor-copywriting). NEVERIFICAT: faptele de produs sunt [O] «conform surselor» (pagina oficială nu a putut fi accesată de `research`).
+Verificare: parțială (actualizată 12.11 după coperta aleasă, cele 3 observații ale `creative-director` și reparațiile `evaluator-romana` etapa 1: copertă «a șters», ecran 2 «pe telefon… stins», ecran 3 «E singurul», ecran 4 «se poate folosi în mai multe feluri» / «Din ce se scrie despre el…», caption TikTok «din geantă iese un tub teracotă»; calificarea «din ce se scrie» păstrată pentru faptul [O]). Texte scrise și verificate de autor; rămân verificările echipei (evaluator-romana, corector-logica, verificator-fapte, paznic-reguli, auditor-copywriting). NEVERIFICAT: faptele de produs sunt [O] «conform surselor» (pagina oficială nu a putut fi accesată de `research`).
 Memento: verifică dacă descrierea a apărut pe fiecare platformă după postare.
 
 ## Reguli verificate
