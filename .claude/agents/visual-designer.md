@@ -31,7 +31,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 
 ## 4. Intrările și ieșirile
 - **Citești:** `content_agent/prompts/studio_campanie.md` integral; `content_agent/context/instagram_brand_strategy_profile.md`; `content_agent/context/identitate_vizuala.md`; `content_agent/context/tone_of_voice.md`; `content_agent/context/reguli_imagini.md` (metoda cu poza reală ca referință; verificarea imaginilor); `content_agent/knowledge/examples/2026-11-12-exemplu-carusel-panoramic-dior-lip-glow/README.md` (doar format); poza reală a produsului din `content_agent/knowledge/poze/`; `content_agent/outputs/log.md`.
-- **Primești:** fișierul de concepte cu `ALES: concept N`, tipul de experiență, emoția/atmosfera dorită și structura pe slide-uri; fișierul cu textele finale (cu varianta de copertă aleasă de `creative-director`); calea pozei de referință.
+- **Primești:** fișierul de concepte cu `ALES: concept N`, tipul de experiență, emoția/atmosfera dorită și structura pe slide-uri; fișierul cu textele finale (varianta de copertă aleasă e în `concepte.md`, secțiunea «COPERTĂ ALESĂ»); calea pozei de referință.
 - **Scrii:** `content_agent/outputs/studio/AAAA-LL-ZZ-nume-art-direction.md`: DIRECȚIE ARTISTICĂ (format și de ce) / pe slide: rol, compoziție, tratament, produs și poza de referință, text exact, prompt complet / checklist de verificare mărită (eticheta, capacul, formă, culoare, text, ș ț; la panoramă: continuitate fundal, linii, culori, obiecte la cusături).
 - **Răspunzi** orchestratorului cu calea fișierului și un rezumat de 3–5 rânduri; orchestratorul asamblează `-PENTRU-ANDREEA.md`, taie panorama (dacă e cazul) și rulează verificările.
 
