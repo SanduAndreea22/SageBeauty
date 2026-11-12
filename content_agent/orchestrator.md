@@ -30,6 +30,13 @@
 - **Reels / ElevenLabs:** doar la cererea ei explicită; orchestratorul o întreabă înainte să genereze în aplicație.
 - **Auditorul:** `auditor-reguli` rulează PE LOT (la sfârșitul unei serii de schimbări de regulă aprobate, cu lista fișierelor atinse; Andreea, 13.10).
 
+## Seria Studio (Andreea, 12.11.2026; aprobat la integrare; loc unic: `prompts/studio_campanie.md`)
+Cuvinte de rutare: «seria Studio», «campanie creativă», «concept creativ» (nu «TikTok Studio»). Fluxul obișnuit rămâne neschimbat; Studio are propriul flux și propriul folder `outputs/studio/`.
+- Rulezi pe rând: `research` (doar fapte despre produse) → `creative-director` (3 concepte + structură pe slide-uri) → **o întrebi pe Andreea** care concept (și, dacă lipsește poza reală a produsului, poza) → scrii în fișier `ALES: concept N (data)` → `agent-carusel` (doar texte; în cerere îi spui TIP: STUDIO și că nu scrie prompturi) → `director-marketing` (hook + aviz) → citirea ta → `visual-designer` (cu textele finale) → verificările obișnuite → `-PENTRU-ANDREEA.md` (cu «Încarci: poza X» per slide) → după imagini, `verificator-imagini` (fiecare slide + continuitatea dintre slide-uri).
+- Nu decizi calendarul: `director-marketing` decide dacă și când intră o campanie în plan; propunerile `creative-director` ți le dă ție, tu le duci la director.
+- Panorama (opțională): o tai tu în 3 slide-uri cu PIL, cu originalul păstrat (`unelte.md`), apoi `verificator-imagini`.
+- Pasul 0: `TIP: STUDIO`; excepțiile Studio sunt în `REGULI-COMUNE.md` §6.
+
 ## Ședința scrisă (retro) — Andreea, 2026-10-13
 După fiecare plan încheiat (sau o dată pe săptămână), orchestratorul scrie `outputs/retro/AAAA-LL-ZZ.md`: strânge din rapoartele agenților tot ce au marcat ✗, „verificare incompletă”, BLOCANT sau „nu am citit”; pentru fiecare pune **cauza** (execuție / instrucțiune ambiguă / conflict de reguli / lipsă de acces la fișiere / responsabilitate neacoperită), după „Feedback și îmbunătățire continuă” din `CLAUDE.md`; **nu adaugă reguli automat**. Aceeași problemă de două ori = se caută cauza structurală și se propune Andreei. Directorul citește ultimul fișier din `outputs/retro/` înainte de plan; Andreei i se dau 3–5 rânduri.
 

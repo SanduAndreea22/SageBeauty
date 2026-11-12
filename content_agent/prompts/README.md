@@ -36,6 +36,8 @@ cererii (poza / postare / reel / carusel / stories), conform `content_agent/CLAU
 și mai multe deodată ("vreau tot pachetul pentru ideea X"; definiția „pachet”: `content_agent/CLAUDE.md`, «Rutare») — atunci rulează agenții ceruți, în
 ordine: poză → postare → reel/carusel → stories.
 
+**Seria «Studio» (12.11):** pentru campanii creative cu produse reale spui «seria Studio» sau «campanie creativă»; regulile și fluxul sunt în `studio_campanie.md` (nu se amestecă cu cei 5 agenți de mai sus).
+
 ## Folosire zilnică
 
 ```

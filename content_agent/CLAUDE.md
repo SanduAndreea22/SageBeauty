@@ -189,6 +189,7 @@ content_agent/
 │   ├── instagram_reels_prompt.md
 │   ├── instagram_carousel_prompt.md
 │   ├── instagram_stories_prompt.md
+│   ├── studio_campanie.md   ← seria «Studio» (TIP: STUDIO; loc unic al regulilor ei, 12.11)
 │   └── README.md
 └── outputs/                ← continutul final, salvat aici
     ├── log.md              ← evidenta cross-sesiune (nu repeta categorie/unghi)
@@ -197,6 +198,7 @@ content_agent/
     ├── carusele/
     ├── reels/
     ├── stories/
+    ├── studio/            ← seria «Studio» (concepte, art direction, texte, PENTRU-ANDREEA, _verificari/), 12.11
     ├── rapoarte/          ← rapoartele directorului din statistici
     ├── arhiva/            ← briefuri si rapoarte vechi mutate 13.10 (INDEX.md); rapoartele de verificare ale textelor: `outputs/<tip>/_verificari/`
     ├── retro/             ← sedinta scrisa dupa fiecare plan (cauze, nu reguli automate) — 2026-10-13
