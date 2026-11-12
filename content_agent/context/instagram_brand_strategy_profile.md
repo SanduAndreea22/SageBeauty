@@ -41,7 +41,7 @@
 - „umor natural și emoji-uri, dar fără să fie exagerate. 2–3 emoji-uri sunt suficiente când se potrivesc.” (plafon, nu obligație)
 
 ## 7. Identitate vizuală (Andreea, 06.10)
-- „naturală, curată, luminoasă, premium, dar să nu arate ca reclamă.” **Excepție (Andreea, 12.11): seria «Studio» poate avea vizual de campanie; vocea rămâne a ei, produse reale, fotografiile ei ca referință, imagini AI marcate; vezi `prompts/studio_campanie.md`.**
+- „naturală, curată, luminoasă, premium, dar să nu arate ca reclamă.” **Excepție (Andreea, 12.11): seria «Studio» poate avea vizual de campanie; vocea rămâne a ei, produse reale, fotografiile ei ca referință, imagini AI declarate doar prin etichetele native ale platformei; vezi `prompts/studio_campanie.md`.**
 - Direcții (nu paletă obligatorie): „warm nude, powder pink, peach și terracotta”.
 - **Imaginile AI cu fața ei rămân în strategie**; nu face tranziția completă la fotografii reale cu ea. **Precizare (Andreea, 13.10): fotografiile reale cu fața ei NU sunt interzise, doar nu sunt obligatorii; la fel imaginile AI cu fața ei.**
 
@@ -57,7 +57,7 @@
 
 ## 9. Ce nu vrea (Andreea, 06.10)
 - conținut care pare reclamă (excepție doar pentru vizualul seriei «Studio», 12.11: `prompts/studio_campanie.md`); ton corporatist;
-- experiențe sau rezultate inventate care **nu au fost aprobate de Andreea** (și texte artificiale). Precizare (Andreea, 06.10; actualizată 13.10): opiniile dezvoltate din notele ei merg fără marcaj; o experiență sau recenzie nouă pe care nu a spus-o poate fi doar PROPUSĂ, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, și intră în postare numai după aprobarea ei explicită, postare cu postare (Andreea, 21–22.10; excepție permanentă; domeniu și limite: `content_agent/REGULI-COMUNE.md`, sectiunea 1). Prețuri, produse, ce conține produsul, cifre, afirmații medicale și păreri ale altora nu se inventează deloc, nici cu aprobare.
+- experiențe sau rezultate inventate care **nu au fost aprobate de Andreea** (și texte artificiale). Precizare (Andreea, 06.10; actualizată 13.10): opiniile dezvoltate din notele ei merg fără marcaj; o experiență sau recenzie nouă pe care nu a spus-o poate fi doar PROPUSĂ, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, și intră în postare numai după aprobarea ei explicită, postare cu postare (Andreea, 21–22.10; excepție permanentă; domeniu și limite: `content_agent/REGULI-COMUNE.md`, sectiunea 1). Prețuri, produse, ce conține produsul, cifre, afirmații medicale și păreri ale altora nu se inventează deloc, nici cu aprobare. **Excepție (Andreea, 12.11, seria «Studio»):** povești/scenarii/momente imaginare, inclusiv în vocea ei, propuse de agenți și aprobate de ea prin decizia finală (`prompts/studio_campanie.md`); studii clinice/științifice, statistici, afirmații medicale, ingrediente/caracteristici inventate ca fapt și recenzii/citate ale altora rămân interzise; recenzii, citate și opinii inventate, caracteristici sau rezultate de produs, prețuri, cifre și afirmații medicale rămân interzise; vezi `prompts/studio_campanie.md`.
 - postări făcute doar pentru algoritm;
 - before/after senzaționalist;
 - afirmații medicale (Andreea, 22.10: interzise cu totul, nu doar „fără bază”).
