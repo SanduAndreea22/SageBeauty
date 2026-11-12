@@ -1,0 +1,96 @@
+# Studio 1 — «Singura culoare caldă» — TEXTE (2026-11-12)
+Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text (le face `visual-designer`). Coperta o alege `creative-director`.
+
+## Fișa de surse
+- **TIP: STUDIO** (seria Studio, campania 1)
+- **SURSE FOLOSITE (și rolul lor):** `prompts/studio_campanie.md` și `REGULI-COMUNE.md` §6 (regulile seriei); `outputs/studio/2026-11-12-concepte.md` (ALES: concept 1, structura slide-urilor, emoția și atmosfera, etichetarea, experiențele propuse); `outputs/rapoarte/2026-11-12-research-studio-pawpaw.md` (doar faptele, [O] «conform surselor»); textul de pe tub, din raport (A1); `context/tone_of_voice.md`, `limba_romana_beauty.md`, `hashtaguri.md` (voce, limbă, hashtag-uri).
+- **SURSE EXCLUSE:** notele și părerile Andreei (`knowledge/`); recenziile, citatele și opiniile altora (nu intră în text); ingrediente, premii, cifre, hidratare, miros, eczemă, textură, prețuri (NEVERIFICATE sau interzise); descrieri de magazin (nu sunt parafrazate).
+- **EXPERIENTE PROPUSE:** persoana I din slide-urile 2 și 3 (listate mai jos, la «EXPERIENȚE PROPUSE») / nu — aprobarea campaniei de către Andreea = confirmarea; marcajele nu apar în textele publicate.
+- **Nu s-a citit:** `prompts/instagram_carousel_prompt.md`, `context/instagram_brand_strategy_profile.md`, `verificare.md`, `outputs/log.md`, `content_agent/CLAUDE.md` (primit în sesiune; secțiunile cerute nu au fost recitite separat), `context/preferinte.md`, `knowledge/` (exclus la Studio). Vezi «Reguli verificate».
+
+## CARUSEL: «Singura culoare caldă» — MESAJUL PRINCIPAL
+Într-o lume decolorată de noiembrie, culoarea caldă se simte ca o mică alinare. Produs: Dr. PAWPAW Tinted Peach Pink Balm (10 ml). Formulă: experiențială/hibridă (poveste imaginară + o informație scurtă la final).
+
+## VARIANTE TEXT DE COPERTĂ (min. 5; NU aleg eu, alege `creative-director`)
+1. O zi de noiembrie fără nicio culoare.
+2. Noiembrie a luat toată culoarea din zi.
+3. Cerul gri, trotuarul gri, ecranul gri. Ți se pare cunoscut?
+4. În noiembrie, lumea din jur se face gri.
+5. Cât de gri poate fi o zi de noiembrie?
+6. Când tot ce vezi în jur e gri, ce culoare îți lipsește?
+
+## SLIDE-URI (4)
+
+**Slide 1 — COPERTĂ (recunoașterea)**
+- Text pe imagine: *(varianta aleasă de `creative-director` din lista de mai sus; poziție și stil: `visual-designer`)*
+
+**Slide 2 — Scena 1, gri**
+- Titlu: O zi de noiembrie, în trei momente.
+- Text:
+  Dimineața, cerul e gri și geamul e aburit.
+  Pe drum, mă uit în jur și tot ce văd e gri.
+  La pauză, mă uit pe ecran și lumea de acolo e la fel de stinsă.
+
+**Slide 3 — Scena 2, gestul**
+- Titlu: Un singur lucru cald într-o zi gri.
+- Text:
+  Scot din geantă un tub teracotă.
+  Este singurul lucru cald din toată ziua.
+
+**Slide 4 — Informația + întrebarea**
+- Titlu: Dr. PAWPAW Tinted Peach Pink Balm
+- Text:
+  Pe tub scrie „multi-use”, adică pentru mai multe utilizări.
+  Conform surselor, se folosește pe buze și pe obraji.
+  „Pawpaw” este alt nume pentru papaya.
+  Culoarea tubului nu spune cum arată pe piele: nuanța se vede diferit de la o persoană la alta.
+  Ce culoare te încălzește în zilele gri de noiembrie?
+
+## CAPTION INSTAGRAM (o singură frază; nu repetă coperta sau slide-urile, doar întrebarea)
+Povestea de azi are un singur personaj colorat, Dr. PAWPAW Tinted Peach Pink Balm: ce culoare te încălzește pe tine în zilele gri de noiembrie? 🧡
+
+## HASHTAG-URI (5; din seturile existente + numele mărcii; fără hashtag de recenzie)
+#BeautyRomania #MakeupRomania #BeautyCommunity #BeautyDiscoveries #DrPawpaw
+
+## VARIANTA TIKTOK (photo mode, aceleași imagini)
+- **Titlu (max ~60 caractere, 1 emoji, diferit de coperta):** Singura culoare caldă dintr-o zi gri 🧡
+- **Caption (2 propoziții, întrebarea intră în ele):** Într-o zi de noiembrie, un tub teracotă scos din geantă schimbă tot cadrul. Ce culoare te încălzește pe tine când totul e gri?
+- **Hashtag-uri (4):** #BeautyRomania #MakeupRomania #BeautyCommunity #DrPawpaw
+- **Sunet:** sunet original [DE ALES de Andreea la postare]; nicio melodie propusă. Fără comentariu fixat.
+
+## EXPERIENȚE PROPUSE (marcaje doar aici; în textele publicate nu apar)
+Produs: Dr. PAWPAW Tinted Peach Pink Balm; semnalat de `creative-director` ca fiind în `knowledge/produse_incercate.md`; eu nu am citit notele ei și nu le-am folosit. Fiecare propoziție la persoana I, scenă imaginată:
+1. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Pe drum, mă uit în jur și tot ce văd e gri.” (slide 2)
+2. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „La pauză, mă uit pe ecran și lumea de acolo e la fel de stinsă.” (slide 2)
+3. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Scot din geantă un tub teracotă.” (slide 3; gestul tubului scos din geantă)
+Fără promisiune de rezultat sau de nuanță, fără părere a altora, fără studii sau statistici. Aprobarea campaniei de către Andreea = confirmarea că sunt ale ei.
+
+## Etichete fapt / interpretare (doar aici, nu în text)
+- „multi-use”: [FAPT, de pe tub]. Buze și obraji: [O, ≥2 rezumate, «conform surselor»]. Pawpaw = papaya: [O, ≥2].
+- Tub teracotă: [FAPT, poza de referință privită]. Nuanța pe piele: nepromisă.
+- Dimineața/drumul/pauza și gestul din geantă: [INTERPRETARE CREATIVĂ / POVESTE IMAGINARĂ].
+- Nume exact: «Dr. PAWPAW Tinted Peach Pink Balm» (raportul `research`, A1–A2).
+
+## Sfaturi/idei spuse
+culoare caldă într-o lume gri; noiembrie ca scenă; gest mic din geantă; tub teracotă; pawpaw = papaya
+
+## Verificare
+Verificare: parțială. Texte scrise și verificate de autor; rămân verificările echipei (evaluator-romana, corector-logica, verificator-fapte, paznic-reguli, auditor-copywriting). NEVERIFICAT: faptele de produs sunt [O] «conform surselor» (pagina oficială nu a putut fi accesată de `research`).
+Memento: verifică dacă descrierea a apărut pe fiecare platformă după postare.
+
+## Reguli verificate
+- ✓ TIP: STUDIO în Fișa de surse; structura aprobată (4 slide-uri) respectată
+- ✓ Slide 4 = informație scurtă + semnalul onest că nuanța diferă + întrebarea
+- ✓ Min. 5 variante de copertă (6), fără să aleg eu
+- ✓ Fapte despre produs doar: ce scrie pe tub, buze și obraji «conform surselor», pawpaw = papaya
+- ✓ Fără ingrediente, premii, cifre, hidratare, miros, eczemă, recenzii, citate, studii; „99% natural”, „vegan”, „fragrance free” nu apar
+- ✓ Nuanța pe piele nepromisă (slide 4 o spune explicit)
+- ✓ Persoana I doar în experiențele propuse; marcaje doar în secțiunea dedicată
+- ✓ Fără logo, wordmark, slogan, mențiuni AI; nume de produs exact
+- ✓ Caption IG o frază, 1 emoji, nu repetă coperta/slide-urile; hashtag-uri 5, fără hashtag de recenzie
+- ✓ TikTok: titlu ~38 caractere, 1 emoji, diferit de copertă; caption 2 propoziții cu întrebarea; 4 hashtag-uri
+- ✓ Fiecare slide se înțelege singur (titluri complete, fără „el/ele”, fără „Da”)
+- ✓ Nu am scris prompturi de imagine și alt text; nu am întrebat-o pe Andreea
+- ✓ Fără „Urmează…”; fără mențiuni „întrebarea apare și pe copertă”
+- Nu se aplică: argument în 3 propoziții, 4–8 slide-uri, rezumat penultim (excepții Studio), lista frazelor la persoana I cu sursă în `knowledge/` (sursa = aprobarea ei)
+- ✗/limită: «verificare incompletă» pe documentele nenecitite enumerate în Fișa de surse
