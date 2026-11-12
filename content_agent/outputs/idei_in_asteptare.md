@@ -225,3 +225,9 @@ Andreea a trimis 5 imagini AI personale (2 colaje tip vision board în stil ilus
 
 ## 10.11 (Andreea): «Dimineața mea: 30 de minute, 1–2 pentru skincare» — pusă în așteptare
 Draft complet (5 slide-uri, EXPERIENȚĂ) în `outputs/carusele/2026-11-13-dimineata-mea.md` + `...-PENTRU-ANDREEA.md` + brief `outputs/briefuri/2026-11-09-item-vi13-dimineata-mea.md`; blocat de cifrele din nota 24.09 (30 / ~20 / 1–2, nu se adună; ~8–10 minute fără nume) și de propoziția A neaprobată. Vi 13.11 a fost înlocuit de «Rutina de dimineață» (educațională, de bază), la cererea ei 10.11. Reluare doar la cererea ei, cu cifre actualizate de ea.
+
+## 12.11 (Andreea): carusel PANORAMIC pentru SageBeauty (după exemplul Dior Lip Glow) — idee pentru planul de după 17.11
+Ea a confirmat că exemplul e «Pentru sagebeauty». Referință: `knowledge/examples/2026-11-12-exemplu-carusel-panoramic-dior-lip-glow/` (3 panouri dintr-o panoramă continuă; produs + frază / prim-plan + 3 beneficii / întrebare cu răspunsuri gata). Legătură cu raportul retenție/follow (`outputs/rapoarte/2026-11-12-retentie-si-follow.md`): test pentru «derulare» și comentarii.
+- **Condiții (nimic scris, nimic pornit):** intră în plan doar cu «da» de la ea; produse REALE ale ei pe imagini (regula nouă din planul următor); tip de conținut de stabilit (EXPERIENȚĂ/MIXT/EDUCAȚIONAL), text doar din surse permise, fără copiat textele Dior.
+- **Risc tehnic de testat:** o panoramă 3× lățime generată într-o singură imagine în ChatGPT, tăiată în 3 slide-uri; textul de la «cusături» și continuitatea fundalului; verificare mărită slide cu slide (exemplul primit are 3 încercări diferite).
+- **De ales de ea la planul nou:** ce produs/temă (un singur produs real, puțin text).

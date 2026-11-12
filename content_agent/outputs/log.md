@@ -157,3 +157,5 @@ Evidenta a ce s-a generat deja, ca regula de nerepetare din `context/content_str
 > **12.11, research profil și follow gata:** `outputs/rapoarte/2026-11-12-research-profil-si-follow.md` (fără benchmarkuri oficiale; link în bio TikTok cere 1.000+ urmăritori sau cont Business; fixate TikTok până la 3, neconfirmat oficial; de verificat de Andreea în aplicație).
 
 > **12.11, Andreea trimite exemplu de carusel panoramic «Dior Addict Lip Glow»** (4 imagini, fără mesaj de intenție): salvat în `knowledge/examples/2026-11-12-exemplu-carusel-panoramic-dior-lip-glow/` (README). Intenția: o întreb.
+
+> **12.11, Andreea: carusel panoramic «Pentru sagebeauty»:** notat în `outputs/idei_in_asteptare.md` pentru planul de după 17.11 (nimic scris; fără plan modificat).
