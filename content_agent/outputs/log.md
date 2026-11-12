@@ -141,3 +141,5 @@ Evidenta a ce s-a generat deja, ca regula de nerepetare din `context/content_str
 > **12.11, Andreea trimite 5 capturi (carusel «Skip vs Stay», @camilaatunoni), fără mesaj:** salvate în `knowledge/examples/2026-11-12-exemplu-skip-vs-stay-camilaatunoni/` (README cu descrierea). Intenția ei: neconfirmată, o întreb.
 
 > **12.11, raport director «retenție și follow»:** `outputs/rapoarte/2026-11-12-retentie-si-follow.md` (propuneri pentru planul de după 17.11; așteaptă da/nu de la Andreea pe propunerile 2 și 4 + capturi de profil).
+
+> **12.11, Andreea trimite 3 capturi ale grilei Instagram (18:25–18:26)** pentru raportul retenție/follow: salvate în `knowledge/profil/` (README cu cifrele). Încă lipsesc: bio, număr urmăritori, profil TikTok, TikTok Studio 28 zile.
