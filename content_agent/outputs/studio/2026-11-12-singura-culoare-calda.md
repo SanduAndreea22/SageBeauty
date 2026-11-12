@@ -74,7 +74,7 @@ Fără promisiune de rezultat sau de nuanță, fără părere a altora, fără s
 culoare caldă într-o lume gri; noiembrie ca scenă; gest mic din geantă; tub teracotă; multi-use
 
 ## Verificare
-Verificare: parțială (actualizată 12.11 după decizia `creative-director` din «DECIZII DUPĂ VERIFICARE LOGICĂ»: ecran 4 în cinci rânduri (titlu + patru), rândul «pawpaw» scos, «multi-use» și buze/obraji pe rânduri separate (buze/obraji [O], «se spune că», neatribuit tubului), nuanța legată de numele produsului, întrebare finală «Ce culoare alegi când ziua e gri?»; descrierea IG și caption-ul TikTok rescrise, fără persoana I, o singură direcție de întrebare; propoziția IG la persoana I scoasă din EXPERIENȚE PROPUSE; titlul TikTok neschimbat). Fără fapte noi. Texte scrise și verificate de autor; rămân verificările echipei (evaluator-romana, corector-logica, verificator-fapte, paznic-reguli, auditor-copywriting). NEVERIFICAT: faptele de produs sunt [O] «conform surselor» (pagina oficială nu a putut fi accesată de `research`).
+Verificare: parțială (reparat 12.11 după paznic-reguli și verificator-fapte: descriere IG într-o singură frază, caption TikTok și ecran 4 refăcute exact cum s-a cerut; actualizată anterior 12.11 după decizia `creative-director` din «DECIZII DUPĂ VERIFICARE LOGICĂ»: ecran 4 în cinci rânduri (titlu + patru), rândul «pawpaw» scos, «multi-use» și buze/obraji pe rânduri separate (buze/obraji [O], «se spune că», neatribuit tubului), nuanța legată de numele produsului, întrebare finală «Ce culoare alegi când ziua e gri?»; descrierea IG și caption-ul TikTok rescrise, fără persoana I, o singură direcție de întrebare; propoziția IG la persoana I scoasă din EXPERIENȚE PROPUSE; titlul TikTok neschimbat). Fără fapte noi. Texte scrise și verificate de autor; rămân verificările echipei (evaluator-romana, corector-logica, verificator-fapte, paznic-reguli, auditor-copywriting). NEVERIFICAT: faptele de produs sunt [O] «conform surselor» (pagina oficială nu a putut fi accesată de `research`).
 Memento: verifică dacă descrierea a apărut pe fiecare platformă după postare.
 
 ## Reguli verificate
@@ -83,12 +83,13 @@ Memento: verifică dacă descrierea a apărut pe fiecare platformă după postar
 - ✓ Min. 5 variante de copertă (6), fără să aleg eu
 - ✓ Fapte despre produs doar: ce scrie pe tub, buze și obraji «conform surselor» (rândul «pawpaw» a fost scos)
 - ✓ Fără ingrediente, premii, cifre, hidratare, miros, eczemă, recenzii, citate, studii; „99% natural”, „vegan”, „fragrance free” nu apar
-- ✓ Nuanța pe piele nepromisă (slide 4: „pe piele nuanța iese diferit la fiecare”)
+- ✓ Nuanța pe piele nepromisă (slide 4: „pe piele nuanța iese diferit de la o persoană la alta”)
 - ✓ Persoana I doar în scenele imaginate din EXPERIENȚE PROPUSE (slide 2 și 3); marcaje doar în secțiunea dedicată; descrierea IG și TikTok fără persoana I
 - ✓ Fără logo, wordmark, slogan, mențiuni AI; nume de produs exact
 - ✓ Coperta (slide 1) = varianta aleasă de `creative-director` (12.11), inserată ca text pe imagine
 - ✓ Slide 3: titlul și prima frază nu se mai repetă (titlu «Un gest mic într-o zi gri.»); gestul și emoția păstrate; fără ingrediente/promisiuni
-- ✓ Descriere IG: o propoziție + întrebare scurtă, 1 emoji, fără persoana I, fără numele produsului, nu repetă coperta/slide-urile/caption-ul TikTok (GRESELI 22); hashtag-uri 5, fără hashtag de recenzie
+- ✓ Reparație 12.11 după `paznic-reguli` (NERESPECTAT) și `verificator-fapte`: descrierea IG = O SINGURĂ frază (GRESELI 22 / tone_of_voice «Caption IG»), fără «ia culorile cu ea»; caption TikTok «tub de culoare teracotă»; ecran 4 «diferit de la o persoană la alta»; nimic altceva schimbat. Varianta finală de copertă: «Noiembrie a șters toată culoarea din zi.» (reparație după `evaluator-romana` etapa 1; `creative-director` informat). Reverificare de către agenții respectivi: în așteptare.
+- ✓ Descriere IG: o singură frază (cu întrebarea în ea), 1 emoji, fără persoana I, fără numele produsului, nu repetă coperta/slide-urile/caption-ul TikTok (GRESELI 22); hashtag-uri 5, fără hashtag de recenzie
 - ✓ TikTok: titlu neschimbat (~38 caractere, 1 emoji, diferit de copertă); caption 2 propoziții cu întrebarea, fără persoana I și fără efect atribuit produsului; 4 hashtag-uri
 - ✓ O singură direcție de întrebare în pachet (ce culoare alegi când ziua e gri)
 - ✓ Ecran 4: buze/obraji nu sunt atribuite tubului («se spune că», [O]); «multi-use» = doar ce scrie pe tub; nuanța pe piele nepromisă
