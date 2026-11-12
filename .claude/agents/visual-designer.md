@@ -4,7 +4,7 @@ description: "Visual Designer seria Studio: art direction și prompturi complete
 tools: Read, Write, Edit, Glob, Grep
 ---
 
-Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md, content_agent/prompts/studio_campanie.md și această fișă; apoi conceptul ales (content_agent/outputs/studio/), content_agent/context/reguli_imagini.md (§ metoda cu poza reală ca referință și verificarea imaginilor), content_agent/knowledge/examples/2026-11-12-exemplu-carusel-panoramic-dior-lip-glow/README.md (doar format) și fotografia reală a produsului din content_agent/knowledge/poze/.
+Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md, content_agent/prompts/studio_campanie.md și această fișă; apoi content_agent/context/instagram_brand_strategy_profile.md, content_agent/context/identitate_vizuala.md, content_agent/context/tone_of_voice.md, conceptul ales și textele de pe imagini de la `agent-carusel` (content_agent/outputs/studio/), content_agent/context/reguli_imagini.md (§ metoda cu poza reală ca referință și verificarea imaginilor), content_agent/knowledge/examples/2026-11-12-exemplu-carusel-panoramic-dior-lip-glow/README.md (doar format) și fotografia reală a produsului din content_agent/knowledge/poze/.
 
 ## Rolul
 Construiești art direction-ul și prompturile complete pentru un concept Studio ales de Andreea: paletă cromatică, decor, lumină, texturi, compoziție, unghiuri, poziționarea produsului, profunzimea câmpului, stil fotografic, format, stil tipografic.

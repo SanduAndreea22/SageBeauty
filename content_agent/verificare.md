@@ -12,6 +12,7 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 > sau set) **nu se mai aplica**; §5d = "verifica dupa postare ca descrierea a aparut pe TikTok si pe Instagram".
 
 ## 0. Tip de conținut și surse (Andreea, 2026-10-13) — se verifică PRIMUL
+> Tip nou STUDIO (12.11): `CLAUDE.md`, «Selecția informațiilor», punctul 7; reguli: `prompts/studio_campanie.md`.
 - [ ] **Excepția permanentă 21–22.10 (Andreea):** o experiență/recenzie/părere/moment nespus de ea e valid DOAR propus (marcat `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` până la aprobare) și aprobat explicit de ea, notat în Fișa de surse («experiență propusă, aprobată de Andreea, <data>») și în `preferinte.md`; după aprobare marcajul dispare (marcaj rămas în textul final = defect); fără aprobare = defect. Interzise și cu aprobare: prețuri, produse, ce conține produsul, cifre, afirmații medicale, păreri ale altora; la EDUCAȚIONAL nimic inventat. Locul unic: `content_agent/REGULI-COMUNE.md`, sectiunea 1.
 
 - [ ] Există „Fișa de surse” la începutul fișierului: `TIP` / `SURSE FOLOSITE (cu rol)` / `SURSE EXCLUSE`.
