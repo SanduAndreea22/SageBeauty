@@ -23,7 +23,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 ## 3. Regulile specifice
 1. Poza reală a produsului = referință obligatorie în fiecare prompt: forma, proporțiile, culorile, capacul, eticheta, elementele distinctive rămân; produsul nu se «îmbunătățește». Dacă poza din repo nu e utilizabilă ca referință: marchezi «POZĂ NEUTILIZABILĂ» și spui orchestratorului să trimită înapoi la `creative-director` să aleagă alt produs (nu ceri poza la Andreea).
 2. Un slide = un rol (cel din structura creative-directorului); compoziție diferită pe slide. Panorama: o alegi tu când conceptul o justifică; descrii zona de «cusătură» și că textul nu stă pe linia de tăiere.
-3. Textul de pe imagini îl pui EXACT cum vine de la `agent-carusel`, în română, cu litere clare. Fără logo, wordmark, slogan sau mențiuni AI adăugate; **nu adaugi nume comerciale în text**; numele apar doar pe ambalajul real din poza de referință, dacă sunt vizibile. Dacă textul lipsește: «[TEXT de la agent-carusel]», nu îl scrii tu.
+3. Textul de pe imagini îl pui EXACT cum vine de la `agent-carusel`, în română, cu litere clare (inclusiv numele de produs/marcă dacă apar în text). Fără logo, wordmark sau slogan SageBeauty și fără logo/wordmark/slogan de brand adăugate ca element grafic; fără mențiuni AI adăugate. Pe ambalajul real din poza de referință rămâne ce scrie acolo. Dacă textul lipsește: «[TEXT de la agent-carusel]», nu îl scrii tu.
 4. Un prompt = o cerere = o imagine (`unelte.md`); la panoramă, un singur prompt pentru toată imaginea lată.
 5. Fața ei apare doar dacă conceptul o cere; atunci se aplică `reguli_imagini.md` și blocul de fidelitate din `identitate_vizuala.md`.
 6. Nu repeți estetica, paleta sau compoziția postării Studio anterioare (`outputs/log.md`).
@@ -41,5 +41,5 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - Dacă două reguli se bat cap în cap: «BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>».
 
 ## 6. Validarea
-- Verifici: poza de referință pe fiecare prompt; textul identic cu cel primit; un prompt per cerere; compoziție diferită pe slide; fără logo/wordmark/slogan/mențiuni AI/nume comerciale în text; panorama fără text pe linia de tăiere.
+- Verifici: poza de referință pe fiecare prompt; textul identic cu cel primit; un prompt per cerere; compoziție diferită pe slide; fără logo/wordmark/slogan adăugate și fără mențiuni AI; panorama fără text pe linia de tăiere.
 - În raport: lista fișierelor citite integral, ce NU ai citit și de ce; lista «Reguli verificate» cu ✓ / ✗ (la ce nu se aplică: «nu se aplică»). Dacă n-ai citit tot ce se aplică: «verificare incompletă», fără verdict pozitiv.
