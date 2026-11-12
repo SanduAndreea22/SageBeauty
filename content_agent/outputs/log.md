@@ -146,4 +146,4 @@ Evidenta a ce s-a generat deja, ca regula de nerepetare din `context/content_str
 
 > **12.11, captură sus profil Instagram (18:28):** 842 urmăritori, 46 postări, 4,4K vizualizări/30 zile; bio «Testez machiaj și skincare și îți spun sincer ce merită… Notele complete pe Glow Diary». Salvat în `knowledge/profil/`. Încă lipsesc: profil TikTok, TikTok Studio 28 zile.
 
-> **12.11, TikTok Studio 28 zile (14.10–10.11), capturi Andreea 18:32–18:33:** 10,1K vizualizări, 70 vizite profil (~0,7
+> **12.11, TikTok Studio 28 zile (14.10–10.11), capturi Andreea 18:32–18:33:** 10,1K vizualizări, 70 vizite profil (~0,7%, 330 aprecieri, 6 comentarii, 6 distribuiri; 92,9% Pentru tine, 0% Urmărești; căutări: sprâncene, lip combo, skincare înainte de makeup ten mixt; top: pudră liberă/compactă 910, bronzer vs contur 894, primer 689. Salvate în `knowledge/profil/`.
