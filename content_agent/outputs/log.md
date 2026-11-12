@@ -159,3 +159,5 @@ Evidenta a ce s-a generat deja, ca regula de nerepetare din `context/content_str
 > **12.11, Andreea trimite exemplu de carusel panoramic «Dior Addict Lip Glow»** (4 imagini, fără mesaj de intenție): salvat în `knowledge/examples/2026-11-12-exemplu-carusel-panoramic-dior-lip-glow/` (README). Intenția: o întreb.
 
 > **12.11, Andreea: carusel panoramic «Pentru sagebeauty»:** notat în `outputs/idei_in_asteptare.md` pentru planul de după 17.11 (nimic scris; fără plan modificat).
+
+> **12.11, Andreea cere «altfel de postări» (Beauty Creative Studio: campanii de produse reale, estetică editorială/luxury):** brief salvat în `knowledge/examples/2026-11-12-brief-beauty-creative-studio.md`, cu conflictele de reguli (profil «nu ca reclamă», ton prietenă, imagini cu produse reale). Așteaptă decizia ei înainte de orice agent nou.
