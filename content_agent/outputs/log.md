@@ -149,3 +149,5 @@ Evidenta a ce s-a generat deja, ca regula de nerepetare din `context/content_str
 > **12.11, TikTok Studio 28 zile (14.10–10.11), capturi Andreea 18:32–18:33:** 10,1K vizualizări, 70 vizite profil (~0,7%, 330 aprecieri, 6 comentarii, 6 distribuiri; 92,9% Pentru tine, 0% Urmărești; căutări: sprâncene, lip combo, skincare înainte de makeup ten mixt; top: pudră liberă/compactă 910, bronzer vs contur 894, primer 689. Salvate în `knowledge/profil/`.
 
 > **12.11, profil TikTok (capturi Andreea 18:34):** 922 urmăritori, 20 urmărește, 2.130 aprecieri; bio «Machiaj testat pe bune, fără sponsorizări 💄 / IG: andreea.sandu22»; fără link Glow Diary, fără postări fixate vizibile; top vizualizări: Fondul tău dispare 2.783, O notă mică 1.368, 4 combinații 1.192, Prea scump 1.100, BelleBox 1.045. Salvate în `knowledge/profil/` (README).
+
+> **12.11, TikTok Studio, tab Urmăritori (capturi Andreea 18:36–18:37):** 922 total, **+7 net pe 28 zile**; urmăritori **83% bărbați / 16% femei**; cel mai activ moment (ultimele 7 zile): 11.11 la 00:00 (187 urmăritori). Pe 11.11 nu s-a postat. Salvate în `knowledge/profil/`.
