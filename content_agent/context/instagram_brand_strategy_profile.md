@@ -41,7 +41,7 @@
 - „umor natural și emoji-uri, dar fără să fie exagerate. 2–3 emoji-uri sunt suficiente când se potrivesc.” (plafon, nu obligație)
 
 ## 7. Identitate vizuală (Andreea, 06.10)
-- „naturală, curată, luminoasă, premium, dar să nu arate ca reclamă.” **Excepție (Andreea, 12.11): seria «Studio» poate avea vizual de campanie; vocea rămâne a ei, produse reale, fotografiile ei ca referință, imagini AI marcate; vezi `prompts/studio_campanie.md`.**
+- „naturală, curată, luminoasă, premium, dar să nu arate ca reclamă.” **Excepție (Andreea, 12.11): seria «Studio» poate avea vizual de campanie; vocea rămâne a ei, produse reale, fotografiile ei ca referință, imagini AI declarate doar prin etichetele native ale platformei; vezi `prompts/studio_campanie.md`.**
 - Direcții (nu paletă obligatorie): „warm nude, powder pink, peach și terracotta”.
 - **Imaginile AI cu fața ei rămân în strategie**; nu face tranziția completă la fotografii reale cu ea. **Precizare (Andreea, 13.10): fotografiile reale cu fața ei NU sunt interzise, doar nu sunt obligatorii; la fel imaginile AI cu fața ei.**
 
