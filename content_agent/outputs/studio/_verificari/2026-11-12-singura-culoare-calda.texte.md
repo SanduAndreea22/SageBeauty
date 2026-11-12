@@ -18,7 +18,7 @@ E singura culoare caldă din toată ziua.
 Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm.
 Pe tub scrie „multi-use”, adică îl poți folosi în mai multe feluri.
 Se spune că merge și pe buze, și pe obraji.
-Tubul e teracotă, numele spune Peach Pink, iar pe piele nuanța iese diferit de la o persoană la alta.
+Tubul e teracotă, deși numele spune Peach Pink, iar pe piele nuanța poate ieși diferit de la o persoană la alta.
 Ce culoare alegi când ziua e gri?
 
 ## Instagram — descriere
@@ -28,10 +28,10 @@ Lumina de noiembrie pleacă devreme: ce culoare alegi când ziua e gri? 🧡
 #BeautyRomania #MakeupRomania #BeautyCommunity #BeautyDiscoveries #DrPawpaw
 
 ## TikTok — titlu
-Singura culoare caldă dintr-o zi gri 🧡
+O zi gri și un tub teracotă 🧡
 
 ## TikTok — caption
-Trei momente gri și un singur tub de culoare teracotă. Ce culoare alegi tu când ziua e gri?
+Noiembrie vine cu zile scurte și seri lungi. Ce culoare alegi când ziua e gri?
 
 ## TikTok — hashtag-uri
 #BeautyRomania #MakeupRomania #BeautyCommunity #DrPawpaw
