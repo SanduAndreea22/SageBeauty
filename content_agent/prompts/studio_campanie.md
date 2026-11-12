@@ -18,6 +18,9 @@ Un tip NOU de conținut: **STUDIO** = concept creativ de produs, 3–5 slide-uri
 9. **Concepte neașteptate (Andreea, 12.11):** agentul poate și trebuie să propună și concepte COMPLET neașteptate, nu doar să reproducă estetica brandurilor premium (ex. un produs într-un context neașteptat, o poveste vizuală neobișnuită, un format surprinzător, umor, joc, contrast). La fiecare rundă de 3 concepte, **cel puțin unul** iese din estetica «luxury/editorială». Limitele rămân aceleași: produs real, poza ei ca referință, fără ambalaj sau beneficii inventate, vocea ei, imagini AI marcate; neașteptatul e în idee și în vizual, nu în fapte.
 10. **Proactivitate controlată:** `creative-director` propune concepte, combinații de produse și idei de serii DOAR ca propuneri către orchestrator (→ `director-marketing`, care decide planul); nu intră nimic în plan fără «da» de la Andreea.
 
+## Format (decizia Andreei, 12.11)
+Postarea Studio e un **carusel, făcut ca celelalte carusele ale noastre** (Instagram carusel + TikTok photo mode, un prompt = o imagine, același pachet de postare), NU o postare «grid» de profil (imagine tăiată în 3 postări separate lângă ele pe profil). Panorama (mai jos) rămâne doar un procedeu vizual în interiorul caruselului: slide-uri care continuă unul din altul la swipe.
+
 ## Panorama (aprobată de Andreea, 12.11, ca excepție pentru TIP: STUDIO)
 Se folosește doar când conceptul o justifică; nu e obligatorie. Fluxul obișnuit SageBeauty rămâne 4:5. Andreea generează O SINGURĂ imagine lată (3 panouri 4:5 lipite = raport 12:5; un prompt = o cerere = o imagine); orchestratorul o taie în 3 slide-uri 4:5 cu PIL (originalul se păstrează; `unelte.md`); textul nu stă pe linia de tăiere. `verificator-imagini` verifică fiecare slide mărit ȘI continuitatea dintre slide-uri.
 
