@@ -143,3 +143,5 @@ Evidenta a ce s-a generat deja, ca regula de nerepetare din `context/content_str
 > **12.11, raport director «retenție și follow»:** `outputs/rapoarte/2026-11-12-retentie-si-follow.md` (propuneri pentru planul de după 17.11; așteaptă da/nu de la Andreea pe propunerile 2 și 4 + capturi de profil).
 
 > **12.11, Andreea trimite 3 capturi ale grilei Instagram (18:25–18:26)** pentru raportul retenție/follow: salvate în `knowledge/profil/` (README cu cifrele). Încă lipsesc: bio, număr urmăritori, profil TikTok, TikTok Studio 28 zile.
+
+> **12.11, captură sus profil Instagram (18:28):** 842 urmăritori, 46 postări, 4,4K vizualizări/30 zile; bio «Testez machiaj și skincare și îți spun sincer ce merită… Notele complete pe Glow Diary». Salvat în `knowledge/profil/`. Încă lipsesc: profil TikTok, TikTok Studio 28 zile.
