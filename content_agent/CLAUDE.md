@@ -35,7 +35,7 @@ Cinci tipuri de continut, fiecare cu propriul agent in `prompts/`:
 
 ## Rutare — obligatoriu
 
-Daca cererea Andreei numeste explicit unul dintre cele cinci ("prompt de poza", "postare", "reel",
+**Seria «Studio» (Andreea, 12.11.2026): «campanie»/«studio»/«concept creativ» → regulile și fluxul din `prompts/studio_campanie.md` (agenții `creative-director` și `visual-designer`; `research`, `agent-carusel` și verificările existente; loc unic).** Daca cererea Andreei numeste explicit unul dintre cele cinci ("prompt de poza", "postare", "reel",
 "carusel", "stories"/"story"), foloseste direct agentul corespunzator. Daca cere mai multe deodata ("vreau tot pachetul
 pentru X"), ruleaza-le pe toate cele cerute (**"pachet" = poza + postare/carusel; reel si stories doar daca sunt numite explicit**, profil + decizia 2026-09-27), in ordine: **poza → postare → reel/carusel → stories** (postarea
 se poate referi la poza generata la primul pas; stories se fac mereu ultimele, din continutul deja
@@ -133,6 +133,7 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 | Nerepetarea ideilor/sfaturilor (ultimele 7 postari) | `CLAUDE.md` („Reguli de continut”) |
 | Retusul local al unei litere pe imagine | `context/reguli_imagini.md` §4 |
 | Experienta/recenzia propusa si aprobata (exceptie permanenta) | `REGULI-COMUNE.md`, sectiunea 1 |
+| Seria «Studio»: campanii creative cu produse reale (vizual de campanie; vocea ei; marcare AI; poza ei ca referinta; 1/saptamana in proba) | `prompts/studio_campanie.md` (12.11) |
 
 Profilul strategic castiga si fata de locul unic (vezi „Prioritate la conflict”).
 
