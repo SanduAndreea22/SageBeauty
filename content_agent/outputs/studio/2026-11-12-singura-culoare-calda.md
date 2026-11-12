@@ -40,20 +40,20 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
 **Slide 4 — Informația + întrebarea**
 - Titlu: Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm.
 - Text:
-  Pe tub scrie „multi-use”, adică se poate folosi în mai multe feluri; se spune că și pe buze, și pe obraji.
-  „Pawpaw” din numele mărcii e alt cuvânt pentru papaya, în Australia și în Marea Britanie.
-  Tubul e teracotă, iar numele spune Peach Pink: pe piele, nuanța se vede diferit de la o persoană la alta.
-  Ce culoare te încălzește în zilele gri de noiembrie?
+  Pe tub scrie „multi-use”, adică îl poți folosi în mai multe feluri.
+  Se spune că merge și pe buze, și pe obraji.
+  Tubul e teracotă, numele spune Peach Pink, iar pe piele nuanța iese diferit la fiecare.
+  Ce culoare alegi când ziua e gri?
 
-## CAPTION INSTAGRAM (o singură propoziție de descriere + întrebarea scurtă; nu repetă coperta, slide-urile sau numele produsului)
-Într-o zi gri, mă uit în geantă după ceva mic și cald. Tu ce cauți? 🧡
+## DESCRIERE INSTAGRAM (o propoziție de descriere + întrebarea scurtă; nu repetă coperta, slide-urile sau numele produsului)
+Lumina de noiembrie pleacă devreme și ia culorile cu ea. Ce culoare alegi când ziua e gri? 🧡
 
 ## HASHTAG-URI (5; din seturile existente + numele mărcii; fără hashtag de recenzie)
 #BeautyRomania #MakeupRomania #BeautyCommunity #BeautyDiscoveries #DrPawpaw
 
 ## VARIANTA TIKTOK (photo mode, aceleași imagini)
 - **Titlu (max ~60 caractere, 1 emoji, diferit de coperta):** Singura culoare caldă dintr-o zi gri 🧡
-- **Caption (2 propoziții, întrebarea intră în ele):** Trei momente gri și un singur tub teracotă în geantă. Tu ce ai la îndemână când ziua e gri?
+- **Caption (2 propoziții, întrebarea intră în ele):** Trei momente gri și un singur tub teracotă. Ce culoare alegi tu când ziua e gri?
 - **Hashtag-uri (4):** #BeautyRomania #MakeupRomania #BeautyCommunity #DrPawpaw
 - **Sunet:** sunet original [DE ALES de Andreea la postare]; nicio melodie propusă. Fără comentariu fixat.
 

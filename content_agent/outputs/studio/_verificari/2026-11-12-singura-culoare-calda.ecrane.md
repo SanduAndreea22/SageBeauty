@@ -16,7 +16,7 @@ E singura culoare caldă din toată ziua.
 
 ## Ecran 4
 Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm.
-Pe tub scrie „multi-use”, adică se poate folosi în mai multe feluri; se spune că și pe buze, și pe obraji.
-„Pawpaw” din numele mărcii e alt cuvânt pentru papaya, în Australia și în Marea Britanie.
-Tubul e teracotă, iar numele spune Peach Pink: pe piele, nuanța se vede diferit de la o persoană la alta.
-Ce culoare te încălzește în zilele gri de noiembrie?
+Pe tub scrie „multi-use”, adică îl poți folosi în mai multe feluri.
+Se spune că merge și pe buze, și pe obraji.
+Tubul e teracotă, numele spune Peach Pink, iar pe piele nuanța iese diferit la fiecare.
+Ce culoare alegi când ziua e gri?
