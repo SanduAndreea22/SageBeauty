@@ -42,7 +42,7 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
 - Text:
   Pe tub scrie „multi-use”, adică îl poți folosi în mai multe feluri.
   Se spune că merge și pe buze, și pe obraji.
-  Tubul e teracotă, numele spune Peach Pink, iar pe piele nuanța iese diferit de la o persoană la alta.
+  Tubul e teracotă, deși numele spune Peach Pink, iar pe piele nuanța poate ieși diferit de la o persoană la alta.
   Ce culoare alegi când ziua e gri?
 
 ## DESCRIERE INSTAGRAM (O SINGURĂ frază, cu întrebarea în ea; Studio nu e recenzie; nu repetă coperta, slide-urile sau numele produsului)
@@ -52,8 +52,8 @@ Lumina de noiembrie pleacă devreme: ce culoare alegi când ziua e gri? 🧡
 #BeautyRomania #MakeupRomania #BeautyCommunity #BeautyDiscoveries #DrPawpaw
 
 ## VARIANTA TIKTOK (photo mode, aceleași imagini)
-- **Titlu (max ~60 caractere, 1 emoji, diferit de coperta):** Singura culoare caldă dintr-o zi gri 🧡
-- **Caption (2 propoziții, întrebarea intră în ele):** Trei momente gri și un singur tub de culoare teracotă. Ce culoare alegi tu când ziua e gri?
+- **Titlu (max ~60 caractere, 1 emoji, diferit de coperta):** O zi gri și un tub teracotă 🧡
+- **Caption (2 propoziții, întrebarea intră în ele):** Noiembrie vine cu zile scurte și seri lungi. Ce culoare alegi când ziua e gri?
 - **Hashtag-uri (4):** #BeautyRomania #MakeupRomania #BeautyCommunity #DrPawpaw
 - **Sunet:** sunet original [DE ALES de Andreea la postare]; nicio melodie propusă. Fără comentariu fixat.
 
@@ -74,7 +74,7 @@ Fără promisiune de rezultat sau de nuanță, fără părere a altora, fără s
 culoare caldă într-o lume gri; noiembrie ca scenă; gest mic din geantă; tub teracotă; multi-use
 
 ## Verificare
-Verificare: parțială (reparat 12.11 după paznic-reguli și verificator-fapte: descriere IG într-o singură frază, caption TikTok și ecran 4 refăcute exact cum s-a cerut; actualizată anterior 12.11 după decizia `creative-director` din «DECIZII DUPĂ VERIFICARE LOGICĂ»: ecran 4 în cinci rânduri (titlu + patru), rândul «pawpaw» scos, «multi-use» și buze/obraji pe rânduri separate (buze/obraji [O], «se spune că», neatribuit tubului), nuanța legată de numele produsului, întrebare finală «Ce culoare alegi când ziua e gri?»; descrierea IG și caption-ul TikTok rescrise, fără persoana I, o singură direcție de întrebare; propoziția IG la persoana I scoasă din EXPERIENȚE PROPUSE; titlul TikTok neschimbat). Fără fapte noi. Texte scrise și verificate de autor; rămân verificările echipei (evaluator-romana, corector-logica, verificator-fapte, paznic-reguli, auditor-copywriting). NEVERIFICAT: faptele de produs sunt [O] «conform surselor» (pagina oficială nu a putut fi accesată de `research`).
+Verificare: parțială (aplicat 12.11 decizia `creative-director` «DECIZII DUPĂ AUDITOR»: ecran 4 rândul 4 «Tubul e teracotă, deși numele spune Peach Pink, iar pe piele nuanța poate ieși diferit de la o persoană la alta.», titlu TikTok «O zi gri și un tub teracotă 🧡», caption TikTok «Noiembrie vine cu zile scurte și seri lungi. Ce culoare alegi când ziua e gri?»; descrierea IG neschimbată; restul neschimbat; reparat anterior 12.11 după paznic-reguli și verificator-fapte: descriere IG într-o singură frază, caption TikTok și ecran 4 refăcute exact cum s-a cerut; actualizată anterior 12.11 după decizia `creative-director` din «DECIZII DUPĂ VERIFICARE LOGICĂ»: ecran 4 în cinci rânduri (titlu + patru), rândul «pawpaw» scos, «multi-use» și buze/obraji pe rânduri separate (buze/obraji [O], «se spune că», neatribuit tubului), nuanța legată de numele produsului, întrebare finală «Ce culoare alegi când ziua e gri?»; descrierea IG și caption-ul TikTok rescrise, fără persoana I, o singură direcție de întrebare; propoziția IG la persoana I scoasă din EXPERIENȚE PROPUSE; titlul TikTok neschimbat). Fără fapte noi. Texte scrise și verificate de autor; rămân verificările echipei (evaluator-romana, corector-logica, verificator-fapte, paznic-reguli, auditor-copywriting). NEVERIFICAT: faptele de produs sunt [O] «conform surselor» (pagina oficială nu a putut fi accesată de `research`).
 Memento: verifică dacă descrierea a apărut pe fiecare platformă după postare.
 
 ## Reguli verificate
@@ -90,7 +90,8 @@ Memento: verifică dacă descrierea a apărut pe fiecare platformă după postar
 - ✓ Slide 3: titlul și prima frază nu se mai repetă (titlu «Un gest mic într-o zi gri.»); gestul și emoția păstrate; fără ingrediente/promisiuni
 - ✓ Reparație 12.11 după `paznic-reguli` (NERESPECTAT) și `verificator-fapte`: descrierea IG = O SINGURĂ frază (GRESELI 22 / tone_of_voice «Caption IG»), fără «ia culorile cu ea»; caption TikTok «tub de culoare teracotă»; ecran 4 «diferit de la o persoană la alta»; nimic altceva schimbat. Varianta finală de copertă: «Noiembrie a șters toată culoarea din zi.» (reparație după `evaluator-romana` etapa 1; `creative-director` informat). Reverificare de către agenții respectivi: în așteptare.
 - ✓ Descriere IG: o singură frază (cu întrebarea în ea), 1 emoji, fără persoana I, fără numele produsului, nu repetă coperta/slide-urile/caption-ul TikTok (GRESELI 22); hashtag-uri 5, fără hashtag de recenzie
-- ✓ TikTok: titlu neschimbat (~38 caractere, 1 emoji, diferit de copertă); caption 2 propoziții cu întrebarea, fără persoana I și fără efect atribuit produsului; 4 hashtag-uri
+- ✓ TikTok (decizia auditorului, 12.11): titlu «O zi gri și un tub teracotă 🧡» (~29 caractere, 1 emoji, diferit de copertă); caption 2 propoziții cu întrebarea, fără persoana I și fără efect atribuit produsului; 4 hashtag-uri
+- ✓ Ecran 4 rândul 4: «deși… poate ieși diferit»; nuanța pe piele nepromisă; ecranele și fișierul principal sunt identice
 - ✓ O singură direcție de întrebare în pachet (ce culoare alegi când ziua e gri)
 - ✓ Ecran 4: buze/obraji nu sunt atribuite tubului («se spune că», [O]); «multi-use» = doar ce scrie pe tub; nuanța pe piele nepromisă
 - Reverificare după modificări (12.11): doar textele schimbate (slide 1, titlul slide 3, caption IG, caption TikTok) au fost recitite de autor; rămân verificările echipei
