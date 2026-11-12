@@ -22,7 +22,7 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
 ## SLIDE-URI (4)
 
 **Slide 1 — COPERTĂ (recunoașterea)**
-- Text pe imagine: *(varianta aleasă de `creative-director` din lista de mai sus; poziție și stil: `visual-designer`)*
+- Text pe imagine: Noiembrie a luat toată culoarea din zi. *(varianta 2, aleasă de `creative-director`; poziție și stil: `visual-designer`)*
 
 **Slide 2 — Scena 1, gri**
 - Titlu: O zi de noiembrie, în trei momente.
@@ -32,7 +32,7 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
   La pauză, mă uit pe ecran și lumea de acolo e la fel de stinsă.
 
 **Slide 3 — Scena 2, gestul**
-- Titlu: Un singur lucru cald într-o zi gri.
+- Titlu: Un gest mic într-o zi gri.
 - Text:
   Scot din geantă un tub teracotă.
   Este singurul lucru cald din toată ziua.
@@ -46,15 +46,15 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
   Culoarea tubului nu spune cum arată pe piele: nuanța se vede diferit de la o persoană la alta.
   Ce culoare te încălzește în zilele gri de noiembrie?
 
-## CAPTION INSTAGRAM (o singură frază; nu repetă coperta sau slide-urile, doar întrebarea)
-Povestea de azi are un singur personaj colorat, Dr. PAWPAW Tinted Peach Pink Balm: ce culoare te încălzește pe tine în zilele gri de noiembrie? 🧡
+## CAPTION INSTAGRAM (o singură frază; nu repetă coperta, slide-urile, întrebarea de pe slide 4 sau numele produsului)
+În fiecare zi gri există un obiect mic din geantă pe care îl cauți fără să-ți dai seama: care e al tău? 🧡
 
 ## HASHTAG-URI (5; din seturile existente + numele mărcii; fără hashtag de recenzie)
 #BeautyRomania #MakeupRomania #BeautyCommunity #BeautyDiscoveries #DrPawpaw
 
 ## VARIANTA TIKTOK (photo mode, aceleași imagini)
 - **Titlu (max ~60 caractere, 1 emoji, diferit de coperta):** Singura culoare caldă dintr-o zi gri 🧡
-- **Caption (2 propoziții, întrebarea intră în ele):** Într-o zi de noiembrie, un tub teracotă scos din geantă schimbă tot cadrul. Ce culoare te încălzește pe tine când totul e gri?
+- **Caption (2 propoziții, întrebarea intră în ele):** Într-o zi de noiembrie, un tub teracotă scos din geantă apare în cadru. Ce culoare te încălzește pe tine când totul e gri?
 - **Hashtag-uri (4):** #BeautyRomania #MakeupRomania #BeautyCommunity #DrPawpaw
 - **Sunet:** sunet original [DE ALES de Andreea la postare]; nicio melodie propusă. Fără comentariu fixat.
 
@@ -62,7 +62,7 @@ Povestea de azi are un singur personaj colorat, Dr. PAWPAW Tinted Peach Pink Bal
 Produs: Dr. PAWPAW Tinted Peach Pink Balm; semnalat de `creative-director` ca fiind în `knowledge/produse_incercate.md`; eu nu am citit notele ei și nu le-am folosit. Fiecare propoziție la persoana I, scenă imaginată:
 1. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Pe drum, mă uit în jur și tot ce văd e gri.” (slide 2)
 2. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „La pauză, mă uit pe ecran și lumea de acolo e la fel de stinsă.” (slide 2)
-3. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Scot din geantă un tub teracotă.” (slide 3; gestul tubului scos din geantă)
+3. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Scot din geantă un tub teracotă.” (slide 3; gestul tubului scos din geantă; propoziția nu s-a schimbat, s-a schimbat doar titlul slide-ului: acum «Un gest mic într-o zi gri.»; a doua frază, «Este singurul lucru cald din toată ziua.», nu e la persoana I)
 Fără promisiune de rezultat sau de nuanță, fără părere a altora, fără studii sau statistici. Aprobarea campaniei de către Andreea = confirmarea că sunt ale ei.
 
 ## Etichete fapt / interpretare (doar aici, nu în text)
@@ -75,7 +75,7 @@ Fără promisiune de rezultat sau de nuanță, fără părere a altora, fără s
 culoare caldă într-o lume gri; noiembrie ca scenă; gest mic din geantă; tub teracotă; pawpaw = papaya
 
 ## Verificare
-Verificare: parțială. Texte scrise și verificate de autor; rămân verificările echipei (evaluator-romana, corector-logica, verificator-fapte, paznic-reguli, auditor-copywriting). NEVERIFICAT: faptele de produs sunt [O] «conform surselor» (pagina oficială nu a putut fi accesată de `research`).
+Verificare: parțială (actualizată 12.11 după coperta aleasă și cele 3 observații ale `creative-director`). Texte scrise și verificate de autor; rămân verificările echipei (evaluator-romana, corector-logica, verificator-fapte, paznic-reguli, auditor-copywriting). NEVERIFICAT: faptele de produs sunt [O] «conform surselor» (pagina oficială nu a putut fi accesată de `research`).
 Memento: verifică dacă descrierea a apărut pe fiecare platformă după postare.
 
 ## Reguli verificate
@@ -87,8 +87,11 @@ Memento: verifică dacă descrierea a apărut pe fiecare platformă după postar
 - ✓ Nuanța pe piele nepromisă (slide 4 o spune explicit)
 - ✓ Persoana I doar în experiențele propuse; marcaje doar în secțiunea dedicată
 - ✓ Fără logo, wordmark, slogan, mențiuni AI; nume de produs exact
-- ✓ Caption IG o frază, 1 emoji, nu repetă coperta/slide-urile; hashtag-uri 5, fără hashtag de recenzie
-- ✓ TikTok: titlu ~38 caractere, 1 emoji, diferit de copertă; caption 2 propoziții cu întrebarea; 4 hashtag-uri
+- ✓ Coperta (slide 1) = varianta aleasă de `creative-director` (12.11), inserată ca text pe imagine
+- ✓ Slide 3: titlul și prima frază nu se mai repetă (titlu «Un gest mic într-o zi gri.»); gestul și emoția păstrate; fără ingrediente/promisiuni
+- ✓ Caption IG o frază, 1 emoji, o întrebare diferită de slide 4, fără numele produsului, nu repetă coperta/slide-urile (GRESELI 22); hashtag-uri 5, fără hashtag de recenzie
+- ✓ TikTok: titlu ~38 caractere, 1 emoji, diferit de copertă; caption 2 propoziții cu întrebarea, fără efect atribuit produsului («apare în cadru»); 4 hashtag-uri
+- Reverificare după modificări (12.11): doar textele schimbate (slide 1, titlul slide 3, caption IG, caption TikTok) au fost recitite de autor; rămân verificările echipei
 - ✓ Fiecare slide se înțelege singur (titluri complete, fără „el/ele”, fără „Da”)
 - ✓ Nu am scris prompturi de imagine și alt text; nu am întrebat-o pe Andreea
 - ✓ Fără „Urmează…”; fără mențiuni „întrebarea apare și pe copertă”
