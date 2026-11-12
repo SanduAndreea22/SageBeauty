@@ -42,18 +42,18 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
 - Text:
   Pe tub scrie „multi-use”, adică îl poți folosi în mai multe feluri.
   Se spune că merge și pe buze, și pe obraji.
-  Tubul e teracotă, numele spune Peach Pink, iar pe piele nuanța iese diferit la fiecare.
+  Tubul e teracotă, numele spune Peach Pink, iar pe piele nuanța iese diferit de la o persoană la alta.
   Ce culoare alegi când ziua e gri?
 
-## DESCRIERE INSTAGRAM (o propoziție de descriere + întrebarea scurtă; nu repetă coperta, slide-urile sau numele produsului)
-Lumina de noiembrie pleacă devreme și ia culorile cu ea. Ce culoare alegi când ziua e gri? 🧡
+## DESCRIERE INSTAGRAM (O SINGURĂ frază, cu întrebarea în ea; Studio nu e recenzie; nu repetă coperta, slide-urile sau numele produsului)
+Lumina de noiembrie pleacă devreme: ce culoare alegi când ziua e gri? 🧡
 
 ## HASHTAG-URI (5; din seturile existente + numele mărcii; fără hashtag de recenzie)
 #BeautyRomania #MakeupRomania #BeautyCommunity #BeautyDiscoveries #DrPawpaw
 
 ## VARIANTA TIKTOK (photo mode, aceleași imagini)
 - **Titlu (max ~60 caractere, 1 emoji, diferit de coperta):** Singura culoare caldă dintr-o zi gri 🧡
-- **Caption (2 propoziții, întrebarea intră în ele):** Trei momente gri și un singur tub teracotă. Ce culoare alegi tu când ziua e gri?
+- **Caption (2 propoziții, întrebarea intră în ele):** Trei momente gri și un singur tub de culoare teracotă. Ce culoare alegi tu când ziua e gri?
 - **Hashtag-uri (4):** #BeautyRomania #MakeupRomania #BeautyCommunity #DrPawpaw
 - **Sunet:** sunet original [DE ALES de Andreea la postare]; nicio melodie propusă. Fără comentariu fixat.
 
