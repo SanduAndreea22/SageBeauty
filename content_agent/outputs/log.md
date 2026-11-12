@@ -153,3 +153,5 @@ Evidenta a ce s-a generat deja, ca regula de nerepetare din `context/content_str
 > **12.11, TikTok Studio, tab Urmăritori (capturi Andreea 18:36–18:37):** 922 total, **+7 net pe 28 zile**; urmăritori **83% bărbați / 16% femei**; cel mai activ moment (ultimele 7 zile): 11.11 la 00:00 (187 urmăritori). Pe 11.11 nu s-a postat. Salvate în `knowledge/profil/`.
 
 > **12.11, decizie Andreea:** «Da pentru bio și fixare» (TikTok: bio aliniat cu IG + fixare «Fondul tău dispare» și «O notă mică»; le face ea). Data aplicării: de notat. Măsurare: vizite profil + urmăritori noi, săptămânal (tabul Prezentare generală/Urmăritori, 28 zile). Research profil și follow în lucru.
+
+> **12.11, research profil și follow gata:** `outputs/rapoarte/2026-11-12-research-profil-si-follow.md` (fără benchmarkuri oficiale; link în bio TikTok cere 1.000+ urmăritori sau cont Business; fixate TikTok până la 3, neconfirmat oficial; de verificat de Andreea în aplicație).
