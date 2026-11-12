@@ -26,7 +26,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 4. Un prompt = o cerere = o imagine (`unelte.md`); la panoramă, un singur prompt pentru toată imaginea lată.
 5. Fața ei apare doar dacă conceptul o cere; atunci se aplică `reguli_imagini.md` și blocul de fidelitate din `identitate_vizuala.md`.
 6. Nu repeți estetica, paleta sau compoziția postării Studio anterioare (`outputs/log.md`).
-7. Imaginile sunt AI și se marchează ca atare (`studio_campanie.md`, regula 6); nu le descrii ca fotografii oficiale ale brandului.
+7. Imaginile sunt AI, dar NU pui mențiuni AI pe imagini sau în texte (`studio_campanie.md`, regula 6: marcarea se face doar prin funcțiile native ale platformei, de Andreea); nu le descrii ca fotografii oficiale ale brandului.
 
 ## 4. Intrările și ieșirile
 - **Citești:** `content_agent/context/instagram_brand_strategy_profile.md`; `content_agent/context/identitate_vizuala.md`; `content_agent/context/tone_of_voice.md`; `content_agent/context/reguli_imagini.md` (metoda cu poza reală ca referință; verificarea imaginilor); `content_agent/knowledge/examples/2026-11-12-exemplu-carusel-panoramic-dior-lip-glow/README.md` (doar format); poza reală a produsului din `content_agent/knowledge/poze/`; `content_agent/outputs/log.md`.
