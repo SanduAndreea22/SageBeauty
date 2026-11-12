@@ -25,7 +25,7 @@
 | Jo 12 | Setting spray vs fixing spray («despre cuvinte») | `outputs/briefuri/2026-11-09-item-jo12-setting-vs-fixing.md` (09.11); `research` pe termeni de cerut | nu |
 | Vi 13 | **«Rutina de dimineață» (de bază)** — înlocuit la cererea ei (10.11) | `outputs/briefuri/2026-11-10-item-vi13-rutina-de-dimineata.md` (10.11); MIXT (subiect + 2–3 propoziții PROPUSE, de aprobat de ea); `research` pe 1 punct; text pentru aprobare Mi 11 / Jo 12 dimineața. «Dimineața mea» (30/20/1–2) → `idei_in_asteptare.md` | nu |
 | Sa 14 | Personală «Am întrebat ChatGPT cum mă vede» (Exp. 3) | text și prompturi gata (`outputs/postari/2026-11-07-chatgpt-cum-ma-vede*.md`) | nu |
-| Du 15 | Haul «Black Friday, but make it beauty» pe TikTok | brief la cerere | nu |
+| Du 15 | Haul «Black Friday, but make it beauty» pe TikTok | `outputs/briefuri/2026-11-12-item-du15-haul-tiktok.md` (12.11; păstrat la decizia ei; poza din `knowledge/poze/` e captură de ecran, de înlocuit/decupat) | nu |
 | Lu 16 | Carusel EDU ales după citirea blush guide | brief la cerere, după decizia din Mi 11 | nu |
 | Ma 17 | «Merită banii sau doar ambalajul?» (Exp. 4, **de confirmat la brief**) | brief la cerere | nu |
 
