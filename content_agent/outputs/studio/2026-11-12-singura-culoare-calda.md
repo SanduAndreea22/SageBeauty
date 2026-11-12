@@ -5,7 +5,7 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
 - **TIP: STUDIO** (seria Studio, campania 1)
 - **SURSE FOLOSITE (și rolul lor):** `prompts/studio_campanie.md` și `REGULI-COMUNE.md` §6 (regulile seriei); `outputs/studio/2026-11-12-concepte.md` (ALES: concept 1, structura slide-urilor, emoția și atmosfera, etichetarea, experiențele propuse); `outputs/rapoarte/2026-11-12-research-studio-pawpaw.md` (doar faptele, [O] «conform surselor»); textul de pe tub, din raport (A1); `context/tone_of_voice.md`, `limba_romana_beauty.md`, `hashtaguri.md` (voce, limbă, hashtag-uri).
 - **SURSE EXCLUSE:** notele și părerile Andreei (`knowledge/`); recenziile, citatele și opiniile altora (nu intră în text); ingrediente, premii, cifre, hidratare, miros, eczemă, textură, prețuri (NEVERIFICATE sau interzise); descrieri de magazin (nu sunt parafrazate).
-- **EXPERIENTE PROPUSE:** persoana I din slide-urile 2 și 3 (listate mai jos, la «EXPERIENȚE PROPUSE») / nu — aprobarea campaniei de către Andreea = confirmarea; marcajele nu apar în textele publicate.
+- **EXPERIENTE PROPUSE:** persoana I din slide-urile 2 și 3 și din caption-ul TikTok (listate mai jos, la «EXPERIENȚE PROPUSE») / nu — aprobarea campaniei de către Andreea = confirmarea; marcajele nu apar în textele publicate.
 - **Nu s-a citit:** `prompts/instagram_carousel_prompt.md`, `context/instagram_brand_strategy_profile.md`, `verificare.md`, `outputs/log.md`, `content_agent/CLAUDE.md` (primit în sesiune; secțiunile cerute nu au fost recitite separat), `context/preferinte.md`, `knowledge/` (exclus la Studio). Vezi «Reguli verificate».
 
 ## CARUSEL: «Singura culoare caldă» — MESAJUL PRINCIPAL
@@ -34,14 +34,14 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
 **Slide 3 — Scena 2, gestul**
 - Titlu: Un gest mic într-o zi gri.
 - Text:
-  Scot din geantă un tub teracotă.
+  Scot din geantă un tub de culoare teracotă.
   E singurul lucru cald din toată ziua.
 
 **Slide 4 — Informația + întrebarea**
 - Titlu: Dr. PAWPAW Tinted Peach Pink Balm
 - Text:
   Pe tub scrie „multi-use”, adică se poate folosi în mai multe feluri.
-  Din ce se scrie despre el, se poate folosi și pe buze, și pe obraji.
+  Se spune că se poate folosi și pe buze, și pe obraji.
   „Pawpaw” este alt nume pentru papaya.
   Culoarea tubului nu spune cum arată pe piele: nuanța se vede diferit de la o persoană la alta.
   Ce culoare te încălzește în zilele gri de noiembrie?
@@ -54,7 +54,7 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
 
 ## VARIANTA TIKTOK (photo mode, aceleași imagini)
 - **Titlu (max ~60 caractere, 1 emoji, diferit de coperta):** Singura culoare caldă dintr-o zi gri 🧡
-- **Caption (2 propoziții, întrebarea intră în ele):** Într-o zi de noiembrie, din geantă iese un tub teracotă. Ce culoare te încălzește pe tine când totul e gri?
+- **Caption (2 propoziții, întrebarea intră în ele):** Într-o zi de noiembrie, scot din geantă un tub de culoare teracotă. Ce culoare te încălzește pe tine când totul e gri?
 - **Hashtag-uri (4):** #BeautyRomania #MakeupRomania #BeautyCommunity #DrPawpaw
 - **Sunet:** sunet original [DE ALES de Andreea la postare]; nicio melodie propusă. Fără comentariu fixat.
 
@@ -62,7 +62,8 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
 Produs: Dr. PAWPAW Tinted Peach Pink Balm; semnalat de `creative-director` ca fiind în `knowledge/produse_incercate.md`; eu nu am citit notele ei și nu le-am folosit. Fiecare propoziție la persoana I, scenă imaginată:
 1. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Pe drum, mă uit în jur și tot ce văd e gri.” (slide 2)
 2. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „La pauză, mă uit pe telefon și tot ce văd acolo e la fel de stins.” (slide 2)
-3. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Scot din geantă un tub teracotă.” (slide 3; gestul tubului scos din geantă; propoziția nu s-a schimbat, s-a schimbat doar titlul slide-ului: acum «Un gest mic într-o zi gri.»; a doua frază, «E singurul lucru cald din toată ziua.», nu e la persoana I)
+3. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Scot din geantă un tub de culoare teracotă.” (slide 3; gestul tubului scos din geantă; titlul slide-ului: «Un gest mic într-o zi gri.»; a doua frază, «E singurul lucru cald din toată ziua.», nu e la persoana I)
+4. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Într-o zi de noiembrie, scot din geantă un tub de culoare teracotă.” (caption TikTok, prima propoziție; aceeași scenă imaginată ca în slide 3)
 Fără promisiune de rezultat sau de nuanță, fără părere a altora, fără studii sau statistici. Aprobarea campaniei de către Andreea = confirmarea că sunt ale ei.
 
 ## Etichete fapt / interpretare (doar aici, nu în text)
