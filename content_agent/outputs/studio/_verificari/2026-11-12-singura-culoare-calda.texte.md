@@ -12,18 +12,17 @@ La pauză, mă uit pe telefon și tot ce văd acolo e la fel de stins.
 ## Ecran 3
 Un gest mic într-o zi gri.
 Scot din geantă un tub de culoare teracotă.
-E singurul lucru cald din toată ziua.
+E singura culoare caldă din toată ziua.
 
 ## Ecran 4
-Dr. PAWPAW Tinted Peach Pink Balm
-Pe tub scrie „multi-use”, adică se poate folosi în mai multe feluri.
-Se spune că se poate folosi și pe buze, și pe obraji.
-„Pawpaw” este alt nume pentru papaya.
-Culoarea tubului nu spune cum arată pe piele: nuanța se vede diferit de la o persoană la alta.
+Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm.
+Pe tub scrie „multi-use”, adică se poate folosi în mai multe feluri; se spune că și pe buze, și pe obraji.
+„Pawpaw” din numele mărcii e alt cuvânt pentru papaya, în Australia și în Marea Britanie.
+Tubul e teracotă, iar numele spune Peach Pink: pe piele, nuanța se vede diferit de la o persoană la alta.
 Ce culoare te încălzește în zilele gri de noiembrie?
 
 ## Instagram — descriere
-În fiecare zi gri există un obiect mic din geantă pe care îl cauți fără să-ți dai seama: care e al tău? 🧡
+Într-o zi gri, mă uit în geantă după ceva mic și cald. Tu ce cauți? 🧡
 
 ## Instagram — hashtag-uri
 #BeautyRomania #MakeupRomania #BeautyCommunity #BeautyDiscoveries #DrPawpaw
@@ -32,7 +31,7 @@ Ce culoare te încălzește în zilele gri de noiembrie?
 Singura culoare caldă dintr-o zi gri 🧡
 
 ## TikTok — caption
-Într-o zi de noiembrie, scot din geantă un tub de culoare teracotă. Ce culoare te încălzește pe tine când totul e gri?
+Trei momente gri și un singur tub teracotă în geantă. Tu ce ai la îndemână când ziua e gri?
 
 ## TikTok — hashtag-uri
 #BeautyRomania #MakeupRomania #BeautyCommunity #DrPawpaw

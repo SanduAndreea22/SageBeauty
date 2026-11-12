@@ -5,7 +5,7 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
 - **TIP: STUDIO** (seria Studio, campania 1)
 - **SURSE FOLOSITE (și rolul lor):** `prompts/studio_campanie.md` și `REGULI-COMUNE.md` §6 (regulile seriei); `outputs/studio/2026-11-12-concepte.md` (ALES: concept 1, structura slide-urilor, emoția și atmosfera, etichetarea, experiențele propuse); `outputs/rapoarte/2026-11-12-research-studio-pawpaw.md` (doar faptele, [O] «conform surselor»); textul de pe tub, din raport (A1); `context/tone_of_voice.md`, `limba_romana_beauty.md`, `hashtaguri.md` (voce, limbă, hashtag-uri).
 - **SURSE EXCLUSE:** notele și părerile Andreei (`knowledge/`); recenziile, citatele și opiniile altora (nu intră în text); ingrediente, premii, cifre, hidratare, miros, eczemă, textură, prețuri (NEVERIFICATE sau interzise); descrieri de magazin (nu sunt parafrazate).
-- **EXPERIENTE PROPUSE:** persoana I din slide-urile 2 și 3 și din caption-ul TikTok (listate mai jos, la «EXPERIENȚE PROPUSE») / nu — aprobarea campaniei de către Andreea = confirmarea; marcajele nu apar în textele publicate.
+- **EXPERIENTE PROPUSE:** persoana I din slide-urile 2 și 3 și din descrierea IG (listate mai jos, la «EXPERIENȚE PROPUSE») / nu — aprobarea campaniei de către Andreea = confirmarea; marcajele nu apar în textele publicate.
 - **Nu s-a citit:** `prompts/instagram_carousel_prompt.md`, `context/instagram_brand_strategy_profile.md`, `verificare.md`, `outputs/log.md`, `content_agent/CLAUDE.md` (primit în sesiune; secțiunile cerute nu au fost recitite separat), `context/preferinte.md`, `knowledge/` (exclus la Studio). Vezi «Reguli verificate».
 
 ## CARUSEL: «Singura culoare caldă» — MESAJUL PRINCIPAL
@@ -45,15 +45,15 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
   Tubul e teracotă, iar numele spune Peach Pink: pe piele, nuanța se vede diferit de la o persoană la alta.
   Ce culoare te încălzește în zilele gri de noiembrie?
 
-## CAPTION INSTAGRAM (o singură frază; nu repetă coperta, slide-urile, întrebarea de pe slide 4 sau numele produsului)
-În fiecare zi gri există un obiect mic din geantă pe care îl cauți fără să-ți dai seama: care e al tău? 🧡
+## CAPTION INSTAGRAM (o singură propoziție de descriere + întrebarea scurtă; nu repetă coperta, slide-urile sau numele produsului)
+Într-o zi gri, mă uit în geantă după ceva mic și cald. Tu ce cauți? 🧡
 
 ## HASHTAG-URI (5; din seturile existente + numele mărcii; fără hashtag de recenzie)
 #BeautyRomania #MakeupRomania #BeautyCommunity #BeautyDiscoveries #DrPawpaw
 
 ## VARIANTA TIKTOK (photo mode, aceleași imagini)
 - **Titlu (max ~60 caractere, 1 emoji, diferit de coperta):** Singura culoare caldă dintr-o zi gri 🧡
-- **Caption (2 propoziții, întrebarea intră în ele):** Într-o zi de noiembrie, scot din geantă un tub de culoare teracotă. Ce culoare te încălzește pe tine când totul e gri?
+- **Caption (2 propoziții, întrebarea intră în ele):** Trei momente gri și un singur tub teracotă în geantă. Tu ce ai la îndemână când ziua e gri?
 - **Hashtag-uri (4):** #BeautyRomania #MakeupRomania #BeautyCommunity #DrPawpaw
 - **Sunet:** sunet original [DE ALES de Andreea la postare]; nicio melodie propusă. Fără comentariu fixat.
 
@@ -61,8 +61,8 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
 Produs: Dr. PAWPAW Tinted Peach Pink Balm; semnalat de `creative-director` ca fiind în `knowledge/produse_incercate.md`; eu nu am citit notele ei și nu le-am folosit. Fiecare propoziție la persoana I, scenă imaginată:
 1. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Pe drum, mă uit în jur și tot ce văd e gri.” (slide 2)
 2. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „La pauză, mă uit pe telefon și tot ce văd acolo e la fel de stins.” (slide 2)
-3. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Scot din geantă un tub de culoare teracotă.” (slide 3; gestul tubului scos din geantă; titlul slide-ului: «Un gest mic într-o zi gri.»; a doua frază, «E singurul lucru cald din toată ziua.», nu e la persoana I)
-4. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Într-o zi de noiembrie, scot din geantă un tub de culoare teracotă.” (caption TikTok, prima propoziție; aceeași scenă imaginată ca în slide 3)
+3. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Scot din geantă un tub de culoare teracotă.” (slide 3; gestul tubului scos din geantă; titlul slide-ului: «Un gest mic într-o zi gri.»; a doua frază, «E singura culoare caldă din toată ziua.», nu e la persoana I)
+4. [EXPERIENȚĂ PROPUSĂ — DE APROBAT] „Într-o zi gri, mă uit în geantă după ceva mic și cald.” (descrierea IG, prima propoziție; aceeași scenă imaginată ca în slide 3; caption-ul TikTok nu mai are persoana I)
 Fără promisiune de rezultat sau de nuanță, fără părere a altora, fără studii sau statistici. Aprobarea campaniei de către Andreea = confirmarea că sunt ale ei.
 
 ## Etichete fapt / interpretare (doar aici, nu în text)
@@ -75,7 +75,7 @@ Fără promisiune de rezultat sau de nuanță, fără părere a altora, fără s
 culoare caldă într-o lume gri; noiembrie ca scenă; gest mic din geantă; tub teracotă; pawpaw = papaya
 
 ## Verificare
-Verificare: parțială (actualizată 12.11 după coperta aleasă, cele 3 observații ale `creative-director` și reparațiile `evaluator-romana` etapa 1, reverificare: ecran 3 «tub de culoare teracotă»; ecran 4 «Se spune că se poate folosi și pe buze, și pe obraji.» (zvon/sursă [O] păstrat, nu fapt); caption TikTok «scot din geantă un tub de culoare teracotă», adăugat ca propoziția 4 la EXPERIENȚE PROPUSE). Texte scrise și verificate de autor; rămân verificările echipei (evaluator-romana, corector-logica, verificator-fapte, paznic-reguli, auditor-copywriting). NEVERIFICAT: faptele de produs sunt [O] «conform surselor» (pagina oficială nu a putut fi accesată de `research`).
+Verificare: parțială (actualizată 12.11 după raportul `corector-logica` (NECLAR) și `evaluator-romana` etapa 2 (FIDEL): ecran 3 «singura culoare caldă»; ecran 4 recomandat în patru rânduri legate de tubul din ecranul 3, «multi-use» + buze/obraji într-un rând cu «se spune că» (buze/obraji rămân [O], nu atribuite tubului), pawpaw legat de numele mărcii, nuanța legată de numele produsului; descrierea IG și caption-ul TikTok rescrise, o singură direcție de întrebare; persoana I nouă în descrierea IG trecută la EXPERIENȚE PROPUSE). Fără fapte noi. Texte scrise și verificate de autor; rămân verificările echipei (evaluator-romana, corector-logica, verificator-fapte, paznic-reguli, auditor-copywriting). NEVERIFICAT: faptele de produs sunt [O] «conform surselor» (pagina oficială nu a putut fi accesată de `research`).
 Memento: verifică dacă descrierea a apărut pe fiecare platformă după postare.
 
 ## Reguli verificate
@@ -89,8 +89,10 @@ Memento: verifică dacă descrierea a apărut pe fiecare platformă după postar
 - ✓ Fără logo, wordmark, slogan, mențiuni AI; nume de produs exact
 - ✓ Coperta (slide 1) = varianta aleasă de `creative-director` (12.11), inserată ca text pe imagine
 - ✓ Slide 3: titlul și prima frază nu se mai repetă (titlu «Un gest mic într-o zi gri.»); gestul și emoția păstrate; fără ingrediente/promisiuni
-- ✓ Caption IG o frază, 1 emoji, o întrebare diferită de slide 4, fără numele produsului, nu repetă coperta/slide-urile (GRESELI 22); hashtag-uri 5, fără hashtag de recenzie
-- ✓ TikTok: titlu ~38 caractere, 1 emoji, diferit de copertă; caption 2 propoziții cu întrebarea, fără efect atribuit produsului («apare în cadru»); 4 hashtag-uri
+- ✓ Descriere IG: o propoziție + întrebare scurtă, 1 emoji, fără universale despre cititoare, fără numele produsului, nu repetă coperta/slide-urile/caption-ul TikTok (GRESELI 22); persoana I propusă la EXPERIENȚE PROPUSE; hashtag-uri 5, fără hashtag de recenzie
+- ✓ TikTok: titlu ~38 caractere, 1 emoji, diferit de copertă; caption 2 propoziții cu întrebarea (formulare diferită de ecranul 4), fără persoana I și fără efect atribuit produsului; 4 hashtag-uri
+- ✓ O singură direcție de întrebare în pachet (culoarea/lucrul cald care te încălzește)
+- ✓ Ecran 4: buze/obraji nu sunt atribuite tubului («se spune că»); «multi-use» = doar ce scrie pe tub; pawpaw = papaya [O], legat de numele mărcii; nuanța pe piele nepromisă
 - Reverificare după modificări (12.11): doar textele schimbate (slide 1, titlul slide 3, caption IG, caption TikTok) au fost recitite de autor; rămân verificările echipei
 - ✓ Fiecare slide se înțelege singur (titluri complete, fără „el/ele”, fără „Da”)
 - ✓ Nu am scris prompturi de imagine și alt text; nu am întrebat-o pe Andreea
