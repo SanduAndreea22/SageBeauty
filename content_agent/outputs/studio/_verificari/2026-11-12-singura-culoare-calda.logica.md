@@ -1,70 +1,53 @@
-# Raport logică și claritate (REVERIFICARE): «Singura culoare caldă» (TIP: STUDIO, campania 1)
+# Raport logică și claritate (REVERIFICARE FINALĂ): «Singura culoare caldă» (TIP: STUDIO, campania 1)
 
-**VERDICT: NECLAR (DE REPARAT).** 4 probleme rămase, toate raportate deodată (reverificarea unică). Fără GATA DE GENERAT. Dacă mai pică după reparație = BLOCANT (limita A10).
-
-**Verificare incompletă pe documente** (vezi «Fișiere citite»): chiar și fără aceasta verdictul ar fi NECLAR; un verdict CLAR nu ar fi fost posibil.
+**VERDICT: CLAR (GATA DE GENERAT), pe textul din `.texte.md`, în limita citirilor cerute; NEVERIFICAT: potrivirea imagine ↔ text (descrierile imaginilor nu au fost citite) și criteriile 4c (fișierul `.ecrane.md` nu a fost citit).**
+Toate defectele din raportul anterior sunt rezolvate; reparațiile nu au creat defecte noi de logică sau claritate. Test rezumat: nu se aplică (Studio, RC §6).
 
 ## Ce s-a rezolvat din raportul anterior
-- Ruptura 3→4 (P1): ✓ ecranul 4 începe cu «Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm», deci se leagă de tubul din ecranul 3.
-- Firul «culoare caldă» (P2b): ✓ ecran 3 spune acum «E singura culoare caldă din toată ziua»; coperta, ecran 3, ecran 4 și titlul TikTok merg pe aceeași idee.
-- Caption TikTok care repetă (P6): ✓ aplicat cum s-a propus; nu mai copiază ecranul 3 și nici întrebarea ecranului 4.
-- Contradicția teracotă / Peach Pink (P2): rezolvată pe jumătate, vezi R3.
-- «Se spune» (P3): ✗ NEREZOLVAT, vezi R1.
-- «Pawpaw» fără «și ce?» (P4): rezolvat pe jumătate, vezi R2.
-- Întrebarea unică în pachet (P5): ✗ NEREZOLVAT, vezi R4.
+- **R1** («se spune» atribuit tubului): ✓. Acum sunt două propoziții separate: «Pe tub scrie „multi-use”, adică îl poți folosi în mai multe feluri.» (ce scrie pe tub) și «Se spune că merge și pe buze, și pe obraji.» (zvon, nu pus pe seama tubului). Nu se mai contrazic ca grad de certitudine. Observație pentru `verificator-fapte`, nu pentru logică: «Se spune» nu are subiect; dacă «buze și obraji» nu vine din raportul `research`, propoziția se scoate, nu se inventează.
+- **R2** (rândul «pawpaw»): ✓ scos. Ecranul 4 are acum 5 rânduri (nume; multi-use; buze/obraji; nuanță; întrebare). Fiecare spune altceva: «mai multe feluri» → «buze și obraji» e o precizare, nu o repetiție. Întrebarea de la sfârșit se leagă de «teracotă» și de «singura culoare caldă» din ecranul 3. Nu e prea încărcat.
+- **R3** (culoare vs nume): ✓ «Tubul e teracotă, numele spune Peach Pink, iar pe piele nuanța iese diferit de la o persoană la alta.» Spune cele trei lucruri pe rând (tub / nume / piele) și nu mai promite o legătură cauzală. Cititoarea nu rămâne cu «deci care e?».
+- **R4** (întrebare unică): ✓ aceeași întrebare în tot pachetul: ecran 4 «Ce culoare alegi când ziua e gri?», IG «ce culoare alegi când ziua e gri?», TikTok «Ce culoare alegi tu când ziua e gri?». Are complement, se răspunde dintr-un cuvânt, iar descrierea IG nu mai repetă gestul din ecranul 3.
 
-## Parafraza ecranelor (străină, prima citire a textului reparat)
+## Parafraza ecranelor (străină, text final)
 1. Noiembrie a luat culoarea din zi.
-2. O zi în trei momente (dimineață, drum, pauză): totul gri, și pe telefon.
-3. Scot din geantă un tub teracotă; e singurul lucru colorat și cald din zi.
-4. Tubul e un balsam colorat Dr. PAWPAW; pe el scrie «multi-use», adică se poate folosi în mai multe feluri, „se spune” și pe buze și pe obraji; «pawpaw» înseamnă papaya în Australia și Marea Britanie; tubul e teracotă, numele spune Peach Pink, iar pe piele iese altfel la fiecare. Ce culoare te încălzește în zilele gri?
-Nu pot formula ce legătură are ecranul 4 informativ cu emoția din 1–3 în afară de «e tubul acela»; de aici R2.
+2. O zi în trei momente (dimineață, drum, pauză): totul gri, inclusiv telefonul.
+3. Scot din geantă un tub teracotă; e singurul lucru cald și colorat din zi.
+4. Tubul e un balsam colorat Dr. PAWPAW; scrie «multi-use» pe el, deci se poate folosi în mai multe feluri; se zice că merge pe buze și pe obraji; tubul e teracotă, numele zice Peach Pink, iar pe piele iese altfel la fiecare. Tu ce culoare alegi când ziua e gri?
+Descriere IG: lumina de noiembrie pleacă devreme, tu ce culoare alegi într-o zi gri? TikTok: trei momente gri și un tub teracotă; ce culoare alegi?
+
+## Cele 8 puncte, pe text
+1. Se înțelege din prima: ✓ (fraze scurte; «multi-use» e explicat chiar în ecran; «Balm» e numele produsului).
+2. Fiecare punct spune ceva nou: ✓ (ecran 2 = trei momente diferite; ecran 4 fără repetiții).
+3. Se leagă: ✓ coperta («a șters toată culoarea») → ecran 2 (gri peste tot) → ecran 3 (singura culoare caldă) → ecran 4 (ce e tubul) → întrebare. «Trei momente» = chiar trei. «Toată culoarea» e figură și nu contrazice «singura culoare caldă» (tubul vine din geantă, nu din zi). Trimiteri la alte slide-uri: nu există.
+4. Cauză → efect: ✓ nu există «de-asta/deci» fără motiv. Descrierea IG: «Lumina de noiembrie pleacă devreme: ce culoare alegi când ziua e gri?» Două puncte pun întrebarea ca urmare firească a primei propoziții (zi scurtă, gri → ce culoare alegi). Se înțelege, nu e defect.
+5. Pronume și referințe: ✓ «Tubul din geantă» (ecran 4) face legătura cu ecranul 3; «numele», «nuanța», «piele» au referent clar în același ecran.
+6. Imagine ↔ text: NEVERIFICAT (nu am citit descrierile imaginilor).
+7. Întrebarea se răspunde ușor: ✓ («Ce culoare alegi când ziua e gri?» → un cuvânt).
+8. Diacritice: ✓ (ș/ț cu virgulă peste tot; «teracotă», «caldă», «dimineața», «aburit»).
+Promisiuni absolute: nu sunt. Întrebare unică în pachet: ✓. Caption TikTok nu copiază ecranele: ✓ la nivel de sens (rezumă momentele, nu repetă formularea).
 
 ## Probleme
+Nicio problemă de logică sau claritate rămasă. Nicio problemă trecută drept «minoră».
 
-**R1. «se spune că» rămâne în ecran 4.**
-Citat: «Pe tub scrie „multi-use”, adică se poate folosi în mai multe feluri; se spune că și pe buze, și pe obraji.»
-Loc: ecran 4, rândul 2. De ce: începe cu «pe tub scrie» (fapt sigur), apoi trece la «se spune că» (zvon, fără sursă). Cititoarea nu știe cine spune și dacă pe tub scrie și «buze/obraji» sau doar «multi-use». Dubla marcare (scrie / se spune) se contrazice ca grad de certitudine.
-Propunere (fără fapt nou): «Pe tub scrie „multi-use”: se poate folosi în mai multe feluri, și pe buze, și pe obraji.» Dacă «buze și obraji» vine din raportul `research`, se poate pune «conform mărcii»; confirmă `verificator-fapte` (dacă nu e acolo, se scoate «și pe buze, și pe obraji», nu se inventează).
+## Note în afara rolului meu (nu sunt defecte de logică)
+- «Se spune» din ecranul 4: sursa o confirmă `verificator-fapte` (vezi R1).
+- Titlul TikTok «Singura culoare caldă dintr-o zi gri» reia formularea din ecranul 3; dacă e problemă de repetare, o judecă `paznic-reguli`/`auditor-copywriting`, nu eu.
 
-**R2. Rândul cu «pawpaw» e greu de citit și tot fără «și ce?»; ecranul 4 e încărcat.**
-Citat: «„Pawpaw” din numele mărcii e alt cuvânt pentru papaya, în Australia și în Marea Britanie.»
-Loc: ecran 4, rândul 3. De ce: (a) «în Australia și în Marea Britanie» vine la coada frazei și poate fi citit ca «marca e din Australia/Marea Britanie» sau ca «așa se numește acolo»; o cititoare din România nu înțelege din prima că e vorba de unde se folosește cuvântul; (b) nu răspunde la «și ce?»: nu se leagă de culoare, de zi gri sau de gest; (c) ecranul are acum 5 elemente (nume, multi-use, pawpaw, nuanță, întrebare) și întrebarea cere o întoarcere bruscă din informație în emoție.
-Propunere: ori mută cadrul în față și leagă de nume: «În Australia și în Marea Britanie, „pawpaw” e cuvântul pentru papaya; din asta e numele mărcii.» (cauza «din asta» o confirmă `verificator-fapte`; dacă nu e confirmată, «Numele mărcii conține „pawpaw”, cuvântul pentru papaya în Australia și în Marea Britanie.»), ori scoate rândul și lasă ecranul pe nume + «multi-use» + nuanță + întrebare. Alegerea: `creative-director` (preferința editorială).
-
-**R3. «Tubul e teracotă, iar numele spune Peach Pink: pe piele…» invită la «deci care e?» și explicația nu răspunde.**
-Citat: «Tubul e teracotă, iar numele spune Peach Pink: pe piele, nuanța se vede diferit de la o persoană la alta.»
-Loc: ecran 4, rândul 4. De ce: două puncte = «deci»; dar «diferit de la o persoană la alta» explică variația între femei, nu de ce tubul e teracotă și numele Peach Pink. Cititoarea rămâne cu «așadar e teracotă sau peach pink pe mine?». «iar» pune cele două culori ca opoziție, fără să spună că tubul nu arată rezultatul.
-Propunere: «Tubul e teracotă, numele spune Peach Pink, iar pe piele nuanța iese diferit la fiecare.» (Fără fapt nou; «teracotă» pentru tub se confirmă din poza de referință: NEVERIFICAT de mine.)
-
-**R4. Întrebările din pachet nu sunt una singură, iar cea din IG nu are complement.**
-Citate: ecran 4 «Ce culoare te încălzește în zilele gri de noiembrie?»; IG «Într-o zi gri, mă uit în geantă după ceva mic și cald. Tu ce cauți? 🧡»; TikTok «Tu ce ai la îndemână când ziua e gri?»
-Loc: ecran 4, descriere IG, caption TikTok. De ce: pe Instagram cititoarea primește două întrebări diferite (culoare vs «ce cauți»), iar «Tu ce cauți?» nu spune ce (în geantă? în zi? o culoare?): întrebare fără complement. Descrierea IG repetă și gestul din ecran 3 («mă uit în geantă după ceva mic și cald» ≈ «scot din geantă un tub… caldă»), fără să aducă altceva. TikTok pune a treia formulare.
-Propunere: o singură întrebare în tot pachetul, cea din ecran 4 (culoarea). IG: «Într-o zi gri, ce ai pune în geantă ca să te încălzească? 🧡» ar fi o a doua; mai curat, IG fără întrebare proprie e interzis de regula caption-ului, deci: IG «Într-o zi gri caut ceva mic și cald în geantă. Tu ce culoare alegi?» și TikTok «Trei momente gri și un singur tub teracotă în geantă. Tu ce culoare alegi când ziua e gri?» (aceeași întrebare, scurtă, răspuns dintr-un cuvânt; fără fapte noi). Decizia de cuvinte: autorul textelor.
-
-## Verificări fără problemă
-- Coperta se înțelege singură; ecranele 2–3 livrează promisiunea («toată culoarea» e figură și nu contrazice «singura culoare caldă»).
-- «Trei momente» = chiar trei, diferite (dimineață, drum, pauză).
-- Trimiteri între slide-uri: nu există.
-- Pronume: «Tubul din geantă» face legătura clară cu ecran 3.
-- Întrebarea ecranului 4 se răspunde dintr-un cuvânt și se leagă de «singura culoare caldă».
-- Promisiuni absolute problematice: nu (cele ale copertei sunt figuri, nu contrazic nimic).
-- Reparațiile n-au creat contradicții noi între ecrane 1–3; problemele noi sunt doar în ecran 4 (R2, R3).
-
-## Fișiere citite (integral)
-Fișa mea (din cerere), `GRESELI-CARE-NU-SE-REPETA.md`, `REGULI-COMUNE.md` (inclusiv §6), `prompts/studio_campanie.md`, `2026-11-12-singura-culoare-calda.texte.md`, raportul meu anterior `.logica.md`, `content_agent/CLAUDE.md` (primit în context).
-**NU am citit:** `instagram_brand_strategy_profile.md`, `limba_romana_beauty.md` (4c), `verificare.md` §0/§2/§3, `orchestrator.md` (secțiunea rapoarte), raportul `evaluator-romana`, fișierul cu ecrane din `_verificari/`, `concepte.md`, descrierile imaginilor (punctul «imagine = text»: NEVERIFICAT). Pentru reverificare nu am scris fișier separat de parafrază (parafraza e în acest raport); raportul evaluatorului nu a fost deschis, deci ordinea nu e încălcată. La Studio testul rezumatului nu se aplică.
+## Fișiere citite integral
+Fișa mea (din cerere), `GRESELI-CARE-NU-SE-REPETA.md`, `REGULI-COMUNE.md` (inclusiv §6), `prompts/studio_campanie.md`, `_verificari/2026-11-12-singura-culoare-calda.texte.md`, raportul meu anterior `.logica.md`, `content_agent/CLAUDE.md` (primit în context).
+**NU am citit** (reverificare în limita citirilor cerute de orchestrator; NEVERIFICAT pentru ce ține de ele): `instagram_brand_strategy_profile.md`, `limba_romana_beauty.md` (4c), `verificare.md` §0/§2/§3, `orchestrator.md`, `.ecrane.md`, raportul `evaluator-romana` (`.evaluator1.md`, `.evaluator2.md`), `concepte.md`, descrierile imaginilor. Parafraza e în acest raport, nu într-un fișier separat; raportul evaluatorului nu a fost deschis, deci ordinea nu e încălcată.
+**Notă pentru orchestrator:** fișa mea cere «verificare incompletă» când nu s-au citit toate documentele din listă; cererea de reverificare a limitat citirile. Verdictul CLAR se referă doar la textul citit și la criteriile de mai sus, nu la 4c și nu la imagini.
 
 ## Reguli verificate
-- Fir copertă → scenă → gest → informație → întrebare: ✓ (3→4 reparat)
-- Fiecare slide spune ceva nou: ✓ (ecran 4 ✗ R2: «pawpaw» fără «și ce?»)
+- Fir copertă → scenă → gest → informație → întrebare: ✓
+- Fiecare slide spune ceva nou: ✓
 - Coperta promite ce livrează restul: ✓
-- Cauză → efect: ✗ R3 (colon fără explicație)
-- Pronume și referințe/certitudine: ✗ R1 («scrie» vs «se spune»)
+- Cauză → efect: ✓
+- Pronume și referințe/certitudine: ✓
 - Imagine vs text: NEVERIFICAT
-- Întrebare cu complement, răspunsă ușor: ✗ R4 (IG «Tu ce cauți?»)
-- Întrebare unică în pachet / caption nu repetă: ✗ R4
-- Diacritice: ✓ (nicio problemă văzută)
+- Întrebare cu complement, răspunsă ușor, unică în pachet: ✓
+- Diacritice: ✓
 - Test rezumat: nu se aplică (Studio)
-- Fără fapte noi în propuneri: ✓ (R1 «conform mărcii», R2 «din asta», R3 «teracotă» marcate pentru `verificator-fapte`)
+- Propuneri fără fapte noi: ✓ (nu s-au făcut propuneri)
 - Nicio problemă trecută drept «minoră»: ✓
