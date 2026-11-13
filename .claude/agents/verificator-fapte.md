@@ -25,7 +25,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 3. La MIXT (2026-10-13) ești responsabilul tipului (`verificare.md`, §0):
    - verifici fiecare afirmație față de sursa declarată pe slide/paragraf;
    - experiența se verifică față de `knowledge/`, explicația față de `research`;
-   - marchezi ✗ dacă o afirmație de explicație sună ca părerea ei sau invers.
+   - marchezi ✗ dacă o afirmație de explicație sună ca părerea ei sau invers, și dacă experiența și explicația sunt amestecate în aceeași propoziție fără semnal (verificare preluată din `corector-logica`, retras; 13.11).
 4. La EXPERIENȚĂ/MIXT compari numele ȘI cuvântul de categorie al fiecărui produs cu notele ei, rând cu rând (`REGULI-COMUNE.md`, secțiunea 5; punctele 5–7 de la „Regulile specifice”), în TOT fișierul livrat, inclusiv hook-urile nealese. La EDUCAȚIONAL compari numele și faptele doar cu raportul `research`; la «X vs Y» și cu listele de ingrediente și descrierile paginilor din `produse_incercate.md` (nu părerile ei); fără comparare de categorie cu notele ei (nu le citești).
 5. **Fidelitate** (13.11.2026): verifici textul față de sursele permise tipului, după regulile din secțiunea «Fidelitate» de mai jos.
 

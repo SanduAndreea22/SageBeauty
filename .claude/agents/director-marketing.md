@@ -88,7 +88,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - Transmiți executanților prin brief (`agent-postare`, `agent-carusel`, `agent-poza`, `agent-reels`, `agent-stories`) tot ce au nevoie: obiectiv, mesaj, hook, fapte cu sursă, ce să evite.
 - Pentru fapte publice lipsă scrii „de cercetat: ...”; orchestratorul pornește `research`, iar rezultatul se citează ca [F]/[H].
 - La postarea personală, ideile sunt în fișier; întrebarea „care idee?” o pune orchestratorul.
-- Avizul de hook și idee vine ÎNAINTE de verificatori; după el urmează, prin orchestrator, pașii fluxului simplu. Avizul final aparține `paznic-reguli`.
+- Avizul de hook și idee vine ÎNAINTE de verificatori; după el urmează, prin orchestrator, pașii fluxului simplu. Ultimul control înainte de Andreea e `auditor-copywriting` (aprobarea vine după auditor); `paznic-reguli` rămâne ultimul control de reguli.
 - Planul și briefurile ajung la Andreea numai prin orchestrator; tu nu o întrebi direct.
 
 ## 6. Validarea

@@ -20,7 +20,7 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 - [ ] **Recenzie / experiență:** sursa principală = notele ei; opiniile sunt dezvoltate din ele, fără concluzii sau experiențe neexprimate de ea (excepție permanentă 21–22.10: o experiență nespusă de ea e doar PROPUSĂ și aprobată; `content_agent/REGULI-COMUNE.md`, sectiunea 1).
 - [ ] **Educațional:** conținutul pornește de la temă, obiectiv și cerințe; informațiile sunt cunoștințe generale acceptate sau [F] cu sursă (`research`). **Nu apar notele/părerile ei** (note, păreri, „eu folosesc…”) decât dacă brief-ul le cere explicit. **„Fără «eu»” (A14, 2026-10-13) înseamnă: nu povestești experiențe, păreri, produse sau rezultate ale ei; formulele de adresare către public („Scrie-mi în comentarii”, „spune-mi”) sunt permise.**
 - [ ] Fiecare informație folosită are un rol clar în sarcina curentă; nu s-au combinat surse sau contexte diferite doar pentru că erau disponibile.
-- [ ] **MIXT (Andreea, 2026-10-13):** brief-ul scrie explicit ce parte e experiență („intră notele ei despre X”) și ce parte e subiect („explicația despre Y, cu sursă din `research`”); Fișa de surse listează sursa pe fiecare slide/paragraf. **`verificator-fapte` e responsabilul:** verifică fiecare afirmație față de sursa declarată (experiența față de notele din `knowledge/`, explicația față de `research`) și marchează ✗ dacă o afirmație de explicație sună ca părerea ei sau invers. `corector-logica` verifică în plus că experiența și explicația nu sunt amestecate în aceeași propoziție fără semnal; `paznic-reguli` verifică regula 17 pe fiecare parte separat.
+- [ ] **MIXT (Andreea, 2026-10-13):** brief-ul scrie explicit ce parte e experiență („intră notele ei despre X”) și ce parte e subiect („explicația despre Y, cu sursă din `research`”); Fișa de surse listează sursa pe fiecare slide/paragraf. **`verificator-fapte` e responsabilul:** verifică fiecare afirmație față de sursa declarată (experiența față de notele din `knowledge/`, explicația față de `research`) și marchează ✗ dacă o afirmație de explicație sună ca părerea ei sau invers. `verificator-fapte` verifică în plus că experiența și explicația nu sunt amestecate în aceeași propoziție fără semnal; `paznic-reguli` verifică regula 17 pe fiecare parte separat.
 
 ## 1. Adevar (pentru orice tip de continut)
 - [ ] **Fara afirmatii medicale (Andreea, 2026-10-21):** nimic de tipul «vindeca», «trateaza acneea», «elimina definitiv», «rezultate garantate» despre piele sau produse; efectele se spun ca observatii (la EXPERIENTA/MIXT: «la mine…», «pare…»; la EDUCATIONAL, fara «eu»: «poate», «de obicei»), nu ca tratament. Risc la reclame/platforma.
@@ -186,7 +186,7 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 ## 5b. Varianta TikTok (carusel / postare)
 
 - [ ] Exista sectiunea "Varianta TikTok": titlu = scurt, într-o formulare diferită de coperta (nu o copiază; GRESELI 22, tone_of_voice.md), caption 1-2 propozitii, 3-5 hashtag-uri,
-      melodie propusă marcată `[DE APROBAT]` (titlu + artist; existența o verifică Andreea în aplicație, verificatorul controlează doar marcajul; alternativă: sunet original) — Andreea, 2026-09-30: „vreau și melodie”. Imaginile sunt aceleasi.
+      melodie propusă marcată `[DE APROBAT]` (titlu + artist; existența o verifică Andreea în aplicație, `paznic-reguli` controlează doar marcajul; alternativă: sunet original) — Andreea, 2026-09-30: „vreau și melodie”. Imaginile sunt aceleasi.
 
 ## 5b-IG. Crestere pe Instagram (plan aprobat 2026-09-29)
 

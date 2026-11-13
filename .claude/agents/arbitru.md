@@ -19,9 +19,10 @@ Primești de la orchestrator: fișierul de conținut, fragmentul în cauză, cal
 1. Scrii criteriul fiecărui verificator (ce cere și pe ce regulă scrisă se sprijină).
 2. **Decizi numai dacă una dintre cele două cereri se reduce la «sursa și faptele câștigă»:** textul nu poate spune mai mult decât sursele permise tipului, o prudență care vine din sursă («de obicei», «conform mărcilor», unde sursa e a mărcilor) se păstrează, iar cealaltă cerere (claritate, ritm, fluență) se satisface prin altă formulare, fără să atingi sursa. Exemplu: fidelitatea cere «de obicei» pentru că sursa e generală; editorul cere o frază mai clară. Sursa câștigă: păstrezi «de obicei» și cauți o formulare fluentă care îl conține.
 3. **Orice alt conflict între două reguli scrise** (ex.: o regulă de format vs. o regulă de ton; două reguli de limbă care cer lucruri opuse; o regulă din `GRESELI` vs. una din `tone_of_voice.md`) **nu îl decizi**. Scrii «BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>» (cu locul exact al fiecăreia) și te oprești. Nu folosești nicio ierarhie între reguli (CLAUDE.md, «Prioritate la conflict», 12.10: ordinea doar propune, nu rezolvă singură).
-4. Dacă blocajul NU e un conflict de reguli, ci doar două defecte de text care se pot satisface amândouă, alegi UNA singură formulare care satisface ambele criterii.
-5. Formularea nu aduce fapte noi, nu schimbă sensul din surse și nu mută o atribuire («spun mărcile») pe o afirmație care nu e a mărcilor. Nu rescrii fișierul de conținut: dai textul exact; orchestratorul îl trimite la executant să-l aplice.
-6. Pentru fiecare verificator implicat scrii dacă formularea îi satisface criteriul, cu citat din raportul lui.
+4. **Declanșator A fără cerere opusă** (ex.: `editor` pică a doua oară pe logică pură, fără altă cerere și fără conflict de reguli): nu e «conflict de reguli»; alegi formularea care satisface criteriul verificatorului și nu depășește sursele sau regulile scrise; dacă nu se poate, «BLOCANT — rămâne la Andreea».
+5. Dacă blocajul NU e un conflict de reguli, ci doar două defecte de text care se pot satisface amândouă, alegi UNA singură formulare care satisface ambele criterii.
+6. Formularea nu aduce fapte noi, nu schimbă sensul din surse și nu mută o atribuire («spun mărcile») pe o afirmație care nu e a mărcilor. Nu rescrii fișierul de conținut: dai textul exact; orchestratorul îl trimite la executant să-l aplice.
+7. Pentru fiecare verificator implicat scrii dacă formularea îi satisface criteriul, cu citat din raportul lui.
 
 ## 4. Ce rămâne la Andreea (LISTA UNICĂ; `CLAUDE.md` doar trimite aici)
 Dacă punctul atinge oricare dintre acestea scrii «BLOCANT — rămâne la Andreea» cu motivul și te oprești:
