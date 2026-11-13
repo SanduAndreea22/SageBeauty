@@ -77,3 +77,32 @@ Necitite: `…director.md` (nu e pe listă), raportul research și brieful (nu p
 - ✓ Punct 5 (pronume) · ✓ Punct 6 (imagine/text, în descrieri) · ✓ Punct 7 (întrebare) · ✓ Punct 8 (diacritice în text; imagini NEVERIFICAT).
 - ✓ Criterii carusel 1–10 parcurse; ✗ 1 (salt la slide 5), 7 (argumentul nu se ține la P1, P3), 8 (slide 5 nu se înțelege singur, P2), 10 (legături slabe: P1–P3, cu reformulări).
 - ✓ Nu verific faptele/formatul/fluența (P3, P6 trimit la `verificator-fapte` și `evaluator-romana` pentru confirmare); fără «minor»; fără rescrierea fișierului; fără git.
+
+---
+
+# Reverificare (a doua și ultima trecere; textele de la slide 3, 4, 5, 6 recitite pe ecrane izolate)
+
+## VERDICT REVERIFICARE: NECLAR — mai pică 1 punct (N1) => conform limitei de runde, BLOCANT. Restul de 5 din 6 sunt rezolvate.
+
+## Cele 6 probleme
+- **P1 (slide 5, «puțină hidratare»): REZOLVAT.** «Vrei un aspect aproape fără machiaj, cu puțină culoare? Crema BB.» se justifică din slide 3 («aspect natural», «dă tenului puțină culoare»).
+- **P2 (slide 5, ultimul rând): REZOLVAT.** «Fiecare are și un dezavantaj: vezi dacă te poți împăca cu cel al produsului ales. Dacă nu, alege altul dintre cele trei.» Se înțelege singur pe ecran (introduce «dezavantaj»), «cel» se leagă de «un dezavantaj», pasul final are continuare, «ales … ales» a dispărut.
+- **P3 (slide 4, «nu înlocuiește»): REZOLVAT.** «Dezavantaj: de obicei, îngrijirea pielii trece pe plan secund față de corecția culorii.» «Față de ce» e spus, iar corecția culorii e chiar ce a descris propoziția dinainte; nu mai există concluzie fără premisă.
+- **P4 (fond vs CC, aceeași temă): ÎN PARTE REZOLVAT, dar a apărut N1 (mai jos).** Slide 2 («nu îngrijește pielea în plus») și slide 4 (îngrijirea pe plan secund față de corecția culorii) sunt acum fir justificat. Pe slide 6, «ca la fondul de ten» face legătura vizibilă, deci nu mai e repetiție întâmplătoare.
+- **P5 (culoare): REZOLVAT.** «dă tenului puțină culoare» (slide 3) vs «corectează culoarea tenului … roșeață, e tern sau gălbui» (slide 4) se deosebesc acum clar.
+- **P6 («de obicei» ×5): REZOLVAT ca logică** (nu mai sunt repetări; titlul «De obicei, pe scurt: …» acoperă rândurile și un străin îl citește ca o rezervă pentru tot ecranul). Dacă acoperirea e suficientă ca fidelitate, decid evaluatorul/verificator-fapte, nu eu. Ordinea «De obicei, pe scurt:» vs «Pe scurt, de obicei:» rămâne la `evaluator-romana`.
+
+## Defect nou adus de reparații
+
+**N1. Slide 6, rândul CC — «ca la fondul de ten» + «față de corecția culorii» sugerează ceva fals despre fond**
+- Citat: «Crema CC: acoperire ceva mai mare decât crema BB și, spun mărcile, corectează culoarea tenului. Dezavantaj: ca la fondul de ten, îngrijirea pielii trece pe plan secund față de corecția culorii.»
+- Problema: «ca la fondul de ten» ia și coada «față de corecția culorii», deci citit singur înseamnă că și la fond îngrijirea e pe plan secund față de corecția culorii. Fondul nu corectează culoarea nicăieri în caruzel; dezavantajul lui (slide 2, rândul 1 al aceluiași ecran) e «nu îngrijește pielea în plus». Comparația nu e simetrică, deci nu decurge din ce s-a spus. Cauzează și o mică contradicție între rândul 1 și rândul 3 ale aceluiași ecran.
+- Reformulare (păstrează firul, fără fapte noi): «Dezavantaj: și aici îngrijirea pielii trece pe plan secund, după corecția culorii.» Alternativă: «Dezavantaj: îngrijirea pielii trece pe plan secund față de corecția culorii, ca la fondul de ten în privința îngrijirii.» (prima e mai scurtă și mai clară).
+
+## Alte puncte recitite, fără defect
+Slide 3 («Mărcile o prezintă ca pe o cremă care hidratează și dă tenului puțină culoare»): clar. Slide 4: «ea» = crema CC, clar. Slide 5: cele trei rânduri-întrebare își găsesc propoziția-motiv pe slide 2, 3, 4. Slide 6, rândurile 1 și 2: se înțeleg singure și rezumă ce s-a spus. Slide 7, copertă, caption IG și TikTok: nemodificate, fără probleme. Diacritice în text: corecte.
+
+## Reguli verificate (reverificare)
+- ✓ P1, P2, P3, P5 rezolvate; ✓ P6 la logică.
+- ✗ Punct 4 (cauză → efect / argumentul se ține), slide 6, rândul CC: «ca la fondul de ten … față de corecția culorii» (N1).
+- Limita de runde: aceasta e reverificarea unică; N1 persistă ca punct de reparat => BLOCANT pentru orchestrator (reparația e o singură propoziție). Nu rezolv eu și nu modific fișierul caruselului.
