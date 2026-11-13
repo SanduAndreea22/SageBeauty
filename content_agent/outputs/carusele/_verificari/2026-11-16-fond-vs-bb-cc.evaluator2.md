@@ -78,3 +78,20 @@ Parafraza coincide cu mesajul intenționat (alt efect + dezavantaj propriu, aleg
 **Citit integral:** fișa evaluatorului (în mesajul de sarcină), `GRESELI-CARE-NU-SE-REPETA.md`, `REGULI-COMUNE.md`, `context/limba_romana_beauty.md`, `content_agent/CLAUDE.md` (secțiunile «Reguli de conținut» și «Echipa ca agenți separați», primite în context), fișierul caruselului `2026-11-16-fond-vs-bb-cc.md`, raportul research 13.11, brief-ul #Lu16.
 **NU am citit (neesențial pentru etapa 2 de fidelitate, EDUCAȚIONAL):** `knowledge/`, `preferinte.md`, `produse_incercate.md` (EDUCAȚIONAL: notele ei nu intră), `instagram_brand_strategy_profile.md`, `tone_of_voice.md`, `orchestrator.md`, `verificare.md` §0 (fișa de surse a fost judecată după CLAUDE.md, «Selecția informațiilor», și REGULI-COMUNE). Din acest motiv NU dau verdictul final combinat al evaluatorului (FLUENT/DE REPARAT): doar verdictul etapei 2, iar profilul strategic și `tone_of_voice.md` rămân necitite în această rulare.
 **NEVERIFICAT:** paginile-sursă ale research-ului (nu am web; mă bazez pe citatele din raport, care la 1a/1b/1e/pct. 2/pct. 7 sunt marcate de el cu pagini deschise, iar Today/Glam/Who What Wear sunt din rezumate); literele de pe imagini (negenerate).
+
+## Reverificare (o singură dată; versiunea reparată)
+
+**Verdict reverificare: FIDEL.** Cele 4 puncte sunt rezolvate, iar textele din prompturi sunt consecvente cu slide-urile. Nu mai pică nimic; nu e BLOCANT.
+
+- **Punctul 3 (slide 2, «în funcție de formulă»):** rezolvat. Slide 2 spune acum «Acoperirea fondului de ten poate fi de la ușoară la mare. De obicei, este mai mare decât a unei creme BB sau a unei creme CC. Finisajul poate fi de la luminos la mat.» ← research 1a [F] / 1b [F]. ✓
+- **Punctul 4 (slide 2, dezavantajul):** rezolvat. Dezavantajul e acum «de obicei nu îngrijește pielea în plus.» ← 1e (Healthline «usually lacks skin-friendly ingredients», [O]); «rolul lui este să acopere și să uniformizeze» a fost scos. ✓
+- **Punctul 1 (slide 6, BB):** rezolvat. «Crema BB: de obicei, acoperire ușoară și aspect natural. Dezavantaj: nu ascunde neapărat petele sau imperfecțiunile mai vizibile.» ← 1a, 1b, 1e. ✓
+- **Punctul 2 (slide 6, CC):** rezolvat. «Crema CC: de obicei, acoperire ceva mai mare decât crema BB și, spun mărcile, corectează culoarea tenului. Dezavantaj: de obicei, îngrijirea pielii trece pe plan secund.» ← 1a (cu dezacordul Today/Glam acoperit de «de obicei»), pct. 2, 1e. ✓
+- **Slide 6, rândul fondului:** neschimbat, FIDEL. «De obicei mai mare decât la crema BB sau crema CC. Dezavantaj: de obicei nu îngrijește pielea în plus.» ✓
+- **Consecvență prompturi:**
+  - Promptul imaginii 2 conține exact textul slide-ului 2 reparat (două paragrafe, fără «în funcție de formulă» și fără «rolul lui…»). ✓
+  - Promptul imaginii 6 conține exact cele trei rânduri ale slide-ului 6 reparat, inclusiv «de obicei» la BB și CC. ✓
+  - Lista de litere pentru slide 2 a fost actualizată (notă în fișier). ✓
+- **Fișa de surse:** acum «Majoritatea [O]…; [F] în raport sunt doar ordinea acoperirii BB → CC → fond (pct. 1a), acoperirea și finisajul fondului (1a, 1b), BB/CC distincte în surse (pct. 2)». Corespunde etichetelor din research: 1a ordinea și fondul [F], 1b fondul [F], pct. 2 [F]. Observația minoră despre «Toate [O]» e rezolvată. TIP EDUCAȚIONAL, surse excluse și lipsa experiențelor propuse rămân neschimbate. ✓
+- Alte modificări față de prima rundă: nu am verificat în afara celor cerute (slide 2, slide 6, prompturile 2 și 6, Fișa de surse). Restul fișierului rămâne cum a fost judecat în prima rundă.
+- Fără modificări în fișierul caruselului. Fără git.
