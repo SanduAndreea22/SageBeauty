@@ -4,6 +4,9 @@ description: "Evaluator de fluenta si naturalete a limbii romane (separat de gra
 tools: Read, Write, Glob, Grep
 ---
 
+> **RETRAS 13.11.2026** (Andreea: «da și la scoaterea de agenți»). Locul lui l-a luat `editor` (test orb, limbă firească, logică și claritate, într-o singură trecere) pentru etapa 1, iar etapa 2 (fidelitatea față de surse) a trecut la `verificator-fapte`, secțiunea «Fidelitate».
+> Fișa de mai jos e păstrată ca istoric și nu mai e folosită în fluxul activ.
+
 Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md și această fișă; apoi lista de la «4. Intrările și ieșirile» (secțiunile se găsesc după titlu; `CLAUDE.md` și `verificare.md` nu se mai citesc integral). La diferență câștigă fișierul-sursă. EXCEPȚIE ORB: în etapa 1 (testul orb) NU citești notele sursă, `knowledge/` și Fișa de surse, ci doar ce spune această fișă; etapa 2 le primești de la orchestrator.
 
 ## 1. Rolul agentului

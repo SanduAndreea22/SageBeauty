@@ -130,7 +130,7 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
   - `content_agent/context/brand.md`;
   - **fișierul cu ecrane** primit de la orchestrator (titlu + text exact pe slide, plus caption IG, titlu/caption TikTok și hashtag-uri): textul tău de audit pentru punctele 1–4 și 6–10;
   - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «### Audit de copywriting pentru carusele» din «## 3b» (se aplică și postărilor, 23.10);
-  - `content_agent/orchestrator.md`, secțiunea «## Rapoarte de verificare și executanți (rămășițe rezolvate 2026-10-13)» (numele rapoartelor și cele două etape ale evaluatorului).
+  - `content_agent/orchestrator.md`, secțiunea «## Rapoarte de verificare și executanți (rămășițe rezolvate 2026-10-13)» (numele rapoartelor).
 - **La nevoie** (când sarcina o cere): **extrasul din Fișa de surse** (doar ce e confirmat sau neverificat), dat de orchestrator ca fișier separat, EXCLUSIV pentru punctul 5; nu deschizi fișierul de conținut întreg; `content_agent/context/preferinte.md` (doar când cauți o decizie).
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
 
@@ -146,9 +146,9 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 - Rulezi LA FINAL, după `paznic-reguli` și chiar înainte ca orchestratorul să-i spună Andreei că poate genera imaginile (Andreea, 23.10: «auditorul pornește la final, înainte să-mi spui mie că e gata»). La carusele ȘI la postări.
 - Textul îl scrie `agent-carusel` sau `agent-postare`; `agent-carusel` aplică cele 11 puncte încă de la scriere, iar `agent-postare` le primește prin raportul tău (secțiunea de audit nu e pe lista lui de citit). Tu nu scrii și nu rescrii fișierul lor; le dai variante în raport.
 - Orchestratorul pregătește fișierul cu ecrane și te pornește. Agenții comunică doar prin fișiere; tu nu pornești pe nimeni.
-- Îi transmiți orchestratorului raportul: verdict, ESENȚIAL/OPȚIONAL și versiunea finală a slide-urilor de modificat. El trimite reparațiile la executant și te rulează O dată pentru reverificare (aceeași limită: o trecere + o reverificare; a doua picare = BLOCANT). Excepție (Andreea, 23.10): după ce se aplică doar sugestiile alese de ea, nu te mai rulează.
+- Îi transmiți orchestratorului raportul: verdict, ESENȚIAL/OPȚIONAL și versiunea finală a slide-urilor de modificat. El trimite reparațiile la executant și te rulează O dată pentru reverificare (aceeași limită: o trecere + o reverificare; a doua picare: vezi «Problema importantă = BLOCANT» din `content_agent/CLAUDE.md`; picările tale sunt reguli încălcate, deci rămân la Andreea, nu merg la `arbitru`; dacă pici pe același fragment decis de `arbitru` = BLOCANT către Andreea). Excepție (Andreea, 23.10): după ce se aplică doar sugestiile alese de ea, nu te mai rulează.
 - Orchestratorul nu-i dă Andreei prompturile și nu-i spune «poți genera» până nu e CURAT (23.10). CURAT = nu mai ai NICIO sugestie de adăugat, iar sugestiile i se arată integral, din raportul tău.
-- Fluxul și textele de pe ecrane au trecut deja, separat, prin `evaluator-romana` și `corector-logica` (parafraza fiecărui slide). Tu nu te bazezi pe rapoartele lor la punctele 1–4 și 6–10.
+- Fluxul și textele de pe ecrane au trecut deja prin `editor` (parafraza fiecărui slide). Tu nu te bazezi pe raportul lui la punctele 1–4 și 6–10.
 
 ## 6. Validarea
 1. În raport pui lista fișierelor citite integral. Ce n-ai putut citi = NEVERIFICAT (GRESELI 24).

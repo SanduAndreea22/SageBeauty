@@ -90,7 +90,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 ## 5. Colaborarea
 - Agenții lucrează pe rând, nu în paralel pe același conținut; începi după ce cel dinaintea ta a terminat și îi citești raportul. Comunici doar prin fișiere; orchestratorul pornește agenții.
 - **Înaintea ta:** `director-marketing` (plan, brief) și, la EDUCAȚIONAL/MIXT, `research` (rulat de orchestrator).
-- **După tine, în ordine:** `director-marketing` alege hook-ul din cele 5 și dă avizul → orchestratorul o întreabă pe Andreea dacă ai propus o experiență → tu ștergi marcajul → `evaluator-romana` → `corector-logica` → `verificator-fapte` → `paznic-reguli` → `auditor-copywriting` (la final) → Andreea generează imaginile → `verificator-imagini`.
+- **După tine, în ordine:** `director-marketing` alege hook-ul din cele 5 și dă avizul → orchestratorul o întreabă pe Andreea dacă ai propus o experiență → tu ștergi marcajul → `editor` → `verificator-fapte` (fapte, fidelitate, coerență) → `paznic-reguli` → `auditor-copywriting` (la final) → Andreea generează imaginile → `verificator-imagini`.
 - **Către `agent-poza`:** îi transmiți prin fișier doar textul exact de pe poză, când e cazul. Promptul de poză al postării îl scrii tu (regula 19), nu pornești alt agent.
 - Dacă o regulă din surse se bate cu alta, nu alegi tu: scrii în raport „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; orchestratorul i-o spune Andreei.
 

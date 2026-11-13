@@ -130,7 +130,7 @@ GRESELI 1–4 ✓ · 5 ✓ (întrebările către ea sunt de alegere/confirmare, 
 - **Experimentul 3 (NOU, Sa 07.11):** o postare personală cu invitație la răspuns. Ipoteză [H]: când întrebarea e chiar conținutul postării (poza e un chestionar la care se răspunde într-un cuvânt), vin mai multe comentarii reale decât la carusele cu întrebarea doar la final. **Prag [R]:** ≥2 comentarii de la ne-prietene (TikTok sau Instagram) la 48h exact; comentariile prietenelor («Prieteni») și spam-ul nu se numără. **Limită [H]:** schimbă și subiectul și formatul. Mi 04 (postare-întrebare) = al doilea punct pe aceeași ipoteză, citit cu același prag, nu experiment separat. Un punct de date nu confirmă nimic (3 postări pentru [H] → fapt).
 
 ## 4. Itemii
-Pentru toți: măsurare la **48h exact**, TikTok + IG separat. Flux simplu la fiecare (hook minim 5 de la executant → alegere director + aviz → citire → evaluator-romana (2 etape) → corector → verificator-fapte → paznic → auditor → imagini). La EDUCAȚIONAL/MIXT: `research` înainte de scris.
+Pentru toți: măsurare la **48h exact**, TikTok + IG separat. Flux simplu la fiecare (hook minim 5 de la executant → alegere director + aviz → citire → editor → verificator-fapte (fapte + fidelitate) → paznic → auditor → imagini). La EDUCAȚIONAL/MIXT: `research` înainte de scris.
 
 ### Mi 04.11 — postare O poză + 2–4 fraze — întrebare către public despre skincare — Valori/conexiune — brand
 - **Idee (a ei, 14.10, `idei_in_asteptare.md`):** «Ce produs de skincare ai cumpărat de mai multe ori și chiar merită banii?». Răspunsul ei personal intră doar dacă vrea ea. Un fapt despre site: pe Glow Diary fiecare produs are câmpul «Îl recumpăr?» (`despre_mine.md`).

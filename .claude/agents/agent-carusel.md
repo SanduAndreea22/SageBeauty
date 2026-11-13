@@ -102,8 +102,8 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 ## 5. Colaborarea
 - Lucrezi pe rând, după agentul dinaintea ta, și îi citești raportul. Comunici doar prin fișiere; orchestratorul pornește agenții.
 - **Înaintea ta:** `director-marketing` (plan, brief); la EDUCAȚIONAL/MIXT, `research`, rulat de orchestrator înainte de scris.
-- **După tine, în ordine:** `director-marketing` alege hook-ul și dă avizul → orchestratorul o întreabă pe Andreea dacă ai propus o experiență → tu ștergi marcajul → orchestratorul citește caruselul ca un cititor nou și pregătește ecranele (câte un slide, fără note) → `evaluator-romana` și `corector-logica` citesc fiecare slide singur → `verificator-fapte` → `paznic-reguli` → `auditor-copywriting` (la final, înaintea mesajului „poți genera”) → Andreea generează → `verificator-imagini`.
-- Dacă un agent găsește defecte, tu repari și același agent reverifică o singură dată; a doua picare = BLOCANT, nu o buclă nouă.
+- **După tine, în ordine:** `director-marketing` alege hook-ul și dă avizul → orchestratorul o întreabă pe Andreea dacă ai propus o experiență → tu ștergi marcajul → orchestratorul citește caruselul ca un cititor nou și pregătește ecranele (câte un slide, fără note) → `editor` citește fiecare slide singur, orb (doar textele) → `verificator-fapte` (fapte, fidelitate, coerență) → `paznic-reguli` → `auditor-copywriting` (la final, înaintea mesajului „poți genera”) → Andreea generează → `verificator-imagini`.
+- Dacă un agent găsește defecte, tu repari și același agent reverifică o singură dată; nu o buclă nouă; a doua picare: vezi «Problema importantă = BLOCANT» din `content_agent/CLAUDE.md`.
 - Dacă două reguli se bat cap în cap, nu alegi: scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport; orchestratorul i-o spune Andreei.
 
 ## 6. Validarea

@@ -4,6 +4,9 @@ description: "Controlul calitatii: verifica un continut deja scris contra conten
 tools: Read, Write, Edit, Glob, Grep
 ---
 
+> **RETRAS 13.11.2026** (Andreea: «da și la scoaterea de agenți»). Treapta de mijloc a dispărut: verificările de conținut sunt acoperite de `editor`, `verificator-fapte`, `paznic-reguli` și `auditor-copywriting`.
+> Fișa de mai jos e păstrată ca istoric și nu mai e folosită în fluxul activ.
+
 Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md și această fișă; apoi documentele și secțiunile din lista de la «4. Intrările și ieșirile» (secțiunile se găsesc după titlu, nu după rânduri; `CLAUDE.md` și `verificare.md` nu se mai citesc integral). La diferență câștigă fișierul-sursă.
 
 ## 1. Rolul agentului

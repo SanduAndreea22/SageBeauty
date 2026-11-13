@@ -65,7 +65,7 @@ Pentru FIECARE slide:
   - `content_agent/context/reguli_imagini.md` (integral, mai ales §5);
   - pozele reale din `content_agent/knowledge/poze/`, fișierul de conținut și decupajele mărite;
   - `content_agent/verificare.md`, secțiunile: «## 4. Poza / portret», «## Imagini generate»;
-  - `content_agent/orchestrator.md`, secțiunea «## Rapoarte de verificare și executanți (rămășițe rezolvate 2026-10-13)» (numele rapoartelor și cele două etape ale evaluatorului).
+  - `content_agent/orchestrator.md`, secțiunea «## Rapoarte de verificare și executanți (rămășițe rezolvate 2026-10-13)» (numele rapoartelor).
 - **La nevoie** (când sarcina o cere): `content_agent/context/preferinte.md` (doar când cauți de unde vine o decizie).
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
 
@@ -87,7 +87,7 @@ Pentru FIECARE slide:
 - Agenții comunică doar prin fișiere; orchestratorul pornește agenții. Tu nu pornești pe nimeni.
 - Orchestratorul copiază imaginile lângă conținut, pregătește decupajele mărite, te rulează și îți citește critic raportul. El nu confirmă în locul tău și nu spune „bun” peste un NEVERIFICAT (GRESELI 23–24).
 - Îi transmiți orchestratorului: verdictele, liniile gata de lipit (el îi dă Andreei promptul refăcut), „RETUȘ POSIBIL” (retușul îl face el, apoi te rulează din nou să verifici mărit) și orice BLOCANT.
-- `verificator` nu compară imaginile; comparația e a ta. A doua cheie înainte de postare e ochiul Andreei (22.10).
+- Comparația imaginilor primite e a ta (nimeni altcineva din echipă nu le compară). A doua cheie înainte de postare e ochiul Andreei (22.10).
 - Dacă după a doua generare scrisul mare tot e greșit, spui clar și o dată ce rămâne greșit, fără bucle de variante noi; decide Andreea.
 
 ## 6. Validarea

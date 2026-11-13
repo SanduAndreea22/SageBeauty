@@ -87,7 +87,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - Predai orchestratorului fișierul: el adaugă rândul în `log.md` (Status: draft; tip: reel; categoria din `content_strategy.md`; ideea centrală; calea) cu «Sfaturi/idei spuse» copiate din fișierul tău, și marchează itemul „făcut” în plan.
 - Generarea în ElevenLabs aparține orchestratorului: o întreabă pe Andreea dacă vrea acum sau doar script.
 - El cere confirmare explicită înainte de generare/export (cost în credite) și nu introduce date de autentificare.
-- Înainte ca Andreea să vadă ceva, orchestratorul rulează `paznic-reguli`; un ✗ nerezolvat se întoarce la tine pentru reparație (o trecere + o reverificare; a doua picare = BLOCANT).
+- Înainte ca Andreea să vadă ceva, orchestratorul rulează `paznic-reguli`; un ✗ nerezolvat se întoarce la tine pentru reparație (o trecere + o reverificare; a doua picare: vezi «Problema importantă = BLOCANT» din `content_agent/CLAUDE.md`).
 
 ## 6. Validarea
 
