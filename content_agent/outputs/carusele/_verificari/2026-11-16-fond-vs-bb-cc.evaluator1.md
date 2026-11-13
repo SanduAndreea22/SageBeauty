@@ -127,3 +127,24 @@ Parafraza slide 4 (ecran): crema CC acoperă ceva mai mult decât crema BB; măr
 
 Reguli verificate: ✓ test orb; ✓ fără calcuri; ✓ fără termeni scurtați; ✓ fără fapte adăugate; ✓ ecran înțeles singur. Limită de runde: respectată, nu mai pică nimic, deci fără BLOCANT.
 Citite în plus: `scratchpad/lu16-fragmente-v3b.md`. Necitite (intenționat, test orb): notele sursă, `knowledge/`, Fișa de surse, brief, research, fișierul caruselului. Doar aceste două fragmente au fost reevaluate; restul caruselului rămâne cu verdictul din reverificare (FIRESC, cu cele 2 puncte acum rezolvate).
+
+---
+
+# Reverificare după etapa 2 (slide 2 și slide 6; test orb)
+
+Intrare: doar `scratchpad/lu16-fragmente-v4.md`. Fără fișierul caruselului, brief, research, note. Ultima rundă a itemului.
+
+## Verdict: FIRESC (nimic care să pice; două observații opționale, nemarcate ca defect)
+
+**Slide 2** — «Acoperirea fondului de ten poate fi de la ușoară la mare. De obicei, este mai mare decât a unei creme BB sau a unei creme CC. Finisajul poate fi de la luminos la mat.» / «Dezavantaj: de obicei nu îngrijește pielea în plus.»
+- FIRESC. «De obicei» apare în două propoziții separate (a doua și ultima), nu în aceeași frază; ritmul e curat, propozițiile scurte. «mai mare decât a unei creme BB sau a unei creme CC» e corect și se înțelege; ușor rigid (mai vorbit: «decât la o cremă BB sau CC»), dar nu e defect și nu cer schimbarea.
+- Parafraza: acoperirea fondului de ten variază de la ușoară la mare, de obicei mai mare decât la cremele BB/CC; finisajul poate fi de la luminos la mat. Minus: de obicei nu îngrijește pielea în plus.
+
+**Slide 6** — titlu «Pe scurt: efectul și dezavantajul fondului de ten, al cremei BB și al cremei CC»; trei rânduri.
+- FIRESC. Titlul se aude firesc («fiecare la genitiv»). Rândurile se înțeleg singure.
+- Observație opțională (nu defect): «de obicei» apare de 5 ori pe ecran (de două ori în rândul fondului de ten și de două ori în rândul cremei CC, o dată la crema BB). Hedging-ul e acceptabil la o comparație, dar rândul cremei CC («Crema CC: de obicei, acoperire ceva mai mare decât crema BB … Dezavantaj: de obicei, îngrijirea pielii…») e cel mai încărcat. Dacă etapa 2 permite, un singur «de obicei» pe rând ar suna mai ușor; nu o cer, fiindcă fidelitatea e decizia etapei 2.
+- Observație opțională: «Crema CC: de obicei, acoperire ceva mai mare decât crema BB și, spun mărcile, corectează culoarea tenului.» amestecă o grupare nominală cu un verb («acoperire … și corectează»); se înțelege la citire, e stil de ecran-rezumat, nu o marchez.
+- Parafraza: fondul de ten acoperă de la puțin la mult, de obicei mai mult decât crema BB/CC, dar de obicei nu îngrijește pielea în plus; crema BB: de obicei acoperire ușoară și aspect natural, dar nu ascunde neapărat petele sau imperfecțiunile mai vizibile; crema CC: de obicei acoperă puțin mai mult decât crema BB și, spun mărcile, corectează culoarea tenului, dar de obicei îngrijirea pielii trece pe plan secund.
+
+Reguli verificate: ✓ test orb; ✓ denumiri consecvente; ✓ fără calcuri; ✓ atribuire către mărci firească; ✓ ecran înțeles singur; ✓ fără fapte adăugate. Limită de runde: respectată, fără BLOCANT.
+Citite în plus: `scratchpad/lu16-fragmente-v4.md`. Necitite (intenționat, test orb): notele sursă, `knowledge/`, Fișa de surse, brief, research, fișierul caruselului. Doar aceste fragmente au fost reevaluate.
