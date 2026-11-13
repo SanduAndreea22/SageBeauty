@@ -148,3 +148,26 @@ Intrare: doar `scratchpad/lu16-fragmente-v4.md`. Fără fișierul caruselului, b
 
 Reguli verificate: ✓ test orb; ✓ denumiri consecvente; ✓ fără calcuri; ✓ atribuire către mărci firească; ✓ ecran înțeles singur; ✓ fără fapte adăugate. Limită de runde: respectată, fără BLOCANT.
 Citite în plus: `scratchpad/lu16-fragmente-v4.md`. Necitite (intenționat, test orb): notele sursă, `knowledge/`, Fișa de surse, brief, research, fișierul caruselului. Doar aceste fragmente au fost reevaluate.
+
+---
+
+# Reverificare slide 6 (după ultima reparație; test orb)
+
+Intrare: doar `scratchpad/lu16-slide6-v5.md`. Fără fișierul caruselului, brief, research, note.
+
+## Verdict: DE REPARAT (două puncte mici; restul FIRESC)
+
+**Titlu:** «De obicei, pe scurt: efectul și dezavantajul fondului de ten, al cremei BB și al cremei CC»
+- «al cremei BB și al cremei CC»: FIRESC (genitivul repetat se aude curat; nu cer schimbare).
+- «De obicei, pe scurt:» → **DUBIOASĂ**. «De obicei» pus în fruntea unui titlu, înaintea lui «pe scurt», nu are cui să se atașeze și sună ca un calc/rest de editare: cititoarea întreabă «de obicei ce?». «Pe scurt, de obicei:» e mai natural, dar tot cere cuvântul pe care îl hedge-uiește. Variante: «Pe scurt, de obicei: efectul și dezavantajul fondului de ten, al cremei BB și al cremei CC» (hedge-ul rămâne, ordinea e cea vorbită) sau «Pe scurt: efectul și dezavantajul fondului de ten, al cremei BB și al cremei CC» (fără hedge; cum e acum, «de obicei» din rânduri a fost scos, deci hedge-ul din titlu nu mai e necesar). Decizia pe fidelitate, la etapa 2.
+
+**Ritmul rândurilor** (fond de ten / crema BB / crema CC): FIRESC. «De obicei» a dispărut din rânduri; fiecare rând are aceeași structură (produs: acoperire; «Dezavantaj: …»), ritmul e curat, iar rândul 3 e doar puțin mai lung. «acoperire … și, spun mărcile, corectează culoarea tenului» (nominal + verb) se înțelege la citire, nu o marchez.
+
+**Rând 3:** «Dezavantaj: și aici îngrijirea pielii trece pe plan secund, după corecția culorii.»
+- «după corecția culorii» se înțelege: îngrijirea vine după (în ordinea priorităților) corecția culorii. FIRESC; «după» = «în urma/în ordine după», fără ghicit.
+- «și aici» → **DUBIOASĂ**. Rândul de dinaintea (crema BB) nu spune nimic despre îngrijire; singurul loc cu îngrijirea e rândul fondului de ten, mai sus, iar «și aici» obligă cititoarea să se întoarcă două rânduri și să ghicească la ce se referă (ecranul trebuie înțeles din ce stă înainte, nu din ce stă mai departe). Alternativă: «Dezavantaj: îngrijirea pielii trece pe plan secund, după corecția culorii.» (fără «și aici»). Dacă se vrea legătura cu fondul de ten, «ca la fondul de ten, îngrijirea pielii trece pe plan secund, după corecția culorii» o face explicită.
+
+**Parafraza slide 6 (ecran):** pe scurt, pentru fondul de ten, crema BB și crema CC: fondul acoperă de la puțin la mult, mai mult decât cremele, dar nu îngrijește pielea în plus; crema BB acoperă ușor și arată natural, dar nu ascunde neapărat petele și imperfecțiunile mai vizibile; crema CC acoperă puțin mai mult decât BB și, spun mărcile, corectează culoarea tenului, dar și la ea îngrijirea pielii vine după corecția culorii.
+
+Reguli verificate: ✓ test orb (rânduri, ritm); ✗ titlu: «De obicei, pe scurt:» (hedge fără referent / ordine nefirească); ✗ rând 3: «și aici» (trimitere spre alt rând, neclară); ✓ genitiv «al cremei BB și al cremei CC»; ✓ fără fapte adăugate. Limită de runde: dacă punctele nu se repară, BLOCANT (decizia orchestratorului/Andreei).
+Citite în plus: `scratchpad/lu16-slide6-v5.md`. Necitite (intenționat, test orb): notele sursă, `knowledge/`, Fișa de surse, brief, research, fișierul caruselului.

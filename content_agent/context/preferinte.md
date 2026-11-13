@@ -684,3 +684,6 @@ Aplicate: (20) textul de pe poza singură îl scrie `agent-postare`; (21) Dovad�
 
 ## 2026-11-13 — Planul 16–22.11 amânat; Mi 18.11 = postare Studio (Andreea)
 Andreea: «Atunci amânăm planul. Miercuri pe 18 punem postare de la studio.» Planul pentru 16–22.11 NU se scrie acum (directorul nu pornește ciorna; reia la cererea ei). **Mi 18.11 = campania Studio 1 «Singura culoare caldă» (Dr. PAWPAW), fereastra 14–16.** Planul activ 11–17.11 rămâne cum e (Lu 16 și Ma 17 nedecise, de ea). Citiri Studio: 24h Jo 19, 48h Vi 20 (după ora postării). Cele 4 imagini rămân de generat de ea; eu le verific mărite înainte de postare.
+
+## 2026-11-13 — Rutina mutată pe Sa 14, personala pe Du 15, haul iese (Andreea)
+Andreea: «da, așa facem. Scuze» (după ce nu a postat Vi 13). **Sa 14 = «Rutina de dimineață» (14–16); Du 15 = personala «ChatGPT cum mă vede» (Exp. 3, citire 24h Lu 16, 48h Ma 17); haul-ul TikTok iese din plan (idei în așteptare).** Lu 16 (fond vs BB/CC, în verificări) și Ma 17 (Exp. 4) neschimbate; Mi 18 Studio.
