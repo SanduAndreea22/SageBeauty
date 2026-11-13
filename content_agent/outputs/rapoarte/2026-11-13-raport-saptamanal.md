@@ -8,6 +8,22 @@ Cifrele nu s-au mișcat și nu s-au mișcat pentru că am schimbat de fiecare da
 2. **Salvările și distribuirile vin din caruselele educaționale de alegere** (bronzer vs contur 12 salvări, ordinea 4, pudră 3, blush guide 2 salvări + 2 distribuiri). Nu aduc urmăritori.
 3. **Comentarii: 1 real din 9 postări** (pudra, 28.10). La ~4.200 de vizualizări pentru toată seria, pragul «≥2 comentarii reale de la ne-prietene» nu se poate atinge la volumul nostru; experimentele 3 și 4 se măsoară cu un prag pe care nu-l putem lovi.
 
+## Ce NU a mers pentru comunitate (ținta ei, 13.11: «lucrăm de ~1 lună și nimic»)
+Doar cifre din log; fără estimări.
+- **Comentarii:** 1 real din 9 postări TikTok (pudră 28.10), 0 pe Instagram [F]. Postările-întrebare (Avant, postarea din 05.11, unde întrebarea era chiar conținutul) au 0 [F].
+- **Instagram:** 842 urmăritori la 12.11, față de 846 la 14.10 [F]/[C]: −4 în ~4 săptămâni. Ultimele 6 postări cu audiență sunt 97,6–100% urmăritori, 35–74 de vizualizări, 0 comentarii, 0 salvări, 0 distribuiri [F]. Nimeni din afara cercului nu vede conținutul.
+- **TikTok:** 97–99% non-urmăritori, 0–2 urmăritori noi pe postare (4 în total la 4.212 vizualizări); 922 urmăritori, +7 net în 28 de zile; 70 vizite în profil la 10,1K vizualizări [F]/[C]. Postările cu o poză: 1,0–1,4 s per vizualizare (setting vs fixing 1,4 s; Avant 1,0 s).
+- **Singurul lucru care a mers:** conținut util care se salvează (bronzer 12 salvări; ordinea 4; pudră 3), dar salvarea nu a adus relație: bronzer 0 urmăritori noi [F].
+- **Ce există totuși, ca bază de pornire [F]:** spectatori care REVIN pe TikTok: 32–43% la MAC (32), pudră (37), Banana (38), concealer–fond (41), blush guide (42), finisaje (43), Avant (34); 23% la bronzer. Adică o treime–două cincimi din cei care ne văd au mai văzut conținutul nostru. Asta e singurul semnal de comunitate care se vede în cifre și îl urmărim de acum.
+- **Totalul «persoane unice care interacționează» (ținta ≥100):** [LIPSĂ] (platformele nu-l dau).
+
+**Ipotezele ei, confirmate sau respinse din log:**
+1. *«Întrebarea e doar la final și puțini ajung acolo.»* **Parțial susținută, nu confirmată [H].** Se văd 22–39% din slide-uri în medie, deci ultimul slide e văzut de mai puțini [F]. Dar la postările în care întrebarea era chiar conținutul (Avant, 05.11) sau a fost în caption (blush guide: întrebare în caption TikTok) tot 0 comentarii; singura excepție, pudra, avea întrebarea în caption și răspunsul era un cuvânt-marcă [F]. Plasarea nu a fost testată pe un carusel cu atenție mare; Experimentul 4 (întrebare pe copertă) și întrebarea în prima linie de caption o testează.
+2. *«Conținutul util se salvează dar nu creează relație; lipsește o serie/persoană recurentă.»* **Susținută de cifre, netestată [H].** 12 salvări → 0 urmăritori; 3 săptămâni fără o formulă care se repetă pe copertă (subiecte diferite la fiecare postare) [F]; bio-ul TikTok nu repeta promisiunea Instagram (12.11, de verificat dacă s-a schimbat). Nicio serie recurentă n-a fost încercată în perioadă [F], deci nu o putem respinge.
+3. *«Comunitatea nu se construiește doar din postări.»* **Nu se poate verifica din log [LIPSĂ]:** nu avem nicio cifră despre răspunsurile ei la comentarii (singurul comentariu real, pudră: răspuns [LIPSĂ]) sau comentariile ei pe alte conturi. [C] Cu 1 comentariu la 4.212 vizualizări, singura parte pe care o controlăm direct e ce facem noi pe lângă postare. Alegerea mea: o testăm în sprint, cu cifrele ei raportate în fiecare vineri.
+
+**Alegerea mea: «Sprint comunitate 14 zile» (16–29.11), 3 schimbări, detalii în ciornă §A.** Măsurăm doar semnale de comunitate, nu vizualizări.
+
 ## A. Prezentare generală
 - **Perioada:** Vi 06.11 – Vi 13.11. **Publicate: 5** (concealer–fond Vi 06 20:38; haul IG Du 08 ~13:55, postat de ea, doar Instagram, neplanificat; Blush guide Lu 09 14:53; Avant Eye Cream Ma 10 20:30; setting vs fixing Jo 12 18:47). Din plan **nu s-au postat**: ChatGPT (Sa 07, mutat de două ori), Rutina de dimineață (Vi 13, mutată pe Sa 14); Mi 11 a fost ziua liberă. Zile cu postare: 5 din 8 [C].
 - **TikTok, săptămâna asta (4 postări cu cifre):** 380 + 615 + 257 + 257 = 1.509 vizualizări, media 377 [C]; salvări 2 + 2 + 0 + 0 = 4; distribuiri 2 (blush); comentarii 0; urmăritori noi 1 (blush). Setting vs fixing e la ~27h, nu la 48h; 48h = Sa 14 ~18:47 [LIPSĂ].
@@ -75,7 +91,7 @@ Ce intră în ciornă: pct. 1–5 de mai sus. Orchestratorul poate trece în `id
 ## Ce nu am citit / date lipsă
 - **Citit integral:** GRESELI, REGULI-COMUNE, fișa, `prompts/director_marketing.md`, `STARE.md`, `plan_continut.md`, `log.md` (181 rânduri), `idei_in_asteptare.md`, ciorna 11–17.11, raportul 30.10, rapoartele 12.11 (retenție/follow, research profil), concluzia 06.10, `instagram_brand_strategy_profile.md`, `content_strategy.md`, `retro/2026-10-13.md`, `CLAUDE.md` (primit în context), `tone_of_voice.md` r. 33–101.
 - **Parțial/căutări:** `produse_incercate.md` (titluri + sprâncene), `preferinte.md` (căutări), `studio_campanie.md` (căutare «săptămână»).
-- **Necitit:** `brand.md`, `audience.md`, `identitate_vizuala.md`, `reguli_imagini.md`, `verificare.md` §0/§1/§6, capturile originale (.jpg). **Verificare incompletă;** `paznic-reguli` nu a rulat; nu dau verdict final.
+- **Necitit:** `brand.md`, `audience.md`, `identitate_vizuala.md`, `reguli_imagini.md`, `verificare.md` §0/§1/§6, capturile originale (.jpg). **Verificare incompletă;** controlul de reguli (`auditor-copywriting`, Partea B; `paznic-reguli` e retras în CLAUDE.md actualizat) nu a rulat; nu dau verdict final.
 - **[LIPSĂ]:** setting vs fixing la 48h (Sa 14 ~18:47, TikTok Spectatori total + IG); postarea-întrebare 05.11 la 48h; paleta 24.10 pe TikTok; haul IG după 6h; urmăritori noi săptămâna trecută; data aplicării bio/fixare TikTok; persoane unice care interacționează.
 
 ## Reguli verificate
