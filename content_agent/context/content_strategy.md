@@ -62,6 +62,7 @@ folosesti direct, fara sa consumi un item din el (vezi "Cand Andreea da o tema e
 - **Rezultatele se judeca la ~48h**, nu la cateva ore; vizualizarile vin din postari noi (ritmul conteaza).
 - **PLATIT ≠ organic:** „Dau note BelleBox” (9,3% like) si fondul promovat NU se folosesc ca dovada (CORECTURA 2026-10-02); „Dau note” nu are inca o cifra organica buna.
 - **X vs Y generic, pudră 28.10 (TikTok, ~50h, organic):** 570 viz., 3 salvări, 0 distribuiri, 1 comentariu real [F]; un singur prag din două atins; un punct de date, nu tipar [H]. Detalii: `outputs/rapoarte/2026-10-30-masuratori-si-decizie-lu02.md`.
+- **Seria 27.10–12.11 (9 postări TikTok, organic, raport 13.11):** postările cu O poză (MAC, postarea-întrebare, Avant, setting vs fixing) au 244–285 viz., 0 salvări, 1,0–2,5 s per vizualizare; caruselele educaționale de alegere cu rezumat (bronzer 12 salvări, ordinea 4, pudră 3, blush 2 salvări + 2 distribuiri) au 7–12 s per vizualizare; ora nu separă rezultatele; 1 comentariu real la 4.212 viz. Tipar din 4 postări, cauza [H]. Detalii: `outputs/rapoarte/2026-11-13-raport-saptamanal.md`.
 - **TikTok vs Instagram:** pe TikTok ajunge publicul tinta (femei pasionate de beauty, skincare, fara limita de tara/varsta, 22.10); postarile Instagram raman la cercul existent (la 29.09: 850 urmaritori, 84,7% barbati; fila Audienta lipsea). Formularea „TikTok = crestere, IG = vitrina” NU mai e regula (RESPINS 29.09).
 
 ## Idei venite din comentarii (pentru planul urmator)
