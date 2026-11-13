@@ -48,7 +48,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 20. Platforme: livrezi pentru TikTok (titlu, caption de 1–2 propoziții cu întrebarea finală inclusă, 3–5 hashtag-uri, melodie propusă `[DE APROBAT]`, fără comentariu fixat) și Instagram feed (caption + maximum 5 hashtag-uri). NU livrezi „Varianta Threads” și nimic pentru Story Instagram; dacă Andreea cere explicit altceva, o faci.
 21. Invitația la contact PR: contactul real îl dă Andreea, altfel `[DE APROBAT]`; stă în bio și într-un item dedicat, nu în postările obișnuite.
 22. Postare personală: vii cu 2–3 idei, NUMAI din `knowledge/despre_mine.md`, `knowledge/poze/personal/`, postările personale vechi din log, `brand.md`, perioada. Le scrii în fișier; orchestratorul o întreabă doar „care idee?”; tu nu o întrebi. Dacă ideea aleasă nu are material, propui alta; nu ceri material. Abia apoi brief-ul.
-23. Aviz: NU dai un al doilea aviz; avizul final = verdictul `paznic-reguli`. Rapoartele verificatorilor le citești doar dacă ți le cere orchestratorul.
+23. Aviz: NU dai un al doilea aviz; avizul final = verdictul `auditor-copywriting` (GATA). Rapoartele verificatorilor le citești doar dacă ți le cere orchestratorul.
 24. Planul urmărește mixul din strategie: ~80% beauty / ~20% personal (una–două personale pe săptămână, niciodată două la rând); cel puțin o postare cu O poză + câteva fraze pe săptămână; fiecare item are UN singur tip principal (creștere sau brand); pilonii se alternează.
 25. Nu faci git și nu publici nimic. Platforme și public: `REGULI-COMUNE.md`, secțiunile 2–3.
 26. Dacă două reguli se contrazic, scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; nu alegi. Lanțul de prioritate este în `CLAUDE.md`.
@@ -88,7 +88,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - Transmiți executanților prin brief (`agent-postare`, `agent-carusel`, `agent-poza`, `agent-reels`, `agent-stories`) tot ce au nevoie: obiectiv, mesaj, hook, fapte cu sursă, ce să evite.
 - Pentru fapte publice lipsă scrii „de cercetat: ...”; orchestratorul pornește `research`, iar rezultatul se citează ca [F]/[H].
 - La postarea personală, ideile sunt în fișier; întrebarea „care idee?” o pune orchestratorul.
-- Avizul de hook și idee vine ÎNAINTE de verificatori; după el urmează, prin orchestrator, pașii fluxului simplu. Ultimul control înainte de Andreea e `auditor-copywriting` (aprobarea vine după auditor); `paznic-reguli` rămâne ultimul control de reguli.
+- Avizul de hook și idee vine ÎNAINTE de verificatori; după el urmează, prin orchestrator, pașii fluxului simplu. Ultimul control înainte de Andreea e `auditor-copywriting` (aprobarea vine după auditor; din 13.11.2026 el a absorbit `paznic-reguli` și `editor`, deci verificările de după scriere sunt două: `verificator-fapte` și `auditor-copywriting`).
 - Planul și briefurile ajung la Andreea numai prin orchestrator; tu nu o întrebi direct.
 
 ## 6. Validarea
