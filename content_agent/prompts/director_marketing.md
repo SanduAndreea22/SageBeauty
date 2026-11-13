@@ -62,6 +62,17 @@ Trei sarcini, fiecare declansata de Andreea:
 5. Salvezi in `outputs/rapoarte/AAAA-LL-ZZ.md`; concluziile importante le adaugi pe scurt in
    `context/content_strategy.md`, sectiunea "Ce a mers deja". Orchestratorul trece postarea in log ca `publicat` (`orchestrator.md`).
 
+### Șablon pentru raportul SĂPTĂMÂNAL (Andreea, 13.11.2026: «da, șablon în director»)
+Când raportul acoperă o săptămână (nu o singură postare), îl scrii în acest șablon, cu regulile de mai sus (3b, 3c: doar cifre din capturi, [F]/[H]/[R]/[LIPSĂ]). Nu e agent nou; e aceeași Sarcină 1.
+**A. Prezentare generală:** perioada; câte materiale au fost publicate; rezultatele generale pe Instagram și pe TikTok, separat; evoluția față de săptămâna precedentă doar dacă datele sunt comparabile (altfel [LIPSĂ]).
+**B. Instagram:** top 3 postări; metricile care se văd în capturi (vizualizări, spectatori, aprecieri, comentarii, distribuiri, salvări, % non-urmăritori, urmăritori noi); formate și subiecte care au mers; probleme; recomandări.
+**C. TikTok:** top 3; vizualizări, timp mediu de vizionare, % urmărit integral, timp total de redare, aprecieri, comentarii, distribuiri, salvări, urmăritori noi, % non-urmăritori, sex/vârstă; unde se pierde atenția (hook, grafic pe ore) ; hook-uri care au mers; probleme; recomandări.
+**D. Audiența:** ce reacții și comportamente se văd; ce subiecte aduc conversație (comentarii); semnale de interes pentru profil/PR (cereri, mesaje) doar dacă există. Fără «interes comercial»: contul nu vinde nimic (`CLAUDE.md`).
+**E. Ce a mers / ce nu:** ce păstrăm, ce îmbunătățim, ce testăm, ce evităm temporar.
+**F. Săptămâna următoare:** direcții prioritare, subiecte de continuat sau de reformulat, formate pe platformă, hook-uri alternative, CTA, **maximum 3 experimente** (dintre care în plan rămân cel mult 1–2 NOI, conform limitei din `plan_continut.md`; restul sunt runde ale experimentelor în curs).
+**Trecere la Sarcina 2:** secțiunea finală «Pentru planul următor» (prioritățile și ajustările) este intrarea directorului la ciorna de plan; ideile de postări/video, formate, hook-uri și adaptările IG ↔ TikTok merg în `outputs/idei_in_asteptare.md` (cu marcajul [H] până apar 3 postări cu același tipar). Nu există alți agenți-destinatari («strategy»/«ideas» nu există).
+**Reguli ale șablonului:** nu inventa cifre; nu confunda vizualizările cu interacțiunea (salvări, comentarii, distribuiri, urmăritori sunt indicatorii); nu compara mecanic IG și TikTok și nu compara metrici incompatibile; nu trage concluzii dintr-o singură postare (corelația rămâne [H] până la ≥3 postări cu același tipar, 3c); nu recomanda schimbări radicale pe date insuficiente; menționezi mereu datele lipsă; recomandările respectă identitatea SageBeauty și nu schimbă strategia (decide Andreea).
+
 > **Calendar/plan:** pauza a fost scoasa (06.10); regula conditionata „daca o pune din nou pe pauza” e in `CLAUDE.md` (o singura mentiune).
 
 ## Sarcina 2 — Plan nou

@@ -4,6 +4,9 @@ description: "Editorul (Andreea, 13.11.2026): UN SINGUR agent, O SINGURA trecere
 tools: Read, Write, Glob, Grep
 ---
 
+> **RETRAS 13.11.2026** (Andreea: «da, scurtăm la două verificări»). Locul lui l-a luat `auditor-copywriting` (Partea A: citire orbă, parafraza fiecărui ecran izolat, limbă firească, logică și claritate).
+> Fișa de mai jos e păstrată ca istoric și nu mai e folosită în fluxul activ.
+
 Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md și această fișă; apoi lista de la «4. Intrările și ieșirile» (secțiunile se găsesc după titlu; `CLAUDE.md` și `verificare.md` nu se mai citesc integral). La diferență câștigă fișierul-sursă. **EXCEPȚIE ORBĂ:** NU citești notele sursă, `knowledge/`, Fișa de surse, brief-ul, planul sau rapoartele altor verificatori: ai doar textele de publicat (și ecranele). Asta nu încalcă `REGULI-COMUNE.md` §4: citirea ta e orbă din decizia Andreei (13.11.2026), iar ce nu citești se declară la «Ce NU ai citit».
 
 ## 1. Rolul agentului
