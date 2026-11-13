@@ -207,13 +207,13 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 
 - [ ] **Citirea orchestratorului ca un om care vede postarea prima oara** (Andreea, 2026-09-30): slide cu slide; constatarile ii sunt spuse Andreei la livrare; firul nu se leaga → inapoi la agent.
 
-- [ ] **Corectorul de logica (`corector-logica`) a raspuns CLAR (= GATA DE GENERAT)** inainte de livrare — textele se inteleg
+- [ ] **`editor` a raspuns FIRESC si CLAR (= GATA DE GENERAT)** inainte de livrare (13.11: un singur agent pentru limba si logica; inlocuieste `evaluator-romana` etapa 1 si `corector-logica`) — textele se inteleg
       din prima si fiecare punct spune ceva nou. *(2026-09-26, cerut de Andreea dupa waterproof A si B.)*
 
-- [ ] *(in fluxul simplu, dupa `corector-logica`, 22.10; `CLAUDE.md`, sectiunea „Echipa ca agenti separati”)* **`verificator-fapte` a raspuns CORECT** (produse, nuante, numere, coerenta intre slide-uri/caption/alt text/TikTok) inainte de aviz.
+- [ ] *(in fluxul simplu, dupa `editor`, 22.10; `CLAUDE.md`, sectiunea „Echipa ca agenti separati”)* **`verificator-fapte` a raspuns CORECT** (produse, nuante, numere, coerenta intre slide-uri/caption/alt text/TikTok, si fidelitatea fata de sursele permise tipului — FIDEL, 13.11) inainte de aviz.
 - [ ] **`verificator-imagini`** a comparat imaginile generate cu pozele reale (cand exista imagini) inainte sa se spuna „bun”.
 
-- [ ] **`paznic-reguli` (sau `verificator`, in cazuri speciale) ruleaza inainte ca Andreea sa vada continutul.** *(2026-09-25: poza #5 si Stories B livrate fara verificator → review RESPINS dupa livrare.)*
+- [ ] **`paznic-reguli` ruleaza inainte ca Andreea sa vada continutul.** *(2026-09-25: poza #5 si Stories B livrate fara verificator → review RESPINS dupa livrare.)*
 
 - [ ] Ideea vine din `context/plan_continut.md` (planul activ aprobat, sau a dat-o Andreea explicit).
 - [ ] Dupa livrare: salvat in `outputs/`, rand in `outputs/log.md` cu **Status: draft** (+ «Sfaturi/idei spuse», 3–5 cuvinte-cheie, scrise de executant), item marcat "facut" in plan.
