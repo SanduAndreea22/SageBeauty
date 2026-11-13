@@ -111,3 +111,19 @@ Intrare: doar `scratchpad/lu16-etapa1-texte-v2.md` (7 slide-uri, descriere IG, t
 - ✓ Slide ca ecran: fără trimiteri la alt slide; ✓ «Cuvinte de evitat»; ✓ terminologie; ✓ fără fapte adăugate
 - Limită de runde: aceasta e reverificarea unică; dacă punctele 1–2 mai pică, BLOCANT (decizie orchestrator/Andreea).
 - Fișiere citite în plus față de prima trecere: `scratchpad/lu16-etapa1-texte-v2.md`. Necitite (intenționat): ca mai sus.
+
+---
+
+# Verificare finală (doar cele două fragmente reparate; test orb)
+
+Intrare: doar `scratchpad/lu16-fragmente-v3b.md` (slide 4 și titlul TikTok). Nimic altceva citit despre item.
+
+## Verdict: FIRESC (ambele puncte rezolvate; nimic marcat)
+
+1. Slide 4: «Mărcile spun că ea corectează culoarea tenului atunci când are roșeață, e tern sau gălbui ori are pete închise.» și «Dezavantaj: de obicei, îngrijirea pielii trece pe plan secund, iar crema CC nu înlocuiește nici crema BB, nici fondul de ten.» — FIRESC. «Nu înlocuiește nici…, nici…» e verbul uzual și se parafrazează fără ghicit: crema CC nu poate ține loc nici de crema BB, nici de fondul de ten. Repetiția lui «tenului» a dispărut. Observație fără marcaj: «când are» își găsește subiectul în «tenului» din context, fără efort.
+2. Titlul TikTok: «Fond de ten sau cremă BB/CC: ce face fiecare pe față 🪞» — FIRESC. Fără cuvânt scurtat, fără elipsă; se înțelege singur.
+
+Parafraza slide 4 (ecran): crema CC acoperă ceva mai mult decât crema BB; mărcile spun că ea corectează culoarea tenului când acesta are roșeață, e tern/gălbui sau are pete închise; minusul e că îngrijirea pielii trece pe plan secund și nu poate înlocui nici crema BB, nici fondul de ten.
+
+Reguli verificate: ✓ test orb; ✓ fără calcuri; ✓ fără termeni scurtați; ✓ fără fapte adăugate; ✓ ecran înțeles singur. Limită de runde: respectată, nu mai pică nimic, deci fără BLOCANT.
+Citite în plus: `scratchpad/lu16-fragmente-v3b.md`. Necitite (intenționat, test orb): notele sursă, `knowledge/`, Fișa de surse, brief, research, fișierul caruselului. Doar aceste două fragmente au fost reevaluate; restul caruselului rămâne cu verdictul din reverificare (FIRESC, cu cele 2 puncte acum rezolvate).
