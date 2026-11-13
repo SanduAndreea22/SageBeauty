@@ -20,7 +20,7 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 - [ ] **Recenzie / experiență:** sursa principală = notele ei; opiniile sunt dezvoltate din ele, fără concluzii sau experiențe neexprimate de ea (excepție permanentă 21–22.10: o experiență nespusă de ea e doar PROPUSĂ și aprobată; `content_agent/REGULI-COMUNE.md`, sectiunea 1).
 - [ ] **Educațional:** conținutul pornește de la temă, obiectiv și cerințe; informațiile sunt cunoștințe generale acceptate sau [F] cu sursă (`research`). **Nu apar notele/părerile ei** (note, păreri, „eu folosesc…”) decât dacă brief-ul le cere explicit. **„Fără «eu»” (A14, 2026-10-13) înseamnă: nu povestești experiențe, păreri, produse sau rezultate ale ei; formulele de adresare către public („Scrie-mi în comentarii”, „spune-mi”) sunt permise.**
 - [ ] Fiecare informație folosită are un rol clar în sarcina curentă; nu s-au combinat surse sau contexte diferite doar pentru că erau disponibile.
-- [ ] **MIXT (Andreea, 2026-10-13):** brief-ul scrie explicit ce parte e experiență („intră notele ei despre X”) și ce parte e subiect („explicația despre Y, cu sursă din `research`”); Fișa de surse listează sursa pe fiecare slide/paragraf. **`verificator-fapte` e responsabilul:** verifică fiecare afirmație față de sursa declarată (experiența față de notele din `knowledge/`, explicația față de `research`) și marchează ✗ dacă o afirmație de explicație sună ca părerea ei sau invers. `verificator-fapte` verifică în plus că experiența și explicația nu sunt amestecate în aceeași propoziție fără semnal; `paznic-reguli` verifică regula 17 pe fiecare parte separat.
+- [ ] **MIXT (Andreea, 2026-10-13):** brief-ul scrie explicit ce parte e experiență („intră notele ei despre X”) și ce parte e subiect („explicația despre Y, cu sursă din `research`”); Fișa de surse listează sursa pe fiecare slide/paragraf. **`verificator-fapte` e responsabilul:** verifică fiecare afirmație față de sursa declarată (experiența față de notele din `knowledge/`, explicația față de `research`) și marchează ✗ dacă o afirmație de explicație sună ca părerea ei sau invers. `verificator-fapte` verifică în plus că experiența și explicația nu sunt amestecate în aceeași propoziție fără semnal; `auditor-copywriting` (Partea B) verifică regula 17 pe fiecare parte separat.
 
 ## 1. Adevar (pentru orice tip de continut)
 - [ ] **Fara afirmatii medicale (Andreea, 2026-10-21):** nimic de tipul «vindeca», «trateaza acneea», «elimina definitiv», «rezultate garantate» despre piele sau produse; efectele se spun ca observatii (la EXPERIENTA/MIXT: «la mine…», «pare…»; la EDUCATIONAL, fara «eu»: «poate», «de obicei»), nu ca tratament. Risc la reclame/platforma.
@@ -186,7 +186,7 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 ## 5b. Varianta TikTok (carusel / postare)
 
 - [ ] Exista sectiunea "Varianta TikTok": titlu = scurt, într-o formulare diferită de coperta (nu o copiază; GRESELI 22, tone_of_voice.md), caption 1-2 propozitii, 3-5 hashtag-uri,
-      melodie propusă marcată `[DE APROBAT]` (titlu + artist; existența o verifică Andreea în aplicație, `paznic-reguli` controlează doar marcajul; alternativă: sunet original) — Andreea, 2026-09-30: „vreau și melodie”. Imaginile sunt aceleasi.
+      melodie propusă marcată `[DE APROBAT]` (titlu + artist; existența o verifică Andreea în aplicație, `auditor-copywriting` controlează doar marcajul; alternativă: sunet original) — Andreea, 2026-09-30: „vreau și melodie”. Imaginile sunt aceleasi.
 
 ## 5b-IG. Crestere pe Instagram (plan aprobat 2026-09-29)
 
@@ -207,13 +207,13 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 
 - [ ] **Citirea orchestratorului ca un om care vede postarea prima oara** (Andreea, 2026-09-30): slide cu slide; constatarile ii sunt spuse Andreei la livrare; firul nu se leaga → inapoi la agent.
 
-- [ ] **`editor` a raspuns FIRESC si CLAR (= GATA DE GENERAT)** inainte de livrare (13.11: un singur agent pentru limba si logica; inlocuieste `evaluator-romana` etapa 1 si `corector-logica`) — textele se inteleg
+- [ ] **`auditor-copywriting`, Partea A (orba), n-a gasit erori obiective de limba sau logica** inainte de livrare (13.11: a absorbit `editor`, care inlocuise `evaluator-romana` etapa 1 si `corector-logica`) — textele se inteleg
       din prima si fiecare punct spune ceva nou. *(2026-09-26, cerut de Andreea dupa waterproof A si B.)*
 
-- [ ] *(in fluxul simplu, dupa `editor`, 22.10; `CLAUDE.md`, sectiunea „Echipa ca agenti separati”)* **`verificator-fapte` a raspuns CORECT** (produse, nuante, numere, coerenta intre slide-uri/caption/alt text/TikTok, si fidelitatea fata de sursele permise tipului — FIDEL, 13.11) inainte de aviz.
+- [ ] *(in fluxul simplu, primul verificator dupa scriere, inaintea lui `auditor-copywriting`, 22.10; `CLAUDE.md`, sectiunea „Echipa ca agenti separati”)* **`verificator-fapte` a raspuns CORECT** (produse, nuante, numere, coerenta intre slide-uri/caption/alt text/TikTok, si fidelitatea fata de sursele permise tipului — FIDEL, 13.11) inainte de aviz.
 - [ ] **`verificator-imagini`** a comparat imaginile generate cu pozele reale (cand exista imagini) inainte sa se spuna „bun”.
 
-- [ ] **`paznic-reguli` ruleaza inainte ca Andreea sa vada continutul.** *(2026-09-25: poza #5 si Stories B livrate fara verificator → review RESPINS dupa livrare.)*
+- [ ] **`auditor-copywriting`, Partea B (controlul de reguli; 13.11: a absorbit `paznic-reguli`), ruleaza inainte ca Andreea sa vada continutul si da verdictul GATA.** *(2026-09-25: poza #5 si Stories B livrate fara verificator → review RESPINS dupa livrare.)*
 
 - [ ] Ideea vine din `context/plan_continut.md` (planul activ aprobat, sau a dat-o Andreea explicit).
 - [ ] Dupa livrare: salvat in `outputs/`, rand in `outputs/log.md` cu **Status: draft** (+ «Sfaturi/idei spuse», 3–5 cuvinte-cheie, scrise de executant), item marcat "facut" in plan.
