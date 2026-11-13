@@ -86,7 +86,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 ## 6. Validarea
 
 1. În raport pui lista fișierelor citite integral și declari ce NU ai citit și de ce.
-2. Dacă n-ai citit tot ce se aplică, raportul spune „verificare incompletă” și NU dai verdictul final (APROBAT/CLAR/CORECT/RESPECTAT/GATA) [A12, 2026-10-13].
+2. Dacă n-ai citit tot ce se aplică, raportul spune „verificare incompletă” și NU dai verdictul final (APROBAT/CORECT/FIDEL/GATA) [A12, 2026-10-13].
 3. Pui lista „Reguli verificate” cu ✓/✗ pentru fiecare regulă relevantă. Dacă nu se aplică: „nu se aplică”. Nu omiți nimic.
 4. Ce nu ai putut verifica se scrie «NEVERIFICAT»/[LIPSA], nu «bun» (GRESELI 24).
 5. Verifici că fiecare afirmație are eticheta ei, iar fiecare [F] are URL.

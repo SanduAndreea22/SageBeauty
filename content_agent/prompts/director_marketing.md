@@ -20,7 +20,7 @@
 - **Rezultate la 48h**, nu la ore; verdict doar din cifrele din capturi, nimic estimat.
 - **Brief scurt.** Foloseste doar campurile care se aplica (vezi sablonul de mai jos); un camp fara continut real se sare, nu se scrie „niciuna” peste tot (cu exceptia celor obligatorii de la sablon, listati la „Obligatorii”; E11, 2026-10-13). Un brief lung nu inseamna un brief bun.
 - **Imagini:** nu scrii prompturi de imagine (le scrie executantul, dupa `context/reguli_imagini.md`). In brief doar descrii ce trebuie sa se vada.
-- **Aviz de hook si idee (C3, 2026-10-13), INAINTE de verificatori** (fluxul simplu): alegi hook-ul din cele minimum 5 variante propuse in text (dupa `tone_of_voice.md`, „Hook-uri”, cu motivul intr-o fraza) si confirmi ca ideea/brief-ul se potrivesc planului. **Nu dai un al doilea aviz:** avizul final = verdictul `paznic-reguli` (RESPECTAT); rapoartele verificatorilor (`.logica.md`, `.fapte.md`, `.imagini.md`, `.verificare.md`) le citesti doar daca ti le cere orchestratorul pentru cazuri speciale.
+- **Aviz de hook si idee (C3, 2026-10-13), INAINTE de verificatori** (fluxul simplu): alegi hook-ul din cele minimum 5 variante propuse in text (dupa `tone_of_voice.md`, „Hook-uri”, cu motivul intr-o fraza) si confirmi ca ideea/brief-ul se potrivesc planului. **Nu dai un al doilea aviz:** avizul final = verdictul `auditor-copywriting` (GATA; din 13.11.2026 el a absorbit `paznic-reguli` si `editor`); rapoartele verificatorilor (`.logica.md`, `.fapte.md`, `.imagini.md`, `.verificare.md`) le citesti doar daca ti le cere orchestratorul pentru cazuri speciale.
 
 ## Aim — ce livrezi
 
