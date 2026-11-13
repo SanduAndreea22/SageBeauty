@@ -2,7 +2,7 @@
 
 Intrare: doar textele din `scratchpad/lu16-etapa1-texte.md` (7 slide-uri, descriere IG, caption TikTok). Marcajele de format ignorate.
 
-## Verdict etapa 1: FIRESC CU MODIFICĂRI (= DE REPARAT în scala fișei; nimic grav, dar sunt 4 grupuri de reparat)
+## Verdict etapa 1 (prima trecere): FIRESC CU MODIFICĂRI (= DE REPARAT în scala fișei; nimic grav, dar sunt 4 grupuri de reparat)
 
 ## Propoziții marcate (citat exact → variantă + motiv scurt)
 
@@ -74,3 +74,40 @@ Regulile din documente necitite: nu am dat peste niciuna aplicabilă care să ch
 - ✓ Nu adaug fapte/experiențe; nu ghicesc sensul (slide 4 marcat NECLAR)
 - Fidelitate/fapte/gramatică: nu se aplică (etapa 2, alt agent)
 - `[CITAT SITE]`: nu se aplică (niciun fragment marcat)
+
+---
+
+# Reverificare (a doua și ultima trecere, etapa 1, test orb)
+
+Intrare: doar `scratchpad/lu16-etapa1-texte-v2.md` (7 slide-uri, descriere IG, titlu și caption TikTok). Fără note, fără fișierul caruselului, fără brief/research. Nimic rescris în alt fișier.
+
+## Verdict reverificare: FIRESC CU MODIFICĂRI (două puncte mici rămase; nimic blocant)
+
+## Cele 4 grupuri din prima trecere
+- **A. Denumiri (BB cream-ul / crema BB)**: REZOLVAT. «fondul de ten», «crema BB», «crema CC», «o cremă BB sau CC» sunt consecvente pe toate ecranele, în descriere și caption; genitivele greoase au dispărut («al cremei BB și al cremei CC» se aude firesc). Notă mică, opțională: slide 2 «mai mare decât a unei creme BB sau a unei creme CC» e corect, dar rigid; mai vorbit: «decât la o cremă BB sau CC». Nu e defect.
+- **B. «conform mărcilor»**: REZOLVAT. Atribuirea e variată și firească («Mărcile o prezintă ca pe o cremă care…», «Mărcile spun că ea corectează…», «spun mărcile»), iar dezavantajele nu mai sunt puse în gura mărcilor.
+- **C. Calcuri/formulări rigide**: REZOLVAT, cu excepția punctului 1 de mai jos. Titlurile («care e dezavantajul»), «nu îngrijește pielea în plus», «de la ușoară la mare», «în funcție de efectul pe care îl vrei», rândurile-întrebare de pe slide 5, «te poți împăca cu dezavantajul produsului pe care l-ai ales», «dezavantajul fondului de ten, al cremei BB și al cremei CC» sunt firești.
+- **D. Slide 4 (ex-«țintită»)**: ÎN MARE PARTE REZOLVAT. «Țintită» a dispărut, atribuirea e clară, «corectează culoarea tenului când tenul are roșeață, e tern sau gălbui ori are pete închise» se înțelege. Rămâne punctul 1.
+
+## Rămas de reparat (citat exact → variantă + motiv scurt)
+1. Slide 4: «iar crema CC nu ține locul cremei BB sau al fondului de ten.» → DUBIOASĂ. «Nu ține locul» e imprecis (idiomul e «ține loc de»); mai firesc: «iar crema CC nu înlocuiește nici crema BB, nici fondul de ten.» Mai mult, reformularea nu spune în ce sens: nu o fac eu mai explicită, ca să nu ghicesc. Opțional: «tenul» repetat în «culoarea tenului când tenul are roșeață» → «…culoarea tenului când are roșeață, e tern sau gălbui ori are pete închise.»
+2. Titlul TikTok: «Ce schimbă pe față: fondul sau crema BB/CC 🪞» → DUBIOASĂ. «fondul» scurtat (la prima mențiune; titlurile nu spun «fond de ten») și «ce schimbă pe față» e eliptic, calc după «what it changes». Alternativă: «Fond de ten sau cremă BB/CC: ce face fiecare pe față 🪞».
+
+## Parafraza (ecran, citit singur)
+1. Copertă: un fond de ten diferă de o cremă BB sau CC nu doar prin cât acoperă.
+2. Fondul de ten: acoperire de la ușoară la mare (depinde de formulă), de obicei mai mare decât la cremele BB/CC; finisaj luminos sau mat. Minus: de obicei doar acoperă și uniformizează, fără îngrijire în plus.
+3. Crema BB: acoperire ușoară, aspect natural, uneori luminos; mărcile zic că hidratează și dă puțină culoare. Minus: nu ascunde neapărat petele și imperfecțiunile mai vizibile.
+4. Crema CC: acoperire puțin mai mare decât BB; mărcile spun că corectează culoarea tenului (roșeață, ten tern/gălbui, pete închise). Minus: de obicei îngrijirea trece pe plan secund și nu poate înlocui nici crema BB, nici fondul de ten («nici… nici» e partea în care nu sunt sigură în ce sens, vezi punctul 1).
+5. Cum alegi: aspect aproape fără machiaj + puțină hidratare → crema BB; roșeață/ten tern/pete → crema CC; acoperire mai mare decât BB/CC → fond de ten; apoi te întrebi dacă te împaci cu minusul alegerii tale.
+6. Rezumat pe scurt al celor trei, cu efect + minus. Clar.
+7. Întrebare finală: ce alegi în zilele obișnuite; răspuns în comentarii.
+- Descriere IG: «Trimite postarea unei prietene care nu știe dacă să-și ia un fond de ten, o cremă BB sau o cremă CC 🤍» — FIRESC.
+- Caption TikTok: firesc, curat (fără marcaje rămase); enumerarea se repetă în ambele propoziții, dar nu e defect de fluență.
+
+## Reguli verificate (reverificare)
+- ✓ Test orb; ✓ denumiri consecvente; ✓ atribuire către mărci; ✓ fără calcuri majore
+- ✗ Slide 4: «nu ține locul cremei BB sau al fondului de ten» (idiom imprecis)
+- ✗ Titlu TikTok: «Ce schimbă pe față: fondul sau crema BB/CC» (cuvânt scurtat + elipsă)
+- ✓ Slide ca ecran: fără trimiteri la alt slide; ✓ «Cuvinte de evitat»; ✓ terminologie; ✓ fără fapte adăugate
+- Limită de runde: aceasta e reverificarea unică; dacă punctele 1–2 mai pică, BLOCANT (decizie orchestrator/Andreea).
+- Fișiere citite în plus față de prima trecere: `scratchpad/lu16-etapa1-texte-v2.md`. Necitite (intenționat): ca mai sus.
