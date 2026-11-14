@@ -722,3 +722,6 @@ Decizia Andreei (14.11.2026): «Ar trebui să ștergem regula aia cu întrebarea
 
 ## 2026-11-14 — Ma 17 text aprobat (Andreea: «Da aprob sugestiile optionale», «Da e ok»)
 Carusel Kylie Highlighter (Experiment 4): text aprobat; sugestiile opționale ale auditorului aplicate la cererea ei (control mecanic Grep, fără a doua rulare a auditorului, regula 23.10). Sunet: «Sunflower» neconfirmat. Imagini negenerate. Postare Ma 17, 14–16.
+
+## 2026-11-14 — Produse reale pe imagini și la educațional: înlocuiește regula veche (Andreea: «O înlocuiește pe cea veche»)
+Decizia din 12.11 (produse reale pe imagini, inclusiv la educațional, din planul următor) înlocuiește regula din 13.10 (imagini generice la educațional). Scris în `context/reguli_imagini.md` §5b și în tabelul «Loc unic» din `CLAUDE.md`. Se aplică din planul 16–22.11; Vi 13 și Lu 16 (deja aprobate cu obiecte generice) rămân. Părerile ei personale nu intră în textul educațional. Jo 19 sprâncene = primul item cu produse reale la educațional.
