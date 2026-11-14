@@ -836,3 +836,6 @@ Pauza e ACTIVĂ din 14.11 («Și pune planul pe pauză»). «Pauza SCOASĂ (06.1
 
 ## 2026-11-14 — Studio: aprobare prin plan, limită 1–2/săptămână (Andreea: «dacă directorul îmi dă planul și eu aprob planul și apare Studio, automat e aprobat»; «A»; «aprob U2–U3»)
 Un item Studio propus de director și aprobat odată cu planul e aprobat; nu mai e nevoie de aprobarea separată a arhitecturii. Limita: 1–2 caruseluri Studio pe săptămână (13.11/14.11). Aplicat în `prompts/studio_campanie.md`, `content_agent/CLAUDE.md` («Loc unic»), `orchestrator.md`.
+
+## 2026-11-14 — Reguli «propuse» confirmate sau retrase (Andreea: «Accept tot ce ai recomandat»)
+Confirmate: 4c(d) «Nepotrivire» (`limba_romana_beauty.md`), tendință = ≥3 surse independente, fără logo/slogan de brand adăugat ca element grafic, `creative-director` alege coperta și decide sugestiile auditorului, conceptele se trimit informativ, `visual-designer` scrie textul. Marcajele «propus/de confirmat» șterse; secțiunea «Citiri ale orchestratorului» ștearsă din `studio_campanie.md`. Retrasă: «mesajul către Andreea spune pe ce versiune a rulat fiecare verificator» (`auditor-copywriting.md`, punctele 20 din secțiunea 3 și 11 din Partea B; Partea B renumerotată).
