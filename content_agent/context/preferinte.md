@@ -743,3 +743,6 @@ Cele 9 capturi (13:23–13:24, 30 de zile, 15 oct – 13 nov) salvate în `knowl
 
 ## 2026-11-14 — Planul pus pe PAUZĂ (Andreea: «Și pune planul pe pauză»)
 Interpretat ca pauza din `CLAUDE.md` («Calendar/plan»): fără brief-uri/texte/prompturi din plan și fără «următorul item»; doar ce cere ea explicit. Bannerul e la începutul `context/plan_continut.md`. Rămân (cerute de ea): Studio 1 Dr. PAWPAW (imaginile 4–5, verificare), Ma 17 Kylie (text aprobat, imagini). Nu se pornește Jo 19/Lu 23 etc. până nu reia. Ciorna calendarului 30 de zile nu devine plan.
+
+## 2026-11-14 — Abordare nouă: cele 5 rubrici editoriale v2 (Andreea: «Vreau să schimbăm puțin abordarea»)
+Salvat verbatim: `knowledge/examples/2026-11-14-cele-cinci-rubrici-editoriale-v2.md` (01 Beauty Stories, 02 The Honest Verdict, 03 Beauty Face-Off, 04 Beauty Diaries, 05 The Beauty Club). Interpretat ca ÎNLOCUIND cele 5 rubrici anterioare din acest 14.11 (ea poate corecta). Adăugat în lista de citit a directorului. Planul rămâne pe PAUZĂ; nimic din calendarul 30 de zile nu se rescrie până reia ea. De clarificat la reluare (nu acum): Beauty Stories = povești în vocea ei (experiențe nespuse de ea: doar PROPUSE și aprobate, ca la Studio); Beauty Club cere participare/comentarii (14.11 a scos comentariile zilnice); rubricile v2 nu mai au una educațională (Investigation).
