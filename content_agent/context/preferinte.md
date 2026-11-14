@@ -839,3 +839,6 @@ Un item Studio propus de director și aprobat odată cu planul e aprobat; nu mai
 
 ## 2026-11-14 — Reguli «propuse» confirmate sau retrase (Andreea: «Accept tot ce ai recomandat»)
 Confirmate: 4c(d) «Nepotrivire» (`limba_romana_beauty.md`), tendință = ≥3 surse independente, fără logo/slogan de brand adăugat ca element grafic, `creative-director` alege coperta și decide sugestiile auditorului, conceptele se trimit informativ, `visual-designer` scrie textul. Marcajele «propus/de confirmat» șterse; secțiunea «Citiri ale orchestratorului» ștearsă din `studio_campanie.md`. Retrasă: «mesajul către Andreea spune pe ce versiune a rulat fiecare verificator» (`auditor-copywriting.md`, punctele 20 din secțiunea 3 și 11 din Partea B; Partea B renumerotată).
+
+## 2026-11-14 — Regula întrebării ștearsă și din ultimele 4 locuri (Andreea: «Da, șterge»)
+Șters «întrebarea nu se reia» din `instagram_carousel_prompt.md` și `auditor-copywriting.md` (secțiunea 3, 5d), «întrebare la final conform regulii» și «o întrebare naturală pentru final» din `studio_campanie.md`. Locul unic: `tone_of_voice.md` (locul întrebării îl alege directorul în brief).

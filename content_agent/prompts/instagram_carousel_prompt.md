@@ -63,7 +63,7 @@ celalalt ca idee separata.
 5. **Ultimul slide — incheiere, cum cere brief-ul** (concluzie, verdict sau intrebare; locul intrebarii, daca exista, il alege directorul la brief: `context/tone_of_voice.md`, «Intrebarea finala si fraza de trimitere»), cu imagine, nu doar text (ex: prim-plan cu fata
    ei, privire complice spre camera).
 
-**Retentie (regula Andreea, 2026-10-11):** caruselul trebuie sa fie atat de interesant incat o persoana sa vrea sa vada toate pozele. Interesul vine din continut: subiect, fapte/experiente, o poveste care se leaga de la un slide la altul. **Fara anunturi scrise pe imagine de tip „Urmeaza…”; intrebarea nu se reia pe alt slide (o singura data, la locul din brief).** Slide-ul 2 da deja un raspuns util complet.
+**Retentie (regula Andreea, 2026-10-11):** caruselul trebuie sa fie atat de interesant incat o persoana sa vrea sa vada toate pozele. Interesul vine din continut: subiect, fapte/experiente, o poveste care se leaga de la un slide la altul. **Fara anunturi scrise pe imagine de tip „Urmeaza…”.** Slide-ul 2 da deja un raspuns util complet.
 
 **Structura din curs: hook → valoare → re-hook → payoff → încheiere** (payoff = răspunsul pentru care a rămas, dat clar înainte de încheiere). Structura stă pe **slide-uri**; caption-ul IG pentru carusele noi = **o singură frază** (Andreea, 2026-10-01; înlocuiește „3-5 propoziții” din 30.09):
 - **Re-hook la mijloc:** un slide din mijloc **redeschide curiozitatea** prin continut (o surpriza, un contrast, o schimbare de directie), nu printr-un anunt scris pe imagine. Nu promite ce nu livreaza.
