@@ -60,7 +60,7 @@ celalalt ca idee separata.
    eticheta clara pe fiecare parte.
 4. **Penultimul slide — rezumat rapid, facut sa fie salvat; OPTIONAL** (la alegerea directorului/executantului, fara prag de numar de slide-uri; nu se pune daca ar repeta doar ce s-a vazut): toate punctele intr-o lista scurta,
    peste o imagine linistita (ex: blat cu produsele, lumina naturala), fara alta cerere peste intrebare; salvarea apare doar daca e actiunea principala din brief (o singura actiune; `verificare.md`).
-5. **Ultimul slide — incheiere, cum cere brief-ul** (concluzie, verdict sau intrebare; locul intrebarii, daca exista, il alege directorul la brief, o singura data, fara reluare: `context/tone_of_voice.md`, «Intrebarea finala si fraza de trimitere»), cu imagine, nu doar text (ex: prim-plan cu fata
+5. **Ultimul slide — incheiere, cum cere brief-ul** (concluzie, verdict sau intrebare; locul intrebarii, daca exista, il alege directorul la brief: `context/tone_of_voice.md`, «Intrebarea finala si fraza de trimitere»), cu imagine, nu doar text (ex: prim-plan cu fata
    ei, privire complice spre camera).
 
 **Retentie (regula Andreea, 2026-10-11):** caruselul trebuie sa fie atat de interesant incat o persoana sa vrea sa vada toate pozele. Interesul vine din continut: subiect, fapte/experiente, o poveste care se leaga de la un slide la altul. **Fara anunturi scrise pe imagine de tip „Urmeaza…”; intrebarea nu se reia pe alt slide (o singura data, la locul din brief).** Slide-ul 2 da deja un raspuns util complet.

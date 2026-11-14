@@ -70,7 +70,7 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 - [ ] **Firul:** coperta poate anunta CATE sunt ("5 greseli"), nu CE urmeaza; acelasi cuvant pe tot setul;
       rezumatul are titlu; intrebarea (daca brief-ul o pune) numeste exact la ce raspunzi. Test de intelegere: coperta + ultimul
       slide se inteleg singure si promit acelasi lucru; ultimul slide incheie firesc (concluzie, verdict sau intrebare, dupa brief). *(2026-09-23: "Care dintre ele e a ta?" — neclar.)*
-- [ ] **Retentie (Andreea, 2026-10-11):** caruselul e atat de interesant (prin continut) incat cineva vrea sa vada toate pozele; slide-ul 2 da un raspuns util complet. **Fara „Urmeaza…” pe imagini.** Intrebarea: locul il alege brief-ul (14.11.2026), o singura data, fara reluare; auditorul verifica doar ca respecta brief-ul (`context/tone_of_voice.md`, «Intrebarea finala si fraza de trimitere»).
+- [ ] **Retentie (Andreea, 2026-10-11):** caruselul e atat de interesant (prin continut) incat cineva vrea sa vada toate pozele; slide-ul 2 da un raspuns util complet. **Fara „Urmeaza…” pe imagini.** Intrebarea: locul il alege brief-ul (14.11.2026); auditorul verifica doar ca respecta brief-ul (`context/tone_of_voice.md`, «Intrebarea finala si fraza de trimitere»).
 - [ ] **Numarul de slide-uri corespunde brief-ului si fiecare slide spune ceva** (fara minim/maxim fixat; Andreea, 14.11.2026; `prompts/instagram_carousel_prompt.md`, «Structura»).
 - [ ] Fiecare slide are o imagine reala (fata, piele, produs, textura, mana) — niciun slide cu
       iconita pe fundal plat. *(2026-09-23: v1 "nu e asa wow".)*

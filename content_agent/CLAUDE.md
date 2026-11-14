@@ -130,7 +130,7 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 | Rutarea pe tip de cerere + „pachet” | `content_agent/CLAUDE.md` („Rutare”); `/CLAUDE.md` din radacina si `prompts/README.md` doar trimit aici |
 | Comparatie «X vs Y» intre doua produse numite de ea (tip, surse, imagini) | `content_agent/CLAUDE.md` („Selectia informatiilor”, punctul 6); `reguli_imagini.md` §5b si profilul §8 doar trimit aici |
 | Verificarea ca editor nativ a textelor de pe poze (cand ruleaza, ce verifica, ce se rescrie) | `content_agent/context/limba_romana_beauty.md` („Verificarea ca editor nativ”); GRESELI 13, `orchestrator.md` si `auditor-copywriting.md` doar trimit acolo (din 13.11: o face `auditor-copywriting`, Partea A) |
-| Intrebarea (locul il alege directorul la brief; una singura, fara reluare) + fraza de trimitere | `context/tone_of_voice.md` („Intrebarea finala si fraza de trimitere”) |
+| Intrebarea (locul il alege directorul la brief) + fraza de trimitere | `context/tone_of_voice.md` („Intrebarea finala si fraza de trimitere”) |
 | Numarul de slide-uri la carusel (fara minim/maxim; alegere director + executant, 14.11) | `prompts/instagram_carousel_prompt.md` („Structura”) |
 | Nerepetarea ideilor/sfaturilor (ultimele 7 postari) | `CLAUDE.md` („Reguli de continut”) |
 | Retusul local al unei litere pe imagine | `context/reguli_imagini.md` §4 |

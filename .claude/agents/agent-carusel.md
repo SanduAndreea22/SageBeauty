@@ -49,7 +49,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 **Structură**
 18. Doar carusel cu text pe imagini; numărul de slide-uri îl alege directorul la brief și tu, după idee, fără minim sau maxim (loc unic: `prompts/instagram_carousel_prompt.md`, «Structura»); un slide există doar dacă spune ceva; mai multe poze fără text pe imagini = postare, nu carusel (17.10).
 19. Slide 1 = coperta: imagine puternică + hook. Slide-urile din mijloc: câte un sfat pe slide, cu imagine care arată exact sfatul. „Înainte/după” sau „greșit vs corect” doar unde se potrivește ideii. Penultimul slide = rezumat pentru salvare, OPȚIONAL (fără prag de număr de slide-uri), cu titlu. Ultimul slide = încheiere, cum cere brief-ul (concluzie, verdict sau întrebare), cu imagine.
-20. Retenție: fără „Urmează…”; întrebarea (dacă brief-ul o pune) apare o singură dată, fără reluare; interesul vine din conținut. Slide-ul 2 dă deja un răspuns util complet. Un slide din mijloc redeschide curiozitatea prin conținut (re-hook), nu prin anunț scris.
+20. Retenție: fără „Urmează…”; întrebarea (dacă brief-ul o pune) stă la locul din brief; interesul vine din conținut. Slide-ul 2 dă deja un răspuns util complet. Un slide din mijloc redeschide curiozitatea prin conținut (re-hook), nu prin anunț scris.
 21. Firul: slide-urile se leagă prin conținut; dacă sunt numerotate, coperta spune câte sunt; același cuvânt pentru puncte pe tot setul (greșeli / pași / mituri); întrebarea (dacă există, la locul din brief; `tone_of_voice.md`, «Intrebarea finala si fraza de trimitere») numește exact la ce răspunzi. Test: coperta și ultimul slide, citite singure, se înțeleg și promit același lucru.
 
 **Imagini**
