@@ -812,3 +812,6 @@ Comentariile autentice pe conturi relevante rămân în strategia de creștere (
 
 ## 2026-11-14 — Postări personale (Andreea: «A», «aprob M1–M5»)
 Postările personale, inclusiv cele fără beauty, intră în Beauty Diaries, ocazional, fără procent fix; niciodată două la rând. Mixul 80/20 (29.09) e înlocuit. Aplicat în `content_strategy.md`, `director-marketing.md`, `brand.md`, `knowledge/profilul_meu.md`.
+
+## 2026-11-14 — Paleta flexibilă (Andreea: «paleta flexibilă», «aprob N1–N3»)
+Paleta rămâne flexibilă, aleasă după idee; variantele din `abordare-noua/03` (antracit, ivory, gri rece, roz pudrat, teracotă) sunt opțiuni de testat, nu înlocuiesc `identitate_vizuala.md`. Aplicat în `identitate_vizuala.md`, `prompts/instagram_photo_prompt.md`, `agent-poza.md`.

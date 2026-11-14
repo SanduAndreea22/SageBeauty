@@ -83,7 +83,7 @@ fara sa ceara ea explicit), respectand mereu:
 - stil ultrarealist, foarte detaliat
 - minim de elemente in fundal
 - regulile vizuale din `content_agent/context/identitate_vizuala.md` (aproape, nu de departe; lumina
-  naturala, temperatura luminii si culorile dupa idee, aspect de viata reala, nu de reclama; paleta de baza crem/neutru a contului). Stilul
+  naturala, temperatura luminii si culorile dupa idee, aspect de viata reala, nu de reclama; paleta flexibila a contului, aleasa dupa idee (`identitate_vizuala.md`)). Stilul
   editorial ramane valabil pentru portretele "wow" cu Andreea — **etalonul e poza "no-makeup
   makeup" din `knowledge/examples/good_posts.md`**: citeste-o inainte sa scrii un portret si
   atinge acelasi nivel de realism si detaliu (fara sa copiezi haina, fundalul sau machiajul).

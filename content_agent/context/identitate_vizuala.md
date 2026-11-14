@@ -41,7 +41,7 @@ vizual real: fata, piele, produs, textura sau o mana care aplica ceva.
 Paleta nu mai e "fundalul cardului" — e **tonul general al imaginilor si culoarea textului
 suprapus**, pastrate la fel pe toate slide-urile ca postarea sa se recunoasca in feed:
 
-- **Ton general al imaginii:** nude, roz pudrat, piersica; lumina se alege dupa idee (nu obligatoriu aurie/calda; N1, 2026-10-13); fundaluri reale in
+- **Ton general al imaginii:** nude, roz pudrat, piersica sau, dupa idee, antracit, ivory, gri rece (paleta din `abordare-noua/03`, de testat; Andreea, 14.11.2026: paleta flexibila, nu toate postarile roz); lumina se alege dupa idee (nu obligatoriu aurie/calda; N1, 2026-10-13); fundaluri reale in
   aceste nuante (prosop, blat, perete, lenjerie) acolo unde se poate
 - **Text suprapus:** alb cald/crem sau maro-roscat inchis, in functie de ce contrasteaza pe zona
   respectiva a pozei

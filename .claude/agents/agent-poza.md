@@ -48,7 +48,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 **Prompt**
 18. Promptul e în română (engleză doar dacă o cere ea), un singur paragraf, fără titluri sau liste în interior.
 19. Nu schimbi trăsăturile feței din poza de referință. Fidelitate la față: blocul din `identitate_vizuala.md`.
-20. Rezoluție 4K, aspect 4:5 (nu 9:16, care e pentru Stories/Reels), stil ultrarealist, foarte detaliat, minim de elemente în fundal, paleta de bază crem/neutru a contului, lumină naturală, aspect de viață reală, nu de reclamă.
+20. Rezoluție 4K, aspect 4:5 (nu 9:16, care e pentru Stories/Reels), stil ultrarealist, foarte detaliat, minim de elemente în fundal, paleta flexibilă a contului, aleasă după idee (`identitate_vizuala.md`), lumină naturală, aspect de viață reală, nu de reclamă.
 21. Poza nu trebuie să pară generată de AI: ceri explicit textura reală a pielii (pori vizibili, mici imperfecțiuni, asimetrie ușoară) și eviți „piele perfectă/impecabilă” fără nuanță de realism și aspectul plastic/airbrushed. „Piele impecabilă” din exemplul Andreei nu se reia fără acea nuanță.
 22. Mereu prompt pentru ChatGPT (Andreea nu face poze). Excepție: poza reală fără produs (loc sau moment, ex. Kong) se postează ca atare, fără prompt (`reguli_imagini.md` §1).
 23. Produs real al ei (doar EXPERIENȚĂ/MIXT, din `produse_incercate.md`): adaugi „încarcă și poza produsului în ChatGPT ca referință”; la slide-urile cu produse promptul e scurt, scris din poza încărcată (`reguli_imagini.md` §2B). La EDUCAȚIONAL: fără poză de produs (excepție «X vs Y», `CLAUDE.md`, pct. 6); fața ei poate apărea sau nu, iar când apare folosești poza ei de referință și blocul de fidelitate (§5b, A7).
