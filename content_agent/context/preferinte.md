@@ -833,3 +833,6 @@ Regula veche («imagini generice, fără mărci» la EDUCAȚIONAL) ștearsă din
 
 ## 2026-11-14 — Pauza planului, o singură formulare (Andreea: «aprob T1–T3»)
 Pauza e ACTIVĂ din 14.11 («Și pune planul pe pauză»). «Pauza SCOASĂ (06.10)» șters din `content_agent/CLAUDE.md` și `prompts/director_marketing.md`; un singur banner în `context/plan_continut.md`.
+
+## 2026-11-14 — Studio: aprobare prin plan, limită 1–2/săptămână (Andreea: «dacă directorul îmi dă planul și eu aprob planul și apare Studio, automat e aprobat»; «A»; «aprob U2–U3»)
+Un item Studio propus de director și aprobat odată cu planul e aprobat; nu mai e nevoie de aprobarea separată a arhitecturii. Limita: 1–2 caruseluri Studio pe săptămână (13.11/14.11). Aplicat în `prompts/studio_campanie.md`, `content_agent/CLAUDE.md` («Loc unic»), `orchestrator.md`.

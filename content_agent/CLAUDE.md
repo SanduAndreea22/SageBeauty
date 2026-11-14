@@ -133,7 +133,7 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 | Experienta/recenzia propusa si aprobata (exceptie permanenta) | `REGULI-COMUNE.md`, sectiunea 1 |
 | Verificarile de dupa scriere (DOUA, 13.11: `verificator-fapte` → `auditor-copywriting`; `paznic-reguli` si `editor` retrase in `.claude/agents-retrase/`): cine ce verifica, ordinea, ce merge unde la a doua picare (regula incalcata → Andreea; formulare → `arbitru`) | fisele `.claude/agents/verificator-fapte.md` si `.claude/agents/auditor-copywriting.md`; `CLAUDE.md` («Echipa ca agenti separati») doar le rezuma |
 | Blocaje pe formulare (a doua picare / verificatori care se contrazic): cine decide, cine poate trimite la arbitru, ce ramane la Andreea (lista unica) | `.claude/agents/arbitru.md` (13.11); regula BLOCANT din `CLAUDE.md` doar trimite acolo |
-| Seria «Studio»: campanii creative cu produse reale (vizual de campanie; vocea ei; imagini AI declarate doar prin etichetele native ale platformei, fara mentiune in continut; poza ei ca referinta; autonomie creativa; proba 4 saptamani, max 1/saptamana, fara obligatia de a publica) | `prompts/studio_campanie.md` (12.11) |
+| Seria «Studio»: campanii creative cu produse reale (vizual de campanie; vocea ei; imagini AI declarate doar prin etichetele native ale platformei, fara mentiune in continut; poza ei ca referinta; autonomie creativa; proba 4 saptamani, 1–2/saptamana, fara obligatia de a publica) | `prompts/studio_campanie.md` (12.11) |
 
 `context/abordare-noua/` si profilul strategic castiga si fata de locul unic (vezi „Prioritate la conflict”).
 
