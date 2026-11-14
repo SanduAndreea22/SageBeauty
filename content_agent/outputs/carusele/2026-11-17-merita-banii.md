@@ -92,13 +92,13 @@ Kylie Salted Caramel: ai alege un iluminator doar pentru ambalaj? ✨ Prețul lu
 
 ## VARIANTA TIKTOK (aceleași imagini, photo mode)
 **Titlu:** Un iluminator cu ambalaj frumos și nota 2/10 ✨ *(~46 de caractere, 1 emoji, altă formulare decât coperta)*
-**Caption (2 propoziții; prima linie = întrebarea):** La un iluminator, te atrage mai mult ambalajul sau efectul? Kylie Salted Caramel, 163 lei, a primit 2/10 de la mine.
+**Caption (2 propoziții; prima linie = întrebarea):** Ai alege un iluminator doar pentru ambalajul lui? Kylie Salted Caramel, 163 lei, a primit 2/10 de la mine.
 **Hashtag-uri (5):** #makeupreview #iluminator #kyliecosmetics #beautytok #reviewsincer
 **Sunet:** „Sunflower” – Rex Orange County `[DE APROBAT]` (nefolosit în `outputs/`, nu e în lista de evitat; existența o verifică Andreea în aplicație; volum mic; alternativă: sunet original).
 Fără comentariu fixat.
 
 ## INSTAGRAM — CREȘTERE
-**Prima frază din caption (cuvinte pe care le-ar căuta publicul, din faptele ei):** «Kylie Salted Caramel: la un iluminator te atrage mai mult ambalajul sau efectul?» (conține: Kylie, Salted Caramel, iluminator, ambalaj, efect; apoi «163 lei» în a doua propoziție).
+**Prima frază din caption (cuvinte pe care le-ar căuta publicul, din faptele ei):** «Kylie Salted Caramel: ai alege un iluminator doar pentru ambalaj?» (conține: Kylie, Salted Caramel, iluminator, ambalaj; apoi «163 lei» în a doua propoziție).
 **Fraza de trimitere:** nu se adaugă (brief: nu peste întrebare).
 **Alt text (câte unul pe imagine):**
 1. Compact pătrat roz deschis, deschis, cu oglindă în capac și produs auriu-piersiciu cu modelul „KYLIE” gravat, pe o placă de ceramică nude-roz, în lumină de fereastră; deasupra, întrebarea „Merită banii sau doar ambalajul?”.
@@ -122,6 +122,7 @@ Sursa = «Părerea dezvoltată de Andreea, 14.11.2026» (`produse_incercate.md`,
 **Față de «Note mici» 28.09 (același produs):** nu reiau mesajul «nota mică nu înseamnă produs prost / nota arată cât mi se potrivește», nici structura «ce dă | ce caut eu», nici split-ul glow subtil vs intens; nu includ celelalte 3 produse. Mesajul de aici: ambalaj frumos și textură fină, dar prea puțin efect, nu l-aș recumpăra. Nou față de 28.09: ambalajul, nuanța roz, efectul vs ce-i place ei la un iluminator, prețul, «nu l-aș recumpăra» (nu erau în postarea veche). Citatul scurt din 28.09 nu mai apare în aceeași formă: acum textul vine din părerea dezvoltată, cu alte propoziții («Textura este fină, se simte plăcut pe piele…»). **Risc rămas:** «finish difuz» și «textură plăcută» apar și în 28.09; notat pentru director.
 **Față de ultimele 7 din log (fond vs BB/CC 16.11, ChatGPT 15.11, Rutina de dimineață 14.11, setting vs fixing 12.11, Avant 10.11, Blush guide 09.11, haul 08.11):** niciuna nu are iluminator, glow, notă sau verdict. Din zonele de risc ale brief-ului: «recumpăr» apare acum doar fiindcă l-a spus ea despre acest produs (completarea 14.11), fără structura «cumpăr din nou vs folosesc mai des» (concealer–fond 06.11) și fără «ce face produsul pentru tine» («Prea scump» 13.10); fără «de ce nota asta și nu alta» (Banana); fără ordinea produselor de glow (01.10).
 
+**Pilon (evidență):** Dovadă (notă sinceră, fără perioadă). **Hook ales de director: H1** (aviz `_verificari/2026-11-17-merita-banii.director.md`).
 **Sfaturi/idei spuse:** ambalaj frumos vs efect; textură fină dar efect prea subtil pe tenul meu; îmi plac iluminatoarele cu glow vizibil; Kylie Salted Caramel 2/10, 163 lei, nu l-aș recumpăra; întrebare simplă doar pe copertă «banii sau ambalajul» (Sprint, Experimentul 4; fără întrebare reluată).
 
 ## Verificare
