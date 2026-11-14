@@ -4,7 +4,7 @@
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
 > Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea, daca brief-ul o pune in caption, intra in ele), 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
-> fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta Threads". **Stories** se pot propune in plan ca format (Andreea, 14.11); sectiunile despre Threads **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
+> fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Stories** se pot propune in plan ca format (Andreea, 14.11).
 
 > Dupa GRESELI, REGULI-COMUNE, lista de citit din fisa ta si profilul strategic, citeste: tot `content_agent/context/` (brand, audience, tone_of_voice,
 > identitate_vizuala, content_strategy — mai ales "Ce a mers deja" —, plan_continut; `preferinte.md` doar la nevoie, vezi rolul lui),

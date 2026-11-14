@@ -17,9 +17,7 @@
 > - **Transformare / înainte-după** doar cu un înainte/după real al ei — altfel nu se face.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Titlul si caption-ul de **TikTok** si caption-ul de **Instagram feed** le scrie `agent-postare` / `agent-carusel` la continutul principal; tu NU livrezi varianta TikTok (22.10). **Nu mai livrezi:** "Varianta
-> Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
-> sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
+> Titlul si caption-ul de **TikTok** si caption-ul de **Instagram feed** le scrie `agent-postare` / `agent-carusel` la continutul principal; tu NU livrezi varianta TikTok (22.10).
 
 > Dupa profilul strategic, citeste `content_agent/context/brand.md` (cine e SageBeauty),
 > `content_agent/context/tone_of_voice.md` si, DOAR daca tipul e EXPERIENTA/MIXT si ideea implica un produs anume,

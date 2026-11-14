@@ -842,3 +842,6 @@ Confirmate: 4c(d) «Nepotrivire» (`limba_romana_beauty.md`), tendință = ≥3 
 
 ## 2026-11-14 — Regula întrebării ștearsă și din ultimele 4 locuri (Andreea: «Da, șterge»)
 Șters «întrebarea nu se reia» din `instagram_carousel_prompt.md` și `auditor-copywriting.md` (secțiunea 3, 5d), «întrebare la final conform regulii» și «o întrebare naturală pentru final» din `studio_campanie.md`. Locul unic: `tone_of_voice.md` (locul întrebării îl alege directorul în brief).
+
+## 2026-11-14 — Texte moarte și fraze incomplete șterse (Andreea: «aprob V1–V4»)
+Șterse: propozițiile «Nu mai livrezi Threads / Story... nu se mai aplică» din bannerele PLATFORME ale prompturilor (instrucțiunile TikTok/Instagram rămân), liniile «Share în Story — oprit», secțiunea «5c (scos)» și mențiunea ei din `verificare.md`; paranteza «fraza a rămas necompletată» (textul «Prioritizează corectitudinea... » rămâne ca regulă); «păstrând stilul Glow Diary» → «păstrând vocea ei»; dublarea «în limitele regulii 16» din GRESELI rd. 12. GRESELI rd. 15 («Cum ai grijă de limita ei») lăsat neschimbat până lămurește sensul.

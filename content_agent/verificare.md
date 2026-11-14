@@ -8,8 +8,7 @@
 La final, in livrare, scrii lista frazelor la persoana I cu sursa fiecareia (la EXPERIENTA/MIXT; sursa unei opinii dezvoltate = nota ei din `knowledge/`; la EDUCATIONAL nu exista fraze despre experienta ei, deci lista e goala; E8, 2026-10-13), apoi linia `Verificare: ✅ toate punctele` (✅ doar daca nu a ramas nimic NEVERIFICAT; altfel enumeri ce a ramas) — sau, daca ceva nu se
 poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din nota ta, fara marcaj”; doar la EXPERIENTA/MIXT).
 
-> **Din 2026-09-27: TikTok + Instagram feed** (decizia Andreei). §5c (Threads) si orice Story Instagram (share
-> sau set) **nu se mai aplica**; §5d = "verifica dupa postare ca descrierea a aparut pe TikTok si pe Instagram".
+> **Din 2026-09-27: TikTok + Instagram feed** (decizia Andreei). §5d = "verifica dupa postare ca descrierea a aparut pe TikTok si pe Instagram".
 
 ## 0. Tip de conținut și surse (Andreea, 2026-10-13) — se verifică PRIMUL
 > Tip nou STUDIO (12.11): `CLAUDE.md`, «Selecția informațiilor», punctul 7; reguli: `prompts/studio_campanie.md`.
@@ -156,12 +155,12 @@ Pentru fiecare problemă identificată:
 - Precizează slide-ul vizat.
 - Citează formularea exactă ce trebuie verificată.
 - Explică de ce este problematică.
-- Propune o variantă îmbunătățită, păstrând stilul Glow Diary.
+- Propune o variantă îmbunătățită, păstrând vocea ei.
 - Separă erorile obiective de sugestiile care țin de preferințe editoriale.
 - Nu modifica informațiile despre produse fără o bază verificabilă.
 
 La final, oferă un verdict general asupra caruselului și versiunea finală a textelor pentru slide-urile care necesită modificări.
-**Regula de bază:** *(în mesajul Andreei, 22.10, fraza a rămas necompletată după «Regula de bază:»; completarea ei e așteptată)* Prioritizează corectitudinea, specificitatea produselor, naturalețea limbajului și coerența editorială. Nu rescrie ceea ce funcționează deja.
+**Regula de bază:** Prioritizează corectitudinea, specificitatea produselor, naturalețea limbajului și coerența editorială. Nu rescrie ceea ce funcționează deja.
 
 ## 4. Poza / portret
 
@@ -196,8 +195,6 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 - [ ] Exista alt text pentru fiecare imagine/slide.
 - [ ] **Niciun comentariu fixat** pe TikTok *(Andreea, 2026-09-30: „nu vreau comentarii de fixat”)*; trimiterea la IG doar în bio și caption.
 - [ ] *(test in curs, nu regula confirmata — profil/Andreea 2026-10-06; recomandare, nu motiv de respingere)* Coperta cu fata ei are prioritate la ce se posteaza pe IG. Devine regula doar cand exista date si decide Andreea.
-
-## 5c. (scos 2026-09-30 — Threads oprit din 2026-09-27)
 
 ## 5d. Dupa publicare (amintire pentru Andreea)
 

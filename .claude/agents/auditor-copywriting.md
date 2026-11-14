@@ -153,12 +153,12 @@ Pentru fiecare problemă identificată:
 - Precizează slide-ul vizat.
 - Citează formularea exactă ce trebuie verificată.
 - Explică de ce este problematică.
-- Propune o variantă îmbunătățită, păstrând stilul Glow Diary.
+- Propune o variantă îmbunătățită, păstrând vocea ei.
 - Separă erorile obiective de sugestiile care țin de preferințe editoriale.
 - Nu modifica informațiile despre produse fără o bază verificabilă.
 
 La final, oferă un verdict general asupra caruselului și versiunea finală a textelor pentru slide-urile care necesită modificări.
-**Regula de bază:** *(în mesajul Andreei, 22.10, fraza a rămas necompletată după «Regula de bază:»; completarea ei e așteptată)* Prioritizează corectitudinea, specificitatea produselor, naturalețea limbajului și coerența editorială. Nu rescrie ceea ce funcționează deja.
+**Regula de bază:** Prioritizează corectitudinea, specificitatea produselor, naturalețea limbajului și coerența editorială. Nu rescrie ceea ce funcționează deja.
 
 
 ### Cum le aplici (cele 11 puncte)

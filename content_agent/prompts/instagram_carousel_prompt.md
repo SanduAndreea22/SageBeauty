@@ -10,9 +10,7 @@
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
 > Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea, daca brief-ul o pune in caption, intra in ele), 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
-> fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
-> Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
-> sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
+> fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri).
 
 > Dupa profilul strategic, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md`, `content_agent/context/content_strategy.md`,
@@ -160,8 +158,6 @@ centrala + tipul de hook, calea fisierului). Daca ideea a venit din `plan_contin
 itemul respectiv "facut" acolo.
 
 Daca Andreea da feedback de stil/vizual despre caruselul asta, noteaza-l in fisierul tau (nu scrii in `preferinte.md` si nu ajustezi reguli: jurnalul il tine doar orchestratorul, cu data, iar regulile se schimba doar prin protocol — 22.10).
-
-*(Share in Story — oprit din 2026-09-27: Andreea nu posteaza Story Instagram. Nu se mai aminteste la livrare.)*
 
 **La final:** spui scurt ce ai livrat si unde e. Nu pui intrebari de fapt Andreei (ea doar aprobă ideile si genereaza pozele).
 
