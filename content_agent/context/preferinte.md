@@ -749,3 +749,6 @@ Salvat verbatim: `knowledge/examples/2026-11-14-cele-cinci-rubrici-editoriale-v2
 
 ## 2026-11-14 — Rubricile v2 = ABORDAREA NOUĂ, nu exemple (Andreea: «Nu sunt exemple. Este abordarea nouă!»)
 Corectare: cele 5 rubrici (Beauty Stories, The Honest Verdict, Beauty Face-Off, Beauty Diaries, The Beauty Club) sunt DECIZIA ei, coloana vertebrală a contului, nu idei de ales. Înlocuiesc rubricile anterioare din 14.11; raportul de strategie și ciorna calendarului pe 30 de zile (construite pe rubricile vechi) sunt marcate ÎNLOCUITE (istoric), nu plan. Planul rămâne pe PAUZĂ; calendarul nou se face pe rubricile v2 când reia ea. Eroarea mea: am tratat rubricile ca propunere de reconciliat cu cele vechi.
+
+## 2026-11-14 — Educaționalul intră în rubricile v2 (Andreea: «Intră și educațional... de exemplu la 04. Beauty diaries cream vs powder ... e educațional»)
+Educaționalul NU e rubrică separată: poate apărea în oricare dintre cele 5 rubrici, ca TIP de conținut (ex. «Cream vs. Powder» = EDUCAȚIONAL). Regulile tipului rămân (`CLAUDE.md`, «Selecția informațiilor»): fără notele/părerile ei decât dacă le cere ea pe item; surse din `research`. «Cream vs. Powder» e în lista ei la 03 Beauty Face-Off, iar ea l-a pomenit la 04: păstrat ca exemplu de educațional într-o rubrică, fără a decide eu locul. Planul rămâne pe pauză.

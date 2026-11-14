@@ -43,3 +43,7 @@ Care este cea mai mare dezamăgire beauty?
 Ce produs ai recumpăra fără să stai pe gânduri?
 Ce ai alege cu un buget de 200 lei?
 Ce produs vrei să testez?
+
+## Completare (Andreea, 14.11.2026, verbatim)
+«Intră și educațional... de exemplu la 04. Beauty diaries cream vs powder ... e educațional»
+Interpretat: conținutul EDUCAȚIONAL poate apărea în ORICARE rubrică (nu e o rubrică separată); exemplul ei: «Cream vs. Powder» (în lista ei apare la 03 Beauty Face-Off; ea l-a pomenit la 04).
