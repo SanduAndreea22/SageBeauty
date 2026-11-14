@@ -806,3 +806,6 @@ Fotografiile reale din strategia 14.11 se acoperă cu imagini generate din pozel
 
 ## 2026-11-14 — «Dau note» și review negativ (Andreea: «aprob K1–K2», «A», «aprob L1–L3»)
 «Dau note» se poate propune ca unghi al unui item; nota vine doar din ce a spus ea. Review-ul negativ al unui produs e permis: se critică produsul, nu marca sau persoanele. Aplicat în `prompts/director_marketing.md`, `director-marketing.md`, `content_strategy.md`, `tone_of_voice.md`, `verificare.md`.
+
+## 2026-11-14 — Comentarii pe alte conturi (Andreea: «A»)
+Comentariile autentice pe conturi relevante rămân în strategia de creștere (`abordare-noua/01`, §9) ca idee. Directorul nu le propune în plan și nu le cere, până spune Andreea că are timp (decizia anterioară din 14.11: «Hai să las-o asta cu comentarii. Nu am timp»). Nicio regulă activă nu cere comentarii; nimic de aliniat în alte fișiere.
