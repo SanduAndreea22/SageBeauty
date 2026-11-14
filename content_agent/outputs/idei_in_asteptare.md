@@ -231,3 +231,37 @@ Ea a confirmat că exemplul e «Pentru sagebeauty». Referință: `knowledge/exa
 - **Condiții (nimic scris, nimic pornit):** intră în plan doar cu «da» de la ea; produse REALE ale ei pe imagini (regula nouă din planul următor); tip de conținut de stabilit (EXPERIENȚĂ/MIXT/EDUCAȚIONAL), text doar din surse permise, fără copiat textele Dior.
 - **Risc tehnic de testat:** o panoramă 3× lățime generată într-o singură imagine în ChatGPT, tăiată în 3 slide-uri; textul de la «cusături» și continuitatea fundalului; verificare mărită slide cu slide (exemplul primit are 3 încercări diferite).
 - **De ales de ea la planul nou:** ce produs/temă (un singur produs real, puțin text).
+
+## 14.11 (Andreea): «THE BLUSH EDIT 🎀» — serie recurentă (idee primită; NU în plan, planul e pe pauză; text verbatim, linkurile de imagini omise)
+Ideea de făcut
+
+Eu aș construi o serie recurentă pentru contul tău:
+
+### THE BLUSH EDIT 🎀
+
+One mood. Different shades. Endless possibilities.
+
+Fiecare ediție prezintă o familie de culori, cu câte cinci produse de blush de la branduri diferite, asociate aceleiași atmosfere.
+
+01. BERRY WINE — Vișiniu, prună, berry.
+02. MAUVE MOOD — Mauve, dusty rose, nude pink.
+03. COQUETTE — Baby pink, soft pink, cool pink.
+04. PEACH PLEASE — Peach, coral, apricot.
+05. SUNSET FLUSH — Terracotta, warm rose, cinnamon.
+06. ROMANTIC ROSE — Rose, romantic pink, muted red.
+
+### Cum arată fiecare carusel
+* Copertă cu numele ediției și imaginea principală.
+* Patrick Ta și nuanța potrivită.
+* Morphe și nuanța potrivită.
+* Rare Beauty și nuanța potrivită.
+* e.l.f. și nuanța potrivită.
+* Rhode sau NYX și nuanța potrivită.
+* Întrebarea comunității: „Which shade is your mood?”
+
+Produsele și nuanțele vor fi verificate înainte să le introducem în grafică. Nu inventăm denumiri.
+
+Mi se pare o direcție foarte bună pentru că transformă postările individuale într-o colecție recognoscibilă. Iar culorile de blush sunt și un subiect vizual cu potențial de salvări și distribuiri. Tendințele actuale includ deja mauve, berry, peach și dusty rose. Pinterest Newsroom +1
+
+Eu aș începe cu BERRY WINE. 🍷
+(Statut: idee; fără plan, brief sau cercetare. Rubrica/formatul nu sunt stabilite. De clarificat de Andreea când reia planul.)
