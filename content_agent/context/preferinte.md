@@ -782,3 +782,6 @@ Decizie: numele rubricilor rămân cele din `context/abordare-noua/02-rubrici-ed
 
 ## 2026-11-14 — Punctul 1 aplicat (Andreea: «aprob textele»)
 Aplicat: `context/abordare-noua/00-CITESTE-ma.md` (paragraf nou «Numele rubricilor») și `03-directie-vizuala-pe-rubrici.md` (etichetele «Honest Reviews», «Comparisons», «Community» înlocuite cu The Honest Verdict, Beauty Face-Off, The Beauty Club; corespondența propusă a fost aprobată). Nota din antetul lui `03` păstrează numele vechi ca referință istorică la versiunea parțială. Verificarea de către `auditor-reguli`: doar când spune ea.
+
+## 2026-11-14 — Pilonii dispar; structura = rubrică → format → tip (Andreea)
+Decizie: «Folosește pe cei 5» (rubricile); directorul alege la plan câte postări din fiecare rubrică (fără procente fixe), apoi formatul (inclusiv Stories propuse în plan), apoi tipul: educațional, părere personală (= EXPERIENȚĂ în reguli) sau Studio. «Da lasă și MIXT și lasă EXPERIENȚĂ.» Aplicat în `prompts/director_marketing.md` (brief, plan, raport). Rămân de aliniat celelalte locuri cu piloni (`content_strategy.md`, `verificare.md`, prompturile Reels/Stories, `agent-stories`, «Loc unic» din `CLAUDE.md`), pe rând. Pilonii vechi (Educație/Culise/Dovadă/Valori) se șterg efectiv, conform deciziei ei. Auditorul: doar când spune ea.

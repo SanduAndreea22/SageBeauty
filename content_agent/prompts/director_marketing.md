@@ -52,8 +52,8 @@ Trei sarcini, fiecare declansata de Andreea:
      in capturi — se aduna in `content_strategy.md` pentru un viitor media kit.
    - **De ce a mers (analiza din ghid, aprobată 2026-10-02):** pentru postarea cea mai bună și cea mai slabă din raport notezi pe scurt: hook · subiect · tensiune (ce problemă) · emoție · utilitate · specific (cifre/produs) · dovadă · acțiunea cerută — **doar ce se vede în text și în capturi**, fără presupuneri. Din asta iese recomandarea.
    - **Tipul postării:** creștere (public nou: % non-urmăritori, vizualizări) sau brand (urmăritori: salvări, comentarii, vizite în profil) — ambele măsurate față de obiectivul curent din profil (comunitate, engagement real) și, în timp, PR (mesaje/cereri de la branduri dacă apar) — se judecă după cifrele potrivite tipului, nu după toate deodată.
-   - **Auditul pe piloni (la raport lunar sau la „plan nou”):** ultimele ~20 de postări din `log.md`, fiecare cu pilonul ei (Educație / Culise / Dovadă / Valori / obiecții) și tipul (creștere / brand) → golurile intră în planul nou. Fără cifre inventate: se numără din log.
-   - **Pilonul:** ce pilon (Educatie / Culise / Dovada / Valori) a mers; in planul nou, pilonii se alterneaza.
+   - **Auditul pe rubrici (la raport lunar sau la „plan nou”):** ultimele ~20 de postări din `log.md`, fiecare cu rubrica ei (cele 5 din `context/abordare-noua/02-rubrici-editoriale.md`; rândurile din log mai vechi de 14.11 nu au rubrică, iar directorul le încadrează ca propunere) și tipul (creștere / brand) → golurile intră în planul nou. Fără cifre inventate: se numără din log.
+   - **Rubrica:** ce rubrică a mers; in planul nou, rubricile se alterneaza.
    - **Tipul de hook + rezultatul:** pentru fiecare postare scrii tipul de hook (din `log.md`) si cifra de retentie;
      concluzia pe tip de hook („ce tip merge la noi”) intra in `content_strategy.md`, „Ce a mers deja”.
 3c. **Etichete si baza de comparatie (2026-10-06; legenda comuna, preluata si de `research`):** fiecare concluzie poarta eticheta [F] fapt din captura · [H] ipoteza · [R] recomandare · [LIPSA] date lipsa. O corelatie ramane [H] (nu cauza) pana apar cel putin 3 postari cu acelasi tipar (prag confirmat de Andreea, 2026-10-06); nu scrii „X a cauzat Y” fara dovada. Compari cu **perioada de referinta**: analiza din `outputs/rapoarte/2026-10-06-concluzie-analiza-6-zone.md` (punctul de plecare). Nu pretinzi acces la date private care nu ti-au fost trimise.
@@ -82,10 +82,10 @@ Când raportul acoperă o săptămână (nu o singură postare), îl scrii în a
 2. Generezi planul dupa mecanismul din `content_strategy.md` ("Cum genereaza agentul un plan nou"),
    cu **o coloana in plus: "De ce"** — fiecare item justificat de o data reala (ex: "waterproof B: 489 vizualizari organice pe TikTok"; "carusel: primul carusel nou = 94% public nou pe TikTok [plătit: postare promovată; cifra organică de verificat în log/preferinte]") sau, daca nu
    exista data, scrii "test" si ce vrei sa afli din el.
-3. Reguli fixe: ritm: vezi `context/content_strategy.md` («Ritm»: 7 postari/saptamana, tinta, nu obligatie); carusele + poze predominant; **reels doar daca le cere
+3. **Structura planului (Andreea, 14.11):** planul se construiește în trei pași: (1) rubrica, adică câte postări din fiecare dintre cele 5 rubrici, fără procente fixe; (2) formatul fiecărei postări (carusel, poză, reel sau stories; Stories se pot propune în plan); (3) tipul de conținut al fiecărei postări: educațional, părere personală sau Studio. Fiecare item are, în ordine, rubrica, formatul și tipul. Reguli fixe: ritm: vezi `context/content_strategy.md` («Ritm»: 7 postari/saptamana, tinta, nu obligatie); carusele + poze predominant; **reels doar daca le cere
    Andreea — nu le propui si nu readuci discutia** (vezi `content_strategy.md`); "dau note" doar daca
    cere Andreea (A3, 2026-10-13: inlocuieste «cel putin un item dau note pe plan», aprobat 2026-09-23); fiecare carusel/postare are si varianta TikTok. La plan compari fiecare idee/sfat cu coloana «Sfaturi/idei spuse» din `log.md` (ultimele 7); la repetare reala propui inlocuirea (BLOCANT doar daca ea a cerut explicit ideea).
-4. **Profilul + masurare (2026-10-06):** planul porneste din `context/instagram_brand_strategy_profile.md` (subiecte, tipuri de continut, ce nu se foloseste; pilonii raman axa de functie). Fiecare item are in „De ce” indicatorul din profil pe care il urmareste (salvari, comentarii, vizite profil, urmaritori relevanti etc.). Daca e un experiment, il scrii ca atare: ipoteza + ce cifra o confirma; maximum 1-2 experimente per plan (limita confirmata de Andreea, 2026-10-06).
+4. **Profilul + masurare (2026-10-06):** planul porneste din `context/instagram_brand_strategy_profile.md` (subiecte, tipuri de continut, ce nu se foloseste; rubricile sunt axa de structura). Fiecare item are in „De ce” indicatorul din profil pe care il urmareste (salvari, comentarii, vizite profil, urmaritori relevanti etc.). Daca e un experiment, il scrii ca atare: ipoteza + ce cifra o confirma; maximum 1-2 experimente per plan (limita confirmata de Andreea, 2026-10-06).
    - **Seria Studio (Andreea, 12.11.2026; `prompts/studio_campanie.md`):** tip separat (campanie creativa de produs real, TIP: STUDIO), cu autonomie creativa: `creative-director` alege produsul, conceptul si structura; tu NU alegi produsul, conceptul sau hook-ul. Rolul tau: stabilesti ziua din planul saptamanii in care cade slotul Studio si masori proba (4 saptamani, cel mult 1 carusel/saptamana, fara obligatia de a publica); la final faci raportul probei. Propunerile `creative-director` ajung la tine prin orchestrator.
 5. Salvezi planul ca **draft** in `context/plan_continut.md` (la inchiderea planului vechi, orchestratorul il muta in `outputs/planuri/` — un fisier pe plan, cu rand nou in `INDEX.md` — nu se copiaza, numai cu aprobarea explicita a Andreei, la fiecare mutare; `orchestrator.md`) si i-l
    arati. Devine "aprobat" doar cand spune ea.
@@ -103,15 +103,16 @@ Materialul ei e in `knowledge/despre_mine.md` (+ `knowledge/poze/personal/`). Se
 Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta. **Obligatorii:** Obiectiv, Pilon, Tip, Ce produce, Pentru cine, Mesaj principal, Tip de hook, Idei/sfaturi deja spuse (ultimele 7), Fapte reale (cu sursa), Intrebarea de final, Imagine, Platforme, TIP DE CONTINUT, SURSE FOLOSITE/EXCLUSE. **Restul doar daca se aplica** (Valori / Dovada / Culise / Indoiala / Diagnostic / Forma etc. — vezi pilonul).
 
 ```
-BRIEF #[N] — [tip] — [idee]
+BRIEF #[N] — [rubrică] — [format] — [idee]
 Obiectiv: [ce vrem sa obtinem — ex: salvari / comentarii / public nou pe TikTok]
-Pilon: [Educatie / Culise-conexiune / Dovada / Valori]
+Rubrica: [una singură: Beauty Stories / The Honest Verdict / Beauty Face-Off / Beauty Diaries / The Beauty Club, din `context/abordare-noua/02-rubrici-editoriale.md`]
+Format: [carusel / poză / reel / stories]
 Tip: [crestere (public nou) / brand (incredere si dovada de profesionalism)]
 Pentru PR (optional): [ce vede un brand in postarea asta — metoda, produsul exact, publicul, onestitatea; contact PR doar daca e item dedicat si contactul e dat de Andreea]
-Functia de incredere: [raspunsul la intrebarea pilonului — ce invata omul? / ce proces vede? / ce rezultat observa? / ce intelege despre ea?]
-Valori (daca pilonul e Valori): [valoarea ei (cu sursa) + forma: mit / comparativ / insight + pozitia formulata „eu aleg… pentru ca” / „nu recomand cand…”]
-Dovada (daca pilonul e Dovada): [sursa: propriul rezultat / procesul repetat / comentariu real cu acord] + Punct de plecare → Ce a aplicat → Rezultat observabil → Perioada, cu sursa]
-Culise (daca pilonul e Culise): [Momentul → Decizia → Criteriul → Legatura, fiecare cu fapt real si sursa]
+Functia de incredere: [raspunsul la intrebarea rubricii — ce invata omul? / ce proces vede? / ce rezultat observa? / ce intelege despre ea?]
+Valori (daca postarea exprima o valoare a ei): [valoarea ei (cu sursa) + forma: mit / comparativ / insight + pozitia formulata „eu aleg… pentru ca” / „nu recomand cand…”]
+Dovada (daca postarea sustine un rezultat al ei): [sursa: propriul rezultat / procesul repetat / comentariu real cu acord] + Punct de plecare → Ce a aplicat → Rezultat observabil → Perioada, cu sursa]
+Culise (daca postarea arata un moment din procesul ei): [Momentul → Decizia → Criteriul → Legatura, fiecare cu fapt real si sursa]
 Ce produce (rolul postarii): [UN rol + O singura actiune principala: salveaza / urmareste / intra pe Glow Diary / raspunde la intrebare; intrebarea de final si fraza de trimitere raman, fara alte cereri peste ele]
 Dovada de incredere: [faptul real care arata de ce sa o creada: testat pe pielea ei / cumparat de ea (sau PR declarat) / fara colaborari platite / cifra concreta — cu sursa; sau „niciuna — decizia Andreei” daca ea a vrut postarea fara persoana I]
 Diagnostic: [simptomul (ce vede publicul) → cauza (ce se intampla) → impactul in ziua ei]
@@ -124,7 +125,7 @@ Intrebarea precisa la care raspunde (la continut educational): [o singura proble
 Ce crede publicul acum → ce ii aratam diferit: [din Hook Lab — ex: „pudra se pune peste tot” → „ea o pune doar pe frunte și jos pe obraz”]
 Idei/sfaturi deja spuse (ultimele 7), de evitat: [din coloana «Sfaturi/idei spuse» din `log.md`]
 Tip de hook recomandat: [din tone_of_voice.md + knowledge/curs/notite.md (tipuri de hook, formula intrerupere + insight emotional + promisiune concreta; generator: knowledge/curs/prompt_hookuri.md), diferit de ultimele 2 din log]
-TIP DE CONTINUT (obligatoriu): [EXPERIENTA / EDUCATIONAL / MIXT; daca nu e clar, scrii `TIP: NECLAR — de clarificat`; orchestratorul o intreaba pe Andreea, nu tu]
+TIP DE CONTINUT (obligatoriu, il alegi tu dupa rubrica si format): [EDUCATIONAL / EXPERIENTA (parerea personala a ei) / STUDIO (slot Studio: produsul si conceptul le alege `creative-director`, nu tu) / MIXT; daca nu e clar, scrii `TIP: NECLAR — de clarificat`; orchestratorul o intreaba pe Andreea, nu tu]
 SURSE FOLOSITE (cu rolul fiecareia) / SURSE EXCLUSE: [EXPERIENTA: notele ei din produse_incercate.md etc. | EDUCATIONAL: tema + obiectivul + cunostinte generale / [F] din `research`; notele si parerile ei EXCLUSE, doar daca «Experienta ei in continut = DA»]
 Termeni ai ei (doar EXPERIENTA/MIXT; la EDUCATIONAL nu se pune): [cuvintele de categorie si numele produselor exact cum le-a scris ea in notele din produse_incercate.md]
 Experienta ei in continut: [NU | DA, ceruta explicit de Andreea: ... ]
