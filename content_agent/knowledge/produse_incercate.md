@@ -435,3 +435,14 @@ Poze: `knowledge/poze/goodiebox-q4-2026/01…14` (colet DHL, cutii, conținut, s
 ## Completare 14.11.2026 (Andreea, pentru Ma 17 «Merită banii sau doar ambalajul?»): Kylie Cosmetics Highlighter, Salted Caramel
 Cuvintele ei: «Ambalajul e frumos, ador rozul, dar nu l-aș recumpăra.» Se adaugă la nota existentă (2/10: fin, textură plăcută, finish difuz, nu dă glow-ul intens pe care îl caută, se vede prea subtil pe tenul ei). Prețul: în lista scrisă de mână «Machiaj 1» apare «Kylie iluminator 163 lei» (citit din poză, valoare neconfirmată de ea ca preț plătit pentru acest produs; nu apare în a doua listă). **Prețul nu intră într-o postare fără confirmarea ei.**
 **Confirmat de Andreea, 14.11.2026: «163 lei»** (prețul Kylie Cosmetics Highlighter, Salted Caramel). Poate apărea în postarea Ma 17, ca preț spus de ea.
+
+### Părerea dezvoltată de Andreea, 14.11.2026 (text al ei, verbatim), Kylie Cosmetics Highlighter – Salted Caramel | 2/10
+Primul lucru care îmi atrage atenția este ambalajul. Este foarte drăguț, îmi place designul și, evident, nuanța roz are un punct în plus la capitolul estetic. Din păcate, produsul în sine nu reușește să mă impresioneze.
+
+Textura este fină, se simte plăcut pe piele și are un finish difuz, elegant, fără particule evidente sau un aspect încărcat. Problema este că efectul este mult prea subtil pentru gustul meu. Pe tenul meu, aproape că nu oferă acel glow vizibil, luminos, care să pună în valoare machiajul.
+
+Îmi plac iluminatoarele care captează lumina și oferă acel efect de piele radiantă, nu doar o strălucire discretă, pe care abia o observi.
+
+Este un produs plăcut ca textură și aspect, dar nu suficient de performant încât să-mi justifice recumpărarea.
+
+Verdict: Ambalaj frumos, formulă fină, dar prea puțin efect. Nu l-aș recumpăra.
