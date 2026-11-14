@@ -48,7 +48,8 @@ au prioritate fata de alegerile tale.
 **Un singur mesaj principal pe carusel.** Daca ideea are doua mesaje, alege unul si propune-l pe
 celalalt ca idee separata.
 
-## Structura (doar la carusel CU TEXT PE IMAGINI: 4-8 slide-uri, cat cere ideea; mai multe poze fara text pe imagini = postare, 17.10; A5, 2026-10-13: cele scurte au fost citite mai mult pana acum — Buze 5 slide-uri 38% vazute, Prea scump 8 slide-uri 31%)
+## Structura (doar la carusel CU TEXT PE IMAGINI; mai multe poze fara text pe imagini = postare, 17.10)
+**Numarul de slide-uri (LOC UNIC; Andreea, 14.11.2026: «la slide-uri ar trebui sa nu existe o regula in care sa spunem cate slide-uri trebuie»):** il aleg directorul la brief si executantul, dupa idee, **fara minim sau maxim fixat**; un slide exista doar daca spune ceva (fara umplutura). Raman: text pe imagini si imagine pe fiecare slide, un sfat/o idee pe slide, testul coperta + ultimul slide. Celelalte fisiere trimit aici.
 
 1. **Slide 1 — coperta:** imagine puternica (rezultatul, problema vizibila sau o comparatie) + titlu
    scurt care e hook-ul — o problema pe care publicul o recunoaste pe loc (vezi "Hook-uri" din
@@ -57,7 +58,7 @@ celalalt ca idee separata.
    sfatul de pe el** (nu o imagine generica de beauty pusa langa text).
 3. **Un slide "inainte si dupa" sau "gresit vs corect", UNDE SE POTRIVESTE ideii** (nu obligatoriu; A5, 2026-10-13) — imagine impartita in doua, cu
    eticheta clara pe fiecare parte.
-4. **Penultimul slide — rezumat rapid, facut sa fie salvat; DOAR la carusele de 6+ slide-uri** (la 4-5 slide-uri nu se pune, ar repeta ce s-a vazut; A5, 2026-10-13): toate punctele intr-o lista scurta,
+4. **Penultimul slide — rezumat rapid, facut sa fie salvat; OPTIONAL** (la alegerea directorului/executantului, fara prag de numar de slide-uri; nu se pune daca ar repeta doar ce s-a vazut): toate punctele intr-o lista scurta,
    peste o imagine linistita (ex: blat cu produsele, lumina naturala), fara alta cerere peste intrebare; salvarea apare doar daca e actiunea principala din brief (o singura actiune; `verificare.md`).
 5. **Ultimul slide — incheiere, cum cere brief-ul** (concluzie, verdict sau intrebare; locul intrebarii, daca exista, il alege directorul la brief, o singura data, fara reluare: `context/tone_of_voice.md`, «Intrebarea finala si fraza de trimitere»), cu imagine, nu doar text (ex: prim-plan cu fata
    ei, privire complice spre camera).

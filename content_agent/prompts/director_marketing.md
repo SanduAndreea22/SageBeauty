@@ -129,6 +129,7 @@ Termeni ai ei (doar EXPERIENTA/MIXT; la EDUCATIONAL nu se pune): [cuvintele de c
 Experienta ei in continut: [NU | DA, ceruta explicit de Andreea: ... ]
 Fapte/informatii de folosit (cu sursa): [doar cele cu rol clar in acest material; ex EXPERIENTA: "3 fonduri, 3 nuante: LN1 / 2 / 2 NBW → produse_incercate.md"; ex EDUCATIONAL: "primerul netezeste/aduce aderenta → [F] URL din research"]
 Intrebarea de final: [DIRECTORUL ALEGE locul, pentru fiecare item, cu motivul: coperta / prima linie de caption / ultimul slide / nicaieri; o singura intrebare per postare, fara reluare (nu pe alt slide, in caption sau TikTok); raspuns intr-un cuvant, forma simpla («A sau B?», «Care e al tau?»); regula unica: `context/tone_of_voice.md`, «Intrebarea finala si fraza de trimitere» (Andreea, 14.11.2026)]
+Numar de slide-uri (carusel): [il alegi tu, dupa idee, fara minim/maxim; un slide exista doar daca spune ceva; rezumatul e optional; loc unic: `prompts/instagram_carousel_prompt.md`, «Structura»]
 Retentie (carusel): [ce raspuns complet da slide-ul 2 + motivul de swipe]
 De evitat: [din bad_posts.md / preferinte.md, relevant pentru item]
 Imagine: ce trebuie sa se vada (prompturile le scrie executantul, dupa `context/reguli_imagini.md`; Andreea le genereaza in ChatGPT)

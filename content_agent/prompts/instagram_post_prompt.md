@@ -15,7 +15,7 @@
 > `context/tone_of_voice.md`, „Caption IG” (regula unică, fără cifre repetate aici).** Detalii: `verificare.md` §2.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea finala intra in ele), 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
+> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea, daca brief-ul o pune in caption, intra in ele), 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
 > fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
@@ -57,7 +57,7 @@ Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
    `context/tone_of_voice.md`. E singurul rand vizibil in feed inainte de "...mai mult" — trebuie sa trezeasca curiozitatea.
    Un singur mesaj principal pe postare; postarea ofera ceva concret (un sfat, o comparatie, un
    rezultat vizibil). Maximum 2-3 emoji in tot caption-ul.
-2. **O intrebare la final** (doar la postarea cu o poza / caption lung; la caption de o fraza intrebarea e pe imagini, sau fraza e chiar intrebarea) care invita la comentarii reale — nu genericul "ce parere aveti?". Intrebarea trebuie sa fie specifica situatiei (ex: cere o parere pe un detaliu concret, o experienta similara, o alegere intre doua variante)
+2. **O intrebare, DOAR daca brief-ul o pune in caption** (locul il alege directorul; una singura, fara reluare; `tone_of_voice.md`, «Intrebarea finala si fraza de trimitere») care invita la comentarii reale — nu genericul "ce parere aveti?". Intrebarea trebuie sa fie specifica situatiei (ex: cere o parere pe un detaliu concret, o experienta similara, o alegere intre doua variante)
 3. **Maximum 5 hashtag-uri** — limita impusa de Instagram (mai multe nu se pot publica). Cu doar 5, alege-le pe cele mai specifice temei (produs, problema, tip de ten) plus cel mult unul de comunitate romaneasca (ex: #skincareromania); fara hashtag-uri generice uriase de tip #beauty — verifica in `log.md` sa nu reciclezi acelasi cluster de hashtag-uri de la o postare la alta
 4. **Promptul de poza complet** **Poza singură cu text scurt pe ea (tip aprobat în profil §8; Andreea, 22.10):** textul de pe poză îl scrii TU, `agent-postare`, în fișier ca «Text pe poză: …» (hook scurt, regulile din `tone_of_voice.md`, «Hook-uri»); `agent-poza` scrie doar promptul imaginii și descrierea, cu textul exact primit de la tine.  (exceptie: daca Andreea posteaza o poza reala fara produs — loc/moment, ex. Kong — nu se scrie prompt de poza; vezi `reguli_imagini.md` §1) — dupa ce alegi ideea, citeste `instagram_photo_prompt.md` si scrie TU promptul complet de poza pentru aceeasi idee, dupa regulile de acolo (nu pornesti alt agent; A10/F4, 2026-10-13), si include-l (in romana, gata de copy-paste), nu doar o descriere scurta. Poza: prim-plan, lumina naturala, produsul sau look-ul in centru. **Mereu prompt pentru ChatGPT — Andreea nu face poze** (vezi `identitate_vizuala.md`); pentru produsele ei reale descrii ambalajul real si adaugi nota "incarca si poza produsului in ChatGPT ca referinta". O postare fara imagine nu e continut publicabil — nu livra doar caption-ul.
 
@@ -80,7 +80,7 @@ HOOK: [tipul folosit — identificare/curiozitate/mit contrazis/adresare directa
 
 [Caption — incepe cu hook-ul; daca poza singura are deja textul-hook: completeaza mesajul din poza, regula din `tone_of_voice.md`, „Caption IG”]
 
-[Intrebare finala, daca regula o cere]
+[Intrebare, daca brief-ul o pune in caption]
 
 [hashtag-uri, separate prin spatiu]
 
@@ -88,7 +88,7 @@ HOOK: [tipul folosit — identificare/curiozitate/mit contrazis/adresare directa
 
 VARIANTA TIKTOK (aceleasi imagini, photo mode):
 Titlu: [scurt, max ~60 caractere, 1 emoji; dacă postarea are text pe imagine, formulare DIFERITĂ de acel text (GRESELI 22)]
-Caption: [1-2 propozitii scurte; intrebarea de final intra in ele]
+Caption: [1-2 propozitii scurte; intrebarea, daca brief-ul o pune in caption, intra in ele]
 Hashtag-uri: [3-5, specifice temei]
 Sunet: [melodie propusă `[DE APROBAT]`: "Titlu" – Artist (existența o verifică Andreea în aplicație); volum mic; alternativă: sunet original dacă vrea să promoveze]
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-plan-crestere-instagram.md`):

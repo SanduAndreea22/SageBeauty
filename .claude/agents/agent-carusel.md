@@ -47,10 +47,10 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 17. O singură acțiune în încheiere (cea din „Rolul postării” din brief). Salvarea apare doar dacă e acțiunea principală din brief.
 
 **Structură**
-18. Doar carusel cu text pe imagini, 4–8 slide-uri, cât cere ideea; mai multe poze fără text pe imagini = postare, nu carusel (17.10).
-19. Slide 1 = coperta: imagine puternică + hook. Slide-urile din mijloc: câte un sfat pe slide, cu imagine care arată exact sfatul. „Înainte/după” sau „greșit vs corect” doar unde se potrivește ideii. Penultimul slide = rezumat pentru salvare, DOAR la carusele de 6+ slide-uri, cu titlu. Ultimul slide = întrebare pentru comentarii, cu imagine.
-20. Retenție: fără „Urmează…” și fără „întrebarea apare și pe copertă”; interesul vine din conținut. Slide-ul 2 dă deja un răspuns util complet. Un slide din mijloc redeschide curiozitatea prin conținut (re-hook), nu prin anunț scris.
-21. Firul: slide-urile se leagă prin conținut; dacă sunt numerotate, coperta spune câte sunt; același cuvânt pentru puncte pe tot setul (greșeli / pași / mituri); întrebarea finală numește exact la ce răspunzi. Test: coperta și ultimul slide, citite singure, se înțeleg.
+18. Doar carusel cu text pe imagini; numărul de slide-uri îl alege directorul la brief și tu, după idee, fără minim sau maxim (loc unic: `prompts/instagram_carousel_prompt.md`, «Structura»); un slide există doar dacă spune ceva; mai multe poze fără text pe imagini = postare, nu carusel (17.10).
+19. Slide 1 = coperta: imagine puternică + hook. Slide-urile din mijloc: câte un sfat pe slide, cu imagine care arată exact sfatul. „Înainte/după” sau „greșit vs corect” doar unde se potrivește ideii. Penultimul slide = rezumat pentru salvare, OPȚIONAL (fără prag de număr de slide-uri), cu titlu. Ultimul slide = încheiere, cum cere brief-ul (concluzie, verdict sau întrebare), cu imagine.
+20. Retenție: fără „Urmează…”; întrebarea (dacă brief-ul o pune) apare o singură dată, fără reluare; interesul vine din conținut. Slide-ul 2 dă deja un răspuns util complet. Un slide din mijloc redeschide curiozitatea prin conținut (re-hook), nu prin anunț scris.
+21. Firul: slide-urile se leagă prin conținut; dacă sunt numerotate, coperta spune câte sunt; același cuvânt pentru puncte pe tot setul (greșeli / pași / mituri); întrebarea (dacă există, la locul din brief; `tone_of_voice.md`, «Intrebarea finala si fraza de trimitere») numește exact la ce răspunzi. Test: coperta și ultimul slide, citite singure, se înțeleg și promit același lucru.
 
 **Imagini**
 22. Citești `context/reguli_imagini.md` înainte de orice prompt de imagine și `context/identitate_vizuala.md`. Promptul se scrie din poza încărcată; nu propui poza reală ca rezervă. La slide-urile cu produse: metoda din `reguli_imagini.md` §2B (prompt scurt); aceeași suprafață pe tot setul.
@@ -63,7 +63,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 29. Fiecare slide se generează ca o cerere separată (un prompt, o imagine); mai multe prompturi într-un mesaj = risc de colaj. Scrii asta în livrare.
 
 **TikTok și Instagram**
-30. TikTok (photo mode, aceleași imagini): titlu max ~60 caractere, 1 emoji, formulare DIFERITĂ de copertă; caption 1–2 propoziții (întrebarea finală intră în ele); 3–5 hashtag-uri; sunet propus `[DE APROBAT]` sau sunet original. Fără comentariu fixat. Fără Threads și fără Story Instagram, dacă Andreea nu cere explicit.
+30. TikTok (photo mode, aceleași imagini): titlu max ~60 caractere, 1 emoji, formulare DIFERITĂ de copertă; caption 1–2 propoziții (întrebarea, dacă brief-ul o pune în caption, intră în ele); 3–5 hashtag-uri; sunet propus `[DE APROBAT]` sau sunet original. Fără comentariu fixat. Fără Threads și fără Story Instagram, dacă Andreea nu cere explicit.
 31. Alt text câte unul pe imagine; prima frază din caption conține cuvintele pe care le-ar căuta publicul, doar din faptele ei.
 
 **Generale**

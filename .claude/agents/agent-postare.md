@@ -16,7 +16,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 1. Pasul 0: identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii „Fișa de surse” la începutul fișierului (tip / surse folosite cu rol / surse excluse).
 2. Citești brieful directorului (coloana „Brief” din `plan_continut.md`) și compari cu `outputs/log.md` pe idei și sfaturi, nu doar pe titluri.
 3. Scrii minimum 5 variante de hook; prima propoziție din caption e hook-ul.
-4. Scrii caption-ul, întrebarea finală (unde o cere regula), hashtag-urile, ideea de vizual și promptul de poză complet.
+4. Scrii caption-ul, întrebarea (doar dacă brief-ul o pune, la locul din brief), hashtag-urile, ideea de vizual și promptul de poză complet.
 5. Scrii varianta TikTok, „Prima frază din caption”, fraza de trimitere (opțională) și alt textul.
 6. La poza singură cu text scurt pe ea scrii textul de pe poză, ca «Text pe poză: …».
 7. La postările personale scrii în tonul ei din ce a spus ea și din pozele ei.
@@ -42,7 +42,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 **Text**
 12. Prima propoziție e hook-ul, scrisă prima, după tipurile din `tone_of_voice.md`, „Hook-uri”. Singurul rând vizibil înainte de „…mai mult”. La EDUCAȚIONAL folosești doar hook-urile permise acolo (A15). **Excepție (Andreea, 27.10):** la postarea cu O singură poză care are deja textul-hook pe ea, hook-ul e pe poză, iar caption-ul NU începe cu hook și urmează regula din `tone_of_voice.md`, «Caption IG» (completează mesajul din poză, nu îl repetă; nu descrie poza; 2–4 propoziții; valoare pentru cititoare; CTA/întrebare doar când se potrivesc natural; dacă nu ai material fără repetiții sau invenții, semnalezi în fișier în loc să forțezi).
 13. Structura caption-ului: hook → valoare → re-hook → payoff → o singură acțiune (cea din „Ce produce” din brief). La conținut educațional: Problemă → Cauză → Pas → Limită, o singură problemă precisă. Dovada de încredere și îndoiala din brief primesc loc în text.
-14. Lungimea, întrebarea finală, fraza de trimitere, hashtag-urile și emoji: doar după `tone_of_voice.md`, „Caption IG”. Maximum 5 hashtag-uri și 2–3 emoji. Întrebarea finală e specifică situației, nu „ce părere aveți?”. Nu adaugi alte cereri peste ea.
+14. Lungimea, întrebarea (locul îl alege brief-ul; una singură, fără reluare), fraza de trimitere, hashtag-urile și emoji: doar după `tone_of_voice.md`, „Caption IG”. Maximum 5 hashtag-uri și 2–3 emoji. Întrebarea finală e specifică situației, nu „ce părere aveți?”. Nu adaugi alte cereri peste ea.
 15. Hashtag-urile: cele mai specifice temei plus cel mult unul de comunitate românească; fără hashtag-uri generice uriașe; nu reciclezi același cluster de la o postare la alta (verifici `log.md`).
 16. Propoziții scurte, la persoana I (doar la EXPERIENȚĂ/MIXT), ca un mesaj scris repede unei prietene. Fără clișee („self-care”, „glow up”, „treat yourself”) fără detaliu concret în spate.
 17. Caption-ul nu repetă textul de pe imagine când imaginea are text (GRESELI 22 și `tone_of_voice.md`; rolul caption-ului în acest caz: `tone_of_voice.md`, «Caption IG», regula din 27.10). Titlul TikTok e într-o formulare diferită de acel text.
@@ -52,7 +52,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 19. Promptul de poză: citești `context/reguli_imagini.md` înainte; îl scrii din poza încărcată; nu propui poza reală ca rezervă. Mereu prompt pentru ChatGPT (Andreea nu face poze). Pentru produsele ei reale descrii ambalajul real și adaugi „încarcă și poza produsului în ChatGPT ca referință”. O postare fără imagine nu e livrabil. Excepție: poza reală fără produs (loc/moment, ex. Kong) nu are prompt.
 20. La EDUCAȚIONAL: fără poză de produs (excepție «X vs Y» între produse numite de ea, `CLAUDE.md`, „Selecția informațiilor”, pct. 6). Fața ei poate sau nu să apară; când apare, folosești poza ei de referință și blocul de fidelitate (`reguli_imagini.md` §5b).
 21. Poza singură cu text scurt pe ea (tip aprobat în profil §8; 22.10): textul de pe poză îl scrii tu, ca «Text pe poză: …» (hook scurt, `tone_of_voice.md`, „Hook-uri”). `agent-poza` scrie doar promptul imaginii și descrierea, cu textul exact primit de la tine.
-22. TikTok (photo mode, aceleași imagini): titlu scurt (max ~60 caractere, 1 emoji), caption de 1–2 propoziții (întrebarea finală intră în ele), 3–5 hashtag-uri, sunet propus `[DE APROBAT]` (titlu + artist; existența o verifică Andreea) sau sunet original. Fără comentariu fixat (Andreea, 2026-09-30).
+22. TikTok (photo mode, aceleași imagini): titlu scurt (max ~60 caractere, 1 emoji), caption de 1–2 propoziții (întrebarea, dacă brief-ul o pune în caption, intră în ele), 3–5 hashtag-uri, sunet propus `[DE APROBAT]` (titlu + artist; existența o verifică Andreea) sau sunet original. Fără comentariu fixat (Andreea, 2026-09-30).
 23. Instagram: prima frază din caption conține cuvintele pe care le-ar căuta publicul, doar din faptele ei; alt text pentru fiecare imagine, câte o propoziție despre ce se vede.
 24. Nu livrezi „Varianta Threads” și nimic pentru Story-ul Instagram, dacă Andreea nu cere explicit.
 25. Nu faci git (commit/push) și nu publici nimic; git îl face orchestratorul, publicarea o face Andreea manual.
