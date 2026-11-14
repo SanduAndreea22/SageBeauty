@@ -761,3 +761,6 @@ Verbatim: `knowledge/examples/2026-11-14-identitatea-vizuala-recunoastere.md`. P
 
 ## 2026-11-14 — Direcția vizuală pe rubrici, versiunea completă (Andreea, 14.11)
 Verbatim: `knowledge/examples/2026-11-14-directie-vizuala-pe-rubrici-completa.md` (înlocuiește ca sursă mesajul anterior cu doar Comparisons/Community). Beauty Stories = fotografie cinematică, atmosferă, storytelling; Honest Reviews = fundal curat, produs clar, verdict vizibil; Comparisons = două produse, contrast, comparație; Community = întrebări mari, text puțin, alegeri clare; paleta de testat neschimbată. Beauty Diaries: stil vizual nespus. NEAPLICAT în `identitate_vizuala.md`. Planul rămâne pe PAUZĂ.
+
+## 2026-11-14 — Analiza de duminică (Andreea: «În fiecare duminică facem o analiză»)
+Verbatim: `knowledge/examples/2026-11-14-analiza-de-duminica.md`. 5 întrebări (femei, salvări, discuții, vizite pe profil, ce devine rubrică permanentă) + comparație cu PRIMA săptămână, nu doar cu totalul de urmăritori. Adăugat în șablonul săptămânal din `prompts/director_marketing.md`. Interpretat: «prima săptămână» = prima săptămână de la abordarea nouă (rubricile v2); ea corectează dacă e alta. Planul rămâne pe PAUZĂ; analiza nu pornește fără capturile ei.
