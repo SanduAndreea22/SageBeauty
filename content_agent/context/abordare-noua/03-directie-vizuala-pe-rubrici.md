@@ -1,6 +1,6 @@
 # Direcția vizuală pe rubrici + paleta de testat (versiunea completă), Andreea, 14.11.2026 — verbatim
 
-> Completează `(șters: înlocuit de `context/abordare-noua/03-directie-vizuala-pe-rubrici.md`)` (care avea doar Comparisons și Community). Patru stiluri vizuale pentru rubricile v2 (Beauty Diaries nu are stil descris). Paleta e «de testat»; nu modifică `identitate_vizuala.md` până nu spune ea.
+> Completează versiunea parțială anterioară (ștearsă, înlocuită de aceasta) (care avea doar Comparisons și Community). Patru stiluri vizuale pentru rubricile v2 (Beauty Diaries nu are stil descris). Paleta e «de testat»; nu modifică `identitate_vizuala.md` până nu spune ea.
 
 Beauty Stories
 Fotografie cinematică, atmosferă, storytelling.
