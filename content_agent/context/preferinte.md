@@ -779,3 +779,6 @@ Anulat prin `git revert` ștergerea în masă: planurile, postările, rapoartele
 
 ## 2026-11-14 — Punctul 1 din auditul Etapei 3 și momentul verificării (Andreea)
 Decizie: numele rubricilor rămân cele din `context/abordare-noua/02-rubrici-editoriale.md` (Beauty Stories, The Honest Verdict, Beauty Face-Off, Beauty Diaries, The Beauty Club; educaționalul poate apărea în orice rubrică). Aplicarea în fișiere (propusă: o linie în `00-CITESTE-ma.md` + înlocuirea etichetelor «Honest Reviews / Comparisons / Community» din `03`) așteaptă aprobarea ei pe textul exact și confirmarea corespondenței pentru `03`. Verificarea de către `auditor-reguli` se face NUMAI când spune ea: «Lăsăm auditorul când spun eu. Că mai am de modificat.» Până atunci nu pornește niciun audit.
+
+## 2026-11-14 — Punctul 1 aplicat (Andreea: «aprob textele»)
+Aplicat: `context/abordare-noua/00-CITESTE-ma.md` (paragraf nou «Numele rubricilor») și `03-directie-vizuala-pe-rubrici.md` (etichetele «Honest Reviews», «Comparisons», «Community» înlocuite cu The Honest Verdict, Beauty Face-Off, The Beauty Club; corespondența propusă a fost aprobată). Nota din antetul lui `03` păstrează numele vechi ca referință istorică la versiunea parțială. Verificarea de către `auditor-reguli`: doar când spune ea.

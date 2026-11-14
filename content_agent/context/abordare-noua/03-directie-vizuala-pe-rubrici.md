@@ -4,11 +4,11 @@
 
 Beauty Stories
 Fotografie cinematică, atmosferă, storytelling.
-Honest Reviews
+The Honest Verdict
 Fundal curat, produs clar, verdict vizibil.
-Comparisons
+Beauty Face-Off
 Două produse, contrast, comparație.
-Community
+The Beauty Club
 Întrebări mari, text puțin, alegeri clare.
 Paleta pe care aș testa-o:
 Negru antracit: eleganță și contrast.
