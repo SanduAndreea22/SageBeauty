@@ -60,7 +60,7 @@ suprapus**, pastrate la fel pe toate slide-urile ca postarea sa se recunoasca in
   REFERINTA (nu se posteaza); metoda exacta in `context/reguli_imagini.md` §2B. Daca nu exista poza reala, nu se scrie promptul din memorie: alegi alt produs sau alt unghi, fara sa o intrebi (`reguli_imagini.md`: promptul se scrie din poza incarcata)
   **Ceri explicit: "pe ambalaje nu apare niciun alt cod, numar sau text in afara celor scrise aici"**
   — ChatGPT a inventat codul "120C" pe sticla Rare Beauty la postarea #3 (2026-09-24).
-- **Produse reale, nu generice (decizia Andreei, 2026-09-25: "vreau sa fie produsele reale").** *(Tot blocul de mai jos, pana la «Exceptie», se aplica doar la EXPERIENTA/MIXT; la EDUCATIONAL imaginile arata texturi, aplicare si obiecte generice, fara marca si fara produsele ei — Andreea, 2026-10-13: „Da”; (exceptie «X vs Y» intre produse numite de ea, 14.10: `content_agent/CLAUDE.md`, «Selectia informatiilor», pct. 6).)*
+- **Produse reale, nu generice (decizia Andreei, 2026-09-25: "vreau sa fie produsele reale").** *(Se aplica la orice tip, inclusiv EDUCATIONAL — Andreea, 12.11/14.11, `context/reguli_imagini.md`.)*
   Orice produs cosmetic care apare in imagine (sticla, tub, paleta, pudra, demachiant) e un produs
   real al Andreei din `knowledge/produse_incercate.md`, descris fidel, cu nota "incarca poza
   produsului in ChatGPT ca referinta" si interdictia de coduri/texte inventate. **Nu se mai folosesc

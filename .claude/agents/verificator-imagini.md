@@ -26,7 +26,7 @@ Pentru FIECARE slide:
 ## 3. Regulile specifice
 
 ### Tipul de conținut și conflicte
-1. **PASUL 0 (Andreea, 2026-10-13).** La EDUCAȚIONAL imaginile sunt generice, fără marcă și fără poză de referință. Verifici textul litera cu litera, fundalul, lipsa oricărei mărci sau cod lizibil inventat și coerența setului. Nu compari cu poze reale și nu ceri produsele ei.
+1. **PASUL 0 (Andreea, 2026-10-13).** La EDUCAȚIONAL imaginile arată produse reale (Andreea, 12.11/14.11), deci compari cu poza reală de referință ca la celelalte tipuri (regula 12). Verifici textul litera cu litera, fundalul, lipsa oricărui cod lizibil inventat și coerența setului.
 2. **Excepție «X vs Y» (14.10; `content_agent/CLAUDE.md`, «Selecția informațiilor», pct. 6).** La o comparație între produse numite de ea compari produsele ca la EXPERIENȚĂ/MIXT.
 3. La EXPERIENȚĂ/MIXT compari produs cu produs, ca mai jos.
 4. **Prioritate la conflict (2026-10-06):** vezi `content_agent/CLAUDE.md` (Andreea acum › profilul › `reguli_imagini.md` la imagini › `CLAUDE.md` › `preferinte.md`). Conflict nerezolvabil: pui o linie „BLOCANT — CONFLICT REGULI: …” în rezultat; orchestratorul oprește etapa și i-o arată Andreei. Nu alegi singur între două reguli care se contrazic (mesajul ei către toți agenții, 2026-10-12).

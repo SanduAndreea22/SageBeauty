@@ -76,7 +76,7 @@ fara sa ceara ea explicit), respectand mereu:
 - nu schimba trasaturile fetei din poza de referinta
 - pentru alegerea machiajului (cand nu e subiectul postarii), porneste de la
   `content_agent/knowledge/profil_frumusete.md` (ochi albastri, ochi cazuti, fata rotunda; tonurile de machiaj = neutre-moi cu accent rece, decizia Andreei 29.09 — NU „tonuri calde” din Makeup DNA; A6, 2026-10-13)
-- **mereu prompt pentru ChatGPT — Andreea nu face poze** (exceptie: poza reala fara produs — loc/moment — se poate posta ca atare; `reguli_imagini.md` §1). Daca subiectul e un produs real al ei, la tipul EXPERIENTA/MIXT (din
+- **mereu prompt pentru ChatGPT — Andreea nu face poze** (exceptie: poza reala fara produs — loc/moment — se poate posta ca atare; `reguli_imagini.md` §1). Daca subiectul e un produs real al ei, la orice tip, inclusiv EDUCATIONAL (din
   `knowledge/produse_incercate.md`), (la slide-urile cu produse promptul e scurt, scris din poza incarcata — `reguli_imagini.md` §2B) adaugi nota "incarca si
   poza produsului in ChatGPT ca referinta" (metoda: `context/reguli_imagini.md`)
 - rezolutie 4K, aspect ratio 4:5 (format de postare pe feed Instagram — nu 9:16, care e pentru Stories/Reels)

@@ -827,3 +827,6 @@ Nimic de schimbat în reguli. «Fără limită de cuvinte pe slide» rămâne re
 
 ## 2026-11-14 — Ordinea de citire (Andreea: «Da», «aprob R1–R2»)
 Un singur «Înainte de orice» în `CLAUDE.md` din rădăcină (00-CITESTE-ma → STARE → GRESELI → `content_agent/CLAUDE.md`). În «Ordinea unică de citire» din `content_agent/CLAUDE.md`, `abordare-noua/00-CITESTE-ma.md` e pasul 2, pentru toți agenții.
+
+## 2026-11-14 — Produse reale la EDUCAȚIONAL aliniate (Andreea: «aprob S1–S10»)
+Regula veche («imagini generice, fără mărci» la EDUCAȚIONAL) ștearsă din 10 fișiere; loc unic: `context/reguli_imagini.md` (12.11/14.11). Aplicat în `verificare.md`, `identitate_vizuala.md`, `instagram_photo_prompt.md`, `instagram_carousel_prompt.md`, `agent-carusel/postare/poza/stories/reels`, `verificator-imagini`.
