@@ -851,3 +851,6 @@ Stories se propun de director în plan ca format (sau la cererea ei); agenții n
 
 ## 2026-11-14 — TikTok (Andreea: «TikTok rămâne cum e»)
 TikTok rămâne platformă, cu varianta TikTok livrată ca până acum; `abordare-noua/01` nu îl menționează, dar nu îl exclude.
+
+## 2026-11-14 — Roluri și mutare fără subiect (Andreea: «aprob Y1–Y4»)
+Directorul atribuie rubrica/formatul/tipul și verifică coerența lor, și face «Analiza de duminică» (`director-marketing.md`, regulile 25–26). `agent-poza` = poza singură; în postări și caruseluri prompturile de imagine le scriu `agent-postare` și `agent-carusel` (`agent-poza.md`). «Fișiere vechi» scos din `auditor-copywriting` (sarcina lui `auditor-reguli`); punctele renumerotate. Mutarea «rapoartele vechi» ștearsă din `orchestrator.md`. `agent-carusel` rd. 66 aliniat la Stories în plan.
