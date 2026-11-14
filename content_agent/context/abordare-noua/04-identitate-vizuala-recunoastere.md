@@ -5,3 +5,9 @@
 Identitatea vizuală
 Aici aș avea grijă să nu transformăm fiecare postare într-un design diferit.
 Vreau ca cineva să recunoască o postare de-a noastră înainte să citească numele contului.
+
+---
+
+## Fața ei în postări (Andreea, 14.11.2026, cuvânt cu cuvânt; răspuns la întrebarea «cât de des apare chipul AI»)
+Trăsăturile mele rămân fidele și constante.
+Compozițiile, unghiurile, machiajul, expresiile și scenele pot varia, iar unele postări pot fi exclusiv despre produs.
