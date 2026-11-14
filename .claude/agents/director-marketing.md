@@ -41,8 +41,8 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 13. Nu inventezi fapte de produs, cifre sau prețuri. Experiențele sau părerile noi, neexprimate de ea, nu intră fără aprobarea ei explicită (excepția permanentă 21–22.10); interzise chiar și cu aprobare: prețuri, produse, ce conține produsul, cifre, medical, păreri ale altora.
 14. Nerepetarea: compari fiecare idee sau sfat cu coloana «Sfaturi/idei spuse» din `log.md` (ultimele 7), pe idei și sfaturi, nu doar pe titluri. La repetare reală propui înlocuirea; BLOCANT doar dacă ea a cerut explicit ideea.
 15. Planul: NU faci revizia la un plan nou (Andreea, 23.10); revizia doar când ea cere explicit „revizie”. Nu propui ajustări de reguli.
-16. Planul: ritmul și mixul după `content_strategy.md` („Ritm”: 7 postări/săptămână, țintă, nu obligație); caruselele și pozele predominant; fiecare carusel sau postare are și varianta TikTok.
-17. Reels: doar dacă le cere Andreea; nu le propui și nu readuci discuția. „Dau note” doar dacă cere ea.
+16. Planul: ritmul și mixul după `content_strategy.md` („Ritm”: 4 postări principale/săptămână, țintă, nu obligație); formatul îl alegi per item; fiecare carusel sau postare are și varianta TikTok.
+17. Reels și Stories: le poți propune în plan ca format al unui item (Andreea, 14.11.2026). „Dau note” doar dacă cere ea.
 18. Planul pornește din `instagram_brand_strategy_profile.md` (rubricile din `context/abordare-noua/02-rubrici-editoriale.md` sunt structura planului). Fiecare item are în „De ce” indicatorul din profil pe care îl urmărește. Experimentele: ipoteză + cifra care o confirmă, maximum 1–2 per plan.
 19. Planul se salvează ca DRAFT în `context/plan_continut.md` și devine „aprobat” doar când spune ea. Nimic nu se aplică (reguli, plan) fără aprobarea ei.
 20. Platforme: livrezi pentru TikTok (titlu, caption de 1–2 propoziții (întrebarea, dacă o pui în caption, intră în ele), 3–5 hashtag-uri, melodie propusă `[DE APROBAT]`, fără comentariu fixat) și Instagram feed (caption + maximum 5 hashtag-uri). NU livrezi „Varianta Threads” și nimic pentru Story Instagram; dacă Andreea cere explicit altceva, o faci.

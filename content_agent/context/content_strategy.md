@@ -8,12 +8,12 @@ Contul a fost mutat pe nisa beauty in septembrie 2026 (la 22.09: 855 urmaritori,
 
 ## Ritm si mix de continut
 
-- **Ritm (LOC UNIC pentru ritm; celelalte fisiere trimit aici):** 7 postari pe saptamana, tinta, nu obligatie (Andreea, 2026-10-13: ritmul ei real din 28.09-04.10; inlocuieste «4-5»). Sambata e o zi ca oricare (A2, decis 2026-10-13; inlocuieste «doar sambata e liber» din 2026-09-30); Andreea spune cand vrea o zi fara postare. Stories se pot propune în plan (Andreea, 14.11).
+- **Ritm (LOC UNIC pentru ritm; celelalte fisiere trimit aici):** 4 postari principale pe saptamana, tinta, nu obligatie (Andreea, 14.11.2026, `abordare-noua/01-strategie-de-crestere.md`: «mai multe postari ≠ mai multa crestere»; inlocuieste «7 pe saptamana» din 13.10). Sambata e o zi ca oricare (A2, decis 2026-10-13; inlocuieste «doar sambata e liber» din 2026-09-30); Andreea spune cand vrea o zi fara postare. Stories se pot propune în plan (Andreea, 14.11).
 - **Postarea personală = conținut de conexiune** (curs 30.09, regulă aprobată: „fă reguli din toate”): are un sens, nu doar „cafea și laptop” — o frază de context
   (de ce contează locul/momentul pentru ea), **doar din ce spune ea**; dacă nu are ce spune, rămâne simplă, nu se inventează (excepție permanentă 21–22.10: experiență propusă și aprobată de ea, `content_agent/REGULI-COMUNE.md`, sectiunea 1).
 - **Postare cu O POZA + câteva fraze (regulă Andreea, 2026-10-01): cel puțin 1 pe săptămână** (din postările săptămânii, nu în plus). Format: o singură imagine (fotografie reală sau AI de atmosferă, fără mențiune „ilustrație AI”), caption **2-4 propoziții** în vocea ei, ca postarea din 22.09 („Pentru mine, cel mai frumos machiaj e cel care abia se vede…”, 486 vizualizări la 01.10). **Excepție de la regula „caption = o singură frază”** (care rămâne pentru carusele). Directorul alege ziua și ideea; nimic inventat, doar ce a spus ea; fără liste de produse în caption.
 - **Mix beauty / personal (regula aprobata de Andreea, 2026-09-29):** ~80% beauty, ~20% personal —
-  din postarile unei saptamani (ritmul de la «Ritm», 7), **una-doua sunt personale** (drumuri, ganduri; actualizat 2026-10-13 la A1: la 7 postari, una = ~14%, doua = ~28%, deci in jur de 20%); niciodata doua personale la rand. Motiv (date TikTok): beauty
+  din postarile unei saptamani (ritmul de la «Ritm», 4), **una-doua sunt personale** (drumuri, ganduri; la 4 postari principale, una = ~25%, deci proportia 80/20 se reconfirma de Andreea); niciodata doua personale la rand. Motiv (date TikTok): beauty
   900-1.500 vizualizari/postare, personale 200-550. Si postarile personale le face echipa (actualizat
   2026-09-29, la cererea ei): directorul le pune in plan, `agent-postare` le scrie (fluxul simplu; 19–21.10 (`preferinte.md` 21.10): orchestratorul nu scrie textele; inlocuieste K4), pe baza
   materialului ei (locul, momentul, gandul, pozele reale) — nimic inventat (excepție permanentă 21–22.10: un moment/gând nespus poate fi doar PROPUS și aprobat de ea; `content_agent/REGULI-COMUNE.md`, sectiunea 1). **Se decide impreuna:**
@@ -21,9 +21,7 @@ Contul a fost mutat pe nisa beauty in septembrie 2026 (la 22.09: 855 urmaritori,
   (format hibrid, ex. "baby pink vs rosu" 2026-09-29). Punct de control: se compara postarea
   personala cu cele beauty la aceeasi varsta (~48h); daca merge bine, ramane la doua/saptamana (N5, 2026-10-13: frecventa = una-doua).
 - **Mix de formate (profilul 2026-10-06 are prioritate: review-uri/note, makeup nou, comparatii, calendare/box-uri, skincare secundar, personal ocazional):** accent pe **carusele educationale** si **poze "wow"** (impact vizual puternic) —
-  acestea sunt formatele principale. **Reels-urile sunt rare** — nu presupune un reel la fiecare
-  cerere de "postare completa"; cand Andreea cere pachet complet fara sa specifice reel explicit,
-  prioritizeaza poza + postare/carusel, nu adauga automat un reel.
+  acestea sunt formatele principale. **Reels-urile se propun in plan, ca format al unui item, de director** (Andreea, 14.11.2026); la o cerere de «pachet complet» fara reel numit explicit nu se adauga automat un reel.
 - Cand Andreea cere explicit un reel sau directorul il propune in plan, se scrie dupa `instagram_reels_prompt.md`: reel generat cu AI din colajul de storyboard (~10 secunde, 9:16), fara filmare reala (vezi `brand.md`).
 
 ## Plan de continut — sursa de idei implicita
