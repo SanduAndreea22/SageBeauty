@@ -767,3 +767,6 @@ Verbatim: `context/abordare-noua/05-analiza-de-duminica.md`. 5 întrebări (feme
 
 ## 2026-11-14 — Ce spune Andreea NU se salvează la «exemple» (Andreea: «Tot ce am spus până acum nu are ce căuta la exemple... De ce le salvezi prost»)
 Greșeala mea: am salvat strategia, rubricile, direcția vizuală, analiza de duminică și textele ei pentru Studio 1 în `knowledge/examples/`. Mutate: `context/abordare-noua/01…05-*.md` (strategie, rubrici editoriale, direcție vizuală, identitate, analiza de duminică) și `outputs/studio/2026-11-14-studio1-*.md` (părerea și textele ei pentru slide 4 și 5). Șterse ca înlocuite: rubricile vechi și «Comparisons/Community» (versiunea parțială). Referințele din fișiere actualizate. Regulă notată în `CLAUDE.md` («Continuitate»).
+
+## 2026-11-14 — Tot ce a spus Andreea azi = direcția în vigoare (Andreea: «Tot ce am spus intră de ce vreau de acum încolo»)
+Interpretat: strategia, rubricile v2, direcția vizuală, analiza de duminică, ștergerea regulii cu întrebările, citirea directorului etc. sunt direcția în vigoare și câștigă la conflict cu fișierele mai vechi (profil strategic, planuri, reguli), fără confirmare per diferență. Scris în `context/abordare-noua/00-CITESTE-ma.md` și indicat în `CLAUDE.md` («Înainte de orice»). Fișierele vechi NU sunt rescrise decât la cererea ei. Planul rămâne pe PAUZĂ.

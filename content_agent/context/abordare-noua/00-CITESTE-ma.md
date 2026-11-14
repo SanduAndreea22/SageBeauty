@@ -1,0 +1,9 @@
+# Abordarea nouă (Andreea, 14.11.2026): tot ce a spus ea de azi încolo, în vigoare
+
+> Andreea, 14.11: «Tot ce am spus intră de ce vreau de acum încolo.» Fișierele 01–05 din acest folder sunt ce a spus ea, nemodificat; sunt **direcția în vigoare**. Se citesc înainte de orice conținut sau plan (directorul și toți agenții).
+
+**Ordinea la conflict (decis de ea):** 1) ce spune Andreea acum (acest folder + `context/preferinte.md`, intrările din 14.11) › 2) profilul strategic și celelalte fișiere mai vechi. Unde un fișier vechi spune altceva decât acest folder (public, piloni, rubrici, Reels, Stories, vizual, ritm), câștigă acest folder; fișierul vechi se actualizează când o cere ea, fără să-i mai cerem confirmare pentru fiecare diferență. Între două lucruri spuse de ea tot azi, câștigă cel mai nou.
+
+**Ce conține:** 01 strategia de creștere (obiective, public, piloni, format, ritm, KPI) · 02 cele 5 rubrici editoriale (Beauty Stories, The Honest Verdict, Beauty Face-Off, Beauty Diaries, The Beauty Club) + educaționalul ca tip în oricare rubrică · 03 direcția vizuală pe rubrici + paleta de testat · 04 recognoscibilitate vizuală · 05 analiza de duminică.
+**Decizii de azi aflate în `context/preferinte.md`:** regula «o singură întrebare, fără reluare» ștearsă; directorul citește acest folder; planul pe PAUZĂ (reia ea); ce spune ea nu se salvează la `knowledge/examples/`.
+**Nu se aplică încă (nu cere ea):** rescrierea `identitate_vizuala.md`, a profilului strategic și a planului; ciorna calendarului 30 de zile (ÎNLOCUITĂ). Planul e pe pauză.
