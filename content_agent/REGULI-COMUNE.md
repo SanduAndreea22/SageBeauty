@@ -14,7 +14,7 @@
 > **Surse din rezumate (Andreea, 23.10):** un fapt despre produse poate veni din rezumatele surselor găsite de `research` (cu link și formulare prudentă) chiar dacă pagina n-a putut fi deschisă; se marchează ca atare, nu ca «confirmat pe pagină». **Faptele generale din caption** (cunoștință acceptată în beauty, din rezumate de căutare, formulate prudent, cu «de obicei», fără cifre, ingrediente sau afirmații medicale) **se acceptă fără pagină deschisă, iar agenții nu le marchează NEVERIFICAT** (Andreea, 27.10; se notează doar sursa și eticheta [O]). NEVERIFICAT rămâne pentru restul: fapte de produs fără nicio sursă, cifre, afirmații medicale, litere pe imagini și fișiere necitite (GRESELI 24). **Niciodată** nu inventezi tu ce face un produs (efecte, beneficii, rezultate) fără o sursă.
 
 ## 2. Platforme (decizia Andreei, 2026-09-27)
-TikTok + Instagram feed. Fără Threads și fără Story Instagram, dacă nu cere explicit.
+TikTok + Instagram feed. Fără Threads. Stories doar ca format propus de director în plan sau la cererea ei (Andreea, 14.11.2026).
 
 ## 3. Public (Andreea, 14.11.2026; înlocuiește «fără limită de țară și de vârstă» din 22.10)
 Public prioritar: femei 24–35 ani, din România, interesate de beauty și cumpărături inteligente (`context/abordare-noua/01-strategie-de-crestere.md`, rd. 25). Publicul actual al contului nu este publicul ideal: strategia atrage treptat publicul potrivit. Cifrele măsurate din statistici rămân doar ca date, nu ca țintă.

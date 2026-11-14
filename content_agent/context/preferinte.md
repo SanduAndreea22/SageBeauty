@@ -845,3 +845,6 @@ Confirmate: 4c(d) «Nepotrivire» (`limba_romana_beauty.md`), tendință = ≥3 
 
 ## 2026-11-14 — Texte moarte și fraze incomplete șterse (Andreea: «aprob V1–V4»)
 Șterse: propozițiile «Nu mai livrezi Threads / Story... nu se mai aplică» din bannerele PLATFORME ale prompturilor (instrucțiunile TikTok/Instagram rămân), liniile «Share în Story — oprit», secțiunea «5c (scos)» și mențiunea ei din `verificare.md`; paranteza «fraza a rămas necompletată» (textul «Prioritizează corectitudinea... » rămâne ca regulă); «păstrând stilul Glow Diary» → «păstrând vocea ei»; dublarea «în limitele regulii 16» din GRESELI rd. 12. GRESELI rd. 15 («Cum ai grijă de limita ei») lăsat neschimbat până lămurește sensul.
+
+## 2026-11-14 — Stories doar în plan (Andreea: «Da, doar în plan», «aprob X1–X11»)
+Stories se propun de director în plan ca format (sau la cererea ei); agenții nu le propun din inițiativă; Threads rămâne exclus. «Beauty Stories» (rubrica 01) nu e cerere de Stories. Aplicat în `content_agent/CLAUDE.md`, `REGULI-COMUNE.md`, `unelte.md`, profil §8, `agent-stories/postare/poza`, `director-marketing`, `instagram_stories_prompt.md`.

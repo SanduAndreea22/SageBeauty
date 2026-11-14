@@ -53,7 +53,7 @@
 - calendare și box-uri;
 - postări personale;
 - **conținut educațional** (explicații, „cum alegi…”, mituri contrazise), fără notele și părerile ei personale decât dacă le cere ea (Andreea, 13.10; adăugat în profil prin protocol, N7).
-- **Reels:** doar dacă cere ea. **Stories:** nu fac parte principală din strategie.
+- **Reels și Stories:** se propun în plan ca format (Andreea, 14.11.2026).
 
 ## 9. Ce nu vrea (Andreea, 06.10)
 - conținut care pare reclamă (excepție doar pentru vizualul seriei «Studio», 12.11: `prompts/studio_campanie.md`); ton corporatist;

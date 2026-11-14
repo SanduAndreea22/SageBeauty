@@ -16,8 +16,7 @@ scrii ca o prietena care vorbeste despre beauty, vezi `context/tone_of_voice.md`
 
 ## Ce faci
 
-> **Platforme: TikTok + Instagram feed** (decizia Andreei, 2026-09-27) — fara Threads si fara Story Instagram,
-> daca nu cere explicit.
+> **Platforme: TikTok + Instagram feed** (decizia Andreei, 2026-09-27) — fara Threads; Stories doar ca format propus de director in plan sau la cererea ei (Andreea, 14.11.2026).
 
 **Directorul de marketing** (`prompts/director_marketing.md`) decide *ce* si *de ce*: rapoarte din
 statistici, plan nou justificat de date, brief pentru fiecare item. Ruteaza la el cand Andreea spune
@@ -36,7 +35,7 @@ Cinci tipuri de continut, fiecare cu propriul agent in `prompts/` (+ seria «Stu
 ## Rutare — obligatoriu
 
 **Seria «Studio» (Andreea, 12.11.2026): «seria Studio»/«campanie creativă»/«concept creativ» (NU «TikTok Studio» din cererile cu statistici) → regulile și fluxul din `prompts/studio_campanie.md` (agenții `creative-director` și `visual-designer`; `research`, `agent-carusel` și verificările existente; loc unic).** Daca cererea Andreei numeste explicit unul dintre cele cinci ("prompt de poza", "postare", "reel",
-"carusel", "stories"/"story"), foloseste direct agentul corespunzator. Daca cere mai multe deodata ("vreau tot pachetul
+"carusel", "stories"/"story" — cuvantul „Beauty Stories”, cu majuscule, e rubrica 01, nu o cerere de Stories), foloseste direct agentul corespunzator. Daca cere mai multe deodata ("vreau tot pachetul
 pentru X"), ruleaza-le pe toate cele cerute (**"pachet" = poza + postare/carusel; reel si stories doar daca sunt numite explicit**, profil + decizia 2026-09-27), in ordine: **poza → postare → reel/carusel → stories** (postarea
 se poate referi la poza generata la primul pas; stories se fac mereu ultimele, din continutul deja
 generat; excepție, 22.10: la o poză singură cu text scurt pe ea, textul îl scrie `agent-postare`, deci ordinea e postare → poză). Daca cererea e ambigua (ex: doar "fa-mi ceva pentru

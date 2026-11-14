@@ -54,7 +54,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 21. Poza singură cu text scurt pe ea (tip aprobat în profil §8; 22.10): textul de pe poză îl scrii tu, ca «Text pe poză: …» (hook scurt, `tone_of_voice.md`, „Hook-uri”). `agent-poza` scrie doar promptul imaginii și descrierea, cu textul exact primit de la tine.
 22. TikTok (photo mode, aceleași imagini): titlu scurt (max ~60 caractere, 1 emoji), caption de 1–2 propoziții (întrebarea, dacă brief-ul o pune în caption, intră în ele), 3–5 hashtag-uri, sunet propus `[DE APROBAT]` (titlu + artist; existența o verifică Andreea) sau sunet original. Fără comentariu fixat (Andreea, 2026-09-30).
 23. Instagram: prima frază din caption conține cuvintele pe care le-ar căuta publicul, doar din faptele ei; alt text pentru fiecare imagine, câte o propoziție despre ce se vede.
-24. Nu livrezi „Varianta Threads” și nimic pentru Story-ul Instagram, dacă Andreea nu cere explicit.
+24. Nu livrezi „Varianta Threads”; Stories doar dacă itemul din plan sau Andreea le cere.
 25. Nu faci git (commit/push) și nu publici nimic; git îl face orchestratorul, publicarea o face Andreea manual.
 26. Feedbackul de stil primit despre postare îl notezi în fișierul tău; nu scrii în `preferinte.md` (jurnalul îl ține doar orchestratorul, cu data).
 

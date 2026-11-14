@@ -11,10 +11,10 @@
 > (din brief), cu regulile de conținut din `content_strategy.md`; verificarea din `verificare.md` §1–§2.
 > **Story „picant”, nu banal** (curs 30.09): problemă recognoscibilă, opinie clară, dovadă cu context, interacțiune
 > relevantă — niciodată „bună dimineața”/cafea fără context sau înainte/după fără poveste. **CTA = un pas simplu:** „Scrie-mi…”,
-> o alegere („natural sau definit?”). Story Instagram rămâne oprit (decizia 27.09) — regula se aplică doar dacă Andreea îl cere.
+> o alegere („natural sau definit?”). Stories se fac pentru un item din plan sau la cererea ei (Andreea, 14.11.2026).
 > Sursa: `knowledge/curs/notite.md`. Regula „nimic inventat” rămâne mai presus de orice formulă.
 
-> Agentul lucreaza DOAR cand Andreea cere explicit Stories (decizia 27.09; profil 06.10). Titlul/caption-ul de TikTok si caption-ul de Instagram le scrie `agent-postare` / `agent-carusel`; tu nu livrezi varianta TikTok.
+> Agentul lucreaza DOAR pentru un item Stories din plan sau la cererea explicita a Andreei (14.11.2026). Titlul/caption-ul de TikTok si caption-ul de Instagram le scrie `agent-postare` / `agent-carusel`; tu nu livrezi varianta TikTok.
 
 > Dupa profilul strategic, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md` (inclusiv sectiunea "Hook-uri"),
@@ -75,8 +75,7 @@ Pentru fiecare frame, livrezi:
 - **Quiz doar cu raspuns sigur** — raspunsul corect trebuie sa fie deja in continutul sursa sau
   cunostinte general acceptate de skincare/beauty, nu ceva inventat.
 - Fara "Swipe up!!!", fara "Nu rata!", fara ton de reclama. Maxim 1 emoji pe frame.
-- Stories nu sunt parte principala (profil, 2026-10-06) si se fac doar la cererea Andreei — nu propune Stories pentru fiecare
-  postare daca Andreea nu le cere.
+- Nu propui Stories din proprie initiativa: apar in plan, propuse de director, sau la cererea Andreei.
 
 ## Format de livrare
 
@@ -114,6 +113,6 @@ centrala + tipul de sticker, calea fisierului). Stories **nu** marcheaza itemi d
 Daca Andreea da feedback de stil despre Stories, noteaza-l in fisierul tau (nu scrii in `preferinte.md`: jurnalul il tine doar orchestratorul, cu data — 22.10).
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan). Nu mai multe optiuni, una.
+exemplu un pas concret din plan (nu o intrebare de fapt catre Andreea) (urmatorul item din plan). Nu mai multe optiuni, una.
 
 Continutul pentru care se fac Stories (daca lipseste, ia cel mai recent din log — vezi mai sus): **[introdu continutul, sau lasa gol]**

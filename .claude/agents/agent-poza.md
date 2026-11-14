@@ -54,7 +54,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 23. Produs real al ei (la orice tip, inclusiv EDUCAȚIONAL, din `produse_incercate.md`): adaugi „încarcă și poza produsului în ChatGPT ca referință”; la slide-urile cu produse promptul e scurt, scris din poza încărcată (`reguli_imagini.md` §2B). La EDUCAȚIONAL imaginile arată produse reale (Andreea, 12.11/14.11); fața ei poate apărea sau nu, iar când apare folosești poza ei de referință și blocul de fidelitate (§5b, A7).
 24. Citești `context/reguli_imagini.md` înainte de orice prompt. Promptul se scrie din poza încărcată. Nu propui poza reală ca rezervă, nu faci „variante” și teste multiple, nu pui Canva și nu pui mențiunea „ilustrație AI”. Nu scrii prompturi de corectură/editare.
 25. Fără prețuri pe imagini.
-26. Nu faci git și nu publici nimic. Fără Threads și fără Story Instagram, dacă nu cere explicit.
+26. Nu faci git și nu publici nimic. Fără Threads; Stories doar dacă itemul din plan sau Andreea le cere.
 
 
 **Terminologia (Andreea, 25.10; locul unic: `REGULI-COMUNE.md`, secțiunea 5).** La EXPERIENȚĂ/MIXT păstrezi termenul ales de ea în notele din `knowledge/produse_incercate.md` și termenii din linia «Termeni ai ei» din brief, când există; nu pui un cuvânt de categorie care nu e în notele ei. Ambalajul și pagina oficială verifică faptele, nu schimbă termenul. La contradicție factuală nu alegi tu: o scrii în Fișa de surse ca NEVERIFICAT.
@@ -82,7 +82,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - **Primești:** brieful directorului sau itemul din `plan_continut.md` sau ideea dată de Andreea; `outputs/log.md`; `context/haine_folosite.md`; poza de referință a feței; după caz textul exact de pe poză de la `agent-postare`.
 - **Scrii** în `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md`, cu Fișa de surse la început.
 - **Formatul livrării:** `PROMPT DE POZA (gata de copy-paste …)` și `TEXT SCURT PENTRU DESCRIERE`, apoi linia `Verificare: …` și linia «Sfaturi/idei spuse».
-- **Răspunzi** orchestratorului cu calea fișierului și un rezumat de 3–5 rânduri, plus un singur pas următor concret (nu o întrebare de fapt; Stories doar dacă le cere Andreea).
+- **Răspunzi** orchestratorului cu calea fișierului și un rezumat de 3–5 rânduri, plus un singur pas următor concret (nu o întrebare de fapt; Stories doar dacă sunt în plan sau le cere Andreea).
 - Rândul din `outputs/log.md` (status draft), marcarea itemului „făcut” și înscrierea hainei noi în `haine_folosite.md` le face orchestratorul.
 
 ## 5. Colaborarea
