@@ -752,3 +752,6 @@ Corectare: cele 5 rubrici (Beauty Stories, The Honest Verdict, Beauty Face-Off, 
 
 ## 2026-11-14 — Educaționalul intră în rubricile v2 (Andreea: «Intră și educațional... de exemplu la 04. Beauty diaries cream vs powder ... e educațional»)
 Educaționalul NU e rubrică separată: poate apărea în oricare dintre cele 5 rubrici, ca TIP de conținut (ex. «Cream vs. Powder» = EDUCAȚIONAL). Regulile tipului rămân (`CLAUDE.md`, «Selecția informațiilor»): fără notele/părerile ei decât dacă le cere ea pe item; surse din `research`. «Cream vs. Powder» e în lista ei la 03 Beauty Face-Off, iar ea l-a pomenit la 04: păstrat ca exemplu de educațional într-o rubrică, fără a decide eu locul. Planul rămâne pe pauză.
+
+## 2026-11-14 — Comparisons / Community + paleta de testat (Andreea, 14.11)
+Verbatim: `knowledge/examples/2026-11-14-comparisons-community-paleta.md`. Direcție vizuală pe rubrici: Comparisons = două produse, contrast, comparație; Community = întrebări mari, text puțin, alegeri clare. Paleta de TESTAT: negru antracit, ivory, gri rece, roz pudrat, teracotă (accent pentru produse și storytelling); «nu toate postările trebuie să fie roz». NEAPLICAT în `identitate_vizuala.md` (profilul §7 are direcțiile «warm nude, powder pink, peach, terracotta», declarate nu obligatorii: nu e conflict, doar completare). Planul rămâne pe PAUZĂ.
