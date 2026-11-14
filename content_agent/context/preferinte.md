@@ -755,3 +755,6 @@ Educaționalul NU e rubrică separată: poate apărea în oricare dintre cele 5 
 
 ## 2026-11-14 — Comparisons / Community + paleta de testat (Andreea, 14.11)
 Verbatim: `knowledge/examples/2026-11-14-comparisons-community-paleta.md`. Direcție vizuală pe rubrici: Comparisons = două produse, contrast, comparație; Community = întrebări mari, text puțin, alegeri clare. Paleta de TESTAT: negru antracit, ivory, gri rece, roz pudrat, teracotă (accent pentru produse și storytelling); «nu toate postările trebuie să fie roz». NEAPLICAT în `identitate_vizuala.md` (profilul §7 are direcțiile «warm nude, powder pink, peach, terracotta», declarate nu obligatorii: nu e conflict, doar completare). Planul rămâne pe PAUZĂ.
+
+## 2026-11-14 — Identitatea vizuală: recognoscibilitate (Andreea, 14.11)
+Verbatim: `knowledge/examples/2026-11-14-identitatea-vizuala-recunoastere.md`. Principiu: nu un design diferit la fiecare postare; o postare trebuie recunoscută înainte să se citească numele contului. NEAPLICAT în `identitate_vizuala.md` (de transformat în reguli când spune ea). Tensiune de rezolvat la calendar (nu acum): excepția «Studio» din profil §7 (12.11: vizual de campanie propriu) vs recognoscibilitatea unui singur stil; decide ea. Planul rămâne pe PAUZĂ.
