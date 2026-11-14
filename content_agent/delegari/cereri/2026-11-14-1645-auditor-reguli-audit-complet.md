@@ -1,6 +1,6 @@
 # Cerere către auditor-reguli (14.11.2026): auditul complet al proiectului Beauty (Etapa 3)
 
-> Pregătită; trimisă agentului abia după ce termină verificarea din rândul 6 din jurnal. Nu rulează două delegări către `auditor-reguli` în paralel.
+> Pregătită; trimisă agentului la comanda Andreei, după întreruperea verificării din rândul 6 din jurnal (acoperită de acest audit, care include fișierele modificate între timp). Nu rulează două delegări către `auditor-reguli` în paralel.
 
 ## Cererea Andreei, cuvânt cu cuvânt (în ordinea în care a dat-o)
 
