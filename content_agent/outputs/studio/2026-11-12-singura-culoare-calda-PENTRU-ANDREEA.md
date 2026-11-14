@@ -1,12 +1,12 @@
 # Studio · «Singura culoare caldă» — campania 1, PENTRU ANDREEA (joi 12.11.2026)
 
-**Ai de făcut doar decizia finală: aprobi / respingi / ceri ajustări.** Dacă aprobi, generezi cele 4 imagini (prompturile sunt mai jos, câte unul pe conversație nouă în ChatGPT, cu poza tubului încărcată unde scrie «Încarci»), mi le trimiți, le verific mărite, apoi postezi tu.
+**Ai de făcut doar decizia finală: aprobi / respingi / ceri ajustări.** Dacă aprobi, generezi cele 5 imagini (prompturile sunt mai jos, câte unul pe conversație nouă în ChatGPT, cu poza tubului încărcată unde scrie «Încarci»), mi le trimiți, le verific mărite, apoi postezi tu.
 
 ## 1. Ce au făcut agenții (pe scurt)
 - **Produs ales de `creative-director`:** Dr. PAWPAW Tinted Peach Pink Balm (10 ml). Motive: zonă nouă pe feed (buze și culoare, după zile cu față și ten), nicio marcă repetată, culoarea teracotă a tubului e accentul paletei SageBeauty, faptele se văd pe ambalaj, sezon (noiembrie).
 - **Research:** acces web blocat (inclusiv site-ul mărcii), deci informațiile vin din rezumate de căutare: neconfirmate pe pagina oficială. Singurul fapt verificat direct = textul de pe tubul din poza ta. Ideea «tubul ca obiect-ritual» nu a avut susținere în surse.
 - **Cele 3 concepte:** (1) «Singura culoare caldă»: o zi de noiembrie în gri, singurul punct cald e tubul teracotă (poveste imaginară, experiențială) — **ales**; (2) «Eticheta, citită»: ce scrie pe tub și ce nu spune (educațional); (3) «Muzeul lucrurilor mici»: tubul expus ca într-un muzeu, cu cartel și umor (cel mai neașteptat). C2 și C3 rămân pentru săptămâni viitoare.
-- **Format:** 4 slide-uri 4:5 separate, fără panoramă (povestea are 3 momente în locuri diferite; textul are multe diacritice, deci fiecare slide se verifică mărit). Vizual: gri rece, cinematic, tubul teracotă = singura culoare caldă. Fără față, doar o mână pe slide 3.
+- **Format:** 5 slide-uri 4:5 separate (al 5-lea adăugat de tine, 14.11), fără panoramă (povestea are 3 momente în locuri diferite; textul are multe diacritice, deci fiecare slide se verifică mărit). Vizual: gri rece, cinematic, tubul teracotă = singura culoare caldă; slide-ul 5 e pe gri foarte deschis, aproape alb, cum ai cerut. Fără față, doar o mână pe slide 3.
 
 ## 2. EXPERIENȚE PROPUSE în vocea ta (persoana I): aprobarea campaniei = confirmi că sunt ale tale
 Produsul e din `knowledge/produse_incercate.md` (agenții nu au folosit părerile tale; sunt doar scene imaginate, fără rezultate sau păreri despre produs). Apar în text, la persoana I:
@@ -20,6 +20,7 @@ Dacă nu vrei una, spune care și se rescrie. (Marcajele de aici nu apar în pos
 **Slide 2:** O zi de noiembrie, în trei momente. / Dimineața, cerul e gri și geamul e aburit. / Pe drum, mă uit în jur și tot ce văd e gri. / La pauză, mă uit pe telefon și tot ce văd acolo e la fel de stins.
 **Slide 3:** Un gest mic într-o zi gri. / Scot din geantă un tub de culoare teracotă. / E singura culoare caldă din toată ziua.
 **Slide 4 (textul ei, 14.11):** Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm. / Un balsam multifuncțional, cu efect hidratant și emolient. / 🍑 Poate fi folosit atât pe buze, cât și pe obraji. / Nuanța Peach Pink promite o notă subtilă de culoare, însă rezultatul poate varia în funcție de ten. / Un ambalaj teracotă, o nuanță delicată și un produs pe care îl poți avea mereu la îndemână. / Dar cum arată, de fapt, această nuanță pe piele?
+**Slide 5 (textul tău, 14.11, neschimbat):** Uneori, ai nevoie doar de puțină culoare. / Dr. PAWPAW Tinted Peach Pink Balm. / Un strop de Peach Pink într-o zi în care totul pare gri. / Tu unde l-ai purta? Pe buze sau pe obraji?
 
 ## 4. Pachet de postare
 **Instagram — descriere:** Lumina de noiembrie pleacă devreme: ce culoare alegi când ziua e gri? 🧡
@@ -37,6 +38,7 @@ Dacă nu vrei una, spune care și se rescrie. (Marcajele de aici nu apar în pos
 - **Reguli (paznic-reguli):** a dat NERESPECTAT prima dată (descriere IG cu 2 propoziții, copertă diferită în concepte, două recomandări neaplicate, și procesul: eu am continuat după a doua picare fără să te anunț); după corecturi și reverificările finale = **RESPECTAT**.
 - **Copywriting (auditor-copywriting):** o singură eroare obiectivă (caption TikTok rezuma slide-urile); corectată; reverificare = **CURAT**. Sugestiile editoriale le-a decis `creative-director`.
 - **Control mecanic final:** niciun marcaj sau etichetă în texte; niciun logo, slogan sau mențiune AI; hashtag-uri 5/4; întrebare unică în pachet.
+- **Slide 5 (adăugat 14.11):** textul e al tău, preluat neschimbat; verificările de mai sus au rulat pe slide-urile 1–4 și NU pe slide-ul 5 (NEVERIFICAT de agenți).
 - **NEVERIFICAT încă:** potrivirea dintre imagini și text (după ce generezi imaginile); faptele despre produs din surse rămân neconfirmate pe pagina oficială.
 
 ## 6. Prompturile pentru imagini (câte UNA pe conversație nouă în ChatGPT; încarci poza tubului unde scrie «Încarci»: `content_agent/knowledge/poze/dr-pawpaw-tinted-peach-pink-balm.jpg`)
@@ -115,5 +117,25 @@ Textul trebuie să fie exact cel dat, fără cuvinte adăugate sau schimbate; f�
 
 **Alt text (la postare):** Un tub teracotă stă în picioare pe un bloc mic de piatră gri, pe un fundal gri deschis, singura culoare caldă din imagine. Textul spune: „Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm. Un balsam multifuncțional, cu efect hidratant și emolient. Poate fi folosit atât pe buze, cât și pe obraji. Nuanța Peach Pink promite o notă subtilă de culoare, însă rezultatul poate varia în funcție de ten. Un ambalaj teracotă, o nuanță delicată și un produs pe care îl poți avea mereu la îndemână.” Întrebarea de final: „Dar cum arată, de fapt, această nuanță pe piele?”
 
+### Imaginea 5 — 5 — REACȚIA (rol: provoacă o alegere; textul și direcția sunt ale tale, 14.11)
+**Încarci:** `content_agent/knowledge/poze/dr-pawpaw-tinted-peach-pink-balm.jpg`
+
+```
+Păstrează EXACT tubul din fotografia încărcată: aceeași formă, aceleași proporții, aceeași culoare teracotă-portocalie (nu roz, nu somon), același plastic mat, același capac rotunjit neted în partea de jos și același capăt turtit cu striații fine în partea de sus, același desen de papaya, aceeași bandă neagră, același scris de pe ambalaj. Nu îl îmbunătăți și nu schimba nicio literă sau cifră de pe el. Pe tub nu apare niciun alt cod, număr sau text în afara celor din fotografie. Ignoră fundalul cu triunghiuri verzi, umbra și unghiul culcat din poză.
+
+Creează o fotografie de produs, format vertical 4:5, ultimul slide al unui carusel de Instagram. Atmosferă: curată, luminoasă, calmă, elegantă, cu o căldură discretă.
+
+Fundal: gri foarte deschis, aproape alb, neted, uniform, cu o gradație foarte fină și grăunte abia vizibil, fără alt obiect, fără blocuri, fără recuzită, fără decor. Tubul teracotă stă în picioare pe capacul rotunjit, în partea dreaptă a imaginii, mare și evidențiat: înalt cât aproximativ jumătate din înălțimea imaginii, cu partea de jos la circa trei cincimi din înălțime, văzut din față, la nivelul ochilor, cu eticheta întreagă spre cameră, ascuțită și neacoperită de nimic. Doar o umbră moale, scurtă, sub tub, și un reflex mic pe plastic. Lumină difuză de studio, neutră-rece. Tubul teracotă este singurul lucru colorat din imagine; nicio altă culoare caldă. Jumătatea stângă și partea de jos rămân libere, pentru text.
+
+Text pe imagine, în negru (aproape negru, #111111), fără umbră, aliniat la stânga, în coloana din stânga (aproximativ jumătate din lățimea imaginii), cu diacriticele corecte (ș și ț cu virgulă, nu cu sedilă). Ierarhie, de sus în jos:
+1. Titlul, cel mai mare, într-un serif elegant, de contrast ridicat, regular sau medium (nu bold), pe maximum 4 rânduri: „Uneori, ai nevoie doar de puțină culoare.”
+2. Sub el, mic, sans-serif curat, semibold: „Dr. PAWPAW Tinted Peach Pink Balm.”
+3. Mai jos, de mărime medie, sans-serif curat, regular: „Un strop de Peach Pink într-o zi în care totul pare gri.”
+4. La baza imaginii, sub tub, cu mult spațiu liber în jur, pe două rânduri, mare și bold, sans-serif curat: „Tu unde l-ai purta?” și dedesubt „Pe buze sau pe obraji?”
+Textul trebuie să fie exact cel dat, fără cuvinte adăugate sau schimbate; fără alt text în imagine în afara celui de pe tub, fără logo, fără filigran, fără cifre în plus, fără linii, săgeți, pictograme sau alte elemente decorative.
+```
+
+**Alt text (la postare):** Un tub teracotă stă în picioare în partea dreaptă a unui fundal gri foarte deschis, aproape alb, singura culoare din imagine; în stânga, textul în negru. Textul spune: „Uneori, ai nevoie doar de puțină culoare. Dr. PAWPAW Tinted Peach Pink Balm. Un strop de Peach Pink într-o zi în care totul pare gri.” Întrebarea de final: „Tu unde l-ai purta? Pe buze sau pe obraji?”
+
 ## 7. Decizia ta
-**Aprobi / respingi / ceri ajustări.** Dacă aprobi, generezi imaginile și mi le trimiți (le verific mărite: tubul fidel pozei, textul exact cu ș/ț cu virgulă, slide 4 cel mai încărcat). Fișierele complete: `outputs/studio/2026-11-12-concepte.md` (concepte, alegere, decizii), `outputs/studio/2026-11-12-singura-culoare-calda.md` (texte), `outputs/studio/2026-11-12-singura-culoare-calda-art-direction.md` (direcție vizuală), `outputs/studio/_verificari/` (rapoartele), `outputs/rapoarte/2026-11-12-research-studio-pawpaw.md` (cercetarea).
+**Aprobi / respingi / ceri ajustări.** Dacă aprobi, generezi imaginile și mi le trimiți (le verific mărite: tubul fidel pozei, textul exact cu ș/ț cu virgulă, slide 4 cel mai încărcat; slide 5 are 4 trepte de text pe gri foarte deschis). Cele 5 imagini se generează separat, fiecare în conversație nouă. Fișierele complete: `outputs/studio/2026-11-12-concepte.md` (concepte, alegere, decizii), `outputs/studio/2026-11-12-singura-culoare-calda.md` (texte), `outputs/studio/2026-11-12-singura-culoare-calda-art-direction.md` (direcție vizuală), `outputs/studio/_verificari/` (rapoartele), `outputs/rapoarte/2026-11-12-research-studio-pawpaw.md` (cercetarea).
