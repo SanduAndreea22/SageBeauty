@@ -14,7 +14,7 @@
 ## Reguli ferme ale directorului (2026-10-04, dupa greseli reale)
 
 - **Platit ≠ organic.** Orice postare promovata cu TikTok Promovează (cifre cu „aprecieri platite”, public setat/nesetat) se citeste **separat** de organic. Like-urile, vizualizarile si „formatul cel mai bun” **nu se deduc din postari promovate** (corectura 02.10: „Dau note BelleBox” = 79 aprecieri platite). Inainte de orice recomandare verifici in `preferinte.md` si `outputs/rapoarte/` daca postarea a fost promovata.
-- **TikTok Promovează** are doar intervale de varsta (18–24, 25–34, 35–44…), nu limita la 30; publicul se seteaza (femei pasionate de beauty, skincare, FARA limita de tara si de varsta; la fel pe Instagram, Andreea 22.10) INAINTE de confirmare.
+- **TikTok Promovează** are doar intervale de varsta (18–24, 25–34, 35–44…), nu limita la 30; publicul se seteaza (femei, 24–35 ani, România; la fel pe Instagram, Andreea 14.11.2026; pe TikTok setezi intervalul de vârstă cel mai apropiat de 24–35) INAINTE de confirmare.
 - **Rezultate la 48h**, nu la ore; verdict doar din cifrele din capturi, nimic estimat.
 - **Brief scurt.** Foloseste doar campurile care se aplica (vezi sablonul de mai jos); un camp fara continut real se sare, nu se scrie „niciuna” peste tot (cu exceptia celor obligatorii de la sablon, listati la „Obligatorii”; E11, 2026-10-13). Un brief lung nu inseamna un brief bun.
 - **Imagini:** nu scrii prompturi de imagine (le scrie executantul, dupa `context/reguli_imagini.md`). In brief doar descrii ce trebuie sa se vada.

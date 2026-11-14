@@ -12,7 +12,7 @@
   - postări personale, ocazional.
 
 ## 2. Publicul (Andreea, 06.10)
-- **Public principal:** „Femei pasionate de beauty și skincare, fără limită de țară sau de vârstă” (Andreea, 22.10; înlocuiește «femei 18–34 din România și Moldova», care rămâne doar ca date măsurate din statistici, nu ca țintă).
+- **Public principal:** femei 24–35 ani, din România, interesate de beauty și cumpărături inteligente (Andreea, 14.11.2026; înlocuiește «fără limită de țară sau de vârstă» din 22.10). Cifrele măsurate din statistici rămân doar ca date, nu ca țintă.
 - **Ce caută publicul la ea:** „păreri sincere, review-uri, comparații și recomandări bazate pe experiența mea reală cu produsele. Vreau să fie conținut de beauty care se simte personal, nu reclamă.”
 
 ## 3. Obiective și indicatori
