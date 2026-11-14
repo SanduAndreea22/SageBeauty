@@ -704,3 +704,6 @@ Modificat: `.claude/agents/auditor-copywriting.md` (extins), `arbitru.md`, `veri
 
 ## 2026-11-13 (seara târziu) — Lu 16 text aprobat (Andreea: «da, aprob textul și fraza A»)
 Carusel «Fond de ten vs crema BB/CC» (Experiment 1b runda 3): text aprobat, fraza de trimitere A. Sunet: «sunet original» propus, neconfirmat. Imagini negenerate. Postare Lu 16, 14–16.
+
+## 2026-11-14 — Sprint comunitate APROBAT (Andreea: «Da la sprint»)
+Aprobate: **Sprint comunitate 16–29.11** (întrebare simplă la început; serie «X vs Y»; 20–30 min/zi făcute de ea: răspunsuri la comentarii + 5 comentarii/zi pe conturi de beauty de mărime apropiată, fără Story, fără automatizare), **pragurile mutate** (salvări, secunde/vizualizare, % fotografii văzute, urmăritori la 1.000 viz.; comentariile se notează, nu decid), **planul 16–22.11** (ciorna directorului) și **limita Studio 1–2/săptămână** (de scris în `studio_campanie.md` și `CLAUDE.md`). Decizia la 30.11 după ≥2 din primele 4 praguri ale sprintului. Pornit întâi brief-ul Ma 17 (Experiment 4); Jo 19 după. Neconfirmate explicit: colajul «Luxury Life» (Venituri 20k+ ca țintă) și produsul de la Ma 17.

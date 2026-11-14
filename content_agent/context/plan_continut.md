@@ -1,3 +1,5 @@
+> **PLAN ACTIV din Lu 16.11 (aprobat 14.11, Andreea: «Da la sprint»): `outputs/planuri/2026-11-16_11-22-ciorna-plan.md`** (Sprint comunitate 16–29.11, praguri mutate, Studio 1–2/săptămână). Tabelul de mai jos rămâne pentru 11–17.11 (Lu 16, Ma 17 apar în ambele; la diferență câștigă planul din 16.11).
+
 # PLAN ACTIV Mi 11.11 – Ma 17.11.2026 — APROBAT de Andreea (09.11.2026: «Aprob»)
 
 > **Stare: APROBAT (Andreea, 09.11.2026: «Aprob»)** la ciorna `outputs/planuri/2026-11-11_11-17-ciorna-plan.md` (scrisă Lu 09.11 de director; ciorna rămâne acolo ca sursă, cu justificările și datele complete). Fără revizie (N): nu a cerut-o. Etichete: [F] fapt din log · [C] calcul · [H] ipoteză · [R] recomandare · [LIPSĂ] date lipsă · **[DE APROBAT]** = cere acordul ei.
