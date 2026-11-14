@@ -800,3 +800,6 @@ Reels = generate cu AI, NU filmate de ea și (după exemplele ei din 26–28.10)
 
 ## 2026-11-14 — Scene cu produse, swatch-uri și aplicare, generate cu AI (Andreea: «voi nu puteți să creați prompturi cu swatch-uri?», «o poză cu mine aplicând un blush», «aprob I1»)
 Fotografiile reale din strategia 14.11 se acoperă cu imagini generate din pozele reale de referință; Andreea nu face poze noi. Permis: texturi, ambalaj, swatch-uri, scene de aplicare cu fața ei. Nu se prezintă ca dovadă/rezultat real. Aplicat în `context/reguli_imagini.md` §1.
+
+## 2026-11-14 — Fața ei în postări (Andreea: «Trăsăturile mele rămân fidele și constante. Compozițiile, unghiurile, machiajul, expresiile și scenele pot varia, iar unele postări pot fi exclusiv despre produs.»; «aprob J1–J3»)
+Înlocuiește «trăsăturile feței nu se schimbă niciodată». Aplicat în `identitate_vizuala.md` (regula 7), `content_agent/CLAUDE.md`, profil §7. Textul ei integral: `context/abordare-noua/04-identitate-vizuala-recunoastere.md`.

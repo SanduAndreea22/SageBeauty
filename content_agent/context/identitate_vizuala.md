@@ -32,7 +32,7 @@ vizual real: fata, piele, produs, textura sau o mana care aplica ceva.
    e aceeasi: realism total al pielii, nu aspect de reclama retusata.
 6. **Realism:** piele cu textura reala (pori, mici imperfectiuni, asimetrie usoara), nu
    aspect plastic/airbrushed de AI — aceeasi regula ca in `prompts/instagram_photo_prompt.md`.
-7. **Trasaturile fetei din poza de referinta nu se schimba niciodata.**
+7. **Trăsăturile ei (din poza de referință) rămân fidele și constante** (Andreea, 14.11.2026: «Trăsăturile mele rămân fidele și constante. Compozițiile, unghiurile, machiajul, expresiile și scenele pot varia, iar unele postări pot fi exclusiv despre produs.»).
 
 ## Paletă — ce leaga postarile in feed
 
