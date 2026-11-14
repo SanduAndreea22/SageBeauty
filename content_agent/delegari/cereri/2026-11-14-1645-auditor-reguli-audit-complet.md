@@ -1,10 +1,13 @@
 # Cerere către auditor-reguli (14.11.2026): auditul complet al proiectului Beauty (Etapa 3)
 
-> Pregătită; trimisă agentului abia după ce termină verificarea lotului Etapa 1 (rândul 2 din jurnal). Nu rulează două delegări către `auditor-reguli` în paralel.
+> Pregătită; trimisă agentului abia după ce termină verificarea din rândul 6 din jurnal. Nu rulează două delegări către `auditor-reguli` în paralel.
 
 ## Cererea Andreei, cuvânt cu cuvânt (în ordinea în care a dat-o)
 
-**Mesajul de acum:**
+**Comanda de pornire (cel mai recent mesaj al ei):**
+«Pai ne trebuie auditul 3 ca sunt multe conflicte.»
+
+**Mesajul de dinainte:**
 «Dupa asta pui agentul sa citească fisierul https://github.com/SanduAndreea22/SageBeauty/blob/main/content_agent/audit/00-cererea-andreei-full-project-audit.md si sa înceapă sa faca ce spune acolo si raportul»
 
 **Descrierea Etapei 3 (mesajul ei de dinainte):**
