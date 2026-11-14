@@ -1,6 +1,6 @@
 # Reguli comune — citite de TOȚI agenții (22.10.2026, la cererea Andreei)
 
-> **Loc unic** pentru ce se repetă în toate fișele și prompturile. Fișele trimit aici cu o linie; la orice diferență câștigă acest fișier (iar profilul strategic câștigă față de el, vezi `CLAUDE.md`, „Prioritate la conflict"). Ordinea de citire: `GRESELI-CARE-NU-SE-REPETA.md` → acest fișier → lista din fișa ta (secțiunile din `CLAUDE.md` și `verificare.md` care te privesc, profilul strategic, fișierele de rol), vezi secțiunea 4.
+> **Loc unic** pentru ce se repetă în toate fișele și prompturile. Fișele trimit aici cu o linie; la orice diferență câștigă acest fișier (iar `context/abordare-noua/` și profilul strategic câștigă față de el, vezi `CLAUDE.md`, „Prioritate la conflict"). Ordinea de citire: `GRESELI-CARE-NU-SE-REPETA.md` → acest fișier → lista din fișa ta (secțiunile din `CLAUDE.md` și `verificare.md` care te privesc, profilul strategic, fișierele de rol), vezi secțiunea 4.
 
 ## 1. Ce se inventează și ce nu (Andreea, 12–13.10; 21–22.10)
 - **Dezvoltare (fără marcaj, fără întrebări):** la EXPERIENȚĂ/MIXT dezvolți observațiile ei în vorbirea ei (ea a confirmat 13.10). Transformi observațiile scurte în opinii naturale și coerente, cu libertatea de a lega ideile, dar: nu schimbi sensul observației; nu adaugi experiențe, motive de cumpărare sau preferințe neexprimate și care nu rezultă rezonabil din context; nu transformi o observație subiectivă în afirmație obiectivă. Detalii: `context/limba_romana_beauty.md`. Andreea doar aprobă ideile și generează pozele.

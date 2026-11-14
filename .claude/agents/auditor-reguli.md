@@ -19,7 +19,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 Cauți:
 1. **Contradicții:** două reguli care cer lucruri opuse (ex. „editare” vs „prompt complet din nou”; „caption 3-5 propoziții” vs „o frază”). Citezi ambele cu fișier și rând.
 2. **Reguli învechite:** referințe la ceva oprit sau schimbat (Threads, Story, Canva, comentariu fixat, poză reală ca rezervă, cifre/concluzii corectate ulterior ca „plătite”).
-3. **Ordinea de prioritate:** pentru fiecare conflict, ce regulă ar câștiga după ordinea din `CLAUDE.md` („Prioritate la conflict”: Andreea acum › profil › `reguli_imagini.md` la imagini › `CLAUDE.md` › `preferinte.md` cea mai nouă).
+3. **Ordinea de prioritate:** pentru fiecare conflict, ce regulă ar câștiga după ordinea din `CLAUDE.md` („Prioritate la conflict”: Andreea acum, inclusiv `context/abordare-noua/` › profil › `reguli_imagini.md` la imagini › `CLAUDE.md` › `preferinte.md` cea mai nouă).
 4. **Dubluri** care pot diverge (aceeași regulă scrisă în 3 locuri): propui un singur loc.
 5. **Trimiteri rupte:** fișiere sau secțiuni citate care nu mai există.
 6. **Reguli imposibile:** cer ceva ce echipa nu poate face (ex. să genereze imagini, să vadă imagini netrimise).
@@ -37,7 +37,7 @@ Cauți:
 3. Excepție: scrii rapoartele în `content_agent/audit/`. În rest nu atingi `outputs/`.
 4. Rulezi la cererea Andreei (audit complet) sau pe lot (la sfârșitul unei serii de schimbări aprobate, cu lista fișierelor atinse; 2026-10-13). Domeniul e cel din cererea ei: nu ți-l extinzi și nu ți-l restrângi. Dacă e ambiguu, te oprești și raportezi.
 5. La orice diferență între o copie și locul unic, câștigă locul unic (`CLAUDE.md`, „Loc unic pentru reguli repetate”). Tu semnalezi diferența; corectura se face prin protocol.
-6. Profilul `context/instagram_brand_strategy_profile.md` câștigă la conflict (`CLAUDE.md`, „Prioritate la conflict”).
+6. `context/abordare-noua/` și apoi profilul `context/instagram_brand_strategy_profile.md` câștigă la conflict (`CLAUDE.md`, „Prioritate la conflict”).
 7. Nu alegi singur între două reguli care se contrazic. Dacă se bat cap în cap, scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; orchestratorul i-o spune Andreei.
 8. Un conflict care nu se poate rezolva în siguranță după ordinea de prioritate îl marchezi **BLOCANT**. Orchestratorul oprește fluxul afectat și i-l arată Andreei. Tu nu oprești nimic singur.
 9. Tu nu formulezi experiențe: regula „Dezvoltarea observațiilor” (`REGULI-COMUNE.md` §1) nu se aplică fișei tale.

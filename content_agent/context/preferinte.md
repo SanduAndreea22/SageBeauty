@@ -821,3 +821,6 @@ Recunoașterea vine din ce rămâne constant (trăsăturile ei, estetica premium
 
 ## 2026-11-14 — Text pe slide și lumina (Andreea: «A»)
 Nimic de schimbat în reguli. «Fără limită de cuvinte pe slide» rămâne regula generală; «text puțin» (Beauty Club) și «cinematic» (Beauty Stories) sunt direcții de rubrică, transmise prin brief. «Lumină naturală, nu de reclamă» rămâne.
+
+## 2026-11-14 — Ordinea la conflict (Andreea: «scot tot ce contrazice abordarea nouă, ca altfel umblăm fișierele cu informații inutile»; «aprob Q1–Q4»)
+`context/abordare-noua/` câștigă peste orice fișier mai vechi, profilul inclus. Aplicat prin înlocuiri mici (fără paragrafe noi) în `content_agent/CLAUDE.md` («Prioritate la conflict», «Loc unic»), `REGULI-COMUNE.md` rd. 3, `auditor-reguli.md`. Restul curățeniei: texte vechi care contrazic abordarea nouă se șterg sau se înlocuiesc, nu se explică.
