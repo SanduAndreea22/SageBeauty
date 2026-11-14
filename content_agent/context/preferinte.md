@@ -710,3 +710,6 @@ Aprobate: **Sprint comunitate 16–29.11** (întrebare simplă la început; seri
 
 ## 2026-11-14 — Sprint comunitate: renunțat la activitatea zilnică (Andreea: «Hai să las-o asta cu comentarii. Nu am timp»)
 Din sprintul aprobat azi rămân schimbările 1 (întrebare simplă la început, pe copertă la Ma 17 și în prima linie de caption) și 2 (serie «X vs Y»). Scoase: schimbarea 3 (20–30 min/zi, răspunsuri + 5 comentarii/zi pe alte conturi) și pragul «≥5 răspunsuri primite». Decizia la 30.11: ≥2 din 3 praguri rămase. Directorul a fost anunțat; nu se cere nimic zilnic de la ea.
+
+## 2026-11-14 — Excepție «întrebare pe copertă» scrisă în locurile unice
+Decizia din 14.11 (Sprint comunitate, Exp. 4) înlocuiește pentru itemii din sprint regula «întrebarea niciodată pe copertă»: scrisă ca EXCEPȚIE în `context/tone_of_voice.md` (Intrebarea finala), `prompts/director_marketing.md` (șablon brief) și `verificare.md` (Retenție). GRESELI pct. 10 nu conține regula (ciorna o atribuise greșit).

@@ -70,7 +70,7 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 - [ ] **Firul:** coperta poate anunta CATE sunt ("5 greseli"), nu CE urmeaza; acelasi cuvant pe tot setul;
       rezumatul are titlu; intrebarea finala numeste exact la ce raspunzi. Test: coperta + ultimul
       slide se inteleg singure. *(2026-09-23: "Care dintre ele e a ta?" — neclar.)*
-- [ ] **Retentie (Andreea, 2026-10-11):** caruselul e atat de interesant (prin continut) incat cineva vrea sa vada toate pozele; slide-ul 2 da un raspuns util complet. **Fara „Urmeaza…” pe imagini si fara intrebarea pentru comentarii mutata pe coperta.**
+- [ ] **Retentie (Andreea, 2026-10-11):** caruselul e atat de interesant (prin continut) incat cineva vrea sa vada toate pozele; slide-ul 2 da un raspuns util complet. **Fara „Urmeaza…” pe imagini si fara intrebarea pentru comentarii mutata pe coperta.** *(Exceptie 14.11.2026, Sprint comunitate: la itemii din sprint intrebarea simpla poate sta pe coperta si in prima linie a caption-ului; vezi `context/tone_of_voice.md`, «Intrebarea finala».)*
 - [ ] Fiecare slide are o imagine reala (fata, piele, produs, textura, mana) — niciun slide cu
       iconita pe fundal plat. *(2026-09-23: v1 "nu e asa wow".)*
 - [ ] **Re-hook** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): un slide din mijloc redeschide curiozitatea prin conținut (surpriză, contrast), nu prin anunț scris; ultimul slide spune următorul pas (o acțiune).

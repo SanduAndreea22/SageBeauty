@@ -128,7 +128,7 @@ SURSE FOLOSITE (cu rolul fiecareia) / SURSE EXCLUSE: [EXPERIENTA: notele ei din 
 Termeni ai ei (doar EXPERIENTA/MIXT; la EDUCATIONAL nu se pune): [cuvintele de categorie si numele produselor exact cum le-a scris ea in notele din produse_incercate.md]
 Experienta ei in continut: [NU | DA, ceruta explicit de Andreea: ... ]
 Fapte/informatii de folosit (cu sursa): [doar cele cu rol clar in acest material; ex EXPERIENTA: "3 fonduri, 3 nuante: LN1 / 2 / 2 NBW → produse_incercate.md"; ex EDUCATIONAL: "primerul netezeste/aduce aderenta → [F] URL din research"]
-Intrebarea de final: [ce vrem sa ne raspunda publicul — la carusel apare pe ultimul slide; in caption doar daca fraza unica e chiar intrebarea; NU pe coperta/slide 2 (A4/N2, 2026-10-13; GRESELI 10, `verificare.md` „Retentie”)]
+Intrebarea de final: [ce vrem sa ne raspunda publicul — la carusel apare pe ultimul slide; in caption doar daca fraza unica e chiar intrebarea; NU pe coperta/slide 2 (A4/N2, 2026-10-13; GRESELI 10, `verificare.md` „Retentie”)] **EXCEPȚIE (Andreea, 14.11.2026, «Da la sprint»; Sprint comunitate 16–29.11, Experimentul 4): la itemii marcați de brief ca parte din sprint, o întrebare simplă cu răspuns într-un cuvânt stă pe COPERTĂ și în PRIMA linie a caption-ului; întrebarea de pe ultimul slide poate rămâne. Locul unic al excepției: brief-ul itemului + `outputs/planuri/2026-11-16_11-22-ciorna-plan.md`.**
 Retentie (carusel): [ce raspuns complet da slide-ul 2 + motivul de swipe]
 De evitat: [din bad_posts.md / preferinte.md, relevant pentru item]
 Imagine: ce trebuie sa se vada (prompturile le scrie executantul, dupa `context/reguli_imagini.md`; Andreea le genereaza in ChatGPT)
