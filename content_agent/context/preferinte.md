@@ -737,3 +737,6 @@ Interpretat (ea poate lărgi): se șterge limita «o singură întrebare per pos
 
 ## 2026-11-14 — Slide 4, Studio 1 Dr. PAWPAW: textul scris de Andreea (Andreea: «Uite ce aș scrie eu pe slide-ul 4»)
 Textul ei, verbatim: `knowledge/examples/2026-11-14-slide4-dr-pawpaw-textul-andreei.md`. Pus în locul variantei din 12.11 în `outputs/studio/2026-11-12-singura-culoare-calda-PENTRU-ANDREEA.md` (secțiunea 3, promptul imaginii 4, alt text) și în `…-singura-culoare-calda.md`. `…-art-direction.md` și `…-concepte.md` păstrează varianta veche (istoric). Fără rulare de verificatori: textul e al ei. Deschis: «efect hidratant și emolient» nu e pe tub; imaginea 4 trebuie regenerată; emoji-ul 🍑 pe imagine poate ieși greșit.
+
+## 2026-11-14 — Capturile Insights = sursa cifrelor strategiei (Andreea: «De aici sunt cifrele»)
+Cele 9 capturi (13:23–13:24, 30 de zile, 15 oct – 13 nov) salvate în `knowledge/poze/statistici/2026-11-14-instagram-insights-01…09-*.jpg`, cu transcriere în `knowledge/poze/statistici/2026-11-14-instagram-insights.md`. Cifrele din strategia ei (840, 4.123, 776, 2.994/1.129, 83,8%/16,2%, vârstă, România 67,6%/India 13,9%, -6/+6/-12, 2,4 mii/818/246) se potrivesc cu capturile. Raportul directorului le citise corect; corecturile auditorului vizează cifrele din `log.md`, nu cele din Insights.
