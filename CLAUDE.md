@@ -7,6 +7,7 @@ Acest repo conține `content_agent/` — angajatul de Instagram al Andreei pentr
 
 - **Înainte de orice:** citește `content_agent/STARE.md` (ce e deschis acum). Nu cere Andreei lucruri pe care le-a trimis deja: caută întâi în `content_agent/outputs/log.md`, `content_agent/context/preferinte.md` și `content_agent/knowledge/`.
 - **Tot ce-ți dă Andreea** (exemple de prompt, poze, capturi, decizii) se salvează imediat în repo (`knowledge/examples/`, `knowledge/poze/`, `outputs/log.md`, `context/preferinte.md`), se comite și **se urcă pe `main`**, nu doar pe branch-ul sesiunii.
+- **`knowledge/examples/` = doar EXEMPLE** (de prompt, de postări bune/rele, inspirație). Ce spune sau decide Andreea (strategie, rubrici, direcție vizuală, procese, texte scrise de ea) NU merge acolo (Andreea, 14.11: «Tot ce am spus până acum nu are ce căuta la exemple»): strategia și abordarea ei → `content_agent/context/abordare-noua/`; părerea și textele ei pe un conținut → lângă conținutul respectiv (`outputs/…`); decizia datată → `context/preferinte.md`; capturile de statistici → `knowledge/poze/statistici/`.
 - La sfârșitul fiecărui bloc de lucru actualizezi `content_agent/STARE.md` (starea planului, ce așteaptă de la ea, decizii noi), comis și urcat pe `main`.
 
 ## Protocol obligatoriu pentru cereri de conținut Instagram

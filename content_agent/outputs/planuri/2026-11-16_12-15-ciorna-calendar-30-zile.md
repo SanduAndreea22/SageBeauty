@@ -1,4 +1,4 @@
-> **⚠ ÎNLOCUIT (Andreea, 14.11.2026: «Nu sunt exemple. Este abordarea nouă!»):** abordarea în vigoare = cele 5 rubrici din `knowledge/examples/2026-11-14-cele-cinci-rubrici-editoriale-v2.md` (Beauty Stories, The Honest Verdict, Beauty Face-Off, Beauty Diaries, The Beauty Club). Acest fișier e construit pe rubricile vechi: rămâne doar ca istoric/sursă de analiză, NU ca plan. Planul e pe pauză; calendarul nou se construiește pe rubricile v2 când reia ea.
+> **⚠ ÎNLOCUIT (Andreea, 14.11.2026: «Nu sunt exemple. Este abordarea nouă!»):** abordarea în vigoare = cele 5 rubrici din `context/abordare-noua/02-rubrici-editoriale.md` (Beauty Stories, The Honest Verdict, Beauty Face-Off, Beauty Diaries, The Beauty Club). Acest fișier e construit pe rubricile vechi: rămâne doar ca istoric/sursă de analiză, NU ca plan. Planul e pe pauză; calendarul nou se construiește pe rubricile v2 când reia ea.
 
 # CIORNĂ calendar editorial 30 de zile — Lu 16.11 – Ma 15.12.2026 (director de marketing, 14.11.2026; reparat după audit) — NEAPROBAT
 
