@@ -707,3 +707,6 @@ Carusel «Fond de ten vs crema BB/CC» (Experiment 1b runda 3): text aprobat, fr
 
 ## 2026-11-14 — Sprint comunitate APROBAT (Andreea: «Da la sprint»)
 Aprobate: **Sprint comunitate 16–29.11** (întrebare simplă la început; serie «X vs Y»; 20–30 min/zi făcute de ea: răspunsuri la comentarii + 5 comentarii/zi pe conturi de beauty de mărime apropiată, fără Story, fără automatizare), **pragurile mutate** (salvări, secunde/vizualizare, % fotografii văzute, urmăritori la 1.000 viz.; comentariile se notează, nu decid), **planul 16–22.11** (ciorna directorului) și **limita Studio 1–2/săptămână** (de scris în `studio_campanie.md` și `CLAUDE.md`). Decizia la 30.11 după ≥2 din primele 4 praguri ale sprintului. Pornit întâi brief-ul Ma 17 (Experiment 4); Jo 19 după. Neconfirmate explicit: colajul «Luxury Life» (Venituri 20k+ ca țintă) și produsul de la Ma 17.
+
+## 2026-11-14 — Sprint comunitate: renunțat la activitatea zilnică (Andreea: «Hai să las-o asta cu comentarii. Nu am timp»)
+Din sprintul aprobat azi rămân schimbările 1 (întrebare simplă la început, pe copertă la Ma 17 și în prima linie de caption) și 2 (serie «X vs Y»). Scoase: schimbarea 3 (20–30 min/zi, răspunsuri + 5 comentarii/zi pe alte conturi) și pragul «≥5 răspunsuri primite». Decizia la 30.11: ≥2 din 3 praguri rămase. Directorul a fost anunțat; nu se cere nimic zilnic de la ea.
