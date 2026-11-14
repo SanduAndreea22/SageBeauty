@@ -857,3 +857,6 @@ Directorul atribuie rubrica/formatul/tipul și verifică coerența lor, și face
 
 ## 2026-11-14 — Dubluri: Terminologia (Andreea: «Fă, te rog, și comit pe main»)
 Paragraful «Terminologia» (identic în 5 fișe) înlocuit cu o trimitere scurtă la `REGULI-COMUNE.md` §5 în `agent-carusel/postare/poza/reels/stories`.
+
+## 2026-11-14 — Dubluri: Dezvoltarea observațiilor (Andreea: «aprob AA0–AA5»)
+Copiile din `tone_of_voice.md`, `verificare.md` și prompturile carusel/postare/reels înlocuite cu trimitere la `REGULI-COMUNE.md` §1; adăugat în §1 «dacă există deja un fapt în `knowledge/`, nu îl contrazici».

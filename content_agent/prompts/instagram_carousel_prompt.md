@@ -105,7 +105,7 @@ se inteleaga singure si sa promita acelasi lucru.
 ## Reguli de continut
 
 - **Nu inventa statistici/fapte** despre produse, ingrediente, cifre sau preturi — doar cunostinte general acceptate de skincare/beauty, fara precizie falsa.
-- **Experiente, pareri si formulari (doar la EXPERIENTA/MIXT):** le dezvolti din observatiile ei, in vocea ei, fara marcaj si fara sa o intrebi, in limitele din GRESELI 16 — nu inventezi experiente noi (exceptie permanenta 21–22.10: o experienta nespusa de ea se poate doar PROPUNE, marcata `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`; `content_agent/REGULI-COMUNE.md`, sectiunea 1) (Andreea, 2026-10-12/13; inlocuieste «puteti inventa» din 11.10). **Nu inventezi** fapte despre produse (ingrediente, caracteristici), cifre, preturi sau rezultate masurate. **Formularea de experiențe/păreri se face DOAR la EXPERIENȚĂ/MIXT și doar în limitele regulii «dezvolți, nu copiezi» (nu schimbi sensul; nu adaugi experiențe, motive sau preferințe neexprimate; nu faci subiectivul obiectiv); la EDUCAȚIONAL nu există experiențe de formulat. Interdicția de a inventa fapte, cifre, prețuri ține la TOATE tipurile.**
+- **Experiente, pareri si formulari:** `content_agent/REGULI-COMUNE.md`, sectiunea 1 (dezvolti din observatiile ei doar la EXPERIENTA/MIXT, limite: GRESELI 16; nu inventezi fapte, cifre, preturi; experienta nespusa de ea = doar PROPUSA, marcata `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`).
 - Text pe slide: fara limita de cuvinte (Andreea, 2026-10-11); se taie doar repetarile. Se citeste ca o prietena care povesteste.
 - Feedback-ul de stil dat de Andreea anterior e in `tone_of_voice.md`, `verificare.md` si `GRESELI` (locuri unice); `context/preferinte.md` (jurnalul) se deschide doar cand cauti de unde vine o decizie (K1, 2026-10-13).
 
