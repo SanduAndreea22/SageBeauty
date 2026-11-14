@@ -1,3 +1,5 @@
+> **⚠ ÎNLOCUIT (Andreea, 14.11.2026: «Nu sunt exemple. Este abordarea nouă!»):** abordarea în vigoare = cele 5 rubrici din `knowledge/examples/2026-11-14-cele-cinci-rubrici-editoriale-v2.md` (Beauty Stories, The Honest Verdict, Beauty Face-Off, Beauty Diaries, The Beauty Club). Acest fișier e construit pe rubricile vechi: rămâne doar ca istoric/sursă de analiză, NU ca plan. Planul e pe pauză; calendarul nou se construiește pe rubricile v2 când reia ea.
+
 # Strategie de creștere @andreea.sandu22 — analiză, probleme, public, KPI, experimente, fezabilitate, conflicte (director de marketing, 14.11.2026)
 
 **Fișa de surse (Pasul 0).** TIP: plan/raport strategic, nu conținut de postat.

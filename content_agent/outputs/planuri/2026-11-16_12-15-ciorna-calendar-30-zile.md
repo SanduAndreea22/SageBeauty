@@ -1,3 +1,5 @@
+> **⚠ ÎNLOCUIT (Andreea, 14.11.2026: «Nu sunt exemple. Este abordarea nouă!»):** abordarea în vigoare = cele 5 rubrici din `knowledge/examples/2026-11-14-cele-cinci-rubrici-editoriale-v2.md` (Beauty Stories, The Honest Verdict, Beauty Face-Off, Beauty Diaries, The Beauty Club). Acest fișier e construit pe rubricile vechi: rămâne doar ca istoric/sursă de analiză, NU ca plan. Planul e pe pauză; calendarul nou se construiește pe rubricile v2 când reia ea.
+
 # CIORNĂ calendar editorial 30 de zile — Lu 16.11 – Ma 15.12.2026 (director de marketing, 14.11.2026; reparat după audit) — NEAPROBAT
 
 > **Stare: CIORNĂ, neaprobată.** Săptămâna 16–22.11 e deja APROBATĂ (14.11, «Da la sprint») și e arătată neschimbată; din 23.11 totul e ciornă. `context/plan_continut.md` NU e atins. Analiza, cifrele și conflictele: `outputs/rapoarte/2026-11-14-strategie-crestere-instagram.md` (literele de conflict a–u, fără q, trimit acolo; nimic nu se aplică fără «da» de la ea).
