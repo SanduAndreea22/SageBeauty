@@ -1,8 +1,4 @@
-> **⏸ PLANUL E PE PAUZĂ (Andreea, 14.11.2026).** Nu există plan activ nou; abordarea în vigoare: `context/abordare-noua/00-CITESTE-ma.md`. Regula din `CLAUDE.md` («Calendar/plan»): fără brief-uri, texte sau prompturi din plan și fără «următorul item»; doar ce cere ea explicit. Planurile de mai jos rămân ca istoric, neșterse.
-
-> **⏸ PLANUL E PE PAUZĂ (Andreea, 14.11.2026: «Și pune planul pe pauză»).** Regula din `CLAUDE.md` («Calendar/plan»): fără brief-uri, texte sau prompturi din plan și fără «următorul item»; se face doar ce cere ea explicit. Ce era deja în lucru la cererea ei (Studio 1 Dr. PAWPAW: imagini + verificare; Ma 17 Kylie, text aprobat) rămâne, dar nu se pornește niciun item nou din plan. Calendarul de 30 de zile pe rubricile vechi a fost șters (abordare veche). Reluarea: când spune ea.
-
-> **PLAN ACTIV din Lu 16.11 (aprobat 14.11, Andreea: «Da la sprint»): `outputs/planuri/2026-11-16_11-22-ciorna-plan.md`** (Sprint comunitate 16–29.11, praguri mutate, Studio 1–2/săptămână). Tabelul de mai jos rămâne pentru 11–17.11 (Lu 16, Ma 17 apar în ambele; la diferență câștigă planul din 16.11).
+> **⏸ PLANUL E PE PAUZĂ (Andreea, 14.11.2026: «Și pune planul pe pauză»).** Nu există plan activ; abordarea în vigoare: `context/abordare-noua/00-CITESTE-ma.md`. Regula din `CLAUDE.md` («Calendar/plan»): fără brief-uri, texte sau prompturi din plan și fără «următorul item»; doar ce cere ea explicit. Ce era deja în lucru la cererea ei (Studio 1 Dr. PAWPAW: imagini + verificare; Ma 17 Kylie, text aprobat) rămâne, dar nu se pornește niciun item nou. Planul 16–22.11 (`outputs/planuri/2026-11-16_11-22-ciorna-plan.md`) a fost aprobat pe 14.11 («Da la sprint») și apoi pus pe pauză. Planurile de mai jos rămân ca istoric, neșterse. Reluarea: când spune ea.
 
 # PLAN ACTIV Mi 11.11 – Ma 17.11.2026 — APROBAT de Andreea (09.11.2026: «Aprob»)
 

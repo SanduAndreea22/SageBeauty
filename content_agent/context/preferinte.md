@@ -830,3 +830,6 @@ Un singur «Înainte de orice» în `CLAUDE.md` din rădăcină (00-CITESTE-ma �
 
 ## 2026-11-14 — Produse reale la EDUCAȚIONAL aliniate (Andreea: «aprob S1–S10»)
 Regula veche («imagini generice, fără mărci» la EDUCAȚIONAL) ștearsă din 10 fișiere; loc unic: `context/reguli_imagini.md` (12.11/14.11). Aplicat în `verificare.md`, `identitate_vizuala.md`, `instagram_photo_prompt.md`, `instagram_carousel_prompt.md`, `agent-carusel/postare/poza/stories/reels`, `verificator-imagini`.
+
+## 2026-11-14 — Pauza planului, o singură formulare (Andreea: «aprob T1–T3»)
+Pauza e ACTIVĂ din 14.11 («Și pune planul pe pauză»). «Pauza SCOASĂ (06.10)» șters din `content_agent/CLAUDE.md` și `prompts/director_marketing.md`; un singur banner în `context/plan_continut.md`.
