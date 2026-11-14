@@ -818,3 +818,6 @@ Paleta rămâne flexibilă, aleasă după idee; variantele din `abordare-noua/03
 
 ## 2026-11-14 — Ce face o postare recognoscibilă (Andreea: «A» la O1)
 Recunoașterea vine din ce rămâne constant (trăsăturile ei, estetica premium curată, titluri ușor de citit, coerența paletei pe o postare); compoziția variază. Aplicat în `identitate_vizuala.md`, regula 8.
+
+## 2026-11-14 — Text pe slide și lumina (Andreea: «A»)
+Nimic de schimbat în reguli. «Fără limită de cuvinte pe slide» rămâne regula generală; «text puțin» (Beauty Club) și «cinematic» (Beauty Stories) sunt direcții de rubrică, transmise prin brief. «Lumină naturală, nu de reclamă» rămâne.
