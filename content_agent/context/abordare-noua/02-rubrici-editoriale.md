@@ -1,6 +1,6 @@
 # Cele cinci rubrici editoriale (versiunea 2), Andreea, 14.11.2026 — verbatim
 
-> Trimis după «Vreau să schimbăm puțin abordarea». Interpretat: ÎNLOCUIEȘTE cele 5 rubrici de mai devreme din 14.11, șterse (Beauty Court / The Beauty Investigation / Glow Diary / Beauty Shopping Intelligence / Real Beauty Life). Planul e pe pauză; nu schimbă planul până reia ea.
+> Trimis după «Vreau să schimbăm puțin abordarea». Interpretat: ÎNLOCUIEȘTE cele 5 rubrici de mai devreme din 14.11, șterse. Planul e pe pauză; nu schimbă planul până reia ea.
 
 Cele cinci rubrici editoriale
 Acestea vor fi coloana vertebrală a contului.
