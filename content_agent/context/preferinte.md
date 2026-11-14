@@ -815,3 +815,6 @@ Postările personale, inclusiv cele fără beauty, intră în Beauty Diaries, oc
 
 ## 2026-11-14 — Paleta flexibilă (Andreea: «paleta flexibilă», «aprob N1–N3»)
 Paleta rămâne flexibilă, aleasă după idee; variantele din `abordare-noua/03` (antracit, ivory, gri rece, roz pudrat, teracotă) sunt opțiuni de testat, nu înlocuiesc `identitate_vizuala.md`. Aplicat în `identitate_vizuala.md`, `prompts/instagram_photo_prompt.md`, `agent-poza.md`.
+
+## 2026-11-14 — Ce face o postare recognoscibilă (Andreea: «A» la O1)
+Recunoașterea vine din ce rămâne constant (trăsăturile ei, estetica premium curată, titluri ușor de citit, coerența paletei pe o postare); compoziția variază. Aplicat în `identitate_vizuala.md`, regula 8.

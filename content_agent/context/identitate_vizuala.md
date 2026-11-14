@@ -33,6 +33,7 @@ vizual real: fata, piele, produs, textura sau o mana care aplica ceva.
 6. **Realism:** piele cu textura reala (pori, mici imperfectiuni, asimetrie usoara), nu
    aspect plastic/airbrushed de AI — aceeasi regula ca in `prompts/instagram_photo_prompt.md`.
 7. **Trăsăturile ei (din poza de referință) rămân fidele și constante** (Andreea, 14.11.2026: «Trăsăturile mele rămân fidele și constante. Compozițiile, unghiurile, machiajul, expresiile și scenele pot varia, iar unele postări pot fi exclusiv despre produs.»).
+8. **Recunoașterea vine din ce rămâne constant** (Andreea, 14.11.2026: «Vreau ca cineva să recunoască o postare de-a noastră înainte să citească numele contului»): trăsăturile ei, estetica premium curată, titluri ușor de citit și coerența paletei pe o postare. Compoziția variază; nu transformăm fiecare postare într-un design diferit.
 
 ## Paletă — ce leaga postarile in feed
 
