@@ -740,3 +740,6 @@ Textul ei, verbatim: `knowledge/examples/2026-11-14-slide4-dr-pawpaw-textul-andr
 
 ## 2026-11-14 — Capturile Insights = sursa cifrelor strategiei (Andreea: «De aici sunt cifrele»)
 Cele 9 capturi (13:23–13:24, 30 de zile, 15 oct – 13 nov) salvate în `knowledge/poze/statistici/2026-11-14-instagram-insights-01…09-*.jpg`, cu transcriere în `knowledge/poze/statistici/2026-11-14-instagram-insights.md`. Cifrele din strategia ei (840, 4.123, 776, 2.994/1.129, 83,8%/16,2%, vârstă, România 67,6%/India 13,9%, -6/+6/-12, 2,4 mii/818/246) se potrivesc cu capturile. Raportul directorului le citise corect; corecturile auditorului vizează cifrele din `log.md`, nu cele din Insights.
+
+## 2026-11-14 — Planul pus pe PAUZĂ (Andreea: «Și pune planul pe pauză»)
+Interpretat ca pauza din `CLAUDE.md` («Calendar/plan»): fără brief-uri/texte/prompturi din plan și fără «următorul item»; doar ce cere ea explicit. Bannerul e la începutul `context/plan_continut.md`. Rămân (cerute de ea): Studio 1 Dr. PAWPAW (imaginile 4–5, verificare), Ma 17 Kylie (text aprobat, imagini). Nu se pornește Jo 19/Lu 23 etc. până nu reia. Ciorna calendarului 30 de zile nu devine plan.
