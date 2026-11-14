@@ -824,3 +824,6 @@ Nimic de schimbat în reguli. «Fără limită de cuvinte pe slide» rămâne re
 
 ## 2026-11-14 — Ordinea la conflict (Andreea: «scot tot ce contrazice abordarea nouă, ca altfel umblăm fișierele cu informații inutile»; «aprob Q1–Q4»)
 `context/abordare-noua/` câștigă peste orice fișier mai vechi, profilul inclus. Aplicat prin înlocuiri mici (fără paragrafe noi) în `content_agent/CLAUDE.md` («Prioritate la conflict», «Loc unic»), `REGULI-COMUNE.md` rd. 3, `auditor-reguli.md`. Restul curățeniei: texte vechi care contrazic abordarea nouă se șterg sau se înlocuiesc, nu se explică.
+
+## 2026-11-14 — Ordinea de citire (Andreea: «Da», «aprob R1–R2»)
+Un singur «Înainte de orice» în `CLAUDE.md` din rădăcină (00-CITESTE-ma → STARE → GRESELI → `content_agent/CLAUDE.md`). În «Ordinea unică de citire» din `content_agent/CLAUDE.md`, `abordare-noua/00-CITESTE-ma.md` e pasul 2, pentru toți agenții.
