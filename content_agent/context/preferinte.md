@@ -758,3 +758,6 @@ Verbatim: `knowledge/examples/2026-11-14-comparisons-community-paleta.md`. Direc
 
 ## 2026-11-14 — Identitatea vizuală: recognoscibilitate (Andreea, 14.11)
 Verbatim: `knowledge/examples/2026-11-14-identitatea-vizuala-recunoastere.md`. Principiu: nu un design diferit la fiecare postare; o postare trebuie recunoscută înainte să se citească numele contului. NEAPLICAT în `identitate_vizuala.md` (de transformat în reguli când spune ea). Tensiune de rezolvat la calendar (nu acum): excepția «Studio» din profil §7 (12.11: vizual de campanie propriu) vs recognoscibilitatea unui singur stil; decide ea. Planul rămâne pe PAUZĂ.
+
+## 2026-11-14 — Direcția vizuală pe rubrici, versiunea completă (Andreea, 14.11)
+Verbatim: `knowledge/examples/2026-11-14-directie-vizuala-pe-rubrici-completa.md` (înlocuiește ca sursă mesajul anterior cu doar Comparisons/Community). Beauty Stories = fotografie cinematică, atmosferă, storytelling; Honest Reviews = fundal curat, produs clar, verdict vizibil; Comparisons = două produse, contrast, comparație; Community = întrebări mari, text puțin, alegeri clare; paleta de testat neschimbată. Beauty Diaries: stil vizual nespus. NEAPLICAT în `identitate_vizuala.md`. Planul rămâne pe PAUZĂ.
