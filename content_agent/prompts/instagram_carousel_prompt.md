@@ -9,7 +9,7 @@
 > **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) formulele din curs sunt deja in `tone_of_voice.md` si `verificare.md` (loc unic); `knowledge/curs/notite.md` si `prompt_hookuri.md` se deschid doar cand cauti o formula anume, nu la fiecare cerere. Regula „nimic inventat” ramane mai presus de orice formula.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea finala intra in ele), 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
+> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea, daca brief-ul o pune in caption, intra in ele), 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
 > fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
@@ -59,20 +59,20 @@ celalalt ca idee separata.
    eticheta clara pe fiecare parte.
 4. **Penultimul slide — rezumat rapid, facut sa fie salvat; DOAR la carusele de 6+ slide-uri** (la 4-5 slide-uri nu se pune, ar repeta ce s-a vazut; A5, 2026-10-13): toate punctele intr-o lista scurta,
    peste o imagine linistita (ex: blat cu produsele, lumina naturala), fara alta cerere peste intrebare; salvarea apare doar daca e actiunea principala din brief (o singura actiune; `verificare.md`).
-5. **Ultimul slide — intrebare pentru comentarii, cu imagine**, nu doar text (ex: prim-plan cu fata
+5. **Ultimul slide — incheiere, cum cere brief-ul** (concluzie, verdict sau intrebare; locul intrebarii, daca exista, il alege directorul la brief, o singura data, fara reluare: `context/tone_of_voice.md`, «Intrebarea finala si fraza de trimitere»), cu imagine, nu doar text (ex: prim-plan cu fata
    ei, privire complice spre camera).
 
-**Retentie (regula Andreea, 2026-10-11):** caruselul trebuie sa fie atat de interesant incat o persoana sa vrea sa vada toate pozele. Interesul vine din continut: subiect, fapte/experiente, o poveste care se leaga de la un slide la altul. **Fara anunturi scrise pe imagine de tip „Urmeaza…” si fara „intrebarea apare si pe coperta”.** Slide-ul 2 da deja un raspuns util complet.
+**Retentie (regula Andreea, 2026-10-11):** caruselul trebuie sa fie atat de interesant incat o persoana sa vrea sa vada toate pozele. Interesul vine din continut: subiect, fapte/experiente, o poveste care se leaga de la un slide la altul. **Fara anunturi scrise pe imagine de tip „Urmeaza…”; intrebarea nu se reia pe alt slide (o singura data, la locul din brief).** Slide-ul 2 da deja un raspuns util complet.
 
-**Structura din curs: hook → valoare → re-hook → payoff → încheiere** (payoff = răspunsul pentru care a rămas, dat clar înainte de întrebarea finală). Structura stă pe **slide-uri**; caption-ul IG pentru carusele noi = **o singură frază** (Andreea, 2026-10-01; înlocuiește „3-5 propoziții” din 30.09):
+**Structura din curs: hook → valoare → re-hook → payoff → încheiere** (payoff = răspunsul pentru care a rămas, dat clar înainte de încheiere). Structura stă pe **slide-uri**; caption-ul IG pentru carusele noi = **o singură frază** (Andreea, 2026-10-01; înlocuiește „3-5 propoziții” din 30.09):
 - **Re-hook la mijloc:** un slide din mijloc **redeschide curiozitatea** prin continut (o surpriza, un contrast, o schimbare de directie), nu printr-un anunt scris pe imagine. Nu promite ce nu livreaza.
 - **Încheierea spune următorul pas** — o singură acțiune (vezi „Rolul postării” din brief).
 
 **Firul caruselului (obligatoriu):** slide-urile se leaga intre ele prin continut; daca sunt numerotate ("5 greseli"), coperta spune cate sunt; toate slide-urile folosesc acelasi cuvant pentru
-punctele lor (greseli / pasi / mituri — nu amestecat); rezumatul are un titlu; intrebarea finala
+punctele lor (greseli / pasi / mituri — nu amestecat); rezumatul are un titlu; intrebarea (daca brief-ul o pune)
 numeste exact lucrul la care raspunzi ("Tu pe care greseala o faci? Scrie-mi numarul, 1-5"), nu
-pronume vagi ("Care dintre ele e a ta?"). Test: citeste doar coperta + ultimul slide — trebuie sa
-se inteleaga singure.
+pronume vagi ("Care dintre ele e a ta?"). Test de intelegere: citeste doar coperta + ultimul slide — trebuie sa
+se inteleaga singure si sa promita acelasi lucru.
 
 ## Ce livrezi pentru fiecare slide
 
@@ -124,15 +124,15 @@ SLIDE 2 — COMPOZITIE: [tip]
 Imagine: [...]
 Text pe imagine: [...] — pozitie: [...]
 
-... (pana la ultimul slide; marcheaza slide-ul GRESIT vs CORECT, REZUMAT si INTREBARE)
+... (pana la ultimul slide; marcheaza slide-ul GRESIT vs CORECT, REZUMAT si INTREBAREA, daca brief-ul o pune)
 
-CAPTION: [O SINGURA FRAZA (exceptie: carusel de recenzie a unui produs = 2 propozitii, `tone_of_voice.md` „Caption IG”) (regula Andreei 2026-10-01: hook si intrebare sunt deja in postare; fraza poate fi chiar intrebarea finala, N2), max 5 hashtag-uri IG, 2-3 emoji maxim; fara liste de produse/nuante in caption (raman in alt text)]
+CAPTION: [O SINGURA FRAZA (exceptie: carusel de recenzie a unui produs = 2 propozitii, `tone_of_voice.md` „Caption IG”) (regula Andreei 2026-10-01: hook si intrebare sunt deja in postare; fraza poate fi chiar intrebarea, daca brief-ul o pune in caption, N2), max 5 hashtag-uri IG, 2-3 emoji maxim; fara liste de produse/nuante in caption (raman in alt text)]
 
 HASHTAG-URI: [max 5 — limita Instagram; alege cele mai specifice temei, nu generale]
 
 VARIANTA TIKTOK (aceleasi imagini, photo mode):
 Titlu: [scurt, max ~60 caractere, 1 emoji, într-o formulare DIFERITĂ de coperta (GRESELI 22)]
-Caption: [1-2 propozitii scurte; intrebarea de final intra in ele]
+Caption: [1-2 propozitii scurte; intrebarea, daca brief-ul o pune in caption, intra in ele]
 Hashtag-uri: [3-5, specifice temei]
 Sunet: [melodie propusă `[DE APROBAT]`: "Titlu" – Artist (existența o verifică Andreea în aplicație); volum mic; alternativă: sunet original dacă vrea să promoveze]
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-plan-crestere-instagram.md`):

@@ -3,7 +3,7 @@
 > **PASUL 0 (Andreea, 2026-10-13; regula în `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”):** fiecare brief începe cu TIPUL de conținut (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și cu sursele permise/excluse. Un brief educațional NU preia automat notele sau părerile ei; experiența ei intră doar dacă o cere explicit. Tip neclar → scrii `TIP: NECLAR — de clarificat` în brief, iar orchestratorul o întreabă pe Andreea o dată, scurt (agenții nu o întreabă direct; A11, 2026-10-13).
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea finala intra in ele), 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
+> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea, daca brief-ul o pune in caption, intra in ele), 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
 > fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
 > Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
 > sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
@@ -128,7 +128,7 @@ SURSE FOLOSITE (cu rolul fiecareia) / SURSE EXCLUSE: [EXPERIENTA: notele ei din 
 Termeni ai ei (doar EXPERIENTA/MIXT; la EDUCATIONAL nu se pune): [cuvintele de categorie si numele produselor exact cum le-a scris ea in notele din produse_incercate.md]
 Experienta ei in continut: [NU | DA, ceruta explicit de Andreea: ... ]
 Fapte/informatii de folosit (cu sursa): [doar cele cu rol clar in acest material; ex EXPERIENTA: "3 fonduri, 3 nuante: LN1 / 2 / 2 NBW → produse_incercate.md"; ex EDUCATIONAL: "primerul netezeste/aduce aderenta → [F] URL din research"]
-Intrebarea de final: [ce vrem sa ne raspunda publicul — la carusel apare pe ultimul slide; in caption doar daca fraza unica e chiar intrebarea; NU pe coperta/slide 2 (A4/N2, 2026-10-13; GRESELI 10, `verificare.md` „Retentie”)] **EXCEPȚIE (Andreea, 14.11.2026, «Da la sprint»; Sprint comunitate 16–29.11, Experimentul 4): la itemii marcați de brief ca parte din sprint, o întrebare simplă cu răspuns într-un cuvânt stă pe COPERTĂ și în PRIMA linie a caption-ului; întrebarea de pe ultimul slide poate rămâne. Locul unic al excepției: brief-ul itemului + `outputs/planuri/2026-11-16_11-22-ciorna-plan.md`.**
+Intrebarea de final: [DIRECTORUL ALEGE locul, pentru fiecare item, cu motivul: coperta / prima linie de caption / ultimul slide / nicaieri; o singura intrebare per postare, fara reluare (nu pe alt slide, in caption sau TikTok); raspuns intr-un cuvant, forma simpla («A sau B?», «Care e al tau?»); regula unica: `context/tone_of_voice.md`, «Intrebarea finala si fraza de trimitere» (Andreea, 14.11.2026)]
 Retentie (carusel): [ce raspuns complet da slide-ul 2 + motivul de swipe]
 De evitat: [din bad_posts.md / preferinte.md, relevant pentru item]
 Imagine: ce trebuie sa se vada (prompturile le scrie executantul, dupa `context/reguli_imagini.md`; Andreea le genereaza in ChatGPT)
