@@ -121,7 +121,7 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 | „Citire integrala + dovada” | `REGULI-COMUNE.md`, sectiunea 4 (22.10); fisele trimit acolo; variantele de rol raman in `research` si `auditor-copywriting` (la diferenta castiga `REGULI-COMUNE.md`) |
 | Terminologia produselor (termenul ei din note se pastreaza; ambalajul/pagina verifica faptele) | `REGULI-COMUNE.md`, sectiunea 5 |
 | Imagini cu produse reale (din planul 16–22.11, Andreea 12.11/14.11: si la EDUCATIONAL; parerile ei personale raman in afara textului educational) | `context/reguli_imagini.md` (§5b) |
-| Structura educationala / piloni (Valori, Dovada, Culise) | `context/content_strategy.md` |
+| Regulile de conținut (Valori, Dovada, Culise, obiecții) și structura educațională | `context/content_strategy.md` |
 | Alegerea hook-ului (tipuri, cine alege) | `context/tone_of_voice.md` („Hook-uri”); cine alege: `CLAUDE.md` („Hook-ul”) |
 | Limitele de rol ale orchestratorului, delegarea și jurnalul delegărilor | `orchestrator.md` («Limite de rol»); celelalte fișiere doar trimit acolo |
 | Rutarea pe tip de cerere + „pachet” | `content_agent/CLAUDE.md` („Rutare”); `/CLAUDE.md` din radacina si `prompts/README.md` doar trimit aici |

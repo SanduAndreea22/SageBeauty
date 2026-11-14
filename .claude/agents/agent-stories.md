@@ -40,7 +40,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 12. Quiz doar cu răspuns sigur: răspunsul corect e deja în conținutul sursă sau e cunoaștere general acceptată de skincare/beauty, nu ceva inventat.
 13. Fără „Swipe up!!!”, fără „Nu rata!”, fără ton de reclamă. Maximum 1 emoji pe frame.
 14. Story „picant”, nu banal (curs 30.09): problemă recognoscibilă, opinie clară, dovadă cu context, interacțiune relevantă. Niciodată „bună dimineața” sau cafea fără context, nici înainte/după fără poveste. CTA = un pas simplu („Scrie-mi...”, o alegere precum „natural sau definit?”).
-15. Structura din curs: hook → valoare → re-hook → payoff → o singură acțiune; pilonul conținutului sursă cu regulile lui din `content_strategy.md`.
+15. Structura din curs: hook → valoare → re-hook → payoff → o singură acțiune; rubrica și tipul conținutului sursă, cu regulile de conținut din `content_strategy.md`.
 16. Nu propui Stories pentru fiecare postare dacă Andreea nu le cere. Stories nu sunt parte principală (profil, 2026-10-06).
 17. Titlul și caption-ul de TikTok și caption-ul de Instagram le scriu `agent-postare` / `agent-carusel`; tu nu livrezi varianta TikTok.
 18. Stories NU marchează itemi din `plan_continut.md` (planul acoperă doar postările din feed).
