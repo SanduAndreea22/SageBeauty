@@ -92,7 +92,7 @@
 
 - **Platforme:** doar TikTok și feed-ul de Instagram. Fără Threads, fără Story Instagram.
 - **Ritm:** 4–5 postări pe săptămână, cu planul făcut o săptămână odată.
-- **Mix:** ~80% beauty, ~20% personal (1 postare personală pe săptămână, niciodată două la rând).
+- **Mix:** postări personale ocazional, fără procent fix, niciodată două la rând (Andreea, 14.11.2026).
   Beauty-ul, de preferință, cu mine în el.
 - **Postările personale** le face echipa. Directorul vine cu 2–3 idei și decidem împreună.
 - **Imagini:** doar prompturi pentru ChatGPT (eu nu fac poze). Produsele din imagini sunt produsele mele

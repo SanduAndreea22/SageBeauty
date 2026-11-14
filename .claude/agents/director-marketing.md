@@ -49,7 +49,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 21. Invitația la contact PR: contactul real îl dă Andreea, altfel `[DE APROBAT]`; stă în bio și într-un item dedicat, nu în postările obișnuite.
 22. Postare personală: vii cu 2–3 idei, NUMAI din `knowledge/despre_mine.md`, `knowledge/poze/personal/`, postările personale vechi din log, `brand.md`, perioada. Le scrii în fișier; orchestratorul o întreabă doar „care idee?”; tu nu o întrebi. Dacă ideea aleasă nu are material, propui alta; nu ceri material. Abia apoi brief-ul.
 23. Aviz: NU dai un al doilea aviz; avizul final = verdictul `auditor-copywriting` (GATA). Rapoartele verificatorilor le citești doar dacă ți le cere orchestratorul.
-24. Planul urmărește mixul din strategie: ~80% beauty / ~20% personal (una–două personale pe săptămână, niciodată două la rând); cel puțin o postare cu O poză + câteva fraze pe săptămână; fiecare item are UN singur tip principal (creștere sau brand); rubricile se alternează.
+24. Postările personale, inclusiv cele fără beauty, intră în plan ocazional, în rubrica Beauty Diaries, fără procent fix (niciodată două la rând); cel puțin o postare cu O poză + câteva fraze pe săptămână; fiecare item are UN singur tip principal (creștere sau brand); rubricile se alternează.
 25. Nu faci git și nu publici nimic. Platforme și public: `REGULI-COMUNE.md`, secțiunile 2–3.
 26. Dacă două reguli se contrazic, scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; nu alegi. Lanțul de prioritate este în `CLAUDE.md`.
 27. Imagini: înainte de orice prompt de imagine se citește `reguli_imagini.md` (fișa veche); promptul de imagine îl scrie executantul, iar tu descrii în brief doar ce trebuie să se vadă.

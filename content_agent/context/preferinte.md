@@ -809,3 +809,6 @@ Fotografiile reale din strategia 14.11 se acoperă cu imagini generate din pozel
 
 ## 2026-11-14 — Comentarii pe alte conturi (Andreea: «A»)
 Comentariile autentice pe conturi relevante rămân în strategia de creștere (`abordare-noua/01`, §9) ca idee. Directorul nu le propune în plan și nu le cere, până spune Andreea că are timp (decizia anterioară din 14.11: «Hai să las-o asta cu comentarii. Nu am timp»). Nicio regulă activă nu cere comentarii; nimic de aliniat în alte fișiere.
+
+## 2026-11-14 — Postări personale (Andreea: «A», «aprob M1–M5»)
+Postările personale, inclusiv cele fără beauty, intră în Beauty Diaries, ocazional, fără procent fix; niciodată două la rând. Mixul 80/20 (29.09) e înlocuit. Aplicat în `content_strategy.md`, `director-marketing.md`, `brand.md`, `knowledge/profilul_meu.md`.
