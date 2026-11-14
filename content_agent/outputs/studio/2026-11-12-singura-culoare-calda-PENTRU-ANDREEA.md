@@ -19,7 +19,7 @@ Dacă nu vrei una, spune care și se rescrie. (Marcajele de aici nu apar în pos
 **Slide 1 (copertă):** Noiembrie a șters toată culoarea din zi.
 **Slide 2:** O zi de noiembrie, în trei momente. / Dimineața, cerul e gri și geamul e aburit. / Pe drum, mă uit în jur și tot ce văd e gri. / La pauză, mă uit pe telefon și tot ce văd acolo e la fel de stins.
 **Slide 3:** Un gest mic într-o zi gri. / Scot din geantă un tub de culoare teracotă. / E singura culoare caldă din toată ziua.
-**Slide 4:** Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm. / Pe tub scrie „multi-use”, adică îl poți folosi în mai multe feluri. / Se spune că merge și pe buze, și pe obraji. / Tubul e teracotă, deși numele spune Peach Pink, iar pe piele nuanța poate ieși diferit de la o persoană la alta. / Ce culoare alegi când ziua e gri?
+**Slide 4 (textul ei, 14.11):** Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm. / Un balsam multifuncțional, cu efect hidratant și emolient. / 🍑 Poate fi folosit atât pe buze, cât și pe obraji. / Nuanța Peach Pink promite o notă subtilă de culoare, însă rezultatul poate varia în funcție de ten. / Un ambalaj teracotă, o nuanță delicată și un produs pe care îl poți avea mereu la îndemână. / Dar cum arată, de fapt, această nuanță pe piele?
 
 ## 4. Pachet de postare
 **Instagram — descriere:** Lumina de noiembrie pleacă devreme: ce culoare alegi când ziua e gri? 🧡
@@ -104,15 +104,16 @@ Creează o fotografie de natură moartă, format vertical 4:5, ultimul slide al 
 
 Compoziție frontală și simetrică, pe un fundal gri perlat deschis, neted, cu grăunte fin. Tubul stă în picioare pe capacul rotunjit, pe un bloc mic de piatră gri, în partea de jos-dreapta a imaginii, văzut din față, la nivelul ochilor, cu eticheta întreagă spre cameră, ascuțită, neacoperită de nimic. Lumină moale de studio, rece, un reflex mic pe plastic. Tubul teracotă este singurul lucru cald din imagine; nicio altă culoare caldă, niciun alt obiect. Jumătatea de sus a imaginii și partea de jos-stânga rămân goale, pentru text.
 
-Text pe imagine, în antracit închis pe fundalul deschis, sans-serif curat, aliniat la stânga, litere mari și clare (cât mai mari posibil, ca să se citească pe telefon), cu diacriticele corecte (ș și ț cu virgulă, nu cu sedilă) și cu ghilimelele românești „ ” exact ca mai jos. Jumătatea de sus: primul rând, bold: „Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm.”, apoi, ca trei rânduri separate, semibold, în această ordine:
-„Pe tub scrie „multi-use”, adică îl poți folosi în mai multe feluri.”
-„Se spune că merge și pe buze, și pe obraji.”
-„Tubul e teracotă, deși numele spune Peach Pink, iar pe piele nuanța poate ieși diferit de la o persoană la alta.”
-Jos-stânga, lângă tub, mai mare și bold, ultimul rând, întrebarea: „Ce culoare alegi când ziua e gri?”
+Text pe imagine, în antracit închis pe fundalul deschis, sans-serif curat, aliniat la stânga, litere mari și clare (cât mai mari posibil, ca să se citească pe telefon), cu diacriticele corecte (ș și ț cu virgulă, nu cu sedilă). Jumătatea de sus: primul rând, bold: „Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm.”, apoi, ca rânduri separate, semibold, în această ordine:
+„Un balsam multifuncțional, cu efect hidratant și emolient.”
+„🍑 Poate fi folosit atât pe buze, cât și pe obraji.” (emoji-ul piersică mic, simplu, înaintea rândului)
+„Nuanța Peach Pink promite o notă subtilă de culoare, însă rezultatul poate varia în funcție de ten.”
+„Un ambalaj teracotă, o nuanță delicată și un produs pe care îl poți avea mereu la îndemână.”
+Jos-stânga, lângă tub, mai mare și bold, ultimul rând, întrebarea: „Dar cum arată, de fapt, această nuanță pe piele?”
 Textul trebuie să fie exact cel dat, fără cuvinte adăugate sau schimbate; fără alt text în imagine în afara celui de pe tub, fără logo adăugat, fără filigran, fără cifre în plus.
 ```
 
-**Alt text (la postare):** Un tub teracotă stă în picioare pe un bloc mic de piatră gri, pe un fundal gri deschis, singura culoare caldă din imagine. Textul spune: „Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm. Pe tub scrie „multi-use”, adică îl poți folosi în mai multe feluri. Se spune că merge și pe buze, și pe obraji. Tubul e teracotă, deși numele spune Peach Pink, iar pe piele nuanța poate ieși diferit de la o persoană la alta.” Întrebarea de final: „Ce culoare alegi când ziua e gri?”
+**Alt text (la postare):** Un tub teracotă stă în picioare pe un bloc mic de piatră gri, pe un fundal gri deschis, singura culoare caldă din imagine. Textul spune: „Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm. Un balsam multifuncțional, cu efect hidratant și emolient. Poate fi folosit atât pe buze, cât și pe obraji. Nuanța Peach Pink promite o notă subtilă de culoare, însă rezultatul poate varia în funcție de ten. Un ambalaj teracotă, o nuanță delicată și un produs pe care îl poți avea mereu la îndemână.” Întrebarea de final: „Dar cum arată, de fapt, această nuanță pe piele?”
 
 ## 7. Decizia ta
 **Aprobi / respingi / ceri ajustări.** Dacă aprobi, generezi imaginile și mi le trimiți (le verific mărite: tubul fidel pozei, textul exact cu ș/ț cu virgulă, slide 4 cel mai încărcat). Fișierele complete: `outputs/studio/2026-11-12-concepte.md` (concepte, alegere, decizii), `outputs/studio/2026-11-12-singura-culoare-calda.md` (texte), `outputs/studio/2026-11-12-singura-culoare-calda-art-direction.md` (direcție vizuală), `outputs/studio/_verificari/` (rapoartele), `outputs/rapoarte/2026-11-12-research-studio-pawpaw.md` (cercetarea).

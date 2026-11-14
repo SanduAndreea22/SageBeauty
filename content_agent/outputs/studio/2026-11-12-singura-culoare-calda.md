@@ -40,10 +40,12 @@ Autor: `agent-carusel`. Doar texte; fără prompturi de imagine, fără alt text
 **Slide 4 — Informația + întrebarea**
 - Titlu: Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm.
 - Text:
-  Pe tub scrie „multi-use”, adică îl poți folosi în mai multe feluri.
-  Se spune că merge și pe buze, și pe obraji.
-  Tubul e teracotă, deși numele spune Peach Pink, iar pe piele nuanța poate ieși diferit de la o persoană la alta.
-  Ce culoare alegi când ziua e gri?
+  Un balsam multifuncțional, cu efect hidratant și emolient.
+  🍑 Poate fi folosit atât pe buze, cât și pe obraji.
+  Nuanța Peach Pink promite o notă subtilă de culoare, însă rezultatul poate varia în funcție de ten.
+  Un ambalaj teracotă, o nuanță delicată și un produs pe care îl poți avea mereu la îndemână.
+  Dar cum arată, de fapt, această nuanță pe piele?
+  (textul ei, 14.11.2026; înlocuiește varianta aprobată 12.11)
 
 ## DESCRIERE INSTAGRAM (O SINGURĂ frază, cu întrebarea în ea; Studio nu e recenzie; nu repetă coperta, slide-urile sau numele produsului)
 Lumina de noiembrie pleacă devreme: ce culoare alegi când ziua e gri? 🧡
