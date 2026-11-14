@@ -770,3 +770,6 @@ Greșeala mea: am salvat strategia, rubricile, direcția vizuală, analiza de du
 
 ## 2026-11-14 — Tot ce a spus Andreea azi = direcția în vigoare (Andreea: «Tot ce am spus intră de ce vreau de acum încolo»)
 Interpretat: strategia, rubricile v2, direcția vizuală, analiza de duminică, ștergerea regulii cu întrebările, citirea directorului etc. sunt direcția în vigoare și câștigă la conflict cu fișierele mai vechi (profil strategic, planuri, reguli), fără confirmare per diferență. Scris în `context/abordare-noua/00-CITESTE-ma.md` și indicat în `CLAUDE.md` («Înainte de orice»). Fișierele vechi NU sunt rescrise decât la cererea ei. Planul rămâne pe PAUZĂ.
+
+## 2026-11-14 — Rubricile nu sunt tipuri de conținut (Andreea: «Cele cinci rubrici editoriale nu sunt tipuri de conținut»)
+Corectare: cele 5 rubrici sunt coloana vertebrală editorială (serii recurente, identitate), nu un tip de conținut și nu un format. Tipul (EXPERIENȚĂ/EDUCAȚIONAL/MIXT) și formatul (carusel/poză/reel) rămân axe separate; oricare rubrică le poate folosi pe oricare. Scris în `context/abordare-noua/00-CITESTE-ma.md`. Nu se folosește rubrica pentru rutarea către agenți sau pentru sursele permise.
