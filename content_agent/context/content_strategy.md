@@ -24,9 +24,7 @@ Contul a fost mutat pe nisa beauty in septembrie 2026 (la 22.09: 855 urmaritori,
   acestea sunt formatele principale. **Reels-urile sunt rare** — nu presupune un reel la fiecare
   cerere de "postare completa"; cand Andreea cere pachet complet fara sa specifice reel explicit,
   prioritizeaza poza + postare/carusel, nu adauga automat un reel.
-- Cand Andreea cere explicit un reel, se scrie normal, dupa `instagram_reels_prompt.md` — durata
-  **15-30 secunde** (schimbat de Andreea pe 2026-09-23, inainte era 30-45s), doar avatar si voce
-  generate cu ElevenLabs, fara filmare reala (vezi `brand.md`).
+- Cand Andreea cere explicit un reel sau directorul il propune in plan, se scrie dupa `instagram_reels_prompt.md`: reel generat cu AI din colajul de storyboard (~10 secunde, 9:16), fara filmare reala (vezi `brand.md`).
 
 ## Plan de continut — sursa de idei implicita
 

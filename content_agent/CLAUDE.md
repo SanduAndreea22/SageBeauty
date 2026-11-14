@@ -29,7 +29,7 @@ Cinci tipuri de continut, fiecare cu propriul agent in `prompts/` (+ seria «Stu
 |---|---|---|
 | un prompt de poza (pentru generare AI) | `prompts/instagram_photo_prompt.md` | prompt text in romana + un text scurt de descriere pentru Instagram, gata de copy-paste |
 | o postare de Instagram | `prompts/instagram_post_prompt.md` | caption + intrebare + hashtag-uri + prompt de poza complet |
-| un reel cu voiceover pentru ElevenLabs | `prompts/instagram_reels_prompt.md` | script + structura + secventa vizuala (+ generare efectiva prin Chrome) |
+| un reel (generat cu AI din colajul de storyboard creat în ChatGPT) | `prompts/instagram_reels_prompt.md` | promptul pentru colaj (ChatGPT) + promptul video pe scene (Gemini sau CapCut AI) |
 | un carusel (cu text pe imagini; numarul de slide-uri il aleg directorul la brief si executantul, fara minim/maxim — `prompts/instagram_carousel_prompt.md`; imagine reala pe fiecare; mai multe poze fara text pe imagini = postare, nu carusel) | `prompts/instagram_carousel_prompt.md` | imagine + text per slide, caption, hashtag-uri |
 | Stories pentru un continut deja generat | `prompts/instagram_stories_prompt.md` | 2-3 frame-uri: text + sticker (sondaj/quiz/slider) + fundal 9:16 |
 
@@ -213,7 +213,7 @@ content_agent/
 - 🚧 Generare efectiva de imagine — nu construita, ramane manuala: Andreea genereaza in ChatGPT (vezi `context/reguli_imagini.md`).
 - 🚧 Publicare directa pe Instagram — nu construita (publica Andreea, manual).
 
-(Facute: cei 5 agenti, brand/audience, `knowledge/`, planul cu aprobare, generarea de voce/video in ElevenLabs prin Chrome.)
+(Facute: cei 5 agenti, brand/audience, `knowledge/`, planul cu aprobare.)
 
 ## Fișiere active adăugate recent
 - `GRESELI-CARE-NU-SE-REPETA.md` — regulile scurte ale Andreei (se citesc primele).

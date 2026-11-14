@@ -1,7 +1,7 @@
 # SageBeauty
 
 Acest repo conține `content_agent/` — angajatul de Instagram al Andreei pentru brandul SageBeauty
-(prompt-uri de poze AI, postări, reels cu voiceover ElevenLabs).
+(prompt-uri de poze AI, postări, reels generate cu AI).
 
 ## Continuitate între sesiuni (Andreea, 28.10)
 

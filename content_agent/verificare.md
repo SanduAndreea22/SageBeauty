@@ -181,7 +181,7 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 
 ## 5. Reel / Stories
 
-- [ ] Reel 15-30s, doar avatar, text pe ecran pe fiecare cadru, voiceover curat fara adnotari.
+- [ ] Reel generat cu AI din colajul de storyboard (nu filmat de Andreea), ~10 s, 9:16: promptul pentru colaj și promptul video pe scene, cu produsul real ca referință și fața ei de referință; fără text, logo sau filigran în plus.
 - [ ] Stories: 2-3 frame-uri, pornesc de la un continut existent, max 1 emoji pe frame, fundal 9:16.
 
 ## 5b. Varianta TikTok (carusel / postare)

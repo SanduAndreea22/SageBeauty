@@ -14,7 +14,8 @@
 | Text pe imagine | ChatGPT (textul in prompt) | Andreea | **fara Canva** (Andreea, 2026-09-29: „fara Canva!!!”); poza reala cu produse nu se posteaza (2026-10-04; exceptie: poza reala fara produs, `reguli_imagini.md` §1) |
 | Imagini cu produsele ei reale (exceptie: comanda `/lifestyleshot`, fara prompt scris, la alegerea Andreei — `reguli_imagini.md` §7) | ChatGPT, cu poza ei reala incarcata ca REFERINTA; imaginea postata e cea generata | Andreea (doar copy-paste) | metoda standard: `context/reguli_imagini.md` §2B; agentul livreaza mereu prompt complet (2026-09-24) |
 | Cautare web (fapte publice, tendinte, conturi de referinta) | WebSearch/WebFetch | `research`, la cererea orchestratorului | rezultat in `outputs/rapoarte/`; executantii nu cauta pe web, faptele publice le aduce `research`; unele site-uri sunt blocate de proxy |
-| Voce + avatar pentru reels | ElevenLabs, prin Chrome (`mcp__claude-in-chrome__*`) | orchestratorul, cu acordul ei la fiecare generare | vezi `prompts/instagram_reels_prompt.md`; consuma credite |
+| Colaj de storyboard pentru reels | ChatGPT | Andreea | vezi `prompts/instagram_reels_prompt.md` |
+| Video pentru reels din colaj | Gemini sau CapCut AI | Andreea | vezi `prompts/instagram_reels_prompt.md` |
 | Publicare Instagram (feed) | aplicatia Instagram | Andreea | manual; max 5 hashtag-uri |
 | Publicare TikTok | aplicatia TikTok (photo mode — carusele si poze single, fara video) | Andreea | aceleasi imagini ca pe Instagram; agentul livreaza "Varianta TikTok" (titlu, caption scurt, 3-5 hashtag-uri, melodie propusă (titlu + artist, [DE APROBAT])). Pe TikTok ajunge la public nou: primul carusel 94% non-urmaritori, 91% femei [PLATIT: postare promovata; cifra organica de verificat] |
 | Salvare si istoric | `outputs/`, `outputs/log.md`, git (push pe `main`); **repo-ul (link dat de Andreea, 2026-10-07): https://github.com/SanduAndreea22/SageBeauty** (GitHub a mutat repo-ul de la „SageBeauty-”) | orchestratorul | |

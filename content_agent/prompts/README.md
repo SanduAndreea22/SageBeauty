@@ -53,11 +53,7 @@ Daca schimbi produse incercate sau reguli de ton, editezi fisierul din `content_
 
 ## Ce e automatizat prin Chrome
 
-- **Generare efectiva in ElevenLabs** — dupa ce Agentul 3 livreaza scriptul de voiceover si il
-  confirmi, Claude poate deschide ElevenLabs in Chrome-ul tau real (esti deja logata acolo) si
-  genera efectiv audio/video — vezi sectiunea dedicata din `instagram_reels_prompt.md`. Te intreaba
-  intotdeauna inainte sa apese butonul final de generare (consuma credite) si inainte sa descarce
-  fisierul.
+- **Reels:** nimic nu se genereaza prin Chrome; colajul se genereaza in ChatGPT, iar videoul in Gemini sau CapCut AI, de catre Andreea.
 
 ## Ce nu e construit inca
 
