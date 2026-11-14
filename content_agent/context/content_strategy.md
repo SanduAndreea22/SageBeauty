@@ -4,11 +4,11 @@
 
 Contul a fost mutat pe nisa beauty in septembrie 2026 (la 22.09: 855 urmaritori, baza veche majoritar barbati, engagement mic = starea de pornire, nu un semn ca ceva nu functioneaza; nu se schimba tonul/strategia doar pe cifre mici). Cifrele curente sunt in `outputs/rapoarte/` si in `outputs/log.md`.
 
-**Reels (decizia ei, nu se readuce in discutie):** Andreea nu se simte inca confortabil sa apara in reels. **Nu se readuce in discutie ca tradeoff de crestere / nu se sugereaza sa faca mai multe reels** — ramane strict optiunea ei, cand si daca vrea, fara presiune. Carusele + poze raman formatele de baza pe termen nedeterminat.
+**Reels (Andreea, 14.11.2026):** Reels-urile se pot propune în plan, ca format al unui item, alături de carusele, poze și Stories. Carusele + poze rămân formatele de bază.
 
 ## Ritm si mix de continut
 
-- **Ritm (LOC UNIC pentru ritm; celelalte fisiere trimit aici):** 7 postari pe saptamana, tinta, nu obligatie (Andreea, 2026-10-13: ritmul ei real din 28.09-04.10; inlocuieste «4-5»). Sambata e o zi ca oricare (A2, decis 2026-10-13; inlocuieste «doar sambata e liber» din 2026-09-30); Andreea spune cand vrea o zi fara postare. Fara Story Instagram (decizia Andreei 2026-09-27).
+- **Ritm (LOC UNIC pentru ritm; celelalte fisiere trimit aici):** 7 postari pe saptamana, tinta, nu obligatie (Andreea, 2026-10-13: ritmul ei real din 28.09-04.10; inlocuieste «4-5»). Sambata e o zi ca oricare (A2, decis 2026-10-13; inlocuieste «doar sambata e liber» din 2026-09-30); Andreea spune cand vrea o zi fara postare. Stories se pot propune în plan (Andreea, 14.11).
 - **Postarea personală = conținut de conexiune** (curs 30.09, regulă aprobată: „fă reguli din toate”): are un sens, nu doar „cafea și laptop” — o frază de context
   (de ce contează locul/momentul pentru ea), **doar din ce spune ea**; dacă nu are ce spune, rămâne simplă, nu se inventează (excepție permanentă 21–22.10: experiență propusă și aprobată de ea, `content_agent/REGULI-COMUNE.md`, sectiunea 1).
 - **Postare cu O POZA + câteva fraze (regulă Andreea, 2026-10-01): cel puțin 1 pe săptămână** (din postările săptămânii, nu în plus). Format: o singură imagine (fotografie reală sau AI de atmosferă, fără mențiune „ilustrație AI”), caption **2-4 propoziții** în vocea ei, ca postarea din 22.09 („Pentru mine, cel mai frumos machiaj e cel care abia se vede…”, 486 vizualizări la 01.10). **Excepție de la regula „caption = o singură frază”** (care rămâne pentru carusele). Directorul alege ziua și ideea; nimic inventat, doar ce a spus ea; fără liste de produse în caption.
@@ -79,7 +79,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
 
 - **Sfat practic** *(liber)* — un tips concret, usor de aplicat, care rezolva o problema reala a audientei. Nu are nevoie de experienta personala — e cunostinta generala de beauty.
 - **Mit demontat / greseala frecventa** *(liber)* — o idee gresita raspandita in beauty, corectata cu argumente. La fel, cunostinta generala, nu experienta personala.
-- **Intrebare frecventa** *(liber)* — un raspuns la o intrebare tipica pe care ar putea-o primi cineva in nisa asta (nu trebuie sa fie o intrebare primita chiar de ea, dar trebuie sa fie o **situatie reala** a publicului din `audience.md`/rapoarte si **nu se prezinta ca primita** — „ma intrebati des” doar daca a primit-o; forma „Raspuns” din pilonul Educatie cere intrebare reala).
+- **Intrebare frecventa** *(liber)* — un raspuns la o intrebare tipica pe care ar putea-o primi cineva in nisa asta (nu trebuie sa fie o intrebare primita chiar de ea, dar trebuie sa fie o **situatie reala** a publicului din `audience.md`/rapoarte si **nu se prezinta ca primita** — „ma intrebati des” doar daca a primit-o; forma „Raspuns” la continutul educational cere intrebare reala).
 - **Structura educațională** (curs 30.09, regulă aprobată: „fă reguli din toate”) — la *Sfat practic*, *Mit demontat*, *Intrebare frecventa*:
   **Problema** (situația exactă) → **Cauza** (ce se întâmplă) → **Pasul** (o acțiune clară, aplicabilă fără să ghicești
   următorul pas) → **Limita** (când nu se aplică: ex. „pe ten uscat poate fi altfel”). **O singură problemă** pe postare.
@@ -87,7 +87,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   Întrebarea vine din situații reale ale publicului (`audience.md`, comentarii, rapoarte); nu se prezintă ca primită
   de ea („mă întreabați des”) decât dacă a primit-o.
 - **Forma conținutului educațional** (curs 30.09, regulă aprobată: „fă reguli din toate”) — directorul alege una în brief:
-  **Demonstrație** (procesul pas cu pas: carusel cu poze reale/prompturi; reels doar la cererea ei) · **Analiză** (de ce
+  **Demonstrație** (procesul pas cu pas: carusel cu poze reale/prompturi; reels când sunt propuse în plan sau cerute de ea) · **Analiză** (de ce
   un exemplu a mers — produs/look testat de ea, cu sursă; forma e MIXT: partea cu produsul/look-ul ei = experiență din `knowledge/`, explicația = subiect cu sursă, iar brief-ul scrie separarea; N6, 2026-10-13) · **Răspuns** (o întrebare a publicului transformată în lecție —
   doar întrebări reale din comentarii/DM; fără ele, forma nu se folosește).
 - **Look / machiaj / transformare** *(liber pentru idee, dar fara sa pretinzi ca poza exista deja)* — un concept de look; daca agentul de poza genereaza un prompt pentru el, se leaga; nu se afirma ca rezultatul e "al ei" din trecut daca nu e confirmat.
@@ -100,15 +100,13 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   urmărește: știe înainte să cumpere). **Mereu cu context** — nu „machiajul de dimineață”, ci „de ce îmi iau 20 de minute
   dimineața pentru fond” (doar cu cifre/fapte reale). Ce merită arătat: pregătirea, deciziile nevăzute, standardul
   nenegociabil (fără colaborări plătite, cu banii ei / PR declarat), corecțiile/greșelile reale și lecția lor.
-- **Pilonii = axa de funcție (ce face postarea), nu de subiect (Andreea, 2026-10-06):** nu înlocuiesc subiectele din profil (makeup primul). Educația rămâne prioritate, dar și prin makeup (ex: „cum îți alegi blush-ul care ți se potrivește”), nu doar skincare.
-- **Pilonii de conținut (curs, Ziua 2):** Educație → Culise/conexiune → Dovadă → Valori. Fiecare item din plan are pilonul
-  lui; planul nu stă doar pe Educație — conexiunea (culise + postările personale) construiește încrederea în ea ca persoană.
-  Toți cei 4 piloni au reguli mai jos (Culise în categoria Rutina/culise).
+- **Rubricile sunt structura contului (CE comunicăm); subiectele din profil rămân (makeup primul) (Andreea, 14.11.2026):** educaționalul poate apărea în orice rubrică și rămâne prioritate, dar și prin makeup (ex: „cum îți alegi blush-ul care ți se potrivește”), nu doar skincare.
+- **Rubricile (Andreea, 14.11.2026):** cele 5 rubrici din `context/abordare-noua/02-rubrici-editoriale.md` sunt singura structură; fiecare item din plan are rubrica lui; planul nu stă doar pe educațional, iar conexiunea (rubricile personale) construiește încrederea în ea ca persoană. Regulile de conținut de mai jos (Culise, Valori, Dovadă, obiecții) se aplică oricărei rubrici, după cum se potrivește postarea.
 - **Pachete PR — obiectiv pe termen lung (Andreea, 2026-10-06; înlocuiește „scopul contului” din 02.10; obiectivul curent = comunitate + engagement real, vezi profilul)** — PR nu e motivul fiecărei postări; ce urmărește un brand: brandul se uită la nișă, consecvență, calitatea review-urilor, public și onestitate. Ce caută un brand și cum lucrăm spre asta:
   - **Nișă clară și constantă:** makeup + skincare pe ten gras/mixt, păreri sincere — același fir în fiecare postare.
   - **Produsele apar clar și corect:** numele exact al produsului/mărcii (fără coduri inventate), mărcile etichetate în
     caption/pe imagine când produsul e subiectul; poze reale sau prompturi fidele cu produsul real.
-  - **Review-uri cu context** (pilonul Dovadă): ce problemă, ce a folosit, ce a observat, în cât timp — exact ce vrea un
+  - **Review-uri cu context** (regula Dovadă, mai jos): ce problemă, ce a folosit, ce a observat, în cât timp — exact ce vrea un
     brand să vadă despre felul în care vorbește despre produse. Notele mici rămân, cu respect (poziție, nu atac).
   - **Metrici care contează pentru branduri:** directorul urmărește în rapoarte salvările, comentariile, distribuirile,
     publicul (vârstă, sex, țară) — materialul pentru un viitor media kit. Doar cifre din capturile ei.
@@ -123,7 +121,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   - **Forme multiple:** același produs real poate da mai multe postări pe dureri diferite (rezistență / timp / preț / ten gras) —
     se refolosește materialul, nu ideea principală.
   - **Invitația:** finalul spune ce urmează, fără presiune, lasă alegerea omului (deja: o singură acțiune + întrebarea).
-- **Pilonul V — obiecțiile înainte să apară** (curs Ziua 3, 01.10 — aprobat de Andreea, 2026-10-01): cele 3 îndoieli mari ale publicului ei înainte de o cumpărătură de beauty —
+- **Obiecțiile înainte să apară** (curs Ziua 3, 01.10 — aprobat de Andreea, 2026-10-01): cele 3 îndoieli mari ale publicului ei înainte de o cumpărătură de beauty —
   **„e prea scump pentru ce face?”** (= nu văd încă valoarea), **„n-am timp de atâția pași”** (= nu văd cum intră în rutina mea),
   **„pe tenul meu nu merge”** (= nu mă regăsesc). Răspunsul vine din fapte reale (cât a ținut, pentru ce ten, cât durează pasul);
   prețul se spune doar dacă îl dă ea. **Costul inacțiunii** (bani pe produse care nu merg, timp de re-machiat) se poate numi,
@@ -133,19 +131,14 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
 - **Funcția de încredere a fiecărei postări** (curs 30.09, regulă aprobată: „fă reguli din toate”) — directorul o scrie în brief ca o întrebare cu răspuns:
   Educație → *ce învață omul?* · Culise → *ce proces vede?* · Dovadă → *ce rezultat observă?* · Valori → *ce înțelege
   despre ea?* Dacă întrebarea nu are răspuns clar, postarea nu e gata.
-- **Structura săptămânii (pentru planurile noi)** (curs 30.09, regulă aprobată: „fă reguli din toate”) — cursul are 7 zile; la ea ritmul e de 7 postări pe săptămână (vezi «Ritm»), așa că planul
-  acoperă rolurile, nu zilele fixe: **autoritate** (Educație/Dovadă) · **conexiune** (Culise sau postarea personală) ·
-  **schimbarea perspectivei** (mit / insight — pilon Valori) · **interactiv** (o alegere: „natural sau definit?”) ·
-  **valori**. „Conversie” la ea = acțiunea de încredere (urmărește / salvează / Glow Diary), nu vânzare. Planul aprobat
-  acum nu se schimbă; structura se aplică de la planul următor.
 - **Refolosirea conținutului** (curs 30.09, regulă aprobată: „fă reguli din toate”): se refolosește **materialul** (fapte, cifre, poze reale, produse din
-  `produse_incercate.md`) în alt pilon/format, nu ideea principală — regula de nerepetare (`verificare.md` §2) rămâne.
+  `produse_incercate.md`) în altă rubrică/alt format, nu ideea principală — regula de nerepetare (`verificare.md` §2) rămâne.
 - **Tipul de conținut: creștere sau brand — ambele în slujba comunității (și, în timp, PR)** (ghid „un milion de euro”, adaptat — aprobat de Andreea 2026-10-02): fiecare item are **un singur tip principal**. **Creștere** = ajunge la oameni noi (hook puternic, subiect căutat, format cu reach la non-urmăritori, ex. TikTok / copertă cu fața ei) — publicul mai mare și potrivit (femei pasionate de beauty, skincare, fara limita de tara/varsta, 22.10; ten gras/mixt) e ce vede un brand în media kit. **Brand** = construiește încrederea și dovada de profesionalism (note, review-uri cu context, culise, valori, consecvență). „Vânzarea” din ghid = **primirea de pachete PR**, ca obiectiv pe termen lung (Andreea, 2026-10-06; înlocuiește „scopul contului” din 02.10): întrebarea „ce vede un brand aici?” e opțională, nu se aplică fiecărei postări. Un plan nou nu are toate itemii de același tip.
   - **Invitația la contact PR:** contactul real (email/DM) îl dă ea, altfel `[DE APROBAT]` — nu se inventează. Stă în **bio** (permanent) și într-un item dedicat din când în când („pentru colaborări / pachete PR: scrie-mi aici”); în postările obișnuite nu se adaugă (rămâne o singură acțiune pe postare), decât dacă ea cere altfel. Ton de invitație, nu rugăminte; nu se promite nimic ce n-a spus ea (tarife, livrabile, număr de postări).
   - **Ce arată postările spre branduri:** metoda ei constantă (cu banii ei, o lună, pe ten gras, notă sinceră), produsele exacte, calitatea imaginilor, „fără colaborări plătite”, produsul primit PR declarat clar, public din capturi (media kit).
 - **Mai mult nu înseamnă mai bine** (ghid, aprobat 2026-10-02): nu se adaugă postări în plus ca să crească rezultatul; se schimbă rolul și unghiul. Fiecare item răspunde la: ce pas face omul după postare? ce îndoială a lămurit?
-- **Reluarea unei postări care a mers** (ghid, aprobat 2026-10-02): se ia **materialul** (faptul, cifra, produsul) și se schimbă **unghiul, formatul și rolul** — alt pilon, alt hook, altă întrebare; nu aceeași idee principală (regula de nerepetare din `verificare.md` rămâne). Doar după ce a trecut o perioadă și după decizia directorului + Andreea.
-- **Pilonul Valori** (curs 30.09, regulă aprobată: „fă reguli din toate”) — arată cum gândește ea și ce susține; atrage oamenii compatibili:
+- **Reluarea unei postări care a mers** (ghid, aprobat 2026-10-02): se ia **materialul** (faptul, cifra, produsul) și se schimbă **unghiul, formatul și rolul** — altă rubrică, alt hook, altă întrebare; nu aceeași idee principală (regula de nerepetare din `verificare.md` rămâne). Doar după ce a trecut o perioadă și după decizia directorului + Andreea.
+- **Regula Valori** (curs 30.09, regulă aprobată: „fă reguli din toate”) — arată cum gândește ea și ce susține; atrage oamenii compatibili:
   - **Valorile ei** (deja în `brand.md`/postări): fără colaborări plătite, cumpărat cu banii ei (sau PR declarat clar), păreri sincere, testat pe pielea ei,
     „o notă mică nu înseamnă un produs prost”. **Se repetă** — repetarea creează identitate.
   - **Forme:** mit demontat (de ce greșeala te ține pe loc) · comparativ (ce se face des vs. ce face ea, fără rușinare:
@@ -154,7 +147,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
     „cine face asta greșește”, „doar așa merge”, fără atac la mărci, produse sau alte creatoare.
   - **Opinia e doar a ei:** din ce a spus ea; lipsește → nu se completează și nu se inventează (excepție permanentă 21–22.10: experiență propusă și aprobată de ea, `content_agent/REGULI-COMUNE.md`, sectiunea 1).
   - E în regulă ca unii să nu se regăsească; tonul rămâne respectuos, ca discuția din comentarii să rămână deschisă.
-- **Pilonul Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”) — arată că metoda ei (testat cu banii ei, pe ten gras, o perioadă reală) dă rezultate:
+- **Regula Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”) — arată că metoda ei (testat cu banii ei, pe ten gras, o perioadă reală) dă rezultate:
   - **Surse, la ea:** propriul rezultat (cifrele din `analiza_ten.md`, cât a ținut un produs, „o lună, nicio diferență”) ·
     procesul repetat (aceeași metodă în fiecare review) · rezultatul altcuiva **doar** din comentariu/mesaj real, cu acord sau citat real găsit de `research`, cu URL, atribuit (22.10; Dovada ține de EDUCAȚIONAL: excepția experiențelor propuse nu se aplică).
   - **Context obligatoriu:** Punctul de plecare → Ce a aplicat concret → Ce s-a schimbat observabil → În cât timp. Fără

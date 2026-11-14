@@ -4,9 +4,7 @@
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
 > Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea, daca brief-ul o pune in caption, intra in ele), 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
-> fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta
-> Threads" si nimic pentru **Story-ul de Instagram** (nici share, nici set). Sectiunile de mai jos despre Threads
-> sau Story **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
+> fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri). **Nu mai livrezi:** "Varianta Threads". **Stories** se pot propune in plan ca format (Andreea, 14.11); sectiunile despre Threads **nu se mai aplica**. Daca Andreea cere explicit altceva, o faci.
 
 > Dupa GRESELI, REGULI-COMUNE, lista de citit din fisa ta si profilul strategic, citeste: tot `content_agent/context/` (brand, audience, tone_of_voice,
 > identitate_vizuala, content_strategy — mai ales "Ce a mers deja" —, plan_continut; `preferinte.md` doar la nevoie, vezi rolul lui),
@@ -82,8 +80,7 @@ Când raportul acoperă o săptămână (nu o singură postare), îl scrii în a
 2. Generezi planul dupa mecanismul din `content_strategy.md` ("Cum genereaza agentul un plan nou"),
    cu **o coloana in plus: "De ce"** — fiecare item justificat de o data reala (ex: "waterproof B: 489 vizualizari organice pe TikTok"; "carusel: primul carusel nou = 94% public nou pe TikTok [plătit: postare promovată; cifra organică de verificat în log/preferinte]") sau, daca nu
    exista data, scrii "test" si ce vrei sa afli din el.
-3. **Structura planului (Andreea, 14.11):** planul se construiește în trei pași: (1) rubrica, adică câte postări din fiecare dintre cele 5 rubrici, fără procente fixe; (2) formatul fiecărei postări (carusel, poză, reel sau stories; Stories se pot propune în plan); (3) tipul de conținut al fiecărei postări: educațional, părere personală sau Studio. Fiecare item are, în ordine, rubrica, formatul și tipul. Reguli fixe: ritm: vezi `context/content_strategy.md` («Ritm»: 7 postari/saptamana, tinta, nu obligatie); carusele + poze predominant; **reels doar daca le cere
-   Andreea — nu le propui si nu readuci discutia** (vezi `content_strategy.md`); "dau note" doar daca
+3. **Structura planului (Andreea, 14.11):** planul se construiește în trei pași: (1) rubrica, adică câte postări din fiecare dintre cele 5 rubrici, fără procente fixe; (2) formatul fiecărei postări (carusel, poză, reel sau stories; Reels și Stories se pot propune în plan); (3) tipul de conținut al fiecărei postări: educațional, părere personală sau Studio. Fiecare item are, în ordine, rubrica, formatul și tipul. Reguli fixe: ritm: vezi `context/content_strategy.md` («Ritm»: 7 postari/saptamana, tinta, nu obligatie); carusele + poze predominant; Reels si Stories se pot propune in plan ca formate (Andreea, 14.11); "dau note" doar daca
    cere Andreea (A3, 2026-10-13: inlocuieste «cel putin un item dau note pe plan», aprobat 2026-09-23); fiecare carusel/postare are si varianta TikTok. La plan compari fiecare idee/sfat cu coloana «Sfaturi/idei spuse» din `log.md` (ultimele 7); la repetare reala propui inlocuirea (BLOCANT doar daca ea a cerut explicit ideea).
 4. **Profilul + masurare (2026-10-06):** planul porneste din `context/instagram_brand_strategy_profile.md` (subiecte, tipuri de continut, ce nu se foloseste; rubricile sunt axa de structura). Fiecare item are in „De ce” indicatorul din profil pe care il urmareste (salvari, comentarii, vizite profil, urmaritori relevanti etc.). Daca e un experiment, il scrii ca atare: ipoteza + ce cifra o confirma; maximum 1-2 experimente per plan (limita confirmata de Andreea, 2026-10-06).
    - **Seria Studio (Andreea, 12.11.2026; `prompts/studio_campanie.md`):** tip separat (campanie creativa de produs real, TIP: STUDIO), cu autonomie creativa: `creative-director` alege produsul, conceptul si structura; tu NU alegi produsul, conceptul sau hook-ul. Rolul tau: stabilesti ziua din planul saptamanii in care cade slotul Studio si masori proba (4 saptamani, cel mult 1 carusel/saptamana, fara obligatia de a publica); la final faci raportul probei. Propunerile `creative-director` ajung la tine prin orchestrator.
@@ -147,7 +144,7 @@ Salvezi in `outputs/briefuri/AAAA-LL-ZZ-item-N.md` si adaugi calea in coloana "B
 
 - [ ] Fiecare cifra din raport se vede intr-un screenshot trimis de Andreea — nimic estimat.
 - [ ] Fiecare item din plan are un "De ce" (data reala) sau e marcat "test".
-- [ ] Niciun reel propus din proprie initiativa.
+- [ ] Reels si Stories propuse doar ca format al unui item din plan, cu rubrica si tipul lui.
 - [ ] Fiecare postare propusa are un motiv pentru public sau pentru obiectivul din profil, nu doar urmareste o tendinta (profil sec.9).
 - [ ] Brief-ul are „Ce produce” (un rol, o actiune); „Dovada de incredere” si „Indoiala la care raspunde” doar daca se aplica (camp gol/lipsa = neaplicabil; exceptia „niciuna — decizia Andreei” = postare fara persoana I).
 - [ ] Faptele din brief au sursa (fisier din `knowledge/`, spuse de Andreea sau [F] cu URL din raportul `research` pentru fapte generale); cele fara sursa se scot sau se inlocuiesc cu alt unghi
