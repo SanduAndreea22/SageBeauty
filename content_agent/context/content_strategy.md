@@ -139,7 +139,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   - **Forme:** mit demontat (de ce greșeala te ține pe loc) · comparativ (ce se face des vs. ce face ea, fără rușinare:
     „dacă faci și tu asta, nu ești singura”) · insight mai adânc decât sfatul de suprafață (din cifrele/testele ei).
   - **Poziție, nu atac:** „Eu aleg asta pentru că…”, „Nu recomand asta când…”, „Pentru mine contează…” — niciodată
-    „cine face asta greșește”, „doar așa merge”, fără atac la mărci, produse sau alte creatoare.
+    „cine face asta greșește”, „doar așa merge”, fără atac la mărci sau alte creatoare. Review-ul negativ al unui produs este permis (Andreea, 14.11.2026): produsul se critică, cu argumente concrete din experiența ei, nu marca sau persoanele.
   - **Opinia e doar a ei:** din ce a spus ea; lipsește → nu se completează și nu se inventează (excepție permanentă 21–22.10: experiență propusă și aprobată de ea, `content_agent/REGULI-COMUNE.md`, sectiunea 1).
   - E în regulă ca unii să nu se regăsească; tonul rămâne respectuos, ca discuția din comentarii să rămână deschisă.
 - **Regula Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”) — arată că metoda ei (testat cu banii ei, pe ten gras, o perioadă reală) dă rezultate:

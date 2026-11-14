@@ -803,3 +803,6 @@ Fotografiile reale din strategia 14.11 se acoperă cu imagini generate din pozel
 
 ## 2026-11-14 — Fața ei în postări (Andreea: «Trăsăturile mele rămân fidele și constante. Compozițiile, unghiurile, machiajul, expresiile și scenele pot varia, iar unele postări pot fi exclusiv despre produs.»; «aprob J1–J3»)
 Înlocuiește «trăsăturile feței nu se schimbă niciodată». Aplicat în `identitate_vizuala.md` (regula 7), `content_agent/CLAUDE.md`, profil §7. Textul ei integral: `context/abordare-noua/04-identitate-vizuala-recunoastere.md`.
+
+## 2026-11-14 — «Dau note» și review negativ (Andreea: «aprob K1–K2», «A», «aprob L1–L3»)
+«Dau note» se poate propune ca unghi al unui item; nota vine doar din ce a spus ea. Review-ul negativ al unui produs e permis: se critică produsul, nu marca sau persoanele. Aplicat în `prompts/director_marketing.md`, `director-marketing.md`, `content_strategy.md`, `tone_of_voice.md`, `verificare.md`.
