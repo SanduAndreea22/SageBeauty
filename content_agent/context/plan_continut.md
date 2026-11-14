@@ -23,7 +23,7 @@
 | Ma 10.11 (plan vechi) | «Rutina mea pe zone: ochi» (Avant) | `outputs/briefuri/2026-11-09-item-ma10-rutina-ochi.md`; EXPERIENȚĂ; în lucru; lanț până Ma 10 ~11:00, altfel se mută pe Mi 11 | nu |
 | **Mi 11** | **LIBER** | — | — |
 | Jo 12 | Setting spray vs fixing spray («despre cuvinte») | `outputs/briefuri/2026-11-09-item-jo12-setting-vs-fixing.md` (09.11); `research` pe termeni de cerut | nu |
-| Vi 13 | **«Rutina de dimineață» (de bază)** — înlocuit la cererea ei (10.11) | `outputs/briefuri/2026-11-10-item-vi13-rutina-de-dimineata.md` (10.11); MIXT (subiect + 2–3 propoziții PROPUSE, de aprobat de ea); `research` pe 1 punct; text pentru aprobare Mi 11 / Jo 12 dimineața. «Dimineața mea» (30/20/1–2) → `idei_in_asteptare.md` | **MUTAT pe Sa 14 (decizia ei, 13.11: nu a postat Vi 13)** |
+| Vi 13 | **«Rutina de dimineață» (de bază)** — înlocuit la cererea ei (10.11) | `outputs/briefuri/2026-11-10-item-vi13-rutina-de-dimineata.md` (10.11); MIXT (subiect + 2–3 propoziții PROPUSE, de aprobat de ea); `research` pe 1 punct; text pentru aprobare Mi 11 / Jo 12 dimineața. «Dimineața mea» (30/20/1–2) → `idei_in_asteptare.md` | **MUTAT pe Sa 14 (decizia ei, 13.11: nu a postat Vi 13)** **POSTAT Sa 14.11, ora 12:05** |
 | Sa 14 | Personală «Am întrebat ChatGPT cum mă vede» (Exp. 3) | text și prompturi gata (`outputs/postari/2026-11-07-chatgpt-cum-ma-vede*.md`) | **MUTAT pe Du 15 (13.11)** |
 | Du 15 | Haul «Black Friday, but make it beauty» pe TikTok | `outputs/briefuri/2026-11-12-item-du15-haul-tiktok.md` (12.11; păstrat la decizia ei; poza din `knowledge/poze/` e captură de ecran, de înlocuit/decupat) | **IESE din plan (13.11)**, rămâne la idei |
 | Lu 16 | Carusel EDU ales după citirea blush guide | brief la cerere, după decizia din Mi 11 | nu |
