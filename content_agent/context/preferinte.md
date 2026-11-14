@@ -863,3 +863,6 @@ Copiile din `tone_of_voice.md`, `verificare.md` și prompturile carusel/postare/
 
 ## 2026-11-14 — Dubluri: Pasul 0 și cifrele de caption (Andreea: «aprob CC1–CC4»)
 Bannerul «PASUL 0» din 5 prompturi redus la o trimitere la `content_agent/CLAUDE.md`; cifrele de caption/hashtag/emoji scoase din `verificare.md`, `agent-carusel.md`, `agent-poza.md` (loc unic: `tone_of_voice.md`).
+
+## 2026-11-14 — GRESELI 9, titlu clarificat (Andreea: «Nici eu nu știu ce înseamnă „limita ei”»; «aprob GG1»)
+Titlul «Cum ai grijă de limita ei» → «Rolul orchestratorului»; corpul regulii neschimbat.

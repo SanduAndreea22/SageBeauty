@@ -10,10 +10,19 @@ Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md
 - **Texte gata, nepostate:** Lu 16 fond vs BB/CC (aprobat), Ma 17 Kylie (aprobat), Jo 19 sprâncene (de aprobat), personala ChatGPT «cum mă vede» (`outputs/`).
 - **Analiza de duminică:** nu pornește fără capturile ei.
 
-## Așteaptă de la Andreea
-- Varianta de curățenie rămasă: regulile/fișierele vechi din `context/` și `prompts/` care contrazic abordarea nouă (profil strategic, `content_strategy.md`, `identitate_vizuala.md`), de rescris la cererea ei.
-- La reluarea planului: Reels da/nu (prima strategie 35%, rubricile v2 nu au Reels); excepția Studio (vizual propriu) vs recognoscibilitate.
+## Aliniat azi (14.11), cu aprobarea ei pe texte exacte (detalii: `context/preferinte.md`, intrările din 14.11)
+- Public țintă: femei 24–35 ani, România. Ritm: 4 postări principale/săptămână. Priorități KPI: (1) vizualizări de la non-urmăritori, (2) femei interesate de beauty din România, (3) distribuiri și salvări, (4) vizitatori profil → urmăritori, (5) comunitate care participă la discuții.
+- Directorul planifică rubrică → format → tip; Reels și Stories se propun în plan; «dau note» ca unghi; review negativ permis (produsul se critică, nu marca). «Pilon» scos din regulile active.
+- Reels = colaj ChatGPT + video Gemini/CapCut AI, fără avatar/ElevenLabs. Imagini cu produse reale și la EDUCAȚIONAL; scene de aplicare/swatch-uri cu AI permise (nu ca dovadă). Fața ei: trăsături fidele, restul variază. Paletă flexibilă.
+- Postări personale: ocazional, în Beauty Diaries, fără 80/20. Studio: aprobat odată cu planul, 1–2/săptămână. Comentarii pe alte conturi: doar idee în strategie. TikTok rămâne.
+- Curățenie: dubluri (Terminologie, Dezvoltarea observațiilor, Pasul 0, cifre caption) mutate la locul unic; texte moarte și regula întrebării șterse; reguli «propuse» confirmate/retrase; ordinea de citire și de conflict puse pe `abordare-noua/`.
+- Auditul Etapa 3 (33 puncte): toate tratate. Auditorul NU a rulat pe lot (doar când spune ea).
 
+## Așteaptă de la Andreea
+- Dacă pornim `auditor-reguli` pe lot (verificare că nu a rămas nimic care contrazice abordarea nouă).
+- Imaginile pentru Studio 1 Dr. PAWPAW (le generează ea din prompturile `-PENTRU-ANDREEA.md`); apoi verificare mărită și postare.
+- La reluarea planului: pauza e activă; planul 16–22.11 e aprobat, dar pus pe pauză.
+- `outputs/rapoarte/2026-11-14-audit-reset-sistem.md` (raport vechi): șters doar cu OK-ul ei.
 
 ---
 ## Istoric (neșters)
