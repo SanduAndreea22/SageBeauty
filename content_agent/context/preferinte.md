@@ -773,3 +773,6 @@ Interpretat: strategia, rubricile v2, direcția vizuală, analiza de duminică, 
 
 ## 2026-11-14 — Rubricile nu sunt tipuri de conținut (Andreea: «Cele cinci rubrici editoriale nu sunt tipuri de conținut»)
 Corectare: cele 5 rubrici sunt coloana vertebrală editorială (serii recurente, identitate), nu un tip de conținut și nu un format. Tipul (EXPERIENȚĂ/EDUCAȚIONAL/MIXT) și formatul (carusel/poză/reel) rămân axe separate; oricare rubrică le poate folosi pe oricare. Scris în `context/abordare-noua/00-CITESTE-ma.md`. Nu se folosește rubrica pentru rutarea către agenți sau pentru sursele permise.
+
+## 2026-11-14 — Corectare: am șters prea mult (Andreea: «Eu nu ți-am zis să ștergi planuri și postări. Ți-am zis să ștergi abordările vechi.»)
+Anulat prin `git revert` ștergerea în masă: planurile, postările, rapoartele, briefurile, arhiva, STARE și plan_continut au fost RESTAURATE. Șterse (doar abordări vechi, înlocuite): rubricile vechi, versiunea parțială Comparisons/Community, raportul de strategie din 14.11 și calendarul de 30 de zile construite pe rubricile vechi, plus rapoartele auditorului pe ele. Planurile și postările rămân. Eroarea mea: am citit «curățenie la abordare» ca «curățenie în outputs».
