@@ -848,3 +848,6 @@ Confirmate: 4c(d) «Nepotrivire» (`limba_romana_beauty.md`), tendință = ≥3 
 
 ## 2026-11-14 — Stories doar în plan (Andreea: «Da, doar în plan», «aprob X1–X11»)
 Stories se propun de director în plan ca format (sau la cererea ei); agenții nu le propun din inițiativă; Threads rămâne exclus. «Beauty Stories» (rubrica 01) nu e cerere de Stories. Aplicat în `content_agent/CLAUDE.md`, `REGULI-COMUNE.md`, `unelte.md`, profil §8, `agent-stories/postare/poza`, `director-marketing`, `instagram_stories_prompt.md`.
+
+## 2026-11-14 — TikTok (Andreea: «TikTok rămâne cum e»)
+TikTok rămâne platformă, cu varianta TikTok livrată ca până acum; `abordare-noua/01` nu îl menționează, dar nu îl exclude.
