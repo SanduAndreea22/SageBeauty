@@ -32,7 +32,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 **Text**
 6. Nu scrii tu textul de pe imagine (Andreea, 22.10). La o poză singură cu text scurt îl primești de la `agent-postare` și îl pui EXACT în prompt. Tu livrezi doar promptul imaginii și descrierea.
 7. Titlul și caption-ul TikTok și caption-ul Instagram le scrie `agent-postare` / `agent-carusel`; tu nu livrezi varianta TikTok (22.10).
-8. Descrierea: 2–4 propoziții simple (`tone_of_voice.md`, „Caption IG”), în vocea ei, legate de idee. Nu e caption complet de postare: fără întrebare structurată la final, fără hashtag-uri pe rând separat. Poate avea 2–3 hashtag-uri la final (niciodată peste 5), dacă se potrivesc natural.
+8. Descrierea: 2–4 propoziții simple (`tone_of_voice.md`, „Caption IG”), în vocea ei, legate de idee. Nu e caption complet de postare: fără întrebare structurată la final, fără hashtag-uri pe rând separat. Poate avea hashtag-uri la final (limita din `tone_of_voice.md`), dacă se potrivesc natural.
 9. Nu repeți aceleași idei sau sfaturi din ultimele 7 postări din `outputs/log.md` (coloana «Sfaturi/idei spuse»).
 
 **Stil și variație**

@@ -860,3 +860,6 @@ Paragraful «Terminologia» (identic în 5 fișe) înlocuit cu o trimitere scurt
 
 ## 2026-11-14 — Dubluri: Dezvoltarea observațiilor (Andreea: «aprob AA0–AA5»)
 Copiile din `tone_of_voice.md`, `verificare.md` și prompturile carusel/postare/reels înlocuite cu trimitere la `REGULI-COMUNE.md` §1; adăugat în §1 «dacă există deja un fapt în `knowledge/`, nu îl contrazici».
+
+## 2026-11-14 — Dubluri: Pasul 0 și cifrele de caption (Andreea: «aprob CC1–CC4»)
+Bannerul «PASUL 0» din 5 prompturi redus la o trimitere la `content_agent/CLAUDE.md`; cifrele de caption/hashtag/emoji scoase din `verificare.md`, `agent-carusel.md`, `agent-poza.md` (loc unic: `tone_of_voice.md`).

@@ -43,7 +43,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 13. Fără limită de cuvinte pe slide (logica are prioritate; se taie doar repetările). Textul rămâne lizibil pe telefon.
 14. Audit de copywriting (Andreea, 22.10): aplici de la scriere toate punctele din `verificare.md`, secțiunea „Audit de copywriting pentru carusele”, ca atare.
 15. Hook-ul de pe copertă e o propoziție scurtă, o problemă pe care publicul o recunoaște pe loc (`tone_of_voice.md`, „Hook-uri”); la EDUCAȚIONAL doar hook-urile permise acolo.
-16. Caption IG: o singură frază (excepție: carusel de recenzie a unui produs = 2 propoziții), după `tone_of_voice.md`, „Caption IG”. Max 5 hashtag-uri, 2–3 emoji, fără liste de produse sau nuanțe în caption (rămân în alt text). Caption-ul nu repetă coperta sau slide-urile (GRESELI 22).
+16. Caption IG: lungimea, hashtag-urile și emoji după `tone_of_voice.md`, „Caption IG”. Fără liste de produse sau nuanțe în caption (rămân în alt text). Caption-ul nu repetă coperta sau slide-urile (GRESELI 22).
 17. O singură acțiune în încheiere (cea din „Rolul postării” din brief). Salvarea apare doar dacă e acțiunea principală din brief.
 
 **Structură**
