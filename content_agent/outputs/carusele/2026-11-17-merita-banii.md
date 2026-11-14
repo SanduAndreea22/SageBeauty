@@ -1,6 +1,7 @@
 > Item Ma 17.11 din planul 16–22.11 (aprobat 14.11), după brief-ul `outputs/briefuri/2026-11-14-item-ma17-merita-banii.md`, **actualizat 14.11 cu completarea ei din `produse_incercate.md`** («Ambalajul e frumos, ador rozul, dar nu l-aș recumpăra.»). Experimentul 4, Sprint comunitate (întrebare simplă pe copertă și în prima linie a caption-ului; excepție scrisă în `tone_of_voice.md`).
 > **Status: draft (executant).** Urmează: director (hook + aviz) → `verificator-fapte` → `auditor-copywriting` → Andreea.
-> Platforme: Instagram feed + TikTok (photo mode, aceleași imagini). Fără prețuri, fără comentariu fixat, nimic cerut zilnic de la Andreea.
+> Platforme: Instagram feed + TikTok (photo mode, aceleași imagini). Prețul doar în caption, fără comentariu fixat, nimic cerut zilnic de la Andreea.
+> **Structură actualizată 14.11 (decizia ei: «să nu reluăm întrebările»): 4 slide-uri** (copertă cu întrebarea, ce i-a plăcut, ce îi lipsește, verdictul ei ca slide final); slide-ul 5 cu întrebare a fost scos.
 
 ## Fișa de surse (Pasul 0)
 **TIP: EXPERIENȚĂ** (un singur produs testat de ea).
@@ -29,7 +30,7 @@
 
 CARUSEL: Kylie Highlighter, Salted Caramel — ambalaj frumos, dar fără glow intens — MESAJ PRINCIPAL: un iluminator poate avea ambalaj frumos și textură plăcută și totuși să nu dea glow-ul pe care îl cauți (2/10 pentru ea).
 
-## VARIANTE HOOK (minimum 5; toate o singură întrebare scurtă, cu răspuns într-un cuvânt; directorul alege)
+## VARIANTE HOOK (minimum 5; toate o singură întrebare scurtă, cu răspuns într-un cuvânt; întrebarea apare DOAR pe copertă, nu se reia pe ultimul slide; directorul alege)
 | # | Hook | Tip | Observație |
 |---|---|---|---|
 | **H1** | **Merită banii sau doar ambalajul?** | alegere simplă (titlul ei din 14.10) | **Recomandarea mea, după completarea ei.** Interiorul răspunde la ce promite coperta, prin cuvintele ei: «Ambalaj frumos, formulă fină, dar prea puțin efect. Nu l-aș recumpăra.», 2/10; prețul (163 lei) e în caption. Nu spun «nu merită banii» (nu e în cuvintele ei). Răspuns într-un cuvânt: «banii» / «ambalajul». |
@@ -41,7 +42,7 @@ CARUSEL: Kylie Highlighter, Salted Caramel — ambalaj frumos, dar fără glow i
 
 Tipul hook-ului față de ultimele 2 din log: «Rutina de dimineață» 14.11 (Educațional cu fir de Culise) și «Acoperirea nu e singura diferență…» 16.11 (contraintuitiv, afirmație); aici întrebare de alegere, deci diferit.
 
-**Textele de mai jos folosesc H1.** Dacă directorul alege alt hook, se schimbă doar rândul-hook de pe copertă și întrebarea de pe slide 5: H2 → «Ce contează mai mult la un iluminator: textura sau efectul?» / «Scrie un singur cuvânt: textura sau efectul.»; H3 → «Kylie Salted Caramel: ambalaj frumos sau efect puternic?» / «Scrie un singur cuvânt: ambalajul sau efectul.»; H4 → «La un iluminator te atrage mai întâi ambalajul sau efectul?» / «Scrie un singur cuvânt: ambalajul sau efectul.»
+**Textele de mai jos folosesc H1.** Dacă directorul alege alt hook, se schimbă doar rândul-hook de pe copertă (singurul loc al întrebării în carusel, decizia ei 14.11: «să nu reluăm întrebările»; nu mai există întrebare pe ultimul slide). Dacă alege H3 sau H4, caption-ul IG/TikTok trebuie să rămână cu o altă formulare decât coperta; prima linie a caption-ului se ajustează atunci.
 
 ---
 
@@ -76,14 +77,9 @@ Păstrează EXACT produsul din fotografie: compactul pătrat roz deschis, cu cap
 **Litere de confirmat:** formulă (ă), fină (ă), puțin (ț), aș (ș), recumpăra (ă).
 *(Verdictul ei, cuvânt cu cuvânt. Motivul stă în el («prea puțin efect») și pe slide-ul 3. «Nu l-aș recumpăra» are referentul în titlul slide-ului. Fără «nu merită banii», fără preț pe imagine.)*
 
-## SLIDE 5 — ÎNTREBAREA (reia hook-ul) — COMPOZIȚIE: detaliu de ambalaj, prim-plan pe rama cu scrisul „KYLIE” în relief
-**Imagine (prompt):**
-Păstrează EXACT produsul din fotografie: rama roz deschis de sub oglindă cu scrisul „KYLIE” în relief, oglinda din capac și marginea produsului auriu-piersiciu cu modelul gravat, cu aceleași forme, culori și același scris, fără să adaugi, să scoți sau să schimbi nimic. Schimbă DOAR fundalul: scoate țesătura cu print leopard și așază compactul pe o placă de ceramică mată, nude-roz nisipiu, fără vene sau model, cu lumină naturală de fereastră. Fotografie ultrarealistă, format vertical 4:5, prim-plan apropiat pe colțul compactului: în prim-plan, clar, rama roz cu „KYLIE” în relief și o parte din oglindă, iar în plan secund, estompat, marginea produsului auriu-piersiciu. Oglinda reflectă doar un perete crem luminos și o lumină difuză, fără reflexia întunecată din fotografie, fără siluete. Compactul ocupă jumătatea de jos a cadrului, ușor în diagonală; jumătatea de sus e ceramică nude-roz și perete crem estompat, liniștită, zonă liberă pentru text. Pe produs nu apare niciun alt cod, număr sau text în afara celor din fotografie; nu apare „Salted Caramel” pe ambalaj. Lumină naturală de fereastră, moale, laterală. Tonuri nude, roz pudrat, piersică, accente terracotta; aspect de viață reală, nu de reclamă. Fără față, fără mâini, fără produs aplicat pe piele, fără produse plutind în aer. O singură imagine, nu un colaj sau grid cu mai multe casete. În treimea de sus scrie cu font sans-serif îngroșat, maro-roșcat închis: „Iluminatorul Kylie Salted Caramel: merită banii sau doar ambalajul?”, iar dedesubt, mai subțire, terracotta: „Scrie un singur cuvânt: banii sau ambalajul.” Tot textul ocupă cel mult o treime din imagine, lizibil pe telefon. Rezoluție 4K.
-**Text pe imagine:** «Iluminatorul Kylie Salted Caramel: merită banii sau doar ambalajul?» / «Scrie un singur cuvânt: banii sau ambalajul.» — poziție: treimea de sus.
-**Litere de confirmat:** merită (ă), cuvânt (â). (Fără alte diacritice: banii, ambalajul, singur, Scrie.)
-*(Compoziții consecutive diferite: 45° plan întreg → macro → flat lay de sus → nivelul blatului → prim-plan pe ambalaj. Fața ei nu apare: nu apar haine, mâini sau bloc de fidelitate. Imaginea de pe slide 5 arată chiar ambalajul roz din întrebare.)*
+*(Decizia ei, 14.11: «să nu reluăm întrebările». Întrebarea stă o singură dată în carusel, pe copertă, și în prima linie a caption-ului. Fără slide 5: ar fi fost umplutură, deci caruselul are 4 slide-uri, iar ultimul e verdictul ei. Compoziții consecutive diferite: 45° plan întreg → macro → flat lay de sus → nivelul blatului. Fața ei nu apare: nu apar haine, mâini sau bloc de fidelitate.)*
 
-**Test coperta + ultimul slide (citite singure):** coperta pune întrebarea «Merită banii sau doar ambalajul?», numește produsul și spune ce primești; ultimul slide reia întrebarea cu produsul numit și cere un cuvânt. Se înțeleg singure și promit același lucru.
+**Test coperta + ultimul slide (citite singure):** coperta pune întrebarea «Merită banii sau doar ambalajul?», numește produsul și promite ce mi-a plăcut, ce nu și nota; ultimul slide dă exact asta: nota 2/10 și verdictul ei («Ambalaj frumos, formulă fină, dar prea puțin efect. Nu l-aș recumpăra.»). Se înțeleg singure și promit același lucru.
 
 ---
 
@@ -109,7 +105,6 @@ Fără comentariu fixat.
 2. Prim-plan pe suprafața auriu-piersicie a iluminatorului Kylie, cu modelul „KYLIE” gravat, rama roz și o strălucire moale, difuză, în lumină laterală.
 3. Compactul Kylie deschis, văzut de sus, pe ceramică nude-roz, cu spațiu liber deasupra pentru text.
 4. Compactul Kylie roz, deschis, văzut din lateral, aproape de nivelul blatului, pe ceramică nude-roz, în lumină de fereastră, cu nota „2/10” și verdictul „Ambalaj frumos, formulă fină, dar prea puțin efect. Nu l-aș recumpăra.” deasupra. (Prețul nu apare pe imagini, deci nu intră în alt text.)
-5. Prim-plan pe rama roz a compactului, cu scrisul „KYLIE” în relief, și întrebarea „merită banii sau doar ambalajul?” deasupra.
 
 ---
 
@@ -118,16 +113,16 @@ Sursa = «Părerea dezvoltată de Andreea, 14.11.2026» (`produse_incercate.md`,
 - «Îți arăt ce mi-a plăcut, ce nu și ce notă i-am dat» (coperta) → rândul 52 (nota 2/10) + părerea dezvoltată (părți plăcute, părți negative).
 - Slide 2: «Primul lucru care îmi atrage atenția este ambalajul: este foarte drăguț, iar nuanța roz are un punct în plus.» → «Primul lucru care îmi atrage atenția este ambalajul. Este foarte drăguț… nuanța roz are un punct în plus»; «Textura este fină, se simte plăcut pe piele și are un finish difuz, elegant, fără particule evidente.» → paragraful 2, prima propoziție.
 - Slide 3: «Efectul este mult prea subtil pentru gustul meu. Pe tenul meu, aproape că nu oferă acel glow vizibil, luminos, care să pună în valoare machiajul.» → paragraful 2, propozițiile 2–3; «Îmi plac iluminatoarele care captează lumina…» → paragraful 3 (exact).
-- Slide 4: «nota mea e 2/10» → titlul secțiunii (2/10); «Ambalaj frumos, formulă fină, dar prea puțin efect. Nu l-aș recumpăra.» → verdictul ei (exact).
+- Slide 4 (ultimul): «nota mea e 2/10» → titlul secțiunii (2/10); «Ambalaj frumos, formulă fină, dar prea puțin efect. Nu l-aș recumpăra.» → verdictul ei (exact).
 - Caption IG: «Prețul lui e 163 lei» → rândul 437 (confirmat de ea 14.11); «i-am dat 2/10» → 2/10; «ce mi-a plăcut și ce nu» → părerea dezvoltată. TikTok: «163 lei», «a primit 2/10 de la mine» → aceleași.
-- Slide 1 și 5 («Merită banii sau doar ambalajul?» / «banii sau ambalajul?») și întrebările din caption: către cititoare, nu fraze despre ea.
+- Slide 1 («Merită banii sau doar ambalajul?») și întrebarea din caption: către cititoare, nu fraze despre ea.
 - Nimic nou despre ea: fără «am cumpărat/am primit», «nu merită banii», fără ce conține produsul, fără alte cifre de preț.
 
 ## Nerepetare
 **Față de «Note mici» 28.09 (același produs):** nu reiau mesajul «nota mică nu înseamnă produs prost / nota arată cât mi se potrivește», nici structura «ce dă | ce caut eu», nici split-ul glow subtil vs intens; nu includ celelalte 3 produse. Mesajul de aici: ambalaj frumos și textură fină, dar prea puțin efect, nu l-aș recumpăra. Nou față de 28.09: ambalajul, nuanța roz, efectul vs ce-i place ei la un iluminator, prețul, «nu l-aș recumpăra» (nu erau în postarea veche). Citatul scurt din 28.09 nu mai apare în aceeași formă: acum textul vine din părerea dezvoltată, cu alte propoziții («Textura este fină, se simte plăcut pe piele…»). **Risc rămas:** «finish difuz» și «textură plăcută» apar și în 28.09; notat pentru director.
 **Față de ultimele 7 din log (fond vs BB/CC 16.11, ChatGPT 15.11, Rutina de dimineață 14.11, setting vs fixing 12.11, Avant 10.11, Blush guide 09.11, haul 08.11):** niciuna nu are iluminator, glow, notă sau verdict. Din zonele de risc ale brief-ului: «recumpăr» apare acum doar fiindcă l-a spus ea despre acest produs (completarea 14.11), fără structura «cumpăr din nou vs folosesc mai des» (concealer–fond 06.11) și fără «ce face produsul pentru tine» («Prea scump» 13.10); fără «de ce nota asta și nu alta» (Banana); fără ordinea produselor de glow (01.10).
 
-**Sfaturi/idei spuse:** ambalaj frumos vs efect; textură fină dar efect prea subtil pe tenul meu; îmi plac iluminatoarele cu glow vizibil; Kylie Salted Caramel 2/10, 163 lei, nu l-aș recumpăra; întrebare simplă pe copertă «banii sau ambalajul» (Sprint, Experimentul 4).
+**Sfaturi/idei spuse:** ambalaj frumos vs efect; textură fină dar efect prea subtil pe tenul meu; îmi plac iluminatoarele cu glow vizibil; Kylie Salted Caramel 2/10, 163 lei, nu l-aș recumpăra; întrebare simplă doar pe copertă «banii sau ambalajul» (Sprint, Experimentul 4; fără întrebare reluată).
 
 ## Verificare
 **Verificare: ✅ pe regulile din `verificare.md` §0, §1, §2, §3, §3b (audit de copywriting aplicat la scriere), §4, §5b, §5b-IG, §5d; nimic NEVERIFICAT în text.** NEVERIFICAT rămân doar literele de pe imagini (se confirmă după generare, mărite) și sunetul (de verificat de Andreea în aplicație).
@@ -135,8 +130,8 @@ Sursa = «Părerea dezvoltată de Andreea, 14.11.2026» (`produse_incercate.md`,
 **Reguli verificate (✓/✗):**
 - GRESELI 1–4 ✓ (fiecare verdict are motivul pe slide; recitit slide cu slide, ca un cititor nou) · 5 ✓ (nicio întrebare de fapt către Andreea) · 6 ✓ (doar din notele ei, inclusiv completarea 14.11) · 7 ✓ (prețul 163 lei, spus de ea, doar în caption-uri; fără prețuri pe imagini, fără limită de cuvinte) · 10 ✓ (doar «→», fără «Urmează…») · 13 ✓ · 16 ✓ (nu schimb sensul; nu leg «nu l-aș recumpăra» cauzal de ce n-a legat; «pe tenul meu» păstrează subiectivul) · 17 ✓ (EXPERIENȚĂ; Fișa de surse) · 18 ✓ · 22 ✓ (caption: întrebarea reformulată; nu rezum slide-urile) · 23–24 ✓ (litere de confirmat listate).
 - REGULI-COMUNE §1 ✓ (experiențe propuse: nu; fără preț, fără produse sau ingrediente inventate) · §3 ✓ · §5 ✓ («iluminator»/«highlighter», termenii ei) · §6 nu se aplică.
-- Fișă 3.1–3.33: tip și surse ✓ · grep produs în `knowledge/` ✓ · slide singur ✓ (titluri = sintagme complete cu produsul numit; «l-aș» are referent pe slide) · argument 3 propoziții + Test argument ✓ · 6 hook-uri ✓ · compoziții diferite ✓ · prompt cu «o singură imagine, nu colaj» ✓ · fața ei nu apare ✓ · caption 2 propoziții (excepția de recenzie) ✓ · 5 hashtag-uri, 2 emoji ✓ · TikTok titlu <60, 1 emoji, caption 2 propoziții, 5 hashtag-uri, sunet [DE APROBAT], fără comentariu fixat ✓ · alt text 5 ✓ · o singură acțiune (un cuvânt în comentarii) ✓ · fără rezumat (5 slide-uri) ✓.
-- Excepție Sprint (14.11): întrebarea simplă pe copertă și în prima linie a caption-ului = decizia ei (`tone_of_voice.md`), nu defect. Nimic cerut zilnic de la Andreea.
+- Fișă 3.1–3.33: tip și surse ✓ · grep produs în `knowledge/` ✓ · slide singur ✓ (titluri = sintagme complete cu produsul numit; «l-aș» are referent pe slide) · argument 3 propoziții + Test argument ✓ · 6 hook-uri ✓ · compoziții diferite ✓ · prompt cu «o singură imagine, nu colaj» ✓ · fața ei nu apare ✓ · caption 2 propoziții (excepția de recenzie) ✓ · 5 hashtag-uri, 2 emoji ✓ · TikTok titlu <60, 1 emoji, caption 2 propoziții, 5 hashtag-uri, sunet [DE APROBAT], fără comentariu fixat ✓ · alt text 4 (câte unul pe imagine) ✓ · o singură acțiune (răspunsul la întrebarea de pe copertă, într-un cuvânt) ✓ · fără rezumat (4 slide-uri) ✓ · 4 slide-uri (în intervalul 4–8) ✓.
+- Excepție Sprint (14.11): întrebarea simplă pe copertă și în prima linie a caption-ului = decizia ei (`tone_of_voice.md`), nu defect. **Decizie nouă 14.11 («să nu reluăm întrebările»):** fără întrebare pe ultimul slide; fișa mea (3.19) și brief-ul cer «ultimul slide = întrebare» / 5 slide-uri, deci aici decizia ei înlocuiește acele rânduri (nu e conflict nerezolvat, fiindcă ea a decis; de actualizat de orchestrator în `tone_of_voice.md`/brief, nu modific eu). Retenția: ultimul slide e verdictul, nu apelul la comentarii; apelul e doar pe copertă. Nimic cerut zilnic de la Andreea.
 - ✗ nimic. **Riscuri pentru director/auditor:** (1) H1 spune «banii»; ea nu a spus «nu merită banii», iar textul nu o spune: pune întrebarea, iar răspunsul e verdictul ei («prea puțin efect. Nu l-aș recumpăra») + prețul în caption; dacă directorul vede o promisiune nelivrată, H2/H4 sunt alternativele; (2) **GRESELI 7 (fără prețuri pe imagini) vs mesajul coordonatorului (prețul poate apărea în text):** le-am împăcat punând 163 lei doar în caption-uri; dacă se vrea preț pe imagine, e conflict de reguli, nu aleg eu; (3) slide-urile 2 și 3 au 2 paragrafe de text fiecare (citate din părerea ei): dacă nu sunt lizibile pe telefon, se scoate ultimul paragraf de la slide 3, nu se scurtează sensul; (4) «finish difuz»/«textură plăcută» seamănă cu 28.09 (vezi «Nerepetare»); (5) formularea «formulă fină» din verdict e a ei, dar nu o dezvolt (fără ce conține produsul).
 
 **Citit integral:** GRESELI, REGULI-COMUNE, fișa `agent-carusel`, brief-ul, `CLAUDE.md` (din context), `instagram_carousel_prompt.md`, `tone_of_voice.md`, `limba_romana_beauty.md`, `reguli_imagini.md`, `identitate_vizuala.md`, `instagram_brand_strategy_profile.md`, `brand.md`, `audience.md`, `content_strategy.md`, `hashtaguri.md`, `2026-09-28-note-mici.md`, `verificare.md` §0–§5d (rândurile 14–203), `produse_incercate.md` (rândurile 40–70 + grep în tot fișierul, inclusiv «Completare 14.11.2026» și «Părerea dezvoltată», rândurile 435–448, citite integral), poza produsului (văzută). `log.md`: coloana de idei/sfaturi doar prin rândurile din noiembrie (170–183) și grep; rândurile 13–169 nu le-am deschis (anterioare ultimelor 7 postări).
