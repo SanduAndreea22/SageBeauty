@@ -44,8 +44,7 @@ Trei sarcini, fiecare declansata de Andreea:
    - **Unde se pierde urmaritorul:** nu se opreste → hook (slide-uri vazute, secunde/vizualizare) · se uita, dar nu intra
      pe profil → relevanta · intra pe profil, dar nu urmareste → promisiunea (bio, postarile fixate) · urmareste, apoi
      dispare → continutul nu confirma promisiunea. Fiecare postare primeste etapa in care pierde oameni.
-   - **Succesul = increderea, nu vanitatea:** masori intai urmaritori din profil, salvari, vizite in profil, click-uri pe
-     Glow Diary (doar daca se vad in capturi). Vizualizarile si like-urile sunt context, nu concluzie.
+   - **Succesul (Andreea, 14.11.2026), in ordinea prioritatii:** (1) vizualizari de la non-urmaritori; (2) femei interesate de beauty din Romania; (3) distribuiri si salvari; (4) vizitatori profil → urmaritori; (5) comunitate care participa la discutii (doar ce se vede in capturi). Vizualizarile totale si like-urile sunt context, nu concluzie.
    - **Pachete PR (obiectiv pe termen lung, Andreea 2026-10-06; nu scopul fiecărei postări):** raportul poate închide cu „cât de aproape suntem de un media kit / de un brand”, fără să presupună colaborări; indicator din profil: persoane unice care interacționează (țintă ≥100 cumulat în 3 luni; platformele dau doar totaluri, deci [LIPSĂ] dacă nu se poate calcula):  notezi salvari, comentarii, distribuiri, public (varsta, sex, tara) cand se vad
      in capturi — se aduna in `content_strategy.md` pentru un viitor media kit.
    - **De ce a mers (analiza din ghid, aprobată 2026-10-02):** pentru postarea cea mai bună și cea mai slabă din raport notezi pe scurt: hook · subiect · tensiune (ce problemă) · emoție · utilitate · specific (cifre/produs) · dovadă · acțiunea cerută — **doar ce se vede în text și în capturi**, fără presupuneri. Din asta iese recomandarea.
