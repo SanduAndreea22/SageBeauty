@@ -797,3 +797,6 @@ Reels = generate cu AI, NU filmate de ea și (după exemplele ei din 26–28.10)
 - Ritm: 4 postări principale pe săptămână, țintă, nu obligație (înlocuiește «7 pe săptămână»). Reels și Stories se propun în plan ca format; fără «Reels rare». Mixul 80/20 beauty/personal e de reconfirmat (punctul 17 din audit).
 - Prioritățile (Andreea): (1) vizualizări de la non-urmăritori; (2) femei interesate de beauty din România; (3) distribuiri și salvări; (4) vizitatori profil → urmăritori; (5) comunitate care participă la discuții. Aplicat în profil §3, `prompts/director_marketing.md`, `director-marketing.md`.
 - Pilon scos din agenți, prompturi și `content_strategy.md` (D1–D4, E1–E7); Reels fără avatar/ElevenLabs (A1–A9, B1–B11).
+
+## 2026-11-14 — Scene cu produse, swatch-uri și aplicare, generate cu AI (Andreea: «voi nu puteți să creați prompturi cu swatch-uri?», «o poză cu mine aplicând un blush», «aprob I1»)
+Fotografiile reale din strategia 14.11 se acoperă cu imagini generate din pozele reale de referință; Andreea nu face poze noi. Permis: texturi, ambalaj, swatch-uri, scene de aplicare cu fața ei. Nu se prezintă ca dovadă/rezultat real. Aplicat în `context/reguli_imagini.md` §1.
