@@ -16,10 +16,10 @@ Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md
 - Reels = colaj ChatGPT + video Gemini/CapCut AI, fără avatar/ElevenLabs. Imagini cu produse reale și la EDUCAȚIONAL; scene de aplicare/swatch-uri cu AI permise (nu ca dovadă). Fața ei: trăsături fidele, restul variază. Paletă flexibilă.
 - Postări personale: ocazional, în Beauty Diaries, fără 80/20. Studio: aprobat odată cu planul, 1–2/săptămână. Comentarii pe alte conturi: doar idee în strategie. TikTok rămâne.
 - Curățenie: dubluri (Terminologie, Dezvoltarea observațiilor, Pasul 0, cifre caption) mutate la locul unic; texte moarte și regula întrebării șterse; reguli «propuse» confirmate/retrase; ordinea de citire și de conflict puse pe `abordare-noua/`.
-- Auditul Etapa 3 (33 puncte): toate tratate. `auditor-reguli` a rulat de 3 ori pe 14–15.11 (lot aliniere, lot 2, complet); 9 + 9 puncte aplicate cu aprobarea ei. Raportul complet (`audit/2026-11-15-audit-reguli-complet.md`): 17 puncte noi + 7 decizii ale ei, în curs de tratat pe rând. Swatch real făcut de ea (Rhode bronzer, nuanțe amestecate): `knowledge/poze/swatch-magazin/`; dacă devine postare decide directorul.
+- Auditul Etapa 3 (33 puncte): toate tratate. `auditor-reguli` a rulat de 3 ori pe 14–15.11 (lot aliniere, lot 2, complet); 9 + 9 puncte aplicate cu aprobarea ei. Raportul complet (`audit/2026-11-15-audit-reguli-complet.md`): 17 puncte + 7 decizii ale ei, TOATE tratate și aplicate cu aprobarea ei pe texte exacte (jurnal: `context/preferinte.md`, 15.11). Brief-ul Studio mutat în `context/abordare-noua/06-brief-seria-studio.md`. Swatch real făcut de ea (Rhode bronzer, nuanțe amestecate): `knowledge/poze/swatch-magazin/`; dacă devine postare decide directorul.
 
 ## Așteaptă de la Andreea
-- Decizii din raportul complet al auditorului: rubrica fără brief, Studio în pauză, cota «o postare cu O poză», titluri-etichetă, brief-ul Studio din `knowledge/examples/`, hashtag-uri, swatch real postat sau nu.
+- Un al patrulea audit pe lot (doar dacă spune ea), ca să confirme că rămășițele s-au închis.
 - Imaginile pentru Studio 1 Dr. PAWPAW (le generează ea din prompturile `-PENTRU-ANDREEA.md`); apoi verificare mărită și postare.
 - La reluarea planului: pauza e activă; planul 16–22.11 e aprobat, dar pus pe pauză.
 - `outputs/rapoarte/2026-11-14-audit-reset-sistem.md` (raport vechi): șters doar cu OK-ul ei.
