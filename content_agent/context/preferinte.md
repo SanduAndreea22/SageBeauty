@@ -938,3 +938,6 @@ Din corpul istoric al `plan_continut.md` rămân active doar «personale fără 
 
 ## 2026-11-15 — Mici divergențe (Andreea: «aprob AF1–AF3, AF4 da»; auditor lot 2, pct. 9)
 Profil r.3: `abordare-noua/` câștigă și peste profil. `REGULI-COMUNE.md` r.38: virgulă dublă corectată. `agent-reels.md`: regulile duplicate 5 și 6 șterse (hook în regula 1, durata în regula 4), regulile renumerotate. `haine_folosite.md`: rândurile 09.11 și 13.11 mutate în tabel.
+
+## 2026-11-15 — Deciziile din auditul complet (Andreea, în răspuns la cele 7 întrebări)
+1. Swatch real postat sau doar referință: «Cum vreți voi» (decide echipa/directorul). 2. «Fără procente fixe» (cota «cel puțin o postare cu O poză pe săptămână» nu se mai aplică). 3. «Studio intră în postările din plan». 4. Rubrica fără brief: «Nu știu». 5. Titluri-etichetă («SPF-ul.», «Primerul.»): «Se acceptă». 6. Brief-ul Studio din `knowledge/examples/`: «Cum vreți voi». 7. Hashtag-uri: «orice hashtag, dar să aibă legătură cu contul».
