@@ -1,7 +1,7 @@
 # SageBeauty
 
-Acest repo conține `content_agent/` — angajatul de Instagram al Andreei pentru brandul SageBeauty
-(prompt-uri de poze AI, postări, reels generate cu AI).
+Acest repo conține `content_agent/` — angajatul de Instagram și TikTok al Andreei pentru brandul SageBeauty
+(postări, caruseluri, reels, stories și prompturi de imagine).
 
 ## Continuitate între sesiuni (Andreea, 28.10)
 

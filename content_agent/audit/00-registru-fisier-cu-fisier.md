@@ -9,7 +9,7 @@ Evidență ținută de orchestrator. Un singur fișier pe rând: auditor → rap
 | 1 | `content_agent/GRESELI-CARE-NU-SE-REPETA.md` | aplicat | `audit/fisier-01-GRESELI-CARE-NU-SE-REPETA.md` | 15.11 (AQ1–AQ9, D1, D2) |
 | 2 | `content_agent/REGULI-COMUNE.md` | aplicat | `audit/fisier-02-REGULI-COMUNE.md` | 15.11 (AR1–AR5, D1–D4) |
 | 3 | `content_agent/CLAUDE.md` | aplicat | `audit/fisier-03-content-agent-CLAUDE.md` | 15.11 (AS1–AS7, D1–D3) |
-| 4 | `CLAUDE.md` | raport primit | `audit/fisier-04-CLAUDE-radacina.md` | — |
+| 4 | `CLAUDE.md` | aplicat | `audit/fisier-04-CLAUDE-radacina.md` | 15.11 (pct. 1 B, 2, 3, 4 neutră) |
 | 5 | `content_agent/context/tone_of_voice.md` | de verificat | — | — |
 | 6 | `content_agent/context/reguli_imagini.md` | de verificat | — | — |
 | 7 | `content_agent/context/identitate_vizuala.md` | de verificat | — | — |
