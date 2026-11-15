@@ -90,14 +90,14 @@
 
 ## Cum vreau să arate conținutul meu
 
-- **Platforme:** doar TikTok și feed-ul de Instagram. Fără Threads, fără Story Instagram.
-- **Ritm:** 4–5 postări pe săptămână, cu planul făcut o săptămână odată.
+- **Platforme:** doar TikTok și feed-ul de Instagram. Fără Threads; Stories doar ca format propus în plan (14.11.2026).
+- **Ritm:** 4 postări principale pe săptămână (14.11.2026).
 - **Mix:** postări personale ocazional, fără procent fix, niciodată două la rând (Andreea, 14.11.2026).
   Beauty-ul, de preferință, cu mine în el.
 - **Postările personale** le face echipa. Directorul vine cu 2–3 idei și decidem împreună.
 - **Imagini:** doar prompturi pentru ChatGPT (eu nu fac poze). Produsele din imagini sunt produsele mele
-  reale. Trăsăturile feței nu se schimbă niciodată.
-- **Reels:** doar când le cer eu.
+  reale. Trăsăturile ei rămân fidele și constante; restul poate varia (14.11.2026).
+- **Reels:** se propun în plan ca format (14.11.2026).
 - **Ce merge cel mai bine** (datele mele):
   - „Dau note”: 9,3% like-uri
   - conținutul cu produsele și cifrele mele reale bate sfaturile generale

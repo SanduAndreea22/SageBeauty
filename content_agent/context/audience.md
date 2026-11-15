@@ -28,7 +28,7 @@
 
 - Pareri sincere, nesponsorizate — vin din cutii de abonament sau cumparaturi proprii, nu colaborari platite (pe viitor si pachete PR — declarate clar, obiectivul din `brand.md`).
 - Detalii concrete, nu generalitati vagi (textura, cat tine, cum se aseaza).
-- Poze cu impact vizual puternic ("wow") si carusele educationale clare — acestea sunt formatele principale de continut, nu reels-urile; subiectele si prioritatea vin din profil (2026-10-06): review-uri/note, makeup nou, comparatii, calendare/box-uri.
+- Poze cu impact vizual puternic ("wow") si carusele educationale clare; subiectele si prioritatea vin din profil (2026-10-06): review-uri/note, makeup nou, comparatii, calendare/box-uri.
 
 ## Ce NU vor sa vada
 

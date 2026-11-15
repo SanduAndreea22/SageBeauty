@@ -1,6 +1,6 @@
 # Ton de voce — SageBeauty
 
-Regulile de aici vin direct din brief-ul initial al Andreei pentru agentii de continut si se aplica la toate cele 3 tipuri de continut (poza, postare, reel).
+Regulile de aici vin direct din brief-ul initial al Andreei pentru agentii de continut si se aplica la toate formatele (poza, postare, reel, carusel, stories).
 
 ## Vocea de baza
 
@@ -28,7 +28,7 @@ Regulile de aici vin direct din brief-ul initial al Andreei pentru agentii de co
 
 - **Poza (prompt AI):** tonul se traduce in alegerea de stil (autentic / editorial / lifestyle) — vezi `prompts/instagram_photo_prompt.md`.
 - **Postare:** intrebarea (daca brief-ul o cere) trebuie sa fie specifica situatiei, nu genericul "ce parere aveti?".
-- **Reels:** scriptul de voiceover trebuie sa sune natural rostit cu voce tare (ritm de vorbire reala), nu ca un text scris pentru citit din ochi.
+- **Reels:** textele din prompturi (scene, caption) sunt scrise natural, cum ai vorbi.
 
 ## Caption IG — regula unica (Andreea, 2026-10-01; reunita 2026-10-06)
 Singurul loc unde e scrisa lungimea caption-ului; celelalte fisiere trimit aici.

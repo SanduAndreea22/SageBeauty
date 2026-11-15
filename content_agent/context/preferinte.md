@@ -878,3 +878,6 @@ Studio 1–2 caruseluri/săptămână (`orchestrator.md`, `director_marketing.md
 
 ## 2026-11-15 — Primul swatch real, făcut de ea în magazin (Andreea: «Am făcut primul swatch în magazin»)
 Poza salvată în `knowledge/poze/swatch-magazin/` (README cu tabel; produsul și nuanța `[DE CONFIRMAT]`). Folosibilă ca referință reală la swatch-uri (`reguli_imagini.md` §1).
+
+## 2026-11-15 — Rămășițe vechi curățate (Andreea: «aprob PP1, PP3–PP6, PP8»)
+Aliniate la 14.11: `knowledge/profilul_meu.md` (Stories în plan, ritm 4, fața, Reels în plan), `audience.md`, `brand.md`, `tone_of_voice.md` (reels fără voiceover), `auditor-copywriting.md`, `verificare.md` (testul «coperta cu fața ei» șters). Rămân: PP2 (`content_strategy.md`), PP7 (TikTok video, întrebare deschisă), PP9 (profil §9, propoziție dublată).

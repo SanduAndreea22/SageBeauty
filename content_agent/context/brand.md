@@ -71,7 +71,7 @@ Nespecificat — nu e relevant pentru continut deocamdata.
 - **TikTok (@andreea.sandu22)** — bio (link-urile nu sunt inca disponibile pe TikTok):
   > Machiaj testat pe bune, fără sponsorizări 💄 Drumuri și gânduri
   > IG: andreea.sandu22
-- **Repere Instagram:** ~~Note · Despre mine · Cutii · Glow Diary~~ — reperele se fac din Story-uri, iar ea nu posteaza Story; **propunere: inlocuite de 3 postari fixate** (planul de crestere IG din 2026-09-29); postarile fixate: inca nedecise (`preferinte.md`).
+- **Repere Instagram:** ~~Note · Despre mine · Cutii · Glow Diary~~ — **propunere: inlocuite de 3 postari fixate** (planul de crestere IG din 2026-09-29); postarile fixate: inca nedecise (`preferinte.md`).
 
 ## Biografie (aleasa de Andreea, 2026-09-25) — inlocuita de bio-ul de mai sus
 

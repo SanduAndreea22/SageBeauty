@@ -194,7 +194,6 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 - [ ] Fraza de trimitere: optionala (E7, 2026-10-13; `tone_of_voice.md`, „Caption IG”); la caption-urile deja aprobate ramane la final.
 - [ ] Exista alt text pentru fiecare imagine/slide.
 - [ ] **Niciun comentariu fixat** pe TikTok *(Andreea, 2026-09-30: „nu vreau comentarii de fixat”)*; trimiterea la IG doar în bio și caption.
-- [ ] *(test in curs, nu regula confirmata — profil/Andreea 2026-10-06; recomandare, nu motiv de respingere)* Coperta cu fata ei are prioritate la ce se posteaza pe IG. Devine regula doar cand exista date si decide Andreea.
 
 ## 5d. Dupa publicare (amintire pentru Andreea)
 
