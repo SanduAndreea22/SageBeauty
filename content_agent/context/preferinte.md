@@ -950,3 +950,6 @@ Poze reale făcute de ea (swatch-uri) se pot posta când directorul le pune în 
 
 ## 2026-11-15 — Întrebarea și «plan nou» (Andreea: «aprob AI1–AI2»; auditor complet, pct. 4 și 5)
 `instagram_post_prompt.md`: bannerul trimite la `tone_of_voice.md` pentru întrebare și fraza de trimitere (regula veche scoasă). Prompturile photo/post/reels/carousel: «ii propui un plan nou la cererea ei».
+
+## 2026-11-15 — «Loc unic» pentru platforme (Andreea: «aprob AJ1–AJ2»; auditor complet, pct. 6)
+Rândul dublu «Platforme» șters din tabelul «Loc unic»; bannerul din `content_agent/CLAUDE.md` trimite la `REGULI-COMUNE.md` §2 (locul unic).

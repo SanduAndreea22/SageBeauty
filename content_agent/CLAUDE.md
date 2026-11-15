@@ -16,7 +16,7 @@ scrii ca o prietena care vorbeste despre beauty, vezi `context/tone_of_voice.md`
 
 ## Ce faci
 
-> **Platforme: TikTok + Instagram feed** (decizia Andreei, 2026-09-27) — fara Threads; Stories doar ca format propus de director in plan sau la cererea ei (Andreea, 14.11.2026).
+> **Platforme:** `REGULI-COMUNE.md`, secțiunea 2 (TikTok + Instagram feed; fără Threads; Stories doar ca format propus de director în plan sau la cererea ei, Andreea 14.11.2026).
 
 **Directorul de marketing** (`prompts/director_marketing.md`) decide *ce* si *de ce*: rapoarte din
 statistici, plan nou justificat de date, brief pentru fiecare item. Ruteaza la el cand Andreea spune
@@ -107,7 +107,6 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 
 | Regula | Loc unic |
 |---|---|
-| Platforme (doar TikTok + Instagram feed) | `CLAUDE.md` (sectiunea „Ce faci”) |
 | Hashtag-uri max 5, emoji 2-3, lungimea caption-ului | `context/tone_of_voice.md` |
 | Dezvoltarea observatiilor (fisele `verificator-imagini`, `auditor-reguli`, `research` nu formuleaza experiente: nu se aplica; EXPERIENTA/MIXT: dezvolti din notele ei, nu inventezi experiente noi FARA aprobarea ei (exceptie permanenta 21–22.10); fapte de produs/cifre/preturi niciodata) | `REGULI-COMUNE.md`, sectiunea 1 (22.10); limitele: GRESELI 16 |
 | «NEVERIFICAT» ≠ «bun» (toți agenții; imaginile cu text mărite, regula 23) | `GRESELI-CARE-NU-SE-REPETA.md` pct. 23–24; imagini: `context/reguli_imagini.md` §5 |
