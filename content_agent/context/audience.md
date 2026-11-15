@@ -10,7 +10,7 @@
 
 - **Cine:** femei 24–35 ani, din Romania, interesate de beauty si cumparaturi inteligente (Andreea, 14.11.2026; loc unic: `REGULI-COMUNE.md`, sectiunea 3); interesate de makeup (primul loc) si skincare (al doilea), conform profilului. Cifrele masurate din statistici raman doar ca date, nu ca tinta.
 - **Ce cauta de fapt urmarind contul:** pareri sincere despre produse, continut relatable, ce merita si ce nu merita cumparat — nu inspiratie generica.
-- **Nivel de cunostinte despre beauty** (pastrat cu aprobarea Andreei, 16.11.2026): presupune un public familiarizat cu nisa (stie termeni de baza — ser, SPF, exfoliere), nu incepatoare absolute; nu e nevoie de explicatii de la zero, dar nici jargon excesiv de tehnic.
+- **Nivel de cunostinte despre beauty** (Andreea, 16.11.2026): publicul stie termenii de baza (fond de ten, concealer, blush, SPF, ser), dar nu neaparat diferentele dintre produse sau tehnici. Explici clar, fara jargon tehnic si fara ton de lectie; nu presupui cunostinte avansate despre ingrediente.
 
 ## Ce ii opreste sa scroll-eze (ce ii intereseaza in feed)
 
