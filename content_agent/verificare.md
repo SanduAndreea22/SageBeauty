@@ -8,14 +8,14 @@
 La final, in livrare, scrii lista frazelor la persoana I cu sursa fiecareia (la EXPERIENTA/MIXT; sursa unei opinii dezvoltate = nota ei din `knowledge/`; la EDUCATIONAL nu exista fraze despre experienta ei, deci lista e goala; E8, 2026-10-13), apoi linia `Verificare: ✅ toate punctele` (✅ doar daca nu a ramas nimic NEVERIFICAT; altfel enumeri ce a ramas) — sau, daca ceva nu se
 poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din nota ta, fara marcaj”; doar la EXPERIENTA/MIXT).
 
-> **Din 2026-09-27: TikTok + Instagram feed** (decizia Andreei). §5d = "verifica dupa postare ca descrierea a aparut pe TikTok si pe Instagram".
+> Platforme: `REGULI-COMUNE.md`, secțiunea 2 (loc unic). §5d = "verifica dupa postare ca descrierea a aparut pe TikTok si pe Instagram".
 
 ## 0. Tip de conținut și surse (Andreea, 2026-10-13) — se verifică PRIMUL
 > Tip nou STUDIO (12.11): `CLAUDE.md`, «Selecția informațiilor», punctul 7; reguli: `prompts/studio_campanie.md`.
 - [ ] **Excepția permanentă 21–22.10 (Andreea):** o experiență/recenzie/părere/moment nespus de ea e valid DOAR propus (marcat `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` până la aprobare) și aprobat explicit de ea, notat în Fișa de surse («experiență propusă, aprobată de Andreea, <data>») și în `preferinte.md`; după aprobare marcajul dispare (marcaj rămas în textul final = defect); fără aprobare = defect. Interzise și cu aprobare: prețuri, produse, ce conține produsul, cifre, afirmații medicale, păreri ale altora; la EDUCAȚIONAL nimic inventat. Locul unic: `content_agent/REGULI-COMUNE.md`, sectiunea 1.
 
-- [ ] Există „Fișa de surse” la începutul fișierului: `TIP` / `SURSE FOLOSITE (cu rol)` / `SURSE EXCLUSE`.
-- [ ] Tipul e corect pentru cerere (EXPERIENȚĂ / EDUCAȚIONAL / MIXT); dacă era neclar, s-a cerut clarificare.
+- [ ] Există „Fișa de surse” la începutul fișierului: `TIP` / `RUBRICA` (una din cele 5, numele exact din `context/abordare-noua/02-rubrici-editoriale.md`; la Studio o propune `creative-director`) / `SURSE FOLOSITE (cu rol)` / `SURSE EXCLUSE`.
+- [ ] Tipul e corect pentru cerere (EXPERIENȚĂ / EDUCAȚIONAL / MIXT / STUDIO); dacă era neclar, s-a cerut clarificare.
 - [ ] **Recenzie / experiență:** sursa principală = notele ei; opiniile sunt dezvoltate din ele, fără concluzii sau experiențe neexprimate de ea (excepție permanentă 21–22.10: o experiență nespusă de ea e doar PROPUSĂ și aprobată; `content_agent/REGULI-COMUNE.md`, sectiunea 1).
 - [ ] **Educațional:** conținutul pornește de la temă, obiectiv și cerințe; informațiile sunt cunoștințe generale acceptate sau [F] cu sursă (`research`). **Nu apar notele/părerile ei** (note, păreri, „eu folosesc…”) decât dacă brief-ul le cere explicit. **„Fără «eu»” (A14, 2026-10-13) înseamnă: nu povestești experiențe, păreri, produse sau rezultate ale ei; formulele de adresare către public („Scrie-mi în comentarii”, „spune-mi”) sunt permise.**
 - [ ] Fiecare informație folosită are un rol clar în sarcina curentă; nu s-au combinat surse sau contexte diferite doar pentru că erau disponibile.
@@ -53,10 +53,10 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 - [ ] **Ziua 3** (curs Ziua 3, 01.10 — aprobat de Andreea, 2026-10-01): simptomul e separat de cauză; se spune rezultatul concret (real), nu doar caracteristica; finalul invită fără presiune („acum sau niciodată”, frică = pică); costul inacțiunii, dacă apare, e real și fără ton de frică.
 - [ ] **Funcția de încredere** (doar dacă brief-ul o are; curs 30.09, regulă aprobată: „fă reguli din toate”): întrebarea din brief (ce învață / ce proces vede / ce rezultat observă / ce înțelege despre ea) are răspuns clar în conținut.
 - [ ] **Valori** (curs 30.09, regulă aprobată: „fă reguli din toate”): poziție, nu atac (fără „cine face asta greșește”, fără atac la mărci/creatoare; review-ul negativ al unui produs este permis, cu argumente concrete din nota ei: produsul se critică, nu marca sau persoanele); opinia e dezvoltată din nota ei (fără experiențe noi neexprimate decât cele aprobate de ea, excepția permanentă 21–22.10); comparativul nu rușinează publicul.
-- [ ] **Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”; 22.10: Dovada ține de EDUCAȚIONAL, deci excepția experiențelor propuse nu se aplică și nimic nu se inventează; rezultatul real al altcuiva doar din mesaj real cu acord sau citat real cu URL de la `research`, atribuit): are punct de plecare, ce a aplicat, rezultat observabil și perioadă — toate reale, din notele ei (nu inventate); fără laude vagi („recomand cu drag”, „mi-a plăcut foarte mult”) în locul faptelor; **nu se prezintă poze false drept dovadă/rezultat real** (înainte/după, „pielea mea după o lună”, rezultate de vânzări, recenzii/testimoniale de la clienți inventate sau poze false cu ele) — clarificat de Andreea 30.09: regula din curs privește dovada falsă, NU imaginile AI de stil/atmosferă cu ea (acelea sunt ok, **fără mențiune „ilustrație AI”** în postare sau alt text); rezultatul altcuiva doar din mesaj real, cu acord.
+- [ ] **Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”; 22.10: la EDUCAȚIONAL excepția experiențelor propuse nu se aplică, dovada vine doar din fapte publice cu sursă de la `research`, nu din notele ei, și nimic nu se inventează; rezultatul real al altcuiva doar din mesaj real cu acord sau citat real cu URL de la `research`, atribuit): are punct de plecare, ce a aplicat, rezultat observabil și perioadă — toate reale, din sursele permise tipului (EXPERIENȚĂ/MIXT: notele ei; EDUCAȚIONAL: Fișa de surse și raportul `research`), nu inventate; fără laude vagi („recomand cu drag”, „mi-a plăcut foarte mult”) în locul faptelor; **nu se prezintă poze false drept dovadă/rezultat real** (înainte/după, „pielea mea după o lună”, rezultate de vânzări, recenzii/testimoniale de la clienți inventate sau poze false cu ele) — clarificat de Andreea 30.09: regula din curs privește dovada falsă, NU imaginile AI de stil/atmosferă cu ea (acelea sunt ok, **fără mențiune „ilustrație AI”** în postare sau alt text); rezultatul altcuiva doar din mesaj real, cu acord.
 - [ ] **Culise** (curs 30.09, regulă aprobată: „fă reguli din toate”): are context (nu „cafea și laptop”); Momentul → Decizia → Criteriul → Legătura; momentul și decizia sunt reale, din ce a spus ea. Postarea personală are sens doar din cuvintele ei.
 - [ ] **Hook:** insight-ul emoțional nu e o trăire inventată a ei; tipul Transformare doar cu înainte/după real; coperta de tip pattern interrupt e legată direct de mesaj.
-- [ ] **Caption IG = regula unica din `tone_of_voice.md` („Caption IG”)**: lungimea, intrebarea (locul il alege brief-ul), fraza de trimitere, hashtag-urile si emoji: doar acolo, fara cifre repetate aici; hook-ul este pe imagini; fără liste de produse/nuanțe în caption (rămân în alt text și pe slide-uri). Caption-urile deja aprobate pentru 02.10, 03.10 și 05.10 rămân neschimbate. *(Înainte: 3-5 propoziții cu întrebare specifică.)*
+- [ ] **Caption IG = regula unica din `tone_of_voice.md` („Caption IG”)**: lungimea, intrebarea (locul il alege brief-ul), fraza de trimitere, hashtag-urile si emoji: doar acolo, fara cifre repetate aici; hook-ul este pe imagini; fără liste de produse/nuanțe în caption (rămân în alt text și pe slide-uri). Caption-urile deja aprobate pentru 02.10, 03.10 și 05.10 rămân neschimbate.
 - [ ] **Hashtag-uri și emoji:** limitele din `tone_of_voice.md` („Caption IG”).
 - [ ] Fara clisee goale ("glow up", "self-care", "in lumea de azi"), fara ton de reclama.
 - [ ] Diacritice corecte in tot textul care apare pe imagini.
@@ -68,14 +68,14 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 
 - [ ] **Firul:** coperta poate anunta CATE sunt ("5 greseli"), nu CE urmeaza; acelasi cuvant pe tot setul;
       rezumatul are titlu; intrebarea (daca brief-ul o pune) numeste exact la ce raspunzi. Test de intelegere: coperta + ultimul
-      slide se inteleg singure si promit acelasi lucru; ultimul slide incheie firesc (concluzie, verdict sau intrebare, dupa brief). *(2026-09-23: "Care dintre ele e a ta?" — neclar.)*
+      slide se inteleg singure si promit acelasi lucru; ultimul slide incheie firesc (concluzie, verdict sau intrebare, dupa brief).
 - [ ] **Retentie (Andreea, 2026-10-11):** caruselul e atat de interesant (prin continut) incat cineva vrea sa vada toate pozele; slide-ul 2 da un raspuns util complet. **Fara „Urmeaza…” pe imagini.** Intrebarea: locul il alege brief-ul (14.11.2026); auditorul verifica doar ca respecta brief-ul (`context/tone_of_voice.md`, «Intrebarea finala si fraza de trimitere»).
 - [ ] **Numarul de slide-uri corespunde brief-ului si fiecare slide spune ceva** (fara minim/maxim fixat; Andreea, 14.11.2026; `prompts/instagram_carousel_prompt.md`, «Structura»).
 - [ ] Fiecare slide are o imagine reala (fata, piele, produs, textura, mana) — niciun slide cu
-      iconita pe fundal plat. *(2026-09-23: v1 "nu e asa wow".)*
-- [ ] **Re-hook** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): un slide din mijloc redeschide curiozitatea prin conținut (surpriză, contrast), nu prin anunț scris; ultimul slide spune următorul pas (o acțiune).
+      iconita pe fundal plat.
+- [ ] **Re-hook** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): un slide din mijloc redeschide curiozitatea prin conținut (surpriză, contrast), nu prin anunț scris; ultimul slide încheie firesc (vezi punctul despre ultimul slide; acțiunea, dacă brief-ul o pune).
 - [ ] Compozitii diferite, nu acelasi tip de doua ori la rand; un slide gresit vs corect doar unde se potriveste ideii (A5, 2026-10-13).
-- [ ] Obiectele-subiect au forme diferite (nu doua "picaturi"). *(2026-09-23.)*
+- [ ] Obiectele-subiect au forme diferite (nu doua "picaturi").
 - [ ] Fiecare prompt de imagine: "o singura imagine, nu colaj", 4:5, realism, "nu schimba
       trasaturile fetei" cand apare fata.
 
@@ -164,19 +164,19 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 
 ## 4. Poza / portret
 
-- [ ] 4:5 pentru feed (9:16 doar la Stories/Reels). *(2026-09-22.)*
-- [ ] Textura reala a pielii ceruta explicit — nu "piele impecabila". *(2026-09-22.)*
+- [ ] 4:5 pentru feed (9:16 doar la Stories/Reels).
+- [ ] Textura reala a pielii ceruta explicit — nu "piele impecabila".
 - [ ] Haina: vezi punctul cu registrul `context/haine_folosite.md` (articol si culoare nerepetate); machiajul difera de ultimele 2-3 poze din log (exceptie: produsul subiect).
-      *(2026-09-22: roz + nude la fiecare poza.)*
+
 - [ ] Machiajul porneste de la `knowledge/profil_frumusete.md`, fara eyeliner grafic.
 
 - [ ] La produse reale: promptul interzice explicit orice alt cod/text pe ambalaj in afara celor din poza incarcata.
-      *(2026-09-24: "120C" inventat de ChatGPT pe Rare Beauty.)*
+
 - [ ] **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`, cu poza
-      de referinta) — niciun produs cosmetic generic fara brand; lipseste din lista ei → alegi alt produs sau alt unghi (fara sa o intrebi); e in lista ei, dar lipseste poza → se cere poza de la Andreea sau itemul se muta (`reguli_imagini.md`). *(2026-09-25.)* **Se aplica la orice tip, inclusiv EDUCATIONAL (Andreea, 12.11/14.11: `context/reguli_imagini.md`, regula pentru EDUCATIONAL); parerile ei personale nu intra in text la EDUCATIONAL.**
+      de referinta) — niciun produs cosmetic generic fara brand; lipseste din lista ei → alegi alt produs sau alt unghi (fara sa o intrebi); e in lista ei, dar lipseste poza → se cere poza de la Andreea sau itemul se muta (`reguli_imagini.md`). **Se aplica la orice tip, inclusiv EDUCATIONAL (Andreea, 12.11/14.11: `context/reguli_imagini.md`, regula pentru EDUCATIONAL); parerile ei personale nu intra in text la EDUCATIONAL.**
 - [ ] **Fiecare imagine cu produse e un prompt complet pentru ChatGPT** (exceptie: poza reala fara produs, loc/moment, ex. Kong — `reguli_imagini.md` §1) — niciun `[POZA MEA]`, nicio cerere ca
-      Andreea sa fotografieze ceva. *(2026-09-24: "vreau prompturi pentru ChatGPT, nu fac eu nimic".)*
-      *(Varianta B — poze reale cu text în editorul nativ — a fost cerută 30.09, apoi respinsă de Andreea 04.10: poza reală nu se mai propune. Metoda curentă: `context/reguli_imagini.md`.)*
+      Andreea sa fotografieze ceva.
+
 
 ## 5. Reel / Stories
 
@@ -185,32 +185,32 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 
 ## 5b. Varianta TikTok (carusel / postare)
 
-- [ ] Exista sectiunea "Varianta TikTok": titlu = scurt, într-o formulare diferită de coperta (nu o copiază; GRESELI 22, tone_of_voice.md), caption 1-2 propozitii, 3-5 hashtag-uri,
+- [ ] Exista sectiunea "Varianta TikTok": titlu = scurt, într-o formulare diferită de coperta (nu o copiază; GRESELI 22, tone_of_voice.md), caption si hashtag-uri dupa `tone_of_voice.md`,
       melodie propusă marcată `[DE APROBAT]` (titlu + artist; existența o verifică Andreea în aplicație, `auditor-copywriting` controlează doar marcajul; alternativă: sunet original) — Andreea, 2026-09-30: „vreau și melodie”. Imaginile sunt aceleasi.
 
 ## 5b-IG. Crestere pe Instagram (plan aprobat 2026-09-29)
 
 - [ ] Prima fraza din caption-ul IG are cuvinte-cheie reale (ten gras; la EXPERIENTA/MIXT si produsele ei), in vocea ei, nu lista de cuvinte.
-- [ ] Fraza de trimitere: optionala (E7, 2026-10-13; `tone_of_voice.md`, „Caption IG”); la caption-urile deja aprobate ramane la final.
+- [ ] Fraza de trimitere: optionala (`tone_of_voice.md`, „Intrebarea finala si fraza de trimitere”); la caption-urile deja aprobate ramane la final.
 - [ ] Exista alt text pentru fiecare imagine/slide.
 - [ ] **Niciun comentariu fixat** pe TikTok *(Andreea, 2026-09-30: „nu vreau comentarii de fixat”)*; trimiterea la IG doar în bio și caption.
 
 ## 5d. Dupa publicare (amintire pentru Andreea)
 
 - [ ] In livrare, la final: "Verifica dupa postare ca descrierea a aparut pe fiecare platforma."
-      *(2026-09-25: caruselul cu fondul de ten a stat pe Instagram fara descriere.)*
+
 
 ## 6. Plan si evidenta
 
 - [ ] **Citirea orchestratorului ca un om care vede postarea prima oara** (Andreea, 2026-09-30): slide cu slide; constatarile ii sunt spuse Andreei la livrare; firul nu se leaga → inapoi la agent.
 
-- [ ] **`auditor-copywriting`, Partea A (orba), n-a gasit erori obiective de limba sau logica** inainte de livrare (13.11: a absorbit `editor`, care inlocuise `evaluator-romana` etapa 1 si `corector-logica`) — textele se inteleg
-      din prima si fiecare punct spune ceva nou. *(2026-09-26, cerut de Andreea dupa waterproof A si B.)*
+- [ ] **`auditor-copywriting`, Partea A (orba), n-a gasit erori obiective de limba sau logica** inainte de livrare — textele se inteleg
+      din prima si fiecare punct spune ceva nou.
 
-- [ ] *(in fluxul simplu, primul verificator dupa scriere, inaintea lui `auditor-copywriting`, 22.10; `CLAUDE.md`, sectiunea „Echipa ca agenti separati”)* **`verificator-fapte` a raspuns CORECT** (produse, nuante, numere, coerenta intre slide-uri/caption/alt text/TikTok, si fidelitatea fata de sursele permise tipului — FIDEL, 13.11) inainte de aviz.
+- [ ] *(in fluxul simplu, primul verificator dupa scriere, inaintea lui `auditor-copywriting`, 22.10; `CLAUDE.md`, sectiunea „Echipa ca agenti separati”)* **`verificator-fapte` a raspuns CORECT** (produse, nuante, numere, coerenta intre slide-uri/caption/alt text/TikTok, si fidelitatea fata de sursele permise tipului — FIDEL) inainte de aviz.
 - [ ] **`verificator-imagini`** a comparat imaginile generate cu pozele reale (cand exista imagini) inainte sa se spuna „bun”.
 
-- [ ] **`auditor-copywriting`, Partea B (controlul de reguli; 13.11: a absorbit `paznic-reguli`), ruleaza inainte ca Andreea sa vada continutul si da verdictul GATA.** *(2026-09-25: poza #5 si Stories B livrate fara verificator → review RESPINS dupa livrare.)*
+- [ ] **`auditor-copywriting`, Partea B (controlul de reguli), ruleaza inainte ca Andreea sa vada continutul si da verdictul GATA.**
 
 - [ ] Ideea vine din `context/plan_continut.md` (planul activ aprobat, cât timp nu e pe pauză; sau a dat-o Andreea explicit; sau vine din brief).
 - [ ] Dupa livrare: salvat in `outputs/`, rand in `outputs/log.md` cu **Status: draft** (+ «Sfaturi/idei spuse», 3–5 cuvinte-cheie, scrise de executant), item marcat "facut" in plan.
@@ -220,4 +220,4 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 
 ## Imagini generate (regulile complete: `context/reguli_imagini.md`)
 - [ ] Prompturile de imagine respecta metoda standard (`reguli_imagini.md` §2): produse din poza incarcata, aceeasi suprafata pe tot setul, „niciun alt cod/text pe ambalaje”.
-- [ ] Imaginile primite de la Andreea sunt comparate de `verificator-imagini` cu poza reala, produs cu produs, in doua trepte (scris mare / scris mic), cu textele decupate si marite (GRESELI 23), INAINTE ca orchestratorul sa spuna „bun” (§5). Poza reala nu se propune ca rezerva la slide-urile cu produse (poza reala fara produs: exceptie, `reguli_imagini.md` §1).
+- [ ] Imaginile primite de la Andreea sunt comparate de `verificator-imagini` cu poza reala, produs cu produs, in doua trepte (scris mare / scris mic), cu textele decupate si marite (GRESELI 23), INAINTE ca orchestratorul sa spuna „bun” (§5). Poza reala nu se propune ca rezerva la slide-urile cu produse (excepții: poza reală fără produs și pozele noi făcute de ea, aprobate în plan: `reguli_imagini.md` §1).

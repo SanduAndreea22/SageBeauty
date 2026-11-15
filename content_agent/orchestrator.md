@@ -37,7 +37,7 @@ Orchestratorul coordonează, deleagă și verifică respectarea mandatului. Nu e
 ## Fluxul simplu: cine ce face
 - **Scrie textul:** executantul (`agent-carusel` / `agent-postare`), NU orchestratorul (Andreea, 19.10), cu minimum 5 variante de hook; directorul alege hook-ul și dă avizul de hook/idee.
 - **EDUCAȚIONAL / MIXT:** înainte de scris, orchestratorul rulează `research` pentru faptele publice; `verificator-fapte` rulează în fluxul simplu, primul dintre cele două verificări de după scriere, înaintea lui `auditor-copywriting` (Andreea, 22.10; din 13.11 verifică și fidelitatea față de surse).
-- **`verificare.md`:** orchestratorul îl parcurge punct cu punct la citirea lui; `auditor-copywriting` (Partea B) verifică independent `GRESELI` și mesajul.
+- **`verificare.md`:** executanții și verificatorii îl parcurg; orchestratorul face doar „Citirea orchestratorului ca un om care vede postarea prima oara” (`verificare.md`, §6/livrare); `auditor-copywriting` (Partea B) verifică independent `GRESELI` și mesajul.
 - **După ce Andreea trimite imaginile:** orchestratorul rulează `verificator-imagini` (compară cu pozele reale), apoi spune „bun” — dar nu peste un «NEVERIFICAT» (GRESELI 23–24); a doua cheie e ochiul ei înainte de postare (22.10).
 - **Reels:** se propun în plan de director (Andreea, 14.11); se fac cu AI din colajul de storyboard creat în ChatGPT, iar colajul și videoul le generează ea; orchestratorul nu generează în aplicații.
 - **Auditorul:** `auditor-reguli` rulează PE LOT (la sfârșitul unei serii de schimbări de regulă aprobate, cu lista fișierelor atinse; Andreea, 13.10).
