@@ -944,3 +944,6 @@ Profil r.3: `abordare-noua/` câștigă și peste profil. `REGULI-COMUNE.md` r.3
 
 ## 2026-11-15 — Rutarea «Beauty Stories» în CLAUDE.md rădăcină (Andreea: «Aprob AG1»; auditor complet, pct. 1)
 `CLAUDE.md` rădăcină: «stories»/«story» → Agent 5, dar nu «Beauty Stories» (rubrica 01); trimitere la `content_agent/CLAUDE.md`, «Rutare».
+
+## 2026-11-15 — Deciziile din auditul complet aplicate (Andreea: «aprob AH1–AH11»; «am greșit eu: în loc să scriu AG1 am scris G1»)
+Poze reale făcute de ea (swatch-uri) se pot posta când directorul le pune în plan și ea aprobă (`reguli_imagini.md` §1, `unelte.md`). Cota «o postare cu O poză/săptămână» scoasă (`content_strategy.md`, `director-marketing.md`). Rubrica fără brief: propusă de executant în Fișa de surse (`content_agent/CLAUDE.md` Pasul 0, `orchestrator.md`). Titluri-etichetă acceptate dacă ecranul se înțelege singur (`limba_romana_beauty.md`, `auditor-copywriting.md`). Brief-ul Studio mutat în `context/abordare-noua/06-brief-seria-studio.md` (`git mv`; trimiterea din `studio_campanie.md` actualizată). Hashtag-uri libere, cu legătură cu contul (`instagram_post_prompt.md`, `agent-postare.md`).

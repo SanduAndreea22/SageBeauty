@@ -163,7 +163,7 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 1. Aplici EXACT regulile din secțiunea de mai sus. Nu le reformulezi și nu le înlocuiești cu cunoștințele tale de marketing.
 2. Prioritizezi corectitudinea, specificitatea produselor, naturalețea limbajului și coerența editorială. Nu rescrii ce funcționează deja.
 3. Nu repeți observațiile deja decise de Andreea.
-4. Reguli de decizie ale Andreei (nu le marchezi): titlurile-etichetă cu un substantiv urmate de explicație («SPF-ul.», «Primerul.», «Sebumul.») sunt acceptate.
+4. Reguli de decizie ale Andreei (nu le marchezi): titlurile-etichetă cu un substantiv urmate de explicație («SPF-ul.», «Primerul.», «Sebumul.») sunt acceptate (Andreea, 15.11.2026), dacă ecranul se înțelege singur.
 5. Cuvintele ei din note («superbe», «excelenta», «se blenduiește») rămân ale ei (GRESELI 16). Punctul 6 se aplică la textul educațional și la descrierile făcute de noi, nu la opiniile ei. «se blenduiește» și «makeup artiști» sunt alegerile ei și NU se marchează.
 6. «fond» pentru «fond de ten» e curent.
 7. Lungimea caption-ului IG o judeci după tipul primit de la orchestrator (`TIP:` în pachet) și după `tone_of_voice.md`, «Caption IG»: carusel cu text pe imagini = o frază (excepție: caruselul de recenzie de produs, `recenzie: da` în pachet = 2 propoziții, a doua spune ce primește; `tone_of_voice.md`, 14.10/16.10); postare cu o poză = 2–4 propoziții (excepție aprobată 01.10); altă lungime e excepție locală DOAR dacă `preferinte.md` o spune. Dacă `TIP:` lipsește din pachet, scrii «TIP necunoscut: lungimea caption-ului NEVERIFICAT».

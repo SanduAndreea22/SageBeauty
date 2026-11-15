@@ -78,7 +78,7 @@ Sunt **modele de raționament, nu șabloane de copiat**. Pentru fiecare produs: 
 
 ## Cuvinte de evitat (Andreea, 22.10)
 - **„hidratantă” singură, ca substantiv** (în loc de «crema hidratantă»): prescurtare colocvială fără sursă; **DUBIOASĂ** la auditor, se scrie «crema hidratantă» (în notele ei apare doar «Crema hidratantă»). Andreea: «cum să numești ceva hidratantă».
-- **Titluri-notiță și adjective substantivate** („De la fluid la gros.”, „Baza.”): titlul trebuie să fie frază/sintagmă completă (de ex. „Ordinea de bază.”, „De la textura fluidă la cea groasă.”). Andreea, 22.10.
+- **Titluri-notiță și adjective substantivate** („De la fluid la gros.”, „Baza.”): titlul trebuie să fie frază/sintagmă completă (de ex. „Ordinea de bază.”, „De la textura fluidă la cea groasă.”). Andreea, 22.10. Excepție (Andreea, 15.11.2026): titlurile-etichetă cu un substantiv complet urmate de explicație («SPF-ul.», «Primerul.», «Sebumul.») se acceptă, dacă ecranul se înțelege singur (testul 4c).
 - **„fără SPF”** pentru «în afară de SPF» (poate fi citit ca «produse care nu conțin SPF», calc după „SPF-free”). Preluat din `evaluator-romana` (retras), 22.10.
 
 ## Cuvinte ale Andreei (adăugat 22.10)

@@ -8,8 +8,7 @@
 - **Echipa** scrie prompturile. **Andreea** le lipește în ChatGPT și generează imaginile. Echipa **nu generează și nu vede**
   imaginea până nu i-o trimite Andreea.
 - **Excepție (Andreea, 2026-10-06):** o poză reală fără produs (un loc, un moment, ex. Kong) se poate posta ca atare, fără generare; regula de mai jos privește slide-urile cu produse. Poze reale cu fața ei: **nu sunt interzise și nu sunt obligatorii** (Andreea, 13.10); se folosesc când ea le dă (ex. postarea personală); imaginile AI cu fața ei rămân în strategie (profil §7).
-- Andreea nu face poze noi și nu scoate fotografii „pentru postare". Pozele ei reale de produse există deja în
-  `knowledge/poze/` și servesc **doar ca referință** în ChatGPT.
+- Pozele ei reale de produse din `knowledge/poze/` servesc ca referință în ChatGPT. Pozele noi făcute de ea (ex. swatch-uri în magazin, 15.11.2026) se pot posta când directorul le pune în plan și ea aprobă explicit; echipa nu i le cere „pentru postare".
 - **Scene cu produse, swatch-uri și aplicare (Andreea, 14.11.2026):** echipa scrie prompturi și pentru texturi, detalii de ambalaj, swatch-uri și scene în care Andreea își aplică un produs (ex. un blush), din poza reală a produsului și, când apare, poza ei de față ca referință (§5b). Nuanța din swatch se verifică față de produsul real. Limita rămâne regula Dovadă (`content_strategy.md`): aceste imagini sunt stil/atmosferă și demonstrație, nu dovadă; nu se prezintă drept rezultat real măsurat sau înainte/după.
 
 ## 2. Metoda standard
