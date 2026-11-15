@@ -902,3 +902,6 @@ Programul săptămânal din `abordare-noua/01` §8 (Luni: review, Marți: Story,
 
 ## 2026-11-15 — Procentele din 01 (Andreea: «La D2 nu trebuie neapărat respectat. Directorul decide»)
 Procentele din `abordare-noua/01` (piloni și formate) nu sunt obligatorii; directorul decide rubrica și formatul fiecărui item, fără procente fixe. Nu se schimbă nicio regulă activă (spun deja «fără procente fixe»). Alte decizii din același mesaj: D3 (prețul îl decide echipa: apare doar dacă l-a dat ea, nu pe imagine), D4 (Beauty Stories: aceeași aprobare ca la restul), D5 («personale doar sâmbăta/duminica» se aplică încă). Texte VV1–VV4 de aprobat.
+
+## 2026-11-15 — Personale doar Sa/Du și prețuri (Andreea: «aprob VV1–VV4»)
+Postările personale fără beauty: doar sâmbăta sau duminica (`content_strategy.md`, `director-marketing.md`); scoasă din lista regulilor inactive din bannerul `plan_continut.md`. Prețurile/bugetele apar doar dacă le-a dat ea; directorul decide per brief dacă intră în text, nu pe imagine (`director-marketing.md`, regula 30).
