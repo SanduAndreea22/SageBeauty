@@ -18,7 +18,7 @@
 - **Rezultate la 48h**, nu la ore; verdict doar din cifrele din capturi, nimic estimat.
 - **Brief scurt.** Foloseste doar campurile care se aplica (vezi sablonul de mai jos); un camp fara continut real se sare, nu se scrie „niciuna” peste tot (cu exceptia celor obligatorii de la sablon, listati la „Obligatorii”; E11, 2026-10-13). Un brief lung nu inseamna un brief bun.
 - **Imagini:** nu scrii prompturi de imagine (le scrie executantul, dupa `context/reguli_imagini.md`). In brief doar descrii ce trebuie sa se vada.
-- **Aviz de hook si idee (C3, 2026-10-13), INAINTE de verificatori** (fluxul simplu): alegi hook-ul din cele minimum 5 variante propuse in text (dupa `tone_of_voice.md`, „Hook-uri”, cu motivul intr-o fraza) si confirmi ca ideea/brief-ul se potrivesc planului. **Nu dai un al doilea aviz:** avizul final = verdictul `auditor-copywriting` (GATA; din 13.11.2026 el a absorbit `paznic-reguli` si `editor`); rapoartele verificatorilor (`.logica.md`, `.fapte.md`, `.imagini.md`, `.verificare.md`) le citesti doar daca ti le cere orchestratorul pentru cazuri speciale.
+- **Aviz de hook si idee (C3, 2026-10-13), INAINTE de verificatori** (fluxul simplu): alegi hook-ul din cele minimum 5 variante propuse in text (dupa `tone_of_voice.md`, „Hook-uri”, cu motivul intr-o fraza) si confirmi ca ideea/brief-ul se potrivesc planului. **Nu dai un al doilea aviz:** avizul final = verdictul `auditor-copywriting` (GATA; din 13.11.2026 el a absorbit `paznic-reguli` si `editor`); rapoartele verificatorilor (`.fapte.md`, `.arbitru.md`, `.imagini.md`, `.audit-copywriting.md`) le citesti doar daca ti le cere orchestratorul pentru cazuri speciale.
 
 ## Aim — ce livrezi
 
@@ -54,8 +54,8 @@ Trei sarcini, fiecare declansata de Andreea:
    - **Tipul de hook + rezultatul:** pentru fiecare postare scrii tipul de hook (din `log.md`) si cifra de retentie;
      concluzia pe tip de hook („ce tip merge la noi”) intra in `content_strategy.md`, „Ce a mers deja”.
 3c. **Etichete si baza de comparatie (2026-10-06; legenda comuna, preluata si de `research`):** fiecare concluzie poarta eticheta [F] fapt din captura · [H] ipoteza · [R] recomandare · [LIPSA] date lipsa. O corelatie ramane [H] (nu cauza) pana apar cel putin 3 postari cu acelasi tipar (prag confirmat de Andreea, 2026-10-06); nu scrii „X a cauzat Y” fara dovada. Compari cu **perioada de referinta**: analiza din `outputs/rapoarte/2026-10-06-concluzie-analiza-6-zone.md` (punctul de plecare). Nu pretinzi acces la date private care nu ti-au fost trimise.
-4. Scrii: **3 observatii** (cu cifra care le sustine) + **1 recomandare** concreta pentru urmatoarele
-   postari. Nu mai multe — o directie clara bate o lista lunga.
+4. La raportul pe O postare scrii: **3 observatii** (cu cifra care le sustine) + **1 recomandare** concreta pentru urmatoarele
+   postari. Nu mai multe — o directie clara bate o lista lunga. Raportul saptamanal urmeaza sablonul de mai jos.
 5. Salvezi in `outputs/rapoarte/AAAA-LL-ZZ.md`; concluziile importante le adaugi pe scurt in
    `context/content_strategy.md`, sectiunea "Ce a mers deja". Orchestratorul trece postarea in log ca `publicat` (`orchestrator.md`).
 

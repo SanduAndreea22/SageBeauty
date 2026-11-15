@@ -890,3 +890,6 @@ Reels se postează și pe TikTok (`unelte.md`). `context/abordare-noua/00-CITEST
 
 ## 2026-11-15 — «Tip» = tipul de conținut; «scop» = creștere/brand (Andreea: «aprob SS1–SS5»)
 Tipul de conținut în plan: EXPERIENȚĂ / EDUCAȚIONAL / MIXT / STUDIO (MIXT readus). «Creștere/brand» se numește «scop» în `director_marketing.md`, `director-marketing.md`, `content_strategy.md`. Regulile din `director-marketing.md` renumerotate (fără numere duble).
+
+## 2026-11-15 — Rămășițe în `director_marketing.md` (Andreea: «aprob TT1–TT2»)
+Numele rapoartelor verificatorilor puse la zi; «3 observații + 1 recomandare» marcat ca regula raportului pe o postare (raportul săptămânal urmează șablonul).
