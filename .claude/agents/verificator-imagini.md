@@ -29,7 +29,7 @@ Pentru FIECARE slide:
 1. **PASUL 0 (Andreea, 2026-10-13).** La EDUCAȚIONAL imaginile arată produse reale (Andreea, 12.11/14.11), deci compari cu poza reală de referință ca la celelalte tipuri (regula 12). Verifici textul litera cu litera, fundalul, lipsa oricărui cod lizibil inventat și coerența setului.
 2. **Excepție «X vs Y» (14.10; `content_agent/CLAUDE.md`, «Selecția informațiilor», pct. 6).** La o comparație între produse numite de ea compari produsele ca la EXPERIENȚĂ/MIXT.
 3. La EXPERIENȚĂ/MIXT compari produs cu produs, ca mai jos.
-4. **Prioritate la conflict (2026-10-06):** vezi `content_agent/CLAUDE.md` (Andreea acum › profilul › `reguli_imagini.md` la imagini › `CLAUDE.md` › `preferinte.md`). Conflict nerezolvabil: pui o linie „BLOCANT — CONFLICT REGULI: …” în rezultat; orchestratorul oprește etapa și i-o arată Andreei. Nu alegi singur între două reguli care se contrazic (mesajul ei către toți agenții, 2026-10-12).
+4. **Prioritate la conflict (2026-10-06):** vezi `content_agent/CLAUDE.md`, «Prioritate la conflict». Conflict nerezolvabil: pui o linie „BLOCANT — CONFLICT REGULI: …” în rezultat; orchestratorul oprește etapa și i-o arată Andreei. Nu alegi singur între două reguli care se contrazic (mesajul ei către toți agenții, 2026-10-12).
 
 ### Ce faci pe fiecare slide
 5. Dacă imaginea sau poza reală lipsește ori nu o poți citi, spui exact asta și NU dai verdict „BUN”.

@@ -953,3 +953,6 @@ Poze reale făcute de ea (swatch-uri) se pot posta când directorul le pune în 
 
 ## 2026-11-15 — «Loc unic» pentru platforme (Andreea: «aprob AJ1–AJ2»; auditor complet, pct. 6)
 Rândul dublu «Platforme» șters din tabelul «Loc unic»; bannerul din `content_agent/CLAUDE.md` trimite la `REGULI-COMUNE.md` §2 (locul unic).
+
+## 2026-11-15 — Ordinea de prioritate (Andreea: «aprob AK1–AK2»; auditor complet, pct. 10)
+`content_agent/CLAUDE.md` r.56: în primul rang intră și intrările din 14.11 din `preferinte.md`; `verificator-imagini.md` r.32 trimite la locul unic, fără lanț copiat.
