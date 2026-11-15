@@ -923,3 +923,6 @@ GRESELI primul, apoi `abordare-noua/00-CITESTE-ma.md`, apoi restul. Bannerele «
 
 ## 2026-11-15 — «Scop» în director + swatch-ul (Andreea: «aprob ZZ1–ZZ3»; «Swatch e o idee, nu înseamnă neapărat că vom scrie o postare. Directorul decide»)
 «Tip» → «scop» (creștere/brand) în `director_marketing.md` r.52, `director-marketing.md` r.38, `content_strategy.md` r.129 (auditor lot 2, pct. 4). Swatch-ul Rhode e doar o idee/material; dacă devine postare decide directorul, în plan. Întrebarea 3 din auditor (swatch real: doar referință sau și postat) rămâne la director, nu e regulă nouă.
+
+## 2026-11-15 — `orchestrator.md`: poza lipsă și mesajul către ea (Andreea: «aprob AB1–AB2»; auditor lot 2, pct. 5)
+Rd. 24: excepția «poza lipsă a unui produs real din lista ei» adăugată la întrebările permise. Rd. 20 (3a) aliniat la rd. 65: mesajul trimite la fișierul `-PENTRU-ANDREEA.md`, nu lipește prompturile decât la cerere.
