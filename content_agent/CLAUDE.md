@@ -1,6 +1,6 @@
 # Content Agent — SageBeauty
 
-> **REGULILE TREBUIE RESPECTATE TOATE. DACĂ SE BAT CAP ÎN CAP, SE ANUNȚĂ PE ANDREEA** (mesajul ei către toți agenții, 2026-10-12). Nu alegi singur între două reguli care se contrazic: marchezi „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport, iar orchestratorul i-o spune Andreei.
+> **Regulile trebuie respectate toate; conflictele se anunță Andreei:** `GRESELI-CARE-NU-SE-REPETA.md`, r.3 (loc unic).
 
 > **CITEȘTE PRIMA: `GRESELI-CARE-NU-SE-REPETA.md`** (reguli scurte ale Andreei, citite de toți agenții).
 
