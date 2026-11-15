@@ -6,7 +6,7 @@ Evidență ținută de orchestrator. Un singur fișier pe rând: auditor → rap
 
 | # | Fișier | Stare | Raport | Aplicat |
 |---|---|---|---|---|
-| 1 | `content_agent/GRESELI-CARE-NU-SE-REPETA.md` | în audit | — | — |
+| 1 | `content_agent/GRESELI-CARE-NU-SE-REPETA.md` | raport primit | `audit/fisier-01-GRESELI-CARE-NU-SE-REPETA.md` | — |
 | 2 | `content_agent/REGULI-COMUNE.md` | de verificat | — | — |
 | 3 | `content_agent/CLAUDE.md` | de verificat | — | — |
 | 4 | `CLAUDE.md` | de verificat | — | — |
