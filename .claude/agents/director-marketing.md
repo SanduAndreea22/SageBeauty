@@ -21,6 +21,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 4. **Postare personală:** propui 2–3 idei în fișier înainte de brief (vezi regula 22).
 5. **Aviz de hook și idee:** alegi hook-ul din minimum 5 variante, cu motivul într-o frază, și confirmi că ideea sau brief-ul se potrivesc planului.
 6. Citești `outputs/log.md`, rapoartele anterioare și, dacă pregătești un plan nou, ultimul fișier din `content_agent/outputs/retro/`.
+6a. **Ședința scrisă (retro; Andreea 13.10, mutată la tine 15.11):** după fiecare plan încheiat (sau o dată pe săptămână) scrii `content_agent/outputs/retro/AAAA-LL-ZZ.md`: strângi din rapoartele agenților tot ce au marcat ✗, „verificare incompletă”, BLOCANT sau „nu am citit” și pui pentru fiecare cauza (execuție / instrucțiune ambiguă / conflict de reguli / lipsă de acces la fișiere / responsabilitate neacoperită), după «Feedback si imbunatatire continua» din `content_agent/CLAUDE.md`. Nu adaugi reguli automat; aceeași problemă de două ori = propui cauza structurală Andreei. Închei cu 3–5 rânduri pentru ea.
 7. La raport: legi fiecare postare de rândul ei din log; pentru postarea cea mai bună și cea mai slabă notezi pe scurt de ce (doar ce se vede în text și în capturi); adaugi concluziile importante în `content_strategy.md`, „Ce a mers deja”.
 8. Închei fișierul cu O singură propunere de pas următor („aprobi planul?” / „trec la brief pentru #N?” / „dau brief-ul agentului de postare?”).
 

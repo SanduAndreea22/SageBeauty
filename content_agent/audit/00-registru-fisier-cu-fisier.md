@@ -16,7 +16,7 @@ Evidență ținută de orchestrator. Un singur fișier pe rând: auditor → rap
 | 8 | `content_agent/context/content_strategy.md` | de verificat | — | — |
 | 9 | `content_agent/context/limba_romana_beauty.md` | de verificat | — | — |
 | 10 | `content_agent/verificare.md` | de verificat | — | — |
-| 11 | `content_agent/orchestrator.md` | raport primit | `audit/fisier-11-orchestrator.md` | — |
+| 11 | `content_agent/orchestrator.md` | aplicat | `audit/fisier-11-orchestrator.md` | 15.11 (pct. 1–8; retro la director; derivate: ecrane și PENTRU-ANDREEA exceptate) |
 | 12 | `content_agent/unelte.md` | de verificat | — | — |
 | 13 | `content_agent/context/instagram_brand_strategy_profile.md` | de verificat | — | — |
 | 14 | `content_agent/context/brand.md` | de verificat | — | — |
