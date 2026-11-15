@@ -138,6 +138,6 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 Salveaza promptul in `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul. In fisierul tau scrii la final linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» (22.10; ideile si sfaturile din acest continut, ca sa se poata compara cu ultimele 7 postari). Dupa aceea **orchestratorul** adauga randul in `content_agent/outputs/log.md` (Status: draft; tip: poza, categoria din `content_strategy.md`, ideea centrala, calea fisierului). Daca ideea a venit din `plan_continut.md`, orchestratorul marcheaza itemul respectiv "facut" acolo.
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu un pas concret din plan (nu o intrebare de fapt catre Andreea) (Stories doar daca le cere Andreea; urmatorul item din plan). Nu mai multe optiuni, una.
+exemplu un pas concret (nu o intrebare de fapt catre Andreea; un item din plan doar cand planul nu e pe pauza; Stories doar daca itemul din plan sau Andreea le cere). Nu mai multe optiuni, una.
 
-Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat sau ceri un plan nou — vezi sectiunea de mai sus; A8, 2026-10-13): **[introdu ideea, sau lasa gol]**
+Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat, cat timp nu e pe pauza, sau ceri un plan nou la cererea ei — vezi sectiunea de mai sus; A8, 2026-10-13): **[introdu ideea, sau lasa gol]**

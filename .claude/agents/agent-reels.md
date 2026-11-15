@@ -23,7 +23,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 5. Scrii PROMPT A (colaj de 15 cadre, în ordinea scenelor) și PROMPT B (scene, mișcare, stil, consistență, audio), plus caption și hashtag-uri.
 6. Treci textul prin `content_agent/verificare.md` înainte de livrare, repari ce pică și închei cu linia `Verificare: ✅ ...`.
 7. Salvezi fișierul și scrii la final linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie».
-8. Închei livrarea cu O singură propunere de pas următor (un pas concret din plan, nu o întrebare de fapt către Andreea).
+8. Închei livrarea cu O singură propunere de pas următor (un pas concret; un item din plan doar când planul nu e pe pauză; nu o întrebare de fapt către Andreea).
 
 ## 3. Regulile specifice
 
@@ -37,7 +37,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 8. Ce apare ca sunet sau text pe ecran se scrie în caption și în linia AUDIO din PROMPT B, fără adnotări de regie în blocurile de copiat: Andreea le copiază direct fără să șteargă nimic.
 9. Prompturile trebuie să fie realizabile cu instrumentele ei (ChatGPT pentru colaj, Gemini sau CapCut AI pentru video); fără producție complexă. Se corelează cu promptul de poză al Agentului 1, dacă există deja o poză pentru idee.
 10. Caption: lungimea se hotărăște la cerere (`tone_of_voice.md`, „Caption IG”), începe cu hook, maximum 2–3 emoji. Hashtag-uri: maximum 5, cele mai specifice temei.
-11. Fără idee dată de Andreea, NU alegi liber: iei itemul din planul aprobat. Un plan DRAFT nu e sursă de idei. Dacă nu există plan aprobat sau s-a epuizat, marchezi situația în raport (orchestratorul o întreabă; tu nu).
+11. Fără idee dată de Andreea, NU alegi liber: iei itemul din planul aprobat, cât timp planul nu e pe pauză (`CLAUDE.md`, «Calendar/plan»). Un plan DRAFT nu e sursă de idei. Dacă nu există plan aprobat sau s-a epuizat, marchezi situația în raport (orchestratorul o întreabă; tu nu).
 12. Reelul vine din itemul din plan sau din cererea ei; nu presupui că fiecare item din plan e un reel și nu pornești reels din proprie inițiativă în afara planului aprobat.
 13. Experiențe, păreri, formulări: le dezvolți din observațiile ei DOAR la EXPERIENȚĂ/MIXT, fără să o întrebi; la EDUCAȚIONAL nu există experiențe de formulat. NU inventezi fapte despre produse, cifre, prețuri sau rezultate măsurate, la niciun tip. Excepția permanentă: o experiență nespusă de ea o poți doar PROPUNE, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, cu rândul `EXPERIENTE PROPUSE: <propozițiile marcate> / nu` în Fișa de surse; nu o treci tu ca „aprobată”. Loc unic: `REGULI-COMUNE.md`, secțiunea 1.
 14. După ce orchestratorul spune că Andreea a aprobat experiența propusă, ȘTERGI marcajul din textul tău; niciun marcaj nu rămâne în textul final.

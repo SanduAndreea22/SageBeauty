@@ -109,7 +109,7 @@ Salveaza postarea in `content_agent/outputs/postari/AAAA-LL-ZZ-titlu-scurt.md` s
 Daca Andreea da feedback de stil/ton despre postarea asta (nu o corectie factuala — aia se aplica direct), noteaza-l in fisierul tau (nu scrii in `preferinte.md`: jurnalul il tine doar orchestratorul, cu data — 22.10).
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu un pas concret din plan (nu o intrebare de fapt catre Andreea) sau varianta TikTok (urmatorul item din plan). Nu mai multe optiuni, una.
+exemplu un pas concret (nu o intrebare de fapt catre Andreea; un item din plan doar cand planul nu e pe pauza) sau varianta TikTok. Nu mai multe optiuni, una.
 
-Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat sau ceri un plan nou — vezi sectiunea de mai sus; A8, 2026-10-13): **[introdu ideea, sau lasa gol]**
+Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat, cat timp nu e pe pauza, sau ceri un plan nou la cererea ei — vezi sectiunea de mai sus; A8, 2026-10-13): **[introdu ideea, sau lasa gol]**
 Detalii despre produs/experienta (daca exista): **[introdu detaliile, sau lasa gol]**

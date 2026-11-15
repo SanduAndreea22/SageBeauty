@@ -161,4 +161,4 @@ Daca Andreea da feedback de stil/vizual despre caruselul asta, noteaza-l in fisi
 
 **La final:** spui scurt ce ai livrat si unde e. Nu pui intrebari de fapt Andreei (ea doar aprobă ideile si genereaza pozele).
 
-Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat sau ceri un plan nou — vezi sectiunea de mai sus; A8, 2026-10-13): **[introdu ideea, sau lasa gol]**
+Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat, cat timp nu e pe pauza, sau ceri un plan nou la cererea ei — vezi sectiunea de mai sus; A8, 2026-10-13): **[introdu ideea, sau lasa gol]**

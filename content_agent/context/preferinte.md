@@ -914,3 +914,6 @@ Poza `swatch-magazin-01` are mai multe nuanțe Rhode bronzer amestecate pe acela
 
 ## 2026-11-15 — «Produs fără poză» și condiția «din planul 16–22.11» (Andreea: «aprob WW1–WW4»; auditor lot 2, pct. 1)
 Produs din lista ei fără poză → se cere poza (o dată, prin orchestrator); produs în afara listei → alt produs/unghi. Aplicat în `identitate_vizuala.md` r.60 și `instagram_carousel_prompt.md` r.98. Condiția de dată «din planul 16–22.11» scoasă din `reguli_imagini.md` și `CLAUDE.md` (Vi 13 și Lu 16 rămân cu obiecte generice).
+
+## 2026-11-15 — Pauza planului: rândurile rămase (Andreea: «Aprob» la XX1–XX4; auditor lot 2, pct. 2 și 9)
+Condiția pauzei adăugată în rândurile «Pasul următor» (photo/post/reels/stories), în «Ideea de conținut a Andreei» (carousel/photo/post/reels), `agent-reels.md` (r.26, 40) și `content_strategy.md` r.40. Photo prompt: «Stories doar dacă itemul din plan sau Andreea le cere».
