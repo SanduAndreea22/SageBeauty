@@ -446,3 +446,20 @@ Textura este fină, se simte plăcut pe piele și are un finish difuz, elegant, 
 Este un produs plăcut ca textură și aspect, dar nu suficient de performant încât să-mi justifice recumpărarea.
 
 Verdict: Ambalaj frumos, formulă fină, dar prea puțin efect. Nu l-aș recumpăra.
+
+
+## Noile iubiri — produse noi (poze trimise de Andreea, 2026-11-15: «Astea sunt noile iubiri»)
+Trei fotografii reale ale ei cu produsele așezate pe o masă: `knowledge/poze/2026-11-15-noile-iubiri-01.jpg`, `…-02.jpg`, `…-03.jpg` (aceleași produse, unghiuri diferite; în `-02` se vede mai bine eticheta Charlotte Tilbury). Sunt ale ei, nou-venite; **nu sunt încă păreri** (nicio părere despre ele nu a fost spusă; la postări se folosesc doar când le spune ea). Mai jos, doar ce se citește pe ambalaj; restul rămâne `[DE CONFIRMAT]`.
+
+| Produs (ce se citește pe poză) | Nuanță / detaliu | Note |
+|---|---|---|
+| Rhode Pocket Blush (cutie aurie) | «sprinkle» (pe cutie) | cutie, produsul nu se vede |
+| Rhode Pocket Bronze (cutie maro) | «sunbed» (pe cutie) | cutie |
+| Rhode, cutie albă-roz, al treilea produs | tipul nu se citește clar | `[DE CONFIRMAT]` (pare un highlighter; nu afirm) |
+| Dior Forever Skin Contour | 01 Light | cutie, stick sculptant |
+| Dior Backstage Rosy Glow Stick | 001 Pink | cutie, blush stick |
+| Charlotte Tilbury Hollywood Flawless Filter | nuanța nu se citește | tub cu capac auriu |
+| Rare Beauty, 5 produse mici (3 cu aplicator-burete, 2 lichide cu capac auriu) | nuanțele nu se citesc | `[DE CONFIRMAT]` tipul și nuanțele fiecăruia |
+| Blush-balsam în borcan auriu, scris «MERI…» | — | probabil Merit; `[DE CONFIRMAT]` |
+| Compact cu capac negru texturat și un «R» metalic | marca nu se citește | `[DE CONFIRMAT]` |
+| YSL, cushion cu monograma aurie | nuanța nu se citește | `[DE CONFIRMAT]` modelul |
