@@ -1,6 +1,6 @@
 # STARE — ce e deschis ACUM (citește-mă după `context/abordare-noua/00-CITESTE-ma.md` și `GRESELI-CARE-NU-SE-REPETA.md`)
 
-> Starea la zi, 14.11.2026. Istoricul de mai jos rămâne (Andreea, 14.11: n-a cerut ștergerea planurilor și a postărilor, doar a abordărilor vechi).
+> Starea la zi, 15.11.2026. Istoricul de mai jos rămâne (Andreea, 14.11: n-a cerut ștergerea planurilor și a postărilor, doar a abordărilor vechi).
 
 ## Direcția în vigoare
 Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md`): 5 rubrici editoriale (Beauty Stories, The Honest Verdict, Beauty Face-Off, Beauty Diaries, The Beauty Club) + educaționalul ca tip în oricare; direcție vizuală recognoscibilă (paleta de testat); analiza de duminică; regula «o singură întrebare, fără reluare» ștearsă; directorul citește `context/abordare-noua/`. **PLANUL E PE PAUZĂ**; nu există plan activ.
@@ -16,10 +16,10 @@ Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md
 - Reels = colaj ChatGPT + video Gemini/CapCut AI, fără avatar/ElevenLabs. Imagini cu produse reale și la EDUCAȚIONAL; scene de aplicare/swatch-uri cu AI permise (nu ca dovadă). Fața ei: trăsături fidele, restul variază. Paletă flexibilă.
 - Postări personale: ocazional, în Beauty Diaries, fără 80/20. Studio: aprobat odată cu planul, 1–2/săptămână. Comentarii pe alte conturi: doar idee în strategie. TikTok rămâne.
 - Curățenie: dubluri (Terminologie, Dezvoltarea observațiilor, Pasul 0, cifre caption) mutate la locul unic; texte moarte și regula întrebării șterse; reguli «propuse» confirmate/retrase; ordinea de citire și de conflict puse pe `abordare-noua/`.
-- Auditul Etapa 3 (33 puncte): toate tratate. Auditorul NU a rulat pe lot (doar când spune ea).
+- Auditul Etapa 3 (33 puncte): toate tratate. `auditor-reguli` a rulat de 3 ori pe 14–15.11 (lot aliniere, lot 2, complet); 9 + 9 puncte aplicate cu aprobarea ei. Raportul complet (`audit/2026-11-15-audit-reguli-complet.md`): 17 puncte noi + 7 decizii ale ei, în curs de tratat pe rând. Swatch real făcut de ea (Rhode bronzer, nuanțe amestecate): `knowledge/poze/swatch-magazin/`; dacă devine postare decide directorul.
 
 ## Așteaptă de la Andreea
-- Dacă pornim `auditor-reguli` pe lot (verificare că nu a rămas nimic care contrazice abordarea nouă).
+- Decizii din raportul complet al auditorului: rubrica fără brief, Studio în pauză, cota «o postare cu O poză», titluri-etichetă, brief-ul Studio din `knowledge/examples/`, hashtag-uri, swatch real postat sau nu.
 - Imaginile pentru Studio 1 Dr. PAWPAW (le generează ea din prompturile `-PENTRU-ANDREEA.md`); apoi verificare mărită și postare.
 - La reluarea planului: pauza e activă; planul 16–22.11 e aprobat, dar pus pe pauză.
 - `outputs/rapoarte/2026-11-14-audit-reset-sistem.md` (raport vechi): șters doar cu OK-ul ei.
