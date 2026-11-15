@@ -917,3 +917,6 @@ Produs din lista ei fără poză → se cere poza (o dată, prin orchestrator); 
 
 ## 2026-11-15 — Pauza planului: rândurile rămase (Andreea: «Aprob» la XX1–XX4; auditor lot 2, pct. 2 și 9)
 Condiția pauzei adăugată în rândurile «Pasul următor» (photo/post/reels/stories), în «Ideea de conținut a Andreei» (carousel/photo/post/reels), `agent-reels.md` (r.26, 40) și `content_strategy.md` r.40. Photo prompt: «Stories doar dacă itemul din plan sau Andreea le cere».
+
+## 2026-11-15 — Ordinea de citire, o singură ordine (Andreea: «A, aprob YY1–YY4»; auditor lot 2, pct. 3)
+GRESELI primul, apoi `abordare-noua/00-CITESTE-ma.md`, apoi restul. Bannerele «Ordinea citirii» din 5 prompturi → trimitere la `content_agent/CLAUDE.md`; `prompts/README.md` și `CLAUDE.md` rădăcină aliniate; `orchestrator.md` se citește după `00-CITESTE-ma.md`.

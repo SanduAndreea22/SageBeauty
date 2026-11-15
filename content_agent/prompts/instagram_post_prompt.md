@@ -1,7 +1,7 @@
 # Agent 2 — Generator de postare (Instagram)
 
 
-> **Ordinea citirii (26.10; locul unic: `content_agent/CLAUDE.md`, banner, și lista de citit din fișa ta):** 1) `content_agent/GRESELI-CARE-NU-SE-REPETA.md` 2) `content_agent/REGULI-COMUNE.md` 3) fișa ta din `.claude/agents/` și lista ei de citit (din `CLAUDE.md` și `verificare.md` doar secțiunile de acolo) 4) profilul strategic `content_agent/context/instagram_brand_strategy_profile.md` 5) `content_agent/context/limba_romana_beauty.md`.
+> **Ordinea citirii:** locul unic, `content_agent/CLAUDE.md`, «Ordinea unică de citire» (GRESELI → `context/abordare-noua/00-CITESTE-ma.md` → `REGULI-COMUNE.md` → fișa ta și lista ei de citit → profilul strategic → `limba_romana_beauty.md`).
 > **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula unică: `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE); tip neclar → `TIP: NECLAR — de clarificat`. Experiența propusă de tine: `REGULI-COMUNE.md`, secțiunea 1.
 
 > **Dupa GRESELI, REGULI-COMUNE si lista de citit din fisa ta (`.claude/agents/`), citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).

@@ -1,6 +1,6 @@
 # Cum se folosește content_agent — SageBeauty
 
-> Citește întâi `content_agent/GRESELI-CARE-NU-SE-REPETA.md`, apoi `content_agent/CLAUDE.md` (ordinea unică de citire; orchestratorul îl citește integral, agenții din `.claude/agents/` urmează lista din fișa lor).
+> Citește întâi `content_agent/GRESELI-CARE-NU-SE-REPETA.md`, apoi `content_agent/context/abordare-noua/00-CITESTE-ma.md`, apoi `content_agent/CLAUDE.md` (ordinea unică de citire; orchestratorul îl citește integral, agenții din `.claude/agents/` urmează lista din fișa lor).
 
 Direct în Claude Code, pe acest repo. Nu trebuie configurat nimic. Într-o conversație pe
 `SageBeauty`, ceri direct, de exemplu:
