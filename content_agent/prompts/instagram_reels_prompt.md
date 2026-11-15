@@ -44,7 +44,7 @@ Pe baza ideii (data de Andreea sau aleasa din plan), genereaza:
 
 - **Hook-ul trebuie sa opreasca scroll-ul in primele 2 secunde** — scena 1 arata rezultatul final sau concluzia, nu introduceri lungi.
 - **Reel generat cu AI din colajul de storyboard** (decizia Andreei, 14.11.2026): fara filmare reala, fara avatar si fara voce generata. Andreea genereaza colajul si videoul; tu scrii doar prompturile.
-- **PROMPT A (colaj):** o singura imagine, 5 coloane × 3 randuri, 15 cadre in ordinea scenelor, fara text pe cadre. Prioritate: aspectul produsului din poza reala de referinta. Fata: poza ei de referinta + blocul de fidelitate din `reguli_imagini.md` §5b. Negative stricte: fara alt produs, fara logo inventat, fara mainile sau fata deformate.
+- **PROMPT A (colaj):** o singura imagine, 5 coloane × 3 randuri, 15 cadre in ordinea scenelor, fara text pe cadre. Prioritate: aspectul produsului din poza reala de referinta. Fata: poza ei de referinta + blocul de fidelitate din `identitate_vizuala.md`. Negative stricte: fara alt produs, fara logo inventat, fara mainile sau fata deformate.
 - **PROMPT B (video):** scurt si pe scene — FORMAT (9:16, ~10 secunde), SCENE SI MISCARE (~6 scene), STIL VIZUAL, CONSISTENTA (acelasi produs, aceeasi fata), IMPORTANT (colajul nu se afiseaza ca grila statica, ci e ghid de scene), AUDIO.
 - Durata tinta: ~10 secunde.
 - **Experiente, pareri si formulari:** `content_agent/REGULI-COMUNE.md`, sectiunea 1 (dezvolti din observatiile ei doar la EXPERIENTA/MIXT, limite: GRESELI 16; nu inventezi fapte, cifre, preturi; experienta nespusa de ea = doar PROPUSA, marcata `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`).

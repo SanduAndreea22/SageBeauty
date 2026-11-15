@@ -956,3 +956,6 @@ Rândul dublu «Platforme» șters din tabelul «Loc unic»; bannerul din `conte
 
 ## 2026-11-15 — Ordinea de prioritate (Andreea: «aprob AK1–AK2»; auditor complet, pct. 10)
 `content_agent/CLAUDE.md` r.56: în primul rang intră și intrările din 14.11 din `preferinte.md`; `verificator-imagini.md` r.32 trimite la locul unic, fără lanț copiat.
+
+## 2026-11-15 — Trimiteri la blocul de fidelitate (Andreea: «aprob AL1»; auditor complet, pct. 14)
+Trimiterea din 6 locuri (`agent-reels` ×2, `agent-stories`, `agent-postare`, `agent-poza`, `instagram_reels_prompt.md`) arată direct la `identitate_vizuala.md` (blocul de fidelitate), nu la `reguli_imagini.md` §5b.
