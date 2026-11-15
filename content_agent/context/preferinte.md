@@ -926,3 +926,6 @@ GRESELI primul, apoi `abordare-noua/00-CITESTE-ma.md`, apoi restul. Bannerele «
 
 ## 2026-11-15 — `orchestrator.md`: poza lipsă și mesajul către ea (Andreea: «aprob AB1–AB2»; auditor lot 2, pct. 5)
 Rd. 24: excepția «poza lipsă a unui produs real din lista ei» adăugată la întrebările permise. Rd. 20 (3a) aliniat la rd. 65: mesajul trimite la fișierul `-PENTRU-ANDREEA.md`, nu lipește prompturile decât la cerere.
+
+## 2026-11-15 — `profilul_meu.md`: bio și prețuri (Andreea: «aprob AC1–AC2»; auditor lot 2, pct. 6)
+Bio-ul din `profilul_meu.md` trimite la `brand.md` («Bio nou»). Prețurile: doar dacă le dă ea, nu pe imagini.

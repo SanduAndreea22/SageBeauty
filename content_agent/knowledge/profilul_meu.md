@@ -11,7 +11,7 @@
   - TikTok **@andreea.sandu22** (din 2026-09-29; inainte @_.andreea._22)
   - Instagram **andreea.sandu22** (corectat 2026-09-29 din captura profilului; nume afisat „Andreea | beauty fără filtru”, cont de Creator digital, link Glow Diary in bio)
   - Glow Diary: https://glowdiary.pythonanywhere.com/ (link în bio)
-- **Bio:** „Machiaj, drumuri și gânduri 💄 Viața mea, fără filtru”.
+- **Bio:** vezi `context/brand.md`, secțiunea «Bio nou» (aprobat 29–30.09.2026).
 - **Contul e personal**, nu o afacere, și nu vinde nimic. Beauty + drumuri + gânduri. → `context/brand.md`
 - **Ce mă diferențiază:** nu am colaborări plătite. Produsele vin din cutii de abonament (BelleBox,
   GoodieBox) și din cumpărăturile mele. **Din octombrie:** fără BelleBox; GoodieBox: Welcome primită, încă 2 cutii și calendarul GoodieBox (Sephora etc.). → `context/brand.md`
@@ -61,7 +61,7 @@
   - Dr. PAWPAW Tinted Peach Pink Balm 10/10
   - GOSH Lip Liner Caramel Toffee 9/10
 - **Nu sunt fană de eyeliner.** ABH Liquid Liner a primit 1/10, deși calitatea e foarte bună.
-- **Folosesc ce îmi vine**, nu seturi fixe. Prețurile nu se folosesc în postări.
+- **Folosesc ce îmi vine**, nu seturi fixe. Prețurile apar doar dacă le dau eu, nu pe imagini (15.11.2026).
 
 ## Skincare
 
