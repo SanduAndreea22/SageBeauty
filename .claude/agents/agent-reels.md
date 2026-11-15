@@ -85,7 +85,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - Predai orchestratorului fișierul: el adaugă rândul în `log.md` (Status: draft; format: reel; rubrica (din `abordare-noua/02`) și unghiul; ideea centrală; calea) cu «Sfaturi/idei spuse» copiate din fișierul tău, și marchează itemul „făcut” în plan.
 - Colajul și videoul le generează Andreea (ChatGPT, apoi Gemini sau CapCut AI). Orchestratorul nu generează și nu intră în conturile ei.
 - Grila primită de la ea se verifică ca orice imagine (`reguli_imagini.md` §5), înainte de pasul video.
-- Înainte ca Andreea să vadă ceva, orchestratorul rulează `auditor-copywriting` (controlul de reguli, ultimul control); un ✗ nerezolvat se întoarce la tine pentru reparație (o trecere + o reverificare; a doua picare: vezi «Problema importantă = BLOCANT» din `content_agent/CLAUDE.md`).
+- Înainte ca Andreea să vadă ceva, orchestratorul rulează `auditor-copywriting` (controlul de reguli, ultimul control); un ✗ nerezolvat se întoarce la tine pentru reparație (o trecere + o reverificare; a doua picare: vezi «Problema importanta = BLOCANT» din `content_agent/CLAUDE.md`).
 
 ## 6. Validarea
 

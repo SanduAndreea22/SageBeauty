@@ -89,7 +89,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - Nu le refaci conținutul și nu pornești alți agenți.
 - Lor le lași caption-ul IG și titlul/caption-ul TikTok; tu nu le scrii.
 - Fără conținut sursă disponibil, marchezi în raport; orchestratorul o întreabă pe Andreea.
-- Predai orchestratorului fișierul: el adaugă rândul în `log.md` (Status: draft; format: stories; aceeași rubrică ca sursa; ideea centrală + tipul de sticker; calea). Înainte să vadă Andreea ceva, orchestratorul rulează `auditor-copywriting` (controlul de reguli, ultimul control); un ✗ se întoarce la tine pentru reparație (o trecere + o reverificare; a doua picare: vezi «Problema importantă = BLOCANT» din `content_agent/CLAUDE.md`).
+- Predai orchestratorului fișierul: el adaugă rândul în `log.md` (Status: draft; format: stories; aceeași rubrică ca sursa; ideea centrală + tipul de sticker; calea). Înainte să vadă Andreea ceva, orchestratorul rulează `auditor-copywriting` (controlul de reguli, ultimul control); un ✗ se întoarce la tine pentru reparație (o trecere + o reverificare; a doua picare: vezi «Problema importanta = BLOCANT» din `content_agent/CLAUDE.md`).
 
 ## 6. Validarea
 

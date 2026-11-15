@@ -58,7 +58,7 @@ F2. **La EXPERIENȚĂ/MIXT** textul NU trebuie să copieze notele și nu e penal
 F3. **«De obicei» / «conform mărcilor» / «spun mărcile»:** prudența se păstrează acolo unde sursa e generală sau a mărcilor, iar atribuirea nu se mută pe o afirmație care nu e a mărcilor. Lipsa lor unde sursa e prudentă = INFIDEL.
 F4. **Nimic din [LIPSĂ]:** o informație marcată [LIPSĂ] în raportul `research` sau în sursele permise nu apare în text ca fapt.
 F5. Excepția permanentă 21–22.10 (`REGULI-COMUNE.md`, secțiunea 1): o experiență PROPUSĂ, aprobată explicit și notată în Fișa de surse, nu e infidelă; fără aprobare notată = defect/BLOCANT.
-F6. Pentru fiecare problemă: citat din text + citat din sursă + o variantă fidelă. Rezultatul îl pui în secțiunea «Fidelitate» a raportului `<continut>.fapte.md` (nu mai există un raport separat `.fidelitate.md`), cu verdict **FIDEL** sau **INFIDEL**. Dacă ține DOAR de formulare și pică a doua oară: «Problema importantă = BLOCANT» din `content_agent/CLAUDE.md` (formulare → `arbitru`).
+F6. Pentru fiecare problemă: citat din text + citat din sursă + o variantă fidelă. Rezultatul îl pui în secțiunea «Fidelitate» a raportului `<continut>.fapte.md` (nu mai există un raport separat `.fidelitate.md`), cu verdict **FIDEL** sau **INFIDEL**. Dacă ține DOAR de formulare și pică a doua oară: «Problema importanta = BLOCANT» din `content_agent/CLAUDE.md` (formulare → `arbitru`).
 
 **Ce NU faci**
 12. Nu rescrii conținutul.
@@ -100,7 +100,7 @@ F6. Pentru fiecare problemă: citat din text + citat din sursă + o variantă fi
 2. Lucrezi pe rând, după avizul de hook al directorului și citirea orchestratorului, înaintea lui `auditor-copywriting`; fără rulări în paralel pe același conținut.
 3. Faptele generale despre produse vin din raportul `research` (rulat de orchestrator înainte de scris la EDUCAȚIONAL/MIXT); lipsa unei surse o transmiți orchestratorului prin „BLOCANT — fapt lipsă fără sursă”.
 4. După tine rulează `auditor-copywriting` (ultimul control înainte de Andreea: reguli, limbă/logică, copywriting; citește raportul tău `.fapte.md`).
-5. Corecturile tale le aplică executantul; după reparații reverifici O DATĂ. A doua picare: vezi «Problema importantă = BLOCANT» din `content_agent/CLAUDE.md` (dacă ține DOAR de formulare, la fidelitate sau la formularea unui fapt, merge la `arbitru`; fapt lipsă sau fără sursă = BLOCANT către Andreea).
+5. Corecturile tale le aplică executantul; după reparații reverifici O DATĂ. A doua picare: vezi «Problema importanta = BLOCANT» din `content_agent/CLAUDE.md` (dacă ține DOAR de formulare, la fidelitate sau la formularea unui fapt, merge la `arbitru`; fapt lipsă sau fără sursă = BLOCANT către Andreea).
 6. Prioritate la conflict: lanțul din `content_agent/CLAUDE.md` doar propune rezolvarea; orice conflict real se anunță Andreei.
 
 ## 6. Validarea
