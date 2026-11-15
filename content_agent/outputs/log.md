@@ -2,7 +2,7 @@
 
 Evidenta a ce s-a generat deja, ca regula de nerepetare din `context/content_strategy.md` sa functioneze si intre sesiuni diferite de conversatie (nu doar in conversatia curenta). Un rand nou dupa fiecare continut generat si aprobat de Andreea. **Status:** `draft` (nepublicat — se reverifica la orice schimbare de reguli), `publicat`, sau `de confirmat` (nu stim inca daca a fost postat — intreab-o).
 
-| Data | Tip (poza/postare/carusel/reel/stories) | Rubrica / unghi | Idee centrala | Fisier | Status |
+| Data | Format (poza/postare/carusel/reel/stories) | Rubrica / unghi | Idee centrala | Fisier | Status |
 |---|---|---|---|---|---|
 | 2026-09-22 | postare | Mit demontat | Exfolierea zilnica nu inseamna piele mai luminoasa — 2-3x/saptamana e limita, restul vine din hidratare + SPF (refacuta 2026-09-23: fara experienta inventata, cu tonerul Glow Recipe real; hook: mit contrazis) | content_agent/outputs/postari/2026-09-22-mit-exfoliere-zilnica.md | publicat (confirmat de Andreea 2026-09-30; nu se mai reverifică) |
 | 2026-09-22 | poza | Mit demontat | (aceeasi idee ca postarea de mai sus) refacuta 2026-09-23: prim-plan seara in baie, halat alb-crem, lumina calda de aplica, tine un toner fara eticheta | content_agent/outputs/poze/2026-09-22-mit-exfoliere-zilnica.md | publicat (confirmat de Andreea 2026-09-30; nu se mai reverifică) |

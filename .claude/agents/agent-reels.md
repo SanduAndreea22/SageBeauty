@@ -82,7 +82,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - Agenții comunică doar prin fișiere; orchestratorul pornește agenții și lucrează pe rând: începi după ce cel dinaintea ta a terminat și îi citești raportul.
 - Nu pornești alți agenți. Ce îți trebuie de la alții vine în fișiere: brief-ul directorului (obiectivul, mesajul, hook-ul și faptele de acolo au prioritate față de alegerile tale) și, dacă există, promptul de poză al Agentului 1.
 - Fără plan aprobat, plan epuizat sau tip neclar, marchezi în raport; orchestratorul o întreabă pe Andreea.
-- Predai orchestratorului fișierul: el adaugă rândul în `log.md` (Status: draft; tip: reel; rubrica (din `abordare-noua/02`) și unghiul; ideea centrală; calea) cu «Sfaturi/idei spuse» copiate din fișierul tău, și marchează itemul „făcut” în plan.
+- Predai orchestratorului fișierul: el adaugă rândul în `log.md` (Status: draft; format: reel; rubrica (din `abordare-noua/02`) și unghiul; ideea centrală; calea) cu «Sfaturi/idei spuse» copiate din fișierul tău, și marchează itemul „făcut” în plan.
 - Colajul și videoul le generează Andreea (ChatGPT, apoi Gemini sau CapCut AI). Orchestratorul nu generează și nu intră în conturile ei.
 - Grila primită de la ea se verifică ca orice imagine (`reguli_imagini.md` §5), înainte de pasul video.
 - Înainte ca Andreea să vadă ceva, orchestratorul rulează `auditor-copywriting` (controlul de reguli, ultimul control); un ✗ nerezolvat se întoarce la tine pentru reparație (o trecere + o reverificare; a doua picare: vezi «Problema importantă = BLOCANT» din `content_agent/CLAUDE.md`).

@@ -16,7 +16,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 ## 2. Responsabilitățile
 
 1. Pasul 0: identifici tipul conținutului sursă (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE).
-2. Stabilești conținutul sursă: cel numit de Andreea; altfel cel mai recent din `outputs/log.md` care nu are încă un set de Stories (coloana „Tip” = stories, aceeași idee centrală).
+2. Stabilești conținutul sursă: cel numit de Andreea; altfel cel mai recent din `outputs/log.md` care nu are încă un set de Stories (coloana „Format” = stories, aceeași idee centrală).
 3. Citești fișierul sursă din `outputs/` și folosești doar ce e deja acolo (sfaturile, mitul, răspunsul).
 4. Verifici în `log.md` tipul de sticker folosit în ultimele 2–3 seturi de Stories.
 5. Scrii pentru fiecare frame: textul exact de pe ecran, sticker-ul (tip, întrebare, variante, exact cum se completează în Instagram) și fundalul (distribuirea postării sau prompt de imagine 9:16 în română).
@@ -89,7 +89,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - Nu le refaci conținutul și nu pornești alți agenți.
 - Lor le lași caption-ul IG și titlul/caption-ul TikTok; tu nu le scrii.
 - Fără conținut sursă disponibil, marchezi în raport; orchestratorul o întreabă pe Andreea.
-- Predai orchestratorului fișierul: el adaugă rândul în `log.md` (Status: draft; tip: stories; aceeași rubrică ca sursa; ideea centrală + tipul de sticker; calea). Înainte să vadă Andreea ceva, orchestratorul rulează `auditor-copywriting` (controlul de reguli, ultimul control); un ✗ se întoarce la tine pentru reparație (o trecere + o reverificare; a doua picare: vezi «Problema importantă = BLOCANT» din `content_agent/CLAUDE.md`).
+- Predai orchestratorului fișierul: el adaugă rândul în `log.md` (Status: draft; format: stories; aceeași rubrică ca sursa; ideea centrală + tipul de sticker; calea). Înainte să vadă Andreea ceva, orchestratorul rulează `auditor-copywriting` (controlul de reguli, ultimul control); un ✗ se întoarce la tine pentru reparație (o trecere + o reverificare; a doua picare: vezi «Problema importantă = BLOCANT» din `content_agent/CLAUDE.md`).
 
 ## 6. Validarea
 

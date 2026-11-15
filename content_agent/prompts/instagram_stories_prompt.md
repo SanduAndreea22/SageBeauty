@@ -33,7 +33,7 @@ prietena care intreaba ceva pe Story, nu ca un cont care "face engagement".
 
 - Daca Andreea numeste continutul ("stories pentru caruselul cu fondul de ten"), il folosesti pe acela.
 - Daca spune doar "fa-mi stories", iei **cel mai recent** continut din `outputs/log.md` care nu are
-  inca un set de Stories asociat (coloana "Tip" = stories, cu aceeasi idee centrala).
+  inca un set de Stories asociat (coloana "Format" = stories, cu aceeasi idee centrala).
 - Daca nu exista niciun continut generat inca, marcheaza asta in raport; orchestratorul o intreaba pentru ce vrea Stories —
   nu genera o idee de la zero.
 
@@ -106,7 +106,7 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 ## Dupa livrare
 
 Salveaza setul in `content_agent/outputs/stories/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul. In fisierul tau scrii la final linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» (22.10; ideile si sfaturile din acest continut, ca sa se poata compara cu ultimele 7 postari). Dupa aceea orchestratorul adauga un rand in
-`content_agent/outputs/log.md` (Status: draft; tip: stories, aceeasi rubrica ca si continutul sursa, ideea
+`content_agent/outputs/log.md` (Status: draft; format: stories, aceeasi rubrica ca si continutul sursa, ideea
 centrala + tipul de sticker, calea fisierului). Itemul Stories din plan se marcheaza „facut” ca orice item.
 
 Daca Andreea da feedback de stil despre Stories, noteaza-l in fisierul tau (nu scrii in `preferinte.md`: jurnalul il tine doar orchestratorul, cu data — 22.10).

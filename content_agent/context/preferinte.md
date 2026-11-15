@@ -959,3 +959,6 @@ Rândul dublu «Platforme» șters din tabelul «Loc unic»; bannerul din `conte
 
 ## 2026-11-15 — Trimiteri la blocul de fidelitate (Andreea: «aprob AL1»; auditor complet, pct. 14)
 Trimiterea din 6 locuri (`agent-reels` ×2, `agent-stories`, `agent-postare`, `agent-poza`, `instagram_reels_prompt.md`) arată direct la `identitate_vizuala.md` (blocul de fidelitate), nu la `reguli_imagini.md` §5b.
+
+## 2026-11-15 — «Tip» = tipul de conținut; «format» = poză/postare/carusel/reel/stories (Andreea: «aprob AM1–AM5»; auditor complet, pct. 2)
+«tip: poza/…» → «format: …» în instrucțiunile pentru log (5 prompturi, `agent-reels`, `agent-stories`); coloana «Tip» → «Format» (Stories, `outputs/log.md`); «Cinci tipuri de conținut» → «Cinci formate» (`content_agent/CLAUDE.md`); profil §8 → «Formate și materiale de conținut», cu trimiterile din `director_marketing.md` și `content_agent/CLAUDE.md`.
