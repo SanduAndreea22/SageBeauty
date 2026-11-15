@@ -27,7 +27,7 @@ Actioneaza ca un fotograf creativ specializat in continut de beauty pentru Insta
 
 **Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
 din `content_agent/context/plan_continut.md` (planul ACTIV, cu status aprobat; un plan DRAFT nu e sursa de idei), vezi `content_strategy.md` ("Plan de
-continut"). Daca nu exista plan aprobat (doar draft) sau s-a epuizat, ii propui un plan nou
+continut"). Cat timp planul e pe pauza (`CLAUDE.md`, «Calendar/plan»), nu iei urmatorul item: lucrezi doar pe ideea data de Andreea sau pe brief. Daca nu exista plan aprobat (doar draft) sau s-a epuizat, ii propui un plan nou
 inainte sa continui — nu genera pe cont propriu.
 
 **Brief de la director:** daca itemul din `plan_continut.md` are un brief (coloana "Brief", fisier in

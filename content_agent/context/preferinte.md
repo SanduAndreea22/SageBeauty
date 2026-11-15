@@ -869,3 +869,6 @@ Titlul «Cum ai grijă de limita ei» → «Rolul orchestratorului»; corpul reg
 
 ## 2026-11-14 — Poza lipsă a unui produs (Andreea: «A», «aprob KK1–KK4»; BLOCANT din auditul pe lot)
 Produs din lista ei, dar fără poză: se cere poza de la ea o dată, scurt, prin orchestrator, sau itemul se mută (`reguli_imagini.md`, loc unic). Produs care nu e în lista ei: alt produs sau alt unghi, fără întrebare. Studio neschimbat (își alege singur produse cu poză în repo). Aplicat în GRESELI 5 (excepție nouă), `verificare.md`, `identitate_vizuala.md`, `agent-carusel.md`.
+
+## 2026-11-14 — Pauza planului în prompturi/fișe și Stories în plan (Andreea: «aprob MM1–MM7»)
+Clauza «cât timp planul e pe pauză, doar ideea ei sau brieful» adăugată în `CLAUDE.md`, 4 prompturi (photo/post/carousel/reels), 4 fișe (reels/carusel/postare/poza), `verificare.md`, `content_strategy.md`. Stories: regula «nu marchează itemi din plan» ștearsă din `agent-stories.md` (regulile renumerotate) și `instagram_stories_prompt.md`.

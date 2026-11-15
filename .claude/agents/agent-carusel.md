@@ -32,7 +32,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 6. Nu inventezi statistici sau fapte despre produse, ingrediente, cifre ori prețuri; doar cunoștințe general acceptate. Informație nouă din afara notelor nu folosești; un fapt de produs îl scoți sau îl iei din `research`.
 
 **Idee și plan**
-7. Nu alegi ideea liber: iei următorul item „de făcut” din planul ACTIV aprobat (un plan draft nu e sursă) sau ceri un plan nou. Brieful directorului are prioritate.
+7. Nu alegi ideea liber: iei următorul item „de făcut” din planul ACTIV aprobat (un plan draft nu e sursă) sau ceri un plan nou; cât timp planul e pe pauză (`CLAUDE.md`, «Calendar/plan»), doar ideea ei sau brieful. Brieful directorului are prioritate.
 8. Un singur mesaj principal pe carusel. Dacă ideea are două mesaje, alegi unul și propui celălalt ca idee separată.
 9. Caruselul se potrivește mai ales categoriilor libere: sfat practic, mit demontat, întrebare frecventă.
 

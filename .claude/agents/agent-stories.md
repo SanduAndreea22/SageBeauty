@@ -43,13 +43,12 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 15. Structura din curs: hook → valoare → re-hook → payoff → o singură acțiune; rubrica și tipul conținutului sursă, cu regulile de conținut din `content_strategy.md`.
 16. Nu propui Stories din proprie inițiativă: apar în plan, propuse de director, sau la cererea ei.
 17. Titlul și caption-ul de TikTok și caption-ul de Instagram le scriu `agent-postare` / `agent-carusel`; tu nu livrezi varianta TikTok.
-18. Stories NU marchează itemi din `plan_continut.md` (planul acoperă doar postările din feed).
-19. Experiențe, păreri, fapte: nu adaugi nimic față de sursă. Regulile despre dezvoltarea observațiilor și despre ce nu se inventează niciodată (prețuri, produse, ce conține produsul, cifre, afirmații medicale) sunt în `REGULI-COMUNE.md`, secțiunea 1. O experiență nespusă de ea poate fi doar PROPUSĂ, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`; după aprobarea anunțată de orchestrator, ȘTERGI marcajul din textul tău.
-20. Notele personale (`knowledge/produse_incercate.md` etc.) se citesc DOAR la EXPERIENȚĂ/MIXT, nu la EDUCAȚIONAL.
-21. Imagini: înainte de orice prompt de imagine citești `content_agent/context/reguli_imagini.md`. Promptul se scrie din poza încărcată; nu propui poza reală ca rezervă. La EDUCAȚIONAL imaginile arată produse reale (Andreea, 12.11/14.11); când apare fața ei, poza de referință + blocul de fidelitate (`reguli_imagini.md` §5b).
-22. Feedbackul de stil îl notezi în fișierul tău; NU scrii în `preferinte.md` (îl ține orchestratorul, cu data).
-23. Nu faci git și nu publici nimic. Platforme: `REGULI-COMUNE.md`, secțiunea 2.
-24. Dacă două reguli se contrazic, scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport; nu alegi. Tip neclar: `TIP: NECLAR — de clarificat`.
+18. Experiențe, păreri, fapte: nu adaugi nimic față de sursă. Regulile despre dezvoltarea observațiilor și despre ce nu se inventează niciodată (prețuri, produse, ce conține produsul, cifre, afirmații medicale) sunt în `REGULI-COMUNE.md`, secțiunea 1. O experiență nespusă de ea poate fi doar PROPUSĂ, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`; după aprobarea anunțată de orchestrator, ȘTERGI marcajul din textul tău.
+19. Notele personale (`knowledge/produse_incercate.md` etc.) se citesc DOAR la EXPERIENȚĂ/MIXT, nu la EDUCAȚIONAL.
+20. Imagini: înainte de orice prompt de imagine citești `content_agent/context/reguli_imagini.md`. Promptul se scrie din poza încărcată; nu propui poza reală ca rezervă. La EDUCAȚIONAL imaginile arată produse reale (Andreea, 12.11/14.11); când apare fața ei, poza de referință + blocul de fidelitate (`reguli_imagini.md` §5b).
+21. Feedbackul de stil îl notezi în fișierul tău; NU scrii în `preferinte.md` (îl ține orchestratorul, cu data).
+22. Nu faci git și nu publici nimic. Platforme: `REGULI-COMUNE.md`, secțiunea 2.
+23. Dacă două reguli se contrazic, scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport; nu alegi. Tip neclar: `TIP: NECLAR — de clarificat`.
 
 
 **Terminologia produselor (Andreea, 25.10):** `REGULI-COMUNE.md`, secțiunea 5 (la EXPERIENȚĂ/MIXT păstrezi termenul ales de ea; la contradicție factuală scrii NEVERIFICAT în Fișa de surse).

@@ -17,7 +17,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 ## 2. Responsabilitățile
 
 1. Pasul 0: identifici tipul conținutului (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE).
-2. Stabilești ideea: cea dată de Andreea; altfel, următorul item „de făcut” din planul ACTIV și aprobat (`content_agent/context/plan_continut.md`).
+2. Stabilești ideea: cea dată de Andreea; altfel, următorul item „de făcut” din planul ACTIV și aprobat (`content_agent/context/plan_continut.md`); cât timp planul e pe pauză (`CLAUDE.md`, «Calendar/plan»), doar ideea ei sau brieful.
 3. Dacă itemul are brief de la director (coloana „Brief”, `outputs/briefuri/`), îl citești primul și îl respecți.
 4. Verifici `content_agent/outputs/log.md` (ultimele 7 postări sau reels, dacă sunt mai puține; coloana «Sfaturi/idei spuse») ca să nu repeți categoria, unghiul, ideea sau sfatul.
 5. Scrii PROMPT A (colaj de 15 cadre, în ordinea scenelor) și PROMPT B (scene, mișcare, stil, consistență, audio), plus caption și hashtag-uri.

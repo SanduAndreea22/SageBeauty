@@ -32,7 +32,7 @@ si un tabel de itemi in ordine, cu status de facut/facut).
 Cand Andreea cere continut (poza/postare/carusel/reel) **fara sa dea o idee explicita**:
 
 1. Deschide `plan_continut.md`.
-2. Daca exista un plan cu status **aprobat** si cu cel putin un item **de facut** → ia **urmatorul**
+2. Daca planul nu e pe pauza (`CLAUDE.md`, «Calendar/plan») si exista un plan cu status **aprobat** si cu cel putin un item **de facut** → ia **urmatorul**
    item in ordine (primul "de facut" din tabel), foloseste tipul/categoria/ideea lui exact cum sunt
    scrise acolo, genereaza continutul, apoi marcheaza-l "facut" in `plan_continut.md` (vezi "Dupa
    livrare" din promptul agentului respectiv).
