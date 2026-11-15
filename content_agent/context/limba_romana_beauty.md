@@ -44,10 +44,7 @@ Nu explici cum poate fi interpretată o propoziție. Dacă nu sună natural citi
 ## Rolul agentului: dezvolți, nu copiezi (Andreea, 2026-10-12)
 Andreea dă observații scurte, uneori incomplete sau informale. Rolul tău e să le transformi în **opinii bine formulate, naturale și coerente**, potrivite pentru conținutul de beauty. Ai libertatea să dezvolți exprimarea, să legi ideile și să formulezi concluzii care rezultă firesc din observațiile ei. Nu copiezi notele și nu elimini tot ce nu apare literal în ele. Opiniile rezultate trebuie să fie **ale ei**, nu inventate de agent.
 
-**Trei limite:**
-1. **Nu schimbi sensul observației originale.**
-2. **Nu adaugi experiențe personale, motive de cumpărare sau preferințe** pe care nu le-a exprimat și care nu rezultă în mod rezonabil din context (excepție permanentă 21–22.10: o experiență nespusă de ea poate fi doar PROPUSĂ și aprobată de ea; `content_agent/REGULI-COMUNE.md`, sectiunea 1).
-3. **Nu transformi o observație subiectivă într-o afirmație obiectivă despre produs** („pe pielea mea arată luminos”, nu „produsul e luminos”).
+**Limitele (loc unic: `GRESELI-CARE-NU-SE-REPETA.md`, regula 16; `REGULI-COMUNE.md`, secțiunea 1):** nu schimbi sensul observației; nu adaugi experiențe sau motive neexprimate; nu transformi o observație subiectivă într-una obiectivă („pe pielea mea arată luminos”, nu „produsul e luminos”).
 
 Exemplu: din „în rest e super” poți construi o opinie mai fluentă. Nu poți concluziona automat „îl recumpăr pentru că se potrivește perfect cu fondul X” dacă ea nu a spus asta.
 

@@ -962,3 +962,6 @@ Trimiterea din 6 locuri (`agent-reels` ×2, `agent-stories`, `agent-postare`, `a
 
 ## 2026-11-15 — «Tip» = tipul de conținut; «format» = poză/postare/carusel/reel/stories (Andreea: «aprob AM1–AM5»; auditor complet, pct. 2)
 «tip: poza/…» → «format: …» în instrucțiunile pentru log (5 prompturi, `agent-reels`, `agent-stories`); coloana «Tip» → «Format» (Stories, `outputs/log.md`); «Cinci tipuri de conținut» → «Cinci formate» (`content_agent/CLAUDE.md`); profil §8 → «Formate și materiale de conținut», cu trimiterile din `director_marketing.md` și `content_agent/CLAUDE.md`.
+
+## 2026-11-15 — Dubluri: limitele dezvoltării și cele 11 puncte (Andreea: «aprob AN1–AN2»; auditor complet, pct. 7)
+`limba_romana_beauty.md`: blocul «Trei limite» înlocuit cu o trimitere la `GRESELI` 16 / `REGULI-COMUNE.md` §1 (exemplul păstrat). `content_agent/CLAUDE.md`, «Loc unic»: rând nou pentru cele 11 puncte de copywriting (`verificare.md` §3b câștigă; `auditor-copywriting.md` e copie).
