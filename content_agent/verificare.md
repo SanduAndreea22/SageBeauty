@@ -173,7 +173,7 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 - [ ] La produse reale: promptul interzice explicit orice alt cod/text pe ambalaj in afara celor din poza incarcata.
       *(2026-09-24: "120C" inventat de ChatGPT pe Rare Beauty.)*
 - [ ] **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`, cu poza
-      de referinta) — niciun produs cosmetic generic fara brand; lipseste unul → alegi alt produs sau alt unghi (fara sa o intrebi). *(2026-09-25.)* **Se aplica la orice tip, inclusiv EDUCATIONAL (Andreea, 12.11/14.11: `context/reguli_imagini.md`, regula pentru EDUCATIONAL); parerile ei personale nu intra in text la EDUCATIONAL.**
+      de referinta) — niciun produs cosmetic generic fara brand; lipseste din lista ei → alegi alt produs sau alt unghi (fara sa o intrebi); e in lista ei, dar lipseste poza → se cere poza de la Andreea sau itemul se muta (`reguli_imagini.md`). *(2026-09-25.)* **Se aplica la orice tip, inclusiv EDUCATIONAL (Andreea, 12.11/14.11: `context/reguli_imagini.md`, regula pentru EDUCATIONAL); parerile ei personale nu intra in text la EDUCATIONAL.**
 - [ ] **Fiecare imagine cu produse e un prompt complet pentru ChatGPT** (exceptie: poza reala fara produs, loc/moment, ex. Kong — `reguli_imagini.md` §1) — niciun `[POZA MEA]`, nicio cerere ca
       Andreea sa fotografieze ceva. *(2026-09-24: "vreau prompturi pentru ChatGPT, nu fac eu nimic".)*
       *(Varianta B — poze reale cu text în editorul nativ — a fost cerută 30.09, apoi respinsă de Andreea 04.10: poza reală nu se mai propune. Metoda curentă: `context/reguli_imagini.md`.)*

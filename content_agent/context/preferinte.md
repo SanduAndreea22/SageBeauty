@@ -866,3 +866,6 @@ Bannerul «PASUL 0» din 5 prompturi redus la o trimitere la `content_agent/CLAU
 
 ## 2026-11-14 — GRESELI 9, titlu clarificat (Andreea: «Nici eu nu știu ce înseamnă „limita ei”»; «aprob GG1»)
 Titlul «Cum ai grijă de limita ei» → «Rolul orchestratorului»; corpul regulii neschimbat.
+
+## 2026-11-14 — Poza lipsă a unui produs (Andreea: «A», «aprob KK1–KK4»; BLOCANT din auditul pe lot)
+Produs din lista ei, dar fără poză: se cere poza de la ea o dată, scurt, prin orchestrator, sau itemul se mută (`reguli_imagini.md`, loc unic). Produs care nu e în lista ei: alt produs sau alt unghi, fără întrebare. Studio neschimbat (își alege singur produse cu poză în repo). Aplicat în GRESELI 5 (excepție nouă), `verificare.md`, `identitate_vizuala.md`, `agent-carusel.md`.
