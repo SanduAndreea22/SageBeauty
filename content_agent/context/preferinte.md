@@ -947,3 +947,6 @@ Profil r.3: `abordare-noua/` câștigă și peste profil. `REGULI-COMUNE.md` r.3
 
 ## 2026-11-15 — Deciziile din auditul complet aplicate (Andreea: «aprob AH1–AH11»; «am greșit eu: în loc să scriu AG1 am scris G1»)
 Poze reale făcute de ea (swatch-uri) se pot posta când directorul le pune în plan și ea aprobă (`reguli_imagini.md` §1, `unelte.md`). Cota «o postare cu O poză/săptămână» scoasă (`content_strategy.md`, `director-marketing.md`). Rubrica fără brief: propusă de executant în Fișa de surse (`content_agent/CLAUDE.md` Pasul 0, `orchestrator.md`). Titluri-etichetă acceptate dacă ecranul se înțelege singur (`limba_romana_beauty.md`, `auditor-copywriting.md`). Brief-ul Studio mutat în `context/abordare-noua/06-brief-seria-studio.md` (`git mv`; trimiterea din `studio_campanie.md` actualizată). Hashtag-uri libere, cu legătură cu contul (`instagram_post_prompt.md`, `agent-postare.md`).
+
+## 2026-11-15 — Întrebarea și «plan nou» (Andreea: «aprob AI1–AI2»; auditor complet, pct. 4 și 5)
+`instagram_post_prompt.md`: bannerul trimite la `tone_of_voice.md` pentru întrebare și fraza de trimitere (regula veche scoasă). Prompturile photo/post/reels/carousel: «ii propui un plan nou la cererea ei».

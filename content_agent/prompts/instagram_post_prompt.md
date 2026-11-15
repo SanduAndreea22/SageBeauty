@@ -9,8 +9,7 @@
 > **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) formulele din curs sunt deja in `tone_of_voice.md` si `verificare.md` (loc unic); `knowledge/curs/notite.md` si `prompt_hookuri.md` se deschid doar cand cauti o formula anume, nu la fiecare cerere. Regula „nimic inventat” ramane mai presus de orice formula.
 
 > **Reguli din curs pentru POSTARE (aprobate de Andreea 2026-09-30):** caption-ul urmează hook → valoare → re-hook (o frază care
-> redeschide curiozitatea) → payoff (răspunsul promis) → **o singură acțiune** (cea din „Ce produce” din brief; întrebarea +
-> fraza de trimitere doar la postarea cu o poza / caption lung; la caption de o frază nu mai sunt obligatorii — vezi `tone_of_voice.md`, „Caption IG”). La conținut educațional: Problemă → Cauză → Pas → Limită, o singură problemă precisă, forma din brief
+> redeschide curiozitatea) → payoff (răspunsul promis) → **o singură acțiune** (cea din „Ce produce” din brief; vezi `tone_of_voice.md`, „Caption IG” pentru întrebare și fraza de trimitere). La conținut educațional: Problemă → Cauză → Pas → Limită, o singură problemă precisă, forma din brief
 > (Demonstrație / Analiză / Răspuns). Dovada de încredere și îndoiala din brief primesc loc în text. **Lungimea caption-ului: vezi
 > `context/tone_of_voice.md`, „Caption IG” (regula unică, fără cifre repetate aici).** Detalii: `verificare.md` §2.
 
@@ -40,7 +39,7 @@ absenta lor nu e un impediment, doar un plus.
 
 **Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
 din `content_agent/context/plan_continut.md` (planul ACTIV, cu status aprobat; un plan DRAFT nu e sursa de idei), vezi `content_strategy.md` ("Plan de
-continut"). Cat timp planul e pe pauza (`CLAUDE.md`, «Calendar/plan»), nu iei urmatorul item: lucrezi doar pe ideea data de Andreea sau pe brief. Daca nu exista plan aprobat (doar draft) sau s-a epuizat, ii propui un plan nou
+continut"). Cat timp planul e pe pauza (`CLAUDE.md`, «Calendar/plan»), nu iei urmatorul item: lucrezi doar pe ideea data de Andreea sau pe brief. Daca nu exista plan aprobat (doar draft) sau s-a epuizat, ii propui un plan nou la cererea ei
 inainte sa continui — nu alegi pe cont propriu. Daca ea a cerut explicit o categorie care are nevoie
 de fapte (ex: "un review despre X") si nu ti-a dat destule detalii, dezvolti parerile din notele ei (nu adaugi experiente neexprimate fara aprobarea ei, exceptia permanenta 21-22.10) sau alegi alt produs, fara sa o intrebi (fapte de produs, cifre, preturi nu se inventeaza).
 
