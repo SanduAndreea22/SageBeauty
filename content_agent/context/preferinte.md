@@ -872,3 +872,6 @@ Produs din lista ei, dar fără poză: se cere poza de la ea o dată, scurt, pri
 
 ## 2026-11-14 — Pauza planului în prompturi/fișe și Stories în plan (Andreea: «aprob MM1–MM7»)
 Clauza «cât timp planul e pe pauză, doar ideea ei sau brieful» adăugată în `CLAUDE.md`, 4 prompturi (photo/post/carousel/reels), 4 fișe (reels/carusel/postare/poza), `verificare.md`, `content_strategy.md`. Stories: regula «nu marchează itemi din plan» ștearsă din `agent-stories.md` (regulile renumerotate) și `instagram_stories_prompt.md`.
+
+## 2026-11-14 — Studio: volum și slide-uri aliniate (Andreea: «aprob NN1–NN6»)
+Studio 1–2 caruseluri/săptămână (`orchestrator.md`, `director_marketing.md`); numărul de slide-uri fără minim/maxim (`studio_campanie.md`, `REGULI-COMUNE.md`, `creative-director.md`, `orchestrator.md`).
