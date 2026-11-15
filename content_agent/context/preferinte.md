@@ -965,3 +965,6 @@ Trimiterea din 6 locuri (`agent-reels` ×2, `agent-stories`, `agent-postare`, `a
 
 ## 2026-11-15 — Dubluri: limitele dezvoltării și cele 11 puncte (Andreea: «aprob AN1–AN2»; auditor complet, pct. 7)
 `limba_romana_beauty.md`: blocul «Trei limite» înlocuit cu o trimitere la `GRESELI` 16 / `REGULI-COMUNE.md` §1 (exemplul păstrat). `content_agent/CLAUDE.md`, «Loc unic»: rând nou pentru cele 11 puncte de copywriting (`verificare.md` §3b câștigă; `auditor-copywriting.md` e copie).
+
+## 2026-11-15 — Retuș/panoramă, STUDIO la director, caption Studio (Andreea: «aprob AO1–AO3»; auditor complet, pct. 9 și 17)
+`orchestrator.md` r.8: retușul unei litere și tăierea panoramei intră în pregătirea mecanică permisă. `director_marketing.md` r.3: «STUDIO la slotul Studio». `studio_campanie.md` r.46: caption după `tone_of_voice.md` («Caption IG»).
