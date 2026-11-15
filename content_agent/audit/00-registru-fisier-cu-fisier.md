@@ -20,7 +20,7 @@ Evidență ținută de orchestrator. Un singur fișier pe rând: auditor → rap
 | 12 | `content_agent/unelte.md` | aplicat | `audit/fisier-12-unelte.md` | 15.11 (pct. 1–8; copii rămase la fișierele 6, 24, 27/director) |
 | 13 | `content_agent/context/instagram_brand_strategy_profile.md` | de verificat | — | — |
 | 14 | `content_agent/context/brand.md` | de verificat | — | — |
-| 15 | `content_agent/context/audience.md` | în audit | — | — |
+| 15 | `content_agent/context/audience.md` | raport primit | `audit/fisier-15-audience.md` | — |
 | 16 | `content_agent/context/hashtaguri.md` | de verificat | — | — |
 | 17 | `content_agent/context/haine_folosite.md` | de verificat | — | — |
 | 18 | `content_agent/context/plan_continut.md` | de verificat | — | — |
