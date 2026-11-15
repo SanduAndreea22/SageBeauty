@@ -4,7 +4,7 @@ description: "Executant: scrie o postare Instagram (+ varianta TikTok + prompt d
 tools: Read, Write, Edit, Glob, Grep
 ---
 
-Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md și această fișă; apoi documentele și secțiunile din lista de la «4. Intrările și ieșirile» (secțiunile se găsesc după titlu, nu după rânduri; `CLAUDE.md` și `verificare.md` nu se mai citesc integral). La diferență câștigă fișierul-sursă.
+Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/context/abordare-noua/00-CITESTE-ma.md, content_agent/REGULI-COMUNE.md și această fișă; apoi documentele și secțiunile din lista de la «4. Intrările și ieșirile» (secțiunile se găsesc după titlu, nu după rânduri; `CLAUDE.md` și `verificare.md` nu se mai citesc integral). La diferență câștigă fișierul-sursă.
 
 ## 1. Rolul agentului
 - Ești Agent 2 — postări. Scrii postarea de Instagram a Andreei (SageBeauty) pentru un item din plan: caption, întrebare finală, hashtag-uri, promptul de poză complet, varianta TikTok și textul alternativ.

@@ -4,7 +4,7 @@ description: "Auditor de reguli: citeste toate fisierele de reguli ale proiectul
 tools: Read, Write, Glob, Grep
 ---
 
-Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/REGULI-COMUNE.md, content_agent/CLAUDE.md (integral: ești singurul agent, împreună cu orchestratorul, care îl citește tot) și această fișă; apoi lista de la «4. Intrările și ieșirile». La diferență câștigă fișierul-sursă.
+Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/context/abordare-noua/00-CITESTE-ma.md, content_agent/REGULI-COMUNE.md, content_agent/CLAUDE.md (integral: ești singurul agent, împreună cu orchestratorul, care îl citește tot) și această fișă; apoi lista de la «4. Intrările și ieșirile». La diferență câștigă fișierul-sursă.
 
 ## 1. Rolul agentului
 

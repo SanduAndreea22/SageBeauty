@@ -884,3 +884,6 @@ Aliniate la 14.11: `knowledge/profilul_meu.md` (Stories în plan, ritm 4, fața,
 
 ## 2026-11-15 — PP2 și PP9 aplicate (Andreea: «Aprob»)
 `content_strategy.md`: «carusele + poze formatele de bază/principale/predominant, reels rar» înlocuit cu «formatul se alege per item, fără procente fixe». Profil §9: propoziția dublată despre Studio ștearsă. PP7 (TikTok video) rămâne întrebare deschisă.
+
+## 2026-11-15 — TikTok video și ordinea de citire (Andreea: «Eu zic să postez»; «aprob PP7 și RR1–RR3»)
+Reels se postează și pe TikTok (`unelte.md`). `context/abordare-noua/00-CITESTE-ma.md` e în ordinea de citire din `REGULI-COMUNE.md` (rd. 3 și §4) și în prima propoziție a celor 14 fișe de agenți.
