@@ -1,0 +1,56 @@
+# Registru: audit fișier cu fișier (15.11.2026)
+
+Cererea Andreei: «As vrea sa schimbam putin auditul. Poate sa verifice fisierele unul cate unul pe rand . Poate asa reușim sa rezolvam mai ușor» și «Aleg A» (ordinea: locurile unice întâi, apoi restul).
+
+Evidență ținută de orchestrator. Un singur fișier pe rând: auditor → raport integral către Andreea → aprobare pe texte exacte → aplicare (cu căutare pe tot proiectul a formulării vechi) → fișierul trece în «aplicat». Stări: de verificat / în audit / raport primit / aplicat.
+
+| # | Fișier | Stare | Raport | Aplicat |
+|---|---|---|---|---|
+| 1 | `content_agent/GRESELI-CARE-NU-SE-REPETA.md` | în audit | — | — |
+| 2 | `content_agent/REGULI-COMUNE.md` | de verificat | — | — |
+| 3 | `content_agent/CLAUDE.md` | de verificat | — | — |
+| 4 | `CLAUDE.md` | de verificat | — | — |
+| 5 | `content_agent/context/tone_of_voice.md` | de verificat | — | — |
+| 6 | `content_agent/context/reguli_imagini.md` | de verificat | — | — |
+| 7 | `content_agent/context/identitate_vizuala.md` | de verificat | — | — |
+| 8 | `content_agent/context/content_strategy.md` | de verificat | — | — |
+| 9 | `content_agent/context/limba_romana_beauty.md` | de verificat | — | — |
+| 10 | `content_agent/verificare.md` | de verificat | — | — |
+| 11 | `content_agent/orchestrator.md` | de verificat | — | — |
+| 12 | `content_agent/unelte.md` | de verificat | — | — |
+| 13 | `content_agent/context/instagram_brand_strategy_profile.md` | de verificat | — | — |
+| 14 | `content_agent/context/brand.md` | de verificat | — | — |
+| 15 | `content_agent/context/audience.md` | de verificat | — | — |
+| 16 | `content_agent/context/hashtaguri.md` | de verificat | — | — |
+| 17 | `content_agent/context/haine_folosite.md` | de verificat | — | — |
+| 18 | `content_agent/context/plan_continut.md` | de verificat | — | — |
+| 19 | `content_agent/prompts/README.md` | de verificat | — | — |
+| 20 | `content_agent/prompts/director_marketing.md` | de verificat | — | — |
+| 21 | `content_agent/prompts/instagram_carousel_prompt.md` | de verificat | — | — |
+| 22 | `content_agent/prompts/instagram_photo_prompt.md` | de verificat | — | — |
+| 23 | `content_agent/prompts/instagram_post_prompt.md` | de verificat | — | — |
+| 24 | `content_agent/prompts/instagram_reels_prompt.md` | de verificat | — | — |
+| 25 | `content_agent/prompts/instagram_stories_prompt.md` | de verificat | — | — |
+| 26 | `content_agent/prompts/studio_campanie.md` | de verificat | — | — |
+| 27 | `.claude/agents/agent-carusel.md` | de verificat | — | — |
+| 28 | `.claude/agents/agent-postare.md` | de verificat | — | — |
+| 29 | `.claude/agents/agent-poza.md` | de verificat | — | — |
+| 30 | `.claude/agents/agent-reels.md` | de verificat | — | — |
+| 31 | `.claude/agents/agent-stories.md` | de verificat | — | — |
+| 32 | `.claude/agents/arbitru.md` | de verificat | — | — |
+| 33 | `.claude/agents/auditor-copywriting.md` | de verificat | — | — |
+| 34 | `.claude/agents/auditor-reguli.md` | de verificat | — | — |
+| 35 | `.claude/agents/creative-director.md` | de verificat | — | — |
+| 36 | `.claude/agents/director-marketing.md` | de verificat | — | — |
+| 37 | `.claude/agents/research.md` | de verificat | — | — |
+| 38 | `.claude/agents/verificator-fapte.md` | de verificat | — | — |
+| 39 | `.claude/agents/verificator-imagini.md` | de verificat | — | — |
+| 40 | `.claude/agents/visual-designer.md` | de verificat | — | — |
+| 41 | `content_agent/context/abordare-noua/00-CITESTE-ma.md` | de verificat | — | — |
+| 42 | `content_agent/context/abordare-noua/01-strategie-de-crestere.md` | de verificat | — | — |
+| 43 | `content_agent/context/abordare-noua/02-rubrici-editoriale.md` | de verificat | — | — |
+| 44 | `content_agent/context/abordare-noua/03-directie-vizuala-pe-rubrici.md` | de verificat | — | — |
+| 45 | `content_agent/context/abordare-noua/04-identitate-vizuala-recunoastere.md` | de verificat | — | — |
+| 46 | `content_agent/context/abordare-noua/05-analiza-de-duminica.md` | de verificat | — | — |
+| 47 | `content_agent/context/abordare-noua/06-brief-seria-studio.md` | de verificat | — | — |
+| 48 | `content_agent/knowledge/profilul_meu.md` | de verificat | — | — |
