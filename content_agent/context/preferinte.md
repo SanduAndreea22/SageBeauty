@@ -908,3 +908,6 @@ Postările personale fără beauty: doar sâmbăta sau duminica (`content_strate
 
 ## 2026-11-15 — Swatch-ul din magazin: produsul (Andreea: «E Rhode bronzer, sunt cam toate nuanțele»)
 Swatch-urile din `knowledge/poze/swatch-magazin/` sunt de la bronzerul Rhode; ea spune că a făcut swatch pentru aproape toate nuanțele. Nuanța din prima poză rămâne `[DE CONFIRMAT]`; nume exacte de nuanțe doar după ce le spune ea sau după ambalaj/pagina oficială.
+
+## 2026-11-15 — Swatch-ul Rhode: nuanțele sunt amestecate (Andreea: «Sunt amestecate»)
+Poza `swatch-magazin-01` are mai multe nuanțe Rhode bronzer amestecate pe același loc; nu poate fi folosită ca swatch al unei singure nuanțe. Pentru culoarea exactă a unei nuanțe e nevoie de swatch separat (sau de poza oficială/ambalaj).
