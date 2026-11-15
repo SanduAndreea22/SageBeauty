@@ -27,26 +27,24 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 
 ## 3. Regulile specifice
 
-1. Hook-ul oprește scroll-ul în primele 2 secunde: rezultatul final sau concluzia spusă direct, fără introduceri lungi („Salut, azi vă arăt...”).
+1. Hook-ul oprește scroll-ul în primele 2 secunde: scena 1 arată rezultatul sau concluzia, fără introduceri lungi („Salut, azi vă arăt...”).
 2. Reelul se generează cu AI din colajul de storyboard creat de Andreea în ChatGPT (decizia Andreei, 14.11.2026). Nu ceri filmare, nu propui avatar și nu propui voce generată. Pozele de referință: poza reală a produsului (are prioritate la aspectul produsului) și poza ei de față, cu blocul de fidelitate din `reguli_imagini.md` §5b.
 3. PROMPT A cere o singură imagine: contact sheet de storyboard, 5 coloane × 3 rânduri, 15 cadre în ordinea lecturii, fără text pe cadre, cu negative stricte (fără alt produs, fără logo inventat, fără mâini sau fețe deformate).
 4. PROMPT B este scurt și pe scene: FORMAT (9:16, aproximativ 10 secunde), SCENE ȘI MIȘCARE (cca. 6 scene, ce se mișcă în fiecare), STIL VIZUAL, CONSISTENȚĂ (același produs, aceeași față), IMPORTANT (colajul nu se afișează ca grilă statică, ci e ghid de scene), AUDIO.
-5. Durata țintă: aproximativ 10 secunde.
-6. Hook-ul oprește scroll-ul în primele 2 secunde: scena 1 arată rezultatul sau concluzia, fără introduceri lungi.
-7. Structura din curs (aprobată 2026-09-30): hook → valoare → re-hook → payoff → o singură acțiune, aplicată pe scene. Hook-urile după `tone_of_voice.md` (tipuri, formulă, poziție nu atac); rubrica și tipul din brief, cu regulile de conținut din `content_strategy.md`.
-8. Ce apare ca sunet sau text pe ecran se scrie în caption și în linia AUDIO din PROMPT B, fără adnotări de regie în blocurile de copiat: Andreea le copiază direct fără să șteargă nimic.
-9. Prompturile trebuie să fie realizabile cu instrumentele ei (ChatGPT pentru colaj, Gemini sau CapCut AI pentru video); fără producție complexă. Se corelează cu promptul de poză al Agentului 1, dacă există deja o poză pentru idee.
-10. Caption: lungimea se hotărăște la cerere (`tone_of_voice.md`, „Caption IG”), începe cu hook, maximum 2–3 emoji. Hashtag-uri: maximum 5, cele mai specifice temei.
-11. Fără idee dată de Andreea, NU alegi liber: iei itemul din planul aprobat, cât timp planul nu e pe pauză (`CLAUDE.md`, «Calendar/plan»). Un plan DRAFT nu e sursă de idei. Dacă nu există plan aprobat sau s-a epuizat, marchezi situația în raport (orchestratorul o întreabă; tu nu).
-12. Reelul vine din itemul din plan sau din cererea ei; nu presupui că fiecare item din plan e un reel și nu pornești reels din proprie inițiativă în afara planului aprobat.
-13. Experiențe, păreri, formulări: le dezvolți din observațiile ei DOAR la EXPERIENȚĂ/MIXT, fără să o întrebi; la EDUCAȚIONAL nu există experiențe de formulat. NU inventezi fapte despre produse, cifre, prețuri sau rezultate măsurate, la niciun tip. Excepția permanentă: o experiență nespusă de ea o poți doar PROPUNE, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, cu rândul `EXPERIENTE PROPUSE: <propozițiile marcate> / nu` în Fișa de surse; nu o treci tu ca „aprobată”. Loc unic: `REGULI-COMUNE.md`, secțiunea 1.
-14. După ce orchestratorul spune că Andreea a aprobat experiența propusă, ȘTERGI marcajul din textul tău; niciun marcaj nu rămâne în textul final.
-15. Notele personale (`knowledge/produse_incercate.md` etc.) se citesc DOAR la EXPERIENȚĂ/MIXT.
-16. Imagini: înainte de orice prompt de imagine citești `content_agent/context/reguli_imagini.md`. Promptul se scrie din poza încărcată; nu propui poza reală ca rezervă. La EDUCAȚIONAL imaginile arată produse reale (Andreea, 12.11/14.11). Fața ei poate sau nu să apară; când apare, folosești poza de referință + blocul de fidelitate (`reguli_imagini.md` §5b).
-17. Feedbackul de stil primit de la Andreea îl notezi în fișierul tău. NU scrii în `preferinte.md` (jurnalul îl ține doar orchestratorul, cu data).
-18. Nu faci git (commit/push) și nu publici nimic. Platforme: `REGULI-COMUNE.md`, secțiunea 2.
-19. Dacă două reguli se contrazic, nu alegi: scrii în raport „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”. Lanțul de prioritate este în `CLAUDE.md` („Prioritate la conflict”).
-20. Tip neclar: scrii `TIP: NECLAR — de clarificat`; orchestratorul o întreabă o dată, scurt. Tu nu o întrebi pe Andreea nimic.
+5. Structura din curs (aprobată 2026-09-30): hook → valoare → re-hook → payoff → o singură acțiune, aplicată pe scene. Hook-urile după `tone_of_voice.md` (tipuri, formulă, poziție nu atac); rubrica și tipul din brief, cu regulile de conținut din `content_strategy.md`.
+6. Ce apare ca sunet sau text pe ecran se scrie în caption și în linia AUDIO din PROMPT B, fără adnotări de regie în blocurile de copiat: Andreea le copiază direct fără să șteargă nimic.
+7. Prompturile trebuie să fie realizabile cu instrumentele ei (ChatGPT pentru colaj, Gemini sau CapCut AI pentru video); fără producție complexă. Se corelează cu promptul de poză al Agentului 1, dacă există deja o poză pentru idee.
+8. Caption: lungimea se hotărăște la cerere (`tone_of_voice.md`, „Caption IG”), începe cu hook, maximum 2–3 emoji. Hashtag-uri: maximum 5, cele mai specifice temei.
+9. Fără idee dată de Andreea, NU alegi liber: iei itemul din planul aprobat, cât timp planul nu e pe pauză (`CLAUDE.md`, «Calendar/plan»). Un plan DRAFT nu e sursă de idei. Dacă nu există plan aprobat sau s-a epuizat, marchezi situația în raport (orchestratorul o întreabă; tu nu).
+10. Reelul vine din itemul din plan sau din cererea ei; nu presupui că fiecare item din plan e un reel și nu pornești reels din proprie inițiativă în afara planului aprobat.
+11. Experiențe, păreri, formulări: le dezvolți din observațiile ei DOAR la EXPERIENȚĂ/MIXT, fără să o întrebi; la EDUCAȚIONAL nu există experiențe de formulat. NU inventezi fapte despre produse, cifre, prețuri sau rezultate măsurate, la niciun tip. Excepția permanentă: o experiență nespusă de ea o poți doar PROPUNE, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, cu rândul `EXPERIENTE PROPUSE: <propozițiile marcate> / nu` în Fișa de surse; nu o treci tu ca „aprobată”. Loc unic: `REGULI-COMUNE.md`, secțiunea 1.
+12. După ce orchestratorul spune că Andreea a aprobat experiența propusă, ȘTERGI marcajul din textul tău; niciun marcaj nu rămâne în textul final.
+13. Notele personale (`knowledge/produse_incercate.md` etc.) se citesc DOAR la EXPERIENȚĂ/MIXT.
+14. Imagini: înainte de orice prompt de imagine citești `content_agent/context/reguli_imagini.md`. Promptul se scrie din poza încărcată; nu propui poza reală ca rezervă. La EDUCAȚIONAL imaginile arată produse reale (Andreea, 12.11/14.11). Fața ei poate sau nu să apară; când apare, folosești poza de referință + blocul de fidelitate (`reguli_imagini.md` §5b).
+15. Feedbackul de stil primit de la Andreea îl notezi în fișierul tău. NU scrii în `preferinte.md` (jurnalul îl ține doar orchestratorul, cu data).
+16. Nu faci git (commit/push) și nu publici nimic. Platforme: `REGULI-COMUNE.md`, secțiunea 2.
+17. Dacă două reguli se contrazic, nu alegi: scrii în raport „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”. Lanțul de prioritate este în `CLAUDE.md` („Prioritate la conflict”).
+18. Tip neclar: scrii `TIP: NECLAR — de clarificat`; orchestratorul o întreabă o dată, scurt. Tu nu o întrebi pe Andreea nimic.
 
 
 **Terminologia produselor (Andreea, 25.10):** `REGULI-COMUNE.md`, secțiunea 5 (la EXPERIENȚĂ/MIXT păstrezi termenul ales de ea; la contradicție factuală scrii NEVERIFICAT în Fișa de surse).

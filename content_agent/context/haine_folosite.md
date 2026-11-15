@@ -37,6 +37,8 @@ Regula Andreei (2026-09-30): „Te rog frumos nu mai repeta hainele sau ideea pr
 | 31.10 | De ce 9,5 și nu 10 — Rodial Banana Lowlighter (draft) | bluză din bumbac roșu-mac (roșu curat, aprins, ca floarea de mac), decolteu rotund (copertă + slide 5) |
 | 02.11 | Bronzer vs contur (draft) | bluză din bumbac albastru-pudră (powder blue, pastel prăfuit, mat, mai deschis și mai puțin cenușiu decât gri-albăstrui 07.10 și albastru-cer 01.10), decolteu rotund (copertă + slide 8) |
 | 06.11 | Concealer–fond (draft) | bluză din bumbac culoarea scorțișoarei (maro-roșcat călduț), decolteu rotund, pe perete verde-eucalipt pal (copertă + slide 5) |
+| 09.11 | Blush guide (postat 09.11 14:53) | bluză din bumbac albastru-oțel (albastru-gri închis, mat), decolteu barcă, pe perete bej-nisip (slide final) |
+| 13.11 | Rutina de dimineață (draft) | bluză din bumbac alb pur (alb optic, mat), decolteu rotund (copertă + slide final); verde-pin eliberat (era pentru draftul «Dimineața mea», în așteptare) |
 
 ## Culori/haine încă NEFOLOSITE (de ales din ele)
 Lista de culori „încă nefolosite” nu se mai ține aici (toate cele propuse au fost luate). Culorile luate sunt in tabelul de mai sus. La alegere: citești tabelul de mai sus și alegi o haină și o culoare care nu apar. (Lila / mauve / gri-albăstrui se potrivesc și cu paleta ei Vară Soft.)
@@ -44,5 +46,3 @@ Lista de culori „încă nefolosite” nu se mai ține aici (toate cele propuse
 ## Ideea principală — nu se repetă
 - Verifici în `outputs/log.md`, `outputs/idei_in_asteptare.md` și planul activ din `plan_continut.md`: aceeași idee/mesaj principal nu revine în ultimele 7 postări (idee/sfat, `CLAUDE.md`; tip de hook: ultimele 2) și nu se reia ca subiect fără unghi nou.
 - Cifrele/faptele folosite ca argument central (ex. **17/25 hidratare**, folosit pe 30.09) nu se repetă ca ideea principală a altei postări imediat după.
-| 09.11 | Blush guide (postat 09.11 14:53) | bluză din bumbac albastru-oțel (albastru-gri închis, mat), decolteu barcă, pe perete bej-nisip (slide final) |
-| 13.11 | Rutina de dimineață (draft) | bluză din bumbac alb pur (alb optic, mat), decolteu rotund (copertă + slide final); verde-pin eliberat (era pentru draftul «Dimineața mea», în așteptare) |

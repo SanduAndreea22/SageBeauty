@@ -935,3 +935,6 @@ Din corpul istoric al `plan_continut.md` rămân active doar «personale fără 
 
 ## 2026-11-15 — Rubrica în instrucțiunile pentru log (Andreea: «aprob AE1–AE3»; auditor lot 2, pct. 8)
 «Categoria din content_strategy.md» → «rubrica (din abordare-noua/02) și unghiul» în prompturile photo/post/reels/carousel și `agent-reels.md`; «aceeași rubrică ca sursa» la Stories; titlul «Rotație de teme» precizează că categoria = unghi, nu structură.
+
+## 2026-11-15 — Mici divergențe (Andreea: «aprob AF1–AF3, AF4 da»; auditor lot 2, pct. 9)
+Profil r.3: `abordare-noua/` câștigă și peste profil. `REGULI-COMUNE.md` r.38: virgulă dublă corectată. `agent-reels.md`: regulile duplicate 5 și 6 șterse (hook în regula 1, durata în regula 4), regulile renumerotate. `haine_folosite.md`: rândurile 09.11 și 13.11 mutate în tabel.
