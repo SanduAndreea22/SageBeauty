@@ -905,3 +905,6 @@ Procentele din `abordare-noua/01` (piloni și formate) nu sunt obligatorii; dire
 
 ## 2026-11-15 — Personale doar Sa/Du și prețuri (Andreea: «aprob VV1–VV4»)
 Postările personale fără beauty: doar sâmbăta sau duminica (`content_strategy.md`, `director-marketing.md`); scoasă din lista regulilor inactive din bannerul `plan_continut.md`. Prețurile/bugetele apar doar dacă le-a dat ea; directorul decide per brief dacă intră în text, nu pe imagine (`director-marketing.md`, regula 30).
+
+## 2026-11-15 — Swatch-ul din magazin: produsul (Andreea: «E Rhode bronzer, sunt cam toate nuanțele»)
+Swatch-urile din `knowledge/poze/swatch-magazin/` sunt de la bronzerul Rhode; ea spune că a făcut swatch pentru aproape toate nuanțele. Nuanța din prima poză rămâne `[DE CONFIRMAT]`; nume exacte de nuanțe doar după ce le spune ea sau după ambalaj/pagina oficială.

@@ -4,4 +4,4 @@ Fotografii reale ale ei (swatch pe dosul mâinii), trimise de ea. Folosite ca re
 
 | Fișier | Data | Produs / nuanță | Note |
 |---|---|---|---|
-| `2026-11-15-swatch-magazin-01.jpg` | 15.11.2026 | `[DE CONFIRMAT: produs și nuanță]` | Primul swatch făcut de ea în magazin («Am făcut primul swatch în magazin»). Dosul mâinii, mâneca gri a unei bluze, lumină de magazin; swatch mat, ton cald maroniu-bej, discret pe piele. |
+| `2026-11-15-swatch-magazin-01.jpg` | 15.11.2026 | Rhode bronzer (Andreea, 15.11: «e Rhode bronzer, sunt cam toate nuanțele»); nuanța din această poză: `[DE CONFIRMAT]` | Primul swatch făcut de ea în magazin («Am făcut primul swatch în magazin»). Dosul mâinii, mâneca gri a unei bluze, lumină de magazin; swatch mat, ton cald maroniu-bej, discret pe piele. |
