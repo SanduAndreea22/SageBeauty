@@ -875,3 +875,6 @@ Clauza «cât timp planul e pe pauză, doar ideea ei sau brieful» adăugată î
 
 ## 2026-11-14 — Studio: volum și slide-uri aliniate (Andreea: «aprob NN1–NN6»)
 Studio 1–2 caruseluri/săptămână (`orchestrator.md`, `director_marketing.md`); numărul de slide-uri fără minim/maxim (`studio_campanie.md`, `REGULI-COMUNE.md`, `creative-director.md`, `orchestrator.md`).
+
+## 2026-11-15 — Primul swatch real, făcut de ea în magazin (Andreea: «Am făcut primul swatch în magazin»)
+Poza salvată în `knowledge/poze/swatch-magazin/` (README cu tabel; produsul și nuanța `[DE CONFIRMAT]`). Folosibilă ca referință reală la swatch-uri (`reguli_imagini.md` §1).
