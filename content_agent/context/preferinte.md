@@ -929,3 +929,6 @@ Rd. 24: excepția «poza lipsă a unui produs real din lista ei» adăugată la 
 
 ## 2026-11-15 — `profilul_meu.md`: bio și prețuri (Andreea: «aprob AC1–AC2»; auditor lot 2, pct. 6)
 Bio-ul din `profilul_meu.md` trimite la `brand.md` («Bio nou»). Prețurile: doar dacă le dă ea, nu pe imagini.
+
+## 2026-11-15 — Corpul istoric al planului și «maxim o zi liberă» (Andreea: «aprob AD1–AD2, scoate regula cu ziua liberă»; auditor lot 2, pct. 7 și întrebarea 1)
+Din corpul istoric al `plan_continut.md` rămân active doar «personale fără beauty doar sâmbăta/duminica» și «niciodată două personale la rând». Regula «maxim o zi liberă pe săptămână» (03.11) este scoasă (4 postări principale/săptămână lasă oricum zile libere).
