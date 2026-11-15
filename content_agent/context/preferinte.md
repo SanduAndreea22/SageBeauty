@@ -899,3 +899,6 @@ Numele rapoartelor verificatorilor puse la zi; «3 observații + 1 recomandare»
 
 ## 2026-11-15 — Programul săptămânal din 01 (Andreea: «Programul ăla e doar un exemplu»)
 Programul săptămânal din `abordare-noua/01` §8 (Luni: review, Marți: Story, Miercuri: carusel, Joi: Reel etc.) este doar un exemplu, nu un plan și nu o regulă. Ziua și formatul fiecărui item le decide directorul în plan; Stories rămân ca până acum (pornesc dintr-un conținut existent, propuse în plan), până spune ea altfel.
+
+## 2026-11-15 — Procentele din 01 (Andreea: «La D2 nu trebuie neapărat respectat. Directorul decide»)
+Procentele din `abordare-noua/01` (piloni și formate) nu sunt obligatorii; directorul decide rubrica și formatul fiecărui item, fără procente fixe. Nu se schimbă nicio regulă activă (spun deja «fără procente fixe»). Alte decizii din același mesaj: D3 (prețul îl decide echipa: apare doar dacă l-a dat ea, nu pe imagine), D4 (Beauty Stories: aceeași aprobare ca la restul), D5 («personale doar sâmbăta/duminica» se aplică încă). Texte VV1–VV4 de aprobat.
