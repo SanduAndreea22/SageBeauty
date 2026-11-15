@@ -8,6 +8,6 @@
 
 **Numele rubricilor (Andreea, 14.11.2026):** cele cinci rubrici editoriale se numesc exact așa, în forma din `02-rubrici-editoriale.md`: 01 Beauty Stories, 02 The Honest Verdict, 03 Beauty Face-Off, 04 Beauty Diaries, 05 The Beauty Club. Alte denumiri nu se folosesc pentru rubrici. Educaționalul poate apărea în orice rubrică; nu e rubrică separată.
 
-**Ce conține:** 01 strategia de creștere (obiective, public, piloni, format, ritm, KPI) · 02 cele 5 rubrici editoriale (Beauty Stories, The Honest Verdict, Beauty Face-Off, Beauty Diaries, The Beauty Club) + educaționalul ca tip în oricare rubrică · 03 direcția vizuală pe rubrici + paleta de testat · 04 recognoscibilitate vizuală · 05 analiza de duminică.
+**Ce conține:** 01 strategia de creștere (obiective, public, format, ritm, KPI; pilonii și procentele din 01 sunt înlocuite de rubrici, 14.11) · 02 cele 5 rubrici editoriale (Beauty Stories, The Honest Verdict, Beauty Face-Off, Beauty Diaries, The Beauty Club) + educaționalul ca tip în oricare rubrică · 03 direcția vizuală pe rubrici + paleta de testat · 04 recognoscibilitate vizuală · 05 analiza de duminică.
 **Decizii de azi aflate în `context/preferinte.md`:** regula «o singură întrebare, fără reluare» ștearsă; directorul citește acest folder; planul pe PAUZĂ (reia ea); ce spune ea nu se salvează la `knowledge/examples/`.
-**Nu se aplică încă (nu cere ea):** rescrierea `identitate_vizuala.md`, a profilului strategic și a planului; ciorna calendarului 30 de zile (ÎNLOCUITĂ). Planul e pe pauză.
+**Aplicate cu aprobarea ei (14–15.11):** profilul strategic, `identitate_vizuala.md` (paleta rămâne flexibilă), regulile din prompturi și fișe. Planul e pe pauză.
