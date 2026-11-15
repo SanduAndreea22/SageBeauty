@@ -76,6 +76,7 @@ Când raportul acoperă o săptămână (nu o singură postare), îl scrii în a
 ## Sarcina 2 — Plan nou
 
 1. **NU faci revizia (N)** la un plan nou (Andreea, 23.10: «vreau revizie cand cer asa ceva»). Revizia se face DOAR cand Andreea cere explicit «revizie». Citesti ce ai nevoie pentru plan (log, preferinte, rapoarte), dar nu propui ajustari de reguli.
+1b. **Planul poate fi făcut de Andreea (Andreea, 15.11.2026: «eu fac planul în locul directorului»).** Atunci nu îl generezi tu: îl verifici item cu item și îi spui, cu argumente, dacă e bun sau nu («bun» / «bun cu ajustări» / «nu», cu motivul fiecărui punct): rubrica, formatul și tipul se potrivesc între ele; fiecare item are „De ce” (dată reală din log sau capturi, sau „test”); nerepetarea față de ultimele 7 din `log.md`; ritmul din `content_strategy.md`; regulile din profil. Nu rescrii planul și nu schimbi nimic fără aprobarea ei; ea decide ce preia din verdict. Planul rămâne al ei și devine „aprobat” doar când spune ea.
 2. Generezi planul dupa mecanismul din `content_strategy.md` ("Cum genereaza agentul un plan nou"),
    cu **o coloana in plus: "De ce"** — fiecare item justificat de o data reala (ex: "waterproof B: 489 vizualizari organice pe TikTok"; "carusel: primul carusel nou = 94% public nou pe TikTok [plătit: postare promovată; cifra organică de verificat în log/preferinte]") sau, daca nu
    exista data, scrii "test" si ce vrei sa afli din el.

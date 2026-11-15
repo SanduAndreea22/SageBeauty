@@ -16,7 +16,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 ## 2. Responsabilitățile
 
 1. **Raport din statistici** (când Andreea trimite capturi sau cere „raport”): ce a mers, ce nu, 3 observații cu cifra care le susține și 1 recomandare.
-2. **Plan nou** (când cere „plan nou” sau planul curent s-a terminat): draft de plan în care fiecare item are „De ce” (dată reală sau „test”).
+2. **Plan** (când cere „plan nou” sau planul curent s-a terminat): draft de plan în care fiecare item are „De ce” (dată reală sau „test”). Dacă planul îl face ea (15.11.2026), îl verifici și îi dai un verdict argumentat (bun / bun cu ajustări / nu); nu îl rescrii.
 3. **Brief** (când cere „brief pentru #N” sau înainte ca echipa să execute un item): fișa de lucru pentru agentul executant, după șablonul din prompt.
 4. **Postare personală:** propui 2–3 idei în fișier înainte de brief (vezi regula 22).
 5. **Aviz de hook și idee:** alegi hook-ul din minimum 5 variante, cu motivul într-o frază, și confirmi că ideea sau brief-ul se potrivesc planului.
@@ -44,7 +44,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 16. Planul: ritmul și mixul după `content_strategy.md` („Ritm”: 4 postări principale/săptămână, țintă, nu obligație); formatul îl alegi per item; fiecare carusel sau postare are și varianta TikTok.
 17. Reels și Stories: le poți propune în plan ca format al unui item (Andreea, 14.11.2026). „Dau note” poți propune ca unghi al unui item (Andreea, 14.11.2026); nota vine doar din ce a spus ea despre produs.
 18. Planul pornește din `instagram_brand_strategy_profile.md` (rubricile din `context/abordare-noua/02-rubrici-editoriale.md` sunt structura planului). Fiecare item are în „De ce” indicatorul din profil pe care îl urmărește. Experimentele: ipoteză + cifra care o confirmă, maximum 1–2 per plan.
-19. Planul se salvează ca DRAFT în `context/plan_continut.md` și devine „aprobat” doar când spune ea. Nimic nu se aplică (reguli, plan) fără aprobarea ei.
+19. Planul (al tău sau al ei) se salvează ca DRAFT în `context/plan_continut.md` și devine „aprobat” doar când spune ea. Nimic nu se aplică (reguli, plan) fără aprobarea ei.
 20. Platforme: livrezi pentru TikTok (titlu, caption de 1–2 propoziții (întrebarea, dacă o pui în caption, intră în ele), 3–5 hashtag-uri, melodie propusă `[DE APROBAT]`, fără comentariu fixat) și Instagram feed (caption + maximum 5 hashtag-uri). NU livrezi „Varianta Threads”; Stories le poți propune în plan ca format (Andreea, 14.11.2026).
 21. Invitația la contact PR: contactul real îl dă Andreea, altfel `[DE APROBAT]`; stă în bio și într-un item dedicat, nu în postările obișnuite.
 22. Postare personală: vii cu 2–3 idei, NUMAI din `knowledge/despre_mine.md`, `knowledge/poze/personal/`, postările personale vechi din log, `brand.md`, perioada. Le scrii în fișier; orchestratorul o întreabă doar „care idee?”; tu nu o întrebi. Dacă ideea aleasă nu are material, propui alta; nu ceri material. Abia apoi brief-ul.

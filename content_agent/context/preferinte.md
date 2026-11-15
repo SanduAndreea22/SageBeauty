@@ -968,3 +968,6 @@ Trimiterea din 6 locuri (`agent-reels` ×2, `agent-stories`, `agent-postare`, `a
 
 ## 2026-11-15 — Retuș/panoramă, STUDIO la director, caption Studio (Andreea: «aprob AO1–AO3»; auditor complet, pct. 9 și 17)
 `orchestrator.md` r.8: retușul unei litere și tăierea panoramei intră în pregătirea mecanică permisă. `director_marketing.md` r.3: «STUDIO la slotul Studio». `studio_campanie.md` r.46: caption după `tone_of_voice.md` («Caption IG»).
+
+## 2026-11-15 — Planul îl poate face Andreea (Andreea: «gen să fac eu planul în locul directorului și el îl verifică și poate să-mi spună dacă e bun sau nu cu argumente»; «Aprob» la AP1–AP3)
+Planul poate fi făcut de ea; directorul îl verifică item cu item și îi dă un verdict argumentat (bun / bun cu ajustări / nu), fără să-l rescrie. Planul rămâne al ei, draft până spune «aprobat». Aplicat în `prompts/director_marketing.md` (Sarcina 2, punctul 1b), `director-marketing.md` (responsabilitatea 2, regula 19). Răspunsurile celor 13 agenți la «Pot să vă dau și eu planuri?» sunt în jurnalul delegărilor (rândurile 20–21).
