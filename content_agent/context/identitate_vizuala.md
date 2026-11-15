@@ -57,7 +57,7 @@ suprapus**, pastrate la fel pe toate slide-urile ca postarea sa se recunoasca in
 
 - **Fata, look-uri, piele** → prompt AI; Andreea incarca in ChatGPT poza ei de referinta.
 - **Produse reale ale Andreei** (din `knowledge/produse_incercate.md`) → tot prompt AI, cu poza ei reala incarcata ca
-  REFERINTA (nu se posteaza); metoda exacta in `context/reguli_imagini.md` §2B. Daca nu exista poza reala, nu se scrie promptul din memorie: alegi alt produs sau alt unghi, fara sa o intrebi (`reguli_imagini.md`: promptul se scrie din poza incarcata)
+  REFERINTA (nu se posteaza); metoda exacta in `context/reguli_imagini.md` §2B. Daca nu exista poza reala, nu se scrie promptul din memorie: alegi alt produs sau alt unghi, fara sa o intrebi, daca produsul nu e in lista ei; daca e in lista ei si lipseste poza, se cere poza o data, prin orchestrator (`reguli_imagini.md`: promptul se scrie din poza incarcata)
   **Ceri explicit: "pe ambalaje nu apare niciun alt cod, numar sau text in afara celor scrise aici"**
   — ChatGPT a inventat codul "120C" pe sticla Rare Beauty la postarea #3 (2026-09-24).
 - **Produse reale, nu generice (decizia Andreei, 2026-09-25: "vreau sa fie produsele reale").** *(Se aplica la orice tip, inclusiv EDUCATIONAL — Andreea, 12.11/14.11, `context/reguli_imagini.md`.)*

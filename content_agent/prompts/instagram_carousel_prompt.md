@@ -95,7 +95,7 @@ se inteleaga singure si sa promita acelasi lucru.
 - **Textul de pe slide se cere direct in prompt**, intre ghilimele, cu pozitia si stilul lui
   (ChatGPT l-a redat corect, cu diacritice, la caruselul din 2026-09-23). Daca iese gresit, se ofera intai retusul local la greseli de o litera/un diacritic (`reguli_imagini.md` §4); prompt nou complet doar la greseli mari (fara Canva — Andreea, 2026-09-29); prompturile descriu si zona libera pentru text.
 - **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`), metoda din `context/reguli_imagini.md` (poza reala incarcata ca referinta, imaginea postata e cea generata) si fara coduri inventate — nu produse generice fara brand (la orice tip, inclusiv EDUCATIONAL, Andreea 12.11/14.11; parerile ei personale nu intra in text la EDUCATIONAL)
-  (Andreea, 2026-09-25). Lipseste produsul potrivit → alegi alt produs sau alt unghi; nu o intrebi. Accesoriile simple (discuri, hartie
+  (Andreea, 2026-09-25). Lipseste din lista ei → alegi alt produs sau alt unghi, fara sa o intrebi; e in lista ei, dar lipseste poza → se cere poza de la Andreea prin orchestrator (`reguli_imagini.md`). Accesoriile simple (discuri, hartie
   matifianta, servetele) pot ramane fara brand.
 - **Mâini în cadru (Andreea, 22.10):** la imaginile cu fața ei, nu pune mâini în cadru (AI-ul le deformează); mâinile apar doar când sunt esențiale și atunci cu «cinci degete bine formate pe fiecare mână».
 - **Textele mici de pe obiectele din fundal** (citate pe cana, bilețele, titluri de carti) sunt ok —

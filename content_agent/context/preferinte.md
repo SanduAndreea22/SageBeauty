@@ -911,3 +911,6 @@ Swatch-urile din `knowledge/poze/swatch-magazin/` sunt de la bronzerul Rhode; ea
 
 ## 2026-11-15 — Swatch-ul Rhode: nuanțele sunt amestecate (Andreea: «Sunt amestecate»)
 Poza `swatch-magazin-01` are mai multe nuanțe Rhode bronzer amestecate pe același loc; nu poate fi folosită ca swatch al unei singure nuanțe. Pentru culoarea exactă a unei nuanțe e nevoie de swatch separat (sau de poza oficială/ambalaj).
+
+## 2026-11-15 — «Produs fără poză» și condiția «din planul 16–22.11» (Andreea: «aprob WW1–WW4»; auditor lot 2, pct. 1)
+Produs din lista ei fără poză → se cere poza (o dată, prin orchestrator); produs în afara listei → alt produs/unghi. Aplicat în `identitate_vizuala.md` r.60 și `instagram_carousel_prompt.md` r.98. Condiția de dată «din planul 16–22.11» scoasă din `reguli_imagini.md` și `CLAUDE.md` (Vi 13 și Lu 16 rămân cu obiecte generice).
