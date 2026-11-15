@@ -920,3 +920,6 @@ Condiția pauzei adăugată în rândurile «Pasul următor» (photo/post/reels/
 
 ## 2026-11-15 — Ordinea de citire, o singură ordine (Andreea: «A, aprob YY1–YY4»; auditor lot 2, pct. 3)
 GRESELI primul, apoi `abordare-noua/00-CITESTE-ma.md`, apoi restul. Bannerele «Ordinea citirii» din 5 prompturi → trimitere la `content_agent/CLAUDE.md`; `prompts/README.md` și `CLAUDE.md` rădăcină aliniate; `orchestrator.md` se citește după `00-CITESTE-ma.md`.
+
+## 2026-11-15 — «Scop» în director + swatch-ul (Andreea: «aprob ZZ1–ZZ3»; «Swatch e o idee, nu înseamnă neapărat că vom scrie o postare. Directorul decide»)
+«Tip» → «scop» (creștere/brand) în `director_marketing.md` r.52, `director-marketing.md` r.38, `content_strategy.md` r.129 (auditor lot 2, pct. 4). Swatch-ul Rhode e doar o idee/material; dacă devine postare decide directorul, în plan. Întrebarea 3 din auditor (swatch real: doar referință sau și postat) rămâne la director, nu e regulă nouă.
