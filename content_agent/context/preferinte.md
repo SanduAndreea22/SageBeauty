@@ -896,3 +896,6 @@ Numele rapoartelor verificatorilor puse la zi; «3 observații + 1 recomandare»
 
 ## 2026-11-15 — Antete abordare-noua, banner plan istoric, rubrica în log (Andreea: «aprob UU1–UU7»)
 `abordare-noua/00`, `03`, `04`: notele de introducere puse la zi (textul ei din 01–05 neatins). `plan_continut.md`: corpul istoric nu are reguli active. `log.md`: coloana «Rubrica / unghi»; `orchestrator.md` rd. 27 cere rubrica în rândul nou.
+
+## 2026-11-15 — Programul săptămânal din 01 (Andreea: «Programul ăla e doar un exemplu»)
+Programul săptămânal din `abordare-noua/01` §8 (Luni: review, Marți: Story, Miercuri: carusel, Joi: Reel etc.) este doar un exemplu, nu un plan și nu o regulă. Ziua și formatul fiecărui item le decide directorul în plan; Stories rămân ca până acum (pornesc dintr-un conținut existent, propuse în plan), până spune ea altfel.
