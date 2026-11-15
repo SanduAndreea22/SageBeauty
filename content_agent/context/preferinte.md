@@ -941,3 +941,6 @@ Profil r.3: `abordare-noua/` câștigă și peste profil. `REGULI-COMUNE.md` r.3
 
 ## 2026-11-15 — Deciziile din auditul complet (Andreea, în răspuns la cele 7 întrebări)
 1. Swatch real postat sau doar referință: «Cum vreți voi» (decide echipa/directorul). 2. «Fără procente fixe» (cota «cel puțin o postare cu O poză pe săptămână» nu se mai aplică). 3. «Studio intră în postările din plan». 4. Rubrica fără brief: «Nu știu». 5. Titluri-etichetă («SPF-ul.», «Primerul.»): «Se acceptă». 6. Brief-ul Studio din `knowledge/examples/`: «Cum vreți voi». 7. Hashtag-uri: «orice hashtag, dar să aibă legătură cu contul».
+
+## 2026-11-15 — Rutarea «Beauty Stories» în CLAUDE.md rădăcină (Andreea: «Aprob AG1»; auditor complet, pct. 1)
+`CLAUDE.md` rădăcină: «stories»/«story» → Agent 5, dar nu «Beauty Stories» (rubrica 01); trimitere la `content_agent/CLAUDE.md`, «Rutare».

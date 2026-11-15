@@ -24,7 +24,7 @@ sau cunostinte proprii de marketing in locul lor.
 - Raport / plan nou / brief / statistici → `content_agent/prompts/director_marketing.md` (directorul de marketing)
 
 Nu trebuie sa numeasca fisierul explicit — rutezi automat pe baza cuvantului din cerere ("poza"/
-"prompt de poza" → Agent 1; "postare"/"caption" → Agent 2; "reel"/"reels" → Agent 3; "carusel" → Agent 4; "stories"/"story" → Agent 5). Daca cere mai
+"prompt de poza" → Agent 1; "postare"/"caption" → Agent 2; "reel"/"reels" → Agent 3; "carusel" → Agent 4; "stories"/"story" → Agent 5; nu și „Beauty Stories”, rubrica 01: vezi `content_agent/CLAUDE.md`, «Rutare»). Daca cere mai
 multe deodata, ruleaza-le pe rand ("tot pachetul": definitia in `content_agent/CLAUDE.md`, «Rutare»), in ordine: poza → postare → reel/carusel → stories. Daca cererea e ambigua si nu
 poti stabili care agent, **intreaba inainte sa scrii** — nu ghici si nu amesteca formatele.
 
