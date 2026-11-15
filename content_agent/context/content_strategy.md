@@ -4,7 +4,7 @@
 
 Contul a fost mutat pe nisa beauty in septembrie 2026 (la 22.09: 855 urmaritori, baza veche majoritar barbati, engagement mic = starea de pornire, nu un semn ca ceva nu functioneaza; nu se schimba tonul/strategia doar pe cifre mici). Cifrele curente sunt in `outputs/rapoarte/` si in `outputs/log.md`.
 
-**Reels (Andreea, 14.11.2026):** Reels-urile se pot propune în plan, ca format al unui item, alături de carusele, poze și Stories. Carusele + poze rămân formatele de bază.
+**Reels (Andreea, 14.11.2026):** Reels-urile se pot propune în plan, ca format al unui item, alături de carusele, poze și Stories.
 
 ## Ritm si mix de continut
 
@@ -19,8 +19,7 @@ Contul a fost mutat pe nisa beauty in septembrie 2026 (la 22.09: 855 urmaritori,
   directorul vine cu 2-3 idei, iar orchestratorul o intreaba doar „care idee?”; **nu doua personale la rand**. Beauty-ul se face de preferinta **cu ea in el**
   (format hibrid, ex. "baby pink vs rosu" 2026-09-29). Punct de control: se compara postarea
   personala cu cele beauty la aceeasi varsta (~48h); daca merge bine, directorul poate pune mai multe (frecventa nu e fixa, 14.11.2026).
-- **Mix de formate (profilul 2026-10-06 are prioritate: review-uri/note, makeup nou, comparatii, calendare/box-uri, skincare secundar, personal ocazional):** accent pe **carusele educationale** si **poze "wow"** (impact vizual puternic) —
-  acestea sunt formatele principale. **Reels-urile se propun in plan, ca format al unui item, de director** (Andreea, 14.11.2026); la o cerere de «pachet complet» fara reel numit explicit nu se adauga automat un reel.
+- **Mix de formate (profilul 2026-10-06 are prioritate: review-uri/note, makeup nou, comparatii, calendare/box-uri, skincare secundar, personal ocazional):** formatul se alege per item, fara procente fixe (Andreea, 14.11.2026). **Reels-urile se propun in plan, ca format al unui item, de director** (Andreea, 14.11.2026); la o cerere de «pachet complet» fara reel numit explicit nu se adauga automat un reel.
 - Cand Andreea cere explicit un reel sau directorul il propune in plan, se scrie dupa `instagram_reels_prompt.md`: reel generat cu AI din colajul de storyboard (~10 secunde, 9:16), fara filmare reala (vezi `brand.md`).
 
 ## Plan de continut — sursa de idei implicita
@@ -156,7 +155,7 @@ cerere individuala de continut — vezi sectiunea de mai sus):
 
 1. Verifica `content_agent/outputs/log.md` si `outputs/idei_in_asteptare.md` (arhiva planurilor: `outputs/planuri/INDEX.md`, doar cand cauti un unghi respins) — exclude categoriile/unghiurile folosite recent, ca sa nu se repete.
 2. Prefera implicit categoriile marcate *(liber)* — nu au nevoie de fapte pe care Andreea nu le-a dat — dar subiectele din profil (review-uri/note, makeup nou, comparatii, calendare/box-uri) au prioritate cand exista fapte; profilul castiga la conflict (2026-10-06).
-3. Pentru fiecare item, alege un unghi concret in acea categorie (nu genericul categoriei — un tips anume, un mit anume), si un tip de continut (poza/postare/carusel/reel) respectand mixul din "Ritm si mix de continut" (carusele + poze predominant, reels rar).
+3. Pentru fiecare item, alege un unghi concret in acea categorie (nu genericul categoriei — un tips anume, un mit anume), si un tip de continut (poza/postare/carusel/reel) respectand mixul din "Ritm si mix de continut" (formatul dupa idee, fara procente fixe).
 4. Categoriile *(au nevoie de fapte)* se folosesc doar cand exista date reale disponibile (in `produse_incercate.md`) — altfel se sar la generarea planului.
 5. Un plan tipic acopera aproximativ o saptamana-doua din ritmul stabilit (vezi «Ritm») — nu genera zeci de itemi deodata, ca sa ramana usor de revizuit si aprobat.
 

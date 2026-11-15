@@ -881,3 +881,6 @@ Poza salvată în `knowledge/poze/swatch-magazin/` (README cu tabel; produsul ș
 
 ## 2026-11-15 — Rămășițe vechi curățate (Andreea: «aprob PP1, PP3–PP6, PP8»)
 Aliniate la 14.11: `knowledge/profilul_meu.md` (Stories în plan, ritm 4, fața, Reels în plan), `audience.md`, `brand.md`, `tone_of_voice.md` (reels fără voiceover), `auditor-copywriting.md`, `verificare.md` (testul «coperta cu fața ei» șters). Rămân: PP2 (`content_strategy.md`), PP7 (TikTok video, întrebare deschisă), PP9 (profil §9, propoziție dublată).
+
+## 2026-11-15 — PP2 și PP9 aplicate (Andreea: «Aprob»)
+`content_strategy.md`: «carusele + poze formatele de bază/principale/predominant, reels rar» înlocuit cu «formatul se alege per item, fără procente fixe». Profil §9: propoziția dublată despre Studio ștearsă. PP7 (TikTok video) rămâne întrebare deschisă.
