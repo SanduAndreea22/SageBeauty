@@ -92,7 +92,7 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 
 ## Dupa livrare
 
-Salveaza prompturile in `content_agent/outputs/reels/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul. In fisierul tau scrii la final linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» (22.10; ideile si sfaturile din acest continut, ca sa se poata compara cu ultimele 7 postari). Dupa aceea **orchestratorul** adauga randul in `content_agent/outputs/log.md` (Status: draft; tip: reel, categoria din `content_strategy.md`, ideea centrala, calea fisierului). Daca ideea a venit din `plan_continut.md`, orchestratorul marcheaza itemul respectiv "facut" acolo.
+Salveaza prompturile in `content_agent/outputs/reels/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul. In fisierul tau scrii la final linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» (22.10; ideile si sfaturile din acest continut, ca sa se poata compara cu ultimele 7 postari). Dupa aceea **orchestratorul** adauga randul in `content_agent/outputs/log.md` (Status: draft; tip: reel, rubrica (din `abordare-noua/02`) si unghiul, ideea centrala, calea fisierului). Daca ideea a venit din `plan_continut.md`, orchestratorul marcheaza itemul respectiv "facut" acolo.
 
 Daca Andreea da feedback de stil/ton despre reel-ul asta, noteaza-l in fisierul tau (nu scrii in `preferinte.md`: jurnalul il tine doar orchestratorul, cu data — 22.10).
 

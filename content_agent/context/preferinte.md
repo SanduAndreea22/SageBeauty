@@ -932,3 +932,6 @@ Bio-ul din `profilul_meu.md` trimite la `brand.md` («Bio nou»). Prețurile: do
 
 ## 2026-11-15 — Corpul istoric al planului și «maxim o zi liberă» (Andreea: «aprob AD1–AD2, scoate regula cu ziua liberă»; auditor lot 2, pct. 7 și întrebarea 1)
 Din corpul istoric al `plan_continut.md` rămân active doar «personale fără beauty doar sâmbăta/duminica» și «niciodată două personale la rând». Regula «maxim o zi liberă pe săptămână» (03.11) este scoasă (4 postări principale/săptămână lasă oricum zile libere).
+
+## 2026-11-15 — Rubrica în instrucțiunile pentru log (Andreea: «aprob AE1–AE3»; auditor lot 2, pct. 8)
+«Categoria din content_strategy.md» → «rubrica (din abordare-noua/02) și unghiul» în prompturile photo/post/reels/carousel și `agent-reels.md`; «aceeași rubrică ca sursa» la Stories; titlul «Rotație de teme» precizează că categoria = unghi, nu structură.

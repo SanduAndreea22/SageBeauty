@@ -106,7 +106,7 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 ## Dupa livrare
 
 Salveaza setul in `content_agent/outputs/stories/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul. In fisierul tau scrii la final linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» (22.10; ideile si sfaturile din acest continut, ca sa se poata compara cu ultimele 7 postari). Dupa aceea orchestratorul adauga un rand in
-`content_agent/outputs/log.md` (Status: draft; tip: stories, aceeasi categorie ca si continutul sursa, ideea
+`content_agent/outputs/log.md` (Status: draft; tip: stories, aceeasi rubrica ca si continutul sursa, ideea
 centrala + tipul de sticker, calea fisierului). Itemul Stories din plan se marcheaza „facut” ca orice item.
 
 Daca Andreea da feedback de stil despre Stories, noteaza-l in fisierul tau (nu scrii in `preferinte.md`: jurnalul il tine doar orchestratorul, cu data — 22.10).

@@ -66,7 +66,7 @@ folosesti direct, fara sa consumi un item din el (vezi "Cand Andreea da o tema e
   primer face fondul "sa se adune". Idee: carusel "De ce se aduna fondul de ten peste primer" (sfat
   practic). Semnal: intrebarea vine exact din publicul tinta si exact pe tema caruselului.
 
-## Rotatie de teme (categorii de continut)
+## Rotatie de teme (categorii = unghiuri de continut, nu structura; structura sunt rubricile din `abordare-noua/02`)
 
 Fiecare categorie e marcata daca are nevoie de fapte concrete de la Andreea (produs/rezultat real)
 sau daca poate fi generata liber, din cunostinte generale de beauty:
