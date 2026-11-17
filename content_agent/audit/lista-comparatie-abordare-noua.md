@@ -21,7 +21,7 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 13 | `content_agent/context/brand.md` | aplicat | `audit/comparatie-13-brand.md` |
 | 14 | `content_agent/context/audience.md` | aplicat | `audit/comparatie-14-audience.md` |
 | 15 | `content_agent/context/tone_of_voice.md` | aplicat | `audit/comparatie-15-tone-of-voice.md` |
-| 16 | `content_agent/context/content_strategy.md` | în comparație | — |
+| 16 | `content_agent/context/content_strategy.md` | raport primit | `audit/comparatie-16-content-strategy.md` |
 | 17 | `content_agent/context/identitate_vizuala.md` | de făcut | — |
 | 18 | `content_agent/context/reguli_imagini.md` | de făcut | — |
 | 19 | `content_agent/context/limba_romana_beauty.md` | de făcut | — |
