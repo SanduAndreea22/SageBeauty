@@ -26,11 +26,11 @@ Evidență ținută de orchestrator. Un singur fișier pe rând: auditor → rap
 | 18 | `content_agent/context/plan_continut.md` | aplicat | `audit/fisier-18-plan-continut.md` | 17.11 (corpul mutat în `outputs/planuri/2026-11-04_11-17-planuri-incheiate.md`; ghid de pauză în fișier) |
 | 19 | `content_agent/prompts/README.md` | aplicat | `audit/fisier-19-prompts-readme.md` | 17.11 (pct. 1–8; README = exemple + trimiteri, fără reguli copiate) |
 | 20 | `content_agent/prompts/director_marketing.md` | raport primit | `audit/fisier-20-director-marketing.md` | — |
-| 21 | `content_agent/prompts/instagram_carousel_prompt.md` | în audit | — | — |
-| 22 | `content_agent/prompts/instagram_photo_prompt.md` | în audit | — | — |
-| 23 | `content_agent/prompts/instagram_post_prompt.md` | în audit | — | — |
-| 24 | `content_agent/prompts/instagram_reels_prompt.md` | în audit | — | — |
-| 25 | `content_agent/prompts/instagram_stories_prompt.md` | în audit | — | — |
+| 21 | `content_agent/prompts/instagram_carousel_prompt.md` | de verificat | — | — |
+| 22 | `content_agent/prompts/instagram_photo_prompt.md` | de verificat | — | — |
+| 23 | `content_agent/prompts/instagram_post_prompt.md` | de verificat | — | — |
+| 24 | `content_agent/prompts/instagram_reels_prompt.md` | de verificat | — | — |
+| 25 | `content_agent/prompts/instagram_stories_prompt.md` | de verificat | — | — |
 | 26 | `content_agent/prompts/studio_campanie.md` | de verificat | — | — |
 | 27 | `.claude/agents/agent-carusel.md` | de verificat | — | — |
 | 28 | `.claude/agents/agent-postare.md` | de verificat | — | — |
