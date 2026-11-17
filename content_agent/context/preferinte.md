@@ -1082,3 +1082,6 @@ Aplicat în `content_agent/CLAUDE.md`: r.103 + r.135 (abordarea nouă și decizi
 
 ## 2026-11-17 — Comparația 12 (`context/instagram_brand_strategy_profile.md`): aplicat (Andreea: «Aprob»)
 În profilul strategic: r.21 (după citatul ei din 06.10: «Ordinea indicatorilor în vigoare: rândul următor, Andreea, 14.11.2026»; citatul rămâne); r.43 («luminoasă la majoritatea rubricilor» → «după rubrică, cu direcția vizuală din `abordare-noua/03`»). R.51 («X vs Y» educațional, fără părerile ei) neschimbat: decizia ei din 14.10. Fără contradicții confirmate, nimic șters. Raport: `audit/comparatie-12-profil-strategic.md`.
+
+## 2026-11-17 — Comparația 13 (`context/brand.md`): aplicat (Andreea: «Aprob»)
+În `brand.md` r.3: «nu despre conversie/vânzare» → «nu despre vânzare» («conversia» = vizitator → urmăritor, cum o folosește `abordare-noua/01` și r.12 din același fișier). Neschimbate: PR și «📩 PR: DM» (decizia 06.10), preferințele de texturi, ordinea makeup/skincare, «before/after senzaționalist»/«reclamă agresivă», postările fixate. Fără contradicții confirmate. Raport: `audit/comparatie-13-brand.md`.

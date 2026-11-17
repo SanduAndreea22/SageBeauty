@@ -1,6 +1,6 @@
 # Brand — SageBeauty
 
-> **SageBeauty nu vinde nimic** — e un cont personal de beauty content, nu o afacere cu servicii/produse de vandut. Continutul e despre experienta, parerea si stilul Andreei, nu despre conversie/vanzare.
+> **SageBeauty nu vinde nimic** — e un cont personal de beauty content, nu o afacere cu servicii/produse de vandut. Continutul e despre experienta, parerea si stilul Andreei, nu despre vanzare.
 
 ## Ce e SageBeauty
 
