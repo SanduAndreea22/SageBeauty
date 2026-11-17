@@ -1058,3 +1058,6 @@ Aplicat în `content_agent/CLAUDE.md`: r.103 + r.135 (abordarea nouă și decizi
 
 ## 2026-11-17 — Comparația 02 (`/CLAUDE.md`): fără modificări; ce contează = contradicția cu abordarea nouă (Andreea: «Legat de contracții acum primul fisier e aliniat cu noua abordare...daca se contrazice cu alte fisiere se contrazice cu noua abordare si le luam pe rand oricum fișierele»)
 `/CLAUDE.md` nu contrazice abordarea nouă; observațiile 2a (copia rutării) și 2b (cine citește `content_agent/CLAUDE.md` integral) sunt diferențe între fișiere, nu cu abordarea nouă, deci nu se aplică acum. Criteriul comparațiilor: doar contradicția cu abordarea nouă; diferențele dintre fișiere se rezolvă când vine rândul fiecărui fișier.
+
+## 2026-11-17 — Comparația 03 (`GRESELI-CARE-NU-SE-REPETA.md`): aplicat (Andreea: «Aplica tot»)
+În `GRESELI-CARE-NU-SE-REPETA.md`: r.3 primește excepția (abordarea nouă și deciziile ei din 14.11+ câștigă fără anunț; se anunță doar conflictele între reguli la fel de noi sau neacoperite); pct. 5 («planul … făcut de Andreea, iar directorul îl verifică»); pct. 16 (trimitere la Studio: povești imaginare permise, aprobate prin decizia ei finală, `REGULI-COMUNE.md` §6). Raport: `audit/comparatie-03-GRESELI.md`.
