@@ -1073,3 +1073,6 @@ Aplicat în `content_agent/CLAUDE.md`: r.103 + r.135 (abordarea nouă și decizi
 
 ## 2026-11-17 — Comparația 07 (`unelte.md`): aplicat (Andreea: «Facem toate propunerile»)
 În `unelte.md`: rând nou pentru Stories (fundal 9:16 din ChatGPT, text și sticker direct în Instagram, doar în plan); rând nou pentru analiza de duminică (`director-marketing`, pornit de orchestrator doar când cere ea sau trimite capturile); la imaginile cu produsele ei reale: fața ei din poza de referință, trăsăturile fidele. Panorama «în 3 slide-uri» (r.13, ca în `studio_campanie.md` r.31) rămâne neschimbată (recomandarea; propunerea alternativă «numărul îl hotărăște `visual-designer`» nu s-a aplicat). Raport: `audit/comparatie-07-unelte.md`.
+
+## 2026-11-17 — Comparația 10 (`knowledge/profilul_meu.md`): aplicat (Andreea: «Aprob»)
+În `knowledge/profilul_meu.md`: r.31 («Ten mixt (variază între uscat, gras și sensibil)», detaliile Focuskin rămân în `analiza_ten.md`); r.96 («Beauty-ul poate avea sau nu fața mea; unele postări sunt doar despre produs»); r.98 (imagini: de regulă prompturi pentru ChatGPT; excepție pozele reale făcute de ea, puse în plan și aprobate; trăsăturile fidele). Texte la persoana I, ca restul fișierului. Neschimbate: r.97, r.101–103, r.15 (la `brand.md`). Raport: `audit/comparatie-10-profilul-meu.md`.

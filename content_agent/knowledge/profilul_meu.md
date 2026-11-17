@@ -28,7 +28,7 @@
 
 ## Pielea și trăsăturile mele
 
-- **Ten gras, dar deshidratat.** Analiza cu aparatul Focuskin (sept. 2025) a măsurat sebum 432 față de o
+- **Ten mixt (variază între uscat, gras și sensibil).** Detaliile analizei cu aparatul Focuskin (sept. 2025) sunt în `knowledge/analiza_ten.md`. Machiajul nu ține mult.
   medie de 190 și hidratare 17 față de un optim de 25. Machiajul nu ține mult. → `knowledge/analiza_ten.md`
 - **Poza mea de referință pentru față:** `knowledge/poze/andreea-referinta-fata.jpg` (păr blond, lung, ondulat; ochi albaștri).
 - **Ochi albaștri, ochi căzuți, fața rotundă, buze pline.** → `knowledge/profil_frumusete.md` (Makeup DNA, AI)
@@ -93,9 +93,9 @@
 - **Platforme:** doar TikTok și feed-ul de Instagram. Fără Threads; Stories doar ca format propus în plan (14.11.2026).
 - **Ritm:** 4 postări principale pe săptămână (14.11.2026).
 - **Mix:** postări personale ocazional, fără procent fix, niciodată două la rând (Andreea, 14.11.2026).
-  Beauty-ul, de preferință, cu mine în el.
+  Beauty-ul poate avea sau nu fața mea; unele postări sunt doar despre produs (14.11.2026).
 - **Postările personale** le face echipa. Directorul vine cu 2–3 idei și decidem împreună.
-- **Imagini:** doar prompturi pentru ChatGPT (eu nu fac poze). Produsele din imagini sunt produsele mele
+- **Imagini:** de regulă prompturi pentru ChatGPT. Excepție: pozele reale făcute de mine (ex. swatch-uri), puse în plan și aprobate de mine (`context/reguli_imagini.md` §1). Produsele din imagini sunt produsele mele reale. Trăsăturile mele rămân fidele și constante; restul poate varia (14.11.2026).
   reale. Trăsăturile ei rămân fidele și constante; restul poate varia (14.11.2026).
 - **Reels:** se propun în plan ca format (14.11.2026).
 - **Ce merge cel mai bine** (datele mele):
