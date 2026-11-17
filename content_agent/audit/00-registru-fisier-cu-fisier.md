@@ -21,7 +21,7 @@ Evidență ținută de orchestrator. Un singur fișier pe rând: auditor → rap
 | 13 | `content_agent/context/instagram_brand_strategy_profile.md` | de verificat | — | — |
 | 14 | `content_agent/context/brand.md` | aplicat | `audit/fisier-14-brand.md` | 16.11 (pct. 1–10; bio TikTok și formularea tenului confirmate de ea) |
 | 15 | `content_agent/context/audience.md` | aplicat | `audit/fisier-15-audience.md` | 16.11 (pct. 1–5; pct. 6 la fișierele 8 și 20) |
-| 16 | `content_agent/context/hashtaguri.md` | raport primit | `audit/fisier-16-hashtaguri.md` | — |
+| 16 | `content_agent/context/hashtaguri.md` | aplicat | `audit/fisier-16-hashtaguri.md` | 17.11 (pct. 1–5; decizia 6: cifra scoasă; decizia 7: seturile rămân puncte de pornire) |
 | 17 | `content_agent/context/haine_folosite.md` | aplicat | `audit/fisier-17-haine-folosite.md` | 17.11 (pct. 1–6; liniile de trimitere în fișele agent-carusel/-postare/-reels la fișierele lor) |
 | 18 | `content_agent/context/plan_continut.md` | de verificat | — | — |
 | 19 | `content_agent/prompts/README.md` | de verificat | — | — |

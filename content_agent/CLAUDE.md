@@ -170,7 +170,7 @@ content_agent/
 │   ├── preferinte.md      ← JURNALUL datat al cuvintelor ei (nu se citeste la fiecare cerere; se deschide doar cand cauti de unde vine o decizie)
 │   ├── instagram_brand_strategy_profile.md ← ✅ PROFIL STRATEGIC aprobat 2026-10-06 (sursa de referinta)
 │   ├── haine_folosite.md  ← registru haine (articol + culoare) nerepetate
-│   └── hashtaguri.md      ← hashtag-uri (max 5; regula: tone_of_voice.md)
+│   └── hashtaguri.md      ← hashtag-uri (numărul și regula: tone_of_voice.md)
 ├── knowledge/               ← fapte verificabile, nu se inventeaza
 │   ├── produse_incercate.md ← produse reale folosite de Andreea (skincare + 16 makeup notate)
 │   ├── analiza_ten.md     ← analiza profesionala a tenului ei (ten gras, deshidratat)
