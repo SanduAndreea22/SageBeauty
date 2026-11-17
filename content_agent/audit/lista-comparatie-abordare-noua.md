@@ -1,0 +1,51 @@
+# Lista fișierelor de comparat cu abordarea nouă (Andreea, 17.11.2026)
+
+Metoda (Andreea): referința = `content_agent/context/abordare-noua/00–06` + deciziile ei din `context/preferinte.md` datate 14.11–17.11. Un fișier pe rând, un singur agent. Agentul verifică din fișier **ce e în contradicție cu abordarea nouă**. Fișierele deja aplicate înainte se refac (nu s-a luat abordarea nouă ca referință). `abordare-noua/00–06` nu se auditează; `knowledge/curs/` rămâne neatins.
+
+Stări: de făcut / în comparație / raport primit / aplicat.
+
+| Nr | Fișier | Stare | Raport |
+|---|---|---|---|
+| 1 | `content_agent/CLAUDE.md` | de făcut | — |
+| 2 | `CLAUDE.md` | de făcut | — |
+| 3 | `content_agent/GRESELI-CARE-NU-SE-REPETA.md` | de făcut | — |
+| 4 | `content_agent/REGULI-COMUNE.md` | de făcut | — |
+| 5 | `content_agent/orchestrator.md` | de făcut | — |
+| 6 | `content_agent/verificare.md` | de făcut | — |
+| 7 | `content_agent/unelte.md` | de făcut | — |
+| 8 | `content_agent/STARE.md` | de făcut | — |
+| 9 | `content_agent/prompts/README.md` | de făcut | — |
+| 10 | `content_agent/knowledge/profilul_meu.md` | de făcut | — |
+| 11 | `content_agent/knowledge/despre_mine.md` | de făcut | — |
+| 12 | `content_agent/context/instagram_brand_strategy_profile.md` | de făcut | — |
+| 13 | `content_agent/context/brand.md` | de făcut | — |
+| 14 | `content_agent/context/audience.md` | de făcut | — |
+| 15 | `content_agent/context/tone_of_voice.md` | de făcut | — |
+| 16 | `content_agent/context/content_strategy.md` | de făcut | — |
+| 17 | `content_agent/context/identitate_vizuala.md` | de făcut | — |
+| 18 | `content_agent/context/reguli_imagini.md` | de făcut | — |
+| 19 | `content_agent/context/limba_romana_beauty.md` | de făcut | — |
+| 20 | `content_agent/context/hashtaguri.md` | de făcut | — |
+| 21 | `content_agent/context/haine_folosite.md` | de făcut | — |
+| 22 | `content_agent/context/plan_continut.md` | de făcut | — |
+| 23 | `content_agent/prompts/director_marketing.md` | de făcut | — |
+| 24 | `content_agent/prompts/instagram_carousel_prompt.md` | de făcut | — |
+| 25 | `content_agent/prompts/instagram_photo_prompt.md` | de făcut | — |
+| 26 | `content_agent/prompts/instagram_post_prompt.md` | de făcut | — |
+| 27 | `content_agent/prompts/instagram_reels_prompt.md` | de făcut | — |
+| 28 | `content_agent/prompts/instagram_stories_prompt.md` | de făcut | — |
+| 29 | `content_agent/prompts/studio_campanie.md` | de făcut | — |
+| 30 | `.claude/agents/agent-carusel.md` | de făcut | — |
+| 31 | `.claude/agents/agent-postare.md` | de făcut | — |
+| 32 | `.claude/agents/agent-poza.md` | de făcut | — |
+| 33 | `.claude/agents/agent-reels.md` | de făcut | — |
+| 34 | `.claude/agents/agent-stories.md` | de făcut | — |
+| 35 | `.claude/agents/arbitru.md` | de făcut | — |
+| 36 | `.claude/agents/auditor-copywriting.md` | de făcut | — |
+| 37 | `.claude/agents/auditor-reguli.md` | de făcut | — |
+| 38 | `.claude/agents/creative-director.md` | de făcut | — |
+| 39 | `.claude/agents/director-marketing.md` | de făcut | — |
+| 40 | `.claude/agents/research.md` | de făcut | — |
+| 41 | `.claude/agents/verificator-fapte.md` | de făcut | — |
+| 42 | `.claude/agents/verificator-imagini.md` | de făcut | — |
+| 43 | `.claude/agents/visual-designer.md` | de făcut | — |
