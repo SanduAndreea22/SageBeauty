@@ -1064,3 +1064,6 @@ Aplicat în `content_agent/CLAUDE.md`: r.103 + r.135 (abordarea nouă și decizi
 
 ## 2026-11-17 — Comparația 04 (`REGULI-COMUNE.md`): aplicat (Andreea: «Aprob tot»)
 În `REGULI-COMUNE.md`: r.3 (abordarea nouă și deciziile ei din 14.11+ câștigă față de fișier; profilul scos din propoziție); ordinea de citire (r.3) și «Citire integrală» (§4): `00` plus `01`–`06` înainte de orice conținut sau plan, ca în `content_agent/CLAUDE.md` r.7. Ipotezele (buget 200 lei, «o lună», regula Dovadă) rămân neatinse; Dovada se judecă la fișierul 16. Raport: `audit/comparatie-04-REGULI-COMUNE.md`.
+
+## 2026-11-17 — Comparația 05 (`orchestrator.md`): aplicat (Andreea: «Ok. Aprob»)
+În `orchestrator.md`: r.24 (planul poate fi făcut de ea, directorul îl verifică și îi dă verdict argumentat, planul rămâne al ei până spune „aprobat”); pachetul auditorului: `TIP: … / STUDIO`; rând nou: analiza de duminică o pornește orchestratorul (la `director-marketing`) doar când cere ea sau trimite capturile. Studio cu planul pe pauză: neschimbat (acoperit în `CLAUDE.md`). Raport: `audit/comparatie-05-orchestrator.md`.
