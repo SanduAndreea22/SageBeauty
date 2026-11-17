@@ -39,7 +39,7 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 - [ ] Primul rand / coperta e un hook de **una, cel mult doua propozitii scurte**, dintr-un tip din `tone_of_voice.md`,
       diferit de ultimele 2 din `outputs/log.md`.
 - [ ] Un singur mesaj principal.
-- [ ] **Haine și ideea principală nu se repetă** *(Andreea, 2026-09-30)*: hainele (articol ȘI culoare) din prompturile de imagine cu Andreea nu apar în `context/haine_folosite.md`; ideea principală / argumentul central nu repetă o postare recentă (`outputs/log.md`; idee/sfat: ultimele 7 postări, `CLAUDE.md`; tip de hook: ultimele 2). Haina nouă se adaugă în registru.
+- [ ] **Haine și ideea principală nu se repetă** *(Andreea, 2026-09-30)*: hainele (articol ȘI culoare) din prompturile de imagine cu Andreea nu apar în `context/haine_folosite.md`; ideea principală / argumentul central nu repetă o postare recentă (`outputs/log.md`; idee/sfat: ultimele 7 postări, `CLAUDE.md`; tip de hook: ultimele 2). Haina nouă se adaugă în registru (la livrarea draftului, de orchestrator; nu la seria Studio).
 - [ ] Hook: numește o **situație reală** a publicului (nu un subiect general), se înțelege în <2 secunde, iar
       hook-ul și ultimul rând promit același lucru. Formulele care ar implica experiență/date inventate
       („oamenii mă întreabă", „am vorbit cu cineva", „cel mai popular subiect") nu apar fără fapt real.
@@ -52,9 +52,7 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 - [ ] **Produse și PR** (obiectiv Andreea 2026-09-30): numele produselor/mărcilor exacte; un produs primit PR e marcat clar („primit PR / cadou”), iar „cu banii mei” apare doar la produse cumpărate de ea.
 - [ ] **Ziua 3** (curs Ziua 3, 01.10 — aprobat de Andreea, 2026-10-01): simptomul e separat de cauză; se spune rezultatul concret (real), nu doar caracteristica; finalul invită fără presiune („acum sau niciodată”, frică = pică); costul inacțiunii, dacă apare, e real și fără ton de frică.
 - [ ] **Funcția de încredere** (doar dacă brief-ul o are; curs 30.09, regulă aprobată: „fă reguli din toate”): întrebarea din brief (ce învață / ce proces vede / ce rezultat observă / ce înțelege despre ea) are răspuns clar în conținut.
-- [ ] **Valori** (curs 30.09, regulă aprobată: „fă reguli din toate”): poziție, nu atac (fără „cine face asta greșește”, fără atac la mărci/creatoare; review-ul negativ al unui produs este permis, cu argumente concrete din nota ei: produsul se critică, nu marca sau persoanele); opinia e dezvoltată din nota ei (fără experiențe noi neexprimate decât cele aprobate de ea, excepția permanentă 21–22.10); comparativul nu rușinează publicul.
-- [ ] **Dovadă** (curs 30.09, regulă aprobată: „fă reguli din toate”; 22.10: la EDUCAȚIONAL excepția experiențelor propuse nu se aplică, dovada vine doar din fapte publice cu sursă de la `research`, nu din notele ei, și nimic nu se inventează; rezultatul real al altcuiva doar din mesaj real cu acord sau citat real cu URL de la `research`, atribuit): are punct de plecare, ce a aplicat, rezultat observabil și perioadă — toate reale, din sursele permise tipului (EXPERIENȚĂ/MIXT: notele ei; EDUCAȚIONAL: Fișa de surse și raportul `research`), nu inventate; fără laude vagi („recomand cu drag”, „mi-a plăcut foarte mult”) în locul faptelor; **nu se prezintă poze false drept dovadă/rezultat real** (înainte/după, „pielea mea după o lună”, rezultate de vânzări, recenzii/testimoniale de la clienți inventate sau poze false cu ele) — clarificat de Andreea 30.09: regula din curs privește dovada falsă, NU imaginile AI de stil/atmosferă cu ea (acelea sunt ok, **fără mențiune „ilustrație AI”** în postare sau alt text); rezultatul altcuiva doar din mesaj real, cu acord.
-- [ ] **Culise** (curs 30.09, regulă aprobată: „fă reguli din toate”): are context (nu „cafea și laptop”); Momentul → Decizia → Criteriul → Legătura; momentul și decizia sunt reale, din ce a spus ea. Postarea personală are sens doar din cuvintele ei.
+- [ ] **Dovadă** (la EDUCAȚIONAL excepția experiențelor propuse nu se aplică, dovada vine doar din fapte publice cu sursă de la `research`, nu din notele ei, și nimic nu se inventează; Andreea 15.11; rezultatul real al altcuiva doar din mesaj real cu acord sau citat real cu URL de la `research`, atribuit): are punct de plecare, ce a aplicat, rezultat observabil și perioadă — toate reale, din sursele permise tipului (EXPERIENȚĂ/MIXT: notele ei; EDUCAȚIONAL: Fișa de surse și raportul `research`), nu inventate; fără laude vagi („recomand cu drag”, „mi-a plăcut foarte mult”) în locul faptelor; **nu se prezintă poze false drept dovadă/rezultat real** (înainte/după, „pielea mea după o lună”, rezultate de vânzări, recenzii/testimoniale de la clienți inventate sau poze false cu ele) — clarificat de Andreea 30.09: regula din curs privește dovada falsă, NU imaginile AI de stil/atmosferă cu ea (acelea sunt ok, **fără mențiune „ilustrație AI”** în postare sau alt text); rezultatul altcuiva doar din mesaj real, cu acord.
 - [ ] **Hook:** insight-ul emoțional nu e o trăire inventată a ei; tipul Transformare doar cu înainte/după real; coperta de tip pattern interrupt e legată direct de mesaj.
 - [ ] **Caption IG = regula unica din `tone_of_voice.md` („Caption IG”)**: lungimea, intrebarea (locul il alege brief-ul), fraza de trimitere, hashtag-urile si emoji: doar acolo, fara cifre repetate aici; hook-ul este pe imagini; fără liste de produse/nuanțe în caption (rămân în alt text și pe slide-uri). Caption-urile deja aprobate pentru 02.10, 03.10 și 05.10 rămân neschimbate.
 - [ ] **Hashtag-uri și emoji:** limitele din `tone_of_voice.md` („Caption IG”).
@@ -166,7 +164,7 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 
 - [ ] 4:5 pentru feed (9:16 doar la Stories/Reels).
 - [ ] Textura reala a pielii ceruta explicit — nu "piele impecabila".
-- [ ] Haina: vezi punctul cu registrul `context/haine_folosite.md` (articol si culoare nerepetate); machiajul difera de ultimele 2-3 poze din log (exceptie: produsul subiect).
+- [ ] Haina: vezi punctul cu registrul `context/haine_folosite.md` (articol si culoare nerepetate; haina se adaugă la livrarea draftului, de orchestrator; nu la seria Studio); machiajul difera de ultimele 2-3 poze din log (exceptie: produsul subiect).
 
 - [ ] Machiajul porneste de la `knowledge/profil_frumusete.md`, fara eyeliner grafic.
 
@@ -213,7 +211,7 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 - [ ] **`auditor-copywriting`, Partea B (controlul de reguli), ruleaza inainte ca Andreea sa vada continutul si da verdictul GATA.**
 
 - [ ] Ideea vine din `context/plan_continut.md` (planul activ aprobat, cât timp nu e pe pauză; sau a dat-o Andreea explicit; sau vine din brief).
-- [ ] Dupa livrare: salvat in `outputs/`, rand in `outputs/log.md` cu **Status: draft** (+ «Sfaturi/idei spuse», 3–5 cuvinte-cheie, scrise de executant), item marcat "facut" in plan.
+- [ ] Dupa livrare: salvat in `outputs/`, rand in `outputs/log.md` cu **Status: draft** (+ «Sfaturi/idei spuse», 3–5 cuvinte-cheie, scrise de executant), item marcat "facut" in plan (dacă există plan activ), rubrica în rândul din log (`abordare-noua/02`).
 - [ ] **Cand se schimba o regula** (in orice fisier din `context/` sau aici), treci prin aceasta lista
       toate randurile din log cu Status **draft** si repara-le — continutul nepublicat nu ramane pe
       reguli vechi. Cand Andreea spune ca a postat ceva, Status devine **publicat**.
