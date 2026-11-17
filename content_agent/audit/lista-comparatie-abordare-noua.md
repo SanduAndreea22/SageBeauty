@@ -7,7 +7,7 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | Nr | Fișier | Stare | Raport |
 |---|---|---|---|
 | 1 | `content_agent/CLAUDE.md` | aplicat | `audit/comparatie-01-content-agent-CLAUDE.md` |
-| 2 | `CLAUDE.md` | de făcut | — |
+| 2 | `CLAUDE.md` | în comparație | — |
 | 3 | `content_agent/GRESELI-CARE-NU-SE-REPETA.md` | de făcut | — |
 | 4 | `content_agent/REGULI-COMUNE.md` | de făcut | — |
 | 5 | `content_agent/orchestrator.md` | de făcut | — |
