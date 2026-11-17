@@ -4,7 +4,7 @@
 
 > **CITEȘTE PRIMA: `GRESELI-CARE-NU-SE-REPETA.md`** (reguli scurte ale Andreei, citite de toți agenții).
 
-> **Ordinea unică de citire (E10, 2026-10-13; 22.10: + REGULI-COMUNE; 26.10: + fișa agentului):** 1. `GRESELI-CARE-NU-SE-REPETA.md` → 2. `context/abordare-noua/00-CITESTE-ma.md` (13 rânduri: direcția în vigoare, câștigă la conflict; citit de toți agenții; înainte de orice conținut sau plan, directorul și executanții citesc și `01`–`05` din folder) → 3. `REGULI-COMUNE.md` (ce se inventează, platforme, public, citire integrală; citit de toți agenții) → 4. fișa agentului din `.claude/agents/` și lista ei de citit; din acest fișier (orchestratorul și `auditor-reguli` îl citesc integral; orchestratorul citește și `orchestrator.md`, imediat după `00-CITESTE-ma.md`) ceilalți agenți citesc doar secțiunile din fișa lor: «Reguli de continut» și «Echipa ca agenti separati» → 5. profilul strategic `context/instagram_brand_strategy_profile.md` → 6. restul (brand, audience, tone_of_voice, limba_romana_beauty; `knowledge/` după tipul conținutului). `STARE.md` (ce e deschis acum) se citește la început de sesiune, după `00`, de sesiunea principală (`CLAUDE.md` din rădăcină). Orice alt „citește primul” din fișe și prompturi înseamnă „în ordinea de aici”.
+> **Ordinea unică de citire (E10, 2026-10-13; 22.10: + REGULI-COMUNE; 26.10: + fișa agentului):** 1. `GRESELI-CARE-NU-SE-REPETA.md` → 2. `context/abordare-noua/00-CITESTE-ma.md` (13 rânduri: direcția în vigoare, câștigă la conflict; citit de toți agenții; înainte de orice conținut sau plan, directorul și executanții citesc și `01`–`06` din folder) → 3. `REGULI-COMUNE.md` (ce se inventează, platforme, public, citire integrală; citit de toți agenții) → 4. fișa agentului din `.claude/agents/` și lista ei de citit; din acest fișier (orchestratorul și `auditor-reguli` îl citesc integral; orchestratorul citește și `orchestrator.md`, imediat după `00-CITESTE-ma.md`) ceilalți agenți citesc doar secțiunile din fișa lor: «Reguli de continut» și «Echipa ca agenti separati» → 5. profilul strategic `context/instagram_brand_strategy_profile.md` → 6. restul (brand, audience, tone_of_voice, limba_romana_beauty; `knowledge/` după tipul conținutului). `STARE.md` (ce e deschis acum) se citește la început de sesiune, după `00`, de sesiunea principală (`CLAUDE.md` din rădăcină). Orice alt „citește primul” din fișe și prompturi înseamnă „în ordinea de aici”.
 
 > **Cum se folosește de fapt:** vezi `prompts/README.md`. Mod principal — direct într-o conversație
 > Claude Code pe acest repo: ceri conținutul, Claude citește `context/`, `knowledge/` și fișierul
@@ -19,8 +19,8 @@ scrii ca o prietena care vorbeste despre beauty, vezi `context/tone_of_voice.md`
 > **Platforme:** `REGULI-COMUNE.md`, secțiunea 2 (loc unic).
 
 **Directorul de marketing** (`prompts/director_marketing.md`) decide *ce* si *de ce*: rapoarte din
-statistici, plan nou justificat de date, brief pentru fiecare item. Ruteaza la el cand Andreea spune
-"raport" / trimite statistici, "plan nou", "brief", "director". Echipa de mai jos executa.
+statistici (inclusiv analiza de duminică, `context/abordare-noua/05`), plan nou justificat de date, brief pentru fiecare item. Planul îl poate face și Andreea; directorul îl verifică. Ruteaza la el cand Andreea spune
+"raport" / "analiza de duminică" / trimite statistici, "plan nou", "brief", "director". Echipa de mai jos executa.
 
 Cinci formate de continut, fiecare cu propriul agent in `prompts/` (+ seria «Studio», 12.11: `prompts/studio_campanie.md`, agentii `creative-director` si `visual-designer`):
 
@@ -29,7 +29,7 @@ Cinci formate de continut, fiecare cu propriul agent in `prompts/` (+ seria «St
 | un prompt de poza (pentru generare AI) | `prompts/instagram_photo_prompt.md` | prompt text in romana + un text scurt de descriere pentru Instagram, gata de copy-paste |
 | o postare de Instagram | `prompts/instagram_post_prompt.md` | caption + intrebare + hashtag-uri + prompt de poza complet |
 | un reel (generat cu AI din colajul de storyboard creat în ChatGPT) | `prompts/instagram_reels_prompt.md` | promptul pentru colaj (ChatGPT) + promptul video pe scene (Gemini sau CapCut AI) |
-| un carusel (cu text pe imagini; numarul de slide-uri il aleg directorul la brief si executantul, fara minim/maxim — `prompts/instagram_carousel_prompt.md`; imagine reala pe fiecare; mai multe poze fara text pe imagini = postare, nu carusel) | `prompts/instagram_carousel_prompt.md` | imagine + text per slide, caption, hashtag-uri |
+| un carusel (cu text pe imagini; numarul de slide-uri il aleg directorul la brief si executantul, fara minim/maxim — `prompts/instagram_carousel_prompt.md`; imagine pe fiecare slide (din poza reală de referință, `reguli_imagini.md`); mai multe poze fara text pe imagini = postare, nu carusel) | `prompts/instagram_carousel_prompt.md` | imagine + text per slide, caption, hashtag-uri |
 | Stories pentru un continut deja generat | `prompts/instagram_stories_prompt.md` | 2-3 frame-uri: text + sticker (sondaj/quiz/slider) + fundal 9:16 |
 
 ## Rutare — obligatoriu
@@ -49,7 +49,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
   4. **Nu combini informații din surse sau contexte diferite** doar pentru că sunt disponibile. Fiecare informație are un rol clar în sarcina curentă (scris în Fișa de surse).
   5. **MIXT** = brief-ul precizează ce parte e experiență și ce parte e subiect. Fișierele `knowledge/produse_incercate.md`, `analiza_ten.md`, `despre_mine.md`, `profilul_meu.md` se citesc la tipurile EXPERIENȚĂ/MIXT, nu la EDUCAȚIONAL (decât dacă brief-ul le cere; excepție «X vs Y»: din `produse_incercate.md` se citesc DOAR listele de ingrediente și descrierile paginilor, nu părerile ei; punctul 6).
   6. **Comparație «X vs Y» între două produse numite de Andreea (14.10.2026).** Când Andreea cere o postare «X vs Y» despre două produse (ex. Rare Beauty vs YSL), tipul e **EDUCAȚIONAL**, nu mixt, și **nu se anunță conflict de reguli**. Faptele vin din listele de ingrediente date de ea (salvate în `knowledge/produse_incercate.md`: se citesc doar acestea, nu părerile ei), din descrierile paginilor (afirmații ale mărcii: se scriu «conform mărcii», eticheta [O]) și din surse cu URL de la `research`; **părerile ei nu intră**, decât dacă ea cere explicit («cum se poartă pe mine»). Cele două produse pot apărea pe imagini (metoda din `context/reguli_imagini.md` §2B). Nu o întrebi «A, B sau C»: începi când spune ea, cu fluxul obișnuit. (Conflictul dintre tipul educațional și imagini cu produse l-a rezolvat ea; celelalte conflicte reale se anunță ca de obicei.)
-  7. **STUDIO** (seria «Studio», Andreea, 12.11.2026; loc unic: `prompts/studio_campanie.md`): campanie originală SageBeauty construită pe un produs REAL (editorială, educațională, experiențială sau mixtă). TIP: STUDIO în Fișa de surse. RUBRICA o propune `creative-director` din cele 5 (`REGULI-COMUNE.md` §6). Surse permise: produsele reale și pozele ei din `knowledge/poze/`, listele de ingrediente date de ea, informații oficiale, `research` cu URL (inclusiv rezumate de căutare, etichetate), recenzii/opinii/tendințe/inspirații cu surse. Notele și părerile ei personale NU se folosesc; poveștile imaginare sunt permise, inclusiv în vocea ei (persoana I), propuse de agenți, marcate în fișierul pentru ea și aprobate prin decizia ei finală (`studio_campanie.md`); fără studii clinice/științifice, statistici, afirmații medicale sau caracteristici inventate ca fapt; ce spun alții (recenzii, citate) nu apare în postări. Numele de produs/marcă pot apărea în texte când sunt relevante și exacte; caracteristicile și beneficiile verificate pot fi prezentate. Fără recenzii/citate/opinii/caracteristici inventate (lista «niciodată» din RC §1 rămâne valabilă). Imaginile cu produse reale sunt permise (excepție aprobată). Vocea rămâne a ei, nu a brandului. Fără întrebare «A/B/C» pentru tip: nu e TIP: NECLAR.
+  7. **STUDIO** (seria «Studio», Andreea, 12.11.2026; loc unic: `prompts/studio_campanie.md`): campanie originală SageBeauty construită pe un produs REAL (editorială, educațională, experiențială sau mixtă). TIP: STUDIO în Fișa de surse. RUBRICA o propune `creative-director` din cele 5 (`REGULI-COMUNE.md` §6). Surse permise: produsele reale și pozele ei din `knowledge/poze/`, listele de ingrediente date de ea, informații oficiale, `research` cu URL (inclusiv rezumate de căutare, etichetate), recenzii/opinii/tendințe/inspirații cu surse. Notele și părerile ei personale NU se folosesc; poveștile imaginare sunt permise, inclusiv în vocea ei (persoana I), propuse de agenți, marcate în fișierul pentru ea și aprobate prin decizia ei finală (`studio_campanie.md`); fără studii clinice/științifice, statistici, afirmații medicale sau caracteristici inventate ca fapt; ce spun alții (recenzii, citate) nu apare în postări. Numele de produs/marcă pot apărea în texte când sunt relevante și exacte; caracteristicile și beneficiile verificate pot fi prezentate. Fără recenzii/citate/opinii/caracteristici inventate (lista «niciodată» din RC §1 rămâne valabilă). Imaginile cu produse reale sunt permise (`context/reguli_imagini.md` §5b, la orice tip). Vocea rămâne a ei, nu a brandului. Fără întrebare «A/B/C» pentru tip: nu e TIP: NECLAR.
 
 - **Profil strategic aprobat (2026-10-06): `context/instagram_brand_strategy_profile.md`** = sursa de referinta pentru nisa, public, obiective, ton, vizual, formate si materiale si ce nu se foloseste. La conflict cu `brand.md`, `audience.md`, `content_strategy.md`, `identitate_vizuala.md`, `tone_of_voice.md` sau sabloanele din `prompts/`, profilul castiga, cu exceptia `abordare-noua/` si a deciziilor ei din 14.11 incoace (vezi „Prioritate la conflict”). Toti agentii il citesc inainte de orice sarcina.
 
@@ -62,7 +62,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 - **Dezvoltare, nu inventie (Andreea, 2026-10-12/13; 21–22.10) — LOC UNIC: `REGULI-COMUNE.md`, sectiunea 1** (dezvoltare fara marcaj la EXPERIENTA/MIXT; EXCEPTIE PERMANENTA: experienta/recenzie/parere/moment nespuse de ea pot fi doar PROPUSE, marcate `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, cu «da» explicit de la ea; NICIODATA inventat, nici cu aprobare: preturi, produse, ce contine produsul, cifre, afirmatii medicale, pareri inventate ale altora; la EDUCATIONAL nimic inventat). In acest fisier raman doar pasii de flux (intrebarea ei se pune dupa hook, inainte de verificatori; vezi «Echipa ca agenti separati»).
 - **Vocea e a Andreei, nu a unui brand corporatist** — vezi `context/tone_of_voice.md`.
 - **Trasaturile ei din poza de referinta raman fidele si constante**, indiferent de stilul ales pentru prompt-ul de poza (Andreea, 14.11.2026). Compozitiile, unghiurile, machiajul, expresiile si scenele pot varia, iar unele postari pot fi exclusiv despre produs (fara fata ei).
-- **Nu repeta categoria/unghiul folosit recent** — verifica `outputs/log.md` inainte sa generezi
+- **Nu repeta rubrica/unghiul folosit recent** — verifica `outputs/log.md` inainte sa generezi
   continut nou (vezi `context/content_strategy.md`). **«Recent» = ultimele 7 postari din `log.md` (21.10); la fiecare draft executantul scrie in fisierul lui linia «Sfaturi/idei spuse» (3–5 cuvinte-cheie), orchestratorul o copiaza in randul din log (22.10), ca nerepetarea pe IDEI si SFATURI sa se poata compara; o verifica directorul (plan/brief), executantul (inainte de scriere) si `auditor-copywriting`.** **Nu se spun aceleasi lucruri de mai multe ori (Andreea, 2026-10-20: «nu vreau sa se repete, sa spunem aceleasi lucruri de mai multe ori»).** **Clarificare (Andreea, 2026-10-30; confirmata: «sa nu se repete tema, nu anumite fraze»): regula e despre TEMA, nu despre anumite fraze sau cuvinte. «sa nu repetam» inseamna sa nu faca postarile apropiate un SIR pe aceeasi tema (ex. 3 zile la rand doar despre bronzer sau doar despre ordinea produselor); nu e interzis ca o idee, un sfat sau un cuvant (nuanta, ordine, formule) sa revina dupa o pauza sau ca parte dintr-un subiect diferit, mai ales daca apare in rezumatele `research`.** Verificarea nu e doar pe tema/titlu: o IDEE principala sau un sfat spus deja intr-o postare recenta (ex. «lasa produsele sa se absoarba», «subtonul», «ordinea straturilor») nu revine ca mesaj al altei postari, nici ca slide-ul ei central. Directorul la plan/brief si executantul inainte sa scrie compara cu `outputs/log.md` pe IDEI si SFATURI, nu doar pe titluri; la repetare reala propune inlocuirea (BLOCANT doar daca ea a cerut explicit ideea repetata: i-o spui, nu o refuzi).
 - **Daca o cerere a Andreei incalca una dintre reguli** (vizuale, de text sau de format), ii spui
   asta si propui o varianta mai buna — nu o executi tacit si nici nu o refuzi.
@@ -100,7 +100,7 @@ Daca nu poti consulta toate sursele relevante, **nu declari verificarea completa
 
 ## Loc unic pentru reguli repetate (Andreea, 2026-10-06)
 
-Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **La orice diferenta intre o copie si locul unic, castiga locul unic**; `auditor-reguli` semnaleaza diferenta, iar corectura se face prin protocol.
+Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **La orice diferență între o copie și locul unic, câștigă locul unic, cu excepția cazului în care `context/abordare-noua/` sau o decizie a Andreei din 14.11 încoace din `context/preferinte.md` spune altceva: atunci câștigă ele, iar locul unic se actualizează**; `auditor-reguli` semnalează diferența, iar corectura se face prin protocol.
 
 | Regula | Loc unic |
 |---|---|
@@ -115,7 +115,7 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 | „Citire integrala + dovada” | `REGULI-COMUNE.md`, sectiunea 4 (22.10); fisele trimit acolo; variantele de rol raman in `research` si `auditor-copywriting` (la diferenta castiga `REGULI-COMUNE.md`) |
 | Terminologia produselor (termenul ei din note se pastreaza; ambalajul/pagina verifica faptele) | `REGULI-COMUNE.md`, sectiunea 5 |
 | Imagini cu produse reale (Andreea 12.11/14.11: si la EDUCATIONAL; parerile ei personale raman in afara textului educational) | `context/reguli_imagini.md` (§5b) |
-| Regulile de conținut (Valori, Dovada, Culise, obiecții) și structura educațională | `context/content_strategy.md` |
+| Regulile de conținut și structura educațională | `context/content_strategy.md` |
 | Alegerea hook-ului (tipuri, cine alege) | `context/tone_of_voice.md` („Hook-uri”); cine alege: `CLAUDE.md` („Echipa ca agenti separati”, paragraful „Hook-ul”) |
 | Limitele de rol ale orchestratorului, delegarea și jurnalul delegărilor | `orchestrator.md` («Limite de rol»); celelalte fișiere doar trimit acolo |
 | Rutarea pe tip de cerere + „pachet” | `content_agent/CLAUDE.md` („Rutare”); `/CLAUDE.md` din radacina si `prompts/README.md` doar trimit aici |
@@ -132,7 +132,7 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 | Seria «Studio»: campanii creative cu produse reale (vizual de campanie; vocea ei; imagini AI declarate doar prin etichetele native ale platformei, fara mentiune in continut; poza ei ca referinta; autonomie creativa; proba 4 saptamani, 1–2/saptamana, fara obligatia de a publica) | `prompts/studio_campanie.md` (12.11) |
 | Cele 11 puncte de copywriting (copiate și în `auditor-copywriting.md`) | `verificare.md`, §3b; `auditor-copywriting.md` e copie, la diferență câștigă `verificare.md` |
 
-`context/abordare-noua/` si profilul strategic castiga si fata de locul unic (vezi „Prioritate la conflict”).
+`context/abordare-noua/` și deciziile ei din 14.11 încoace din `preferinte.md` câștigă și față de locul unic (vezi „Prioritate la conflict”).
 
 ## Echipa ca agenti separati (`.claude/agents/`)
 
@@ -173,7 +173,7 @@ content_agent/
 │   └── hashtaguri.md      ← hashtag-uri (numărul și regula: tone_of_voice.md)
 ├── knowledge/               ← fapte verificabile, nu se inventeaza
 │   ├── produse_incercate.md ← produse reale folosite de Andreea (skincare + 16 makeup notate)
-│   ├── analiza_ten.md     ← analiza profesionala a tenului ei (ten gras, deshidratat)
+│   ├── analiza_ten.md     ← analiza profesională a tenului ei (în conținut: ten mixt)
 │   ├── profil_frumusete.md ← trasaturi + nuante recomandate (Makeup DNA)
 │   ├── despre_mine.md     ← material pentru postarile personale (matcha, Kong, poze) — 2026-09-29
 │   ├── profilul_meu.md    ← rezumatul pe o pagina: cine e Andreea (citeste-l la recenzii/postari personale; NU la materiale educationale) — 2026-09-29
