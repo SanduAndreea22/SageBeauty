@@ -14,7 +14,7 @@ Evidență ținută de orchestrator. Un singur fișier pe rând: auditor → rap
 | 6 | `content_agent/context/reguli_imagini.md` | aplicat | `audit/fisier-06-reguli-imagini.md` | 17.11 (pct. 1–10; limba textului pe imagini: română) |
 | 7 | `content_agent/context/identitate_vizuala.md` | aplicat | `audit/fisier-07-identitate-vizuala.md` | 17.11 (pct. 1–6; copii «Andreea nu face poze» rămase în 5 fișiere) |
 | 8 | `content_agent/context/content_strategy.md` | aplicat | `audit/fisier-08-content-strategy.md` | 17.11 (pct. 1–17; rând nou «Ritm» și pauza în `CLAUDE.md`; «o lună» → perioada reală spusă de ea) |
-| 9 | `content_agent/context/limba_romana_beauty.md` | de verificat | — | — |
+| 9 | `content_agent/context/limba_romana_beauty.md` | în audit | — | — |
 | 10 | `content_agent/verificare.md` | aplicat | `audit/fisier-10-verificare.md` | 15.11 (pct. 1 B, 2–10; copii rămase în prompturi, verificator-fapte, limba_romana_beauty) |
 | 11 | `content_agent/orchestrator.md` | aplicat | `audit/fisier-11-orchestrator.md` | 15.11 (pct. 1–8; retro la director; derivate: ecrane și PENTRU-ANDREEA exceptate) |
 | 12 | `content_agent/unelte.md` | aplicat | `audit/fisier-12-unelte.md` | 15.11 (pct. 1–8; copii rămase la fișierele 6, 24, 27/director) |
