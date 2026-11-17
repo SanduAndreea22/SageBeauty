@@ -24,7 +24,7 @@ Evidență ținută de orchestrator. Un singur fișier pe rând: auditor → rap
 | 16 | `content_agent/context/hashtaguri.md` | aplicat | `audit/fisier-16-hashtaguri.md` | 17.11 (pct. 1–5; decizia 6: cifra scoasă; decizia 7: seturile rămân puncte de pornire) |
 | 17 | `content_agent/context/haine_folosite.md` | aplicat | `audit/fisier-17-haine-folosite.md` | 17.11 (pct. 1–6; liniile de trimitere în fișele agent-carusel/-postare/-reels la fișierele lor) |
 | 18 | `content_agent/context/plan_continut.md` | aplicat | `audit/fisier-18-plan-continut.md` | 17.11 (corpul mutat în `outputs/planuri/2026-11-04_11-17-planuri-incheiate.md`; ghid de pauză în fișier) |
-| 19 | `content_agent/prompts/README.md` | în audit | — | — |
+| 19 | `content_agent/prompts/README.md` | raport primit | `audit/fisier-19-prompts-readme.md` | — |
 | 20 | `content_agent/prompts/director_marketing.md` | de verificat | — | — |
 | 21 | `content_agent/prompts/instagram_carousel_prompt.md` | de verificat | — | — |
 | 22 | `content_agent/prompts/instagram_photo_prompt.md` | de verificat | — | — |
