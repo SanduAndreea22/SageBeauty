@@ -12,7 +12,7 @@ Regulile de ton pentru toate formatele (poza, postare, reel, carusel, stories).
 - Fara cliseee de tip "self-care", "glow up", "treat yourself" folosite fara continut real in spate. Daca apar, trebuie ancorate intr-un detaliu concret, nu generice.
 - Maximum 2-3 emoji pe caption (decizia Andreei, 2026-09-23), fara ton de reclama.
 - **Maximum 5 hashtag-uri pe postare** (limita Instagram). Se aleg liber, cu condiția să aibă legătură cu contul (Andreea, 15.11.2026); regula e aceeași pe Instagram, pe TikTok și la seria Studio (Andreea, 17.11.2026); seturile din `context/hashtaguri.md` sunt puncte de pornire, nu obligație.
-- Un singur mesaj principal pe postare, si fiecare postare ofera ceva concret: un sfat, o comparatie, un rezultat vizibil.
+- Un singur mesaj principal pe postare, si fiecare postare ofera ceva concret, dupa rubrica: un sfat, o comparatie, un rezultat vizibil, un verdict, o poveste sau o intrebare clara.
 
 ## Ce sa NU sune niciodata
 
@@ -26,7 +26,7 @@ Regulile de ton pentru toate formatele (poza, postare, reel, carusel, stories).
 
 ## Note pe tip de continut
 
-- **Poza (prompt AI):** tonul se traduce in alegerea de stil (autentic / editorial / lifestyle) — vezi `prompts/instagram_photo_prompt.md`.
+- **Poza (prompt AI):** tonul se traduce in alegerea de stil, dupa rubrica (`context/abordare-noua/03-directie-vizuala-pe-rubrici.md`) — vezi `prompts/instagram_photo_prompt.md`.
 - **Postare:** intrebarea (daca brief-ul o cere) trebuie sa fie specifica situatiei, nu genericul "ce parere aveti?".
 - **Reels:** textele din prompturi (scene, caption) sunt scrise natural, cum ai vorbi.
 
@@ -93,7 +93,7 @@ Reguli:
 - **Formula hook-ului** *(curs 29.09 + Hook Lab)* (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): **întreruperea tiparului + insight emoțional + promisiune concretă**. Promisiunea = cifrele/faptele ei. Insight-ul emoțional (ce simte publicul, dar n-a spus încă — ex. fondul care se topește la prânz) se scrie **doar din ce a spus ea sau ca întrebare/situație a publicului**, niciodată ca trăire inventată a ei.
 - **Hook-ul atrage persoana potrivită, nu doar atenție** *(tema din curs)*: dintre variante, directorul o alege pe cea care oprește exact publicul postării (ex. fata cu ten gras), nu pe cea mai „șocantă”.
 - **Alegerea finală a hook-ului** (Hook Lab, regulă aprobată 30.09: „fă reguli din toate”): se înțelege fără context · subiectul e relevant ACUM pentru publicul ei (sezon, ce se discută) · are un detaliu concret · curiozitatea nu ascunde intenționat sensul și primește răspuns · sună ca ea, nu ca un șablon · fără cuvinte care nu schimbă sensul. Variantele propuse nu încep toate cu „Cum să”.
-- **Întrebarea de final poate fi o alegere simplă** (curs 30.09, regulă aprobată: „fă reguli din toate”): „Ce rezultat preferi: natural sau definit?” — un pas ușor, legat de subiect, nu „ce părere aveți?”.
+- **Întrebarea poate fi o alegere simplă** (curs 30.09, regulă aprobată: „fă reguli din toate”), ca „Ce rezultat preferi: natural sau definit?”, sau o întrebare de părere/experiență (vezi „Intrebarea finala si fraza de trimitere”). Locul îl alege directorul la brief.
 - **Invitație, nu presiune** (curs Ziua 3, 01.10 — aprobat de Andreea, 2026-10-01): „dacă vrei, încearcă…”, „spune-mi dacă…” — niciodată „ultima șansă”, „acum sau niciodată”, frică. Rezultatul spus concret, nu caracteristica tehnică.
 - **Poziție, nu atac** (curs 30.09, regulă aprobată: „fă reguli din toate”): „Eu aleg… pentru că”, „Nu recomand când…”, „Pentru mine contează…”; niciodată „cine face asta greșește”, „doar metoda mea”, „ceilalți nu înțeleg”, fără atac la mărci/creatoare. Review-ul negativ al unui produs este permis (Andreea, 14.11.2026): produsul se critică, cu argumente concrete din experiența ei, nu marca sau persoanele.
 - **Fără certitudini absolute** când rezultatul depinde de mai mulți factori (tip de ten, climă) — „la mine”, „pe ten gras”.

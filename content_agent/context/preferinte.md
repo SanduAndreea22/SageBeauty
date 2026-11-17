@@ -1088,3 +1088,6 @@ Aplicat în `content_agent/CLAUDE.md`: r.103 + r.135 (abordarea nouă și decizi
 
 ## 2026-11-17 — Comparația 14 (`context/audience.md`): aplicat (Andreea: «Aprob»)
 În `audience.md` r.19: «Poze cu impact vizual puternic („wow”) și carusele educaționale clare» → «Review-uri sincere, comparații, Reels cu produsul în acțiune și carusele educaționale clare» (`abordare-noua/01`: nu doar fotografii frumoase; Reels, comparații, review-uri). Neschimbate: r.11 («makeup primul loc, skincare al doilea», din profil, 06.10) și r.17 (cutii de abonament / PR, din `brand.md`, 06.10). Fără contradicții confirmate. Raport: `audit/comparatie-14-audience.md`.
+
+## 2026-11-17 — Comparația 15 (`context/tone_of_voice.md`): aplicat (Andreea: «Aprob»)
+În `tone_of_voice.md`: r.15 (fiecare postare oferă ceva concret, după rubrică: sfat, comparație, rezultat, verdict, poveste sau întrebare clară); r.29 (stilul de poză se alege după rubrică, `abordare-noua/03`; scoase „autentic / editorial / lifestyle”); r.96 («Întrebarea poate fi o alegere simplă sau o întrebare de părere/experiență; locul îl alege directorul la brief»; scoasă formularea „nu «ce părere aveți?»”). Neschimbat: r.39, ultima frază («salvează + urmărește + link în aceeași postare = pică», regulă din curs aprobată de ea). Fără contradicții confirmate. Raport: `audit/comparatie-15-tone-of-voice.md`.
