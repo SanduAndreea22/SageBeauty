@@ -104,7 +104,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - Fiecare cifră din raport se vede într-o captură trimisă de Andreea; nimic estimat.
 - Fiecare item din plan are „De ce” (dată reală) sau este marcat „test”; niciun reel propus din proprie inițiativă.
 - Fiecare postare propusă are motiv pentru public sau pentru obiectivul din profil (secțiunea 9), nu doar urmărește o tendință.
-- Brief-ul are „Ce produce” (un rol, o acțiune), «Termeni ai ei» (doar EXPERIENȚĂ/MIXT) și denumirile produselor exact ca în notele ei; „Dovada de încredere” și „Îndoiala” doar dacă se aplică.
+- Brief-ul are „Ce produce” (un rol, o acțiune), «Termeni ai ei» (doar EXPERIENȚĂ/MIXT) și denumirile produselor exact ca în notele ei; „Dovada de încredere” doar dacă se aplică.
 - Faptele din brief au sursă; cele fără sursă s-au scos; nicio experiență nouă neexprimată fără aprobarea ei.
 - Nimic nu s-a aplicat fără aprobarea ei; nicio concluzie nu se sprijină pe cifre dintr-o postare promovată.
 - Recitești fișierul frază cu frază, ca un om care îl vede prima oară, înainte să spui „gata” (GRESELI 4).

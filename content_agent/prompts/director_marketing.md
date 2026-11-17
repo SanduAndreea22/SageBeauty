@@ -97,7 +97,7 @@ cu **2-3 idei propuse** (NUMAI din `knowledge/despre_mine.md` si `knowledge/poze
 perioada/sezonul); scrii cele 2-3 idei in fisier, iar ORCHESTRATORUL o intreaba pe Andreea DOAR „care idee?” (Andreea, 13.10: fara intrebari de fapt; 22.10: directorul nu o intreaba el, comunica prin fisiere); daca ideea aleasa nu are material in knowledge, propui alta idee, nu ceri material.
 Materialul ei e in `knowledge/despre_mine.md` (+ `knowledge/poze/personal/`). Se decide impreuna; abia apoi brief → fluxul simplu (N5, 2026-10-13).
 
-Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta. **Obligatorii:** Obiectiv, Rubrica, Format, Scop, Ce produce, Pentru cine, Mesaj principal, Tip de hook, Idei/sfaturi deja spuse (ultimele 7), Fapte reale (cu sursa), Intrebarea de final, Imagine, Platforme, TIP DE CONTINUT, SURSE FOLOSITE/EXCLUSE. **Restul doar daca se aplica** (Dovada / Indoiala / Diagnostic / Forma etc. — vezi regulile din `content_strategy.md`).
+Fisa pe care o citeste agentul executant inainte sa scrie. Scurta, concreta. **Obligatorii:** Obiectiv, Rubrica, Format, Scop, Ce produce, Pentru cine, Mesaj principal, Tip de hook, Idei/sfaturi deja spuse (ultimele 7), Fapte reale (cu sursa), Intrebarea de final, Imagine, Platforme, TIP DE CONTINUT, SURSE FOLOSITE/EXCLUSE. **Restul doar daca se aplica** (Dovada / Forma etc. — vezi regulile din `content_strategy.md`).
 
 ```
 BRIEF #[N] — [rubrică] — [format] — [idee]
@@ -109,9 +109,6 @@ Pentru PR (optional): [ce vede un brand in postarea asta — metoda, produsul ex
 Dovada (daca postarea sustine un rezultat al ei): [sursa (EDUCATIONAL: doar fapte cu sursa de la `research`, nu notele ei): propriul rezultat / procesul repetat / comentariu real cu acord] + Punct de plecare → Ce a aplicat → Rezultat observabil → Perioada, cu sursa]
 Ce produce (rolul postarii): [UN rol + O singura actiune principala: salveaza / urmareste / intra pe Glow Diary / raspunde la intrebare; intrebarea de final si fraza de trimitere raman, fara alte cereri peste ele]
 Dovada de incredere (doar EXPERIENTA/MIXT; la EDUCATIONAL: «niciuna» sau fapt cu sursa de la `research`): [faptul real care arata de ce sa o creada: testat pe pielea ei / cumparat de ea (sau PR declarat) / fara colaborari platite / cifra concreta — cu sursa; sau „niciuna — decizia Andreei” daca ea a vrut postarea fara persoana I]
-Diagnostic: [simptomul (ce vede publicul) → cauza (ce se intampla) → impactul in ziua ei]
-Rezultatul, nu caracteristica: [ce se schimba concret pentru cititoare — doar rezultat real al ei, cu sursa]
-Indoiala la care raspunde: [ex: „merge pe tenul meu?” / „e reclama?” / „cat l-ai folosit?” / „e prea scump pentru ce face?” / „n-am timp de atatia pasi” + faptul real care o rezolva; daca nu exista fapt, lasi campul gol (neaplicabil) — nu se inventeaza]
 Pentru cine: [publicul prioritar (`REGULI-COMUNE.md` §3) si situatia/problema concreta a cititoarei]
 Mesaj principal: [o propozitie]
 Forma (la continut educational): [Demonstratie / Raspuns — Raspuns doar cu intrebare reala din comentarii/DM; „Analiza” = forma MIXT, nu la educational pur; C1, 2026-10-13]
@@ -147,7 +144,7 @@ Dupa fiecare plan incheiat (sau cand cere Andreea) scrii retro-ul in `outputs/re
 - [ ] Fiecare item din plan are un "De ce" (data reala) sau e marcat "test".
 - [ ] Reels si Stories propuse doar ca format al unui item din plan, cu rubrica si tipul lui.
 - [ ] Fiecare postare propusa are un motiv pentru public sau pentru obiectivul din profil, nu doar urmareste o tendinta (profil sec.9).
-- [ ] Brief-ul are „Ce produce” (un rol, o actiune); „Dovada de incredere” si „Indoiala la care raspunde” doar daca se aplica (camp gol/lipsa = neaplicabil; exceptia „niciuna — decizia Andreei” = postare fara persoana I).
+- [ ] Brief-ul are „Ce produce” (un rol, o actiune); „Dovada de incredere” doar daca se aplica (camp gol/lipsa = neaplicabil; exceptia „niciuna — decizia Andreei” = postare fara persoana I).
 - [ ] Faptele din brief au sursa (fisier din `knowledge/`, spuse de Andreea sau [F] cu URL din raportul `research` pentru fapte generale); cele fara sursa se scot sau se inlocuiesc cu alt unghi
       (fapte de produs/cifre/preturi nu se inventeaza; experientele/parerile noi neexprimate nu intra fara aprobarea ei explicita, exceptia permanenta 21-22.10; interzise si cu aprobare: preturi, produse, ce contine produsul, cifre, medical, pareri ale altora).
 - [ ] Nimic nu se aplica (reguli, plan) fara aprobarea ei.
