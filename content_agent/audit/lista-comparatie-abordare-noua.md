@@ -20,7 +20,7 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 12 | `content_agent/context/instagram_brand_strategy_profile.md` | aplicat | `audit/comparatie-12-profil-strategic.md` |
 | 13 | `content_agent/context/brand.md` | aplicat | `audit/comparatie-13-brand.md` |
 | 14 | `content_agent/context/audience.md` | aplicat | `audit/comparatie-14-audience.md` |
-| 15 | `content_agent/context/tone_of_voice.md` | de făcut | — |
+| 15 | `content_agent/context/tone_of_voice.md` | în comparație | — |
 | 16 | `content_agent/context/content_strategy.md` | de făcut | — |
 | 17 | `content_agent/context/identitate_vizuala.md` | de făcut | — |
 | 18 | `content_agent/context/reguli_imagini.md` | de făcut | — |
