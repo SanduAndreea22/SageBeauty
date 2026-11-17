@@ -174,8 +174,8 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 
 - [ ] **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`, cu poza
       de referinta) — niciun produs cosmetic generic fara brand; lipseste din lista ei → alegi alt produs sau alt unghi (fara sa o intrebi); e in lista ei, dar lipseste poza → se cere poza de la Andreea sau itemul se muta (`reguli_imagini.md`). **Se aplica la orice tip, inclusiv EDUCATIONAL (Andreea, 12.11/14.11: `context/reguli_imagini.md`, regula pentru EDUCATIONAL); parerile ei personale nu intra in text la EDUCATIONAL.**
-- [ ] **Fiecare imagine cu produse e un prompt complet pentru ChatGPT** (exceptie: poza reala fara produs, loc/moment, ex. Kong — `reguli_imagini.md` §1) — niciun `[POZA MEA]`, nicio cerere ca
-      Andreea sa fotografieze ceva.
+- [ ] **Fiecare imagine cu produse e un prompt complet pentru ChatGPT** (exceptii: `reguli_imagini.md` §1) — niciun `[POZA MEA]`, nicio cerere ca
+      Andreea sa fotografieze ceva (in afara pozei de referinta lipsa, punctul de mai sus).
 
 
 ## 5. Reel / Stories

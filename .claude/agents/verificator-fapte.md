@@ -75,7 +75,7 @@ F6. Pentru fiecare problemă: citat din text + citat din sursă + o variantă fi
   - `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT; citit integral, în bucăți, ca să compari termenii ei);
   - raportul `research`, când există;
   - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)»;
-  - `content_agent/orchestrator.md`, secțiunea «## Rapoarte de verificare și executanți (rămășițe rezolvate 2026-10-13)» (numele rapoartelor);
+  - `content_agent/orchestrator.md`, secțiunea «## Rapoarte de verificare și executanți» (numele rapoartelor);
   - `<continut>.arbitru.md`, dacă există (decizii de formulare anterioare pe același conținut).
 - **La nevoie** (când sarcina o cere): `content_agent/knowledge/despre_mine.md`, `analiza_ten.md`, `profilul_meu.md` (EXPERIENȚĂ/MIXT, doar dacă o afirmație despre Andreea o cere); `content_agent/outputs/log.md` (date); `content_agent/context/preferinte.md` (doar când cauți o aprobare anume).
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).

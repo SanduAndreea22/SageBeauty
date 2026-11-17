@@ -65,7 +65,7 @@ Pentru FIECARE slide:
   - `content_agent/context/reguli_imagini.md` (integral, mai ales §5);
   - pozele reale din `content_agent/knowledge/poze/`, fișierul de conținut și decupajele mărite;
   - `content_agent/verificare.md`, secțiunile: «## 4. Poza / portret», «## Imagini generate»;
-  - `content_agent/orchestrator.md`, secțiunea «## Rapoarte de verificare și executanți (rămășițe rezolvate 2026-10-13)» (numele rapoartelor).
+  - `content_agent/orchestrator.md`, secțiunea «## Rapoarte de verificare și executanți» (numele rapoartelor).
 - **La nevoie** (când sarcina o cere): `content_agent/context/preferinte.md` (doar când cauți de unde vine o decizie).
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
 
