@@ -1106,3 +1106,6 @@ Fără contradicții cu abordarea nouă (raport: `audit/comparatie-19-limba-roma
 
 ## 2026-11-17 — Comparația 20 (`context/hashtaguri.md`): fără modificări
 Fără contradicții cu abordarea nouă (raport: `audit/comparatie-20-hashtaguri.md`): max 5 și alegerea liberă sunt în `tone_of_voice.md`; seturile rămân puncte de pornire; Studio fără seturile 1, 2, 4; fără piloni, „ten gras”, vânzare sau PR în fișier.
+
+## 2026-11-17 — Comparația 21 (`context/haine_folosite.md`): aplicat (Andreea: «Aprob»)
+În `haine_folosite.md`: r.47 (trimiterea la «Nu repeta unghiul folosit recent (rubrica poate reveni)», nu la „categoria/unghiul”); r.41 (13.11, „alb pur”) rămâne, cu nota «repetat de la 03.10; înainte de regula din 17.11». Liniile de trimitere la registru din fișele `agent-carusel`/`agent-reels`/`agent-postare` se judecă la fișierele lor. Raport: `audit/comparatie-21-haine-folosite.md`.

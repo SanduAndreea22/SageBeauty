@@ -38,10 +38,10 @@ Se aplică oricărei imagini cu fața ei îmbrăcată (poze, carusele, reels); n
 | 02.11 | Bronzer vs contur | bluză din bumbac albastru-pudră (powder blue, pastel prăfuit, mat, mai deschis și mai puțin cenușiu decât gri-albăstrui 07.10 și albastru-cer 01.10), decolteu rotund (copertă + slide 8) |
 | 06.11 | Concealer–fond | bluză din bumbac culoarea scorțișoarei (maro-roșcat călduț), decolteu rotund, pe perete verde-eucalipt pal (copertă + slide 5) |
 | 09.11 | Blush guide (postat 09.11 14:53) | bluză din bumbac albastru-oțel (albastru-gri închis, mat), decolteu barcă, pe perete bej-nisip (slide final) |
-| 13.11 | Rutina de dimineață | bluză din bumbac alb pur (alb optic, mat), decolteu rotund (copertă + slide final) |
+| 13.11 | Rutina de dimineață | bluză din bumbac alb pur (alb optic, mat), decolteu rotund (copertă + slide final) («alb pur» repetat de la 03.10; înainte de regula din 17.11) |
 
 ## Cum alegi o haină nouă
 La alegere: citești tabelul de mai sus și alegi o haină și o culoare care nu apar.
 
 ## Ideea principală — nu se repetă
-Loc unic: `CLAUDE.md`, «Reguli de continut», «Nu repeta categoria/unghiul». Nu se ține aici.
+Loc unic: `CLAUDE.md`, «Reguli de continut», «Nu repeta unghiul folosit recent (rubrica poate reveni)». Nu se ține aici.
