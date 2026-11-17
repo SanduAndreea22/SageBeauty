@@ -30,7 +30,7 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 22 | `content_agent/context/plan_continut.md` | nu se auditează (doar ghidul de pauză scris de noi la 17.11; planurile sunt arhivate în `outputs/planuri/`) | — |
 | 23 | `content_agent/prompts/director_marketing.md` | aplicat | `audit/comparatie-23-director-marketing.md` |
 | 24 | `content_agent/prompts/instagram_carousel_prompt.md` | aplicat | `audit/comparatie-24-carusel.md` |
-| 25 | `content_agent/prompts/instagram_photo_prompt.md` | de făcut | — |
+| 25 | `content_agent/prompts/instagram_photo_prompt.md` | în comparație | — |
 | 26 | `content_agent/prompts/instagram_post_prompt.md` | de făcut | — |
 | 27 | `content_agent/prompts/instagram_reels_prompt.md` | de făcut | — |
 | 28 | `content_agent/prompts/instagram_stories_prompt.md` | de făcut | — |
