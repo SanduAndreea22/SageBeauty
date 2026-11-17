@@ -1109,3 +1109,6 @@ Fără contradicții cu abordarea nouă (raport: `audit/comparatie-20-hashtaguri
 
 ## 2026-11-17 — Comparația 21 (`context/haine_folosite.md`): aplicat (Andreea: «Aprob»)
 În `haine_folosite.md`: r.47 (trimiterea la «Nu repeta unghiul folosit recent (rubrica poate reveni)», nu la „categoria/unghiul”); r.41 (13.11, „alb pur”) rămâne, cu nota «repetat de la 03.10; înainte de regula din 17.11». Liniile de trimitere la registru din fișele `agent-carusel`/`agent-reels`/`agent-postare` se judecă la fișierele lor. Raport: `audit/comparatie-21-haine-folosite.md`.
+
+## 2026-11-17 — `context/plan_continut.md` nu se compară (Andreea: «Pai de ce sa comparam plan continut daca aici sunt ce am creat noi?»)
+În fișier a rămas doar ghidul de pauză scris la 17.11, pe baza abordării noi; planurile încheiate sunt arhivate în `outputs/planuri/`. Fișierul 22 din `audit/lista-comparatie-abordare-noua.md` se sare, ca `STARE.md`.

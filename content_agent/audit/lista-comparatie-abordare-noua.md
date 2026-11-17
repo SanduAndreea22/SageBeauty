@@ -27,7 +27,7 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 19 | `content_agent/context/limba_romana_beauty.md` | gata, fără modificări | `audit/comparatie-19-limba-romana-beauty.md` |
 | 20 | `content_agent/context/hashtaguri.md` | gata, fără modificări | `audit/comparatie-20-hashtaguri.md` |
 | 21 | `content_agent/context/haine_folosite.md` | aplicat | `audit/comparatie-21-haine-folosite.md` |
-| 22 | `content_agent/context/plan_continut.md` | de făcut | — |
+| 22 | `content_agent/context/plan_continut.md` | nu se auditează (doar ghidul de pauză scris de noi la 17.11; planurile sunt arhivate în `outputs/planuri/`) | — |
 | 23 | `content_agent/prompts/director_marketing.md` | de făcut | — |
 | 24 | `content_agent/prompts/instagram_carousel_prompt.md` | de făcut | — |
 | 25 | `content_agent/prompts/instagram_photo_prompt.md` | de făcut | — |
