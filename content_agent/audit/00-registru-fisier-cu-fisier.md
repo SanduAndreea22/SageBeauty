@@ -22,7 +22,7 @@ Evidență ținută de orchestrator. Un singur fișier pe rând: auditor → rap
 | 14 | `content_agent/context/brand.md` | aplicat | `audit/fisier-14-brand.md` | 16.11 (pct. 1–10; bio TikTok și formularea tenului confirmate de ea) |
 | 15 | `content_agent/context/audience.md` | aplicat | `audit/fisier-15-audience.md` | 16.11 (pct. 1–5; pct. 6 la fișierele 8 și 20) |
 | 16 | `content_agent/context/hashtaguri.md` | de verificat | — | — |
-| 17 | `content_agent/context/haine_folosite.md` | raport primit | `audit/fisier-17-haine-folosite.md` | — |
+| 17 | `content_agent/context/haine_folosite.md` | aplicat | `audit/fisier-17-haine-folosite.md` | 17.11 (pct. 1–6; liniile de trimitere în fișele agent-carusel/-postare/-reels la fișierele lor) |
 | 18 | `content_agent/context/plan_continut.md` | de verificat | — | — |
 | 19 | `content_agent/prompts/README.md` | de verificat | — | — |
 | 20 | `content_agent/prompts/director_marketing.md` | de verificat | — | — |
