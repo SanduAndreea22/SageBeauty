@@ -36,7 +36,7 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 
 ## 2. Text
 
-- [ ] Primul rand / coperta e un hook de **o singura propozitie**, dintr-un tip din `tone_of_voice.md`,
+- [ ] Primul rand / coperta e un hook de **una, cel mult doua propozitii scurte**, dintr-un tip din `tone_of_voice.md`,
       diferit de ultimele 2 din `outputs/log.md`.
 - [ ] Un singur mesaj principal.
 - [ ] **Haine și ideea principală nu se repetă** *(Andreea, 2026-09-30)*: hainele (articol ȘI culoare) din prompturile de imagine cu Andreea nu apar în `context/haine_folosite.md`; ideea principală / argumentul central nu repetă o postare recentă (`outputs/log.md`; idee/sfat: ultimele 7 postări, `CLAUDE.md`; tip de hook: ultimele 2). Haina nouă se adaugă în registru.
