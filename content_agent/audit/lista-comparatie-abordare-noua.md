@@ -22,7 +22,7 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 14 | `content_agent/context/audience.md` | aplicat | `audit/comparatie-14-audience.md` |
 | 15 | `content_agent/context/tone_of_voice.md` | aplicat | `audit/comparatie-15-tone-of-voice.md` |
 | 16 | `content_agent/context/content_strategy.md` | aplicat | `audit/comparatie-16-content-strategy.md` |
-| 17 | `content_agent/context/identitate_vizuala.md` | raport primit | `audit/comparatie-17-identitate-vizuala.md` |
+| 17 | `content_agent/context/identitate_vizuala.md` | gata, fără modificări | `audit/comparatie-17-identitate-vizuala.md` |
 | 18 | `content_agent/context/reguli_imagini.md` | de făcut | — |
 | 19 | `content_agent/context/limba_romana_beauty.md` | de făcut | — |
 | 20 | `content_agent/context/hashtaguri.md` | de făcut | — |
@@ -49,3 +49,6 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 41 | `.claude/agents/verificator-fapte.md` | de făcut | — |
 | 42 | `.claude/agents/verificator-imagini.md` | de făcut | — |
 | 43 | `.claude/agents/visual-designer.md` | de făcut | — |
+| 44 | `content_agent/knowledge/profil_frumusete.md` | de făcut (adăugat 17.11 după comparația 17: conține «fără eyeliner grafic», r.24) | — |
+| 45 | `content_agent/knowledge/analiza_ten.md` | de făcut (adăugat 17.11) | — |
+| 46 | `content_agent/knowledge/produse_incercate.md` | de făcut (adăugat 17.11) | — |
