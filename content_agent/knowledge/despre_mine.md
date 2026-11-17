@@ -51,10 +51,10 @@ Se pot cita in postari (sunt cuvintele ei, publice pe site).
   ochi albastri). Corectie 2026-09-29: agentul a spus gresit ca "nu seamana cu ea"; Andreea a trimis poza ei
   (`knowledge/poze/andreea-referinta-fata.jpg`, "Asta sunt eu"). Captura se poate folosi in continut.
   Promptul de inlocuire (`outputs/poze/2026-09-29-glowdiary-poza-despre.md`) ramane optional.
-- **Legatura cu contul:** aceeasi pozitionare ca SageBeauty ("spun sincer ce merita si ce nu", `brand.md`)
-  si acelasi format ca "Dau note" (cel mai bun format al ei).
+- **Legatura cu contul:** aceeași poziționare ca SageBeauty: „Beauty fără filtru. Testez machiaje și skincare și spun sincer ce merită.” (`abordare-noua/01` §1)
+  și aceleași teste sincere ca în „Dau note”.
 - Andreea (2026-09-29): design-urile Figma **pot aparea** pe cont; daca sa apara si ca face site-uri
-  pentru altii — nedecis. **Aprobat 2026-09-29:** link in bio + postarea-poveste #11 (`plan_continut.md`). Mentiunea in "Dau note" — nedecisa.
+  pentru altii — nedecis. **Aprobat 2026-09-29:** link in bio. Mentiunea in "Dau note" — nedecisa.
 
 ## Kong Herăstrău (poze trimise 2026-09-29)
 
@@ -85,8 +85,8 @@ textul **"Fam night ✨"** (seara in familie) si locatia KONG Herastrau.
   Focuskin din `analiza_ten.md`. Pot aparea doar ca "AI-ul a estimat din poza mea...". Atentie: Supergoop s-a terminat (acum Beauty of Joseon).
 - `poze/harta-fetei-skincare-4-saptamani-ai.png` — plan AI de skincare pe 4 saptamani (Skincyclopedia,
   Clinique Anti-Blemish, Avant Glycolic, Skin Sorbet pe zona T, Yenges pe obraji). E o recomandare AI,
-  nu rutina ei confirmata; daca o urmeaza = `[DE APROBAT]`. Se potriveste cu analiza reala (zona T
-  grasa, obraji deshidratati).
+  nu rutina ei confirmata; daca o urmeaza = `[DE APROBAT]`. Se potrivește cu analiza reală (detaliile în `analiza_ten.md`;
+  în conținut: ten mixt, variază între uscat, gras și sensibil).
 - `poze/analiza-culori-vara-soft-ai.png` — analiza de culori **facuta de AI dupa poza ei** (ca si hartile): **Vară Soft** (paleta rece-pudrata: roz,
   mauve, lila, gri-albastru; ochi albastri). **Contrazice Makeup DNA** (`profil_frumusete.md`), care ii
   recomanda nuante calde (piersica, bronz). Produsele din imagine sunt sugestii generice, nu ale ei.

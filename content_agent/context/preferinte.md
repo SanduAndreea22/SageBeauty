@@ -1076,3 +1076,6 @@ Aplicat în `content_agent/CLAUDE.md`: r.103 + r.135 (abordarea nouă și decizi
 
 ## 2026-11-17 — Comparația 10 (`knowledge/profilul_meu.md`): aplicat (Andreea: «Aprob»)
 În `knowledge/profilul_meu.md`: r.31 («Ten mixt (variază între uscat, gras și sensibil)», detaliile Focuskin rămân în `analiza_ten.md`); r.96 («Beauty-ul poate avea sau nu fața mea; unele postări sunt doar despre produs»); r.98 (imagini: de regulă prompturi pentru ChatGPT; excepție pozele reale făcute de ea, puse în plan și aprobate; trăsăturile fidele). Texte la persoana I, ca restul fișierului. Neschimbate: r.97, r.101–103, r.15 (la `brand.md`). Raport: `audit/comparatie-10-profilul-meu.md`.
+
+## 2026-11-17 — Comparația 11 (`knowledge/despre_mine.md`): aplicat (Andreea: «Aprob»)
+În `knowledge/despre_mine.md`: r.54 (poziționarea din `abordare-noua/01` §1; fără „cel mai bun format al ei” la „Dau note”); r.57 (trimiterea la „postarea-poveste #11 din `plan_continut.md`” scoasă, linkul în bio rămâne); r.89 (tenul: detaliile în `analiza_ten.md`, în conținut ten mixt). Neatinse: r.80, r.83. Raport: `audit/comparatie-11-despre-mine.md`.
