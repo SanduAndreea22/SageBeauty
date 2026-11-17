@@ -26,7 +26,7 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 18 | `content_agent/context/reguli_imagini.md` | aplicat | `audit/comparatie-18-reguli-imagini.md` |
 | 19 | `content_agent/context/limba_romana_beauty.md` | gata, fără modificări | `audit/comparatie-19-limba-romana-beauty.md` |
 | 20 | `content_agent/context/hashtaguri.md` | gata, fără modificări | `audit/comparatie-20-hashtaguri.md` |
-| 21 | `content_agent/context/haine_folosite.md` | în comparație | — |
+| 21 | `content_agent/context/haine_folosite.md` | raport primit | `audit/comparatie-21-haine-folosite.md` |
 | 22 | `content_agent/context/plan_continut.md` | de făcut | — |
 | 23 | `content_agent/prompts/director_marketing.md` | de făcut | — |
 | 24 | `content_agent/prompts/instagram_carousel_prompt.md` | de făcut | — |
