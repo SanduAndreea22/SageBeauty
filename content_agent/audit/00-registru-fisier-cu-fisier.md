@@ -19,7 +19,7 @@ Evidență ținută de orchestrator. Un singur fișier pe rând: auditor → rap
 | 11 | `content_agent/orchestrator.md` | aplicat | `audit/fisier-11-orchestrator.md` | 15.11 (pct. 1–8; retro la director; derivate: ecrane și PENTRU-ANDREEA exceptate) |
 | 12 | `content_agent/unelte.md` | aplicat | `audit/fisier-12-unelte.md` | 15.11 (pct. 1–8; copii rămase la fișierele 6, 24, 27/director) |
 | 13 | `content_agent/context/instagram_brand_strategy_profile.md` | de verificat | — | — |
-| 14 | `content_agent/context/brand.md` | aplicat | `audit/fisier-14-brand.md` | 16.11 (pct. 1–10; așteaptă de la ea: bio TikTok r.2, formularea tenului) |
+| 14 | `content_agent/context/brand.md` | aplicat | `audit/fisier-14-brand.md` | 16.11 (pct. 1–10; bio TikTok și formularea tenului confirmate de ea) |
 | 15 | `content_agent/context/audience.md` | aplicat | `audit/fisier-15-audience.md` | 16.11 (pct. 1–5; pct. 6 la fișierele 8 și 20) |
 | 16 | `content_agent/context/hashtaguri.md` | de verificat | — | — |
 | 17 | `content_agent/context/haine_folosite.md` | de verificat | — | — |

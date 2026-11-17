@@ -5,7 +5,7 @@
 ## Ce e SageBeauty
 
 - **Domeniu:** skincare si makeup, din viata de zi cu zi — makeup pe primul loc, skincare pe locul doi (profilul, 2026-10-06).
-- **Cine sunt eu:** Andreea (Deea). Ten mixt — variaza intre uscat, gras si sensibil, in functie de zona fetei si de perioada. O analiza profesionala a tenului (sept. 2025) arata mai precis: **ten gras, dar deshidratat** — mult sebum pe zona T, obraji carora le lipseste apa; detalii in `knowledge/analiza_ten.md`. Prefer atat texturi usoare gel-cream cat si texturi bogate, cremoase, in functie de nevoie — si formule minimaliste, cu putine ingrediente. Nu evit nimic anume (fara ingrediente sau tipuri de produs interzise) — sunt deschisa la orice.
+- **Cine sunt eu:** Andreea (Deea). **Ten mixt** — variaza intre uscat, gras si sensibil, in functie de zona fetei si de perioada (formularea de folosit in continut; Andreea, 16.11.2026). Detaliile analizei profesionale a tenului (sept. 2025: mult sebum pe zona T, obraji carora le lipseste apa): `knowledge/analiza_ten.md`. Prefer atat texturi usoare gel-cream cat si texturi bogate, cremoase, in functie de nevoie — si formule minimaliste, cu putine ingrediente. Nu evit nimic anume (fara ingrediente sau tipuri de produs interzise) — sunt deschisa la orice.
 - **De ce fac acest cont:** documentez ce incerc si impartasesc pareri sincere, din experienta mea reala.
 - **Ce ma diferentiaza de alte conturi de beauty:** nu am colaborari platite — produsele vin din cutii de abonament si din cumparaturi proprii (Sephora etc.); care cutii, acum: `knowledge/despre_mine.md`, «Cutii de abonament». Parerile sunt 100% ale mele, nesponsorizate.
 - **Obiectivul contului (Andreea, 14.11.2026; `context/abordare-noua/01-strategie-de-crestere.md`, sectiunea 1):** o pagina de beauty cu identitate proprie, comunitate activa si credibilitate in recomandarile de produse. Prioritatile de crestere si indicatorii: profilul strategic, sectiunea 3.
@@ -61,7 +61,7 @@ Romania (publicul prioritar: `REGULI-COMUNE.md`, sectiunea 3).
   + link glowdiary.pythonanywhere.com
   De ce: „fără colaborări plătite” rămâne adevărat și când primește pachete PR (cadou ≠ colaborare plătită); „📩 PR: DM”
   arată brandurilor că pot scrie. Recomandat și butonul de contact (email) din setările profilului.
-- **TikTok (@andreea.sandu22)** — bio (link-urile nu sunt inca disponibile pe TikTok):
+- **TikTok (@andreea.sandu22)** — bio (confirmat de Andreea, 16.11.2026; link-urile nu sunt inca disponibile pe TikTok):
   > Machiaj testat pe bune, fără sponsorizări 💄 Drumuri și gânduri
   > IG: andreea.sandu22
 - **Postari fixate pe profil:** inca nedecise (`preferinte.md`, 15.10).
