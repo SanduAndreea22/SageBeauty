@@ -1061,3 +1061,6 @@ Aplicat în `content_agent/CLAUDE.md`: r.103 + r.135 (abordarea nouă și decizi
 
 ## 2026-11-17 — Comparația 03 (`GRESELI-CARE-NU-SE-REPETA.md`): aplicat (Andreea: «Aplica tot»)
 În `GRESELI-CARE-NU-SE-REPETA.md`: r.3 primește excepția (abordarea nouă și deciziile ei din 14.11+ câștigă fără anunț; se anunță doar conflictele între reguli la fel de noi sau neacoperite); pct. 5 («planul … făcut de Andreea, iar directorul îl verifică»); pct. 16 (trimitere la Studio: povești imaginare permise, aprobate prin decizia ei finală, `REGULI-COMUNE.md` §6). Raport: `audit/comparatie-03-GRESELI.md`.
+
+## 2026-11-17 — Comparația 04 (`REGULI-COMUNE.md`): aplicat (Andreea: «Aprob tot»)
+În `REGULI-COMUNE.md`: r.3 (abordarea nouă și deciziile ei din 14.11+ câștigă față de fișier; profilul scos din propoziție); ordinea de citire (r.3) și «Citire integrală» (§4): `00` plus `01`–`06` înainte de orice conținut sau plan, ca în `content_agent/CLAUDE.md` r.7. Ipotezele (buget 200 lei, «o lună», regula Dovadă) rămân neatinse; Dovada se judecă la fișierul 16. Raport: `audit/comparatie-04-REGULI-COMUNE.md`.
