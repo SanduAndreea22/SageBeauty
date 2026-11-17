@@ -18,7 +18,7 @@ Contul a fost mutat pe nisa beauty in septembrie 2026. Cifrele curente: `context
   directorul vine cu 2-3 idei, iar orchestratorul o intreaba doar „care idee?”; **nu doua personale la rand**. Beauty-ul poate avea sau nu fata ei, dupa idee
   (format hibrid, ex. "baby pink vs rosu", 2026-09-29, cand ideea o cere). Punct de control: se compara postarea
   personala cu cele beauty la aceeasi varsta (~48h); daca merge bine, directorul poate pune mai multe (frecventa nu e fixa, 14.11.2026).
-- **Mix de formate:** formatul se alege per item, fara procente fixe (Andreea, 14.11.2026). Subiectele din profil (review-uri/note, makeup nou, comparatii, calendare/box-uri, skincare secundar, personal ocazional) raman subiecte posibile; structura o dau rubricile.: la o cerere de «pachet complet» fara reel numit explicit nu se adauga automat un reel.
+- **Mix de formate:** formatul se alege per item, fara procente fixe (Andreea, 14.11.2026). Subiectele din profil (review-uri/note, makeup nou, comparatii, calendare/box-uri, skincare secundar, personal ocazional) raman subiecte posibile; structura o dau rubricile. La o cerere de «pachet complet» fara reel numit explicit nu se adauga automat un reel.
 - Cand Andreea cere explicit un reel sau directorul il propune in plan, se scrie dupa `instagram_reels_prompt.md`: reel generat cu AI din colajul de storyboard (~10 secunde, 9:16), fara filmare reala (Andreea nu filmeaza nimic, 14.11; instrumentele: `unelte.md`).
 
 ## Plan de continut — sursa de idei implicita
@@ -44,6 +44,7 @@ Cand Andreea cere explicit un plan ("fa-mi un plan de postari", "plan pe luna as
 direct dupa mecanismul de mai jos, salveaza-l ca **draft** in `plan_continut.md` si arata-l pentru
 aprobare. Planul devine sursa de idei abia dupa ce Andreea confirma explicit ("aprob", "merge asa",
 etc.) — atunci ii schimbi statusul in **aprobat**.
+Planul il poate face si Andreea; directorul il verifica si ii da un verdict argumentat, iar planul ramane al ei pana spune «aprobat» (Andreea, 15.11).
 
 **Idee data explicit de Andreea in cerere** ("vreau o postare despre X") nu atinge planul — o
 folosesti direct, fara sa consumi un item din el (vezi "Cand Andreea da o tema explicita" mai jos).
@@ -67,7 +68,7 @@ folosesti direct, fara sa consumi un item din el (vezi "Cand Andreea da o tema e
 
 ## Rotatie de teme (categorii = unghiuri de continut, nu structura; structura sunt rubricile din `abordare-noua/02`)
 
-> Sursa regulilor de mai jos (Valori, Dovadă, Culise, obiecții, Structura educațională, Forma conținutului, Funcția de încredere, Refolosirea, Fără laude vagi): curs 30.09, aprobate de Andreea; Dovada actualizată 22.10 și 15.11. „Mai mult nu înseamnă mai bine”, „Reluarea unei postări” și scopul postării: ghid aprobat 2026-10-02.
+> Sursa regulilor de mai jos (Structura educațională, Forma conținutului, Refolosirea, Fără laude vagi): curs 30.09, aprobate de Andreea; Dovada: Andreea, 15.11. „Mai mult nu înseamnă mai bine”, „Reluarea unei postări” și scopul postării: ghid aprobat 2026-10-02.
 
 Fiecare categorie e marcata daca are nevoie de fapte concrete de la Andreea (produs/rezultat real)
 sau daca poate fi generata liber, din cunostinte generale de beauty:
@@ -81,88 +82,52 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
   Unghiul e **precis, nu general**: „De ce fondul se topește doar pe zona T la prânz”, nu „sfaturi pentru fond de ten”.
   Întrebarea vine din situații reale ale publicului (comentarii, rapoarte); nu se prezintă ca primită
   de ea („mă întreabați des”) decât dacă a primit-o.
+  La comparațiile educaționale (ex. «Cream vs. Powder», `abordare-noua/02`) structura o dă comparația (două produse, contrast, când alegi fiecare); Problema → Cauza → Pasul → Limita nu e obligatorie.
 - **Forma conținutului educațional** — directorul alege una în brief:
   **Demonstrație** (procesul pas cu pas: carusel cu poze reale/prompturi; reels când sunt propuse în plan sau cerute de ea) · **Analiză** (de ce
   un exemplu a mers — produs/look testat de ea, cu sursă; forma e MIXT: partea cu produsul/look-ul ei = experiență din `knowledge/`, explicația = subiect cu sursă, iar brief-ul scrie separarea) · **Răspuns** (o întrebare a publicului transformată în lecție —
-  doar întrebări reale din comentarii/DM; fără ele, forma nu se folosește).
+  doar întrebări reale din comentarii/DM; fără ele, forma nu se folosește) · **Comparație** (două produse, contrast, când alegi fiecare; ex. «Cream vs. Powder»).
 - **Look / machiaj / transformare** *(liber pentru idee, dar fara sa pretinzi ca poza exista deja)* — un concept de look; daca agentul de poza genereaza un prompt pentru el, se leaga; nu se afirma ca rezultatul e "al ei" din trecut daca nu e confirmat.
 - **Review sincer de produs** *(are nevoie de fapte)* — necesita o intrare reala din `knowledge/produse_incercate.md`. Daca fisierul e gol sau nu are o intrare potrivita, **agentul sare peste aceasta categorie automat** cand alege singur — nu o foloseste ca sa nu inventeze o experienta (excepție permanentă 21–22.10: o recenzie nespusă de ea poate fi doar PROPUSĂ și aprobată; `content_agent/REGULI-COMUNE.md`, sectiunea 1). O foloseste doar daca Andreea cere explicit un review si ii da detaliile pe loc.
   **Fără laude vagi**: nu „mi-a plăcut foarte mult” / „recomand cu drag” / „extraordinar”, ci ce problemă avea,
   ce a folosit concret, ce a observat și în cât timp — doar din `produse_incercate.md` sau spus de ea.
-- **Rutina / culise** *(are nevoie de fapte)* — la fel, doar daca exista detalii reale (in `produse_incercate.md` sau date direct de Andreea). Altfel se sare (excepție permanentă 21–22.10: `content_agent/REGULI-COMUNE.md`, sectiunea 1).
-  **Formula culiselor**: **Momentul** (o etapă reală: cum alege/testează/notează produse, rutina) → **Decizia**
-  (de ce face așa) → **Criteriul** (ce urmărește: ex. „cât ține fondul până la prânz”) → **Legătura** (ce câștigă cine o
-  urmărește: știe înainte să cumpere). **Mereu cu context** — nu „machiajul de dimineață”, ci „de ce îmi iau 20 de minute
-  dimineața pentru fond” (doar cu cifre/fapte reale). Ce merită arătat: pregătirea, deciziile nevăzute, standardul
-  nenegociabil (fără colaborări plătite, cu banii ei / PR declarat), corecțiile/greșelile reale și lecția lor.
+- **Rutina** *(are nevoie de fapte)* — la fel, doar daca exista detalii reale (in `produse_incercate.md` sau date direct de Andreea). Altfel se sare (excepție permanentă 21–22.10: `content_agent/REGULI-COMUNE.md`, sectiunea 1).
 - **Rubricile sunt structura contului (CE comunicăm) (Andreea, 14.11.2026):** educaționalul poate apărea în orice rubrică, ca tip, și poate porni și din makeup (ex. „cum îți alegi blush-ul care ți se potrivește”), nu doar din skincare. Subiectele din profil rămân (makeup primul, skincare al doilea).
-- **Rubricile (Andreea, 14.11.2026):** cele 5 rubrici din `context/abordare-noua/02-rubrici-editoriale.md` sunt singura structură; fiecare item din plan are rubrica lui; planul nu stă doar pe educațional, iar conexiunea (rubricile personale) construiește încrederea în ea ca persoană. Regulile de conținut din secțiunea „Rotatie de teme” (Culise, Valori, Dovadă, obiecții) se aplică oricărei rubrici, după cum se potrivește postarea.
+- **Rubricile (Andreea, 14.11.2026):** cele 5 rubrici din `context/abordare-noua/02-rubrici-editoriale.md` sunt singura structură; fiecare item din plan are rubrica lui; planul nu stă doar pe educațional, iar conexiunea (rubricile personale) construiește încrederea în ea ca persoană. Regulile de conținut din secțiunea „Rotatie de teme” se aplică oricărei rubrici, după cum se potrivește postarea.
 - **Pachete PR — obiectiv pe termen lung (Andreea, 2026-10-06; înlocuiește „scopul contului” din 02.10; obiectivul curent = comunitate + engagement real, vezi profilul)** — PR nu e motivul fiecărei postări; ce urmărește un brand: brandul se uită la nișă, consecvență, calitatea review-urilor, public și onestitate. Ce caută un brand și cum lucrăm spre asta:
   - **Nișă clară și constantă:** makeup + skincare testate pe un ten mixt (variază între uscat, gras și sensibil), păreri sincere — același fir în fiecare postare.
   - **Produsele apar clar și corect:** numele exact al produsului/mărcii (fără coduri inventate), mărcile etichetate în
     caption/pe imagine când produsul e subiectul; poze reale sau prompturi fidele cu produsul real.
-  - **Review-uri cu context** (regula Dovadă, mai jos): ce problemă, ce a folosit, ce a observat, în cât timp — exact ce vrea un
+  - **Review-uri cu context** (Dovada, mai jos): ce problemă, ce a folosit, ce a observat, în cât timp — exact ce vrea un
     brand să vadă despre felul în care vorbește despre produse. Notele mici rămân, cu respect (poziție, nu atac).
   - **Metrici care contează pentru branduri:** directorul urmărește în rapoarte salvările, comentariile, distribuirile,
     publicul (vârstă, sex, țară) — materialul pentru un viitor media kit. Doar cifre din capturile ei.
   - **Onestitate când vin pachete:** produsul primit PR se spune clar („primit PR / cadou de la [brand]”); „cu banii mei” doar
     la ce a cumpărat ea; părerea rămâne sinceră, inclusiv nota mică. Colaborare plătită = altă discuție, se decide cu ea.
-- **Ziua 3 — cele 4 abilități, adaptate** (curs Ziua 3, 01.10 — aprobat de Andreea, 2026-10-01):
-  - **Diagnostic:** postarea separă **simptomul** (fondul se topește la prânz) de **cauză** (sebum mult + deshidratare) și spune
-    impactul în ziua ei (re-machiat, strălucire în poze). Nu presupune ce vrea publicul — pornește de la situații reale (comentarii, rapoarte).
-  - **Traducerea valorii — rezultatul, nu caracteristica:** nu „primer fără silicon”, ci ce se schimbă concret pentru cititoare
-    („fondul nu mai alunecă pe zona T”) — **doar dacă e rezultatul ei real**; altfel caracteristica rămâne caracteristică.
-    Propoziția-cheie: **pentru cine · problema · rezultatul · mecanismul** (cum testează ea diferit: cu banii ei, pe o perioadă reală spusă de ea, pe ten mixt).
-  - **Forme multiple:** același produs real poate da mai multe postări pe dureri diferite (rezistență / timp / preț / tip de ten) —
-    se refolosește materialul, nu ideea principală.
-  - **Invitația:** finalul propune un singur pas, fără presiune, și lasă alegerea omului (întrebarea și fraza de trimitere: `tone_of_voice.md`, „Intrebarea finala si fraza de trimitere”); nu anunță slide-ul următor (GRESELI 10).
-- **Obiecțiile înainte să apară** (curs Ziua 3, 01.10 — aprobat de Andreea, 2026-10-01): cele 3 îndoieli mari ale publicului ei înainte de o cumpărătură de beauty —
-  **„e prea scump pentru ce face?”** (= nu văd încă valoarea), **„n-am timp de atâția pași”** (= nu văd cum intră în rutina mea),
-  **„pe tenul meu nu merge”** (= nu mă regăsesc). Răspunsul vine din fapte reale (cât a ținut, pentru ce ten, cât durează pasul);
-  prețul se spune doar dacă îl dă ea. **Costul inacțiunii** (bani pe produse care nu merg, timp de re-machiat) se poate numi,
-  **fără frică și fără presiune**.
-- **Răspuns la comentarii/DM cu o obiecție** (doar când Andreea cere ajutor): ascultă (fără defensivă) → o întrebare de
-  clarificare → răspuns cu faptul relevant → invitație simplă, fără presiune. Nimic inventat despre produs sau despre ea.
-- **Funcția de încredere a fiecărei postări** — directorul o scrie în brief, când se aplică, ca o întrebare cu răspuns:
-  *ce învață omul?* · *ce proces vede?* · *ce rezultat observă?* · *ce înțelege despre ea?* Dacă brief-ul o are și întrebarea nu are răspuns clar, postarea nu e gata.
 - **Refolosirea conținutului**: se refolosește **materialul** (fapte, cifre, poze reale, produse din
   `produse_incercate.md`) în altă rubrică/alt format, nu ideea principală — regula de nerepetare (`CLAUDE.md`, „Reguli de continut”) rămâne.
-- **Scopul postării: creștere sau brand — ambele în slujba comunității (și, în timp, PR)** (ghid „un milion de euro”, adaptat — aprobat de Andreea 2026-10-02): fiecare item are **un singur scop principal**. **Creștere** = ajunge la oameni noi (hook puternic, subiect căutat, format cu reach la non-urmăritori, ex. TikTok) — publicul mai mare și potrivit (femei 24–35 ani, din România, interesate de beauty și cumpărături inteligente, 14.11.2026) e ce vede un brand în media kit. **Brand** = construiește încrederea și dovada de profesionalism (note, review-uri cu context, culise, valori, consecvență). „Vânzarea” din ghid = **primirea de pachete PR**, ca obiectiv pe termen lung (Andreea, 2026-10-06): întrebarea „ce vede un brand aici?” e opțională, nu se aplică fiecărei postări. Un plan nou nu are toate itemii cu același scop.
+- **Scopul postării: creștere sau brand — ambele în slujba comunității (și, în timp, PR)** (ghid „un milion de euro”, adaptat — aprobat de Andreea 2026-10-02): fiecare item are **un singur scop principal**. **Creștere** = ajunge la oameni noi (hook puternic, subiect căutat, format cu reach la non-urmăritori, ex. TikTok) — publicul mai mare și potrivit (femei 24–35 ani, din România, interesate de beauty și cumpărături inteligente, 14.11.2026) e ce vede un brand în media kit. **Brand** = construiește încrederea și dovada de profesionalism (note, review-uri cu context, consecvență). „Vânzarea” din ghid = **primirea de pachete PR**, ca obiectiv pe termen lung (Andreea, 2026-10-06): întrebarea „ce vede un brand aici?” e opțională, nu se aplică fiecărei postări. Un plan nou nu are toate itemii cu același scop.
   - **Invitația la contact PR:** contactul real (email/DM) îl dă ea, altfel `[DE APROBAT]` — nu se inventează. Stă în **bio** (permanent) și într-un item dedicat din când în când („pentru colaborări / pachete PR: scrie-mi aici”); în postările obișnuite nu se adaugă (rămâne o singură acțiune pe postare), decât dacă ea cere altfel. Ton de invitație, nu rugăminte; nu se promite nimic ce n-a spus ea (tarife, livrabile, număr de postări).
   - **Ce arată postările spre branduri:** metoda ei constantă (cu banii ei, perioada reală spusă de ea, pe ten mixt, notă sinceră), produsele exacte, calitatea imaginilor, „fără colaborări plătite”, produsul primit PR declarat clar, public din capturi (media kit).
 - **Mai mult nu înseamnă mai bine**: nu se adaugă postări în plus ca să crească rezultatul; se schimbă rolul și unghiul. Fiecare item răspunde la: ce pas face omul după postare? ce îndoială a lămurit?
 - **Reluarea unei postări care a mers**: se ia **materialul** (faptul, cifra, produsul) și se schimbă **unghiul, formatul și rolul** — altă rubrică, alt hook, altă întrebare; nu aceeași idee principală (regula de nerepetare din `CLAUDE.md`, „Reguli de continut” rămâne). Doar după ce a trecut o perioadă și după decizia directorului + Andreea.
-- **Regula Valori** — arată cum gândește ea și ce susține; atrage oamenii compatibili:
-  - **Valorile ei** (deja în `brand.md`/postări): fără colaborări plătite, cumpărat cu banii ei (sau PR declarat clar), păreri sincere, testat pe pielea ei,
-    „o notă mică nu înseamnă un produs prost”. **Se repetă** — repetarea creează identitate.
-  - **Forme:** mit demontat (de ce greșeala te ține pe loc) · comparativ (ce se face des vs. ce face ea, fără rușinare:
-    „dacă faci și tu asta, nu ești singura”) · insight mai adânc decât sfatul de suprafață (din cifrele/testele ei).
-  - **Poziție, nu atac:** „Eu aleg asta pentru că…”, „Nu recomand asta când…”, „Pentru mine contează…” — niciodată
-    „cine face asta greșește”, „doar așa merge”, fără atac la mărci sau alte creatoare. Review-ul negativ al unui produs este permis (Andreea, 14.11.2026): produsul se critică, cu argumente concrete din experiența ei, nu marca sau persoanele.
-  - **Opinia e doar a ei:** din ce a spus ea; lipsește → nu se completează și nu se inventează (excepție permanentă 21–22.10: experiență propusă și aprobată de ea, `content_agent/REGULI-COMUNE.md`, sectiunea 1).
-  - E în regulă ca unii să nu se regăsească; tonul rămâne respectuos, ca discuția din comentarii să rămână deschisă.
-- **Regula Dovadă** — arată că metoda ei (testat cu banii ei, pe ten mixt, o perioadă reală) dă rezultate:
-  - **Surse (după tip):** la EXPERIENȚĂ/MIXT, din ce a spus ea: propriul rezultat (cifrele din `analiza_ten.md`, cât a ținut un produs, „o lună, nicio diferență”) și procesul repetat (aceeași metodă în fiecare review). La EDUCAȚIONAL, doar fapte publice cu sursă de la `research`, nu notele ei (Andreea, 15.11; `verificare.md` r.56, `REGULI-COMUNE.md` r.11). Rezultatul altcuiva: doar din comentariu/mesaj real, cu acord, sau citat real găsit de `research`, cu URL, atribuit (22.10). Dovada nu se inventează și nu poate fi acoperită de o experiență propusă.
-  - **Context obligatoriu:** Punctul de plecare → Ce a aplicat concret → Ce s-a schimbat observabil → În cât timp. Fără
-    perioadă sau rezultat real, nu e Dovadă.
-  - **Povestea proprie ca dovadă:** situația inițială → decizia → ce a aplicat → rezultatul observat → ce a învățat.
-  - **Dovada vizuală = poze/capturi reale ale ei când e vorba de dovadă.** Nu se prezintă poze false drept rezultat real (înainte/după, „pielea mea după o lună”, rezultate de vânzări, recenzii/testimoniale de la clienți inventate sau poze false cu ele). **Clarificare Andreea (2026-09-30):** regula din curs privește dovada/rezultatele false, nu toate imaginile AI; imaginile AI de stil/atmosferă cu ea sunt ok, fără mențiune „ilustrație AI”.
+- **Dovada (Andreea, 15.11):** (1) surse pe tip: la EXPERIENȚĂ/MIXT, din ce a spus ea (propriul rezultat, cifrele din `analiza_ten.md`, cât a ținut un produs, perioada spusă de ea, procesul repetat); la EDUCAȚIONAL, doar fapte publice cu sursă de la `research`, nu notele ei; rezultatul altcuiva doar din comentariu/mesaj real, cu acord, sau citat real cu URL de la `research`, atribuit. (2) Context obligatoriu: punctul de plecare, ce a aplicat concret, ce s-a schimbat observabil, în cât timp; fără perioadă sau rezultat real nu e dovadă. (3) Nu se prezintă poze false drept dovadă sau rezultat real; imaginile AI de stil/atmosferă cu ea sunt ok, fără mențiune „ilustrație AI”. Regula completă: `verificare.md` și `content_agent/REGULI-COMUNE.md`, secțiunea 1.
 
 ## Cum genereaza agentul un plan nou
 
 Foloseste acest mecanism doar cand generezi/reinnoiesti planul din `plan_continut.md` (nu la fiecare
 cerere individuala de continut — vezi sectiunea de mai sus):
 
-1. Verifica `content_agent/outputs/log.md` si `outputs/idei_in_asteptare.md` (arhiva planurilor: `outputs/planuri/INDEX.md`, doar cand cauti un unghi respins) — exclude categoriile/unghiurile folosite recent, ca sa nu se repete.
-2. Prefera implicit categoriile marcate *(liber)* — nu au nevoie de fapte pe care Andreea nu le-a dat — dar subiectele din profil (review-uri/note, makeup nou, comparatii, calendare/box-uri) se pun in rubrica potrivita cand exista fapte.
+1. Verifica `content_agent/outputs/log.md` si `outputs/idei_in_asteptare.md` (arhiva planurilor: `outputs/planuri/INDEX.md`, doar cand cauti un unghi respins) — exclude unghiurile folosite recent, ca sa nu se repete.
+2. Alege rubrica itemului, apoi unghiul; categoriile *(au nevoie de fapte)* se folosesc cand exista fapte reale (in `produse_incercate.md` sau date de ea), celelalte pot fi generate liber. Nu se prefera o categorie anume.
 3. Pentru fiecare item, alege rubrica, un unghi concret in acea categorie (nu genericul categoriei — un tips anume, un mit anume), formatul (poza/postare/carusel/reel/Stories) respectand "Ritm si mix de continut" (formatul dupa idee, fara procente fixe) si tipul (EXPERIENTA/EDUCATIONAL/MIXT/STUDIO).
 4. Categoriile *(au nevoie de fapte)* se folosesc doar cand exista date reale disponibile (in `produse_incercate.md`) — altfel se sar la generarea planului.
 5. Un plan tipic acopera aproximativ o saptamana-doua din ritmul stabilit (vezi «Ritm») — nu genera zeci de itemi deodata, ca sa ramana usor de revizuit si aprobat.
 
 ## Regula de nerepetare
 
-Inainte sa generezi continut nou, verifica `content_agent/outputs/log.md` — nu repeta aceeasi categorie sau acelasi unghi ca in ultimele 7 postari (idee/sfat: `CLAUDE.md`; tip de hook: ultimele 2).
+Inainte sa generezi continut nou, verifica `content_agent/outputs/log.md` — nu repeta acelasi unghi (rubrica poate reveni) ca in ultimele 7 postari (idee/sfat: `CLAUDE.md`; tip de hook: ultimele 2).
 
 ## Cand Andreea da o tema explicita
 
-Daca vine deja cu o idee clara ("vreau o postare despre X"), nu ii impui alta categorie (daca ideea repeta una recenta, i-o spui, nu o inlocuiesti singur; `CLAUDE.md`) — doar noteaza in `log.md` categoria in care se incadreaza, pentru rotatia viitoare.
+Daca vine deja cu o idee clara ("vreau o postare despre X"), nu ii impui alta categorie (daca ideea repeta una recenta, i-o spui, nu o inlocuiesti singur; `CLAUDE.md`) — doar noteaza in `log.md` rubrica si unghiul, pentru rotatia viitoare.
