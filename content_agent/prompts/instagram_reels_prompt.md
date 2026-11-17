@@ -73,7 +73,7 @@ IMPORTANT: nu afisa colajul ca grila statica; foloseste-l ca ghid de scene.
 AUDIO: [...]
 
 CAPTION: [lungimea se hotaraste la cerere (vezi `tone_of_voice.md`, „Caption IG”); incepe cu hook, 2-3 emoji maxim]
-HASHTAG-URI: [max 5 — limita Instagram; alege cele mai specifice temei, nu generale]
+HASHTAG-URI: [max 5, alese liber, cu legătură cu contul: `context/tone_of_voice.md`]
 
 LISTA DE VERIFICAT — DUPA GRILA: [produsul seamana cu poza reala, fata ei, 15 cadre in ordine, fara text sau logo inventat]
 LISTA DE VERIFICAT — DUPA VIDEO: [durata, 9:16, consistenta produs si fata, grila nu apare ca grila statica, hook in primele 2 s]

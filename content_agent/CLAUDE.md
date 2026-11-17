@@ -160,7 +160,7 @@ content_agent/
 │   ├── abordare-noua/     ← direcția în vigoare (Andreea, 14.11): strategie, rubrici, vizual, recunoaștere, analiza de duminică, brief Studio (câștigă la conflict)
 │   ├── brand.md           ← ✅ identitate — cont personal, nu afacere
 │   ├── audience.md        ← ✅ public tinta (urmaritori, nu clienti)
-│   ├── tone_of_voice.md   ← ✅ ton de voce, din brief-ul initial
+│   ├── tone_of_voice.md   ← ✅ ton de voce (caption, hashtag-uri, hook-uri: loc unic)
 │   ├── content_strategy.md ← ✅ ritm, mix de formate, plan de continut, rotatie teme
 │   ├── plan_continut.md   ← planul de postari curent (draft/aprobat + itemi de facut/facut)
 │   ├── limba_romana_beauty.md ← ghidul de romana naturala (citit la orice text)

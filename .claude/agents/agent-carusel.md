@@ -63,7 +63,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 29. Fiecare slide se generează ca o cerere separată (un prompt, o imagine); mai multe prompturi într-un mesaj = risc de colaj. Scrii asta în livrare.
 
 **TikTok și Instagram**
-30. TikTok (photo mode, aceleași imagini): titlu max ~60 caractere, 1 emoji, formulare DIFERITĂ de copertă; caption 1–2 propoziții (întrebarea, dacă brief-ul o pune în caption, intră în ele); 3–5 hashtag-uri; sunet propus `[DE APROBAT]` sau sunet original. Fără comentariu fixat. Fără Threads; Stories doar dacă itemul din plan sau Andreea le cere.
+30. TikTok (photo mode, aceleași imagini): titlu max ~60 caractere, 1 emoji, formulare DIFERITĂ de copertă; caption 1–2 propoziții (întrebarea, dacă brief-ul o pune în caption, intră în ele); max 5 hashtag-uri; sunet propus `[DE APROBAT]` sau sunet original. Fără comentariu fixat. Fără Threads; Stories doar dacă itemul din plan sau Andreea le cere.
 31. Alt text câte unul pe imagine; prima frază din caption conține cuvintele pe care le-ar căuta publicul, doar din faptele ei.
 
 **Generale**

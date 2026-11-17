@@ -9,7 +9,7 @@
 > **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) formulele din curs sunt deja in `tone_of_voice.md` si `verificare.md` (loc unic); `knowledge/curs/notite.md` si `prompt_hookuri.md` se deschid doar cand cauti o formula anume, nu la fiecare cerere. Regula „nimic inventat” ramane mai presus de orice formula.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea, daca brief-ul o pune in caption, intra in ele), 3-5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
+> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea, daca brief-ul o pune in caption, intra in ele), max 5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
 > fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri).
 
 > Dupa profilul strategic, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
@@ -127,12 +127,12 @@ Text pe imagine: [...] — pozitie: [...]
 
 CAPTION: [O SINGURA FRAZA (exceptie: carusel de recenzie a unui produs = 2 propozitii, `tone_of_voice.md` „Caption IG”) (regula Andreei 2026-10-01: hook si intrebare sunt deja in postare; fraza poate fi chiar intrebarea, daca brief-ul o pune in caption, N2), max 5 hashtag-uri IG, 2-3 emoji maxim; fara liste de produse/nuante in caption (raman in alt text)]
 
-HASHTAG-URI: [max 5 — limita Instagram; alege cele mai specifice temei, nu generale]
+HASHTAG-URI: [max 5, alese liber, cu legătură cu contul: `context/tone_of_voice.md`]
 
 VARIANTA TIKTOK (aceleasi imagini, photo mode):
 Titlu: [scurt, max ~60 caractere, 1 emoji, într-o formulare DIFERITĂ de coperta (GRESELI 22)]
 Caption: [1-2 propozitii scurte; intrebarea, daca brief-ul o pune in caption, intra in ele]
-Hashtag-uri: [3-5, specifice temei]
+Hashtag-uri: [max 5, alese liber, cu legătură cu contul: `context/tone_of_voice.md`]
 Sunet: [melodie propusă `[DE APROBAT]`: "Titlu" – Artist (existența o verifică Andreea în aplicație); volum mic; alternativă: sunet original dacă vrea să promoveze]
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-plan-crestere-instagram.md`):
 Prima fraza din caption: [contine cuvintele pe care le-ar cauta publicul — doar din faptele ei: ex. "ten gras", numele produselor/brandurilor reale — in vocea ei, fara liste de cuvinte]
