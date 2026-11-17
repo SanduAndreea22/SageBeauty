@@ -11,7 +11,7 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 3 | `content_agent/GRESELI-CARE-NU-SE-REPETA.md` | aplicat | `audit/comparatie-03-GRESELI.md` |
 | 4 | `content_agent/REGULI-COMUNE.md` | aplicat | `audit/comparatie-04-REGULI-COMUNE.md` |
 | 5 | `content_agent/orchestrator.md` | aplicat | `audit/comparatie-05-orchestrator.md` |
-| 6 | `content_agent/verificare.md` | în comparație | — |
+| 6 | `content_agent/verificare.md` | raport primit | `audit/comparatie-06-verificare.md` |
 | 7 | `content_agent/unelte.md` | de făcut | — |
 | 8 | `content_agent/STARE.md` | de făcut | — |
 | 9 | `content_agent/prompts/README.md` | de făcut | — |
