@@ -23,7 +23,7 @@ Evidență ținută de orchestrator. Un singur fișier pe rând: auditor → rap
 | 15 | `content_agent/context/audience.md` | aplicat | `audit/fisier-15-audience.md` | 16.11 (pct. 1–5; pct. 6 la fișierele 8 și 20) |
 | 16 | `content_agent/context/hashtaguri.md` | aplicat | `audit/fisier-16-hashtaguri.md` | 17.11 (pct. 1–5; decizia 6: cifra scoasă; decizia 7: seturile rămân puncte de pornire) |
 | 17 | `content_agent/context/haine_folosite.md` | aplicat | `audit/fisier-17-haine-folosite.md` | 17.11 (pct. 1–6; liniile de trimitere în fișele agent-carusel/-postare/-reels la fișierele lor) |
-| 18 | `content_agent/context/plan_continut.md` | de verificat | — | — |
+| 18 | `content_agent/context/plan_continut.md` | în audit | — | — |
 | 19 | `content_agent/prompts/README.md` | de verificat | — | — |
 | 20 | `content_agent/prompts/director_marketing.md` | de verificat | — | — |
 | 21 | `content_agent/prompts/instagram_carousel_prompt.md` | de verificat | — | — |
