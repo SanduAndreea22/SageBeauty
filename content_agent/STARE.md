@@ -1,11 +1,14 @@
 # STARE — ce e deschis ACUM (citește-mă după `context/abordare-noua/00-CITESTE-ma.md` și `GRESELI-CARE-NU-SE-REPETA.md`)
 
-> Starea la zi, 15.11.2026. Istoricul de mai jos rămâne (Andreea, 14.11: n-a cerut ștergerea planurilor și a postărilor, doar a abordărilor vechi).
+> Starea la zi, 17.11.2026. Istoricul de mai jos rămâne (Andreea, 14.11: n-a cerut ștergerea planurilor și a postărilor, doar a abordărilor vechi).
 
 ## Direcția în vigoare
 Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md`): 5 rubrici editoriale (Beauty Stories, The Honest Verdict, Beauty Face-Off, Beauty Diaries, The Beauty Club) + educaționalul ca tip în oricare; direcție vizuală recognoscibilă (paleta de testat); analiza de duminică; regula «o singură întrebare, fără reluare» ștearsă; directorul citește `context/abordare-noua/`. **PLANUL E PE PAUZĂ**; nu există plan activ.
 
 ## În lucru, cerut de ea
+- **Auditul de reguli, fișier cu fișier (cererea ei din 15.11):** registrul `audit/00-registru-fisier-cu-fisier.md` (48 de fișiere); **12 aplicate, 36 de verificat**. Aplicate: GRESELI, `REGULI-COMUNE.md`, `content_agent/CLAUDE.md`, `CLAUDE.md` din rădăcină, `tone_of_voice.md`, `reguli_imagini.md`, `identitate_vizuala.md`, `verificare.md`, `orchestrator.md`, `unelte.md`, `brand.md`, `audience.md`. Proces: auditorul citește un singur fișier față de `abordare-noua/` → raportul i se arată integral → ea aprobă texte exacte → aplic pe tot proiectul → registru și `preferinte.md`. Următorul propus: `content_strategy.md` (fișierul 8); urmează `limba_romana_beauty.md`, profilul strategic, `hashtaguri.md`, `haine_folosite.md`, `plan_continut.md`, `abordare-noua/` (41–47), apoi prompturi, fișe de agenți, `knowledge/`.
+- **Decizii noi de la 15–17.11 (detalii: `context/preferinte.md`):** retro-ul îl scrie `director-marketing`; Dovada la EDUCAȚIONAL = doar fapte cu sursă de la `research`; hashtag-uri: maximum 5, libere, cu legătură cu contul, peste tot (și TikTok, și Studio); hook: una, cel mult două propoziții scurte; întrebarea: alegere simplă sau părere/experiență; textul de pe imagini în română; produse reale pe imagini la orice tip; tenul în conținut: «ten mixt (variază între uscat, gras și sensibil)»; poziționarea: «Beauty fără filtru. Testez machiaje și skincare și spun sincer ce merită.»; nivelul de cunoștințe al publicului, în `audience.md`.
+- **Poze noi (15.11, «noile iubiri»):** salvate în `knowledge/poze/2026-11-15-noile-iubiri-01…03.jpg`, produsele în `knowledge/produse_incercate.md`; unele produse `[DE CONFIRMAT]`; nicio părere încă.
 - **Studio 1 «Singura culoare caldă» (Dr. PAWPAW):** 5 slide-uri; textele slide-urilor 4 și 5 sunt ale ei; ea generează imaginile (prompturile în `outputs/studio/…-PENTRU-ANDREEA.md`), eu le verific mărite; postare planificată Mi 18.11, 14–16. Deschis: «efect hidratant și emolient» nu e pe tub; emoji 🍑 pe imagine.
 - **Texte gata, nepostate:** Lu 16 fond vs BB/CC (aprobat), Ma 17 Kylie (aprobat), Jo 19 sprâncene (de aprobat), personala ChatGPT «cum mă vede» (`outputs/`).
 - **Analiza de duminică:** nu pornește fără capturile ei.
@@ -19,7 +22,8 @@ Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md
 - Auditul Etapa 3 (33 puncte): toate tratate. `auditor-reguli` a rulat de 3 ori pe 14–15.11 (lot aliniere, lot 2, complet); 9 + 9 puncte aplicate cu aprobarea ei. Raportul complet (`audit/2026-11-15-audit-reguli-complet.md`): 17 puncte + 7 decizii ale ei, aplicate cu aprobarea ei pe texte exacte (jurnal: `context/preferinte.md`, 15.11). A patra rulare (`audit/2026-11-15-audit-reguli-complet-2.md`): încă 17 puncte noi + 5 decizii ale ei, de tratat pe rând; unele decizii din 15.11 sunt aplicate doar în fișierele numite, nu în toate locurile (hashtag-uri, câmpul RUBRICA, «Andreea nu face poze»). Brief-ul Studio mutat în `context/abordare-noua/06-brief-seria-studio.md`. Swatch real făcut de ea (Rhode bronzer, nuanțe amestecate): `knowledge/poze/swatch-magazin/`; dacă devine postare decide directorul.
 
 ## Așteaptă de la Andreea
-- Un al patrulea audit pe lot (doar dacă spune ea), ca să confirme că rămășițele s-au închis.
+- Răspunsul la fiecare raport de audit (pe fișierul curent); copiile rămase în prompturi și fișe se tratează la fișierele lor: «Andreea nu face poze» (5 fișiere), «răspuns într-un cuvânt» în `director_marketing.md`, «E7» în `instagram_carousel_prompt.md`, formularea tenului în `content_strategy.md` r.100 și `profilul_meu.md` r.31.
+- Părerile ei și nuanțele pentru produsele din «noile iubiri» marcate `[DE CONFIRMAT]` (Merit, compactul cu «R», cushion-ul YSL, cele 5 Rare Beauty).
 - Imaginile pentru Studio 1 Dr. PAWPAW (le generează ea din prompturile `-PENTRU-ANDREEA.md`); apoi verificare mărită și postare.
 - La reluarea planului: pauza e activă; planul 16–22.11 e aprobat, dar pus pe pauză.
 - `outputs/rapoarte/2026-11-14-audit-reset-sistem.md` (raport vechi): șters doar cu OK-ul ei.
