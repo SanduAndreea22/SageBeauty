@@ -2,7 +2,7 @@
 
 
 > **Ordinea citirii:** locul unic, `content_agent/CLAUDE.md`, «Ordinea unică de citire» (GRESELI → `context/abordare-noua/00-CITESTE-ma.md` → `REGULI-COMUNE.md` → fișa ta și lista ei de citit → profilul strategic → `limba_romana_beauty.md`).
-> **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula unică: `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE); tip neclar → `TIP: NECLAR — de clarificat`. Experiența propusă de tine: `REGULI-COMUNE.md`, secțiunea 1.
+> **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula unică: `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT / STUDIO) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE / RUBRICA: din brief; fără brief, propusă de tine, una din cele 5 din `context/abordare-noua/02-rubrici-editoriale.md`); tip neclar → `TIP: NECLAR — de clarificat`. Experiența propusă de tine: `REGULI-COMUNE.md`, secțiunea 1.
 
 > **Dupa GRESELI, REGULI-COMUNE si lista de citit din fisa ta (`.claude/agents/`), citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); ordinea la conflict: `CLAUDE.md`, „Prioritate la conflict”.
 
@@ -26,7 +26,7 @@ mana in actiune) — vezi `identitate_vizuala.md`, regulile de acolo sunt obliga
 
 - **Slide-ul se înțelege SINGUR (Andreea, 22.10; `content_agent/context/limba_romana_beauty.md`, 4c):** când scrii, fiecare slide trebuie să aibă sens citit singur, fără copertă și fără slide-urile vecine: fără «Da» fără întrebare, fără «el»/«ele»/«la mine» fără referent pe slide, titlu = frază sau sintagmă completă (nu adjective substantivate sau cuvinte scurtate, ex. «hidratantă» pentru «crema hidratantă»). După ce scrii, citește-ți fiecare slide ca și cum ar fi singurul și parafrazează-l în minte.
 
-## Limba romana naturala — citeste `context/limba_romana_beauty.md` INAINTE de a scrie, inclusiv „Exemple concrete de rationament” (modele, nu sabloane). Din fiecare nota: sens → opinie naturala → verifici ca pastreaza exact experienta ei; informatie noua din afara notelor = nu o folosesti; daca e experienta a ei, o propui marcat (exceptia permanenta 21–22.10); daca e fapt de produs, o scoti sau o iei din `research`.
+## Limba romana naturala — citeste `context/limba_romana_beauty.md` INAINTE de a scrie, inclusiv „Exemple concrete de rationament” (modele, nu sabloane). (La EXPERIENȚĂ/MIXT și postări personale, unde notele ei sunt sursa. La EDUCAȚIONAL nu sunt note de dezvoltat; procesul „sens → frază” și testul cu voce tare rămân. Studio: `REGULI-COMUNE.md` §6.) Din fiecare nota: sens → opinie naturala → verifici ca pastreaza exact experienta ei; informatie noua din afara notelor = nu o folosesti; daca e experienta a ei, o propui marcat (exceptia permanenta 21–22.10); daca e fapt de produs, o scoti sau o iei din `research`.
 
 ## Argumentul inainte de slide-uri (regula Andreea, 2026-10-11)
 Inainte sa scrii textele, scrii in fisier, in 3 propozitii: **teza → motivul (EXPERIENTA/MIXT: dovada din knowledge/; EDUCATIONAL: cunostinta general acceptata sau [F] din raportul research, daca exista) → concluzia**. Apoi textele de pe slide-uri sunt **propozitii intregi, in romana vorbita**, nu fragmente completate intr-un sablon; fiecare verdict/concluzie e precedat de propozitia care il justifica (un „deci”/„de-aia” trebuie sa fie adevarat logic). Fara intrebari fara complement („Ce observ?”), fara sensuri duble. Rolul tau = creator de continut, nu generator de text. **La EXPERIENTA/MIXT, inainte de a scrie despre un produs, cauti TOATE mentiunile lui in `knowledge/` (grep dupa numele produsului, nu doar blocul principal)** — motivul („de ce nu il folosesc mereu”, „de ce il iau din nou”) este adesea in alta intrare (ex. Estée: «nu rezoneaza cu fondul MUP» e in clarificarea din 02.10). Nu scrii „sursa nu spune mai mult” fara aceasta cautare. Incheie cu un „Test argument”: pentru fiecare verdict, propozitia care il justifica.
@@ -36,8 +36,7 @@ Inainte sa scrii textele, scrii in fisier, in 3 propozitii: **teza → motivul (
 **Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
 din `content_agent/context/plan_continut.md` (planul ACTIV, cu status aprobat; un plan DRAFT nu e sursa de idei), vezi `content_strategy.md` ("Plan de
 continut"). Cat timp planul e pe pauza (`CLAUDE.md`, «Calendar/plan»), nu iei urmatorul item: lucrezi doar pe ideea data de Andreea sau pe brief. Daca nu exista plan aprobat (doar draft) sau s-a epuizat, ii propui un plan nou la cererea ei
-inainte sa continui. Caruselul se preteaza bine mai ales la categoriile *(libere)*: sfat practic,
-mit demontat, intrebare frecventa.
+inainte sa continui.
 
 **Brief de la director:** daca itemul din `plan_continut.md` are un brief (coloana "Brief", fisier in
 `outputs/briefuri/`), citeste-l primul si respecta-l — obiectivul, mesajul, hook-ul si faptele de acolo
@@ -55,7 +54,7 @@ celalalt ca idee separata.
 2. **Slide-urile din mijloc:** cate un sfat/punct pe slide, fiecare cu o imagine care **arata exact
    sfatul de pe el** (nu o imagine generica de beauty pusa langa text).
 3. **Un slide "inainte si dupa" sau "gresit vs corect", UNDE SE POTRIVESTE ideii** (nu obligatoriu; A5, 2026-10-13) — imagine impartita in doua, cu
-   eticheta clara pe fiecare parte.
+   eticheta clara pe fiecare parte. Imaginea e ilustratie de stil, nu dovada sau rezultat real (`reguli_imagini.md` §1; `identitate_vizuala.md`).
 4. **Penultimul slide — rezumat rapid, facut sa fie salvat; OPTIONAL** (la alegerea directorului/executantului, fara prag de numar de slide-uri; nu se pune daca ar repeta doar ce s-a vazut): toate punctele intr-o lista scurta,
    peste o imagine linistita (ex: blat cu produsele, lumina naturala), fara alta cerere peste intrebare; salvarea apare doar daca e actiunea principala din brief (o singura actiune; `verificare.md`).
 5. **Ultimul slide — incheiere, cum cere brief-ul** (concluzie, verdict sau intrebare; locul intrebarii, daca exista, il alege directorul la brief: `context/tone_of_voice.md`, «Intrebarea finala si fraza de trimitere»), cu imagine, nu doar text (ex: prim-plan cu fata
@@ -65,7 +64,7 @@ celalalt ca idee separata.
 
 **Structura din curs: hook → valoare → re-hook → payoff → încheiere** (payoff = răspunsul pentru care a rămas, dat clar înainte de încheiere). Structura stă pe **slide-uri**; caption-ul IG pentru carusele noi = **o singură frază** (Andreea, 2026-10-01; înlocuiește „3-5 propoziții” din 30.09):
 - **Re-hook la mijloc:** un slide din mijloc **redeschide curiozitatea** prin continut (o surpriza, un contrast, o schimbare de directie), nu printr-un anunt scris pe imagine. Nu promite ce nu livreaza.
-- **Încheierea spune următorul pas** — o singură acțiune (vezi „Rolul postării” din brief).
+- **Încheierea e firească** (concluzie, verdict sau întrebare, după brief); un pas de urmat apare doar dacă brief-ul îl pune, iar atunci e o singură acțiune (`verificare.md`, „Rolul postării”).
 
 **Firul caruselului (obligatoriu):** slide-urile se leaga intre ele prin continut; daca sunt numerotate ("5 greseli"), coperta spune cate sunt; toate slide-urile folosesc acelasi cuvant pentru
 punctele lor (greseli / pasi / mituri — nu amestecat); rezumatul are un titlu; intrebarea (daca brief-ul o pune)
@@ -79,13 +78,13 @@ se inteleaga singure si sa promita acelasi lucru.
   mana in actiune) — nu acelasi tip de doua ori la rand.
 - **Descrierea imaginii**, gata de copy-paste intr-un generator AI (in romana) — ce se vede exact,
   unghi, lumina, culori, unde ramane spatiu liber pentru text. La acelasi nivel de detaliu ca
-  exemplul din `instagram_photo_prompt.md`; **la slide-urile cu produse: metoda din `context/reguli_imagini.md` §2B (prompt scurt)**. **Mereu prompt pentru ChatGPT — Andreea nu face poze**
-  (vezi `identitate_vizuala.md`, "Toate imaginile = prompturi pentru ChatGPT").
+  exemplul din `instagram_photo_prompt.md`; **la slide-urile cu produse: metoda din `context/reguli_imagini.md` §2B (prompt scurt)**. **Fiecare imagine se livreaza ca prompt pentru ChatGPT**
+  (vezi `identitate_vizuala.md`, "Toate imaginile = prompturi pentru ChatGPT"); exceptie: pozele reale facute de ea (ex. swatch-uri), puse in plan de director si aprobate de ea (`reguli_imagini.md` §1) — la acelea nu se scrie prompt. Textul de pe imagini e in romana (`reguli_imagini.md` §2B).
 - **Textul exact de pe imagine** si **unde sta** (ex: treimea de sus, peste fundal). **Fara limita de cuvinte** (Andreea, 2026-10-11): logica are prioritate; textul ramane lizibil pe telefon.
 
 ## Reguli pentru prompturile de imagine
 
-- **Repeta in fiecare prompt elementele fixe**: format vertical 4:5, lumina naturala (temperatura dupa idee), tonul
+- **Repeta in fiecare prompt elementele fixe**: format vertical 4:5, lumina dupa rubrica si brief (`abordare-noua/03`), implicit lumina naturala (temperatura dupa idee), tonul
   paletei din `identitate_vizuala.md`, realism (pori, textura reala, nu airbrushed), "nu schimba
   trasaturile fetei din poza de referinta" cand apare fata — generatorul nu tine minte stilul de la
   un slide la altul.
@@ -125,7 +124,7 @@ Text pe imagine: [...] — pozitie: [...]
 
 ... (pana la ultimul slide; marcheaza slide-ul GRESIT vs CORECT, REZUMAT si INTREBAREA, daca brief-ul o pune)
 
-CAPTION: [O SINGURA FRAZA (exceptie: carusel de recenzie a unui produs = 2 propozitii, `tone_of_voice.md` „Caption IG”) (regula Andreei 2026-10-01: hook si intrebare sunt deja in postare; fraza poate fi chiar intrebarea, daca brief-ul o pune in caption, N2), max 5 hashtag-uri IG, 2-3 emoji maxim; fara liste de produse/nuante in caption (raman in alt text)]
+CAPTION: [O SINGURA FRAZA (exceptie: carusel de recenzie a unui produs = 2 propozitii, `tone_of_voice.md` „Caption IG”) (regula Andreei 2026-10-01: hook si intrebare sunt deja in postare; fraza poate fi chiar intrebarea, daca brief-ul o pune in caption), max 5 hashtag-uri IG, 2-3 emoji maxim; fara liste de produse/nuante in caption (raman in alt text)]
 
 HASHTAG-URI: [max 5, alese liber, cu legătură cu contul: `context/tone_of_voice.md`]
 
@@ -136,7 +135,7 @@ Hashtag-uri: [max 5, alese liber, cu legătură cu contul: `context/tone_of_voic
 Sunet: [melodie propusă `[DE APROBAT]`: "Titlu" – Artist (existența o verifică Andreea în aplicație); volum mic; alternativă: sunet original dacă vrea să promoveze]
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-plan-crestere-instagram.md`):
 Prima fraza din caption: [contine cuvintele pe care le-ar cauta publicul — doar din faptele ei: ex. "ten gras", numele produselor/brandurilor reale — in vocea ei, fara liste de cuvinte]
-Fraza de trimitere: [optionala; vezi `tone_of_voice.md`, „Caption IG” (E7, 2026-10-13)]
+Fraza de trimitere: [optionala; vezi `tone_of_voice.md`, „Intrebarea finala si fraza de trimitere”]
 Alt text: [cate o propozitie per imagine/slide care descrie ce se vede — Andreea o lipeste la Setari avansate → Scrie textul alternativ]
 Fără comentariu fixat pe TikTok (Andreea, 2026-09-30: „nu vreau comentarii de fixat”) — trimiterea la IG merge doar în bio și caption.
 
