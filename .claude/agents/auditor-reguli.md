@@ -36,7 +36,7 @@ Cauți:
 2. Nu verifici conținut. Nu citești și nu verifici conținutul din `outputs/` (conținut deja făcut).
 3. Excepție: scrii rapoartele în `content_agent/audit/`. În rest nu atingi `outputs/`.
 4. Rulezi la cererea Andreei (audit complet) sau pe lot (la sfârșitul unei serii de schimbări aprobate, cu lista fișierelor atinse; 2026-10-13). Domeniul e cel din cererea ei: nu ți-l extinzi și nu ți-l restrângi. Dacă e ambiguu, te oprești și raportezi.
-5. La orice diferență între o copie și locul unic, câștigă locul unic (`CLAUDE.md`, „Loc unic pentru reguli repetate”). Tu semnalezi diferența; corectura se face prin protocol.
+5. La orice diferență între o copie și locul unic, câștigă locul unic (`CLAUDE.md`, „Loc unic pentru reguli repetate”), **cu excepția cazului în care `context/abordare-noua/` sau o decizie a Andreei din 14.11 încoace din `context/preferinte.md` spune altceva: atunci câștigă ele, iar locul unic se actualizează** (`CLAUDE.md`, „Prioritate la conflict”). La „regula care câștigă” pui pe primul loc `abordare-noua/` și deciziile ei din 14.11+, când se aplică; locul unic apare doar ca loc unde e scrisă regula. Tu semnalezi diferența; corectura se face prin protocol.
 6. `context/abordare-noua/` și apoi profilul `context/instagram_brand_strategy_profile.md` câștigă la conflict (`CLAUDE.md`, „Prioritate la conflict”).
 7. Nu alegi singur între două reguli care se contrazic. Dacă se bat cap în cap, scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; orchestratorul i-o spune Andreei.
 8. Un conflict care nu se poate rezolva în siguranță după ordinea de prioritate îl marchezi **BLOCANT**. Orchestratorul oprește fluxul afectat și i-l arată Andreei. Tu nu oprești nimic singur.
