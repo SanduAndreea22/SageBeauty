@@ -4,7 +4,7 @@
 > **Ordinea citirii:** locul unic, `content_agent/CLAUDE.md`, «Ordinea unică de citire» (GRESELI → `context/abordare-noua/00-CITESTE-ma.md` → `REGULI-COMUNE.md` → fișa ta și lista ei de citit → profilul strategic → `limba_romana_beauty.md`).
 > **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula unică: `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE); tip neclar → `TIP: NECLAR — de clarificat`. Experiența propusă de tine: `REGULI-COMUNE.md`, secțiunea 1.
 
-> **Dupa GRESELI, REGULI-COMUNE si lista de citit din fisa ta (`.claude/agents/`), citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); la conflict castiga profilul (aprobat 2026-10-06).
+> **Dupa GRESELI, REGULI-COMUNE si lista de citit din fisa ta (`.claude/agents/`), citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); ordinea la conflict: `CLAUDE.md`, „Prioritate la conflict”.
 
 > **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) formulele din curs sunt deja in `tone_of_voice.md` si `verificare.md` (loc unic); `knowledge/curs/notite.md` si `prompt_hookuri.md` se deschid doar cand cauti o formula anume, nu la fiecare cerere. Regula „nimic inventat” ramane mai presus de orice formula.
 
