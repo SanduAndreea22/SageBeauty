@@ -14,7 +14,7 @@
 blocul de fidelitate a feței (`identitate_vizuala.md`) + scena + textul exact de pe imagine. Model: `outputs/carusele/2026-10-05-calendar-sephora-prompturi-coperta.md`.
 
 **B. Slide-uri cu produse (calendare, cutii, flat lay)** — Andreea încarcă poza ei reală ca REFERINȚĂ. Imaginea
-**postată este cea generată**, nu poza reală. Promptul (scurt, în română, un slide = o conversație nouă = o imagine):
+**postată este cea generată**, nu poza reală (excepție: pozele reale făcute de ea, din §1). Promptul (scurt, în română, un slide = o conversație nouă = o imagine):
 
 ```
 Păstrează EXACT cele N produse din fotografie, cu aceleași forme, culori, poziții și același scris pe ambalaj, fără să adaugi, să scoți sau să schimbi nimic la ele. Schimbă DOAR fundalul: scoate [fundalul din poză: placa cu model, hainele, peretele] și așază produsele pe [SUPRAFAȚA FIXĂ A SETULUI], cu [lumina și atmosfera, după idee și rubrică; implicit lumină naturală de fereastră]. Adaugă în treimea de sus, în română, "[titlu]" și dedesubt "[rând mic]", [culoarea textului, după contrast și paletă], fără alt text. Pe ambalaje nu apare niciun alt cod, număr sau text în afara celor din fotografie. [Linii „pe X trebuie să scrie exact …", doar dacă ChatGPT a greșit anterior pe produsul respectiv.]
@@ -59,7 +59,7 @@ Când Andreea trimite imaginile generate:
 ## 6. Ce NU se mai face
 - Canva (nicăieri). Imagini AI cu mențiunea „ilustrație AI". (Notă 12.11: nici la seria «Studio» nu se scrie mențiune AI în conținut; marcarea se face doar prin funcțiile native ale platformei; `prompts/studio_campanie.md`, „Limite”, pct. 3.) Prompturi scrise pentru altă poză decât cea încărcată.
 - Prompturi lungi de 600 de cuvinte cu liste de produse, când ea folosește metoda B (nu au funcționat mai bine decât cele scurte).
-- „Variante" și teste multiple. Se decide și se livrează varianta cea mai sigură.
+- „Variante" și teste multiple ale aceleiași imagini. Se decide și se livrează varianta cea mai sigură.
 
 ## 7. Comanda `/lifestyleshot` a Andreei (2026-10-02)
 Andreea o folosește în ChatGPT cu poza ei reală încărcată (fără prompt scris): păstrează produsele și schimbă fundalul. E ok ca alternativă la metoda B; rezultatul se verifică la fel (§5).

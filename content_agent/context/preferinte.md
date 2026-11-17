@@ -1097,3 +1097,6 @@ Aplicat în `content_agent/CLAUDE.md`: r.103 + r.135 (abordarea nouă și decizi
 
 ## 2026-11-17 — Comparația 17 (`context/identitate_vizuala.md`): fără modificări (Andreea: «Da aprob»)
 Fără contradicții cu abordarea nouă; r.11–12 și etalonul «no-makeup makeup» (r.29–32) rămân; «fără eyeliner grafic» (în `verificare.md`, `agent-poza.md`, `profil_frumusete.md`) se judecă la fișierele respective. În lista de comparație s-au adăugat `knowledge/profil_frumusete.md`, `analiza_ten.md` și `produse_incercate.md` (nr. 44–46). Raport: `audit/comparatie-17-identitate-vizuala.md`.
+
+## 2026-11-17 — Comparația 18 (`context/reguli_imagini.md`): aplicat (Andreea: «Aprob»)
+În `reguli_imagini.md`: §2B r.17 («Imaginea postată este cea generată, nu poza reală (excepție: pozele reale făcute de ea, din §1)»); §6 r.62 («„Variante” și teste multiple ale aceleiași imagini»). Neschimbate: textul în treimea de sus (§2B) și §5b («produsele ei reale la orice tip»). Fără alte contradicții. Raport: `audit/comparatie-18-reguli-imagini.md`.
