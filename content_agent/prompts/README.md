@@ -1,6 +1,6 @@
 # Cum se folosește content_agent — SageBeauty
 
-> Citește întâi `content_agent/GRESELI-CARE-NU-SE-REPETA.md`, apoi `content_agent/context/abordare-noua/00-CITESTE-ma.md`, apoi `content_agent/CLAUDE.md` (ordinea unică de citire; orchestratorul îl citește integral, agenții din `.claude/agents/` urmează lista din fișa lor).
+> Ordinea de citire: `content_agent/CLAUDE.md`, primul bloc, «Ordinea unică de citire» (loc unic; GRESELI → `abordare-noua/00` → `REGULI-COMUNE.md` → fișa ta).
 
 Direct în Claude Code, pe acest repo. Nu trebuie configurat nimic. Într-o conversație pe
 `SageBeauty`, ceri direct, de exemplu:
@@ -30,13 +30,11 @@ Fa-mi stories pentru caruselul cu [idee].
 (Stories se fac mereu dintr-un continut deja generat — daca nu spui pentru care, se ia cel mai
 recent din `outputs/log.md`.)
 
-Claude citește fișierele din `context/`, `knowledge/` și `prompts/` direct din repo și rulează
-agentul potrivit (subagentul din `.claude/agents/`, care citește promptul; orchestratorul nu scrie textele, 19.10) pe loc. Nu trebuie să numești fișierul explicit — Claude rutează automat pe baza
-cererii (poza / postare / reel / carusel / stories), conform `content_agent/CLAUDE.md`, «Rutare». Poți cere
-și mai multe deodată ("vreau tot pachetul pentru ideea X"; definiția „pachet”: `content_agent/CLAUDE.md`, «Rutare») — atunci rulează agenții ceruți, în
-ordine: poză → postare → reel/carusel → stories.
+Claude rulează agentul potrivit (subagentul din `.claude/agents/`, care citește ce spune fișa lui; orchestratorul nu scrie textele, 19.10). Nu trebuie să numești fișierul explicit — rutarea (cuvântul din cerere → agent) e în `content_agent/CLAUDE.md`, «Rutare». Poți cere și mai multe deodată («tot pachetul pentru ideea X»); definiția „pachet”, ordinea și excepțiile: `content_agent/CLAUDE.md`, «Rutare».
 
-**Seria «Studio» (12.11):** pentru campanii creative cu produse reale spui «seria Studio» sau «campanie creativă»; regulile și fluxul sunt în `studio_campanie.md` (nu se amestecă cu cei 5 agenți de mai sus).
+**Seria «Studio» (12.11):** cuvintele de rutare și fluxul: `content_agent/CLAUDE.md`, «Rutare», și `studio_campanie.md` (loc unic).
+
+**Raport, plan nou, brief sau statistici:** `prompts/director_marketing.md` (rutare: `content_agent/CLAUDE.md`).
 
 ## Folosire zilnică
 
@@ -44,21 +42,4 @@ ordine: poză → postare → reel/carusel → stories.
 [Poza / Postare / Reel / Carusel / Stories] despre [idee]. [orice detalii despre produs/experienta, daca e cazul]
 ```
 
-Daca nu dai destule detalii pentru un continut credibil, Claude te intreaba doar daca tipul continutului (experienta / educational / mixt) e neclar, pentru aprobarea unei experiente propuse de agent (21.10), pentru alegerea ideii sau pentru acordul de generare; altfel nu iti pune intrebari de fapt.
-
-## Cand actualizezi contextul
-
-Daca schimbi produse incercate sau reguli de ton, editezi fisierul din `content_agent/context/` sau
-`content_agent/knowledge/` aici, in repo — repo-ul ramane sursa de adevar.
-
-## Ce e automatizat prin Chrome
-
-- **Reels:** nimic nu se genereaza prin Chrome; colajul se genereaza in ChatGPT, iar videoul in Gemini sau CapCut AI, de catre Andreea.
-
-## Ce nu e construit inca
-
-- **Postare directa pe Instagram** — agentii genereaza doar continutul, nu publica nimic automat.
-  Publicarea ramane manuala (copy-paste) sau printr-un instrument separat (Buffer/Meta API), daca
-  se decide ulterior.
-- **Generare efectiva de imagine** — echipa produce doar promptul text; imaginea o genereaza Andreea in ChatGPT
-  (regulile: `context/reguli_imagini.md`).
+Ce se poate întreba (și doar prin orchestrator) e în `GRESELI-CARE-NU-SE-REPETA.md`, regula 5.
