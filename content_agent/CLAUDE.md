@@ -163,7 +163,7 @@ content_agent/
 │   ├── audience.md        ← ✅ public tinta (urmaritori, nu clienti)
 │   ├── tone_of_voice.md   ← ✅ ton de voce (caption, hashtag-uri, hook-uri: loc unic)
 │   ├── content_strategy.md ← ✅ ritm, mix de formate, plan de continut, rotatie teme
-│   ├── plan_continut.md   ← planul de postari curent (draft/aprobat + itemi de facut/facut)
+│   ├── plan_continut.md   ← planul de postari (cand exista; acum: ghid de pauza, planurile incheiate sunt in `outputs/planuri/`)
 │   ├── limba_romana_beauty.md ← ghidul de romana naturala (citit la orice text)
 │   ├── identitate_vizuala.md ← ✅ reguli vizuale pentru tot feed-ul (director de creatie)
 │   ├── reguli_imagini.md  ← ✅ SURSA UNICA pentru imagini generate (metoda, verificare, interdictii) — 2026-10-04
@@ -204,7 +204,7 @@ content_agent/
     ├── rapoarte/          ← rapoartele directorului din statistici
     ├── arhiva/            ← briefuri si rapoarte vechi mutate 13.10 (INDEX.md); rapoartele de verificare ale textelor: `outputs/<tip>/_verificari/`
     ├── retro/             ← sedinta scrisa dupa fiecare plan (cauze, nu reguli automate) — 2026-10-13
-    ├── planuri/           ← ARHIVA planurilor (un fisier pe plan + INDEX.md); planul ACTIV e in context/plan_continut.md
+    ├── planuri/           ← ARHIVA planurilor (un fisier pe plan + INDEX.md); planul ACTIV (cand exista) e in context/plan_continut.md
     └── briefuri/          ← brief-urile directorului pentru echipa
 ```
 
