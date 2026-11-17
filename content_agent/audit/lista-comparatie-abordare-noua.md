@@ -15,7 +15,7 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 7 | `content_agent/unelte.md` | aplicat | `audit/comparatie-07-unelte.md` |
 | 8 | `content_agent/STARE.md` | nu se auditează (jurnal de stare, nu reguli; îl ține orchestratorul) | — |
 | 9 | `content_agent/prompts/README.md` | gata, fără modificări | `audit/comparatie-09-prompts-README.md` |
-| 10 | `content_agent/knowledge/profilul_meu.md` | în comparație | — |
+| 10 | `content_agent/knowledge/profilul_meu.md` | raport primit | `audit/comparatie-10-profilul-meu.md` |
 | 11 | `content_agent/knowledge/despre_mine.md` | de făcut | — |
 | 12 | `content_agent/context/instagram_brand_strategy_profile.md` | de făcut | — |
 | 13 | `content_agent/context/brand.md` | de făcut | — |
