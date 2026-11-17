@@ -12,7 +12,7 @@ Evidență ținută de orchestrator. Un singur fișier pe rând: auditor → rap
 | 4 | `CLAUDE.md` | aplicat | `audit/fisier-04-CLAUDE-radacina.md` | 15.11 (pct. 1 B, 2, 3, 4 neutră) |
 | 5 | `content_agent/context/tone_of_voice.md` | aplicat | `audit/fisier-05-tone-of-voice.md` | 17.11 (pct. 1–7; hashtag-uri aliniate în toate fișierele; exemplul r.74 rămâne, decizia ei) |
 | 6 | `content_agent/context/reguli_imagini.md` | aplicat | `audit/fisier-06-reguli-imagini.md` | 17.11 (pct. 1–10; limba textului pe imagini: română) |
-| 7 | `content_agent/context/identitate_vizuala.md` | de verificat | — | — |
+| 7 | `content_agent/context/identitate_vizuala.md` | în audit | — | — |
 | 8 | `content_agent/context/content_strategy.md` | de verificat | — | — |
 | 9 | `content_agent/context/limba_romana_beauty.md` | de verificat | — | — |
 | 10 | `content_agent/verificare.md` | aplicat | `audit/fisier-10-verificare.md` | 15.11 (pct. 1 B, 2–10; copii rămase în prompturi, verificator-fapte, limba_romana_beauty) |
