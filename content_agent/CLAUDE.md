@@ -58,7 +58,7 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 - **Calendar/plan: PAUZA ACTIVA (Andreea, 14.11.2026: «Si pune planul pe pauza»)** — fara brief-uri, texte sau prompturi din plan si fara „urmatorul item”; se face doar ce cere ea explicit. Reluarea: cand spune ea.
 - **Ideea vine din planul aprobat, nu se alege liber la fiecare cerere.** Cand Andreea nu da o idee
   explicita (si planul NU e pe pauza), iei urmatorul item "de facut" din `context/plan_continut.md` — vezi
-  `context/content_strategy.md` ("Plan de continut"). Daca nu exista plan activ sau s-a epuizat, ii propui un plan nou la cererea ei (nu continui pe cont propriu).
+  `context/content_strategy.md` ("Plan de continut"). Daca nu exista plan activ sau s-a epuizat, ii propui un plan nou la cererea ei (nu continui pe cont propriu). Daca planul e pe pauza si cererea nu da o idee: nu iei niciun item; o intrebi ce idee vrea (GRESELI 5, „alegerea ideii”).
 - **Dezvoltare, nu inventie (Andreea, 2026-10-12/13; 21–22.10) — LOC UNIC: `REGULI-COMUNE.md`, sectiunea 1** (dezvoltare fara marcaj la EXPERIENTA/MIXT; EXCEPTIE PERMANENTA: experienta/recenzie/parere/moment nespuse de ea pot fi doar PROPUSE, marcate `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, cu «da» explicit de la ea; NICIODATA inventat, nici cu aprobare: preturi, produse, ce contine produsul, cifre, afirmatii medicale, pareri inventate ale altora; la EDUCATIONAL nimic inventat). In acest fisier raman doar pasii de flux (intrebarea ei se pune dupa hook, inainte de verificatori; vezi «Echipa ca agenti separati»).
 - **Vocea e a Andreei, nu a unui brand corporatist** — vezi `context/tone_of_voice.md`.
 - **Trasaturile ei din poza de referinta raman fidele si constante**, indiferent de stilul ales pentru prompt-ul de poza (Andreea, 14.11.2026). Compozitiile, unghiurile, machiajul, expresiile si scenele pot varia, iar unele postari pot fi exclusiv despre produs (fara fata ei).
@@ -124,6 +124,7 @@ Unele reguli sunt scrise in mai multe fisiere (prompturi, fise, verificare). **L
 | Intrebarea (locul il alege directorul la brief) + fraza de trimitere | `context/tone_of_voice.md` („Intrebarea finala si fraza de trimitere”) |
 | Numarul de slide-uri la carusel (fara minim/maxim; alegere director + executant, 14.11) | `prompts/instagram_carousel_prompt.md` („Structura”) |
 | Nerepetarea ideilor/sfaturilor (ultimele 7 postari) | `CLAUDE.md` („Reguli de continut”) |
+| Ritmul de postare (4 pe saptamana, tinta, nu obligatie) | `context/content_strategy.md`, „Ritm si mix de continut” |
 | Retusul local al unei litere pe imagine | `context/reguli_imagini.md` §4 |
 | Experienta/recenzia propusa si aprobata (exceptie permanenta) | `REGULI-COMUNE.md`, sectiunea 1 |
 | Cele doua verificari de dupa scriere (`verificator-fapte` → `auditor-copywriting`): cine ce verifica, ordinea, ce merge unde la a doua picare (regula incalcata → Andreea; formulare → `arbitru`) | fisele `.claude/agents/verificator-fapte.md` si `.claude/agents/auditor-copywriting.md`; `CLAUDE.md` («Echipa ca agenti separati») doar le rezuma |
