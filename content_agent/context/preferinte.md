@@ -1079,3 +1079,6 @@ Aplicat în `content_agent/CLAUDE.md`: r.103 + r.135 (abordarea nouă și decizi
 
 ## 2026-11-17 — Comparația 11 (`knowledge/despre_mine.md`): aplicat (Andreea: «Aprob»)
 În `knowledge/despre_mine.md`: r.54 (poziționarea din `abordare-noua/01` §1; fără „cel mai bun format al ei” la „Dau note”); r.57 (trimiterea la „postarea-poveste #11 din `plan_continut.md`” scoasă, linkul în bio rămâne); r.89 (tenul: detaliile în `analiza_ten.md`, în conținut ten mixt). Neatinse: r.80, r.83. Raport: `audit/comparatie-11-despre-mine.md`.
+
+## 2026-11-17 — Comparația 12 (`context/instagram_brand_strategy_profile.md`): aplicat (Andreea: «Aprob»)
+În profilul strategic: r.21 (după citatul ei din 06.10: «Ordinea indicatorilor în vigoare: rândul următor, Andreea, 14.11.2026»; citatul rămâne); r.43 («luminoasă la majoritatea rubricilor» → «după rubrică, cu direcția vizuală din `abordare-noua/03`»). R.51 («X vs Y» educațional, fără părerile ei) neschimbat: decizia ei din 14.10. Fără contradicții confirmate, nimic șters. Raport: `audit/comparatie-12-profil-strategic.md`.
