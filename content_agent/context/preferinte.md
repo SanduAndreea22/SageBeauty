@@ -1103,3 +1103,6 @@ Fără contradicții cu abordarea nouă; r.11–12 și etalonul «no-makeup make
 
 ## 2026-11-17 — Comparația 19 (`context/limba_romana_beauty.md`): fără modificări
 Fără contradicții cu abordarea nouă (raport: `audit/comparatie-19-limba-romana-beauty.md`). Rămân: exemplul cu «Pe tenul meu gras» (r.62–63; exemplele rămân exemple, 17.11), tabelul de calcuri (r.27–37, exemple), «Cuvinte de evitat» ca regulă încălcată. Copiile «Rolul agentului» din `instagram_carousel_prompt.md` r.29 și `agent-carusel.md` r.40 se judecă la fișierele 24 și 30.
+
+## 2026-11-17 — Comparația 20 (`context/hashtaguri.md`): fără modificări
+Fără contradicții cu abordarea nouă (raport: `audit/comparatie-20-hashtaguri.md`): max 5 și alegerea liberă sunt în `tone_of_voice.md`; seturile rămân puncte de pornire; Studio fără seturile 1, 2, 4; fără piloni, „ten gras”, vânzare sau PR în fișier.
