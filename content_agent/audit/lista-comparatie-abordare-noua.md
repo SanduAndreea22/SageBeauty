@@ -13,7 +13,7 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 5 | `content_agent/orchestrator.md` | aplicat | `audit/comparatie-05-orchestrator.md` |
 | 6 | `content_agent/verificare.md` | aplicat | `audit/comparatie-06-verificare.md` |
 | 7 | `content_agent/unelte.md` | aplicat | `audit/comparatie-07-unelte.md` |
-| 8 | `content_agent/STARE.md` | de făcut | — |
+| 8 | `content_agent/STARE.md` | în comparație | — |
 | 9 | `content_agent/prompts/README.md` | de făcut | — |
 | 10 | `content_agent/knowledge/profilul_meu.md` | de făcut | — |
 | 11 | `content_agent/knowledge/despre_mine.md` | de făcut | — |
