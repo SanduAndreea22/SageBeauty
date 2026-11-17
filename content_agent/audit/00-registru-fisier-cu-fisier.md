@@ -10,7 +10,7 @@ Evidență ținută de orchestrator. Un singur fișier pe rând: auditor → rap
 | 2 | `content_agent/REGULI-COMUNE.md` | aplicat | `audit/fisier-02-REGULI-COMUNE.md` | 15.11 (AR1–AR5, D1–D4) |
 | 3 | `content_agent/CLAUDE.md` | aplicat | `audit/fisier-03-content-agent-CLAUDE.md` | 15.11 (AS1–AS7, D1–D3) |
 | 4 | `CLAUDE.md` | aplicat | `audit/fisier-04-CLAUDE-radacina.md` | 15.11 (pct. 1 B, 2, 3, 4 neutră) |
-| 5 | `content_agent/context/tone_of_voice.md` | în audit | — | — |
+| 5 | `content_agent/context/tone_of_voice.md` | raport primit | `audit/fisier-05-tone-of-voice.md` | — |
 | 6 | `content_agent/context/reguli_imagini.md` | de verificat | — | — |
 | 7 | `content_agent/context/identitate_vizuala.md` | de verificat | — | — |
 | 8 | `content_agent/context/content_strategy.md` | de verificat | — | — |
