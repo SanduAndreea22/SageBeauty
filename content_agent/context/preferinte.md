@@ -1085,3 +1085,6 @@ Aplicat în `content_agent/CLAUDE.md`: r.103 + r.135 (abordarea nouă și decizi
 
 ## 2026-11-17 — Comparația 13 (`context/brand.md`): aplicat (Andreea: «Aprob»)
 În `brand.md` r.3: «nu despre conversie/vânzare» → «nu despre vânzare» («conversia» = vizitator → urmăritor, cum o folosește `abordare-noua/01` și r.12 din același fișier). Neschimbate: PR și «📩 PR: DM» (decizia 06.10), preferințele de texturi, ordinea makeup/skincare, «before/after senzaționalist»/«reclamă agresivă», postările fixate. Fără contradicții confirmate. Raport: `audit/comparatie-13-brand.md`.
+
+## 2026-11-17 — Comparația 14 (`context/audience.md`): aplicat (Andreea: «Aprob»)
+În `audience.md` r.19: «Poze cu impact vizual puternic („wow”) și carusele educaționale clare» → «Review-uri sincere, comparații, Reels cu produsul în acțiune și carusele educaționale clare» (`abordare-noua/01`: nu doar fotografii frumoase; Reels, comparații, review-uri). Neschimbate: r.11 («makeup primul loc, skincare al doilea», din profil, 06.10) și r.17 (cutii de abonament / PR, din `brand.md`, 06.10). Fără contradicții confirmate. Raport: `audit/comparatie-14-audience.md`.

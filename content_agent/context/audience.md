@@ -16,7 +16,7 @@
 
 - Pareri sincere, nesponsorizate — vin din cutii de abonament sau cumparaturi proprii, nu colaborari platite (pe viitor si pachete PR — declarate clar, obiectivul din `brand.md`).
 - Detalii concrete, nu generalitati vagi (textura, cat tine, cum se aseaza).
-- Poze cu impact vizual puternic ("wow") si carusele educationale clare; subiectele vin din cele 5 rubrici editoriale (`context/abordare-noua/02-rubrici-editoriale.md`).
+- Review-uri sincere, comparatii, Reels cu produsul in actiune si carusele educationale clare; subiectele vin din cele 5 rubrici editoriale (`context/abordare-noua/02-rubrici-editoriale.md`).
 
 ## Ce NU vor sa vada
 
