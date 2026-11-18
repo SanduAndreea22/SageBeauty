@@ -1130,3 +1130,6 @@ Veneau din regulile «Ziua 3» / «Obiecții», șterse din `content_strategy.md
 
 ## 2026-11-18 — Comparația 27 (`prompts/instagram_reels_prompt.md`): aplicat (Andreea: «Aprob»; recomandările mele)
 În `instagram_reels_prompt.md`: fața ei apare doar când scena o cere (r.39, 47, 60–61, 71, 78; un reel doar cu produsul rămâne permis); Fișa de surse cu RUBRICA (r.6, r.57); încheiere firească în loc de „o singură acțiune” (r.11); nerepetare pe unghi (r.18); „scriptul… ritm vorbit” → caption (r.20–22); rând nou VARIANTA TIKTOK (titlu, caption 1–2 propoziții, max 5 hashtag-uri, melodie propusă `[DE APROBAT]`); marcarea itemului din plan doar dacă există plan activ (r.95). Rămas deschis: ce intră la câmpul AUDIO (r.73, `[...]`); poza lipsă a produsului și registrul de haine la `agent-reels.md` (fișierul 33). Raport: `audit/comparatie-27-reels.md`.
+
+## 2026-11-18 — Reels: nu se vorbește nimic (Andreea: «Pai noi nu vorbim nimic in reels»)
+Câmpul AUDIO din `prompts/instagram_reels_prompt.md` (r.73): «fără vorbit și fără voce (în reel nu se vorbește nimic); doar sunet ambiental discret sau muzică, aleasă de Andreea în aplicație». Muzica propusă pentru TikTok rămâne în VARIANTA TIKTOK, `[DE APROBAT]`.

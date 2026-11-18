@@ -70,7 +70,7 @@ SCENE SI MISCARE: [~6 scene, fiecare cu ce se vede si ce se misca]
 STIL VIZUAL: [...]
 CONSISTENTA: [acelasi produs; aceeasi fata, daca apare]
 IMPORTANT: nu afisa colajul ca grila statica; foloseste-l ca ghid de scene.
-AUDIO: [...]
+AUDIO: [fara vorbit si fara voce (in reel nu se vorbeste nimic); doar sunet ambiental discret sau muzica, aleasa de Andreea in aplicatie]
 
 CAPTION: [lungimea se hotaraste la cerere (vezi `tone_of_voice.md`, „Caption IG”); incepe cu hook, 2-3 emoji maxim]
 HASHTAG-URI: [max 5, alese liber, cu legătură cu contul: `context/tone_of_voice.md`]
