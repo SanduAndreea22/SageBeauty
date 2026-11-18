@@ -49,6 +49,6 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 41 | `.claude/agents/verificator-fapte.md` | aplicat | `audit/comparatie-41-verificator-fapte.md` |
 | 42 | `.claude/agents/verificator-imagini.md` | aplicat | `audit/comparatie-42-verificator-imagini.md` |
 | 43 | `.claude/agents/visual-designer.md` | aplicat | `audit/comparatie-43-visual-designer.md` |
-| 44 | `content_agent/knowledge/profil_frumusete.md` | în comparație | — |
+| 44 | `content_agent/knowledge/profil_frumusete.md` | raport primit | `audit/comparatie-44-profil-frumusete.md` |
 | 45 | `content_agent/knowledge/analiza_ten.md` | de făcut (adăugat 17.11) | — |
 | 46 | `content_agent/knowledge/produse_incercate.md` | de făcut (adăugat 17.11) | — |
