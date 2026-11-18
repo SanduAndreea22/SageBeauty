@@ -8,7 +8,7 @@ CARUSEL: Ceară, pudră și creion pentru sprâncene — MESAJ PRINCIPAL: ceara,
 **SURSE FOLOSITE (rol):**
 - `outputs/briefuri/2026-11-14-item-jo19-sprancene.md`: temă, obiectiv, slide-uri (brieful avea 6; slide 6, rezumatul, eliminat la 18.11 la cererea Andreei, deci 5), locul întrebării (prima linie de caption, una singură), ce NU se reia, imagini cu produse reale (decizia ei 14.11).
 - `outputs/rapoarte/2026-11-14-research-sprancene.md`: SINGURA sursă de fapte. Toate [O]/[F] cu încredere medie-scăzută (bloguri de magazin/marcă + o publicație editorială); formulate prudent («de obicei», «poate»). Folosit: ceara fixează/modelează (1A a, b), ceara transparentă de obicei (1A, nuanța), limita cerii pe sprâncene foarte rare (1A f, Zoe Report), pudra umple prin umbrire, mat/difuz, iertătoare (1B a, b, e), limita pudrei (1B g, RMS), creionul desenează linii fine, mai precis decât pudra, cere mână ușoară (1C a, c, e), limita creionului (1C g, L'Oréal) și alegerea după ce vrei (secțiunea 4).
-- `knowledge/poze/` (4 poze ABH, citite vizual): doar ce se vede pe ambalaj, ca referință pentru imagini. `outputs/log.md` (ultimele 7, «Sfaturi/idei spuse»). `outputs/carusele/2026-11-16-fond-vs-bb-cc.md` (model de format). `context/hashtaguri.md`.
+- `knowledge/poze/` (6 poze ABH, citite vizual; 2 noi din 18.11): doar ce se vede pe ambalaj, ca referință pentru imagini. `outputs/log.md` (ultimele 7, «Sfaturi/idei spuse»). `outputs/carusele/2026-11-16-fond-vs-bb-cc.md` (model de format). `context/hashtaguri.md`.
 
 **SURSE EXCLUSE:** notele, notele numerice, părerile și felul ei de a folosi produsele (în timpul căutării numelor din `produse_incercate.md` am văzut și rândurile cu notele ei: NU au intrat); gelul Rare Beauty; mărcile în text; prețuri; ingrediente/formulă (nu există liste, [LIPSĂ]); medical; cifre; ordinea aplicării (surse contradictorii + «deja spus»); tipul de sprânceană ca axă (surse în dezacord); durabilitatea (surse contradictorii, doar claim de marcă la ceară); finisajul creionului (surse în dezacord); nuanța; periere/pensule; ceara ca mit contrazis ([LIPSĂ]).
 
@@ -127,11 +127,11 @@ Păstrează EXACT cele 3 produse din fotografie, așezate de la stânga la dreap
 **Litere de confirmat:** titlu: funcție (ț), în (î), îl (î), sprâncene (â); Vrei să ții (ă, ț), formă (ă), în (î, de 2 ori), periate, sus, sprâncene (â); umplere, aspect, pudrat, sprâncene (â); umpli, golurile, linii fine, ca niște (ș), fire, Creionul, sprâncene (â). (Rândul 3: «Vrei să umpli golurile cu linii fine, ca niște fire?»: «să» ă, «niște» ș.)
 
 ## Alt text (câte unul pe imagine)
-1. Un borcan transparent, o paletă rotundă neagră și un creion subțire negru, pe un blat de plută și un perete crem; deasupra scrie „Dintre ceară, pudră și creion, de obicei doar două îți umplu sprâncenele.” și „Ceară, pudră, creion: ce face fiecare pentru sprâncene”.
+1. O paletă rotundă neagră, un borcan rotund cu capac auriu-roze și un creion subțire negru, pe un blat de plută și un perete crem; deasupra scrie „Dintre ceară, pudră și creion, de obicei doar două îți umplu sprâncenele.” și „Ceară, pudră, creion: ce face fiecare pentru sprâncene”.
 2. Văzut de sus, un borcan rotund transparent cu ceară de sprâncene și capacul lui auriu-roze, pe un blat de plută; scrie ce face ceara de sprâncene și care e limita ei.
 3. O paletă rotundă neagră, deschisă, cu două nuanțe de maro una lângă alta și oglindă în capac, pe un blat de plută; scrie ce face pudra de sprâncene și care e limita ei.
 4. Un creion subțire negru, în diagonală, pe un blat de plută, în prim-plan apropiat; scrie ce face creionul de sprâncene și care e limita lui.
-5. Văzute de sus, un borcan transparent, o paletă neagră și un creion subțire, pe un blat de plută; scrie cum alegi între ceară, pudră și creion în funcție de efectul pe care îl vrei pe sprâncene.
+5. Văzute de sus, pe dos, cu etichetele la vedere, o paletă neagră, un borcan transparent și un creion subțire, pe un blat de plută; scrie cum alegi între ceară, pudră și creion în funcție de efectul pe care îl vrei pe sprâncene.
 
 ## Rolul fiecărei informații
 | Slide | Informația | Rol | Sursa |
@@ -151,8 +151,8 @@ Niciuna (EDUCAȚIONAL; lista e goală). Nicio notă sau părere a ei în text.
 3. *(Riscul 3, linia «Pudra și creionul se folosesc des și împreună», a dispărut odată cu scoaterea liniei din slide 5, 18.11, runda 5.)*
 4. **Slide 3: «se corectează ușor… potrivită și dacă abia începi»** (2 surse; «abilitate» e axă parțială în research). Ceara nu are nivel declarat: nu o compar.
 5. **Slide 4: «mai precis decât pudra»** e comparație între creion și pudră (Faces Canada); nu o spun despre ceară.
-6. **Borcanul de ceară neclar în poza de la 1, 5** (brief): risc de redare greșită; fără rezervă cu poza reală.
-7. **Numele nuanței creionului** e tăiat în poză: nu se promite exact; `verificator-imagini` marchează NEVERIFICAT ce nu vede.
+6. *(Rezolvat la 18.11, runda 6: borcanul de ceară e clar în pozele noi de la 1 și 5.)* Rămâne riscul scrisului mic de pe spatele ambalajelor la 5 (§3).
+7. **Numele nuanței creionului:** la 1 („SOFT BROWN”) e lizibil în poza nouă; la 4 (poza veche, aleasă pentru vârful vizibil al creionului) e tăiat: nu se promite exact; `verificator-imagini` marchează NEVERIFICAT ce nu vede.
 8. **Sunet** `[DE VERIFICAT ÎN APLICAȚIE]`; **suprafața «plută»** (verificată prin grep: nu apare în repo) și lipsa hainelor (fără față) de confirmat de orchestrator.
 9. **Termen:** 5 imagini într-o seară; același set de poze reduce riscul de nepotrivire între slide-uri.
 
@@ -220,5 +220,15 @@ Stare: reparații aplicate; urmează reverificarea de către `auditor-copywritin
 4. `_verificari/2026-11-19-sprancene.ecrane.md`: scos rândul din Ecran 5.
 5. Neschimbate intenționat: textele slide-urilor 1–4 și titlul slide-ului 5, hook, argument, caption, hashtag-uri, TikTok, alt textele, secțiunile istorice «Rânduri schimbate… runda 1–4» și celelalte rapoarte din `_verificari/` (istoric al versiunilor văzute atunci).
 6. Control mecanic (Grep): «des și împreună» nu mai apare în textul de publicat, în prompturi, în listele de litere sau în ecrane; rămâne doar în istoric. Imaginile negenerate: NEVERIFICAT literele de pe ele.
+
+## Rânduri schimbate la 18.11, runda 6 (cererea Andreei: «Care poza sa o folosesc pentru sprâncene?», cu două poze noi ABH; doar pozele de referință și prompturile afectate; textele de pe imagini, hook, caption, TikTok neschimbate)
+**Alegerea pe imagine:**
+1. **Imaginea 1 (copertă): poza NOUĂ `abh-brow-trio-fata-2026-11-18.jpg`.** Se văd cele trei produse întregi, clare, unul lângă altul: paleta închisă (medalion cu monogramă), borcanul de ceară închis cu capacul „ANASTASIA BEVERLY HILLS” lizibil, creionul cu „BROW WIZ / SOFT BROWN” lizibil. Riscul declarat (borcanul de ceară neclar) se rezolvă; nuanța creionului e lizibilă aici. Sus rămâne perete liber pentru text. Prompt rescris: produsele descrise din poza nouă, poziție stânga-dreapta, fundalul de scos = țesătura cu triunghiuri și peretele cenușiu.
+2. **Imaginea 2 (ceara): rămâne poza veche `abh-brow-freeze-deschis.jpg`.** Pozele noi arată borcanul doar închis sau pe dos; slide-ul despre ceară are nevoie de borcanul deschis, cu ceara vizibilă. Neschimbat.
+3. **Imaginea 3 (pudra): rămâne poza veche `abh-brow-powder-duo-deschis.jpg`.** Doar ea arată paleta deschisă, cu cele două nuanțe; în pozele noi e închisă sau pe dos. Neschimbat.
+4. **Imaginea 4 (creionul): rămâne poza veche `abh-brow-powder-duo-ash-brown-si-brow-wiz.jpg`.** Creionul e mare în cadru, cu vârful și scrisul mare „BROW WIZ / ANASTASIA” clare, potrivit pentru macro; în pozele noi e subțire și departe, cu vârful abia vizibil. Riscul nuanței tăiate rămâne la 4 (aici „SOFT BROWN” e tăiat), dar slide-ul nu o folosește; promptul îl are deja („numele nuanței, dacă nu se vede întreg, nu se completează”). Neschimbat.
+5. **Imaginea 5 (alegerea): poza NOUĂ `abh-brow-trio-spate-etichete-2026-11-18.jpg`.** Pe dos, cu numele lizibile: „ASH BROWN BROW POWDER DUO”, „BROW FREEZE BROW STYLING WAX”, „BROW WIZ”. Slide-ul spune ceară/pudră/creion, iar etichetele arată exact care e care; borcanul de ceară nu mai e neclar; și compoziția se deosebește de coperta (față) și de slide-urile 2–4. Preț: scrisul mic de pe spate (producător, gramaj, simbolul 6M/12M) nu se reproduce exact, se listează pentru Andreea (§3). Prompt rescris, cu linia «exact» pregătită doar pentru cazul în care ChatGPT greșește numele.
+**Alte rânduri adaptate:** liniile «Încarci:» ale imaginilor 1 și 5; lista pozelor de referință și fundalul de scos (blocul de prompturi); riscul declarat (rezolvat); riscul 6 și 7; alt textul 1 și 5 (descriu produsele din pozele noi); Fișa de surse (`knowledge/poze/`: 6 poze). **Neschimbat intenționat:** textele de pe imagini, listele «Litere de confirmat», imaginile 2–4, compozițiile din bloc.
+**Citit în runda 6:** `GRESELI-CARE-NU-SE-REPETA.md`, `context/reguli_imagini.md`, ambele fișiere ale caruselului, cele 5 poze ABH (2 noi + 3 vechi folosite). **Necitit (cu motiv):** restul listei fișei `agent-carusel` (cerere îngustă: doar poze și prompturi, fără text nou) → verificare incompletă pentru regulile de text, nemodificate de această rundă. Imaginile negenerate: NEVERIFICAT literele de pe ele și scrisul de pe ambalaje.
 
 **Memento:** verifică dacă descrierea a apărut pe fiecare platformă după postare. Citiri: 24h = Vi 20, 48h = Sa 21 după ora postării (prag TikTok ≥3 salvări ȘI ≥2 distribuiri, ≥7 s/viz.; Instagram doar notat).
