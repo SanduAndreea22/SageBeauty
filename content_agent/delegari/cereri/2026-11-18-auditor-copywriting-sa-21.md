@@ -1,0 +1,5 @@
+# Cerere către auditor-copywriting (Andreea, 18.11.2026)
+
+Cererea ei, cuvânt cu cuvânt: «Întâi era ca se propun hook urile, dupa se alege hook ul dupa se generează postarea si dupa urmează verificările.»
+
+Sarcina pentru `auditor-copywriting`: auditul final (Partea A orbă + Partea B) pe postarea Sa 21.11 «Deea: Luxury Life» (TIP: EXPERIENȚĂ, postare personală, atribuirea «ChatGPT, cum mă vede el», decizia ei din 18.11; imaginile există deja, create de ChatGPT). Partea A: DOAR `outputs/postari/_verificari/2026-11-21-luxury-life.ecrane.md` (textele de publicat + trimiteri la cele 5 imagini existente, ca ecrane; textul din imagini e generat de ChatGPT, verificarea diacriticelor din imagini o face `verificator-imagini`). Partea B: `outputs/postari/2026-11-21-luxury-life.md`, `…-PENTRU-ANDREEA.md`, brief `outputs/briefuri/2026-11-21-item-sa21-luxury-life.md`, `_verificari/2026-11-21-luxury-life.fapte.md` (CORECT/FIDEL) și `_verificari/2026-11-21-luxury-life.director.md`. Raportul complet în răspuns (orchestratorul îl salvează în `outputs/postari/_verificari/2026-11-21-luxury-life.audit-copywriting.md`).
