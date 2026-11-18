@@ -106,6 +106,16 @@ Memento pentru Andreea: verifică dacă descrierea a apărut pe fiecare platform
 7. Retușul literei de pe 01 («Vicața») nu mai e necesar: 01 iese din postare. «20k+» (era pe 01) nu mai apare în postare. [Corectat în runda 5: afirmația că «Andreea Tech» nu mai apare era greșită; apare scris cursiv pe capacul laptopului din imaginea 05.]
 8. Rânduri istorice (rundele 1–3, «Stare», «Citit/necitit») rămân ca istoric și vorbesc de 5 imagini; starea actuală: 3 imagini. Verificările (`verificator-imagini`, auditorul pe rândurile schimbate) se reiau pe cele 3 imagini.
 
+## Rânduri schimbate la 18.11, runda 5
+(după raportul `_verificari/2026-11-21-luxury-life.imagini.md`; cererea ei: «Facem si sâmbăta?» și «Sâmbăta le punem doar pe astea. E ok ?»; textele de publicat NESCHIMBATE)
+1. «Stare»: imaginile 03, 04, 05 verificate mărit (2x) de `verificator-imagini`: BUN pe textul mare, niciun DE REFĂCUT; textul de publicat a trecut auditul final.
+2. Corectat runda 4, pct. 7: «Andreea Tech» NU a ieșit odată cu imaginea 01; apare pe capacul laptopului din imaginea 05. Decide Andreea; nicio mențiune în titlu, caption sau alt text (și nu se adaugă).
+3. Textul de pe imagini e doar în engleză (niciun cuvânt cu diacritice românești; nu mai există textul în română de pe colaje).
+4. Scris mic ilizibil pe ambalaje (lista scurtă din raport): 03 Estée Lauder, pudriere aurii, «HUDABEAUTY», text roz pe luciu, text mărunt pe tarte; 04 cutia YSL, eticheta parfumului, pungile Chanel; 05 reflexia cărților pe marmură.
+5. Eticheta «tarte … shape tape setting spray» de pe 03 (~10–15 px de marginea dreaptă): întreagă în feed pătrat, tăiată dacă grila profilului afișează 3:4.
+6. Rămâne NEVERIFICAT: comparația produs cu produs și fața față de poza de referință (observații: continuitate bună; decide ea).
+7. Hook (3), caption, hashtag-uri, TikTok, alt text: neschimbate.
+
 ## Rânduri schimbate la 18.11, runda 3 (sugestiile auditului GATA, decizia ei: «Inclusiv sugestiile se aplică de la verificări!!»)
 Aplicate: (1) caption TikTok: «Care ți s-ar potrivi ție» → «Care variantă ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech?» (coerent cu «variantele» din IG); (3) alt text 1: «vederi cu orașe» → «imagini cu orașe»; (2) doar în fișierul pentru ea: o frază în «De știut» despre textele din imagini; (4) doar în fișierul pentru ea: secțiunile de rânduri schimbate comprimate într-una. Sugestia 5 nu cere nimic. Restul neschimbat («cum m-a văzut» / «cum mă vede el» neatins). Notă: rândurile de «Stare»/«Verificare» de mai sus datează din runda 2; starea actuală: textul a trecut auditul final (GATA, 18.11), urmează `verificator-imagini`.
 

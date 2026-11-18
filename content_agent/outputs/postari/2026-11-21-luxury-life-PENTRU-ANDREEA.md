@@ -1,6 +1,6 @@
 # Postare Sa 21.11, «Deea: Luxury Life» (cum mă vede ChatGPT): PENTRU ANDREEA (de aprobat)
 
-> **Stare (18.11, runda 4):** postarea are acum **3 imagini**, cum ai cerut: 03 Makeup Edition, 04 Walk-in Closet Edition, 05 Business & Tech. Fără imaginile cu colaj (01 și 02); retușul literei «Vicața» nu mai e necesar, imaginea 01 iese. Textul a trecut auditul înainte de schimbare; rândurile schimbate acum se reverifică, apoi `verificator-imagini` pe cele 3 imagini. **Imaginile nu se generează:** există deja (`knowledge/poze/personal/2026-11-07-ai-colaj-deea-luxury-life-03.png`, `-04.png`, `-05.png`). Nu e nimic nespus de tine în text: nicio reacție, nicio experiență propusă. Atribuirea e cea spusă de tine pe 18.11 («creată de ChatGPT, cum mă vede el»).
+> **Stare (18.11, runda 5):** postarea are **3 imagini**, cum ai cerut: 03 Makeup Edition, 04 Walk-in Closet Edition, 05 Business & Tech. Fără imaginile cu colaj (01 și 02); retușul literei «Vicața» nu mai e necesar. **Imaginile au fost verificate mărit (2x) de `verificator-imagini`: textul mare (titluri, subtitluri, liste) e bun, nimic de refăcut.** **Textul de publicat a trecut auditul final (GATA).** **Imaginile nu se generează:** există deja (`knowledge/poze/personal/2026-11-07-ai-colaj-deea-luxury-life-03.png`, `-04.png`, `-05.png`). Nu e nimic nespus de tine în text: nicio reacție, nicio experiență propusă. Atribuirea e cea spusă de tine pe 18.11 («creată de ChatGPT, cum mă vede el»).
 
 ## Ce ai de făcut
 1. **Ordinea imaginilor** (la fel pe Instagram și TikTok): **03, 04, 05** (coperta = 03 Makeup Edition; apoi Walk-in Closet; la sfârșit Business & Tech). Ordinea urmează întrebarea din descriere.
@@ -28,8 +28,17 @@ Dacă ești curioasă să afli cum te-ar vedea ChatGPT, uite cum m-a văzut pe m
 
 ## De știut (nu blochează, decizi tu)
 - Pe imagini apar ambalaje și pungi de mărci (alegerea ChatGPT, nu produsele tale). Nu sunt numite în text; le lași cum sunt, conform deciziei tale din 18.11.
-- Pe imaginile rămase scrie text făcut de ChatGPT (titlurile «Makeup Edition» / «Walk-in Closet Edition» și listele de bife, în engleză și română). Nu e în textul nostru; rămâne cum e, conform aceleiași decizii din 18.11.
-- Imaginile le citește mărit `verificator-imagini` (diacriticele din textele în română); ce nu se vede clar rămâne NEVERIFICAT, nu «bun».
+- Textul de pe imagini e **doar în engleză** (titlurile «Makeup Edition» / «Walk-in Closet Edition» și listele de bife); nu mai există text în română de pe colaje. Nu e în textul nostru; rămâne cum e, conform deciziei din 18.11.
+- **«Andreea Tech» apare scris cursiv pe capacul laptopului din imaginea 05.** Decizi tu dacă îl lași. Nu e pomenit în titlu, descriere sau alt text și nu se adaugă nimic despre el.
+- **Scris mic ilizibil pe ambalaje** (nu respinge imaginile): 03: Estée Lauder, pudrierele aurii, «HUDABEAUTY», text roz pe luciu, text mărunt pe tarte; 04: cutia neagră YSL, eticheta parfumului, pungile Chanel; 05: reflexia cărților pe marmură.
+- **Eticheta «tarte … shape tape setting spray» de pe 03** (coperta) e aproape de marginea dreaptă: întreagă în feed pătrat, tăiată dacă grila profilului afișează 3:4.
+- Rămâne NEVERIFICAT (nu «bun»): comparația ambalajelor cu produse reale (imaginile sunt făcute de ChatGPT, nu avem poze de produs) și fața față de poza ta de referință (continuitate bună, decizi tu dacă te recunoști).
+
+## Rânduri schimbate la 18.11, runda 5
+- «Stare»: imaginile verificate mărit (BUN pe textul mare, nimic de refăcut); textul de publicat a trecut auditul final.
+- «De știut»: text doar în engleză; «Andreea Tech» apare pe imaginea 05 (decizi tu); scrisul mic ilizibil de pe ambalaje; nota despre eticheta «tarte … shape tape» (pătrat vs 3:4).
+- Corectat: în runda 4 scria că «Andreea Tech» a ieșit odată cu imaginea 01; de fapt apare pe 05.
+- Textele de publicat (descriere IG și TikTok, hashtag-uri, alt text, sunet): neschimbate.
 
 ## Rânduri schimbate la 18.11, runda 4
 - Postarea e acum cu 3 imagini (03, 04, 05), ordinea 03, 04, 05; imaginile cu colaj 01 și 02 au ieșit.
