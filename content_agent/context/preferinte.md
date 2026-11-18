@@ -1205,3 +1205,6 @@ Raport: `audit/verificare-finala-3-puncte-deschise.md`. Comparația mecanică a 
 
 ## 2026-11-18 — Plan 19–22.11 aprobat; personala = B
 Andreea: «Da aprob. La personala vreau B» (răspuns la: aprobi planul? care idee la Sa 21?; întrebarea despre ultima postare a rămas fără răspuns clar: ea scrisese «Ultima postare a fost pe 13», log.md spune Rutina de dimineață publicată 14.11). Aplicat: `outputs/planuri/2026-11-19_11-22-plan.md` status aprobat, Sa 21 = «Deea: Luxury Life»; `plan_continut.md` indicator spre el; `INDEX.md`. Planul pe pauză din 14.11 e reluat prin cererea ei din 18.11.
+
+## 2026-11-18 — «Asta e ultima postare» (captură)
+Andreea a trimis captura Instagram a «Rutina de dimineață» ca ultima postare (clarifică întrebarea din ziua aceea: ultima postare = Rutina de dimineață, publicată 14.11 conform log.md; ea scrisese anterior «pe 13»). Captura și cifrele: `outputs/log.md` (18.11 19:05); imaginea: `knowledge/poze/statistici/2026-11-18-instagram-rutina-de-dimineata-prezentare.jpg`.
