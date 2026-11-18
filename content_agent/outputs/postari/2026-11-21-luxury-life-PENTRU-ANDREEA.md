@@ -11,16 +11,16 @@
 
 ## Instagram (lipești întreg)
 **Descriere:**
-Dacă ești curioasă cum te-ar vedea ChatGPT, uite cum m-a văzut pe mine. Dintre cele cinci imagini, care ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech?
+Dacă ești curioasă cum te-ar vedea ChatGPT, uite cum m-a văzut pe mine. Care dintre imaginile cu Makeup, Walk-in Closet sau Business & Tech ți s-ar potrivi ție?
 
 **Hashtag-uri (5):** #ChatGPT #BeautyDiaries #LuxuryLife #PinkAesthetic #BeautyRomania
 
 **Alt text (în ordinea postării):**
 1. Colaj cu portrete și desene ale unei tinere blonde, cu o listă de visuri scrisă de mână în română, un laptop, cărți, vederi cu orașe și produse de machiaj.
-2. Colaj cu o tânără blondă în mai multe ipostaze (la laptop, cu cafea, la sală, într-o cameră cu vedere la oraș), alături de cărți, produse de machiaj, un pașaport și pungi de cumpărături.
-3. Tânără blondă într-un pulover negru, la o măsuță de machiaj cu oglindă luminată, flori roz și multe produse de machiaj; sus scrie «Deea: Luxury Life – Makeup Edition».
-4. Tânără blondă într-un pulover crem, într-un dressing roz cu genți, parfumuri și haine; sus scrie «Deea: Luxury Life – Walk-in Closet Edition» și o listă cu cinci bife.
-5. Tânără blondă într-un pulover negru, la un birou cu laptop, cărți, ceașcă de cafea și flori roz, cu vedere la oraș la apus; sus scrie «Deea: Luxury Life» și o listă cu cinci bife.
+2. Tânără blondă într-un pulover negru, la o măsuță de machiaj cu oglindă luminată, flori roz și multe produse de machiaj; sus scrie «Deea: Luxury Life – Makeup Edition».
+3. Tânără blondă într-un pulover crem, într-un dressing roz cu genți, parfumuri și haine; sus scrie «Deea: Luxury Life – Walk-in Closet Edition» și o listă cu cinci bife.
+4. Tânără blondă într-un pulover negru, la un birou cu laptop, cărți, ceașcă de cafea și flori roz, cu vedere la oraș la apus; sus scrie «Deea: Luxury Life» și o listă cu cinci bife.
+5. Colaj cu o tânără blondă în mai multe ipostaze (la laptop, cu cafea, la sală, într-o cameră cu vedere la oraș), alături de cărți, produse de machiaj, un pașaport și pungi de cumpărături.
 
 ## TikTok (photo mode, aceleași 5 imagini, aceeași ordine)
 **Titlu:** Cum m-a văzut ChatGPT, în 5 imagini 🩷
@@ -31,3 +31,8 @@ Dacă ești curioasă cum te-ar vedea ChatGPT, uite cum m-a văzut pe mine. Dint
 ## De știut (nu blochează, decizi tu)
 - Pe imagini apar ambalaje și pungi de mărci (alegerea ChatGPT, nu produsele tale). Nu sunt numite în text; le lași cum sunt, conform deciziei tale din 18.11.
 - Imaginile le citește mărit `verificator-imagini` (diacriticele din textele în română de la 01 și 02); ce nu se vede clar rămâne NEVERIFICAT, nu «bun».
+
+## Rânduri schimbate la 18.11
+- Alt textul IG e acum în ordinea postării (01, 03, 04, 05, 02).
+- Întrebarea din descrierea IG: fără «cele cinci»; acum «Care dintre imaginile cu Makeup, Walk-in Closet sau Business & Tech ți s-ar potrivi ție?». TikTok neschimbat.
+- Hook-ul ales (3) și restul textului neschimbate.
