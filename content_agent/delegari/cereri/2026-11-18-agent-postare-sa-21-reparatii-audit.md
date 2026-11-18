@@ -1,0 +1,5 @@
+# Cerere către agent-postare (Andreea, 18.11.2026)
+
+Cererea ei, cuvânt cu cuvânt: «Inclusiv sugestiile se aplică de la verificările!!»
+
+Sarcina pentru `agent-postare`: aplică în `outputs/postari/2026-11-21-luxury-life.md` și `…-PENTRU-ANDREEA.md` reparațiile din raportul `outputs/postari/_verificari/2026-11-21-luxury-life.audit-copywriting.md` (DE REPARAT): (1) caption-ul TikTok fără repetarea titlului (varianta din raport sau alta, aleasă de tine); (2) sunetul «Lover» – Taylor Swift cu marcajul `[DE APROBAT]` (nota «existența o verifică Andreea în aplicație» rămâne), în ambele fișiere; (3) igiena fișierelor: scoate linia rătăcită din r. 91, actualizează «Pasul următor» și «Verificare incompletă», iar în PENTRU-ANDREEA actualizează «Stare» și titlul («cum mă vede el», nu «cum te vede»), fără «gata» până la reverificare; plus sugestiile editoriale ale auditorului: le alegi tu (criteriu: claritate, sensul și formularea ei păstrate; «cum m-a văzut / cum mă vede el» nu se schimbă). Nu schimba altceva. Actualizează secțiunea «Rânduri schimbate la 18.11» cu runda 2.
