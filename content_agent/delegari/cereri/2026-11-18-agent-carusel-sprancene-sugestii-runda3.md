@@ -1,0 +1,5 @@
+# Cerere către agent-carusel (Andreea, 18.11.2026)
+
+Cererea ei, cuvânt cu cuvânt: «Inclusiv sugestiile se aplică de la verificările!!» și «Pai totul trebuie ales si aprobat de voi.»
+
+Sarcina pentru `agent-carusel`: raportul `outputs/carusele/_verificari/2026-11-19-sprancene.audit-copywriting.md` (verdict GATA) are 6 sugestii editoriale (+ 2 observații despre titlul TikTok) și 4 observații pentru orchestrator. Tu alegi care se aplică (criteriu: claritate, sens păstrat, sursa permite, fără fapte noi; sugestia 5 nu se aplică, are motiv în raport) și le aplici identic în slide-uri, prompturile imaginilor (inclusiv listele «Litere de confirmat» și textul care apare pe imagine), alt texte, caption-uri și `…-PENTRU-ANDREEA.md`. Obs. 3: rd. 3 din PENTRU-ANDREEA → «auditorul: GATA (18.11, runda 2)». Obs. 4: corectează nota «≈54 caractere» (titlul curent: 38 + emoji) în «Reguli verificate». Nu schimba altceva. În fișierul principal adaugă secțiunea «Rânduri schimbate la 18.11, runda 3», cu ce ai aplicat, ce ai lăsat și de ce.

@@ -1,27 +1,23 @@
-# Audit final (auditor-copywriting): carusel Jo 19.11 «Ceară, pudră, creion», TIP EDUCAȚIONAL, versiunea 18.11
+# Audit final (auditor-copywriting), rulare NOUĂ runda 2: carusel Jo 19.11 «Ceară, pudră, creion», TIP EDUCAȚIONAL
 
-> Salvat de orchestrator, 18.11.2026, ca transcriere a raportului predat de agent (agentul a refuzat să scrie fișierul: instrucțiunile lui interzic scrierea rapoartelor). Aici: verdictul, constatările și clasificarea; parafrazele și controalele mecanice sunt rezumate. Raportul integral e în mesajul de predare din conversația sesiunii.
+> Salvat de orchestrator, 18.11.2026, ca transcriere a raportului predat de agent (suprascrie runda 1; toți agenții dau raportul în răspuns, Andreea 18.11). Parafrazele și controalele mecanice sunt rezumate; raportul integral e în mesajul de predare din sesiune.
 
-## VERDICT: DE REPARAT (3 reguli încălcate, reparații de o linie; Partea A orbă fără alte erori de limbă sau logică)
+## VERDICT: GATA (pentru text)
+Erori obiective 0; reguli ✗ 0; Partea A (orbă, doar ecranele): niciun calc, referent lipsor sau titlu-notiță; testul rezumatului trece; cele 11 puncte ✓. Fișa de surse: TIP, RUBRICA (03 Beauty Face-Off), SURSE FOLOSITE/EXCLUSE ✓. Format: hashtag-uri IG 5, TikTok 4; emoji IG 1, titlu TikTok 1; caption IG 1 propoziție, TikTok 2; alt text 6; fără marcaje rămase; «Cuvinte de evitat» 0; regula 22 ✓ (titlul TikTok «Ceara fixează, pudra și creionul umplu 🤎» diferă de copertă). Nerepetare pe idei ✓.
+NEVERIFICAT (în afara textului): literele de pe imagini (negenerate), redarea borcanului de ceară, nuanța creionului (tăiată în poză), existența sunetului în aplicație.
 
-### ESENȚIAL
-1. **Titlul TikTok copiază subtitlul copertei (GRESELI 22).** Titlu: «Ce face fiecare pe sprânceană: ceara, pudra, creionul 🤎»; subtitlu copertă: «Ceară, pudră, creion: ce face fiecare pentru sprâncene» (aceleași cuvinte, reordonate). A rezultat din sugestia 8 a auditorului din reverificarea anterioară (dată în Partea A orbă, fără coperta): eroarea e a auditorului. REGULĂ ÎNCĂLCATĂ + eroare obiectivă. Variantă recomandată: «Ceara fixează, pudra și creionul umplu 🤎». Alternativă: «Care produs de sprâncene face ce? 🤎».
-2. **Fișa de surse nu are linia `RUBRICA:`** (`CLAUDE.md`, Pasul 0). De adăugat: `RUBRICA: 03 Beauty Face-Off (propusă de executant; directorul o poate corecta)`. Aceeași lipsă la celelalte carusele din 14–19.11 (defect de proces). REGULĂ ÎNCĂLCATĂ.
-3. **Mesajul din `…-PENTRU-ANDREEA.md` (rd. 3) spune «auditor-copywriting: GATA»** cât verdictul e DE REPARAT; de actualizat după reparații; titlul TikTok din mesaj (rd. 24) se schimbă identic.
+## Observații pentru orchestrator
+1. `.fapte.md` descrie versiunea de dinaintea rundei 2; auditorul a verificat schimbările față de `research` (fără fapte noi; reduceri sau reformulări cu sursă). Lipsește doar o notă în `.fapte.md`.
+2. `log.md` rd. 184 spune «auditor GATA după reparații»: corect acum.
+3. `…-PENTRU-ANDREEA.md` rd. 3: «până atunci nu e GATA» e învechit → «auditorul: GATA (18.11, runda 2)».
+4. Notă internă învechită în fișierul principal, «Reguli verificate» pct. 30: «titlu ≈54 caractere» (titlul curent: 38 + emoji).
 
-### OPȚIONAL (sugestii editoriale; decid agenții, Andreea 18.11)
-- Slide 3: «prin umbrire» / «difuz» → «umple sprânceana cu culoare, ca o umbră fină: efectul e moale, mat, fără contur precis».
-- Slide 5, rd. 2: «pe o zonă mai largă» nu are premisă la slide 3 → «Vrei o umplere moale, cu aspect pudrat? Pudra de sprâncene.»
-- Slide 6: «Pudra: umple moale» → «Pudra: umple cu un efect moale, prin umbrire.»
-- Caption: «care ar fi:» (ușor calc) → «pe care l-ai alege:».
-- Slide 5 și 6 încheie la fel: repetiție voită, acceptabilă.
-
-### Partea A (orbă, doar ecranele)
-Parafraze clare la toate cele 6 ecrane, caption IG și TikTok. Testul rezumatului trece (teză: ceara, pudra, creionul fac lucruri diferite, doar pudra și creionul umplu; motiv: slide 2–4; concluzie: alegi după efect). Calcuri, referenți lipsă, titluri-notiță: 0. Diacritice corecte. Titlurile-etichetă «Ceara:/Pudra:/Creionul:/Limita:» acceptate (15.11). Cele 11 puncte: ✓.
-
-### Partea B
-- GRESELI: ✗ la 12 (mesaj «GATA» prematur), 17 (RUBRICA lipsă), 22 (titlu TikTok); restul ✓. Toate sunt REGULI ÎNCĂLCATE (nu merg la `arbitru`); a doua picare pe același punct = BLOCANT către Andreea.
-- Controale mecanice: «Cuvinte de evitat» 0; absolute 0; prețuri 0; marcaje de aprobare în text publicat 0; hashtag-uri IG 5, TikTok 4; emoji IG 1, titlu TikTok 1, caption TikTok 0; caption IG 1 propoziție; caption TikTok 2 propoziții; alt text 6.
-- Nerepetare pe idei: ✓ (față de 12.11, 14.11, 16.11, 17.11). Linia «Sfaturi/idei spuse» există.
-- Observație: sunetul e marcat `[DE VERIFICAT ÎN APLICAȚIE]`, `verificare.md` §5b spune `[DE APROBAT]` (de aliniat în reguli, nu e ✗ de conținut).
-- NEVERIFICAT: literele de pe imagini (negenerate), redarea borcanului de ceară, nuanța creionului (tăiată în poză), existența sunetului în aplicație. Faptele: se sprijină pe `.fapte.md` (CORECT/FIDEL).
+## Sugestii editoriale (preferințe, nu blochează)
+1. Slide 2 și 5: «ridicate sau periate în sus» / «ridicate și periate» spun aproape același lucru → «…modelează firele pe care le ai, periate în sus.» / «Vrei să ții firele în formă, periate în sus?» (dacă «ridicate» e intenționat, rămâne).
+2. Slide 6: «prin umbrire» → «Pudra: umple cu un efect moale, ca o umbră fină.»
+3. Slide 1, 3, 5: pluralul sună mai firesc → copertă «Dintre ceară, pudră și creion, doar două îți umplu sprâncenele.» (se schimbă și promptul 1).
+4. Slide 5: «spații mici» fără premisă la slide 2 («golurile») → «Vrei să umpli golurile cu linii fine, ca niște fire?».
+5. Slide 2: două «de obicei» pe același ecran; nu se recomandă schimbarea (prudența e utilă).
+6. Copertă absolută, interior prudent → «Dintre ceară, pudră și creion, de obicei doar două umplu sprânceana.» (rezerva 1 a `verificator-fapte`).
+- Titlul TikTok dă pe față răspunsul hook-ului; variantă: «Cele trei produse de sprâncene nu fac același lucru 🤎». «umplu» eliptic; variantă: «…umplu sprânceana 🤎».
+Dacă se aleg sugestii: aplicate identic în slide, prompt (inclusiv lista de litere) și PENTRU-ANDREEA; apoi control mecanic Grep (fără mărci, ≤5 hashtag-uri, emoji, diacritice).
