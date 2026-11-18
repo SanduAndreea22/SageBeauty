@@ -12,3 +12,9 @@
 Slide 1, 2, 3, 5: ș/ț cu virgulă. Produse corecte față de pozele reale (borcan, paletă, creion, nume de pe ambalaje, «12M»/«6M»); fundal curat, aceeași plută; fără față/mâini; fără BLOCANT.
 Notă de nuanță (slide 3): nuanțele din imagine sunt puțin mai calde și mai deschise decât în poza reală (lumină slabă în poză); decide Andreea. Scris mic (decide Andreea, nu respinge): slide 1, pe creion «SOFT BROWN» se vede «SOFT BROWNN» (neconfirmat mărit); slide 4 fără «SOFT BROWN» (coerent cu poza, unde e tăiat); slide 3 fără text clar pe pastilă; slide 5, scrisul mic de pe spatele ambalajelor are cuvinte deformate.
 **De făcut (orchestrator):** slide 4: retuș al celor 6 «ș» sau decupaj 4x pentru confirmare, apoi rulare nouă pe slide 4; slide 2: decupaj al liniei «cu pudră sau creion.», apoi rulare nouă pe slide 2.
+
+
+## Runda 3 (decupaje 4x slide 4, linia de jos slide 2) — transcriere, 18.11.2026
+- **Slide 2:** confirmat pe decupaj: «pudră» are ă; «cu», «sau», «creion» corecte. Restul literelor de la slide 2 văzute doar pe imaginea întreagă; verdict pe slide-ul întreg nedat.
+- **Slide 4:** DE REFĂCUT — RETUȘ POSIBIL, cu rezervă: toți cei 6 «ș» (titlu «ce face și»; P1 «firelor, și»; P2 «ușor», «apeși», «ieși», «dură și») au semnul de sub literă care pare atașat (sedilă), nu virgulă; la 4x diferența e fină, agentul cere decupaj 8x înainte de retuș. Alte litere slide 4 corecte (â, ă, î).
+- Scris mic: neverificat în această rundă. Fața ei: nu apare. BLOCANT: nu.
