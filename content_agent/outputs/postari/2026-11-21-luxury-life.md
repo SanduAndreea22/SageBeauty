@@ -1,6 +1,6 @@
 # Postare Sa 21.11 — «Deea: Luxury Life» (cum mă vede ChatGPT) — PASUL 3: postarea scrisă pe hook-ul ales
 
-Status: draft complet (pasul 3 din ordinea ei, 18.11: hook-uri → alegere → postare → verificări). Hook ales de director: **3** (aviz: `outputs/postari/_verificari/2026-11-21-luxury-life.director.md`). Stare 18.11 (runda 2): reparațiile din auditul `_verificari/2026-11-21-luxury-life.audit-copywriting.md` sunt aplicate; NU e «gata» până la reverificarea de către `auditor-copywriting`; urmează `verificator-imagini` pe cele 5 imagini existente.
+Status: draft complet (pasul 3 din ordinea ei, 18.11: hook-uri → alegere → postare → verificări). Hook ales de director: **3** (aviz: `outputs/postari/_verificari/2026-11-21-luxury-life.director.md`). Stare 18.11 (runda 2): reparațiile din auditul `_verificari/2026-11-21-luxury-life.audit-copywriting.md` sunt aplicate; NU e «gata» până la reverificarea de către `auditor-copywriting`; urmează `verificator-imagini` pe cele 3 imagini păstrate (03, 04, 05; decizia ei, 18.11, runda 4: fără imaginile cu colaj 01 și 02).
 Brief: `outputs/briefuri/2026-11-21-item-sa21-luxury-life.md`. Plan activ: `outputs/planuri/2026-11-19_11-22-plan.md` (item Sa 21, varianta B). Cerere: `delegari/cereri/2026-11-18-agent-postare-sa-21-scrie.md`.
 
 ## Fișa de surse (Pasul 0)
@@ -9,7 +9,7 @@ RUBRICA: 04 Beauty Diaries (din brief)
 SURSE FOLOSITE (rol):
 - Brief director `outputs/briefuri/2026-11-21-item-sa21-luxury-life.md`: prioritar (obiectiv, mesaj, ce nu se inventează, întrebare cu loc la final).
 - Avizul directorului (hook 3 + indicații pentru pasul 3).
-- Cele 5 imagini `knowledge/poze/personal/2026-11-07-ai-colaj-deea-luxury-life-01..05.png`: materialul postării; **toate cinci văzute integral în această rulare** (01 colaj cu listă de visuri în română; 02 colaj fără titlu; 03 «Makeup Edition»; 04 «Walk-in Closet Edition»; 05 listă «Business & Tech … Freedom», fără «Edition»). Fapt: create de ChatGPT.
+- Cele 3 imagini păstrate de Andreea (18.11, runda 4: «Eu as vrea sa le punem doar pe astea atat. Fara imaginea cu colajul»), `knowledge/poze/personal/2026-11-07-ai-colaj-deea-luxury-life-03.png`, `-04.png`, `-05.png`: materialul postării (03 «Makeup Edition»; 04 «Walk-in Closet Edition»; 05 listă «Business & Tech … Freedom», fără «Edition»). Fapt: create de ChatGPT. Imaginile 01 (colaj cu listă de visuri) și 02 (colaj fără titlu) ies din postare, decizia ei.
 - Andreea, 18.11 (`preferinte.md`, citat în brief): «Pai e ok tot ce apare ca postarea e creata de chat gpd cum ma vede el»: singura sursă a atribuirii.
 - Andreea, 13.11: postarea personală e despre ea (citat în brief).
 - `outputs/log.md` (nerepetare), `tone_of_voice.md`, `good_posts.md` (doar stil), `outputs/postari/2026-11-07-chatgpt-cum-ma-vede.md` (doar ca să nu repet formularea), `outputs/carusele/2026-11-19-sprancene-PENTRU-ANDREEA.md` (doar formatul fișierului pentru ea).
@@ -17,11 +17,11 @@ SURSE EXCLUSE: `produse_incercate.md`, `analiza_ten.md`, harta astrală, Kong, p
 EXPERIENTE PROPUSE: nu (postarea se încheie firesc cu atribuire + întrebare; nicio reacție a ei nu e folosită, deci nu e nimic de aprobat).
 
 ## VARIANTE HOOK (propuse la pasul 1; directorul a ales)
-1. «Cinci imagini cu mine, toate făcute de ChatGPT, cum mă vede el.» — Specific
+1. «Trei imagini cu mine, toate făcute de ChatGPT, cum mă vede el.» — Specific
 2. «ChatGPT m-a imaginat într-o viață de lux, în mai multe ediții.» — Curiozitate
 3. **«Dacă ești curioasă să afli cum te-ar vedea ChatGPT, uite cum m-a văzut pe mine.» — Adresare directă — ALES de director (rezervă: 1)**
 4. «Ce iese când ChatGPT îmi imaginează viața?» — Curiozitate
-5. «O ediție de machiaj, una de dressing și încă trei imagini cu mine, făcute de ChatGPT.» — Detaliu concret
+5. «O ediție de machiaj, una de dressing și încă o imagine cu Business & Tech, făcute de ChatGPT.» — Detaliu concret
 6. «Așa m-a văzut ChatGPT, în versiunea lui de lux.» — Specific/Curiozitate
 
 HOOK: Adresare directă.
@@ -34,19 +34,19 @@ Emoji: 0.
 
 Note de scriere:
 - 2 propoziții (regula: 2–4). Hook-ul e prima propoziție, singurul rând vizibil înainte de «…mai mult». Întrebarea e ultima linie (loc ales de director, cu motiv în brief) și îi răspunde hook-ului: a alege una dintre cele trei = «cum te-ar vedea ChatGPT». Alegere simplă, o singură acțiune; fără fraza de trimitere.
-- «Business & Tech» e primul punct al listei de pe imaginea 05 (imaginea nu poartă nume de ediție și nu are «Edition»); de aceea întrebarea spune «variantele …» (nu «imaginile cu …», care s-ar citi și ca imaginea 04 cu bifa Makeup), nu «edițiile». Cele trei opțiuni nu acoperă toate cele cinci imagini (01 și 02 nu apar între ele), deci caption-ul nu mai spune «cele cinci».
+- «Business & Tech» e primul punct al listei de pe imaginea 05 (imaginea nu poartă nume de ediție și nu are «Edition»); de aceea întrebarea spune «variantele …» (nu «imaginile cu …», care s-ar citi și ca imaginea 04 cu bifa Makeup), nu «edițiile». Cele trei opțiuni acoperă acum exact cele trei imagini ale postării (03 Makeup, 04 Walk-in Closet, 05 Business & Tech); caption-ul nu spune numărul imaginilor, deci nu cere schimbare.
 - Caption-ul nu descrie imaginile, nu numește mărci, nu spune ce a cerut ea ChatGPT-ului, nu are reacții ale ei, nu repetă «Luxury Life»/«viață de lux» (directorul a respins varianta 2 pentru apropierea de titlul din imagine). Numele din întrebare sunt singurele cuvinte luate din imagini, cum cere brief-ul. Hashtag-ul #LuxuryLife e titlul de pe imagini, nu text de caption; dacă auditorul îl vede ca apropiere de GRESELI 22, se înlocuiește cu #AIimages.
 - Hashtag-uri: fără mărci; #ChatGPT și #BeautyRomania apar și la draftul din 07.11 (nepostat) și la Avant 10.11 (#BeautyRomania), dar clusterul întreg diferă (3 din 5 sunt noi: #BeautyDiaries = rubrica, #LuxuryLife, #PinkAesthetic). `hashtaguri.md` neconsultat integral (doar la nevoie); #BeautyRomania e din setul 1 menționat în postarea din 07.11.
 - «Caption fără material suficient» NU se declară: brief-ul cere exact atribuire + întrebare; nimic nu e forțat.
 
 ## Idee de vizual
-Cele 5 imagini existente, finale, **fără prompturi noi și fără generare**: `knowledge/poze/personal/2026-11-07-ai-colaj-deea-luxury-life-01..05.png`. Ordine pe ambele platforme: **01, 03, 04, 05, 02** (coperta = 01: densă, cu text în română; 03–05 = «ediții»; 02 la sfârșit).
-Format: 01 are 1215×1295 (≈0,94); 03, 04, 05 și 02 sunt pătrate (1254×1254), deci în cadrul copertei lor IG se taie puțin pe laterale. Verificat vizual pe imagini: titlul «Deea: Luxury Life», «Makeup Edition», «Walk-in Closet Edition», cele două liste de bife și «Andreea Tech» de pe laptop stau departe de margini (nu se taie litere). Singurul text apropiat de margine e eticheta «tarte … shape tape setting spray» din dreapta imaginii 03 (text generat de ChatGPT, nu al nostru): poate fi tăiat puțin pe lateral; dacă la previzualizarea din IG o deranjează, Andreea ajustează decupajul din aplicație. Nu se adaugă text, nu se retușează.
+Cele 3 imagini existente, finale, **fără prompturi noi și fără generare**: `knowledge/poze/personal/2026-11-07-ai-colaj-deea-luxury-life-03.png`, `-04.png`, `-05.png` (decizia ei, 18.11, runda 4: fără imaginile cu colaj 01 și 02). Ordine pe ambele platforme: **03, 04, 05** (coperta = 03 Makeup Edition: titlu clar, în nișa contului, și primul cuvânt din întrebare; apoi 04 Walk-in Closet Edition; 05 Business & Tech la sfârșit, fără «Edition»; ordinea urmează întrebarea).
+Format: toate trei sunt pătrate (1254×1254), deci nu mai e diferență de proporții între imagini și coperta nu mai e mai înaltă. Verificat vizual: titlul «Deea: Luxury Life», «Makeup Edition», «Walk-in Closet Edition» și cele două liste de bife stau departe de margini (nu se taie litere). Singurul text apropiat de margine e eticheta «tarte … shape tape setting spray» din dreapta imaginii 03 (acum coperta; text generat de ChatGPT, nu al nostru): dacă la previzualizarea din IG e tăiată puțin pe lateral și o deranjează, Andreea ajustează decupajul din aplicație. Nu se adaugă text, nu se retușează. Retușul unei litere pe imaginea 01 («Vicața») nu mai e necesar: imaginea 01 iese din postare.
 Imaginile sunt generate de ChatGPT, cum o vede el (decizia ei, 18.11); mărcile de pe ele (ambalaje) sunt alegerea ChatGPT, nu produsele ei și nu apar în caption.
 Haine (`haine_folosite.md`): nu se aplică (nu se generează imagini noi; hainele sunt cele din imaginile existente).
 
-## VARIANTA TIKTOK (photo mode, aceleași 5 imagini, aceeași ordine)
-Titlu: Cum m-a văzut ChatGPT, în 5 imagini 🩷  (37 de caractere, emoji numărat 1; formulare diferită de hook și de textele din imagini)
+## VARIANTA TIKTOK (photo mode, aceleași 3 imagini, aceeași ordine)
+Titlu: Cum m-a văzut ChatGPT, în 3 imagini 🩷  (37 de caractere, emoji numărat 1; formulare diferită de hook și de textele din imagini)
 Caption: Care variantă ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech? (1 propoziție; întrebarea intră în ea; atribuirea «cum m-a văzut ChatGPT» rămâne în titlu, fără repetiție)
 Hashtag-uri (5): #ChatGPT #AItrend #BeautyDiaries #PinkAesthetic #BeautyTok
 Sunet: «Lover» – Taylor Swift `[DE APROBAT]` (căutat cu grep în `content_agent/outputs/`: artistul nu apare în nicio postare sau brief; existența și disponibilitatea le verifică Andreea în aplicație; volum mic). Alternativă: sunet original. Fără comentariu fixat.
@@ -54,16 +54,14 @@ Sunet: «Lover» – Taylor Swift `[DE APROBAT]` (căutat cu grep în `content_a
 ## INSTAGRAM — CREȘTERE
 Prima frază din caption: «Dacă ești curioasă să afli cum te-ar vedea ChatGPT, uite cum m-a văzut pe mine.» (cuvânt-cheie real: ChatGPT; doar din faptele ei)
 Fraza de trimitere: nu există (decizie brief: o singură acțiune, răspunsul la întrebare).
-Alt text (câte o propoziție per imagine, în ordinea postării):
-1. Colaj cu portrete și desene ale unei tinere blonde, cu o listă de visuri scrisă de mână în română, un laptop, cărți, imagini cu orașe și produse de machiaj.
-2. Tânără blondă într-un pulover negru, la o măsuță de machiaj cu oglindă luminată, flori roz și multe produse de machiaj; sus scrie «Deea: Luxury Life – Makeup Edition».
-3. Tânără blondă într-un pulover crem, într-un dressing roz cu genți, parfumuri și haine; sus scrie «Deea: Luxury Life – Walk-in Closet Edition» și o listă cu cinci bife.
-4. Tânără blondă într-un pulover negru, la un birou cu laptop, cărți, ceașcă de cafea și flori roz, cu vedere la oraș la apus; sus scrie «Deea: Luxury Life» și o listă cu cinci bife.
-5. Colaj cu o tânără blondă în mai multe ipostaze (la laptop, cu cafea, la sală, într-o cameră cu vedere la oraș), alături de cărți, produse de machiaj, un pașaport și pungi de cumpărături.
+Alt text (câte o propoziție per imagine, în ordinea postării: 03, 04, 05):
+1. Tânără blondă într-un pulover negru, la o măsuță de machiaj cu oglindă luminată, flori roz și multe produse de machiaj; sus scrie «Deea: Luxury Life – Makeup Edition».
+2. Tânără blondă într-un pulover crem, într-un dressing roz cu genți, parfumuri și haine; sus scrie «Deea: Luxury Life – Walk-in Closet Edition» și o listă cu cinci bife.
+3. Tânără blondă într-un pulover negru, la un birou cu laptop, cărți, ceașcă de cafea și flori roz, cu vedere la oraș la apus; sus scrie «Deea: Luxury Life» și o listă cu cinci bife.
 
 ## Fraze la persoana I și sursa lor
 - «uite cum m-a văzut pe mine» (hook) — decizia Andreei din 18.11 («cum ma vede el», imaginile create de ChatGPT); nu e experiență nouă, doar atribuirea.
-- «Cum m-a văzut ChatGPT, în 5 imagini» (titlul TikTok) — aceeași sursă.
+- «Cum m-a văzut ChatGPT, în 3 imagini» (titlul TikTok) — aceeași sursă.
 - Întrebarea («care ți s-ar potrivi ție») e către cititoare, nu experiență.
 - Nicio reacție sau trăire a ei nu e folosită.
 
@@ -75,7 +73,7 @@ ChatGPT o imaginează în ediții (Makeup, Walk-in Closet, Business & Tech); atr
 
 ## Reguli verificate (✓/✗)
 - GRESELI 1–4 ✓ (recitit frază cu frază: hook → întrebare care îi răspunde) · 5 ✓ (nicio întrebare de fapt către Andreea) · 6/16 ✓ (doar atribuirea ei din 18.11; nicio experiență propusă, niciun marcaj) · 7 ✓ (fără prețuri/text adăugat pe imagini) · 10 ✓ (fără «Urmează…») · 11 ✓ · 13 ✓ (sens → frază: «te-ar vedea / m-a văzut» = ChatGPT a făcut imaginile) · 15 ✓ · 17 ✓ (Fișa de surse) · 19 ✓ · 20 ✓ · 22 ✓ (caption-ul nu repetă textele din imagini; singurele nume luate sunt cele cerute de brief pentru întrebare; titlul TikTok diferit) · 23–24 ✓ (nu generez imagini; literele din imagini rămân la `verificator-imagini`; imaginile 02, 04, 05 acum văzute de mine; litere nevăzute mărit = NEVERIFICAT pentru verificatorul de imagini).
-- REGULI-COMUNE §1 ✓ (fără fapte despre viața ei, produse, cifre, prețuri, medical, păreri ale altora; «cinci imagini» = numărul real) · §2 ✓ (TikTok + Instagram, fără Threads/Stories) · §3 ✓ (adresare «tu», femei 24–35) · §5 nu se aplică (fără termeni de produs; mărcile din imagini nu sunt numite).
+- REGULI-COMUNE §1 ✓ (fără fapte despre viața ei, produse, cifre, prețuri, medical, păreri ale altora; «3 imagini» = numărul real, după runda 4) · §2 ✓ (TikTok + Instagram, fără Threads/Stories) · §3 ✓ (adresare «tu», femei 24–35) · §5 nu se aplică (fără termeni de produs; mărcile din imagini nu sunt numite).
 - tone_of_voice: hook una–două propoziții, adevărat și livrat ✓; hook ↔ ultimul rând ✓; fără «Salut fetelor» ✓; max 5 hashtag-uri (IG 5, TikTok 5) ✓; emoji IG 0, TikTok 1 ✓; caption IG 2 propoziții (2–4) ✓; caption TikTok 1 propoziție (1–2), întrebarea inclusă, fără repetarea titlului ✓; întrebare ușor de răspuns, specifică ✓; fără fraza de trimitere ✓; fără clișee (self-care, glow up) ✓.
 - Brief: întrebare ultima linie, doar nume din imagini ✓; fără «ilustrație AI» ✓ (§6 reguli_imagini); fără mărci în caption ✓; fără prompturi de imagine ✓; fără «20k+», «Andreea Tech», «Project Pan» în text ✓ (apar doar în imaginile alt-textului: «Andreea Tech» NU e în alt text; ✓).
 - Nerepetare idei ultimele 7 ✓ · tip hook diferit de ultimele 2 ✓ · TikTok: titlu ≤60 caractere ✓, sunet `[DE APROBAT]` (existența o verifică Andreea în aplicație) ✓, fără comentariu fixat ✓ · alt text pentru fiecare imagine ✓ · hainele (`haine_folosite.md`): nu se aplică ✓.
@@ -96,6 +94,17 @@ Memento pentru Andreea: verifică dacă descrierea a apărut pe fiecare platform
 2. Caption IG, a doua propoziție: «Dintre cele cinci imagini, care ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech?» → «Care dintre imaginile cu Makeup, Walk-in Closet sau Business & Tech ți s-ar potrivi ție?». Nota despre «Business & Tech» corectată (primul punct al listei de pe 05, nu nume de ediție). TikTok neschimbat (coerent).
 3. Note: tipul hook-ului din 19.11 = Curiozitate (nu Specific); ultima Adresare directă din log = «Rutina 13.11» (publicată 14.11); titlul TikTok = 37 de caractere, emoji numărat 1.
 4. Variante hook nealese: 4 → «Ce iese când ChatGPT îmi imaginează viața?»; 6 → «Așa m-a văzut ChatGPT, în versiunea lui de lux.»
+
+## Rânduri schimbate la 18.11, runda 4
+(cererea ei: «Eu as vrea sa le punem doar pe astea atat. Fara imaginea cu colajul» + «Aia vicata..poti repara tu ?»; hook-ul ales (3), «cum m-a văzut» / «cum mă vede el» neatinse)
+1. Postarea trece de la 5 la 3 imagini: 03 Makeup Edition, 04 Walk-in Closet Edition, 05 Business & Tech. Imaginile cu colaj 01 și 02 ies. Ordine nouă (IG și TikTok): **03, 04, 05** (coperta = 03; ordinea urmează întrebarea Makeup / Walk-in Closet / Business & Tech). Vechea ordine 01, 03, 04, 05, 02 e înlocuită peste tot.
+2. Alt text IG: rămân 3 descrieri (fostele 2, 3, 4), renumerotate 1–3; scoase cele pentru colajele 01 și 02.
+3. Titlu TikTok: «în 5 imagini» → «în 3 imagini» (37 de caractere, 1 emoji, neschimbat ca lungime).
+4. Caption IG și TikTok: neschimbate (întrebarea acoperă exact cele trei imagini rămase; nu conține numărul imaginilor).
+5. Variante hook nealese: 1 «Cinci imagini» → «Trei imagini»; 5 «încă trei imagini cu mine» → «încă o imagine cu Business & Tech» (hook-ul ales, 3, neatins).
+6. Nota despre decupaj: scoasă diferența de proporții (01 era mai înaltă); acum toate sunt pătrate; rămâne doar eticheta «tarte … shape tape» de pe 03 (acum coperta).
+7. Retușul literei de pe 01 («Vicața») nu mai e necesar: 01 iese din postare. «Andreea Tech» și «20k+» (erau pe 01) nu mai apar în postare.
+8. Rânduri istorice (rundele 1–3, «Stare», «Citit/necitit») rămân ca istoric și vorbesc de 5 imagini; starea actuală: 3 imagini. Verificările (`verificator-imagini`, auditorul pe rândurile schimbate) se reiau pe cele 3 imagini.
 
 ## Rânduri schimbate la 18.11, runda 3 (sugestiile auditului GATA, decizia ei: «Inclusiv sugestiile se aplică de la verificări!!»)
 Aplicate: (1) caption TikTok: «Care ți s-ar potrivi ție» → «Care variantă ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech?» (coerent cu «variantele» din IG); (3) alt text 1: «vederi cu orașe» → «imagini cu orașe»; (2) doar în fișierul pentru ea: o frază în «De știut» despre textele din imagini; (4) doar în fișierul pentru ea: secțiunile de rânduri schimbate comprimate într-una. Sugestia 5 nu cere nimic. Restul neschimbat («cum m-a văzut» / «cum mă vede el» neatins). Notă: rândurile de «Stare»/«Verificare» de mai sus datează din runda 2; starea actuală: textul a trecut auditul final (GATA, 18.11), urmează `verificator-imagini`.
