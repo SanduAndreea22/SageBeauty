@@ -1,15 +1,14 @@
-# Raport verificator-imagini: carusel Jo 19.11 «Ceară, pudră, creion», 5 imagini generate de Andreea — runda 1
+# Raport verificator-imagini: carusel Jo 19.11 «Ceară, pudră, creion», 5 imagini generate de Andreea — runda 2 (cu decupaje mărite 2x)
 
-> Salvat de orchestrator, 18.11.2026, ca transcriere a raportului predat de agent; rezumat fidel, raportul integral e în mesajul de predare din sesiune. Imaginile: `outputs/carusele/2026-11-19-sprancene-imagini/`.
+> Salvat de orchestrator, 18.11.2026, ca transcriere a raportului predat de agent; suprascrie runda 1. Rezumat fidel; raportul integral e în mesajul de predare din sesiune.
 
-**VERIFICARE INCOMPLETĂ: niciun slide nu primește BUN** (fără decupaje mărite, GRESELI 23; la ș/ț nu poate garanta virgulă vs sedilă la rezoluția nativă).
-| # | Verdict | Pe scurt |
-|---|---|---|
-| 1 Copertă | NEVERIFICAT (ș/ț) | text și produse corecte |
-| 2 Ceară | NEVERIFICAT (ș/ț) | text și produse corecte |
-| 3 Pudră | NEVERIFICAT (ș/ț) | text și produse corecte; pe titlu: virgulă |
-| 4 Creion | DE REFĂCUT — RETUȘ POSIBIL | probabil sedilă la «ş» în «şi», «apeşi», «ieşi» (titlu, paragraful 1, paragraful 2); confirmare pe decupaj mărit |
-| 5 Alegere | NEVERIFICAT (ș/ț) | text și produse corecte |
-Text litera cu litera identic cu conținutul pe toate 5 (ă/â/î clare). Produse comparate cu pozele reale: corecte (1: paletă + borcan cu capac ANASTASIA BEVERLY HILLS + creion «BROW WIZ»; 2: borcan deschis + capac; 3: paletă deschisă, două nuanțe; 4: creionul, «SOFT BROWN» lipsește, corect, era tăiat în poza veche; 5: «ASH BROWN BROW POWDER DUO», «BROW FREEZE BROW STYLING WAX», «BROW WIZ», «12M», «6M»). Fundalul real a dispărut peste tot; aceeași plută pe tot setul; fără față, mână, pensulă, sprâncene aplicate sau swatch; compoziții diferite la slide-uri consecutive.
-Scris mic (decide Andreea, nu respinge slide-ul): pe 1, «SOFT BROWN» pare cu o literă în plus și «CRAYON À SOURCILS FIN» deformat; pe 5, spatele paletei și al borcanului cu scris mic deformat (cod poștal «CA 98218…» vs «CA 90210» în poză). Fața ei: nu apare. BLOCANT: niciunul.
-Cerut orchestratorului: decupaje mărite (≥2x) ale titlurilor și paragrafelor pe toate 5; retuș slide 4 dacă decupajul confirmă sedila, apoi rulare nouă mărit; nu se spune «bun» peste NEVERIFICAT.
+| Slide | Verdict runda 2 |
+|---|---|
+| 1 coperta | **BUN** (scrisul mic listat) |
+| 2 ceara | **NEVERIFICAT**: un singur cuvânt, «pudră» din ultima linie (decupajul 2x taie linia pe jumătate); restul BUN |
+| 3 pudra | **BUN** (notă de nuanță pentru Andreea) |
+| 4 creionul | **DE REFĂCUT, RETUȘ POSIBIL**: toate cele 6 «ș» (și titlu, și paragraful 1, ușor, apeși, ieși, și paragraful 2) arată ca sedilă (ş); rezervă: decupajele 2x sunt mărite prin interpolare, un decupaj 4x poate confirma sau infirma |
+| 5 alegerea | **BUN** (scrisul mic listat) |
+Slide 1, 2, 3, 5: ș/ț cu virgulă. Produse corecte față de pozele reale (borcan, paletă, creion, nume de pe ambalaje, «12M»/«6M»); fundal curat, aceeași plută; fără față/mâini; fără BLOCANT.
+Notă de nuanță (slide 3): nuanțele din imagine sunt puțin mai calde și mai deschise decât în poza reală (lumină slabă în poză); decide Andreea. Scris mic (decide Andreea, nu respinge): slide 1, pe creion «SOFT BROWN» se vede «SOFT BROWNN» (neconfirmat mărit); slide 4 fără «SOFT BROWN» (coerent cu poza, unde e tăiat); slide 3 fără text clar pe pastilă; slide 5, scrisul mic de pe spatele ambalajelor are cuvinte deformate.
+**De făcut (orchestrator):** slide 4: retuș al celor 6 «ș» sau decupaj 4x pentru confirmare, apoi rulare nouă pe slide 4; slide 2: decupaj al liniei «cu pudră sau creion.», apoi rulare nouă pe slide 2.
