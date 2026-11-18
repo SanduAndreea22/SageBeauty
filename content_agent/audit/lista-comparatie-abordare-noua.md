@@ -31,7 +31,7 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 23 | `content_agent/prompts/director_marketing.md` | aplicat | `audit/comparatie-23-director-marketing.md` |
 | 24 | `content_agent/prompts/instagram_carousel_prompt.md` | aplicat | `audit/comparatie-24-carusel.md` |
 | 25 | `content_agent/prompts/instagram_photo_prompt.md` | aplicat | `audit/comparatie-25-photo.md` |
-| 26 | `content_agent/prompts/instagram_post_prompt.md` | raport primit | `audit/comparatie-26-post.md` |
+| 26 | `content_agent/prompts/instagram_post_prompt.md` | aplicat | `audit/comparatie-26-post.md` |
 | 27 | `content_agent/prompts/instagram_reels_prompt.md` | de făcut | — |
 | 28 | `content_agent/prompts/instagram_stories_prompt.md` | de făcut | — |
 | 29 | `content_agent/prompts/studio_campanie.md` | de făcut | — |
