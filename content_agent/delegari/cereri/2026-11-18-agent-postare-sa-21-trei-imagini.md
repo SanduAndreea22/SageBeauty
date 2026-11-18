@@ -1,0 +1,5 @@
+# Cerere către agent-postare (Andreea, 18.11.2026)
+
+Cererea ei, cuvânt cu cuvânt: «Aia vicata..poti repara tu ? E o litera. Aveai undeva ca poti» și «Eu as vrea sa le punem doar pe astea atat. Fara imaginea cu colajul»
+
+Sarcina pentru `agent-postare`: Andreea a trimis imaginile pe care vrea să le păstreze la postarea Sa 21.11 «Deea: Luxury Life»: cele trei «Edition» (03 Makeup Edition, 04 Walk-in Closet Edition, 05 Business & Tech), fără imaginile cu colaj (01 și 02). Decizia e a ei. Actualizează `outputs/postari/2026-11-21-luxury-life.md` și `…-PENTRU-ANDREEA.md` la postarea cu 3 imagini: numărul de imagini («5 imagini», «cinci», «5» din titlul TikTok și caption), alt textul (doar cele 3 imagini), ordinea imaginilor (o alegi tu, cu coperta cea mai potrivită), referințele la colaje, nota despre decupaj, «De știut». Caption-ul întreabă deja despre Makeup / Walk-in Closet / Business & Tech: adaptează doar ce trebuie pentru coerență (formularea o alegi tu; «cum m-a văzut / cum mă vede el» neatins). Nu schimba altceva. Adaugă secțiunea «Rânduri schimbate la 18.11, runda 4». Imaginea 01 cu «Vicața» iese din postare, deci retușul nu mai e necesar.
