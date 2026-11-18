@@ -1220,3 +1220,6 @@ Andreea: «Întâi era ca se propun hook urile, dupa se alege hook ul dupa se ge
 
 ## 2026-11-18 — Sa 21 «Deea: Luxury Life»: totul e «cum mă vede ChatGPT»
 Andreea: «Pai e ok tot ce apare ca postarea e creata de chat gpd cum ma vede el». Sens: la postarea personală B (colajul AI «Deea: Luxury Life»), orice apare pe imagini (inclusiv «Andreea Tech», «Project Pan», «Venituri 20k+») e permis, pentru că postarea e prezentată ca creată de ChatGPT, «cum mă vede el»; nu e prezentat ca fapt despre ea. Trimis directorului pentru brief (`delegari/cereri/2026-11-18-director-marketing-brief-sa-21-adaos.md`).
+
+## 2026-11-18 — Sedila pe imagini: de obicei nu se retușează
+Andreea: «De obicei nu prea retușat senila / Sedila» (la retușul meu al lui «ș» din titlul slide-ului 4 «Creionul de sprâncene», sprâncene Jo 19). Sens: de obicei sedila pe imagini nu se retușează (ca la 30.09, 24.10 și 31.10, când a lăsat sedilele: «nu se observă», «Lasăm așa, e ok ș»). Regula `reguli_imagini.md` §4: retușul se oferă PRIMUL, decide ea; eu l-am făcut înainte să-l ofer. Pentru slide 4: originalul `imagine-4-creion.png` rămâne varianta implicită; derivatul retușat `imagine-4-creion.derivat.png` rămâne disponibil dacă îl vrea.
