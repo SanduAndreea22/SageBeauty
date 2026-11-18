@@ -4,7 +4,8 @@ Fiecare plan are fișierul lui, `AAAA-LL-ZZ_LL-ZZ-plan.md` (perioada planului), 
 
 | Fișier | Perioadă | Status | Ce conține |
 |---|---|---|---|
-| `2026-11-16_11-22-ciorna-plan.md` | 16–22.11.2026 | ciornă APROBATĂ 14.11, apoi pusă pe PAUZĂ (14.11; nepostat) | ciorna planului 16–22.11 (director) |
+| `2026-11-19_11-22-plan.md` | 19–22.11.2026 | APROBAT 18.11 (activ); înlocuiește pentru 19–22 ciorna 16–22 | 3 postări: sprâncene (Jo 19), Kylie (Vi 20), «Deea: Luxury Life» (Sa 21), Du 22 liber |
+| `2026-11-16_11-22-ciorna-plan.md` | 16–22.11.2026 | ciornă APROBATĂ 14.11, apoi pusă pe PAUZĂ (14.11; nepostat); ÎNLOCUITĂ pentru 19–22 de `2026-11-19_11-22-plan.md` (18.11) | ciorna planului 16–22.11 (director) |
 | `2026-11-11_11-17-ciorna-plan.md` | 11–17.11.2026 | ciornă APROBATĂ 09.11 (planul făcut: `2026-11-11_11-17-plan-aprobat-incheiat.md`) | ciorna planului 11–17.11, justificări și date complete |
 | `2026-11-11_11-17-plan-aprobat-incheiat.md` | 11–17.11.2026 | făcut/ÎNCHEIAT 17.11 (aprobat 09.11; planul pus pe pauză 14.11) | tabelul de execuție, itemii, experimentul, nerepetarea (separat din arhiva comună, 18.11) |
 | `2026-11-04_11-10-plan-aprobat-incheiat.md` | 04–10.11.2026 | făcut/ÎNCHEIAT 10.11 (aprobat 03.11) | tabelele de execuție, experimentele 1b/3/4, nerepetarea, itemii (separat din arhiva comună, 18.11) |
