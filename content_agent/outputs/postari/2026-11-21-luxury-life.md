@@ -1,6 +1,6 @@
 # Postare Sa 21.11 — «Deea: Luxury Life» (cum mă vede ChatGPT) — PASUL 3: postarea scrisă pe hook-ul ales
 
-Status: draft complet (pasul 3 din ordinea ei, 18.11: hook-uri → alegere → postare → verificări). Hook ales de director: **3** (aviz: `outputs/postari/_verificari/2026-11-21-luxury-life.director.md`). Stare 18.11 (runda 2): reparațiile din auditul `_verificari/2026-11-21-luxury-life.audit-copywriting.md` sunt aplicate; NU e «gata» până la reverificarea de către `auditor-copywriting`; urmează `verificator-imagini` pe cele 3 imagini păstrate (03, 04, 05; decizia ei, 18.11, runda 4: fără imaginile cu colaj 01 și 02).
+Status: draft complet (pasul 3 din ordinea ei, 18.11: hook-uri → alegere → postare → verificări). Hook ales de director: **3** (aviz: `outputs/postari/_verificari/2026-11-21-luxury-life.director.md`). Stare 18.11 (runda 5): textul de publicat a trecut auditul final (GATA); cele 3 imagini păstrate (03, 04, 05; decizia ei, 18.11, runda 4: fără imaginile cu colaj 01 și 02) au fost verificate mărit 2x de `verificator-imagini` (`_verificari/2026-11-21-luxury-life.imagini.md`): BUN pe textul mare, niciun DE REFĂCUT, niciun BLOCANT. Rămân de decis de Andreea doar cele din «De știut» (vezi fișierul pentru ea).
 Brief: `outputs/briefuri/2026-11-21-item-sa21-luxury-life.md`. Plan activ: `outputs/planuri/2026-11-19_11-22-plan.md` (item Sa 21, varianta B). Cerere: `delegari/cereri/2026-11-18-agent-postare-sa-21-scrie.md`.
 
 ## Fișa de surse (Pasul 0)
@@ -103,7 +103,7 @@ Memento pentru Andreea: verifică dacă descrierea a apărut pe fiecare platform
 4. Caption IG și TikTok: neschimbate (întrebarea acoperă exact cele trei imagini rămase; nu conține numărul imaginilor).
 5. Variante hook nealese: 1 «Cinci imagini» → «Trei imagini»; 5 «încă trei imagini cu mine» → «încă o imagine cu Business & Tech» (hook-ul ales, 3, neatins).
 6. Nota despre decupaj: scoasă diferența de proporții (01 era mai înaltă); acum toate sunt pătrate; rămâne doar eticheta «tarte … shape tape» de pe 03 (acum coperta).
-7. Retușul literei de pe 01 («Vicața») nu mai e necesar: 01 iese din postare. «Andreea Tech» și «20k+» (erau pe 01) nu mai apar în postare.
+7. Retușul literei de pe 01 («Vicața») nu mai e necesar: 01 iese din postare. «20k+» (era pe 01) nu mai apare în postare. [Corectat în runda 5: afirmația că «Andreea Tech» nu mai apare era greșită; apare scris cursiv pe capacul laptopului din imaginea 05.]
 8. Rânduri istorice (rundele 1–3, «Stare», «Citit/necitit») rămân ca istoric și vorbesc de 5 imagini; starea actuală: 3 imagini. Verificările (`verificator-imagini`, auditorul pe rândurile schimbate) se reiau pe cele 3 imagini.
 
 ## Rânduri schimbate la 18.11, runda 3 (sugestiile auditului GATA, decizia ei: «Inclusiv sugestiile se aplică de la verificări!!»)

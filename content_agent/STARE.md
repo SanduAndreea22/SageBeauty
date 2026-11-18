@@ -28,6 +28,10 @@ Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md
 - **Du 22:** liber (rezervă Studio 1).
 - Postarea mai veche: ultima postată = «Rutina de dimineață», 14.11 (captura IG 18.11: 38 vizualizări, 16 spectatori, 0 interacțiuni).
 
+## Eficiența verificării imaginilor (Andreea, 18.11: «A rulat de peste 6 ori. Unde e eficiența?»)
+- Pe 18.11, `verificator-imagini` a rulat de 8 ori (sprâncene 6, Sa 21 2) fiindcă orchestratorul i-a dat materialul pe bucăți (prima rundă fără decupaje, apoi decupaje parțiale, cereri limitate la «doar ș»). Ținta din `CLAUDE.md` (~5–6 apeluri de agent pe postare) a fost depășită.
+- Practică de aplicat de acum: ÎNAINTE de prima rulare, orchestratorul dă un pachet complet (decupaje ≥2x ale întregii zone de text, fără linii tăiate, pozele reale de referință, textul exact, rapoartele anterioare) și cere verdict complet; retușul se oferă ei primul (§4), nu se face înainte; o singură reverificare după retuș. De trecut în reguli (`orchestrator.md` / `reguli_imagini.md` §5) cu text exact, la aprobarea ei, la auditul de reguli.
+
 ## Fișierele planurilor (aplicat 18.11)
 - **Fiecare plan = un fișier .md** (`outputs/planuri/AAAA-LL-ZZ_LL-ZZ-plan.md`, același fișier de la ciornă la încheiat); `context/plan_continut.md` e doar indicator (acum: pe pauză); statusuri ciornă → aprobat → făcut / amânat (în fișier și în `INDEX.md`). Cele două arhive cu câte două planuri au fost despărțite (4 fișiere noi).
 
