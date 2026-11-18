@@ -1,0 +1,5 @@
+# Cerere către agent-carusel (Andreea, 18.11.2026)
+
+Cererea ei, cuvânt cu cuvânt: «Eu as elimina slide 6. Mi se pare ca repetă ceva ce e deja scris.»
+
+Sarcina pentru `agent-carusel`: elimină slide-ul 6 (rezumatul «Pe scurt: ce face și ce limită are fiecare») din caruselul Jo 19.11 «Ceară, pudră, creion», în `outputs/carusele/2026-11-19-sprancene.md` și `outputs/carusele/2026-11-19-sprancene-PENTRU-ANDREEA.md`: slide-ul, promptul imaginii 6, alt textul 6, lista de litere de confirmat a imaginii 6, „6 imagini” → „5 imagini” în mesajul către Andreea și peste tot unde se numără slide-urile/imaginile (TikTok photo mode, fișa, argument, teste, riscuri). Nu rescrie și nu adăuga text nou; slide-ul 5 devine ultimul. Dacă după eliminare ceva din fișier nu mai are sens (de ex. «încheie caruselul cu o concluzie», rolul de rezumat pentru salvare, testul coperta + ultimul slide), adaptează doar acele trimiteri și spune-le în lista rândurilor schimbate («Rânduri schimbate la 18.11, runda 4»). Nu schimba altceva.
