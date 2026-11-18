@@ -24,6 +24,9 @@ Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md
 ## Fișierele planurilor (aplicat 18.11)
 - **Fiecare plan = un fișier .md** (`outputs/planuri/AAAA-LL-ZZ_LL-ZZ-plan.md`, același fișier de la ciornă la încheiat); `context/plan_continut.md` e doar indicator (acum: pe pauză); statusuri ciornă → aprobat → făcut / amânat (în fișier și în `INDEX.md`). Cele două arhive cu câte două planuri au fost despărțite (4 fișiere noi).
 
+## Pentru următorul audit de reguli (Andreea, 18.11: «Sugestiile la auditul de reguli!!!»)
+- Regula «sugestiile `auditor-copywriting` i se arată Andreei integral» (`CLAUDE.md`, «Echipa ca agenți separați»; `GRESELI` pct. 12; fișa auditorului) se bate cu decizia ei din 18.11: alegerile de formulare le fac și le aprobă agenții (director/executant), ea nu e întrebată. De verificat în audit toate locurile unde apar «sugestiile i se arată Andreei» și propus text exact. Auditorul rulează doar când spune ea (14.11).
+
 ## Așteaptă de la Andreea
 - Aprobarea textelor pe fiecare raport de verificare finală (părțile 2 și 3). Copiile rămase de la comparații au fost corectate în partea 1.
 - Părerile ei și nuanțele pentru produsele din «noile iubiri» marcate `[DE CONFIRMAT]` (Merit, compactul cu «R», cushion-ul YSL, cele 5 Rare Beauty).
