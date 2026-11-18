@@ -1133,3 +1133,6 @@ Veneau din regulile «Ziua 3» / «Obiecții», șterse din `content_strategy.md
 
 ## 2026-11-18 — Reels: nu se vorbește nimic (Andreea: «Pai noi nu vorbim nimic in reels»)
 Câmpul AUDIO din `prompts/instagram_reels_prompt.md` (r.73): «fără vorbit și fără voce (în reel nu se vorbește nimic); doar sunet ambiental discret sau muzică, aleasă de Andreea în aplicație». Muzica propusă pentru TikTok rămâne în VARIANTA TIKTOK, `[DE APROBAT]`.
+
+## 2026-11-18 — Comparația 28 (`prompts/instagram_stories_prompt.md`): aplicat (Andreea: «Aprob»; recomandările mele)
+În `instagram_stories_prompt.md`: r.5 (Fișa de surse cu RUBRICA: aceeași ca a conținutului sursă); r.10 (încheiere firească; sticker-ul din frame 1 doar dacă brief-ul îl pune); r.64–66 (lumina după rubrica conținutului sursă și brief, `abordare-noua/03`, implicit naturală); r.110 (itemul se marchează „făcut” doar dacă există plan activ). Neschimbate: „2–3 frame-uri” (r.45), regulile din curs (r.9–15). Produse reale/poza lipsă/fața ei/registrul de haine la fundal: la `agent-stories.md` (fișierul 34). Raport: `audit/comparatie-28-stories.md`.

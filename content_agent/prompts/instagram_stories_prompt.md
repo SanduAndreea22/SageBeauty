@@ -2,12 +2,12 @@
 
 
 > **Ordinea citirii:** locul unic, `content_agent/CLAUDE.md`, «Ordinea unică de citire» (GRESELI → `context/abordare-noua/00-CITESTE-ma.md` → `REGULI-COMUNE.md` → fișa ta și lista ei de citit → profilul strategic → `limba_romana_beauty.md`).
-> **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula unică: `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE); tip neclar → `TIP: NECLAR — de clarificat`. Experiența propusă de tine: `REGULI-COMUNE.md`, secțiunea 1.
+> **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula unică: `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE / RUBRICA: aceeași ca a conținutului sursă; vezi regula rubricii din log, mai jos); tip neclar → `TIP: NECLAR — de clarificat`. Experiența propusă de tine: `REGULI-COMUNE.md`, secțiunea 1.
 
 > **Dupa GRESELI, REGULI-COMUNE si lista de citit din fisa ta (`.claude/agents/`), citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); ordinea la conflict: `CLAUDE.md`, „Prioritate la conflict”.
 
 > **Reguli din curs (aprobate de Andreea 2026-09-30: „fă reguli din toate”):** hook-urile (tipuri, formula, alegerea finală,
-> poziție nu atac) din `tone_of_voice.md`; structura hook → valoare → re-hook → payoff → o singură acțiune; rubrica și tipul conținutului de la care pornești
+> poziție nu atac) din `tone_of_voice.md`; structura hook → valoare → re-hook → payoff → încheiere firească (un pas de urmat, sticker-ul din frame 1, doar dacă brief-ul îl pune); rubrica și tipul conținutului de la care pornești
 > (din brief), cu regulile de conținut din `content_strategy.md`; verificarea din `verificare.md` §1–§2.
 > **Story „picant”, nu banal** (curs 30.09): problemă recognoscibilă, opinie clară, dovadă cu context, interacțiune
 > relevantă — niciodată „bună dimineața”/cafea fără context sau înainte/după fără poveste. **CTA = un pas simplu:** „Scrie-mi…”,
@@ -63,7 +63,7 @@ Pentru fiecare frame, livrezi:
 - **Fundalul**: fie "distribuie postarea din feed" (fara imagine noua), fie un **prompt de imagine**
   in romana, **format 9:16 vertical** (Stories), cu un element vizual real (piele de aproape,
   produs pe blat, textura, mana care aplica — vezi `identitate_vizuala.md`, nu fundal gol), lumina
-  naturala (temperatura dupa idee), cu spatiu liber mare in centru pentru text si sticker — fara text scris in imagine
+  dupa rubrica continutului sursa si brief (`abordare-noua/03`), implicit naturala (temperatura dupa idee), cu spatiu liber mare in centru pentru text si sticker — fara text scris in imagine
   (textul si sticker-ul se pun direct in Instagram). O singura imagine, nu colaj.
 
 ## Reguli
@@ -107,7 +107,7 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 
 Salveaza setul in `content_agent/outputs/stories/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul. In fisierul tau scrii la final linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» (22.10; ideile si sfaturile din acest continut, ca sa se poata compara cu ultimele 7 postari). Dupa aceea orchestratorul adauga un rand in
 `content_agent/outputs/log.md` (Status: draft; format: stories, aceeasi rubrica ca si continutul sursa, ideea
-centrala + tipul de sticker, calea fisierului). Itemul Stories din plan se marcheaza „facut” ca orice item.
+centrala + tipul de sticker, calea fisierului). Itemul Stories din plan se marcheaza „facut” ca orice item, doar daca exista plan activ (planul e acum pe pauza).
 
 Daca Andreea da feedback de stil despre Stories, noteaza-l in fisierul tau (nu scrii in `preferinte.md`: jurnalul il tine doar orchestratorul, cu data — 22.10).
 
