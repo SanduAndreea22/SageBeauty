@@ -37,7 +37,7 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 29 | `content_agent/prompts/studio_campanie.md` | aplicat | `audit/comparatie-29-studio.md` |
 | 30 | `.claude/agents/agent-carusel.md` | aplicat | `audit/comparatie-30-agent-carusel.md` |
 | 31 | `.claude/agents/agent-postare.md` | aplicat | `audit/comparatie-31-agent-postare.md` |
-| 32 | `.claude/agents/agent-poza.md` | în comparație | — |
+| 32 | `.claude/agents/agent-poza.md` | raport primit | `audit/comparatie-32-agent-poza.md` |
 | 33 | `.claude/agents/agent-reels.md` | de făcut | — |
 | 34 | `.claude/agents/agent-stories.md` | de făcut | — |
 | 35 | `.claude/agents/arbitru.md` | de făcut | — |
