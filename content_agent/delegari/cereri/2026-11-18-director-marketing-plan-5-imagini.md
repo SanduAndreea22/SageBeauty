@@ -1,0 +1,5 @@
+# Cerere către director-marketing (Andreea, 18.11.2026)
+
+Cererea ei, cuvânt cu cuvânt: «Directorul ce crede ?» și «Il pornim» și «Pai totul trebuie ales si aprobat de voi.»
+
+Sarcina pentru `director-marketing`: caruselul Jo 19.11 are acum 5 slide-uri/imagini (slide-ul 6 eliminat la cererea ei; ultimul rând din slide 5 scos la recomandarea ta; `outputs/carusele/2026-11-19-sprancene.md`, secțiunile «Rânduri schimbate… runda 4 și 5»). Actualizează în `outputs/planuri/2026-11-19_11-22-plan.md` cifrele și etichetele care depind de asta, așa cum ai listat în `outputs/carusele/_verificari/2026-11-19-sprancene.director-slide6.md` (§2 tabel «6 slide-uri» → 5; §3 «Efort: 6 imagini» → 5; §1 «Jo 6 + Vi 4» → 5 + 4 și totalul de imagini; §8 pct. 3 «Jo 19 (6)» → 5) și adaugă la itemul Jo 19 eticheta de citire «5 slide-uri, fără rezumat» ca informație despre postare (fără a trata lungimea ca regulă; Andreea 18.11: nu există număr fix de slide-uri). Statusul planului rămâne aprobat. Nu schimba altceva.
