@@ -1223,3 +1223,6 @@ Andreea: «Pai e ok tot ce apare ca postarea e creata de chat gpd cum ma vede el
 
 ## 2026-11-18 — Sedila pe imagini: de obicei nu se retușează
 Andreea: «De obicei nu prea retușat senila / Sedila» (la retușul meu al lui «ș» din titlul slide-ului 4 «Creionul de sprâncene», sprâncene Jo 19). Sens: de obicei sedila pe imagini nu se retușează (ca la 30.09, 24.10 și 31.10, când a lăsat sedilele: «nu se observă», «Lasăm așa, e ok ș»). Regula `reguli_imagini.md` §4: retușul se oferă PRIMUL, decide ea; eu l-am făcut înainte să-l ofer. Pentru slide 4: originalul `imagine-4-creion.png` rămâne varianta implicită; derivatul retușat `imagine-4-creion.derivat.png` rămâne disponibil dacă îl vrea.
+
+## 2026-11-18 — Nu se adaugă regulă când există deja
+Andreea: «Da aprob regula. Dar nu înțeleg de ce mai pui o regulă cand exista deja». Despre pachetul complet pentru `verificator-imagini` (decupaje mărite, retuș oferit primul, o singură reverificare): regulile există deja în `reguli_imagini.md` §4–§5, `unelte.md`, fișa `verificator-imagini` și `CLAUDE.md` («Limita de runde»); problema a fost de execuție a orchestratorului. Nu se adaugă nicio regulă nouă; nota din `STARE.md` e corectată.
