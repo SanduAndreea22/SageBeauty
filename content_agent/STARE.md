@@ -21,8 +21,8 @@ Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md
 - Curățenie: dubluri (Terminologie, Dezvoltarea observațiilor, Pasul 0, cifre caption) mutate la locul unic; texte moarte și regula întrebării șterse; reguli «propuse» confirmate/retrase; ordinea de citire și de conflict puse pe `abordare-noua/`.
 - Auditul Etapa 3 (33 puncte): toate tratate. `auditor-reguli` a rulat de 3 ori pe 14–15.11 (lot aliniere, lot 2, complet); 9 + 9 puncte aplicate cu aprobarea ei. Raportul complet (`audit/2026-11-15-audit-reguli-complet.md`): 17 puncte + 7 decizii ale ei, aplicate cu aprobarea ei pe texte exacte (jurnal: `context/preferinte.md`, 15.11). A patra rulare (`audit/2026-11-15-audit-reguli-complet-2.md`): încă 17 puncte noi + 5 decizii ale ei, de tratat pe rând; unele decizii din 15.11 sunt aplicate doar în fișierele numite, nu în toate locurile (hashtag-uri, câmpul RUBRICA, «Andreea nu face poze»). Brief-ul Studio mutat în `context/abordare-noua/06-brief-seria-studio.md`. Swatch real făcut de ea (Rhode bronzer, nuanțe amestecate): `knowledge/poze/swatch-magazin/`; dacă devine postare decide directorul.
 
-## De aplicat după verificarea finală (cerută de ea, 18.11)
-- **Fiecare plan = un fișier .md** (`outputs/planuri/AAAA-LL-ZZ_LL-ZZ-plan.md`, același fișier de la ciornă la încheiat), `plan_continut.md` devine indicator; statusuri ciornă → aprobat → făcut / amânat (scris la sfârșit în fișier și în `INDEX.md`); arhiva: despărțirea celor două fișiere cu câte două planuri. Detalii și lista celor 19 fișiere: `context/preferinte.md`, 18.11.
+## Fișierele planurilor (aplicat 18.11)
+- **Fiecare plan = un fișier .md** (`outputs/planuri/AAAA-LL-ZZ_LL-ZZ-plan.md`, același fișier de la ciornă la încheiat); `context/plan_continut.md` e doar indicator (acum: pe pauză); statusuri ciornă → aprobat → făcut / amânat (în fișier și în `INDEX.md`). Cele două arhive cu câte două planuri au fost despărțite (4 fișiere noi).
 
 ## Așteaptă de la Andreea
 - Aprobarea textelor pe fiecare raport de verificare finală (părțile 2 și 3). Copiile rămase de la comparații au fost corectate în partea 1.
@@ -82,7 +82,7 @@ Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md
 - Înainte să-i ceri ceva, caută în fișiere (`log.md`, `preferinte.md`, `knowledge/`): poate l-a trimis deja.
 
 ## Unde e ce
-`outputs/log.md` = jurnalul conținutului și al măsurătorilor · `context/plan_continut.md` = planul activ · `outputs/briefuri/`, `outputs/carusele/`, `outputs/reels/` (+ `_verificari/`) · `knowledge/` = produse, poze reale, exemple.
+`outputs/log.md` = jurnalul conținutului și al măsurătorilor · `context/plan_continut.md` = indicator al planului activ (fișierul planului e în `outputs/planuri/`) · `outputs/briefuri/`, `outputs/carusele/`, `outputs/reels/` (+ `_verificari/`) · `knowledge/` = produse, poze reale, exemple.
 
 
 ## 31.10: carusel Lu 02.11 «Bronzer vs contur» (EDUCAȚIONAL, 8 slide-uri)

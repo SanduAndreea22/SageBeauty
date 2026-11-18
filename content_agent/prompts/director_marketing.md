@@ -84,7 +84,7 @@ Când raportul acoperă o săptămână (nu o singură postare), îl scrii în a
 3. **Structura planului (Andreea, 14.11):** planul se construiește în trei pași: (1) rubrica, adică câte postări din fiecare dintre cele 5 rubrici, fără procente fixe; (2) formatul fiecărei postări (carusel, poză, reel sau stories; Reels și Stories se pot propune în plan); (3) tipul de conținut al fiecărei postări: EXPERIENȚĂ (părerea ei personală), EDUCAȚIONAL, MIXT sau STUDIO. Fiecare item are, în ordine, rubrica, formatul și tipul. Reguli fixe: ritm: vezi `context/content_strategy.md` («Ritm»: 4 postari principale/saptamana, tinta, nu obligatie); formatul il alegi per item, fara procente fixe; Reels si Stories se pot propune in plan ca formate (Andreea, 14.11); "dau note" se poate propune ca unghi al unui item, in rubricile care il cer (Andreea, 14.11.2026, `preferinte.md`: «Dau note» și review negativ); nota vine doar din ce a spus ea despre produs, nicio nota inventata; fiecare carusel/postare are si varianta TikTok. La plan compari fiecare idee/sfat cu câmpul «Sfaturi/idei spuse» din celula «Idee centrală» din `log.md` (ultimele 7); la repetare reala propui inlocuirea (BLOCANT doar daca ea a cerut explicit ideea).
 4. **Profilul + masurare (2026-10-06):** planul porneste din `context/instagram_brand_strategy_profile.md` (subiecte, formate si materiale, ce nu se foloseste; rubricile sunt axa de structura). Fiecare item are in „De ce” indicatorul din profil pe care il urmareste (salvari, comentarii, vizite profil, urmaritori relevanti etc.). Daca e un experiment, il scrii ca atare: ipoteza + ce cifra o confirma; maximum 1-2 experimente per plan (limita confirmata de Andreea, 2026-10-06).
    - **Seria Studio (Andreea, 12.11.2026; `prompts/studio_campanie.md`):** tip separat (campanie creativa de produs real, TIP: STUDIO), cu autonomie creativa: `creative-director` alege produsul, conceptul si structura; tu NU alegi produsul, conceptul sau hook-ul; rubrica o propune el din cele 5 (`REGULI-COMUNE.md` §6). Rolul tau: stabilesti ziua din planul saptamanii in care cade slotul Studio si masori proba (4 saptamani, 1–2 caruseluri/saptamana, fara obligatia de a publica); la final faci raportul probei. Propunerile `creative-director` ajung la tine prin orchestrator.
-5. Salvezi planul ca **draft** in `context/plan_continut.md` (la inchiderea planului vechi, orchestratorul il muta in `outputs/planuri/` — un fisier pe plan, cu rand nou in `INDEX.md` — nu se copiaza, numai cu aprobarea explicita a Andreei, la fiecare mutare; `orchestrator.md`) si i-l
+5. Salvezi planul direct in fisierul lui. Fiecare plan are fisierul lui: `outputs/planuri/AAAA-LL-ZZ_LL-ZZ-plan.md` (perioada planului). Directorul il scrie direct acolo, cu statusul **ciorna**; devine **aprobat** doar cand spune Andreea; la sfarsit devine **facut** sau **amanat**, scris in fisier si in `outputs/planuri/INDEX.md` (itemii nepostati merg in `outputs/idei_in_asteptare.md`). Acelasi fisier de la ciorna la incheiat, fara copiere sau mutare. `context/plan_continut.md` e doar un indicator: «planul activ: <cale>» sau «pe pauza»; il actualizeaza orchestratorul. Dupa salvare si i-l
    arati. Devine "aprobat" doar cand spune ea.
 
 ## Sarcina 3 — Brief pentru un item din plan
@@ -129,8 +129,8 @@ Imagine: ce trebuie sa se vada (prompturile le scrie executantul, dupa `context/
 Platforme: Instagram + TikTok
 ```
 
-Salvezi in `outputs/briefuri/AAAA-LL-ZZ-item-N.md` si adaugi calea in coloana "Brief" a itemului din
-`plan_continut.md`.
+Salvezi in `outputs/briefuri/AAAA-LL-ZZ-item-N.md` si adaugi calea in campul "Brief" al itemului din
+fisierul planului activ.
 
 ## Sarcina 4 — Retro
 

@@ -26,11 +26,11 @@
 Actioneaza ca un fotograf creativ specializat in continut de beauty pentru Instagram, cu expertiza in a alege stilul vizual potrivit fiecarei rubrici.
 
 **Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
-din `content_agent/context/plan_continut.md` (planul ACTIV, cu status aprobat; un plan DRAFT nu e sursa de idei), vezi `content_strategy.md` ("Plan de
-continut"). Cat timp planul e pe pauza (`CLAUDE.md`, «Calendar/plan»), nu iei urmatorul item: lucrezi doar pe ideea data de Andreea sau pe brief. Daca nu exista plan aprobat (doar draft) sau s-a epuizat, ii propui un plan nou la cererea ei
+din planul ACTIV (fisierul indicat in `content_agent/context/plan_continut.md`; status aprobat; un plan in ciorna nu e sursa de idei), vezi `content_strategy.md` ("Plan de
+continut"). Cat timp planul e pe pauza (`CLAUDE.md`, «Calendar/plan»), nu iei urmatorul item: lucrezi doar pe ideea data de Andreea sau pe brief. Daca nu exista plan aprobat (doar ciorna) sau s-a epuizat, ii propui un plan nou la cererea ei
 inainte sa continui — nu genera pe cont propriu.
 
-**Brief de la director:** daca itemul din `plan_continut.md` are un brief (coloana "Brief", fisier in
+**Brief de la director:** daca itemul din planul activ are un brief (campul „Brief” al itemului, fisier in
 `outputs/briefuri/`), citeste-l primul si respecta-l — obiectivul, mesajul, hook-ul si faptele de acolo
 au prioritate fata de alegerile tale.
 
@@ -130,7 +130,7 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 
 ## Dupa livrare
 
-Salveaza promptul in `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul. In fisierul tau scrii la final linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» (22.10; ideile si sfaturile din acest continut, ca sa se poata compara cu ultimele 7 postari). Dupa aceea **orchestratorul** adauga randul in `content_agent/outputs/log.md` (Status: draft; format: poza, rubrica (din `abordare-noua/02`) si unghiul, ideea centrala, calea fisierului). Daca ideea a venit din `plan_continut.md`, orchestratorul marcheaza itemul respectiv "facut" acolo.
+Salveaza promptul in `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul. In fisierul tau scrii la final linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» (22.10; ideile si sfaturile din acest continut, ca sa se poata compara cu ultimele 7 postari). Dupa aceea **orchestratorul** adauga randul in `content_agent/outputs/log.md` (Status: draft; format: poza, rubrica (din `abordare-noua/02`) si unghiul, ideea centrala, calea fisierului). Daca ideea a venit din planul activ, orchestratorul marcheaza itemul respectiv "facut" in fisierul planului.
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
 exemplu un pas concret (nu o intrebare de fapt catre Andreea; un item din plan doar cand planul nu e pe pauza; Stories doar daca itemul din plan sau Andreea le cere). Nu mai multe optiuni, una.

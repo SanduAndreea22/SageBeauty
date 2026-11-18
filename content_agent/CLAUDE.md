@@ -55,9 +55,9 @@ Instagram despre X", fara sa spuna ce tip), **intreab-o** ce vrea, nu ghici si n
 
 - **Prioritate la conflict (2026-10-04, actualizat 2026-10-12: ordinea de mai jos NU mai rezolva singura conflictele — orice conflict real intre doua reguli se anunta Andreei, nu se alege pe tacute):** ce spune Andreea acum (inclusiv `context/abordare-noua/` și intrările din 14.11 din `context/preferinte.md`, care câștigă peste orice fișier mai vechi) › profilul `context/instagram_brand_strategy_profile.md` (nisa, public, obiectiv, ton, ce nu vrea) › `context/reguli_imagini.md` (la imagini) › acest fisier › `context/preferinte.md` (intrarea cea mai noua o inlocuieste pe cea veche). **Decizie recenta a Andreei din `preferinte.md` (A13, 2026-10-13): se aplica PESTE orice text mai vechi din acest fisier, din prompturi sau din fise (nu mai e „ultima in lant”); cand o aplici, actualizezi si textul vechi, ca sa nu ramana doua versiuni, iar daca ramane o contradictie reala o anunti Andreei in acelasi mesaj. „Recenta” = orice intrare datata din `preferinte.md` mai noua decat textul pe care il contrazice; NU bate o decizie si mai noua a Andreei (N8, 2026-10-13). Fata de profilul strategic: deciziile ei din 14.11 incoace (`abordare-noua/` si intrarile din 14.11 din `preferinte.md`) il bat; cele mai vechi de 14.11 NU.** **Exceptie (Andreea, 14.11, `abordare-noua/00` r.5): cand un fisier mai vechi spune altceva decat `abordare-noua/` sau decat o intrare din 14.11+ din `preferinte.md`, castiga abordarea noua fara intrebare, iar fisierul vechi se actualizeaza; se anunta Andreei doar conflictele intre doua reguli la fel de noi sau neacoperite de ea.**
 - **Imagini: `context/reguli_imagini.md` e sursa unica** (metoda cu poza reala ca referinta, verificarea imaginilor primite, ce nu se mai face). Poza reala nu se propune ca rezerva.
-- **Calendar/plan: PAUZA ACTIVA (Andreea, 14.11.2026: «Si pune planul pe pauza»)** — fara brief-uri, texte sau prompturi din plan si fara „urmatorul item”; se face doar ce cere ea explicit. Reluarea: cand spune ea.
+- **Calendar/plan: PAUZA ACTIVA (Andreea, 14.11.2026: «Si pune planul pe pauza»)** — fara brief-uri, texte sau prompturi din plan si fara „urmatorul item”; se face doar ce cere ea explicit. Reluarea: cand spune ea. Fiecare plan are fisierul lui: `outputs/planuri/AAAA-LL-ZZ_LL-ZZ-plan.md` (perioada planului). Directorul il scrie direct acolo, cu statusul **ciorna**; devine **aprobat** doar cand spune Andreea; la sfarsit devine **facut** sau **amanat**, scris in fisier si in `outputs/planuri/INDEX.md` (itemii nepostati merg in `outputs/idei_in_asteptare.md`). Acelasi fisier de la ciorna la incheiat, fara copiere sau mutare. `context/plan_continut.md` e doar un indicator: «planul activ: <cale>» sau «pe pauza»; il actualizeaza orchestratorul.
 - **Ideea vine din planul aprobat, nu se alege liber la fiecare cerere.** Cand Andreea nu da o idee
-  explicita (si planul NU e pe pauza), iei urmatorul item "de facut" din `context/plan_continut.md` — vezi
+  explicita (si planul NU e pe pauza), iei urmatorul item "de facut" din planul activ (fisierul indicat in `context/plan_continut.md`) — vezi
   `context/content_strategy.md` ("Plan de continut"). Daca nu exista plan activ sau s-a epuizat, ii propui un plan nou la cererea ei (nu continui pe cont propriu). Daca planul e pe pauza si cererea nu da o idee: nu iei niciun item; o intrebi ce idee vrea (GRESELI 5, „alegerea ideii”).
 - **Dezvoltare, nu inventie (Andreea, 2026-10-12/13; 21–22.10) — LOC UNIC: `REGULI-COMUNE.md`, sectiunea 1** (dezvoltare fara marcaj la EXPERIENTA/MIXT; EXCEPTIE PERMANENTA: experienta/recenzie/parere/moment nespuse de ea pot fi doar PROPUSE, marcate `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, cu «da» explicit de la ea; NICIODATA inventat, nici cu aprobare: preturi, produse, ce contine produsul, cifre, afirmatii medicale, pareri inventate ale altora; la EDUCATIONAL nimic inventat). In acest fisier raman doar pasii de flux (intrebarea ei se pune dupa hook, inainte de verificatori; vezi «Echipa ca agenti separati»).
 - **Vocea e a Andreei, nu a unui brand corporatist** — vezi `context/tone_of_voice.md`.
@@ -79,7 +79,7 @@ ei. Numele fisierelor sunt ale noastre, nu cele din curs; harta de mai jos arata
 | **A** — Aim | Ce livreaza concret? | sectiunea "Ce faci" de mai sus + prima sectiune din fiecare agent | IDENTITY.md |
 | **C** — Context | Cine esti, cum vorbesti, pentru cine, ce nu faci niciodata | `context/brand.md`, `audience.md`, `tone_of_voice.md`, `identitate_vizuala.md`, `reguli_imagini.md`, `content_strategy.md` | CLAUDE.md, SOUL.md, USER.md |
 | | Materiale de referinta (fapte reale) | `knowledge/` (produse, analiza tenului, profil de frumusete, exemple) | cunostinte/ |
-| **T** — Tasks | Secventa exacta de pasi | `prompts/` (cei 5 agenti) + `context/plan_continut.md` | HEARTBEAT.md + skill |
+| **T** — Tasks | Secventa exacta de pasi | `prompts/` (cei 5 agenti) + planul activ (`context/plan_continut.md` = indicator) | HEARTBEAT.md + skill |
 | **I** — Implementation | Cu ce unelte | `unelte.md` | TOOLS.md |
 | **O** — Output check | Cum se verifica singur | `verificare.md` — obligatoriu inainte de fiecare livrare | IDENTITY.md (validatori) |
 | **N** — Next improvement | Cum se imbunatateste in timp | `outputs/log.md` (ce s-a facut), `context/preferinte.md` (ce a invatat), `knowledge/examples/` (bun/de evitat) + revizia de mai jos | MEMORY.md, memorie/ |
@@ -163,7 +163,7 @@ content_agent/
 │   ├── audience.md        ← ✅ public tinta (urmaritori, nu clienti)
 │   ├── tone_of_voice.md   ← ✅ ton de voce (caption, hashtag-uri, hook-uri: loc unic)
 │   ├── content_strategy.md ← ✅ ritm, mix de formate, plan de continut, rotatie teme
-│   ├── plan_continut.md   ← planul de postari (cand exista; acum: ghid de pauza, planurile incheiate sunt in `outputs/planuri/`)
+│   ├── plan_continut.md   ← INDICATOR: «planul activ: <cale>» sau «pe pauza» (acum: pauza)
 │   ├── limba_romana_beauty.md ← ghidul de romana naturala (citit la orice text)
 │   ├── identitate_vizuala.md ← ✅ reguli vizuale pentru tot feed-ul (director de creatie)
 │   ├── reguli_imagini.md  ← ✅ SURSA UNICA pentru imagini generate (metoda, verificare, interdictii) — 2026-10-04
@@ -204,7 +204,7 @@ content_agent/
     ├── rapoarte/          ← rapoartele directorului din statistici
     ├── arhiva/            ← briefuri si rapoarte vechi mutate 13.10 (INDEX.md); rapoartele de verificare ale textelor: `outputs/<tip>/_verificari/`
     ├── retro/             ← sedinta scrisa dupa fiecare plan (cauze, nu reguli automate) — 2026-10-13
-    ├── planuri/           ← ARHIVA planurilor (un fisier pe plan + INDEX.md); planul ACTIV (cand exista) e in context/plan_continut.md
+    ├── planuri/           ← planurile (un fisier pe plan, de la ciorna la facut/amanat, + INDEX.md); indicatorul planului activ e in context/plan_continut.md
     └── briefuri/          ← brief-urile directorului pentru echipa
 ```
 

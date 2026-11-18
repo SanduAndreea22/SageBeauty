@@ -207,7 +207,7 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 
 - [ ] **`auditor-copywriting`, Partea B (controlul de reguli), ruleaza inainte ca Andreea sa vada continutul si da verdictul GATA.**
 
-- [ ] Ideea vine din `context/plan_continut.md` (planul activ aprobat, cât timp nu e pe pauză; sau a dat-o Andreea explicit; sau vine din brief).
+- [ ] Ideea vine din planul activ (indicat în `context/plan_continut.md`; aprobat, cât timp nu e pe pauză; sau a dat-o Andreea explicit; sau vine din brief).
 - [ ] Dupa livrare: salvat in `outputs/`, rand in `outputs/log.md` cu **Status: draft** (+ «Sfaturi/idei spuse», 3–5 cuvinte-cheie, scrise de executant), item marcat "facut" in plan (dacă există plan activ), rubrica în rândul din log (`abordare-noua/02`).
 - [ ] **Cand se schimba o regula** (in orice fisier din `context/` sau aici), treci prin aceasta lista
       toate randurile din log cu Status **draft** si repara-le — continutul nepublicat nu ramane pe

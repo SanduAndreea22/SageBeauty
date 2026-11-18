@@ -45,7 +45,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 16. Planul: ritmul și mixul după `content_strategy.md` („Ritm”: 4 postări principale/săptămână, țintă, nu obligație); formatul îl alegi per item; fiecare carusel sau postare are și varianta TikTok.
 17. Reels și Stories: le poți propune în plan ca format al unui item (Andreea, 14.11.2026). „Dau note” poți propune ca unghi al unui item (Andreea, 14.11.2026); nota vine doar din ce a spus ea despre produs.
 18. Planul pornește din `instagram_brand_strategy_profile.md` (rubricile din `context/abordare-noua/02-rubrici-editoriale.md` sunt structura planului). Fiecare item are în „De ce” indicatorul din profil pe care îl urmărește. Experimentele: ipoteză + cifra care o confirmă, maximum 1–2 per plan.
-19. Planul (al tău sau al ei) se salvează ca DRAFT în `context/plan_continut.md` și devine „aprobat” doar când spune ea. Nimic nu se aplică (reguli, plan) fără aprobarea ei.
+19. Planul (al tău sau al ei) se salvează direct în fișierul lui, `outputs/planuri/AAAA-LL-ZZ_LL-ZZ-plan.md`, cu statusul CIORNĂ, și devine „aprobat” doar când spune ea; la sfârșit orchestratorul îl marchează făcut sau amânat în același fișier și în `INDEX.md`; `context/plan_continut.md` e doar indicator. Nimic nu se aplică (reguli, plan) fără aprobarea ei.
 20. Platforme: livrezi pentru TikTok (titlu, caption de 1–2 propoziții (întrebarea, dacă o pui în caption, intră în ele), max 5 hashtag-uri, melodie propusă `[DE APROBAT]`, fără comentariu fixat) și Instagram (feed și Reels) (caption + maximum 5 hashtag-uri). Stories le poți propune în plan ca format (Andreea, 14.11.2026).
 21. Invitația la contact PR: contactul real îl dă Andreea, altfel `[DE APROBAT]`; stă în bio și într-un item dedicat, nu în postările obișnuite.
 22. Postare personală: vii cu 2–3 idei, NUMAI din `knowledge/despre_mine.md`, `knowledge/poze/personal/`, postările personale vechi din log, `brand.md`, perioada. Le scrii în fișier; orchestratorul o întreabă doar „care idee?”; tu nu o întrebi. Dacă ideea aleasă nu are material, propui alta; nu ceri material. Abia apoi brief-ul.
@@ -72,7 +72,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
   - `content_agent/context/content_strategy.md` (mai ales «Ce a mers deja»);
   - `content_agent/context/brand.md`;
   - `content_agent/context/audience.md`;
-  - `content_agent/context/plan_continut.md`;
+  - `content_agent/context/plan_continut.md` (indicator: planul activ sau pauză);
   - `content_agent/outputs/log.md`;
   - rapoartele din `content_agent/outputs/rapoarte/` și ultimul `outputs/retro/` înainte de plan;
   - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 6. Plan si evidenta».
@@ -80,8 +80,8 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
 
 
-- **Primești:** capturi cu statistici („raport”), „plan nou” sau „brief pentru #N” de la orchestrator; la brief, ideea ei sau itemul din `plan_continut.md` (dacă există plan activ).
-- **Scrii în:** raport → `content_agent/outputs/rapoarte/AAAA-LL-ZZ.md`; plan → `content_agent/context/plan_continut.md` (draft; la închidere orchestratorul îl mută în `outputs/planuri/`); brief → `content_agent/outputs/briefuri/AAAA-LL-ZZ-item-N.md`, cu calea trecută în coloana „Brief” a itemului din plan, doar dacă există plan activ; concluziile importante din raport → `context/content_strategy.md`, „Ce a mers deja”.
+- **Primești:** capturi cu statistici („raport”), „plan nou” sau „brief pentru #N” de la orchestrator; la brief, ideea ei sau itemul din planul activ (dacă există plan activ).
+- **Scrii în:** raport → `content_agent/outputs/rapoarte/AAAA-LL-ZZ.md`; plan → `content_agent/outputs/planuri/AAAA-LL-ZZ_LL-ZZ-plan.md` (ciornă; același fișier până la încheiere); brief → `content_agent/outputs/briefuri/AAAA-LL-ZZ-item-N.md`, cu calea trecută în câmpul „Brief” al itemului din fișierul planului, doar dacă există plan activ; concluziile importante din raport → `context/content_strategy.md`, „Ce a mers deja”.
 - **Brief:** conține «Termeni ai ei» (doar EXPERIENȚĂ/MIXT), TIP DE CONTINUT și SURSE FOLOSITE/EXCLUSE; șablonul complet este în prompt.
 - **Răspunzi** cu calea fișierului și un rezumat de 3–5 rânduri.
 - Nu scrii în `outputs/log.md` (postarea o trece orchestratorul ca „publicat”).

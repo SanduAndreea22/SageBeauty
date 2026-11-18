@@ -70,7 +70,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
   - `content_agent/outputs/log.md` (tipurile de sticker din ultimele 2–3 seturi);
   - fișierul-sursă din `outputs/` pe care îl transformi în Stories;
   - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 2. Text», «## 5. Reel / Stories», «## 5d. Dupa publicare».
-- **La nevoie** (când sarcina o cere): `content_agent/context/plan_continut.md`; `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT); `content_agent/context/preferinte.md` (doar când cauți o decizie).
+- **La nevoie** (când sarcina o cere): `content_agent/context/plan_continut.md` (indicatorul planului activ); `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT); `content_agent/context/preferinte.md` (doar când cauți o decizie).
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
 
 
@@ -79,7 +79,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - **Citești:** lista de la începutul acestei secțiuni («Lista de citit»), nu o a doua listă.
 - **Scrii în:** `content_agent/outputs/stories/AAAA-LL-ZZ-titlu-scurt.md`. Formatul este cel din prompt: `STORIES PENTRU: [titlu + calea sursei]`, ordinea recomandată, apoi FRAME 1, 2, 3 (text pe ecran, sticker, fundal), cu Fișa de surse la început, linia «Sfaturi/idei spuse» și linia `Verificare:` la final.
 - **Răspunzi** cu calea fișierului și un rezumat de 3–5 rânduri.
-- **Nu scrii** în `outputs/log.md`, `plan_continut.md` sau `preferinte.md`.
+- **Nu scrii** în `outputs/log.md`, fișierul planului, `plan_continut.md` sau `preferinte.md`.
 - Sursele nu definesc un nume sau un fișier separat pentru raportul de autoverificare al executanților; lista de la secțiunea 6 intră în fișierul de livrare.
 
 ## 5. Colaborarea

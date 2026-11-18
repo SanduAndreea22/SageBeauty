@@ -24,15 +24,14 @@ Contul a fost mutat pe nisa beauty in septembrie 2026. Cifrele curente: `context
 ## Plan de continut — sursa de idei implicita
 
 **Ideile nu se mai aleg ad-hoc la fiecare cerere individuala — vin dintr-un plan aprobat de Andreea
-in avans.** Fisierul `content_agent/context/plan_continut.md` tine planul curent (status draft/aprobat
-si un tabel de itemi in ordine, cu status de facut/facut).
+in avans.** Fiecare plan are fisierul lui in `outputs/planuri/` (status ciorna/aprobat/facut/amanat si un tabel de itemi in ordine, cu status de facut/facut); `content_agent/context/plan_continut.md` indica doar planul activ sau pauza.
 
 Cand Andreea cere continut (poza/postare/carusel/reel) **fara sa dea o idee explicita**:
 
-1. Deschide `plan_continut.md`.
+1. Deschide `plan_continut.md` (indicatorul), apoi fisierul planului activ.
 2. Daca planul nu e pe pauza (`CLAUDE.md`, «Calendar/plan») si exista un plan cu status **aprobat** si cu cel putin un item **de facut** → ia **urmatorul**
    item in ordine (primul "de facut" din tabel), foloseste rubrica/formatul/tipul/ideea lui exact cum sunt
-   scrise acolo, genereaza continutul, apoi marcheaza-l "facut" in `plan_continut.md` (vezi "Dupa
+   scrise acolo, genereaza continutul, apoi marcheaza-l "facut" in fisierul planului (vezi "Dupa
    livrare" din promptul agentului respectiv).
 3. Daca planul nu exista inca, e inca **draft** (neaprobat), sau toti itemii sunt "facuti" (planul
    s-a epuizat) → **nu alege liber pe cont propriu**. Marcheaza clar in raport situatia (nu exista plan
@@ -41,7 +40,7 @@ Cand Andreea cere continut (poza/postare/carusel/reel) **fara sa dea o idee expl
    pentru aprobare si opreste-te acolo — nu genera inca postarea efectiva in acelasi raspuns.
 
 Cand Andreea cere explicit un plan ("fa-mi un plan de postari", "plan pe luna asta") — genereaza-l
-direct dupa mecanismul de mai jos, salveaza-l ca **draft** in `plan_continut.md` si arata-l pentru
+direct dupa mecanismul de mai jos, salveaza-l ca **ciorna** in fisierul lui din `outputs/planuri/` si arata-l pentru
 aprobare. Planul devine sursa de idei abia dupa ce Andreea confirma explicit ("aprob", "merge asa",
 etc.) — atunci ii schimbi statusul in **aprobat**.
 Planul il poate face si Andreea; directorul il verifica si ii da un verdict argumentat, iar planul ramane al ei pana spune «aprobat» (Andreea, 15.11).
@@ -115,7 +114,7 @@ sau daca poate fi generata liber, din cunostinte generale de beauty:
 
 ## Cum genereaza agentul un plan nou
 
-Foloseste acest mecanism doar cand generezi/reinnoiesti planul din `plan_continut.md` (nu la fiecare
+Foloseste acest mecanism doar cand generezi/reinnoiesti planul (fisierul lui din `outputs/planuri/`) (nu la fiecare
 cerere individuala de continut — vezi sectiunea de mai sus):
 
 1. Verifica `content_agent/outputs/log.md` si `outputs/idei_in_asteptare.md` (arhiva planurilor: `outputs/planuri/INDEX.md`, doar cand cauti un unghi respins) — exclude unghiurile folosite recent, ca sa nu se repete.

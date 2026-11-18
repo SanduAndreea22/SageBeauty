@@ -76,10 +76,10 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
   - `content_agent/outputs/log.md` (câmpul «Sfaturi/idei spuse» din celula «Idee centrală», ultimele 7 postări);
   - `content_agent/context/haine_folosite.md`;
   - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 2. Text», «## 4. Poza / portret», «## Imagini generate».
-- **La nevoie** (când sarcina o cere): `content_agent/context/plan_continut.md` (itemul tău, doar dacă există plan activ); `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT, dacă ideea implică un produs anume); `content_agent/context/preferinte.md` (doar când cauți o decizie); brief-ul directorului.
+- **La nevoie** (când sarcina o cere): `content_agent/context/plan_continut.md` (indicatorul planului activ, apoi itemul tău din fișierul planului, doar dacă există plan activ); `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT, dacă ideea implică un produs anume); `content_agent/context/preferinte.md` (doar când cauți o decizie); brief-ul directorului.
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
 
-- **Primești:** brieful directorului, itemul din `plan_continut.md` (doar dacă există plan activ) sau ideea dată de Andreea; `outputs/log.md`; `context/haine_folosite.md`; poza de referință a feței; după caz textul exact de pe poză de la `agent-postare`.
+- **Primești:** brieful directorului, itemul din planul activ (doar dacă există plan activ) sau ideea dată de Andreea; `outputs/log.md`; `context/haine_folosite.md`; poza de referință a feței; după caz textul exact de pe poză de la `agent-postare`.
 - **Scrii** în `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md`, cu Fișa de surse la început.
 - **Formatul livrării:** `PROMPT DE POZA (gata de copy-paste …)` și `TEXT SCURT PENTRU DESCRIERE`, apoi linia `Verificare: …` și linia «Sfaturi/idei spuse».
 - **Răspunzi** orchestratorului cu calea fișierului și un rezumat de 3–5 rânduri, plus un singur pas următor concret (nu o întrebare de fapt; Stories doar dacă sunt în plan sau le cere Andreea).

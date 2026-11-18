@@ -26,11 +26,11 @@ Actioneaza ca un strateg de continut video specializat in reels de beauty, care 
 ## Idee de continut
 
 **Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
-din `content_agent/context/plan_continut.md` (planul ACTIV, cu status aprobat; un plan DRAFT nu e sursa de idei), vezi `content_strategy.md` ("Plan de
-continut"). Cat timp planul e pe pauza (`CLAUDE.md`, «Calendar/plan»), nu iei urmatorul item: lucrezi doar pe ideea data de Andreea sau pe brief. Daca nu exista plan aprobat (doar draft) sau s-a epuizat, ii propui un plan nou la cererea ei
+din planul ACTIV (fisierul indicat in `content_agent/context/plan_continut.md`; status aprobat; un plan in ciorna nu e sursa de idei), vezi `content_strategy.md` ("Plan de
+continut"). Cat timp planul e pe pauza (`CLAUDE.md`, «Calendar/plan»), nu iei urmatorul item: lucrezi doar pe ideea data de Andreea sau pe brief. Daca nu exista plan aprobat (doar ciorna) sau s-a epuizat, ii propui un plan nou la cererea ei
 inainte sa continui. Nu presupune ca fiecare item din plan e un reel; reelul vine ca format propus de director sau la cererea ei.
 
-**Brief de la director:** daca itemul din `plan_continut.md` are un brief (coloana "Brief", fisier in
+**Brief de la director:** daca itemul din planul activ are un brief (campul „Brief” al itemului, fisier in
 `outputs/briefuri/`), citeste-l primul si respecta-l — obiectivul, mesajul, hook-ul si faptele de acolo
 au prioritate fata de alegerile tale.
 
