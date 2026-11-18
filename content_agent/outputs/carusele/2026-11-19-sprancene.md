@@ -1,4 +1,4 @@
-# Sprâncene: ceară, pudră și creion (carusel de 6 slide-uri, plan Jo 19.11, brief #Jo19, seria «X vs Y», al doilea) — DRAFT, texte scrise, imagini negenerate
+# Sprâncene: ceară, pudră și creion (carusel de 5 slide-uri, plan Jo 19.11, brief #Jo19, seria «X vs Y», al doilea) — DRAFT, texte scrise, imagini negenerate
 
 CARUSEL: Ceară, pudră și creion pentru sprâncene — MESAJ PRINCIPAL: ceara, pudra și creionul de sprâncene nu fac aceeași treabă: ceara fixează și modelează firele, pudra și creionul umplu cu culoare (pudra moale, creionul în linii fine), fiecare are o limită proprie, iar alegi după ce vrei să obții.
 
@@ -6,7 +6,7 @@ CARUSEL: Ceară, pudră și creion pentru sprâncene — MESAJ PRINCIPAL: ceara,
 **TIP: EDUCAȚIONAL** (trei TIPURI de produs pentru sprâncene; produsele ei apar doar pe imagini, ca ilustrare a tipului). Fără «eu», fără experiența, notele sau părerile ei.
 
 **SURSE FOLOSITE (rol):**
-- `outputs/briefuri/2026-11-14-item-jo19-sprancene.md`: temă, obiectiv, 6 slide-uri, locul întrebării (prima linie de caption, una singură), ce NU se reia, imagini cu produse reale (decizia ei 14.11).
+- `outputs/briefuri/2026-11-14-item-jo19-sprancene.md`: temă, obiectiv, slide-uri (brieful avea 6; slide 6, rezumatul, eliminat la 18.11 la cererea Andreei, deci 5), locul întrebării (prima linie de caption, una singură), ce NU se reia, imagini cu produse reale (decizia ei 14.11).
 - `outputs/rapoarte/2026-11-14-research-sprancene.md`: SINGURA sursă de fapte. Toate [O]/[F] cu încredere medie-scăzută (bloguri de magazin/marcă + o publicație editorială); formulate prudent («de obicei», «poate»). Folosit: ceara fixează/modelează (1A a, b), ceara transparentă de obicei (1A, nuanța), limita cerii pe sprâncene foarte rare (1A f, Zoe Report), pudra umple prin umbrire, mat/difuz, iertătoare (1B a, b, e), limita pudrei (1B g, RMS), creionul desenează linii fine, mai precis decât pudra, cere mână ușoară (1C a, c, e), limita creionului (1C g, L'Oréal), alegerea după ce vrei (secțiunea 4), pudră și creion folosite des împreună (secțiunea 2, L'Oréal/RMS).
 - `knowledge/poze/` (4 poze ABH, citite vizual): doar ce se vede pe ambalaj, ca referință pentru imagini. `outputs/log.md` (ultimele 7, «Sfaturi/idei spuse»). `outputs/carusele/2026-11-16-fond-vs-bb-cc.md` (model de format). `context/hashtaguri.md`.
 
@@ -18,14 +18,14 @@ CARUSEL: Ceară, pudră și creion pentru sprâncene — MESAJ PRINCIPAL: ceara,
 
 ## Ce am schimbat față de plan/brief, și de ce
 1. **Titlul din plan («ceară, pudră sau creion», «alegi una dintre trei») NU e susținut pentru ceară** (research §2, §7: ceara e strat de fixare, nu alternativă la umplere; pudra și creionul sunt alternative sau se combină). Promisiunea devine: **«ce face fiecare» + «alegi după ce vrei să obții»** (formă / umplere / linie), păstrând subiectul și cele trei produse.
-2. **Nu folosesc «vs»** (ar sugera trei alternative); linia mică de pe copertă: «Ceară, pudră, creion: ce face fiecare pentru sprâncene». Titlurile slide-urilor spun «ce face și care e limita» (cuvintele-fir: **ce face / limita**, la 2–4 și 6).
+2. **Nu folosesc «vs»** (ar sugera trei alternative); linia mică de pe copertă: «Ceară, pudră, creion: ce face fiecare pentru sprâncene». Titlurile slide-urilor spun «ce face și care e limita» (cuvintele-fir: **ce face / limita**, la 2–4).
 3. **Fără hook «Mit contrazis»** (research §5: [LIPSĂ]). Hook-ul propus (H2) se sprijină pe ce confirmă sursele: două produse umplu, ceara fixează.
 4. **Nicio ordine de aplicare** și nicio afirmație «ceara nu dă culoare»: scriu «de obicei e transparentă, deci nu adaugă culoare» (există și ceară colorată).
 5. **Limita cerii:** nu «nu umple spații» ca fapt de ceară (la gel, nu la ceară, [H]); folosesc doar ce spune Zoe Report: de obicei, pe sprâncene foarte rare ceara singură nu ajunge; golurile se completează cu pudră sau creion (sursă unică, medie-scăzută; «de obicei» pus la începutul propoziției, aviz `verificator-fapte`).
 
 ## Nerepetare (comparat pe IDEI cu ultimele 7 din log: Avant 10.11, Setting vs fixing 12.11, Rutina de dimineață 14.11, ChatGPT 15.11, Fond vs BB/CC 16.11, Merită banii 17.11, Studio PAWPAW 18.11; plus postarea din 27.09)
 - Sprâncenele nu apar în ultimele 7. 27.09 = rutina în 3 pași, ordinea ceară → pudră → creion, creionul ocazional: aici NU apare nicio ordine, nicio rutină, nicio frecvență de folosire a ei (doar faptul general că pudra și creionul se folosesc des împreună, slide 5, fapt cu sursă); alt unghi (ce face fiecare tip și limita lui).
-- «Citește eticheta»/nume vs etichetă (12.11): absent. Ambalaj vs efect (17.11): absent. Acoperire, corecția culorii (16.11): absent. «Rolurile sunt diferite, nu trebuie să alegi» ca încheiere (28.10, 27.10): nu o folosesc ca încheiere; ultimul slide încheie cu «alegi după efectul pe care îl vrei: formă, umplere moale sau umplere cu linii fine». O singură linie de fapt pe slide 5 («Pudra și creionul se folosesc des și împreună») rămâne în afara încheierii; declarată la riscuri.
+- «Citește eticheta»/nume vs etichetă (12.11): absent. Ambalaj vs efect (17.11): absent. Acoperire, corecția culorii (16.11): absent. «Rolurile sunt diferite, nu trebuie să alegi» ca încheiere (28.10, 27.10): nu o folosesc ca încheiere; ultimul slide (5) este alegerea pe efect: formă, umplere moale sau umplere cu linii fine. O singură linie de fapt pe slide 5 («Pudra și creionul se folosesc des și împreună») este acum ultimul rând al ultimului slide; declarată la riscuri.
 - «Alegi după efect și accepți dezavantajul» exact ca la 16.11: aici alegerea pornește de la ce vrei pe sprânceană (formă / umplere / linie) și NU cere «vezi dacă îți convine limita».
 - Smulgere, pensetă, foliculi, creștere, nuanță, periere: absente.
 - Tipuri de hook: ultimele 2 din log = Contraintuitiv (Fond vs BB/CC 16.11) și alegere simplă (Merită banii 17.11); variantele de mai jos sunt de alte tipuri.
@@ -55,8 +55,8 @@ Fără mit, fără «Înainte să faci X, citește asta» (09.11), fără mărci
 
 Pe copertă: **H2** (recomandare; alege directorul, se schimbă doar rândul mare).
 
-## Texte pe imagini (6 slide-uri)
-Sensul fiecărei propoziții, înainte de frază: (2) ceara modelează și fixează firele existente, de obicei fără culoare, flexibilă; de obicei, singură nu ajunge pe sprâncene foarte rare; (3) pudra umple cu culoare, moale și mat, se corectează ușor; nu face fire individuale; (4) creionul umple cu linii fine, mai precis decât pudra; trebuie aplicat ușor, altfel iese dur; (5) ce vrei → ce produs; pudra și creionul se combină des; (6) recapitulare, un rând pe produs, plus concluzia.
+## Texte pe imagini (5 slide-uri)
+Sensul fiecărei propoziții, înainte de frază: (2) ceara modelează și fixează firele existente, de obicei fără culoare, flexibilă; de obicei, singură nu ajunge pe sprâncene foarte rare; (3) pudra umple cu culoare, moale și mat, se corectează ușor; nu face fire individuale; (4) creionul umple cu linii fine, mai precis decât pudra; trebuie aplicat ușor, altfel iese dur; (5) ce vrei → ce produs; pudra și creionul se combină des.
 
 1. **Copertă (generată, fără față; cele trei produse împreună).** Text mare: «Dintre ceară, pudră și creion, de obicei doar două îți umplu sprâncenele.» Subtitlu (mai mic, terracotta): «Ceară, pudră, creion: ce face fiecare pentru sprâncene» — poziție: treimea de sus, aliniat la stânga.
 2. **Titlu:** «Ceara de sprâncene: ce face și care e limita ei» **Text:** «Ceara de sprâncene fixează și modelează firele pe care le ai, periate în sus. De obicei e transparentă, deci nu adaugă culoare. Firele rămân flexibile, așa că le mai poți aranja.» / «Limita ei: de obicei, pe sprâncene foarte rare nu ajunge singură; golurile se completează cu pudră sau creion.» — poziție: jumătatea de sus.
