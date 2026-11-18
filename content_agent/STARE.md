@@ -30,6 +30,9 @@ Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md
 ## Ordinea fluxului (Andreea, 18.11; de adus în reguli)
 - Hook-uri propuse → director alege → executantul scrie → verificări; sugestiile verificărilor se aplică în buclă, iar agentul care le-a dat reverifică. Textele de regulă (`CLAUDE.md`, `orchestrator.md` pct. 2/3c, prompturile carusel/postare, fișele) încă spun «text cu 5 hook-uri, apoi directorul alege»: de aliniat prin protocol (text exact, aprobarea ei).
 
+## Rapoarte de verificare scrise de agenți (observat 18.11)
+- `verificator-fapte` și `auditor-copywriting` au spus că instrucțiunile cu care rulează le interzic scrierea rapoartelor în fișier, deși fișele lor și `orchestrator.md` cer `_verificari/<conținut>.<verificator>.md`. `verificator-fapte` a scris la a doua cerere; `auditor-copywriting` a refuzat, iar orchestratorul a salvat o transcriere. De clarificat la auditul de reguli: cine scrie rapoartele (agentul, cum cer fișele, sau orchestratorul ca transcriere).
+
 ## Așteaptă de la Andreea
 - Aprobarea textelor pe fiecare raport de verificare finală (părțile 2 și 3). Copiile rămase de la comparații au fost corectate în partea 1.
 - Părerile ei și nuanțele pentru produsele din «noile iubiri» marcate `[DE CONFIRMAT]` (Merit, compactul cu «R», cushion-ul YSL, cele 5 Rare Beauty).
