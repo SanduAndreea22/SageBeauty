@@ -191,4 +191,15 @@ Sfaturi/idei spuse: ceara fixează și modelează firele (de obicei fără culoa
 6. Fraza de trimitere TikTok = varianta A, decisă de agenți: scos `[DE APROBAT]` și variantele B și C. Sunet: `[DE APROBAT]` → `[DE VERIFICAT ÎN APLICAȚIE]` (propunerea directorului), în secțiunea TikTok, la Riscul 8 și în lista de reguli (GRESELI 5, regula 30).
 7. În `…-PENTRU-ANDREEA.md`: aceleași schimbări 1–6; scoase blocul «Sugestii opționale», variantele B/C și cererile către ea pe text/frază; rămân pentru ea: sunetul în aplicație, imaginile, postarea.
 
+## Rânduri schimbate la 18.11, runda 2 (reparațiile din auditul final `auditor-copywriting` + cele 4 sugestii editoriale; nimic altceva)
+1. Titlu TikTok: «Ceara fixează, pudra și creionul umplu 🤎» (≈40 de caractere; în fișierul principal și în PENTRU-ANDREEA).
+2. Fișa de surse: adăugat `RUBRICA: 03 Beauty Face-Off (propusă de executant; directorul o poate corecta)`.
+3. `…-PENTRU-ANDREEA.md`, rd. 3: scos «auditor-copywriting: GATA»; scris că reparațiile din auditul final sunt aplicate și auditorul reverifică.
+4. Slide 3, text: «Pudra de sprâncene umple sprânceana cu culoare, ca o umbră fină: efectul e moale, mat, fără contur precis.» (în ambele fișiere, în textul slide-ului și în promptul imaginii 3; lista de litere a imaginii 3: + umbră (ă), fină (ă), fără (ă)).
+5. Slide 5, rândul 2: «Vrei o umplere moale, cu aspect pudrat? Pudra de sprâncene.» (scos «pe o zonă mai largă»; în ambele fișiere, în textul slide-ului și în promptul imaginii 5; lista de litere a imaginii 5: scoase zonă (ă), largă (ă)).
+6. Slide 6, rândul 2: «Pudra: umple cu un efect moale, prin umbrire. Limita: nu imită firele individuale.» (în ambele fișiere, în textul slide-ului și în promptul imaginii 6).
+7. Caption IG și prima propoziție din caption-ul TikTok: «Dacă ai putea păstra un singur produs de sprâncene, pe care l-ai alege: ceara, pudra sau creionul? 🤎» (în ambele fișiere).
+8. Neschimbate intenționat: alt textele (nu repetă formulările schimbate), argumentul, Testul argument, «Sfaturi/idei spuse», tabelul «Rolul fiecărei informații» (citează sursa, nu textul slide-ului). Lista «Rânduri schimbate la 18.11» de mai sus rămâne ca istoric al rundei 1.
+Stare: reparații aplicate; urmează reverificarea de către `auditor-copywriting` (o singură dată).
+
 **Memento:** verifică dacă descrierea a apărut pe fiecare platformă după postare. Citiri: 24h = Vi 20, 48h = Sa 21 după ora postării (prag TikTok ≥3 salvări ȘI ≥2 distribuiri, ≥7 s/viz.; Instagram doar notat).

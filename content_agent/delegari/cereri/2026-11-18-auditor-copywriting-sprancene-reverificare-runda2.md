@@ -1,0 +1,5 @@
+# Cerere către auditor-copywriting (Andreea, 18.11.2026)
+
+Cererea ei, cuvânt cu cuvânt: «Inclusiv sugestiile se aplică de la verificările!!» și «Pai pornește agentii. Ia cauta ca avem cum lucrați»
+
+Sarcina pentru `auditor-copywriting`: reverificare (rulare NOUĂ, Partea A orbă din nou, Partea B pe tot fișierul) a caruselului Jo 19.11 «Ceară, pudră, creion» (TIP: EDUCAȚIONAL), după ce `agent-carusel` a aplicat reparațiile și sugestiile din raportul tău (`outputs/carusele/_verificari/2026-11-19-sprancene.audit-copywriting.md`: titlul TikTok, linia RUBRICA, mesajul către Andreea, cele 4 sugestii editoriale). Partea A: DOAR `outputs/carusele/_verificari/2026-11-19-sprancene.ecrane.md` (regenerat, runda 2). Partea B: `outputs/carusele/2026-11-19-sprancene.md`, `…-PENTRU-ANDREEA.md` (mesajul către Andreea: sunet de verificat în aplicație, 6 imagini de generat, postare Jo 19.11 14–16; fără «GATA» până la verdictul tău) și `_verificari/2026-11-19-sprancene.fapte.md`. Raportul îl dai complet în răspuns (orchestratorul îl salvează în `…audit-copywriting.md`).
