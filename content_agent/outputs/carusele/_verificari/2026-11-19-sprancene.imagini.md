@@ -18,3 +18,7 @@ Notă de nuanță (slide 3): nuanțele din imagine sunt puțin mai calde și mai
 - **Slide 2:** confirmat pe decupaj: «pudră» are ă; «cu», «sau», «creion» corecte. Restul literelor de la slide 2 văzute doar pe imaginea întreagă; verdict pe slide-ul întreg nedat.
 - **Slide 4:** DE REFĂCUT — RETUȘ POSIBIL, cu rezervă: toți cei 6 «ș» (titlu «ce face și»; P1 «firelor, și»; P2 «ușor», «apeși», «ieși», «dură și») au semnul de sub literă care pare atașat (sedilă), nu virgulă; la 4x diferența e fină, agentul cere decupaj 8x înainte de retuș. Alte litere slide 4 corecte (â, ă, î).
 - Scris mic: neverificat în această rundă. Fața ei: nu apare. BLOCANT: nu.
+
+## Runda 4 (decupaje 8x slide 4) — transcriere, 18.11.2026
+- Slide 4: **DE REFĂCUT — RETUȘ POSIBIL**, dar DOAR «ș» din titlu («ce face și») are sedilă prinsă de literă (cârlig gros lipit de S). Celelalte 5 «ș» (P1 «și»; «ușor», «apeși», «ieși», P2 «și») = virgulă detașată: **corecte**. Decupajul `…p2-iesi…` a ieșit pe alt loc (arăta «re, lin»); «ieși» l-a văzut în `…p2-si-a…` (virgulă detașată). Produsul față de poza reală, celelalte litere și scrisul mic: NEVERIFICAT în runda asta (cerere limitată la «ș»; rămân valabile rundele 2–3).
+- Retuș cerut: semnul de sub «ș» din titlu → virgulă detașată, culoarea titlului; apoi rulare nouă pe decupajul 8x al titlului.

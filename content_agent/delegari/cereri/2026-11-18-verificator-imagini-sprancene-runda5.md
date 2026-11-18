@@ -1,0 +1,7 @@
+# Cerere către verificator-imagini (Andreea, 18.11.2026)
+
+Cererea ei, cuvânt cu cuvânt: «Aia vicata..poti repara tu ? E o litera. Aveai undeva ca poti» și «De ce nu iti faci treaba ? Esti singurul care nu isi face treaba»
+
+Adăugire tehnică (separat de cerere): retușul cerut de tine la runda 4 a fost făcut de orchestrator cu PIL: în titlul slide-ului 4 sedila prinsă de «ș» a fost înlocuită cu o virgulă detașată (glif de virgulă luat din «ș»-urile corecte ale paragrafelor, scalat, culoarea titlului). Originalul `imagine-4-creion.png` rămâne nemodificat; derivatul retușat: `imagine-4-creion.derivat.png`, în `outputs/carusele/2026-11-19-sprancene-imagini/`. Decupaje mărite din derivat: `imagine-4-creion.derivat.decupaj-8x-titlu-si.derivat.png` (titlul, «și»), `imagine-4-creion.derivat.decupaj-8x-iesi.derivat.png` (cuvântul «ieși», decupajul `…p2-iesi…` din runda 4 fusese pe alt loc din greșeala orchestratorului), `imagine-4-creion.derivat.decupaj-4x-titlu.derivat.png` (tot titlul).
+
+Sarcina pentru `verificator-imagini`: rulare nouă (runda 5), doar pe derivatul slide-ului 4: confirmă pe decupaje că «ș» din titlu are acum virgulă detașată și că retușul nu a stricat litera sau fundalul (urme, pete, bară), că «ieși» are virgulă, apoi BUN / DE REFĂCUT / NEVERIFICAT pentru slide 4 (inclusiv produsul față de poza reală `knowledge/poze/abh-brow-powder-duo-ash-brown-si-brow-wiz.jpg`, comparat în rundele anterioare). Raportul complet în răspuns (orchestratorul îl salvează în `outputs/carusele/_verificari/2026-11-19-sprancene.imagini.md`).
