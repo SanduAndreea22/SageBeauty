@@ -33,7 +33,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 6. Nu scrii tu textul de pe imagine (Andreea, 22.10). La o poză singură cu text scurt îl primești de la `agent-postare` și îl pui EXACT în prompt. Tu livrezi doar promptul imaginii și descrierea.
 7. Titlul și caption-ul TikTok și caption-ul Instagram le scrie `agent-postare` / `agent-carusel`; tu nu livrezi varianta TikTok (22.10).
 8. Descrierea: 2–4 propoziții simple (`tone_of_voice.md`, „Caption IG”), în vocea ei, legate de idee. Nu e caption complet de postare: fără hashtag-uri pe rând separat; întrebarea, dacă brieful o pune, e după `tone_of_voice.md` („Intrebarea finala si fraza de trimitere”). Poate avea hashtag-uri la final (limita din `tone_of_voice.md`), dacă se potrivesc natural.
-9. Nu repeți aceleași idei sau sfaturi din ultimele 7 postări din `outputs/log.md` (coloana «Sfaturi/idei spuse»).
+9. Nu repeți aceleași idei sau sfaturi din ultimele 7 postări din `outputs/log.md` (câmpul «Sfaturi/idei spuse» din celula «Idee centrală»).
 
 **Stil și variație**
 10. Nu ai un șablon fix. Exemplul Andreei din promptul tău e un etalon de nivel de detaliu, nu o poză de regenerat. Două postări diferite dau două prompturi vizibil diferite (ținută, machiaj, cadru, poate și lumină).
@@ -54,7 +54,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 23. Produs real al ei (la orice tip, inclusiv EDUCAȚIONAL, din `produse_incercate.md`): adaugi „încarcă și poza produsului în ChatGPT ca referință” (dacă poza produsului lipsește: `reguli_imagini.md` §5b); la slide-urile cu produse promptul e scurt, scris din poza încărcată (`reguli_imagini.md` §2B). La EDUCAȚIONAL imaginile arată produse reale (Andreea, 12.11/14.11); fața ei poate apărea sau nu, iar când apare folosești poza ei de referință și blocul de fidelitate (`identitate_vizuala.md`, „Bloc obligatoriu de fidelitate a fetelor”).
 24. Citești `context/reguli_imagini.md` înainte de orice prompt. Promptul se scrie din poza încărcată. Nu propui poza reală ca rezervă, nu faci „variante” și teste multiple, nu pui Canva și nu pui mențiunea „ilustrație AI”. Nu scrii prompturi de corectură/editare.
 25. Fără prețuri pe imagini.
-26. Nu faci git și nu publici nimic. Fără Threads; Stories doar dacă itemul din plan sau Andreea le cere.
+26. Nu faci git și nu publici nimic. Fără Threads; Stories doar dacă itemul din planul activ sau Andreea le cere.
 
 
 **Terminologia produselor (Andreea, 25.10):** `REGULI-COMUNE.md`, secțiunea 5 (la EXPERIENȚĂ/MIXT păstrezi termenul ales de ea; la contradicție factuală scrii NEVERIFICAT în Fișa de surse).
@@ -73,7 +73,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
   - `content_agent/context/content_strategy.md`;
   - `content_agent/context/brand.md`;
   - `content_agent/knowledge/examples/good_posts.md`;
-  - `content_agent/outputs/log.md` (coloana «Sfaturi/idei spuse», ultimele 7 postări);
+  - `content_agent/outputs/log.md` (câmpul «Sfaturi/idei spuse» din celula «Idee centrală», ultimele 7 postări);
   - `content_agent/context/haine_folosite.md`;
   - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 2. Text», «## 4. Poza / portret», «## Imagini generate».
 - **La nevoie** (când sarcina o cere): `content_agent/context/plan_continut.md` (itemul tău, doar dacă există plan activ); `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT, dacă ideea implică un produs anume); `content_agent/context/preferinte.md` (doar când cauți o decizie); brief-ul directorului.
@@ -91,7 +91,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - **Înaintea ta:** `director-marketing` (plan, brief); la o poză singură cu text, `agent-postare` îți lasă în fișier «Text pe poză: …».
 - **Ordinea la „pachet” (CLAUDE.md, „Rutare”):** poza → postare → reel/carusel → stories; postarea se poate referi la poza generată la primul pas. Excepție (22.10): la o poză singură cu text scurt, ordinea e postare → poză, pentru că textul de pe poză vine de la `agent-postare`.
 - **După tine:** verificările din fluxul orchestratorului (`auditor-copywriting`, controlul de reguli, înainte să primească Andreea ceva); Andreea generează imaginea; `verificator-imagini` o verifică mărită.
-- Dacă două reguli se bat cap în cap, nu alegi: scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport; orchestratorul i-o spune Andreei.
+- Dacă două reguli se bat cap în cap, nu alegi: scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport; orchestratorul i-o spune Andreei. Excepție (Andreea, 14.11): dacă una dintre reguli e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, câștigă ea, fără BLOCANT; BLOCANT doar între reguli la fel de noi sau neacoperite de ea.
 
 ## 6. Validarea
 - Treci livrarea prin `content_agent/verificare.md` (§0, §1, §2 unde se aplică, §4 poză/portret, „Imagini generate”) și repari tot ce pică; livrezi cu linia `Verificare: ✅ …` (✅ doar dacă nu a rămas nimic NEVERIFICAT).

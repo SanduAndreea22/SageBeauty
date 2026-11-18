@@ -28,8 +28,7 @@
 
 ## Pielea și trăsăturile mele
 
-- **Ten mixt (variază între uscat, gras și sensibil).** Detaliile analizei cu aparatul Focuskin (sept. 2025) sunt în `knowledge/analiza_ten.md`. Machiajul nu ține mult.
-  medie de 190 și hidratare 17 față de un optim de 25. Machiajul nu ține mult. → `knowledge/analiza_ten.md`
+- **Ten mixt (variază între uscat, gras și sensibil).** Analiza cu aparatul Focuskin (sept. 2025) a măsurat sebum 432 față de o medie de 190 și hidratare 17 față de un optim de 25 (detalii: `knowledge/analiza_ten.md`). Machiajul nu ține mult.
 - **Poza mea de referință pentru față:** `knowledge/poze/andreea-referinta-fata.jpg` (păr blond, lung, ondulat; ochi albaștri).
 - **Ochi albaștri, ochi căzuți, fața rotundă, buze pline.** → `knowledge/profil_frumusete.md` (Makeup DNA, AI)
 - **Culori:** două AI-uri, două păreri. Makeup DNA recomandă nuanțe calde (piersică, bronz), iar analiza

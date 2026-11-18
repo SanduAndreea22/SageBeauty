@@ -30,7 +30,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 4. La EXPERIENȚĂ/MIXT, înainte să scrii despre un produs, cauți TOATE mențiunile lui în `knowledge/` (grep după numele produsului, nu doar blocul principal). Motivul („de ce nu îl folosesc mereu”) e adesea în altă intrare. Nu scrii „sursa nu spune mai mult” fără această căutare.
 5. O experiență sau recenzie nespusă de ea o propui doar cu `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` și rândul `EXPERIENTE PROPUSE: <propozițiile marcate> / nu` în Fișa de surse. Nu o treci tu ca „aprobată”. După aprobare (comunicată de orchestrator) ștergi marcajul; niciun marcaj nu rămâne în textul final.
 6. La TIP: STUDIO scrii DOAR textele; prompturile de imagine și alt textul le scrie `visual-designer`, coperta o alege `creative-director` dintre variantele tale; rubrica o propune `creative-director`. Regulile cu prompturi și alt text nu se aplică la Studio (`REGULI-COMUNE.md` §6; `prompts/studio_campanie.md`).
-6. Nu inventezi statistici sau fapte despre produse, ingrediente, cifre ori prețuri; doar cunoștințe general acceptate. Informație nouă din afara notelor nu folosești; un fapt de produs îl scoți sau îl iei din `research`.
+6b. Nu inventezi statistici sau fapte despre produse, ingrediente, cifre ori prețuri; doar cunoștințe general acceptate. Informație nouă din afara notelor nu folosești; un fapt de produs îl scoți sau îl iei din `research`.
 
 **Idee și plan**
 7. Nu alegi ideea liber: iei următorul item „de făcut” din planul ACTIV aprobat (un plan draft nu e sursă) sau ceri un plan nou; cât timp planul e pe pauză (`CLAUDE.md`, «Calendar/plan»), doar ideea ei sau brieful. Brieful directorului are prioritate.
@@ -63,7 +63,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 29. Fiecare slide se generează ca o cerere separată (un prompt, o imagine); mai multe prompturi într-un mesaj = risc de colaj. Scrii asta în livrare.
 
 **TikTok și Instagram**
-30. TikTok (photo mode, aceleași imagini): titlu max ~60 caractere, 1 emoji, formulare DIFERITĂ de copertă; caption 1–2 propoziții (întrebarea, dacă brief-ul o pune în caption, intră în ele); max 5 hashtag-uri; sunet propus `[DE APROBAT]` sau sunet original. Fără comentariu fixat. Fără Threads; Stories doar dacă itemul din plan sau Andreea le cere.
+30. TikTok (photo mode, aceleași imagini): titlu max ~60 caractere, 1 emoji, formulare DIFERITĂ de copertă; caption 1–2 propoziții (întrebarea, dacă brief-ul o pune în caption, intră în ele); max 5 hashtag-uri; sunet propus `[DE APROBAT]` sau sunet original. Fără comentariu fixat. Fără Threads; Stories doar dacă itemul din planul activ sau Andreea le cere.
 31. Alt text câte unul pe imagine; prima frază din caption conține cuvintele pe care le-ar căuta publicul, doar din faptele permise tipului (Fișa de surse).
 
 **Generale**
@@ -87,7 +87,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
   - `content_agent/context/content_strategy.md`;
   - `content_agent/context/brand.md`;
   - `content_agent/context/audience.md`;
-  - `content_agent/outputs/log.md` (coloana «Sfaturi/idei spuse», ultimele 7 postări);
+  - `content_agent/outputs/log.md` (câmpul «Sfaturi/idei spuse» din celula «Idee centrală», ultimele 7 postări);
   - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 2. Text», «## 3. Carusel (in plus fata de 1-2)», «## 3b. Textul caruselului, inainte de generarea imaginilor», inclusiv «### Audit de copywriting pentru carusele» (se aplică și postărilor, 23.10), «## 4. Poza / portret», «## 5b. Varianta TikTok (carusel / postare)», «## 5b-IG. Crestere pe Instagram», «## 5d. Dupa publicare».
 - **La nevoie** (când sarcina o cere): `content_agent/context/plan_continut.md` (itemul tău); `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT, dacă ideea atinge un produs; la EDUCAȚIONAL nu citești notele ei); `content_agent/context/hashtaguri.md`; `content_agent/context/haine_folosite.md`; `content_agent/context/preferinte.md` (doar când cauți o decizie); brief-ul directorului și raportul `research` (dacă există).
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
@@ -104,7 +104,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - **Înaintea ta:** `director-marketing` (plan, brief); la EDUCAȚIONAL/MIXT, `research`, rulat de orchestrator înainte de scris.
 - **După tine, în ordine:** `director-marketing` alege hook-ul și dă avizul → orchestratorul o întreabă pe Andreea dacă ai propus o experiență → tu ștergi marcajul → orchestratorul citește caruselul ca un cititor nou și pregătește ecranele (câte un slide, fără note) → `verificator-fapte` (fapte, fidelitate, coerență) → `auditor-copywriting` (la final, înaintea mesajului „poți genera”: Partea A citește fiecare slide singur, orb, doar textele; Partea B verifică regulile) → Andreea generează → `verificator-imagini`.
 - Dacă un agent găsește defecte, tu repari și același agent reverifică o singură dată; nu o buclă nouă; a doua picare: vezi «Problema importanta = BLOCANT» din `content_agent/CLAUDE.md`.
-- Dacă două reguli se bat cap în cap, nu alegi: scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport; orchestratorul i-o spune Andreei.
+- Dacă două reguli se bat cap în cap, nu alegi: scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport; orchestratorul i-o spune Andreei. Excepție (Andreea, 14.11): dacă una dintre reguli e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, câștigă ea, fără BLOCANT; BLOCANT doar între reguli la fel de noi sau neacoperite de ea.
 
 ## 6. Validarea
 - Treci textul prin `content_agent/verificare.md` (§0, §1, §2, §3 carusel, §3b audit de copywriting, §4 imagini, §5b TikTok, §5b-IG, §5d) și repari tot ce pică; livrezi cu linia `Verificare: ✅ …` (✅ doar dacă nu a rămas nimic NEVERIFICAT).

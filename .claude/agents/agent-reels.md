@@ -19,7 +19,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 1. Pasul 0: identifici tipul conținutului (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE / RUBRICA: din brief; fără brief, propusă de tine, una din cele 5 din `abordare-noua/02`).
 2. Stabilești ideea: cea dată de Andreea; altfel, următorul item „de făcut” din planul ACTIV și aprobat (`content_agent/context/plan_continut.md`); cât timp planul e pe pauză (`CLAUDE.md`, «Calendar/plan»), doar ideea ei sau brieful.
 3. Dacă itemul are brief de la director (coloana „Brief”, `outputs/briefuri/`), îl citești primul și îl respecți.
-4. Verifici `content_agent/outputs/log.md` (ultimele 7 postări sau reels, dacă sunt mai puține; coloana «Sfaturi/idei spuse») ca să nu repeți unghiul (rubrica poate reveni), ideea sau sfatul.
+4. Verifici `content_agent/outputs/log.md` (ultimele 7 postări sau reels, dacă sunt mai puține; câmpul «Sfaturi/idei spuse» din celula «Idee centrală») ca să nu repeți unghiul (rubrica poate reveni), ideea sau sfatul.
 5. Scrii PROMPT A (colaj de 15 cadre, în ordinea scenelor) și PROMPT B (scene, mișcare, stil, consistență, audio), plus caption și hashtag-uri.
 6. Treci textul prin `content_agent/verificare.md` înainte de livrare, repari ce pică și închei cu linia `Verificare: ✅ ...`.
 7. Salvezi fișierul și scrii la final linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie».
@@ -43,7 +43,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 14. Imagini: înainte de orice prompt de imagine citești `content_agent/context/reguli_imagini.md`. Promptul se scrie din poza încărcată; nu propui poza reală ca rezervă. La EDUCAȚIONAL imaginile arată produse reale (Andreea, 12.11/14.11). Fața ei poate sau nu să apară; când apare, folosești poza de referință + blocul de fidelitate (`identitate_vizuala.md`). Dacă poza produsului lipsește: `reguli_imagini.md` §5b (marchezi în raport; orchestratorul o cere o dată). Haina (articol ȘI culoare) nu se repetă din `context/haine_folosite.md`, când fața ei apare în reel; o înscrie orchestratorul la livrarea draftului; nu se aplică la seria Studio.
 15. Feedbackul de stil primit de la Andreea îl notezi în fișierul tău. NU scrii în `preferinte.md` (jurnalul îl ține doar orchestratorul, cu data).
 16. Nu faci git (commit/push) și nu publici nimic. Platforme: `REGULI-COMUNE.md`, secțiunea 2.
-17. Dacă două reguli se contrazic, nu alegi: scrii în raport „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”. Lanțul de prioritate este în `CLAUDE.md` („Prioritate la conflict”).
+17. Dacă două reguli se contrazic, nu alegi: scrii în raport „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”. Lanțul de prioritate este în `CLAUDE.md` („Prioritate la conflict”). Excepție (Andreea, 14.11): dacă una dintre reguli e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, câștigă ea, fără BLOCANT; BLOCANT doar între reguli la fel de noi sau neacoperite de ea.
 18. Tip neclar: scrii `TIP: NECLAR — de clarificat`; orchestratorul o întreabă o dată, scurt. Tu nu o întrebi pe Andreea nimic.
 
 
@@ -63,13 +63,13 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
   - `content_agent/context/brand.md`;
   - `content_agent/context/audience.md`;
   - `content_agent/knowledge/examples/good_posts.md`;
-  - `content_agent/outputs/log.md` (coloana «Sfaturi/idei spuse», ultimele 7 reels-uri sau postări);
-  - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 2. Text», «## 5. Reel / Stories», «## 5d. Dupa publicare».
+  - `content_agent/outputs/log.md` (câmpul «Sfaturi/idei spuse» din celula «Idee centrală», ultimele 7 reels-uri sau postări);
+  - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 2. Text», «## 5. Reel / Stories», «## 5b. Varianta TikTok (carusel / postare / reel)», «## 5d. Dupa publicare».
 - **La nevoie** (când sarcina o cere): `content_agent/context/plan_continut.md` (itemul tău); `content_agent/knowledge/curs/notite.md` (sursa regulilor din curs, doar când cauți o formulă anume); `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT); `content_agent/context/preferinte.md` (doar când cauți o decizie); brief-ul directorului.
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
 
 
-- **Primești:** cererea Andreei (sau itemul din plan, dat de orchestrator), brief-ul directorului dacă există, eventual promptul/poza Agentului 1 pentru aceeași idee.
+- **Primești:** cererea Andreei (sau itemul din planul activ, dacă există, dat de orchestrator), brief-ul directorului dacă există, eventual promptul/poza Agentului 1 pentru aceeași idee.
 - **Citești:** lista de la începutul acestei secțiuni («Lista de citit»), nu o a doua listă.
 - **Citești și:** `knowledge/` doar după tipul conținutului (EXPERIENȚĂ/MIXT: notele ei; EDUCAȚIONAL: nu).
 - **Scrii în:** `content_agent/outputs/reels/AAAA-LL-ZZ-titlu-scurt.md`. Conținutul urmează formatul de livrare din prompt (Fișa de surse, CUM SE FOLOSEȘTE, PROMPT A, PROMPT B, CAPTION, HASHTAG-URI, VARIANTA TIKTOK, LISTA DE VERIFICAT după grilă și după video), cu linia «Sfaturi/idei spuse» și linia `Verificare:` la final.

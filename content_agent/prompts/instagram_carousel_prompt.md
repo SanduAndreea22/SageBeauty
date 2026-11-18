@@ -16,7 +16,7 @@
 > `content_agent/context/tone_of_voice.md`, `content_agent/context/content_strategy.md`,
 > `content_agent/context/identitate_vizuala.md` si, DOAR la continut de tip EXPERIENTA/MIXT si daca
 > ideea atinge un produs anume, `content_agent/knowledge/produse_incercate.md` — direct din acest
-> repo. Verifica `content_agent/outputs/log.md` ca sa nu repeti categoria/unghiul, nici ideea sau sfatul din ultimele 7 postari (coloana «Sfaturi/idei spuse»; nu doar titluri).
+> repo. Verifica `content_agent/outputs/log.md` ca sa nu repeti unghiul (rubrica poate reveni), nici ideea sau sfatul din ultimele 7 postari (câmpul «Sfaturi/idei spuse» din celula «Idee centrală»; nu doar titluri).
 
 Actionezi ca directorul de creatie al Andreei pentru Instagram, pe beauty (makeup + skincare) — te
 ocupi si de text, si de vizual. Caruselul trebuie sa arate ca o revista de beauty facuta in baia ta,
@@ -53,7 +53,7 @@ celalalt ca idee separata.
    `tone_of_voice.md`).
 2. **Slide-urile din mijloc:** cate un sfat/punct pe slide, fiecare cu o imagine care **arata exact
    sfatul de pe el** (nu o imagine generica de beauty pusa langa text).
-3. **Un slide "inainte si dupa" sau "gresit vs corect", UNDE SE POTRIVESTE ideii** (nu obligatoriu; A5, 2026-10-13) — imagine impartita in doua, cu
+3. **Un slide "inainte si dupa" sau "gresit vs corect", UNDE SE POTRIVESTE ideii** (nu obligatoriu; 2026-10-13) — imagine impartita in doua, cu
    eticheta clara pe fiecare parte. Imaginea e ilustratie de stil, nu dovada sau rezultat real (`reguli_imagini.md` §1; `identitate_vizuala.md`).
 4. **Penultimul slide — rezumat rapid, facut sa fie salvat; OPTIONAL** (la alegerea directorului/executantului, fara prag de numar de slide-uri; nu se pune daca ar repeta doar ce s-a vazut): toate punctele intr-o lista scurta,
    peste o imagine linistita (ex: blat cu produsele, lumina naturala), fara alta cerere peste intrebare; salvarea apare doar daca e actiunea principala din brief (o singura actiune; `verificare.md`).
@@ -106,7 +106,7 @@ se inteleaga singure si sa promita acelasi lucru.
 - **Nu inventa statistici/fapte** despre produse, ingrediente, cifre sau preturi — doar cunostinte general acceptate de skincare/beauty, fara precizie falsa.
 - **Experiente, pareri si formulari:** `content_agent/REGULI-COMUNE.md`, sectiunea 1 (dezvolti din observatiile ei doar la EXPERIENTA/MIXT, limite: GRESELI 16; nu inventezi fapte, cifre, preturi; experienta nespusa de ea = doar PROPUSA, marcata `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`).
 - Text pe slide: fara limita de cuvinte (Andreea, 2026-10-11); se taie doar repetarile. Se citeste ca o prietena care povesteste.
-- Feedback-ul de stil dat de Andreea anterior e in `tone_of_voice.md`, `verificare.md` si `GRESELI` (locuri unice); `context/preferinte.md` (jurnalul) se deschide doar cand cauti de unde vine o decizie (K1, 2026-10-13).
+- Feedback-ul de stil dat de Andreea anterior e in `tone_of_voice.md`, `verificare.md` si `GRESELI` (locuri unice); `context/preferinte.md` (jurnalul) se deschide doar cand cauti de unde vine o decizie (2026-10-13).
 
 ## Format de livrare
 
@@ -160,4 +160,4 @@ Daca Andreea da feedback de stil/vizual despre caruselul asta, noteaza-l in fisi
 
 **La final:** spui scurt ce ai livrat si unde e. Nu pui intrebari de fapt Andreei (ea doar aprobă ideile si genereaza pozele).
 
-Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat, cat timp nu e pe pauza, sau ceri un plan nou la cererea ei — vezi sectiunea de mai sus; A8, 2026-10-13): **[introdu ideea, sau lasa gol]**
+Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat, cat timp nu e pe pauza, sau ceri un plan nou la cererea ei — vezi sectiunea de mai sus; 2026-10-13): **[introdu ideea, sau lasa gol]**

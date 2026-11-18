@@ -48,7 +48,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 20. Imagini: înainte de orice prompt de imagine citești `content_agent/context/reguli_imagini.md`. Fiecare fundal nou = prompt pentru ChatGPT, scris din poza încărcată; excepții: poza reală fără produs și pozele noi făcute de ea, puse în plan și aprobate (`reguli_imagini.md` §1); nu propui poza reală ca rezervă. Produsele reale pe imagini, la orice tip (`reguli_imagini.md` §5b); fața ei poate sau nu să apară; când apare: poza de referință + blocul de fidelitate (`identitate_vizuala.md`). Dacă poza produsului lipsește: `reguli_imagini.md` §5b (marchezi în raport; orchestratorul o cere o dată). Haina (articol ȘI culoare) nu se repetă din `haine_folosite.md`, când fața ei apare; o înscrie orchestratorul la livrarea draftului; nu se aplică la Studio.
 21. Feedbackul de stil îl notezi în fișierul tău; NU scrii în `preferinte.md` (îl ține orchestratorul, cu data).
 22. Nu faci git și nu publici nimic. Platforme: `REGULI-COMUNE.md`, secțiunea 2.
-23. Dacă două reguli se contrazic, scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport; nu alegi. Tip neclar: `TIP: NECLAR — de clarificat`.
+23. Dacă două reguli se contrazic, scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport; nu alegi. Excepție (Andreea, 14.11): dacă una dintre reguli e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, câștigă ea, fără BLOCANT; BLOCANT doar între reguli la fel de noi sau neacoperite de ea. Tip neclar: `TIP: NECLAR — de clarificat`.
 
 
 **Terminologia produselor (Andreea, 25.10):** `REGULI-COMUNE.md`, secțiunea 5 (la EXPERIENȚĂ/MIXT păstrezi termenul ales de ea; la contradicție factuală scrii NEVERIFICAT în Fișa de surse).

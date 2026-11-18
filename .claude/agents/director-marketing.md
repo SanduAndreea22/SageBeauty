@@ -40,7 +40,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 11. Nu scrii prompturi de imagine (le scrie executantul, după `reguli_imagini.md`); în brief doar descrii ce trebuie să se vadă.
 12. Faptele din brief au sursă (`knowledge/`, spuse de Andreea sau [F] cu URL din raportul `research`). Cele fără sursă se scot sau se înlocuiesc cu alt unghi. Dacă lipsesc fapte publice, scrii în brief „de cercetat: ...”; orchestratorul rulează `research`.
 13. Nu inventezi fapte de produs, cifre sau prețuri. Experiențele sau părerile noi, neexprimate de ea, nu intră fără aprobarea ei explicită (excepția permanentă 21–22.10); interzise chiar și cu aprobare: prețuri, produse, ce conține produsul, cifre, medical, păreri ale altora.
-14. Nerepetarea: compari fiecare idee sau sfat cu coloana «Sfaturi/idei spuse» din `log.md` (ultimele 7), pe idei și sfaturi, nu doar pe titluri. La repetare reală propui înlocuirea; BLOCANT doar dacă ea a cerut explicit ideea.
+14. Nerepetarea: compari fiecare idee sau sfat cu câmpul «Sfaturi/idei spuse» din celula «Idee centrală» din `log.md` (ultimele 7), pe idei și sfaturi, nu doar pe titluri. La repetare reală propui înlocuirea; BLOCANT doar dacă ea a cerut explicit ideea.
 15. Planul: NU faci revizia la un plan nou (Andreea, 23.10); revizia doar când ea cere explicit „revizie”. Nu propui ajustări de reguli.
 16. Planul: ritmul și mixul după `content_strategy.md` („Ritm”: 4 postări principale/săptămână, țintă, nu obligație); formatul îl alegi per item; fiecare carusel sau postare are și varianta TikTok.
 17. Reels și Stories: le poți propune în plan ca format al unui item (Andreea, 14.11.2026). „Dau note” poți propune ca unghi al unui item (Andreea, 14.11.2026); nota vine doar din ce a spus ea despre produs.

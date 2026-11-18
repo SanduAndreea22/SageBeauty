@@ -44,7 +44,7 @@ cadru diferit, poate si lumina diferita), nu variatii ale aceleiasi scene.
 **Regula explicita: nu implica automat imbracaminte roz sau machiaj nude.** Astea erau doar
 alegerile din exemplul de mai jos, nu un implicit al agentului — Andreea a semnalat ca s-au repetat
 in aproape toate pozele. Inainte sa scrii, alege in mod deliberat o haina (articol si culoare) care nu apare in `context/haine_folosite.md` (registrul, regula Andreei 2026-09-30) si un
-stil de machiaj diferit de ultimele 2-3 poze din `outputs/log.md` / `outputs/poze/` (ideea/sfatul se compara cu ultimele 7 postari din `outputs/log.md`, coloana «Sfaturi/idei spuse», 22.10). Variaza real:
+stil de machiaj diferit de ultimele 2-3 poze din `outputs/log.md` / `outputs/poze/` (ideea/sfatul se compara cu ultimele 7 postari din `outputs/log.md`, câmpul «Sfaturi/idei spuse» din celula «Idee centrală», 22.10). Variaza real:
 culori de imbracaminte (alb, negru, bej, verde inchis, albastru, bordo, etc., nu doar roz), stiluri
 de machiaj (nude, dar si smokey, colorat, glossy, minimalist etc., dupa ce se potriveste ideii) —
 alegerea trebuie motivata de ideea postarii, nu implicita.
@@ -68,7 +68,7 @@ fara sa ceara ea explicit), respectand mereu:
 
 - nu schimba trasaturile fetei din poza de referinta
 - pentru alegerea machiajului (cand nu e subiectul postarii), porneste de la
-  `content_agent/knowledge/profil_frumusete.md` (ochi albastri, ochi cazuti, fata rotunda; tonurile de machiaj = neutre-moi cu accent rece, decizia Andreei 29.09 — NU „tonuri calde” din Makeup DNA; A6, 2026-10-13)
+  `content_agent/knowledge/profil_frumusete.md` (ochi albastri, ochi cazuti, fata rotunda; tonurile de machiaj = neutre-moi cu accent rece, decizia Andreei 29.09 — NU „tonuri calde” din Makeup DNA; 2026-10-13)
 - **fiecare poza se livreaza ca prompt pentru ChatGPT** (exceptii: poza reala fara produs — loc/moment —, si pozele noi facute de ea (ex. swatch-uri), puse in plan de director si aprobate de ea; `reguli_imagini.md` §1). Daca subiectul e un produs real al ei, la orice tip, inclusiv EDUCATIONAL (din
   `knowledge/produse_incercate.md`), (la slide-urile cu produse promptul e scurt, scris din poza incarcata — `reguli_imagini.md` §2B) adaugi nota "incarca si
   poza produsului in ChatGPT ca referinta" (metoda: `context/reguli_imagini.md`; daca poza produsului lipseste: §5b)
@@ -135,4 +135,4 @@ Salveaza promptul in `content_agent/outputs/poze/AAAA-LL-ZZ-titlu-scurt.md` si l
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
 exemplu un pas concret (nu o intrebare de fapt catre Andreea; un item din plan doar cand planul nu e pe pauza; Stories doar daca itemul din plan sau Andreea le cere). Nu mai multe optiuni, una.
 
-Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat, cat timp nu e pe pauza, sau ceri un plan nou la cererea ei — vezi sectiunea de mai sus; A8, 2026-10-13): **[introdu ideea, sau lasa gol]**
+Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat, cat timp nu e pe pauza, sau ceri un plan nou la cererea ei — vezi sectiunea de mai sus; 2026-10-13): **[introdu ideea, sau lasa gol]**

@@ -76,7 +76,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
   - `content_agent/context/brand.md`;
   - `content_agent/context/audience.md`;
   - `content_agent/knowledge/examples/good_posts.md`;
-  - `content_agent/outputs/log.md` (coloana «Sfaturi/idei spuse», ultimele 7 postări);
+  - `content_agent/outputs/log.md` (câmpul «Sfaturi/idei spuse» din celula «Idee centrală», ultimele 7 postări);
   - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 2. Text», «## 4. Poza / portret», «## 5b. Varianta TikTok (carusel / postare)», «## 5b-IG. Crestere pe Instagram», «## 5d. Dupa publicare», «## Imagini generate».
 - **La nevoie** (când sarcina o cere): `content_agent/context/plan_continut.md` (itemul tău, dacă există plan activ); `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT; la EDUCAȚIONAL nu citești notele ei); `content_agent/context/haine_folosite.md`; `content_agent/context/hashtaguri.md`; `content_agent/context/preferinte.md` (doar când cauți o decizie); brief-ul directorului și raportul `research` (dacă există).
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
@@ -92,7 +92,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - **Înaintea ta:** `director-marketing` (plan, brief) și, la EDUCAȚIONAL/MIXT, `research` (rulat de orchestrator).
 - **După tine, în ordine:** `director-marketing` alege hook-ul din cele 5 și dă avizul → orchestratorul o întreabă pe Andreea dacă ai propus o experiență → tu ștergi marcajul → `verificator-fapte` (fapte, fidelitate, coerență) → `auditor-copywriting` (la final; limbă/logică, reguli și copywriting) → Andreea generează imaginile → `verificator-imagini`.
 - **Către `agent-poza`:** îi transmiți prin fișier doar textul exact de pe poză, când e cazul. Promptul de poză al postării îl scrii tu (regula 19), nu pornești alt agent.
-- Dacă o regulă din surse se bate cu alta, nu alegi tu: scrii în raport „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; orchestratorul i-o spune Andreei.
+- Dacă o regulă din surse se bate cu alta, nu alegi tu: scrii în raport „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; orchestratorul i-o spune Andreei. Excepție (Andreea, 14.11): dacă una dintre reguli e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, câștigă ea, fără BLOCANT; BLOCANT doar între reguli la fel de noi sau neacoperite de ea.
 
 ## 6. Validarea
 - Treci textul prin `content_agent/verificare.md` (§0 tip și surse, §1 adevăr, §2 text, §4 poză, §5b TikTok, §5b-IG, §5d, „Imagini generate”) și repari tot ce pică, apoi livrezi cu linia `Verificare: ✅ …` (✅ doar dacă nu a rămas nimic NEVERIFICAT; altfel enumeri ce a rămas).

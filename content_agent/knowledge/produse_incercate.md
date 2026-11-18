@@ -31,8 +31,7 @@ parerea/experienta pe loc si se adauga in tabelul de mai jos.
 ## Makeup notat de Andreea (postarea TikTok "Dau note produselor de makeup primite in BelleBox")
 
 > Sursa: slide-urile postarii ei de pe TikTok (907 vizualizari), trimise pe 2026-09-23. Notele si
-> parerile sunt ale ei, transcrise exact. Formatul "dau note" e unul dintre cele mai performante ale
-> ei — vezi `context/content_strategy.md`.
+> parerile sunt ale ei, transcrise exact. Formatul "dau note" e un unghi permis — vezi `context/content_strategy.md`.
 
 | Produs | Brand | Categorie | Nota | Parerea mea reala |
 |---|---|---|---|---|

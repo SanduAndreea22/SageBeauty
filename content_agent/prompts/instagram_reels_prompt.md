@@ -15,7 +15,7 @@
 > Dupa profilul strategic, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md`, `content_agent/context/content_strategy.md`,
 > `content_agent/knowledge/examples/good_posts.md` —
-> direct din acest repo. Verifica `content_agent/outputs/log.md` ca sa nu repeti unghiul (rubrica poate reveni), nici ideea sau sfatul din ultimele 7 postari (sau reels-uri, daca sunt mai putine; coloana «Sfaturi/idei spuse»).
+> direct din acest repo. Verifica `content_agent/outputs/log.md` ca sa nu repeti unghiul (rubrica poate reveni), nici ideea sau sfatul din ultimele 7 postari (sau reels-uri, daca sunt mai putine; câmpul «Sfaturi/idei spuse» din celula «Idee centrală»).
 
 Scrii caption-ul pe baza `tone_of_voice.md` — nu ai nevoie de exemple vechi ca sa suni
 natural. Daca `good_posts.md` ajunge sa aiba exemple reale de-ale ei (optional), le poti folosi ca
@@ -49,7 +49,7 @@ Pe baza ideii (data de Andreea sau aleasa din plan), genereaza:
 - Durata tinta: ~10 secunde.
 - **Experiente, pareri si formulari:** `content_agent/REGULI-COMUNE.md`, sectiunea 1 (dezvolti din observatiile ei doar la EXPERIENTA/MIXT, limite: GRESELI 16; nu inventezi fapte, cifre, preturi; experienta nespusa de ea = doar PROPUSA, marcata `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`).
 - Prompturile trebuie sa fie realizabile cu instrumentele ei (ChatGPT, Gemini sau CapCut AI) — se coreleaza cu ce a fost generat de Agentul 1 (prompt de poza), daca exista deja o poza pentru aceasta idee.
-- Feedback-ul de stil dat de Andreea anterior e in `tone_of_voice.md`, `verificare.md` si `GRESELI` (locuri unice); `context/preferinte.md` (jurnalul) se deschide doar cand cauti de unde vine o decizie (K1, 2026-10-13).
+- Feedback-ul de stil dat de Andreea anterior e in `tone_of_voice.md`, `verificare.md` si `GRESELI` (locuri unice); `context/preferinte.md` (jurnalul) se deschide doar cand cauti de unde vine o decizie (2026-10-13).
 
 ## Format de livrare
 
@@ -100,4 +100,4 @@ Daca Andreea da feedback de stil/ton despre reel-ul asta, noteaza-l in fisierul 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
 exemplu un pas concret (nu o intrebare de fapt catre Andreea; un item din plan doar cand planul nu e pe pauza). Nu mai multe optiuni, una.
 
-Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat, cat timp nu e pe pauza, sau ceri un plan nou la cererea ei — vezi sectiunea de mai sus; A8, 2026-10-13): **[introdu ideea, sau lasa gol]**
+Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat, cat timp nu e pe pauza, sau ceri un plan nou la cererea ei — vezi sectiunea de mai sus; 2026-10-13): **[introdu ideea, sau lasa gol]**
