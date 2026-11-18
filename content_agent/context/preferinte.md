@@ -1187,3 +1187,6 @@ Câmpul AUDIO din `prompts/instagram_reels_prompt.md` (r.73): «fără vorbit ș
 
 ## 2026-11-18 — Comparația 45 (`knowledge/analiza_ten.md`): aplicat (Andreea: «aprob»; recomandările mele)
 În `analiza_ten.md`: „Ten gras, dar deshidratat” rămâne ca descrierea raportului Focuskin („Oily skin / Lack of moisture”), cu nota „în conținut: ten mixt (variază între uscat, gras și sensibil)”; cifrele ei ilustrează EXPERIENȚĂ/MIXT, la EDUCAȚIONAL dovada vine de la `research`; „categoria rutina/culise” și „planul curent” → rubrica/formatul/tipul le alege directorul când planul se reia; ștearsă legătura cauzală cu primerul Huda (rămâne doar citatul „make up does not stay on long”); ideile de conținut rămân în fișier. Raport: `audit/comparatie-45-analiza-ten.md`.
+
+## 2026-11-18 — `knowledge/produse_incercate.md` nu se compară (Andreea: «dar produse incercate de ce sa il verifice ? are vreo regula?»)
+Fișierul e registrul cuvintelor ei despre produse, fără reguli; căutarea de termeni vechi (piloni, „ten gras”, plan, Culise, Valori) n-a găsit nimic de corectat. Se sare, ca `STARE.md` și `plan_continut.md`. La verificarea finală se văd doar r.9 (trimitere la „categoria” din `content_strategy.md`) și r.34 («dau note» ca „unul dintre cele mai performante formate”, constatare dinainte de 14.11).

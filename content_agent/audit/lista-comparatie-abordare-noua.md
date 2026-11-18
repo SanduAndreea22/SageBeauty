@@ -51,4 +51,4 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 43 | `.claude/agents/visual-designer.md` | aplicat | `audit/comparatie-43-visual-designer.md` |
 | 44 | `content_agent/knowledge/profil_frumusete.md` | aplicat | `audit/comparatie-44-profil-frumusete.md` |
 | 45 | `content_agent/knowledge/analiza_ten.md` | aplicat | `audit/comparatie-45-analiza-ten.md` |
-| 46 | `content_agent/knowledge/produse_incercate.md` | de făcut (adăugat 17.11) | — |
+| 46 | `content_agent/knowledge/produse_incercate.md` | nu se auditează (registru al cuvintelor ei, fără reguli; r.9 și r.34 se verifică la verificarea finală) | — |
