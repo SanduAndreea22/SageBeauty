@@ -46,7 +46,7 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
       *(Hook Lab, Andreea 2026-09-30)*
 - [ ] **Rolul postării** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): încheierea e firească; un pas de urmat apare doar dacă brief-ul îl pune („Ce produce”), iar atunci e o singură acțiune. Întrebarea de final și fraza de trimitere: regula unică în `tone_of_voice.md`, „Caption IG” (lungime și când sunt obligatorii), dar nu se adaugă alte cereri peste ele (salvează + urmărește + intră pe link în aceeași postare = pică).
 - [ ] **Încredere (dacă brief-ul are câmpul „Dovada de încredere”):** există cel puțin o dovadă reală (testat pe pielea ei, cumpărat de ea sau PR declarat, fără colaborări plătite, cifră concretă) — cu sursă. Excepție: postările pe care Andreea le-a vrut explicit fără persoana I (ex. calendar 05.10, buze 02.10) — brief „niciuna — decizia Andreei”. La EDUCAȚIONAL câmpul e „niciuna” sau un fapt cu sursă de la `research`, nu notele ei.
-- [ ] **Conținut educațional** (curs 30.09, regulă aprobată: „fă reguli din toate”): o singură problemă, precisă (nu „sfaturi pentru…”); are Problema → Cauza → Pasul → Limita; pasul e o acțiune pe care cititoarea o face fără să ghicească ce urmează; limita spune când nu se aplică.
+- [ ] **Conținut educațional** (curs 30.09, regulă aprobată: „fă reguli din toate”): o singură problemă, precisă (nu „sfaturi pentru…”); la Sfat practic / Mit demontat / Întrebare frecventă are Problema → Cauza → Pasul → Limita (pasul e o acțiune pe care cititoarea o face fără să ghicească ce urmează; limita spune când nu se aplică); la comparațiile educaționale (ex. «Cream vs. Powder») structura o dă comparația (două produse, contrast, când alegi fiecare), iar Problema → Cauza → Pasul → Limita nu e obligatorie (`content_strategy.md`, „Rotatie de teme”).
 - [ ] **Alegerea hook-ului** (Hook Lab, regulă aprobată 30.09: „fă reguli din toate”): relevant acum, detaliu concret, curiozitate care nu ascunde sensul, sună ca ea, fără cuvinte inutile, fără certitudini absolute acolo unde rezultatul depinde de tipul de ten.
 - [ ] **Produse și PR** (obiectiv Andreea 2026-09-30): numele produselor/mărcilor exacte; un produs primit PR e marcat clar („primit PR / cadou”), iar „cu banii mei” apare doar la produse cumpărate de ea.
 - [ ] **Dovadă** (la EDUCAȚIONAL excepția experiențelor propuse nu se aplică, dovada vine doar din fapte publice cu sursă de la `research`, nu din notele ei, și nimic nu se inventează; Andreea 15.11; rezultatul real al altcuiva doar din mesaj real cu acord sau citat real cu URL de la `research`, atribuit): are punct de plecare, ce a aplicat, rezultat observabil și perioadă — toate reale, din sursele permise tipului (EXPERIENȚĂ/MIXT: notele ei; EDUCAȚIONAL: Fișa de surse și raportul `research`), nu inventate; fără laude vagi („recomand cu drag”, „mi-a plăcut foarte mult”) în locul faptelor; **nu se prezintă poze false drept dovadă/rezultat real** (înainte/după, „pielea mea după o lună”, rezultate de vânzări, recenzii/testimoniale de la clienți inventate sau poze false cu ele) — clarificat de Andreea 30.09: regula din curs privește dovada falsă, NU imaginile AI de stil/atmosferă cu ea (acelea sunt ok, **fără mențiune „ilustrație AI”** în postare sau alt text); rezultatul altcuiva doar din mesaj real, cu acord.
@@ -163,7 +163,7 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 - [ ] Textura reala a pielii ceruta explicit — nu "piele impecabila".
 - [ ] Haina: vezi punctul cu registrul `context/haine_folosite.md` (articol si culoare nerepetate; haina se adaugă la livrarea draftului, de orchestrator; nu la seria Studio); machiajul difera de ultimele 2-3 poze din log (exceptie: produsul subiect).
 
-- [ ] Machiajul porneste de la `knowledge/profil_frumusete.md`, fara eyeliner grafic.
+- [ ] Machiajul (când nu e subiectul) pornește de la `knowledge/profil_frumusete.md`; fără eyeliner grafic (preferința ei, 29.09).
 
 - [ ] La produse reale: promptul interzice explicit orice alt cod/text pe ambalaj in afara celor din poza incarcata.
 
@@ -180,8 +180,8 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 
 ## 5b. Varianta TikTok (carusel / postare / reel)
 
-- [ ] Exista sectiunea "Varianta TikTok": titlu = scurt, într-o formulare diferită de coperta (nu o copiază; GRESELI 22, tone_of_voice.md), caption si hashtag-uri dupa `tone_of_voice.md`,
-      melodie propusă marcată `[DE APROBAT]` (titlu + artist; existența o verifică Andreea în aplicație, `auditor-copywriting` controlează doar marcajul; alternativă: sunet original) — Andreea, 2026-09-30: „vreau și melodie”. Imaginile sunt aceleasi.
+- [ ] Exista sectiunea "Varianta TikTok": titlu scurt (la carusel/postare cu text pe imagini: într-o formulare diferită de coperta, nu o copiază; GRESELI 22, tone_of_voice.md; la reel nu există copertă cu text, deci cerința nu se aplică), caption 1–2 propoziții și max 5 hashtag-uri după `tone_of_voice.md`,
+      melodie propusă marcată `[DE APROBAT]` (titlu + artist; existența o verifică Andreea în aplicație, `auditor-copywriting` controlează doar marcajul; alternativă: sunet original) — Andreea, 2026-09-30: „vreau și melodie”. La carusel/postare imaginile sunt aceleași; la reel e același video.
 
 ## 5b-IG. Crestere pe Instagram (plan aprobat 2026-09-29)
 

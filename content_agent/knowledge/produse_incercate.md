@@ -6,7 +6,7 @@
 
 Andreea a confirmat ca foloseste produse de la aceste branduri, dar fara detalii de produs anume/
 parere/experienta inca — **nu sunt suficiente pentru continut de tip review sincer** (vezi
-`content_strategy.md`: categoria aia are nevoie de o intrare completa in tabelul de mai jos). Se pot
+`content_strategy.md`, «Rotatie de teme», categoria «Review sincer de produs»: cere o intrare completa in tabelul de mai jos; fara ea, agentul sare peste categorie). Se pot
 folosi doar ca reper general (ex: mentionate generic intr-o postare de tip rutina), nu ca sursa de
 opinie:
 

@@ -95,7 +95,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 
 ## 6. Validarea
 - Treci livrarea prin `content_agent/verificare.md` (§0, §1, §2 unde se aplică, §4 poză/portret, „Imagini generate”) și repari tot ce pică; livrezi cu linia `Verificare: ✅ …` (✅ doar dacă nu a rămas nimic NEVERIFICAT).
-- Verifici punctual: 4:5; textura pielii cerută explicit; haina nouă față de registru; machiajul diferit de ultimele 2–3 poze (exceptând produsul-subiect); fără eyeliner grafic; la produse reale, promptul interzice orice alt cod sau text pe ambalaj în afara celor din poza încărcată; textul de pe poză identic cu cel primit.
+- Verifici punctual: 4:5; textura pielii cerută explicit; haina nouă față de registru; machiajul diferit de ultimele 2–3 poze (exceptând produsul-subiect); fără eyeliner grafic (preferința ei; nu se aplică dacă machiajul e subiectul); la produse reale, promptul interzice orice alt cod sau text pe ambalaj în afara celor din poza încărcată; textul de pe poză identic cu cel primit.
 - În raport pui lista fișierelor citite integral și declari ce NU ai citit și de ce.
 - Pui lista „Reguli verificate” cu ✓ / ✗ (✗ cu citat scurt); la regulile care nu se aplică scrii „nu se aplică”.
 - Dacă n-ai citit tot ce se aplică, scrii „verificare incompletă” și nu dai verdict pozitiv.

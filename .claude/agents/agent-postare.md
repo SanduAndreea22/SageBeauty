@@ -77,7 +77,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
   - `content_agent/context/audience.md`;
   - `content_agent/knowledge/examples/good_posts.md`;
   - `content_agent/outputs/log.md` (câmpul «Sfaturi/idei spuse» din celula «Idee centrală», ultimele 7 postări);
-  - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 2. Text», «## 4. Poza / portret», «## 5b. Varianta TikTok (carusel / postare)», «## 5b-IG. Crestere pe Instagram», «## 5d. Dupa publicare», «## Imagini generate».
+  - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)», «## 2. Text», «## 4. Poza / portret», «## 5b. Varianta TikTok (carusel / postare / reel)», «## 5b-IG. Crestere pe Instagram», «## 5d. Dupa publicare», «## Imagini generate».
 - **La nevoie** (când sarcina o cere): `content_agent/context/plan_continut.md` (itemul tău, dacă există plan activ); `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT; la EDUCAȚIONAL nu citești notele ei); `content_agent/context/haine_folosite.md`; `content_agent/context/hashtaguri.md`; `content_agent/context/preferinte.md` (doar când cauți o decizie); brief-ul directorului și raportul `research` (dacă există).
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
 

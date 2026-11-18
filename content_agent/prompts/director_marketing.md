@@ -112,7 +112,7 @@ Dovada de incredere (doar EXPERIENTA/MIXT; la EDUCATIONAL: «niciuna» sau fapt 
 Pentru cine: [publicul prioritar (`REGULI-COMUNE.md` §3) si situatia/problema concreta a cititoarei]
 Mesaj principal: [o propozitie]
 Forma (la continut educational): [Demonstratie / Raspuns — Raspuns doar cu intrebare reala din comentarii/DM; „Analiza” = forma MIXT, nu la educational pur; 2026-10-13]
-Intrebarea precisa la care raspunde (la continut educational): [o singura problema, formulata precis, nu general — ex: „De ce fondul se topeste doar pe zona T la pranz”] + Problema → Cauza → Pasul → Limita, pe scurt
+Intrebarea precisa la care raspunde (la continut educational): [o singura problema, formulata precis, nu general — ex: „De ce fondul se topeste doar pe zona T la pranz”] + Problema → Cauza → Pasul → Limita, pe scurt (la Sfat/Mit/Intrebare; la comparatii structura o da comparatia, `content_strategy.md`)
 Ce crede publicul acum → ce ii aratam diferit: [din Hook Lab — ex: „pudra se pune peste tot” → „ea o pune doar pe frunte și jos pe obraz”]
 Idei/sfaturi deja spuse (ultimele 7), de evitat: [din câmpul «Sfaturi/idei spuse» din celula «Idee centrală» din `log.md`]
 Tip de hook recomandat: [din tone_of_voice.md + knowledge/curs/notite.md (tipuri de hook, formula intrerupere + insight emotional + promisiune concreta; generator: knowledge/curs/prompt_hookuri.md), diferit de ultimele 2 din log]
