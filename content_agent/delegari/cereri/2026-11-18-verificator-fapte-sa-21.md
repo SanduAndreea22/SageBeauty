@@ -1,0 +1,5 @@
+# Cerere către verificator-fapte (Andreea, 18.11.2026)
+
+Cererea ei, cuvânt cu cuvânt: «Facem si sâmbăta?» și «Întâi era ca se propun hook urile, dupa se alege hook ul dupa se generează postarea si dupa urmează verificările.»
+
+Sarcina pentru `verificator-fapte`: pasul 4 (verificările) pentru postarea Sa 21.11 «Deea: Luxury Life» (TIP: EXPERIENȚĂ, postare personală, rubrica 04). Conținut: `outputs/postari/2026-11-21-luxury-life.md` (+ `…-PENTRU-ANDREEA.md`); brief `outputs/briefuri/2026-11-21-item-sa21-luxury-life.md`; avizul directorului `outputs/postari/_verificari/2026-11-21-luxury-life.director.md`; imaginile în `knowledge/poze/personal/2026-11-07-ai-colaj-deea-luxury-life-01..05.png`. Verifică faptele, fidelitatea față de sursele permise tipului (decizia ei din 18.11: totul e creat de ChatGPT, «cum mă vede el»; nicio reacție a ei nespusă), coerența între caption IG, TikTok, alt text și ce scrie efectiv pe cele 5 imagini. Dă raportul complet în răspuns (orchestratorul îl salvează în `outputs/postari/_verificari/2026-11-21-luxury-life.fapte.md`).
