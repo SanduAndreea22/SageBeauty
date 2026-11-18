@@ -1,0 +1,15 @@
+# Cerere către auditor-reguli (18.11.2026, 13:00)
+
+## Cererea Andreei (cuvânt cu cuvânt, din conversație)
+«Tu verifici din aceste fișiere ce este in contradicție cu abordarea noua.»
+«Legat de contracții acum primul fisier e aliniat cu noua abordare...daca se contrazice cu alte fisiere se contrazice cu noua abordare si le luam pe rand oricum fișierele»
+«Da» (răspuns la: «Urmează fișierele 30–43, fișele de agenți, începând cu 30, `agent-carusel`. Pornesc agentul?»)
+
+Lista (salvată): `content_agent/audit/lista-comparatie-abordare-noua.md`, fișierul nr. 30 (`.claude/agents/agent-carusel.md`).
+
+## Adăugiri tehnice ale orchestratorului (separate de cerere)
+- Execuți DOAR fișierul nr. 30: `.claude/agents/agent-carusel.md`. Te oprești după el.
+- Referința: `content_agent/context/abordare-noua/00–06` (integral) și intrările din `content_agent/context/preferinte.md` datate 14.11.2026–18.11.2026; citește TOATE rândurile acelor intrări (de la prima intrare din 14.11, rd. ~708, până la sfârșitul fișierului), fără goluri. Fișierele 1–7, 9–21 și 23–29 sunt deja aliniate. Fișa unui agent trimite la prompt-ul lui (`prompts/instagram_carousel_prompt.md`, aliniat azi, `audit/comparatie-24-carusel.md`): compară fișa cu abordarea nouă (referința), nu cu promptul; dar folosește promptul și rapoartele 24–29 ca model de formulări. Fișa e fișier de agent (frontmatter + reguli): verifică la fel regulile, nu structura tehnică.
+- Puncte de verificat în mod special (copii rămase): (a) «Andreea nu face poze»/«mereu prompt» (agent-carusel ~r.40–52); (b) «Rolul agentului» fără domeniu (r.~40: EXPERIENȚĂ/MIXT și postări personale; la EDUCAȚIONAL nu sunt note de dezvoltat); (c) Fișa de surse fără RUBRICA / STUDIO (agent-carusel are rol și la Studio: textele le scrie `agent-carusel`, `REGULI-COMUNE.md` §6); (d) hashtag-uri max 5, libere; (e) trimiteri vechi (E7, N2, A4 etc.), «răspuns într-un cuvânt»; (f) registrul de haine (linia de trimitere: `haine_folosite.md`, articol ȘI culoare, scris de orchestrator la livrare, nu la Studio); (g) «ten gras»; (h) reguli șterse la 17.11 (Valori, Culise, Ziua 3, Obiecții, Funcția de încredere, pilon; câmpurile Diagnostic, Rezultatul, Îndoiala); (i) «categoria/unghiul» (acum: unghi, rubrica poate reveni) și «categoriile (libere)»; (j) încheierea (acțiunea doar dacă o pune brief-ul), fața ei, stilul/lumina după rubrică, text pe imagini în română; (k) planul pe pauză, retro, adnotări istorice despre agenți retrași (`editor`, `paznic-reguli`, `evaluator`); (l) cine citește ce (lista de citit din fișă: `abordare-noua/00` și `01`–`06`).
+- Criteriul (Andreea): raportezi doar ce e în CONTRADICȚIE cu abordarea nouă (citat din referință, fișier și rând + citat din fișier, rând + textul propus). Diferențele dintre fișiere fără legătură cu abordarea nouă nu se raportează acum. Ce lipsește sau n-are acoperire în cuvintele ei (propus pentru ștergere), separat, scurt.
+- Raport: `content_agent/audit/comparatie-30-agent-carusel.md`, scurt; nu modifici nicio regulă, nu atingi `outputs/`. Rezumat final de max. 10 rânduri (câte contradicții, ce n-ai putut verifica).
