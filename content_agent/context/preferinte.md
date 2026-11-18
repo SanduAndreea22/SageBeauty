@@ -1184,3 +1184,6 @@ Câmpul AUDIO din `prompts/instagram_reels_prompt.md` (r.73): «fără vorbit ș
 
 ## 2026-11-18 — Comparația 44 (`knowledge/profil_frumusete.md`): aplicat (Andreea: «aprob»)
 În `profil_frumusete.md`: „ten gras deshidratat” → „ten mixt (variază între uscat, gras și sensibil; detalii în `analiza_ten.md`)”; „postarea #3 din plan” → „o postare despre nuanța corectă de fond de ten”; ștearsă eticheta „A6, 2026-10-13”. Neschimbat: „fără eyeliner grafic” (preferința ei din 29.09). Raport: `audit/comparatie-44-profil-frumusete.md`.
+
+## 2026-11-18 — Comparația 45 (`knowledge/analiza_ten.md`): aplicat (Andreea: «aprob»; recomandările mele)
+În `analiza_ten.md`: „Ten gras, dar deshidratat” rămâne ca descrierea raportului Focuskin („Oily skin / Lack of moisture”), cu nota „în conținut: ten mixt (variază între uscat, gras și sensibil)”; cifrele ei ilustrează EXPERIENȚĂ/MIXT, la EDUCAȚIONAL dovada vine de la `research`; „categoria rutina/culise” și „planul curent” → rubrica/formatul/tipul le alege directorul când planul se reia; ștearsă legătura cauzală cu primerul Huda (rămâne doar citatul „make up does not stay on long”); ideile de conținut rămân în fișier. Raport: `audit/comparatie-45-analiza-ten.md`.

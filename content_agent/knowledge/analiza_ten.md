@@ -11,8 +11,8 @@
 
 ## Rezumatul, pe intelesul tuturor
 
-**Ten gras, dar deshidratat** ("Oily skin / Lack of moisture") — adica produce mult sebum, dar ii
-lipseste apa. Tip de ten in raport: **OSNT +A −E** (gras, usor sensibil, fara tendinta de pigmentare
+**Raportul Focuskin o descrie ca "Oily skin / Lack of moisture"** — adica produce mult sebum, dar ii
+lipseste apa. *In continut, tenul ei se numeste "ten mixt (variaza intre uscat, gras si sensibil)" (Andreea, 16.11); "ten gras, dar deshidratat" nu se foloseste ca formulare.* Tip de ten in raport: **OSNT +A −E** (gras, usor sensibil, fara tendinta de pigmentare
 puternica, ferm; predispus la acnee; fara cearcane inchise).
 
 | Masuratoare | Rezultat | Fata de medie | Unde |
@@ -30,17 +30,15 @@ puternica, ferm; predispus la acnee; fara cearcane inchise).
 
 ## Ce confirma raportul (legat de continutul nostru)
 
-- **"Make up does not stay on long"** — scrie explicit in raport, la sebum. Explica de ce primer-ul
-  Huda tine doar jumatate de zi cand e cald (vezi `produse_incercate.md`) si se leaga direct de
-  caruselul "5 greseli care iti topesc fondul de ten" (2026-09-23).
+- **"Make up does not stay on long"** — scrie explicit in raport, la sebum.
 - **Tenul gras tot are nevoie de hidratare** — la ea, cu sebum mult peste medie, hidratarea e totusi
-  sub optim. Dovada reala pentru mitul "tenul gras nu are nevoie de crema".
+  sub optim. Cifrele ei pot ilustra un material de tip EXPERIENTA/MIXT ("la mine, cu sebum mult peste medie, hidratarea e totusi sub optim"); intr-un material EDUCATIONAL dovada vine din fapte cu sursa de la `research`, nu din analiza ei.
 - Recomandarile generale din raport: SPF zilnic, hidratare constanta (acid hialuronic), somn, apa.
 
-## Idei de continut care au nevoie de aceste date (pentru planuri viitoare, nu pentru planul curent)
+## Idei de continut care au nevoie de aceste date (rubrica, formatul si tipul le alege directorul in plan, cand planul se reia)
 
-- "Mi-am facut o analiza profesionala a tenului — uite ce a iesit" (carusel, categoria rutina/culise)
-- Mit demontat: "Tenul gras nu are nevoie de hidratare" — cu cifrele ei ca dovada
+- "Mi-am facut o analiza profesionala a tenului — uite ce a iesit" (carusel, tip EXPERIENTA/MIXT; rubrica o alege directorul)
+- Mit demontat: "Tenul gras nu are nevoie de hidratare" — ca MIXT/EXPERIENTA, cu cifrele ei ca experienta; in varianta EDUCATIONALA, cu fapte de la `research`
 
 ## Captura trimisa din nou (2026-09-30, dimineata)
 
