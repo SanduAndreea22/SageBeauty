@@ -1,0 +1,15 @@
+# Cerere către auditor-reguli (18.11.2026, 14:00)
+
+## Cererea Andreei (cuvânt cu cuvânt, din conversație)
+«Tu verifici din aceste fișiere ce este in contradicție cu abordarea noua.»
+«Legat de contracții acum primul fisier e aliniat cu noua abordare...daca se contrazice cu alte fisiere se contrazice cu noua abordare si le luam pe rand oricum fișierele»
+«Da» (răspuns la: «Urmează fișierul 31, `agent-postare.md`. Pornesc agentul?»)
+
+Lista (salvată): `content_agent/audit/lista-comparatie-abordare-noua.md`, fișierul nr. 31 (`.claude/agents/agent-postare.md`).
+
+## Adăugiri tehnice ale orchestratorului (separate de cerere)
+- Execuți DOAR fișierul nr. 31: `.claude/agents/agent-postare.md`. Te oprești după el.
+- Referința: `content_agent/context/abordare-noua/00–06` (integral) și intrările din `content_agent/context/preferinte.md` datate 14.11.2026–18.11.2026; citește TOATE rândurile acelor intrări (de la prima intrare din 14.11, rd. ~708, până la sfârșitul fișierului), fără goluri. Fișierele 1–7, 9–21 și 23–30 sunt deja aliniate. Compară fișa direct cu abordarea nouă (referința), nu cu promptul; folosește `.claude/agents/agent-carusel.md` (aliniat azi, `audit/comparatie-30-agent-carusel.md`) și rapoartele 24–29 ca model de formulări.
+- Puncte de verificat în mod special (copii rămase): (a) «Andreea nu face poze»/«mereu prompt» (r.~52); (b) «Rolul agentului» fără domeniu (EXPERIENȚĂ/MIXT și postări personale; la EDUCAȚIONAL nu sunt note de dezvoltat); (c) Fișa de surse fără RUBRICA / STUDIO (la Studio `agent-postare` nu se folosește); (d) hashtag-uri max 5, libere; (e) trimiteri vechi (E7, N2, A4 etc.), «răspuns într-un cuvânt»; (f) registrul de haine (articol ȘI culoare, scris de orchestrator la livrare, nu la Studio; fișa îl are la «La nevoie» r.~81); (g) «ten gras»; (h) reguli șterse la 17.11 (Valori, Culise, Ziua 3, Obiecții, Funcția de încredere, pilon; câmpurile Diagnostic, Rezultatul, Îndoiala); (i) «categoria/unghiul» (acum: unghi, rubrica poate reveni) și «categoriile (libere)»; (j) încheierea (acțiunea doar dacă o pune brief-ul), stilul/lumina după rubrică, fața ei, text pe imagini în română; poza singură cu text scurt (textul îl scrie `agent-postare`); (k) formula «la diferență câștigă fișierul-sursă» (excepție: abordarea nouă și deciziile 14.11+); (l) lista de citit fără `abordare-noua/01`–`06`; (m) planul pe pauză, frontmatter «item din plan»; adnotări istorice despre agenți retrași (`editor`, `paznic-reguli`, `evaluator`); (n) hook 1–2 propoziții.
+- Criteriul (Andreea): raportezi doar ce e în CONTRADICȚIE cu abordarea nouă (citat din referință, fișier și rând + citat din fișier, rând + textul propus). Diferențele dintre fișiere fără legătură cu abordarea nouă nu se raportează acum. Ce lipsește sau n-are acoperire în cuvintele ei (propus pentru ștergere), separat, scurt.
+- Raport: `content_agent/audit/comparatie-31-agent-postare.md`, scurt; nu modifici nicio regulă, nu atingi `outputs/`. Rezumat final de max. 10 rânduri (câte contradicții, ce n-ai putut verifica).
