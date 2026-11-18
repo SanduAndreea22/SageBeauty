@@ -27,6 +27,9 @@ Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md
 ## Pentru următorul audit de reguli (Andreea, 18.11: «Sugestiile la auditul de reguli!!!»)
 - Regula «sugestiile `auditor-copywriting` i se arată Andreei integral» (`CLAUDE.md`, «Echipa ca agenți separați»; `GRESELI` pct. 12; fișa auditorului) se bate cu decizia ei din 18.11: alegerile de formulare le fac și le aprobă agenții (director/executant), ea nu e întrebată. De verificat în audit toate locurile unde apar «sugestiile i se arată Andreei» și propus text exact. Sugestiile auditului de reguli le aprobă ea (18.11: «le aprob eu»); sugestiile auditorului de copywriting dintr-un conținut le decid agenții. Auditorul rulează doar când spune ea (14.11).
 
+## Ordinea fluxului (Andreea, 18.11; de adus în reguli)
+- Hook-uri propuse → director alege → executantul scrie → verificări; sugestiile verificărilor se aplică în buclă, iar agentul care le-a dat reverifică. Textele de regulă (`CLAUDE.md`, `orchestrator.md` pct. 2/3c, prompturile carusel/postare, fișele) încă spun «text cu 5 hook-uri, apoi directorul alege»: de aliniat prin protocol (text exact, aprobarea ei).
+
 ## Așteaptă de la Andreea
 - Aprobarea textelor pe fiecare raport de verificare finală (părțile 2 și 3). Copiile rămase de la comparații au fost corectate în partea 1.
 - Părerile ei și nuanțele pentru produsele din «noile iubiri» marcate `[DE CONFIRMAT]` (Merit, compactul cu «R», cushion-ul YSL, cele 5 Rare Beauty).
