@@ -1,23 +1,20 @@
-# Audit final (auditor-copywriting): Sa 21.11 «Deea: Luxury Life», TIP EXPERIENȚĂ, rubrica 04 Beauty Diaries — runda 1
+# Audit final (auditor-copywriting), REVERIFICARE runda 2: Sa 21.11 «Deea: Luxury Life» (TIP EXPERIENȚĂ, rubrica 04)
 
-> Salvat de orchestrator, 18.11.2026, ca transcriere a raportului predat de agent (toți agenții dau raportul în răspuns). Parafrazele și controalele mecanice sunt rezumate; raportul integral e în mesajul de predare din sesiune.
+> Salvat de orchestrator, 18.11.2026, ca transcriere a raportului predat de agent; suprascrie runda 1. Rezumat fidel; raportul integral e în mesajul de predare din sesiune. Rulare nouă, Partea A orbă.
 
-## VERDICT: DE REPARAT (2 erori obiective mici; fără BLOCANT, fără conflict de reguli)
-NEVERIFICAT (nu blochează): sunetul «Lover» – Taylor Swift (îl verifică Andreea în aplicație); diacriticele de pe imagini (le citește `verificator-imagini` mărit). Partea A a fost orbă.
+## VERDICT: GATA pentru textele de publicat (caption IG, TikTok, alt text, hashtag-uri, mesajul către Andreea)
+0 erori obiective în limbă și logică; 0 ✗ la GRESELI; cele două defecte din runda 1 (caption TikTok care repeta titlul; marcajul sunetului) sunt reparate; fără BLOCANT, fără conflict de reguli.
+NEVERIFICAT: literele de pe cele 5 imagini (le citește mărit `verificator-imagini`); existența sunetului «Lover» – Taylor Swift în aplicație (marcaj `[DE APROBAT]` prezent). Singurul control nefăcut: o nouă rulare a lui `verificator-fapte` pe schimbările de formulare de azi («variantele…», «să afli»); verificate mecanic (Grep) conform excepției 23.10/27.10.
 
-### ESENȚIAL
-1. **TikTok: titlul și caption-ul spun același lucru (FORMULARE, repetiție).** Titlu «Cum m-a văzut ChatGPT, în 5 imagini 🩷»; caption «Cinci imagini făcute de ChatGPT, cum mă vede el. Care ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech?». Variantă: caption = «Care ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech?» (atribuirea rămâne în titlu; o propoziție).
-2. **Sunetul nu are marcajul cerut (REGULĂ ÎNCĂLCATĂ, `verificare.md` §5b).** Cerut: `[DE APROBAT]`; fișierul și PENTRU-ANDREEA au `[DE VERIFICAT ÎN APLICAȚIE]` la «Lover» – Taylor Swift. Variantă: `[DE APROBAT]` (sau sunet original), cu nota «existența o verifică Andreea în aplicație» păstrată.
-3. **Igienă de fișiere:** `luxury-life.md` r. 91 (linia «Verifică dacă descrierea a apărut…» rătăcită), «Pasul următor» depășit, «Verificare incompletă» de actualizat; `PENTRU-ANDREEA.md`: «Stare» spune «urmează verificările», titlul spune «cum te vede ChatGPT» (în text: «cum mă vede el»).
+## ESENȚIAL: nimic.
+## OPȚIONAL (sugestii editoriale, nu blochează)
+1. Caption TikTok: «Care variantă ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech?» («Care» stă singur; IG folosește «variantele»).
+2. PENTRU-ANDREEA, «De știut»: o frază despre ce scrie pe imagini («Venituri 20k+», «independență financiară», «Andreea Tech» pe 01; mărci pe 02), acoperite de decizia ei din 18.11.
+3. Alt text 1: «vederi cu orașe» → «imagini cu orașe».
+4. PENTRU-ANDREEA are trei secțiuni «Rânduri schimbate» (18.11, runda 1, runda 2): se pot comprima într-una.
+5. Imaginea 04 nu are eticheta «Edition», dar întrebarea funcționează; nimic de schimbat.
 
-### OPȚIONAL (sugestii editoriale, nu blochează)
-- Ultima propoziție a caption-ului IG: «imaginile cu Makeup» poate fi citit și ca img 04 (bifa Makeup); variantă: «Care dintre variantele Makeup, Walk-in Closet sau Business & Tech ți s-ar potrivi ție?».
-- Hook: «curioasă să afli cum te-ar vedea ChatGPT» (mai curat); «cum m-a văzut» e formularea ei, nu se schimbă fără ea.
-- #LuxuryLife e titlul de pe imagini, nu încălcare a GRESELI 22; rezerva #AIimages rămâne.
-
-### Partea A (orbă)
-Parafraze clare la toate ecranele; testul rezumatului trece; fără calcuri, referenți lipsă sau contradicții IG ↔ TikTok; diacritice corecte; decizia ei din 18.11 aplicată. Observații despre textul din imagini (generat de ChatGPT, nu se rescrie; de citit mărit de `verificator-imagini`): «Vicața mea, regulile mele!» (poate «Viața»); «Merereu în mișcare» (în lista cu cafea; poate «Mereu», tăiat); «Babu, serios acum…» e argou, decide Andreea.
-### Partea B
-GRESELI: toate ✓ (1–24), excepție punctele 1–2 de mai sus; Fișa de surse completă (TIP, RUBRICA 04 Beauty Diaries, surse/excluse); marcaje `[EXPERIENȚĂ PROPUSĂ…]` rămase 0; «Cuvinte de evitat» 0; format: hashtag-uri IG 5, TikTok 5; emoji IG 0, TikTok 1; caption IG 2 propoziții, TikTok 2; titlu TikTok 37 de caractere; alt text 5 în ordinea postării; nerepetare ✓ (apropiere doar cu 07.11, nepostat).
-Clasificare pentru a doua picare: punctul 1 = FORMULARE; punctul 2 = REGULĂ ÎNCĂLCATĂ.
-Versiunea de modificat: caption TikTok → «Care ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech?»; sunet → «Lover» – Taylor Swift `[DE APROBAT]`.
+## Partea A (orbă) și B
+Parafraze clare, testul rezumatului trece, 11 puncte ✓, GRESELI 1–24 ✓, Fișa de surse completă, marcaje rămase 0, «Cuvinte de evitat» 0, format: hashtag-uri IG 5 / TikTok 5, emoji IG 0 / TikTok 1, caption IG 2 propoziții / TikTok 1, titlu TikTok 37 de caractere, alt text 5 în ordinea postării, nerepetare ✓, terminologie: nu se aplică.
+Observații despre textul din imagini (generat de ChatGPT, nu se rescrie; pentru `verificator-imagini` și Andreea): «Vicața mea, regulile mele!» (poate «Viața»); «Babu, serios acum…» (argou); «Ești exact atât de bună pe cât crezi că poți fi» sună a calc din engleză.
+**Pasul următor:** `verificator-imagini` citește mărit cele 5 imagini.
