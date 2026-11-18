@@ -26,7 +26,6 @@ Cum alegi: în funcție de efectul pe care îl vrei pe sprânceană
 Vrei să ții firele în formă, ridicate și periate? Ceara de sprâncene.
 Vrei o umplere moale, cu aspect pudrat? Pudra de sprâncene.
 Vrei să umpli spații mici cu linii fine, ca niște fire? Creionul de sprâncene.
-Pudra și creionul se folosesc des și împreună.
 
 ## Ecran 6
 Pe scurt: ce face și ce limită are fiecare
