@@ -48,7 +48,7 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 40 | `.claude/agents/research.md` | aplicat | `audit/comparatie-40-research.md` |
 | 41 | `.claude/agents/verificator-fapte.md` | aplicat | `audit/comparatie-41-verificator-fapte.md` |
 | 42 | `.claude/agents/verificator-imagini.md` | aplicat | `audit/comparatie-42-verificator-imagini.md` |
-| 43 | `.claude/agents/visual-designer.md` | de făcut | — |
+| 43 | `.claude/agents/visual-designer.md` | în comparație | — |
 | 44 | `content_agent/knowledge/profil_frumusete.md` | de făcut (adăugat 17.11 după comparația 17: conține «fără eyeliner grafic», r.24) | — |
 | 45 | `content_agent/knowledge/analiza_ten.md` | de făcut (adăugat 17.11) | — |
 | 46 | `content_agent/knowledge/produse_incercate.md` | de făcut (adăugat 17.11) | — |
