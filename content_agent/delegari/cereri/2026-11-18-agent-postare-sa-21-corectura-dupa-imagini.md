@@ -1,0 +1,5 @@
+# Cerere către agent-postare (Andreea, 18.11.2026)
+
+Cererea ei, cuvânt cu cuvânt: «Facem si sâmbăta?» și «Sâmbăta le punem doar pe astea. E ok ?»
+
+Sarcina pentru `agent-postare`: `verificator-imagini` a verificat cele 3 imagini (raport: `outputs/postari/_verificari/2026-11-21-luxury-life.imagini.md`: BUN pe textul mare, niciun DE REFĂCUT). Pune la zi `outputs/postari/2026-11-21-luxury-life.md` și `…-PENTRU-ANDREEA.md`: (1) «Stare»: imaginile au fost verificate mărit (verdict de mai sus); textul de publicat a trecut auditul final; (2) «De știut»: textul de pe imagini e doar în engleză (nu mai există textul în română de pe colaje), «Andreea Tech» apare pe capacul laptopului din imaginea 05 (decide ea; fără alt text sau caption care îl pomenește), scrisul mic ilizibil de pe ambalaje (lista scurtă din raport) și nota despre eticheta «tarte … shape tape» (întreagă în feed pătrat, tăiată dacă grila profilului afișează 3:4); (3) în fișierul principal corectează afirmația din runda 4, pct. 7 («Andreea Tech» nu mai apare): apare pe imaginea 05. Nu schimba textele de publicat. Adaugă secțiunea «Rânduri schimbate la 18.11, runda 5».
