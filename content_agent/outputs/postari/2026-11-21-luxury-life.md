@@ -47,7 +47,7 @@ Haine (`haine_folosite.md`): nu se aplică (nu se generează imagini noi; hainel
 
 ## VARIANTA TIKTOK (photo mode, aceleași 5 imagini, aceeași ordine)
 Titlu: Cum m-a văzut ChatGPT, în 5 imagini 🩷  (37 de caractere, emoji numărat 1; formulare diferită de hook și de textele din imagini)
-Caption: Care ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech? (1 propoziție; întrebarea intră în ea; atribuirea «cum m-a văzut ChatGPT» rămâne în titlu, fără repetiție)
+Caption: Care variantă ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech? (1 propoziție; întrebarea intră în ea; atribuirea «cum m-a văzut ChatGPT» rămâne în titlu, fără repetiție)
 Hashtag-uri (5): #ChatGPT #AItrend #BeautyDiaries #PinkAesthetic #BeautyTok
 Sunet: «Lover» – Taylor Swift `[DE APROBAT]` (căutat cu grep în `content_agent/outputs/`: artistul nu apare în nicio postare sau brief; existența și disponibilitatea le verifică Andreea în aplicație; volum mic). Alternativă: sunet original. Fără comentariu fixat.
 
@@ -55,7 +55,7 @@ Sunet: «Lover» – Taylor Swift `[DE APROBAT]` (căutat cu grep în `content_a
 Prima frază din caption: «Dacă ești curioasă să afli cum te-ar vedea ChatGPT, uite cum m-a văzut pe mine.» (cuvânt-cheie real: ChatGPT; doar din faptele ei)
 Fraza de trimitere: nu există (decizie brief: o singură acțiune, răspunsul la întrebare).
 Alt text (câte o propoziție per imagine, în ordinea postării):
-1. Colaj cu portrete și desene ale unei tinere blonde, cu o listă de visuri scrisă de mână în română, un laptop, cărți, vederi cu orașe și produse de machiaj.
+1. Colaj cu portrete și desene ale unei tinere blonde, cu o listă de visuri scrisă de mână în română, un laptop, cărți, imagini cu orașe și produse de machiaj.
 2. Tânără blondă într-un pulover negru, la o măsuță de machiaj cu oglindă luminată, flori roz și multe produse de machiaj; sus scrie «Deea: Luxury Life – Makeup Edition».
 3. Tânără blondă într-un pulover crem, într-un dressing roz cu genți, parfumuri și haine; sus scrie «Deea: Luxury Life – Walk-in Closet Edition» și o listă cu cinci bife.
 4. Tânără blondă într-un pulover negru, la un birou cu laptop, cărți, ceașcă de cafea și flori roz, cu vedere la oraș la apus; sus scrie «Deea: Luxury Life» și o listă cu cinci bife.
@@ -96,6 +96,9 @@ Memento pentru Andreea: verifică dacă descrierea a apărut pe fiecare platform
 2. Caption IG, a doua propoziție: «Dintre cele cinci imagini, care ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech?» → «Care dintre imaginile cu Makeup, Walk-in Closet sau Business & Tech ți s-ar potrivi ție?». Nota despre «Business & Tech» corectată (primul punct al listei de pe 05, nu nume de ediție). TikTok neschimbat (coerent).
 3. Note: tipul hook-ului din 19.11 = Curiozitate (nu Specific); ultima Adresare directă din log = «Rutina 13.11» (publicată 14.11); titlul TikTok = 37 de caractere, emoji numărat 1.
 4. Variante hook nealese: 4 → «Ce iese când ChatGPT îmi imaginează viața?»; 6 → «Așa m-a văzut ChatGPT, în versiunea lui de lux.»
+
+## Rânduri schimbate la 18.11, runda 3 (sugestiile auditului GATA, decizia ei: «Inclusiv sugestiile se aplică de la verificări!!»)
+Aplicate: (1) caption TikTok: «Care ți s-ar potrivi ție» → «Care variantă ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech?» (coerent cu «variantele» din IG); (3) alt text 1: «vederi cu orașe» → «imagini cu orașe»; (2) doar în fișierul pentru ea: o frază în «De știut» despre textele din imagini; (4) doar în fișierul pentru ea: secțiunile de rânduri schimbate comprimate într-una. Sugestia 5 nu cere nimic. Restul neschimbat («cum m-a văzut» / «cum mă vede el» neatins). Notă: rândurile de «Stare»/«Verificare» de mai sus datează din runda 2; starea actuală: textul a trecut auditul final (GATA, 18.11), urmează `verificator-imagini`.
 
 ## Rânduri schimbate la 18.11, runda 2
 (după auditul `_verificari/2026-11-21-luxury-life.audit-copywriting.md`, verdict DE REPARAT; «cum m-a văzut» / «cum mă vede el» neschimbat)
