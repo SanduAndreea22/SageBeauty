@@ -1181,3 +1181,6 @@ Câmpul AUDIO din `prompts/instagram_reels_prompt.md` (r.73): «fără vorbit ș
 
 ## 2026-11-18 — Comparația 43 (`.claude/agents/visual-designer.md`): aplicat (Andreea: «aprob»; recomandările mele, pct. 1–3 cu citire selectivă, și fața ei)
 În `visual-designer.md`: excepția la „câștigă fișierul-sursă” și la BLOCANT (r.7, r.41); lista de citit cu `abordare-noua/00`, apoi `03` (la Studio doar sursă de inspirație, nu regulă obligatorie), `04` și `06`, restul doar dacă conceptul le atinge; RUBRICA preluată din `concepte.md` în Pasul 0 și la „Primești”; trăsăturile ei fidele dacă fața apare (`identitate_vizuala.md`, regula 7). Raport: `audit/comparatie-43-visual-designer.md`.
+
+## 2026-11-18 — Comparația 44 (`knowledge/profil_frumusete.md`): aplicat (Andreea: «aprob»)
+În `profil_frumusete.md`: „ten gras deshidratat” → „ten mixt (variază între uscat, gras și sensibil; detalii în `analiza_ten.md`)”; „postarea #3 din plan” → „o postare despre nuanța corectă de fond de ten”; ștearsă eticheta „A6, 2026-10-13”. Neschimbat: „fără eyeliner grafic” (preferința ei din 29.09). Raport: `audit/comparatie-44-profil-frumusete.md`.

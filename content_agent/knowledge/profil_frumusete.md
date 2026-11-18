@@ -20,7 +20,7 @@
 ## Cum se foloseste in prompturile de poza
 
 Cand agentul alege machiajul pentru un portret cu Andreea (si machiajul nu e chiar subiectul
-postarii), poate porni de la structura de mai sus (ochi albastri, ochi cazuti) cu tonuri **neutre-moi cu accent rece** (decizia Andreei, 29.09; subtonul ei e neutru, ii plac nuantele reci). **Paleta „calda” din Makeup DNA (maro cald, bronz, piersica) e doar o estimare AI si NU se foloseste la alegerea tonurilor din imagini** (A6, 2026-10-13). Pentru ochi: fard ridicat spre exterior, **fara eyeliner
+postarii), poate porni de la structura de mai sus (ochi albastri, ochi cazuti) cu tonuri **neutre-moi cu accent rece** (decizia Andreei, 29.09; subtonul ei e neutru, ii plac nuantele reci). **Paleta „calda” din Makeup DNA (maro cald, bronz, piersica) e doar o estimare AI si NU se foloseste la alegerea tonurilor din imagini**. Pentru ochi: fard ridicat spre exterior, **fara eyeliner
 grafic** (preferinta ei) — un fard inchis estompat in sus face acelasi efect de "ridicare". Regula
 de variatie din `instagram_photo_prompt.md` ramane valabila: nu acelasi machiaj la fiecare poza.
 
@@ -28,5 +28,4 @@ de variatie din `instagram_photo_prompt.md` ramane valabila: nu acelasi machiaj 
 
 - "Am lasat o aplicatie AI sa-mi analizeze fata — uite ce mi-a recomandat (si ce chiar merge)"
 - Carusel "Machiaj pentru ochi cazuti, fara eyeliner"
-- Ton deschis-mediu + ten gras deshidratat (`analiza_ten.md`) = context real pentru postarea #3 din
-  plan (nuanta corecta de fond de ten)
+- Ton deschis-mediu + ten mixt (variază între uscat, gras și sensibil; detalii în `analiza_ten.md`) = context real pentru o postare despre nuanța corectă de fond de ten
