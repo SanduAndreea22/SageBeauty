@@ -1,9 +1,8 @@
 # Carusel Jo 19.11, «Ceară, pudră, creion: ce face fiecare pentru sprâncene»: PENTRU ANDREEA (de aprobat)
 
-> **Stare:** text verificat (`verificator-fapte`: CORECT, cu o formulare reparată; `auditor-copywriting`: DE REPARAT → reparat → reverificare orbă GATA). Hook ales de director: H2. Imaginile NU sunt generate. **Ce îți cer:** (1) un «da» pe text; (2) **fraza de trimitere pentru TikTok:** recomand **A** («Trimite postarea unei prietene care nu știe ce să ia pentru sprâncene.»), cu variantele B și C mai jos; (3) sunetul «La Vie en Rose» – Édith Piaf (verifici în aplicație că există; alternativă: sunet original); (4) generezi cele **6 imagini** (câte un prompt într-o conversație ChatGPT, cu pozele produselor ABH din `knowledge/poze/` încărcate); le verific mărite; (5) postezi **Jo 19.11, 14–16**, și îmi spui ora. Citiri: 24h Vi 20, 48h Sa 21.
+> **Stare:** textul, alegerile de formulare și fraza de trimitere TikTok (varianta A, în caption) sunt decise de agenți și verificate (`verificator-fapte`: CORECT; `auditor-copywriting`: GATA, sugestiile lui aplicate 18.11). Hook ales de director: H2. Imaginile NU sunt generate. **Ce faci tu:** (1) verifici în aplicație sunetul «La Vie en Rose» – Édith Piaf, propunerea directorului (dacă nu există: sunet original); (2) generezi cele **6 imagini** (câte un prompt într-o conversație ChatGPT, cu pozele produselor ABH din `knowledge/poze/` încărcate); le verific mărite; (3) postezi **Jo 19.11, 14–16**, și îmi spui ora. Citiri: 24h Vi 20, 48h Sa 21.
 > **Ce s-a schimbat față de plan:** titlul din plan era «ceară, pudră sau creion» (alegi una din trei). Cercetarea a arătat că ceara e un strat de fixare, nu o alternativă la umplere, deci coperta spune acum «Dintre ceară, pudră și creion, doar două umplu sprânceana.» și subtitlul «ce face fiecare». Subiectul și cele trei produse rămân.
 > **Produse reale pe imagini** (regula ta din 12.11/14.11, și la educațional): ABH Brow Freeze, ABH Brow Powder Duo, ABH Brow Wiz. Pe copertă și pe slide-ul de alegere apar cele trei împreună: singura poză cu toate trei are borcanul de ceară neclar, deci ChatGPT îl poate reda greșit; dacă greșește și a doua oară, îmi spui și decidem. Numele nuanței creionului e tăiat în poză: îl marchez NEVERIFICAT. Întrebarea apare o singură dată pe platformă, în caption.
-> **Sugestii opționale ale auditorului (nu blochează; le las așa, tu decizi):** slide 3 «…dacă abia începi să-ți umpli sprâncenele»; «mai precis decât pudra» → «mai precis»; titlul slide-ului 6 mai scurt («Pe scurt: ce face și ce limită are fiecare»); caption «Dacă ai putea păstra un singur produs de sprâncene, care ar fi: ceara, pudra sau creionul?»; titlu TikTok «Ce face fiecare pe sprânceană: ceara, pudra, creionul 🤎».
 
 ## Texte pe imagini (6 slide-uri)
 
@@ -22,11 +21,10 @@ Emoji: 1. Fără «salvează», «urmărește», Glow Diary, PR, «partea 2». �
 
 ## TikTok (photo mode, aceleași 6 imagini)
 
-**Titlu:** Ce schimbă pe sprânceană ceara, pudra și creionul 🤎 *(≈52 de caractere, 1 emoji; altă formulare decât coperta și decât titlurile slide-urilor)*
-**Caption (2 propoziții):** Dacă ai păstra un singur produs de sprâncene, ar fi ceara, pudra sau creionul? Trimite postarea unei prietene care nu știe ce să ia pentru sprâncene.
-**Variante pentru fraza de trimitere (tipar «Trimite postarea unei prietene care …», legat de conținut, fără afirmații despre ea sau prietenă; `[DE APROBAT]`):** A: «Trimite postarea unei prietene care nu știe ce să ia pentru sprâncene.» · B: «Trimite postarea unei prietene care are pe raft ceară, pudră și creion de sprâncene și nu știe ce face fiecare.» · C: «Trimite postarea unei prietene care se uită la sprâncene și nu știe de unde să înceapă.»
+**Titlu:** Ce face fiecare pe sprânceană: ceara, pudra, creionul 🤎 *(≈54 de caractere, 1 emoji)*
+**Caption (2 propoziții):** Dacă ai putea păstra un singur produs de sprâncene, care ar fi: ceara, pudra sau creionul? Trimite postarea unei prietene care nu știe ce să ia pentru sprâncene.
 **Hashtag-uri (4):** #sprancene #sprancenemachiaj #makeupromania #beautytok
-**Sunet:** `[DE APROBAT]` „La Vie en Rose” – Édith Piaf (căutat cu grep în tot `content_agent/`: zero rezultate; nu e în lista de evitat din brief: Bloom, Sweet Disposition, Three Little Birds, Dandelions, Sofia, Better Together, Sunflower, Dandelions; existența și disponibilitatea o verifică Andreea în aplicație; volum mic). Alternativă: sunet original. Fără comentariu fixat.
+**Sunet:** `[DE VERIFICAT ÎN APLICAȚIE]` propunerea directorului: „La Vie en Rose” – Édith Piaf (căutat cu grep în tot `content_agent/`: zero rezultate; nu e în lista de evitat din brief: Bloom, Sweet Disposition, Three Little Birds, Dandelions, Sofia, Better Together, Sunflower, Dandelions; existența și disponibilitatea o verifică Andreea în aplicație; volum mic). Alternativă: sunet original. Fără comentariu fixat.
 
 ## Prompturi pentru imagini
 
