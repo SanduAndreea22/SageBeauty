@@ -22,3 +22,8 @@ Notă de nuanță (slide 3): nuanțele din imagine sunt puțin mai calde și mai
 ## Runda 4 (decupaje 8x slide 4) — transcriere, 18.11.2026
 - Slide 4: **DE REFĂCUT — RETUȘ POSIBIL**, dar DOAR «ș» din titlu («ce face și») are sedilă prinsă de literă (cârlig gros lipit de S). Celelalte 5 «ș» (P1 «și»; «ușor», «apeși», «ieși», P2 «și») = virgulă detașată: **corecte**. Decupajul `…p2-iesi…` a ieșit pe alt loc (arăta «re, lin»); «ieși» l-a văzut în `…p2-si-a…` (virgulă detașată). Produsul față de poza reală, celelalte litere și scrisul mic: NEVERIFICAT în runda asta (cerere limitată la «ș»; rămân valabile rundele 2–3).
 - Retuș cerut: semnul de sub «ș» din titlu → virgulă detașată, culoarea titlului; apoi rulare nouă pe decupajul 8x al titlului.
+
+## Runda 5 (derivatul retușat `imagine-4-creion.derivat.png`) — transcriere, 18.11.2026
+- Slide 4 (derivat): **BUN**, cu limitele declarate. «ș» din titlu are virgulă detașată, în culoarea titlului; «ieși» are virgulă; fără pete sau bare; un rest gri foarte fin lipit de marginea de jos a lui S, vizibil doar la 8x (neglijabil, decide Andreea). Produsul față de poza reală: ✓ (1 creion, «BROW WIZ ®», «ANASTASIA BEVERLY HILLS», «SOFT BROWN» lipsește ca în poza reală, tăiat). Fundal aceeași plută și perete; fără față; fără cod inventat; BLOCANT: nu.
+- Limite: în runda 5 a văzut mărit doar «ș» din titlu și «ieși»; ceilalți 4 «ș» confirmați ca virgulă în runda 4 pe originalul nemodificat; «À» și «®» citite pe imaginea întreagă. Slide-urile 1, 3, 5: BUN (runda 2); slide 2: «pudră» confirmat ă (runda 3), verdict pe slide-ul întreg încă nedat.
+- Nota Andreei (18.11): «de obicei nu prea retușat sedila»: originalul rămâne varianta implicită, derivatul retușat e opțional.
