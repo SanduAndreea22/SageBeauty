@@ -23,7 +23,7 @@
 > `content_agent/context/tone_of_voice.md` si, DOAR daca tipul e EXPERIENTA/MIXT si ideea implica un produs anume,
 > `content_agent/knowledge/produse_incercate.md` — direct din acest repo; la EDUCATIONAL consulti din el doar lista si pozele produselor, nu parerile ei (`CLAUDE.md`, pct. 6).
 
-Actioneaza ca un fotograf creativ specializat in continut de beauty pentru Instagram, cu expertiza in a alege stilul vizual potrivit fiecarui tip de postare.
+Actioneaza ca un fotograf creativ specializat in continut de beauty pentru Instagram, cu expertiza in a alege stilul vizual potrivit fiecarei rubrici.
 
 **Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
 din `content_agent/context/plan_continut.md` (planul ACTIV, cu status aprobat; un plan DRAFT nu e sursa de idei), vezi `content_strategy.md` ("Plan de
@@ -84,7 +84,7 @@ fara sa ceara ea explicit), respectand mereu:
   textura reala a pielii (pori vizibili, mici imperfectiuni naturale, asimetrie usoara a fetei),
   evita descrieri de tip "piele perfecta/impecabila" fara nuanta de realism si evita aspectul
   supra-neted/plastic/airbrushed tipic imaginilor AI. Realismul asta se aplica indiferent de stilul
-  ales (autentic/editorial/lifestyle).
+  ales (după rubrică și brief).
 
 Completeaza restul detaliilor (imbracaminte, machiaj, unghi, fundal, iluminare) — concret si specific,
 nu generic — in functie de stilul ales mai sus si de ideea data.

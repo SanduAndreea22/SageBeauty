@@ -45,7 +45,7 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
       („oamenii mă întreabă", „am vorbit cu cineva", „cel mai popular subiect") nu apar fără fapt real.
       *(Hook Lab, Andreea 2026-09-30)*
 - [ ] **Rolul postării** (regulă din curs, aprobată de Andreea 2026-09-30: „fă reguli din toate”): încheierea e firească; un pas de urmat apare doar dacă brief-ul îl pune („Ce produce”), iar atunci e o singură acțiune. Întrebarea de final și fraza de trimitere: regula unică în `tone_of_voice.md`, „Caption IG” (lungime și când sunt obligatorii), dar nu se adaugă alte cereri peste ele (salvează + urmărește + intră pe link în aceeași postare = pică).
-- [ ] **Încredere (dacă brief-ul are câmpul „Dovada de încredere”):** există cel puțin o dovadă reală (testat pe pielea ei, cumpărat de ea sau PR declarat, fără colaborări plătite, cifră concretă) — cu sursă. Excepție: postările pe care Andreea le-a vrut explicit fără persoana I (ex. calendar 05.10, buze 02.10) — brief „niciuna — decizia Andreei”.
+- [ ] **Încredere (dacă brief-ul are câmpul „Dovada de încredere”):** există cel puțin o dovadă reală (testat pe pielea ei, cumpărat de ea sau PR declarat, fără colaborări plătite, cifră concretă) — cu sursă. Excepție: postările pe care Andreea le-a vrut explicit fără persoana I (ex. calendar 05.10, buze 02.10) — brief „niciuna — decizia Andreei”. La EDUCAȚIONAL câmpul e „niciuna” sau un fapt cu sursă de la `research`, nu notele ei.
 - [ ] **Conținut educațional** (curs 30.09, regulă aprobată: „fă reguli din toate”): o singură problemă, precisă (nu „sfaturi pentru…”); are Problema → Cauza → Pasul → Limita; pasul e o acțiune pe care cititoarea o face fără să ghicească ce urmează; limita spune când nu se aplică.
 - [ ] **Alegerea hook-ului** (Hook Lab, regulă aprobată 30.09: „fă reguli din toate”): relevant acum, detaliu concret, curiozitate care nu ascunde sensul, sună ca ea, fără cuvinte inutile, fără certitudini absolute acolo unde rezultatul depinde de tipul de ten.
 - [ ] **Produse și PR** (obiectiv Andreea 2026-09-30): numele produselor/mărcilor exacte; un produs primit PR e marcat clar („primit PR / cadou”), iar „cu banii mei” apare doar la produse cumpărate de ea.
@@ -175,7 +175,7 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 
 ## 5. Reel / Stories
 
-- [ ] Reel generat cu AI din colajul de storyboard (nu filmat de Andreea), ~10 s, 9:16: promptul pentru colaj și promptul video pe scene, cu produsul real ca referință și fața ei de referință; fără text, logo sau filigran în plus.
+- [ ] Reel generat cu AI din colajul de storyboard (nu filmat de Andreea), ~10 s, 9:16: promptul pentru colaj și promptul video pe scene, cu produsul real ca referință și, când scena o cere, fața ei de referință; un reel poate fi doar despre produs; fără text, logo sau filigran în plus.
 - [ ] Stories: 2-3 frame-uri, pornesc de la un continut existent, max 1 emoji pe frame, fundal 9:16.
 
 ## 5b. Varianta TikTok (carusel / postare / reel)
