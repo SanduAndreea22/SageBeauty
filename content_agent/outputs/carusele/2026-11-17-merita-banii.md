@@ -1,10 +1,11 @@
-> Item Ma 17.11 din planul 16–22.11 (aprobat 14.11), după brief-ul `outputs/briefuri/2026-11-14-item-ma17-merita-banii.md`, **actualizat 14.11 cu completarea ei din `produse_incercate.md`** («Ambalajul e frumos, ador rozul, dar nu l-aș recumpăra.»). Experimentul 4, Sprint comunitate (întrebare simplă pe copertă și în prima linie a caption-ului; excepție scrisă în `tone_of_voice.md`).
+> Item Vi 20.11 (mutat de la Ma 17.11 pe 18.11) din planul 19–22.11 (aprobat 14.11), după brief-ul `outputs/briefuri/2026-11-14-item-ma17-merita-banii.md`, **actualizat 14.11 cu completarea ei din `produse_incercate.md`** («Ambalajul e frumos, ador rozul, dar nu l-aș recumpăra.»). Experimentul 4, Sprint comunitate (întrebare simplă pe copertă și în prima linie a caption-ului; excepție scrisă în `tone_of_voice.md`).
 > **Status: draft (executant).** Urmează: director (hook + aviz) → `verificator-fapte` → `auditor-copywriting` → Andreea.
 > Platforme: Instagram feed + TikTok (photo mode, aceleași imagini). Prețul doar în caption, fără comentariu fixat, nimic cerut zilnic de la Andreea.
 > **Structură actualizată 14.11 (decizia ei: «să nu reluăm întrebările»): 4 slide-uri** (copertă cu întrebarea, ce i-a plăcut, ce îi lipsește, verdictul ei ca slide final); slide-ul 5 cu întrebare a fost scos.
 
 ## Fișa de surse (Pasul 0)
 **TIP: EXPERIENȚĂ** (un singur produs testat de ea).
+**RUBRICA: 02 The Honest Verdict (din plan; directorul o poate corecta)**
 **SURSE FOLOSITE (rol):**
 - `knowledge/produse_incercate.md`, **«Părerea dezvoltată de Andreea, 14.11.2026» (text al ei, verbatim) = SURSA PRINCIPALĂ**; plus rândul «Highlighter, Salted Caramel» (Kylie Cosmetics, «Iluminator», 2/10) și «Completare 14.11.2026» («Ambalajul e frumos, ador rozul, dar nu l-aș recumpăra.»). Grep pe «Salted Caramel» și «Kylie» în tot `knowledge/`: rândul «Lipstick, Not Sorry» (alt produs, exclus), lista de produse și completările 14.11. Verdictul ei în sursă: «Ambalaj frumos, formulă fină, dar prea puțin efect. Nu l-aș recumpăra.»; **pe slide 4: «… Nu l-aș mai cumpăra.» = varianta aprobată de ea 14.11** (sugestie opțională a auditorului, «Da aprob sugestiile opționale»).
 - **Preț: 163 lei, spus de Andreea 14.11** (`produse_incercate.md`, rândul 437). Folosit DOAR în caption-urile IG și TikTok, nu pe imagini (GRESELI 7: fără prețuri pe imagini; brief: idem). Fără alte cifre: fără reduceri, comparații de preț sau «cost pe utilizare».
@@ -139,3 +140,10 @@ Sursa = «Părerea dezvoltată de Andreea, 14.11.2026» (`produse_incercate.md`,
 **Necitit:** `plan_continut.md` (brief-ul are prioritate), `preferinte.md`, `haine_folosite.md` (fața ei nu apare), `research` (nu se pornește), restul `CLAUDE.md`/`verificare.md` (nelistat în fișă).
 
 **Memento:** după postare, verifică dacă descrierea a apărut pe fiecare platformă (Instagram și TikTok).
+
+## Rânduri schimbate la 18.11
+Doar date și rubrică; textele, hook-ul, caption-urile și prompturile sunt nemodificate.
+- Rândul 1 (nota de început): «Item Ma 17.11 din planul 16–22.11» → «Item Vi 20.11 (mutat de la Ma 17.11 pe 18.11) din planul 19–22.11».
+- Fișa de surse: adăugat rândul `RUBRICA: 02 The Honest Verdict (din plan; directorul o poate corecta)` (după `TIP`).
+- Această secțiune, adăugată la final.
+- Neatinse intenționat: numele fișierului (`2026-11-17-…`, trimiteri din `_verificari/`, `log.md`), calea brief-ului (`…item-ma17…`) și datele altor postări din secțiunea «Nerepetare».

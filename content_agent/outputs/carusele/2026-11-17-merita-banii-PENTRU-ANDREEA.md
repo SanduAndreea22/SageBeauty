@@ -1,6 +1,7 @@
-# Carusel Ma 17.11, «Merită banii sau doar ambalajul?» (Kylie Highlighter, Salted Caramel): PENTRU ANDREEA (de aprobat)
+# Carusel Vi 20.11, «Merită banii sau doar ambalajul?» (Kylie Highlighter, Salted Caramel): PENTRU ANDREEA (de aprobat)
 
-> **Stare:** text verificat (`verificator-fapte`: CORECT + FIDEL; `auditor-copywriting`: o eroare obiectivă, reparată) + sugestiile opționale ale auditorului, **aprobate de tine pe 14.11 și aplicate** («mai cumpăra», «reflectă lumina», «finisaj», «ce nu mi-a plăcut», caption IG nou). Hook ales de director: H1. Imaginile NU sunt generate. **Ce îți cer:** (1) un «da» pe text (cu schimbările de mai sus); (2) sunetul «Sunflower» – Rex Orange County (verifici în aplicație că există; alternativă: sunet original); (3) generezi cele 4 imagini (un prompt = o conversație ChatGPT, cu poza produsului încărcată: `knowledge/poze/kylie-highlighter-salted-caramel.jpg`), apoi mi le trimiți și le verific mărite; (4) postezi **Ma 17.11, 14–16**, și îmi spui ora. Citiri: 24h Mi 18, 48h Jo 19.
+> **Stare (18.11):** textul a trecut deja prin `verificator-fapte` (CORECT + FIDEL) și `auditor-copywriting` (reparat). Postarea e mutată pe **Vi 20.11**. Ce ai de făcut tu e doar: sunetul în aplicație, cele 4 imagini și postarea (detaliile mai jos).
+> Text verificat (`verificator-fapte`: CORECT + FIDEL; `auditor-copywriting`: o eroare obiectivă, reparată) + sugestiile opționale ale auditorului, **aprobate de tine pe 14.11 și aplicate** («mai cumpăra», «reflectă lumina», «finisaj», «ce nu mi-a plăcut», caption IG nou). Hook ales de director: H1. Imaginile NU sunt generate. **Ce îți cer:** (1) un «da» pe text (cu schimbările de mai sus); (2) sunetul «Sunflower» – Rex Orange County (verifici în aplicație că există; alternativă: sunet original); (3) generezi cele 4 imagini (un prompt = o conversație ChatGPT, cu poza produsului încărcată: `knowledge/poze/kylie-highlighter-salted-caramel.jpg`), apoi mi le trimiți și le verific mărite; (4) postezi **Vi 20.11, 14–16**, și îmi spui ora. Citiri: 24h Sa 21, 48h Du 22.
 > **Cum e construit:** întrebarea stă o singură dată, pe copertă, plus prima linie din caption. Caruselul are 4 slide-uri; ultimul e verdictul tău. Părerea și prețul (163 lei) sunt ale tale; prețul stă doar în caption, nu pe imagini. Fața ta nu apare.
 
 ## SLIDE 1 (coperta) — HOOK: alegere simplă (H1) — COMPOZIȚIE: produs, unghi de ~45°, plan întreg
@@ -39,4 +40,10 @@ Kylie Salted Caramel: ai alege un iluminator doar pentru ambalaj? ✨ Prețul lu
 **Sunet:** „Sunflower” – Rex Orange County `[DE APROBAT]` (nefolosit în `outputs/`, nu e în lista de evitat; existența o verifică Andreea în aplicație; volum mic; alternativă: sunet original).
 Fără comentariu fixat.
 
+## Rânduri schimbate la 18.11
+Doar date și mesajul către Andreea; textele, hook-ul, caption-urile și prompturile sunt nemodificate.
+- Titlul: «Carusel Ma 17.11» → «Carusel Vi 20.11».
+- Rândul «Stare»: adăugat un rând nou (18.11) cu verificările făcute deja (`verificator-fapte` CORECT/FIDEL, `auditor-copywriting` reparat) și ce are de făcut Andreea: sunetul în aplicație, cele 4 imagini, postarea.
+- Punctul (4): «postezi Ma 17.11, 14–16» → «postezi Vi 20.11, 14–16»; «Citiri: 24h Mi 18, 48h Jo 19» → «Citiri: 24h Sa 21, 48h Du 22».
+- Rubrica (02 The Honest Verdict) e în Fișa de surse din `2026-11-17-merita-banii.md`, nu aici.
 
