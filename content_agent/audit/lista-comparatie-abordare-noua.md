@@ -38,7 +38,7 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 30 | `.claude/agents/agent-carusel.md` | aplicat | `audit/comparatie-30-agent-carusel.md` |
 | 31 | `.claude/agents/agent-postare.md` | aplicat | `audit/comparatie-31-agent-postare.md` |
 | 32 | `.claude/agents/agent-poza.md` | aplicat | `audit/comparatie-32-agent-poza.md` |
-| 33 | `.claude/agents/agent-reels.md` | raport primit | `audit/comparatie-33-agent-reels.md` |
+| 33 | `.claude/agents/agent-reels.md` | aplicat | `audit/comparatie-33-agent-reels.md` |
 | 34 | `.claude/agents/agent-stories.md` | de făcut | — |
 | 35 | `.claude/agents/arbitru.md` | de făcut | — |
 | 36 | `.claude/agents/auditor-copywriting.md` | de făcut | — |
