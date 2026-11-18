@@ -1,0 +1,5 @@
+# Cerere către auditor-copywriting (Andreea, 18.11.2026)
+
+Cererea ei, cuvânt cu cuvânt: «Inclusiv sugestiile se aplică de la verificările!!» și «Întâi era ca se propun hook urile, dupa se alege hook ul dupa se generează postarea si dupa urmează verificările.»
+
+Sarcina pentru `auditor-copywriting`: reverificare (rulare NOUĂ, o singură dată; Partea A orbă din nou, doar `outputs/postari/_verificari/2026-11-21-luxury-life.ecrane.md`, regenerat runda 2) a postării Sa 21.11 «Deea: Luxury Life» (TIP: EXPERIENȚĂ) după reparațiile și sugestiile aplicate de `agent-postare` (`outputs/postari/2026-11-21-luxury-life.md`, `…-PENTRU-ANDREEA.md`, secțiunea «Rânduri schimbate la 18.11, runda 2»). Partea B pe tot fișierul și pe mesajul către Andreea (`…-PENTRU-ANDREEA.md`: fără «GATA» până la verdictul tău), cu `_verificari/2026-11-21-luxury-life.fapte.md` și `.director.md`. Raportul complet în răspuns (orchestratorul îl salvează în `outputs/postari/_verificari/2026-11-21-luxury-life.audit-copywriting.md`, suprascrie).

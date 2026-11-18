@@ -1,11 +1,11 @@
 TIP: EXPERIENȚĂ
 
-# Ecrane — «Deea: Luxury Life» (postare cu 5 imagini existente; oglinda EXACTĂ a textelor de publicat, versiunea curentă 18.11)
+# Ecrane — «Deea: Luxury Life» (postare cu 5 imagini existente; oglinda EXACTĂ a textelor de publicat, versiunea curentă 18.11, runda 2)
 
 Imaginile (de citit ca ecrane; text generat de ChatGPT, nu scris de agenți), în ordinea postării: `knowledge/poze/personal/2026-11-07-ai-colaj-deea-luxury-life-01.png`, `…-03.png`, `…-04.png`, `…-05.png`, `…-02.png`.
 
 ## Caption Instagram
-Dacă ești curioasă cum te-ar vedea ChatGPT, uite cum m-a văzut pe mine. Care dintre imaginile cu Makeup, Walk-in Closet sau Business & Tech ți s-ar potrivi ție?
+Dacă ești curioasă să afli cum te-ar vedea ChatGPT, uite cum m-a văzut pe mine. Care dintre variantele Makeup, Walk-in Closet sau Business & Tech ți s-ar potrivi ție?
 Hashtag-uri: #ChatGPT #BeautyDiaries #LuxuryLife #PinkAesthetic #BeautyRomania
 
 ## Alt text Instagram (în ordinea postării)
@@ -17,5 +17,5 @@ Hashtag-uri: #ChatGPT #BeautyDiaries #LuxuryLife #PinkAesthetic #BeautyRomania
 
 ## TikTok (photo mode, aceleași 5 imagini)
 Titlu: Cum m-a văzut ChatGPT, în 5 imagini 🩷
-Caption: Cinci imagini făcute de ChatGPT, cum mă vede el. Care ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech?
+Caption: Care ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech?
 Hashtag-uri: #ChatGPT #AItrend #BeautyDiaries #PinkAesthetic #BeautyTok
