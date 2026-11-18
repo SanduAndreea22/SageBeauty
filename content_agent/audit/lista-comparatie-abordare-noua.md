@@ -41,7 +41,7 @@ Stări: de făcut / în comparație / raport primit / aplicat.
 | 33 | `.claude/agents/agent-reels.md` | aplicat | `audit/comparatie-33-agent-reels.md` |
 | 34 | `.claude/agents/agent-stories.md` | aplicat | `audit/comparatie-34-agent-stories.md` |
 | 35 | `.claude/agents/arbitru.md` | aplicat | `audit/comparatie-35-arbitru.md` |
-| 36 | `.claude/agents/auditor-copywriting.md` | de făcut | — |
+| 36 | `.claude/agents/auditor-copywriting.md` | în comparație | — |
 | 37 | `.claude/agents/auditor-reguli.md` | de făcut | — |
 | 38 | `.claude/agents/creative-director.md` | de făcut | — |
 | 39 | `.claude/agents/director-marketing.md` | de făcut | — |
