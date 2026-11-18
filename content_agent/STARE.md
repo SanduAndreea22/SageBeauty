@@ -3,7 +3,7 @@
 > Starea la zi, 17–18.11.2026 (comparația cu abordarea nouă în curs). Istoricul de mai jos rămâne (Andreea, 14.11: n-a cerut ștergerea planurilor și a postărilor, doar a abordărilor vechi).
 
 ## Direcția în vigoare
-Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md`): 5 rubrici editoriale (Beauty Stories, The Honest Verdict, Beauty Face-Off, Beauty Diaries, The Beauty Club) + educaționalul ca tip în oricare; direcție vizuală recognoscibilă (paleta de testat); analiza de duminică; regula «o singură întrebare, fără reluare» ștearsă; directorul citește `context/abordare-noua/`. **PLANUL E PE PAUZĂ**; nu există plan activ.
+Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md`): 5 rubrici editoriale (Beauty Stories, The Honest Verdict, Beauty Face-Off, Beauty Diaries, The Beauty Club) + educaționalul ca tip în oricare; direcție vizuală recognoscibilă (paleta de testat); analiza de duminică; regula «o singură întrebare, fără reluare» ștearsă; directorul citește `context/abordare-noua/`. **PLANUL 19–25.11 E ACTIV (aprobat de ea 18.11, în `context/plan_continut.md`)**; pauza din 14.11 a fost ridicată de cererea ei.
 
 ## În lucru, cerut de ea
 - **Comparația cu abordarea nouă, fișier cu fișier (metoda ei din 17–18.11):** referința = `abordare-noua/00–06` + deciziile ei din `preferinte.md` 14.11+; un agent (`auditor-reguli`), un fișier pe rând, raportul îi e prezentat, ea aprobă textele. Lista și starea: `audit/lista-comparatie-abordare-noua.md` (46 de fișiere). **Aplicate: fișierele 1–7, 9–21, 23, 24 (și 8 și 22 nu se auditează).** **Aplicat și 25 (`prompts/instagram_photo_prompt.md`).** De făcut: 26–29 (prompturi post, reels, stories, `studio_campanie.md`), 30–43 (fișele agenților), 44–46 (`knowledge/profil_frumusete.md`, `analiza_ten.md`, `produse_incercate.md`). Apoi: verificare finală a întregului proiect (tot `preferinte.md`), actualizarea acestui fișier, și începutul producției de conținut (ea spune prima postare). Registrul vechi `audit/00-registru-fisier-cu-fisier.md` e înlocuit de lista nouă.
@@ -25,7 +25,7 @@ Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md
 - Aprobarea textelor pe fiecare raport de comparație (câte unul pe rând). Copiile rămase se tratează la fișierele lor: «Andreea nu face poze» (fotografia, postare, fișele agenților), «Rolul agentului» fără domeniu în `agent-carusel.md` r.40, «ten gras» în `instagram_post_prompt.md` r.92, «fără eyeliner grafic» în `agent-poza.md` și `knowledge/profil_frumusete.md`, liniile registrului de haine în fișele agenților.
 - Părerile ei și nuanțele pentru produsele din «noile iubiri» marcate `[DE CONFIRMAT]` (Merit, compactul cu «R», cushion-ul YSL, cele 5 Rare Beauty).
 - Imaginile pentru Studio 1 Dr. PAWPAW (le generează ea din prompturile `-PENTRU-ANDREEA.md`); apoi verificare mărită și postare.
-- La reluarea planului: pauza e activă; planul 16–22.11 e aprobat, dar pus pe pauză.
+- **Plan 19–25.11 aprobat (18.11):** 5 postări (Jo 19 sprâncene, Vi 20 Kylie, Sa 21 ChatGPT, Lu 23 fond vs BB/CC, Ma 24 produs recumpărat). Rămân de la ea: Ma 24 — răspunde și ea în postare, cu un produs al ei? (brief nescris până răspunde); Sa 21 — mai vrea personala ChatGPT?; «da» pe textul Jo 19, fraza de trimitere TikTok, sunete, ore, imaginile.
 - `outputs/rapoarte/2026-11-14-audit-reset-sistem.md` (raport vechi): șters doar cu OK-ul ei.
 
 ---
