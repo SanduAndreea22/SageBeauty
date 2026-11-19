@@ -157,3 +157,9 @@ Doar formatul fișierului `2026-11-17-merita-banii-PENTRU-ANDREEA.md` (la cerere
 3. «Instagram (lipești întreg)» și «TikTok» mutate SUS, imediat după «Ce ai de făcut» (înaintea imaginilor); fiecare element în bloc de cod separat, cu aceleași etichete ca la joi.
 4. Imaginile mutate dedesubt, sub titlul nou «Prompturi pentru imagini» (cu nota despre conversația separată pentru fiecare imagine), ca «### Imaginea N» cu «Încarci: …», promptul complet în bloc de cod și «Litere de confirmat» sub fiecare prompt.
 5. Neadăugat intenționat: secțiunile «Stare» și «Texte pe imagini» și notele «(nu se lipesc)» de la joi, ca să nu apară text sau fapte noi; textele, hook-ul, caption-urile, hashtag-urile, alt textele, prompturile și faptele sunt identice cu cele de dinainte.
+
+### Schimbat la 19.11, după generarea imaginilor (cererea Andreei: «Kylei ramane asa»; `verificator-imagini`: toate 4 BUN, `_verificari/2026-11-17-merita-banii.imagini.md`; nimic rescris)
+1. În `…-PENTRU-ANDREEA.md`, «Ce ai de făcut»: scos pasul de generare a imaginilor (sunt generate și verificate); au rămas sunetul în aplicație și postarea Vi 20.11, 14–16, cu citirile 24h Sa 21 și 48h Du 22. Adăugată propoziția că imaginile sunt generate și verificate, cu calea folderului și a raportului.
+2. Adăugată sub ea o notă «Informații, nu defecte»: sedilele rămân (decizia ei; imaginile 1, 3, 4), observațiile despre imaginea 3 și variațiile de ton, din raportul `verificator-imagini`.
+3. Titlul secțiunii «Prompturi pentru imagini» a primit «(istoric: imaginile sunt deja generate, 19.11; prompturile nu s-au schimbat)».
+4. Neschimbate: textele de pe imagini, hook-ul, caption-urile, hashtag-urile, titlul TikTok, alt textele, prompturile. În acest fișier, rândul «Status: draft» și «NEVERIFICAT rămân literele…» de mai sus rămân ca istoric; literele au fost confirmate de `verificator-imagini` (sedilele = decizia ei).

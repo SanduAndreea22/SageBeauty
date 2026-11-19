@@ -2,10 +2,11 @@
 
 ## Ce ai de făcut
 1. **Sunetul:** verifici în aplicația TikTok că există „Sunflower” – Rex Orange County. Dacă nu există, folosești sunet original.
-2. **Imaginile:** fiecare imagine = o conversație NOUĂ în ChatGPT, cu poza de mai jos încărcată, un singur prompt, o singură imagine (mai multe prompturi într-un mesaj = risc de colaj). Apoi mi le trimiți și le verific mărite.
-3. **Postezi Vi 20.11, între 14 și 16** și îmi spui ora. Citiri: 24h Sa 21, 48h Du 22.
+2. **Postezi Vi 20.11, între 14 și 16** și îmi spui ora. Citiri: 24h Sa 21, 48h Du 22.
 
-Pachetul de postare (descrieri, hashtag-uri, alt text, titlu TikTok) e chiar mai jos: secțiunile «Instagram (lipești întreg)» și «TikTok». Fiecare element e într-un bloc separat, cu textul exact; copiezi cu butonul de copiere.
+Imaginile sunt deja generate și verificate (în `outputs/carusele/2026-11-17-merita-banii-imagini/`; toate 4 BUN, raport: `outputs/carusele/_verificari/2026-11-17-merita-banii.imagini.md`). Pachetul de postare (descrieri, hashtag-uri, alt text, titlu TikTok) e chiar mai jos: secțiunile «Instagram (lipești întreg)» și «TikTok». Fiecare element e într-un bloc separat, cu textul exact; copiezi cu butonul de copiere.
+
+> **Informații, nu defecte (nu respingem):** sedilele rămân, decizia ta din 19.11 («Kylei ramane asa», fără retuș): imaginea 1 «și» (rândul mic), imaginea 3 «și» (paragraful 2), imaginea 4 «l-aş». Imaginea 3: logoul «KYLIE» de pe ramă e în sans-serif drept (în poza ta e stilizat, înclinat), rama e simetrică, fără treapta din dreapta, în centrul pastilei apare o rozetă, linia mică de sub «KYLIE» lipsește, iar modelul gravat e reprodus aproximativ. Variații ușoare de ton: imaginea 2 e puțin mai bronz-caramel, imaginile 3 și 4 puțin mai roz-somon; nu sunt motiv de refacere.
 
 ---
 
@@ -54,7 +55,7 @@ Ai alege un iluminator doar pentru ambalajul lui? Kylie Salted Caramel, 163 lei,
 
 ---
 
-## Prompturi pentru imagini
+## Prompturi pentru imagini (istoric: imaginile sunt deja generate, 19.11; prompturile nu s-au schimbat)
 
 > **Fiecare imagine = o conversație NOUĂ în ChatGPT, cu poza indicată încărcată, un prompt, o imagine; mai multe prompturi într-un mesaj = risc de colaj.** Poza de încărcat e aceeași la toate patru: `knowledge/poze/kylie-highlighter-salted-caramel.jpg`.
 
