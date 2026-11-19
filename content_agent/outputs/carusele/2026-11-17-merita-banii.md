@@ -150,3 +150,10 @@ Doar date și rubrică; textele, hook-ul, caption-urile și prompturile sunt nem
 
 ## Rânduri schimbate la 19.11
 Doar formatul fișierului `2026-11-17-merita-banii-PENTRU-ANDREEA.md` (la cererea Andreei, 19.11: «Uite cum vreau sa apara»); în acest fișier nu s-a modificat nimic în afara acestei secțiuni; textele, hook-ul, caption-urile, prompturile și faptele sunt neschimbate.
+
+### Mutat la 19.11, a doua oară (cererea Andreei: «Nu vreau formatul pentru joi sa fie repet pentru fisierul de vineri»; structura fișierului `…-PENTRU-ANDREEA.md` pusă identic cu cea din `2026-11-19-sprancene-PENTRU-ANDREEA.md`)
+1. Titlul a primit sufixul «(de aprobat)», ca la joi.
+2. «Ce ai de făcut» rămâne chiar sub titlu; punctul „Cele 4 imagini” a devenit „Imaginile” (aceeași etichetă ca la joi, cu aceeași instrucțiune); linia „Poza de încărcat e aceeași la toate patru” a fost mutată în nota de la «Prompturi pentru imagini». Adăugată propoziția de trimitere la pachetul de postare («Instagram (lipești întreg)» și «TikTok»).
+3. «Instagram (lipești întreg)» și «TikTok» mutate SUS, imediat după «Ce ai de făcut» (înaintea imaginilor); fiecare element în bloc de cod separat, cu aceleași etichete ca la joi.
+4. Imaginile mutate dedesubt, sub titlul nou «Prompturi pentru imagini» (cu nota despre conversația separată pentru fiecare imagine), ca «### Imaginea N» cu «Încarci: …», promptul complet în bloc de cod și «Litere de confirmat» sub fiecare prompt.
+5. Neadăugat intenționat: secțiunile «Stare» și «Texte pe imagini» și notele «(nu se lipesc)» de la joi, ca să nu apară text sau fapte noi; textele, hook-ul, caption-urile, hashtag-urile, alt textele, prompturile și faptele sunt identice cu cele de dinainte.
