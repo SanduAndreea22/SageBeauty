@@ -37,3 +37,11 @@ Proces
 - Identifică elementele grafice comune.
 
 Nu genera patru imagini aproape identice. Creează o poveste vizuală coerentă, cu variație reală între slide-uri.
+
+---
+
+## Direcția aleasă din exemplele cu 5 concepte (Andreea, 19.11.2026; textul ei, verbatim)
+
+Direcție: Beauty Magazine ca bază + Macro & Texture Story pentru fotografii + The Honest Review pentru structură.
+
+(Exemplele: `knowledge/examples/2026-11-19-5-concepte-vizuale-social-media.docx` și transcrierea text; din ele rămâne doar direcția vizuală. Textul se generează direct în prompt, împreună cu imaginea; Canva nu se folosește: decizia ei din 19.11.)

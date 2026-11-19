@@ -1235,3 +1235,6 @@ Andreea: «Iti pot trimite si niste concepte exemple ? Sa vedeți cam ce vreau ?
 
 ## 2026-11-19 — Conflict rezolvat: textul se generează în prompt, Canva nu se folosește
 Andreea (despre fluxul din exemplul cu 5 concepte, care propune textul în Canva/Figma, nu în imaginea generată): «Câștigă regula ta: textul se generează direct în prompt, împreună cu imaginea. Canva nu se folosește.» Deci regula existentă rămâne (`reguli_imagini.md`, `agent-carusel` pct. 25: textul de slide se cere direct în prompt, între ghilimele; fără Canva). Din exemplul cu 5 concepte rămân ca referință doar direcția vizuală (paletă, fotografie, compoziție, ce se evită); fluxul «text în Canva/Figma» și «fotografie fără text» nu se aplică. Nicio modificare de regulă necesară; nota despre acest conflict din intrarea 2026-11-19 «Art direction» și din intrarea cu exemplele e închisă.
+
+## 2026-11-19 — Direcția aleasă din cele 5 concepte
+Andreea: «Direcție: Beauty Magazine ca bază + Macro & Texture Story pentru fotografii + The Honest Review pentru structură.» Salvat verbatim în `context/abordare-noua/07-art-direction-beauty-editorial.md` (secțiunea «Direcția aleasă»); pointer în `prompts/instagram_carousel_prompt.md` și în fișa `agent-carusel`. Se aplică de la următorul carusel. Rămâne de decis de ea: pentru ce carusel începem.
