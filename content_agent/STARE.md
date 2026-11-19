@@ -28,6 +28,9 @@ Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md
 - **Du 22:** liber (rezervă Studio 1).
 - Postarea mai veche: ultima postată = «Rutina de dimineață», 14.11 (captura IG 18.11: 38 vizualizări, 16 spectatori, 0 interacțiuni).
 
+## Art direction și exemple de concepte (Andreea, 19.11)
+- `context/abordare-noua/07-art-direction-beauty-editorial.md` = direcția în vigoare pentru carusele (aplicată în prompt și în fișa `agent-carusel`); exemple de concepte: `knowledge/examples/2026-11-19-5-concepte-vizuale-social-media.docx` (+ transcriere). **Conflict rezolvat de ea:** textul se generează în prompt, împreună cu imaginea; Canva nu se folosește (din exemple rămâne doar direcția vizuală). Așteaptă de la ea: pe care dintre cele 5 concepte le vrea / cum le combină și pentru ce carusel începem.
+
 ## Eficiența verificării imaginilor (Andreea, 18.11: «A rulat de peste 6 ori. Unde e eficiența?»)
 - Pe 18.11, `verificator-imagini` a rulat de 8 ori (sprâncene 6, Sa 21 2) fiindcă orchestratorul i-a dat materialul pe bucăți (prima rundă fără decupaje, apoi decupaje parțiale, cereri limitate la «doar ș»). Ținta din `CLAUDE.md` (~5–6 apeluri de agent pe postare) a fost depășită.
 - **Nu e nevoie de regulă nouă** (Andreea 18.11: «nu înțeleg de ce mai pui o regulă când există deja»): regulile există deja: orchestratorul pregătește decupajele mărite (`reguli_imagini.md` §5, `unelte.md`, fișa `verificator-imagini` pct. 8), retușul se oferă primul (`reguli_imagini.md` §4), o singură reverificare (`CLAUDE.md`, «Limita de runde»). Cauza a fost de EXECUȚIE (cele 3 reguli nu au fost respectate de orchestrator), nu de regulă lipsă (`CLAUDE.md`, «Feedback și îmbunătățire continuă»). Nimic de adăugat în reguli.
