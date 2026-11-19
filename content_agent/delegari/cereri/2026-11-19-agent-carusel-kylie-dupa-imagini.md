@@ -1,0 +1,5 @@
+# Cerere către agent-carusel (Andreea, 19.11.2026)
+
+Cererea ei, cuvânt cu cuvânt: «Kylei ramane asa»
+
+Sarcina pentru `agent-carusel`: Andreea a generat cele 4 imagini Kylie (19.11) și `verificator-imagini` a dat verdictul final: toate BUN (raport: `outputs/carusele/_verificari/2026-11-17-merita-banii.imagini.md`; imaginile în `outputs/carusele/2026-11-17-merita-banii-imagini/`); decizia ei: «Kylei ramane asa» (sedilele la imaginile 1, 3, 4 rămân, fără retuș). Pune la zi `outputs/carusele/2026-11-17-merita-banii-PENTRU-ANDREEA.md` (și fișierul principal unde e cazul), în structura de joi: «Ce ai de făcut» fără pasul de generare a imaginilor (sunt generate și verificate): doar sunetul în aplicație și postarea Vi 20.11, 14–16 (ora o spune ea), cu citirile la 24h (Sa 21) și 48h (Du 22); o notă scurtă, ca informații și nu defecte: sedilele rămân (decizia ei), observațiile despre imaginea 3 și variațiile de ton din raport. Nu schimba textele, caption-urile, hashtag-urile sau prompturile. Adaugă la «Rânduri schimbate la 19.11» ce ai modificat.
