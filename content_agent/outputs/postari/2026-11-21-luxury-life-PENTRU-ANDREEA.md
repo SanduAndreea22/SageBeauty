@@ -3,6 +3,7 @@
 > **Stare (18.11, runda 5):** postarea are **3 imagini**, cum ai cerut: 03 Makeup Edition, 04 Walk-in Closet Edition, 05 Business & Tech. Fără imaginile cu colaj (01 și 02); retușul literei «Vicața» nu mai e necesar. **Imaginile au fost verificate mărit (2x) de `verificator-imagini`: textul mare (titluri, subtitluri, liste) e bun, nimic de refăcut.** **Textul de publicat a trecut auditul final (GATA).** **Imaginile nu se generează:** există deja (`knowledge/poze/personal/2026-11-07-ai-colaj-deea-luxury-life-03.png`, `-04.png`, `-05.png`). Nu e nimic nespus de tine în text: nicio reacție, nicio experiență propusă. Atribuirea e cea spusă de tine pe 18.11 («creată de ChatGPT, cum mă vede el»).
 
 ## Ce ai de făcut
+**Textele de lipit sunt mai jos, în secțiunile «Instagram (lipești întreg)» și «TikTok»: fiecare element într-un bloc separat, de copiat cu butonul din colț.**
 1. **Ordinea imaginilor** (la fel pe Instagram și TikTok): **03, 04, 05** (coperta = 03 Makeup Edition; apoi Walk-in Closet; la sfârșit Business & Tech). Ordinea urmează întrebarea din descriere.
 2. **Sunetul pe TikTok:** caută în aplicație «Lover» – Taylor Swift `[DE APROBAT]` (existența o verifici tu în aplicație; propunerea mea, nefolosit până acum în conținutul nostru; volum mic). Dacă nu există sau nu îți place: sunet original.
 3. **Previzualizarea în IG:** cele 3 imagini sunt toate pătrate, deci nu mai e nicio diferență de proporții între ele. Titlurile «Deea: Luxury Life» și listele de bife sunt departe de margini. Doar eticheta «tarte … shape tape» din dreapta imaginii 03 (acum coperta) poate ieși tăiată puțin; dacă te deranjează, ajustezi decupajul în aplicație.
@@ -11,20 +12,42 @@
 
 ## Instagram (lipești întreg)
 **Descriere:**
+```
 Dacă ești curioasă să afli cum te-ar vedea ChatGPT, uite cum m-a văzut pe mine. Care dintre variantele Makeup, Walk-in Closet sau Business & Tech ți s-ar potrivi ție?
+```
+**Hashtag-uri:**
+```
+#ChatGPT #BeautyDiaries #LuxuryLife #PinkAesthetic #BeautyRomania
+```
+**Text alternativ (câte unul pe imagine, în ordinea postării; îl lipești la „Text alternativ” al fiecărei poze):**
 
-**Hashtag-uri (5):** #ChatGPT #BeautyDiaries #LuxuryLife #PinkAesthetic #BeautyRomania
-
-**Alt text (în ordinea postării):**
-1. Tânără blondă într-un pulover negru, la o măsuță de machiaj cu oglindă luminată, flori roz și multe produse de machiaj; sus scrie «Deea: Luxury Life – Makeup Edition».
-2. Tânără blondă într-un pulover crem, într-un dressing roz cu genți, parfumuri și haine; sus scrie «Deea: Luxury Life – Walk-in Closet Edition» și o listă cu cinci bife.
-3. Tânără blondă într-un pulover negru, la un birou cu laptop, cărți, ceașcă de cafea și flori roz, cu vedere la oraș la apus; sus scrie «Deea: Luxury Life» și o listă cu cinci bife.
+Imaginea 1 (03 Makeup Edition):
+```
+Tânără blondă într-un pulover negru, la o măsuță de machiaj cu oglindă luminată, flori roz și multe produse de machiaj; sus scrie «Deea: Luxury Life – Makeup Edition».
+```
+Imaginea 2 (04 Walk-in Closet Edition):
+```
+Tânără blondă într-un pulover crem, într-un dressing roz cu genți, parfumuri și haine; sus scrie «Deea: Luxury Life – Walk-in Closet Edition» și o listă cu cinci bife.
+```
+Imaginea 3 (05 Business & Tech):
+```
+Tânără blondă într-un pulover negru, la un birou cu laptop, cărți, ceașcă de cafea și flori roz, cu vedere la oraș la apus; sus scrie «Deea: Luxury Life» și o listă cu cinci bife.
+```
 
 ## TikTok (photo mode, aceleași 3 imagini, aceeași ordine)
-**Titlu:** Cum m-a văzut ChatGPT, în 3 imagini 🩷
-**Descriere (1 propoziție):** Care variantă ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech?
-**Hashtag-uri (5):** #ChatGPT #AItrend #BeautyDiaries #PinkAesthetic #BeautyTok
-**Sunet:** «Lover» – Taylor Swift `[DE APROBAT]` (existența o verifici tu în aplicație; sau sunet original). Fără comentariu fixat.
+**Titlu:**
+```
+Cum m-a văzut ChatGPT, în 3 imagini 🩷
+```
+**Descriere:**
+```
+Care variantă ți s-ar potrivi ție: Makeup, Walk-in Closet sau Business & Tech?
+```
+**Hashtag-uri:**
+```
+#ChatGPT #AItrend #BeautyDiaries #PinkAesthetic #BeautyTok
+```
+**Sunet:** „Lover” – Taylor Swift `[DE APROBAT]` (verifici în aplicație că există; volum mic; dacă nu există: sunet original). Fără comentariu fixat.
 
 ## De știut (nu blochează, decizi tu)
 - Pe imagini apar ambalaje și pungi de mărci (alegerea ChatGPT, nu produsele tale). Nu sunt numite în text; le lași cum sunt, conform deciziei tale din 18.11.
@@ -33,6 +56,13 @@ Dacă ești curioasă să afli cum te-ar vedea ChatGPT, uite cum m-a văzut pe m
 - **Scris mic ilizibil pe ambalaje** (nu respinge imaginile): 03: Estée Lauder, pudrierele aurii, «HUDABEAUTY», text roz pe luciu, text mărunt pe tarte; 04: cutia neagră YSL, eticheta parfumului, pungile Chanel; 05: reflexia cărților pe marmură.
 - **Eticheta «tarte … shape tape setting spray» de pe 03** (coperta) e aproape de marginea dreaptă: întreagă în feed pătrat, tăiată dacă grila profilului afișează 3:4.
 - Rămâne NEVERIFICAT (nu «bun»): comparația ambalajelor cu produse reale (imaginile sunt făcute de ChatGPT, nu avem poze de produs) și fața față de poza ta de referință (continuitate bună, decizi tu dacă te recunoști).
+
+## Rânduri schimbate la 19.11
+- Doar formatul secțiunilor «Instagram (lipești întreg)» și «TikTok», ca la `outputs/carusele/2026-11-17-merita-banii-PENTRU-ANDREEA.md`: descrierea IG, hashtag-urile IG, fiecare alt text (3), titlul TikTok, descrierea TikTok și hashtag-urile TikTok sunt fiecare în bloc de cod separat, cu textul exact și nimic altceva; notele au rămas în afara blocurilor.
+- Sunetul: aceeași formă ca la Kylie („Lover” – Taylor Swift `[DE APROBAT]`, cu nota în paranteză), în afara blocurilor.
+- «Ce ai de făcut»: adăugat un rând care trimite la textele de lipit.
+- Eticheta «(5)» și «(1 propoziție)» scoase din titluri; alt textul: numerotarea «1.–3.» a devenit «Imaginea 1–3» (cu numele imaginii).
+- Textele, hashtag-urile, titlurile, alt textele și sunetul: neschimbate.
 
 ## Rânduri schimbate la 18.11, runda 5
 - «Stare»: imaginile verificate mărit (BUN pe textul mare, nimic de refăcut); textul de publicat a trecut auditul final.
