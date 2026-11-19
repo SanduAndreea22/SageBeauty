@@ -84,6 +84,8 @@ se inteleaga singure si sa promita acelasi lucru.
 
 ## Reguli pentru prompturile de imagine
 
+- **Art direction «Beauty Editorial» (Andreea, 19.11.2026: «Asta vreau sa faca de acum agentul de carusel»; textul ei, verbatim: `context/abordare-noua/07-art-direction-beauty-editorial.md`; obligatoriu la toate caruselele):** inainte de a scrie prompturile definesti conceptul vizual al caruselului, propui compozitia individuala pentru fiecare slide, stabilesti fotografia necesara (poza reala de referinta) si identifici elementele grafice comune; fiecare slide are o compozitie diferita, nu aceeasi pozitionare a titlului pe toate, produsul e elementul central, fara aspect de template Canva, fara aglomerare cu text, produsul fidel pozei de referinta (forma, ambalaj, culoare, logo). Nu 4 imagini aproape identice: poveste vizuala coerenta, cu variatie reala. Lista cu aceste puncte o scrii in fisierul de livrare, inainte de prompturi.
+
 - **Repeta in fiecare prompt elementele fixe**: format vertical 4:5, lumina dupa rubrica si brief (`abordare-noua/03`), implicit lumina naturala (temperatura dupa idee), tonul
   paletei din `identitate_vizuala.md`, realism (pori, textura reala, nu airbrushed), "nu schimba
   trasaturile fetei din poza de referinta" cand apare fata — generatorul nu tine minte stilul de la
