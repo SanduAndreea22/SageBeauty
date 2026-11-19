@@ -1238,3 +1238,6 @@ Andreea (despre fluxul din exemplul cu 5 concepte, care propune textul în Canva
 
 ## 2026-11-19 — Direcția aleasă din cele 5 concepte
 Andreea: «Direcție: Beauty Magazine ca bază + Macro & Texture Story pentru fotografii + The Honest Review pentru structură.» Salvat verbatim în `context/abordare-noua/07-art-direction-beauty-editorial.md` (secțiunea «Direcția aleasă»); pointer în `prompts/instagram_carousel_prompt.md` și în fișa `agent-carusel`. Se aplică de la următorul carusel. Rămâne de decis de ea: pentru ce carusel începem.
+
+## 2026-11-19 — Când se aplică direcția nouă
+Andreea: «Rămâne sa facem la următorul plan.» Art direction «Beauty Editorial» + direcția aleasă din cele 5 concepte se aplică la caruselele din următorul plan; fără test pe Kylie acum. Caruselele din planul 19–22.11 rămân cum sunt.
