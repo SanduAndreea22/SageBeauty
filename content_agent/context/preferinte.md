@@ -1241,3 +1241,6 @@ Andreea: «Direcție: Beauty Magazine ca bază + Macro & Texture Story pentru fo
 
 ## 2026-11-19 — Când se aplică direcția nouă
 Andreea: «Rămâne sa facem la următorul plan.» Art direction «Beauty Editorial» + direcția aleasă din cele 5 concepte se aplică la caruselele din următorul plan; fără test pe Kylie acum. Caruselele din planul 19–22.11 rămân cum sunt.
+
+## 2026-11-19 — Kylie rămâne cu sedilele
+Andreea: «Kylei ramane asa». Imaginile 1, 3, 4 ale caruselului Kylie (Vi 20.11) rămân cu «ș» cu sedilă (și, și, l-aş), fără retuș, ca la 30.09, 24.10, 31.10. Imaginea 2: rămâne o singură reverificare mărită (ă din «plăcut»; î din «îmi» la imaginea 3).
