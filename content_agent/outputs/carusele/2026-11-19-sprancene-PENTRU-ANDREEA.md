@@ -1,6 +1,66 @@
 # Carusel Jo 19.11, «Ceară, pudră, creion: ce face fiecare pentru sprâncene»: PENTRU ANDREEA (de aprobat)
 
-> **Stare:** textul, alegerile de formulare și fraza de trimitere TikTok (varianta A, în caption) sunt decise de agenți și verificate (`verificator-fapte`: CORECT; auditorul: GATA (18.11, runda 2); sugestiile lui editoriale, alese și aplicate de agenți 18.11, runda 3). Hook ales de director: H2. **Imaginile sunt generate de tine și verificate mărite** (`verificator-imagini`, rulare finală completă, 18.11: slide 1, 2, 3, 5 BUN; slide 4 BUN în varianta retușată, iar originalul e acceptabil; BLOCANT: niciunul; fața ta nu apare). Imaginile sunt în `outputs/carusele/2026-11-19-sprancene-imagini/` (cu originalul `imagine-4-creion.png` și derivatul `imagine-4-creion.derivat.png`); raport: `_verificari/2026-11-19-sprancene.imagini.md`. **Ce ai de făcut tu:** (1) verifici în aplicație sunetul «La Vie en Rose» – Édith Piaf, propunerea directorului (dacă nu există: sunet original); (2) postezi **Jo 19.11, 14–16**, și îmi spui ora. Citiri: 24h Vi 20, 48h Sa 21.
+## Ce ai de făcut
+1. **Sunetul:** verifici în aplicația TikTok că există „La Vie en Rose” – Édith Piaf. Dacă nu există, folosești sunet original.
+2. **Imaginile:** sunt deja generate și verificate (în `outputs/carusele/2026-11-19-sprancene-imagini/`); la slide 4 alegi originalul (implicit) sau derivatul retușat, vezi nota «Slide 4» mai jos.
+3. **Postezi Jo 19.11, între 14 și 16** și îmi spui ora. Citiri: 24h Vi 20, 48h Sa 21.
+
+Pachetul de postare (descrieri, hashtag-uri, alt text, titlu TikTok) e chiar mai jos: secțiunile «Instagram (lipești întreg)» și «TikTok». Fiecare element e într-un bloc separat, cu textul exact; copiezi cu butonul de copiere.
+
+---
+
+## Instagram (lipești întreg)
+**Descriere:**
+```
+Dacă ai putea păstra un singur produs de sprâncene, pe care l-ai alege: ceara, pudra sau creionul? 🤎
+```
+**Hashtag-uri:**
+```
+#sprancene #sprancenemachiaj #MakeupRomania #BeautyRomania #MakeupBasics
+```
+**Text alternativ (câte unul pe imagine; îl lipești la „Text alternativ” al fiecărei poze):**
+
+Imaginea 1:
+```
+O paletă rotundă neagră, un borcan rotund cu capac auriu-roze și un creion subțire negru, pe un blat de plută și un perete crem; deasupra scrie „Dintre ceară, pudră și creion, de obicei doar două îți umplu sprâncenele.” și „Ceară, pudră, creion: ce face fiecare pentru sprâncene”.
+```
+Imaginea 2:
+```
+Văzut de sus, un borcan rotund transparent cu ceară de sprâncene și capacul lui auriu-roze, pe un blat de plută; scrie ce face ceara de sprâncene și care e limita ei.
+```
+Imaginea 3:
+```
+O paletă rotundă neagră, deschisă, cu două nuanțe de maro una lângă alta și oglindă în capac, pe un blat de plută; scrie ce face pudra de sprâncene și care e limita ei.
+```
+Imaginea 4:
+```
+Un creion subțire negru, în diagonală, pe un blat de plută, în prim-plan apropiat; scrie ce face creionul de sprâncene și care e limita lui.
+```
+Imaginea 5:
+```
+Văzute de sus, pe dos, cu etichetele la vedere, o paletă neagră, un borcan transparent și un creion subțire, pe un blat de plută; scrie cum alegi între ceară, pudră și creion în funcție de efectul pe care îl vrei pe sprâncene.
+```
+Note (nu se lipesc): descrierea IG e o singură frază-întrebare, cu 1 emoji; hashtag-urile sunt 5. Întrebarea nu apare pe niciun slide.
+
+## TikTok (photo mode, aceleași 5 imagini)
+**Titlu:**
+```
+Cele trei produse de sprâncene nu fac același lucru 🤎
+```
+**Descriere:**
+```
+Dacă ai putea păstra un singur produs de sprâncene, pe care l-ai alege: ceara, pudra sau creionul? Trimite postarea unei prietene care nu știe ce să ia pentru sprâncene.
+```
+**Hashtag-uri:**
+```
+#sprancene #sprancenemachiaj #makeupromania #beautytok
+```
+**Sunet:** „La Vie en Rose” – Édith Piaf `[DE APROBAT]` (verifici în aplicație că există; volum mic; dacă nu există: sunet original). Fără comentariu fixat.
+Note (nu se lipesc): titlul are 51 de caractere + 1 emoji; descrierea are 2 propoziții; hashtag-urile sunt 4.
+
+---
+
+> **Stare:** textul, alegerile de formulare și fraza de trimitere TikTok (varianta A, în caption) sunt decise de agenți și verificate (`verificator-fapte`: CORECT; auditorul: GATA (18.11, runda 2); sugestiile lui editoriale, alese și aplicate de agenți 18.11, runda 3). Hook ales de director: H2. **Imaginile sunt generate de tine și verificate mărite** (`verificator-imagini`, rulare finală completă, 18.11: slide 1, 2, 3, 5 BUN; slide 4 BUN în varianta retușată, iar originalul e acceptabil; BLOCANT: niciunul; fața ta nu apare). Imaginile sunt în `outputs/carusele/2026-11-19-sprancene-imagini/` (cu originalul `imagine-4-creion.png` și derivatul `imagine-4-creion.derivat.png`); raport: `_verificari/2026-11-19-sprancene.imagini.md`. **Ce ai de făcut tu:** vezi secțiunea de sus, «Ce ai de făcut».
 > **Slide 4, titlul (alegi tu):** în originalul generat, «ș» din titlu («și») are sedilă; derivatul retușat (`imagine-4-creion.derivat.png`) are virgulă. Tu ai spus pe 18.11: «de obicei nu prea retușat sedila», deci **originalul e varianta implicită**, iar derivatul e opțional. Folosești ce vrei.
 > **Informații, nu defecte (nu respingem):** slide 3: nuanțele din imagine sunt mai calde și mai deschise decât în poza ta (făcută în lumină slabă); sunt tot două tonuri de maro, cu aceeași împărțire. Scris mic: slide 1, pe creion «SOFT BROWN» apare ca «SOFT BROWNN» și «CRAYON À SOURCILS FIN» e deformat; slide 5, scrisul mic de pe ramele paletei și borcanului (distribuitor, «MADE IN USA», adresa, «NET WT») e deformat; vizibil doar mărit. Textele mari și numele produselor sunt corecte.
 > **Ce s-a schimbat față de plan:** titlul din plan era «ceară, pudră sau creion» (alegi una din trei). Cercetarea a arătat că ceara e un strat de fixare, nu o alternativă la umplere, deci coperta spune acum «Dintre ceară, pudră și creion, de obicei doar două îți umplu sprâncenele.» și subtitlul «ce face fiecare». Subiectul și cele trei produse rămân.
@@ -13,19 +73,6 @@
 3. **Titlu:** «Pudra de sprâncene: ce face și care e limita ei» **Text:** «Pudra de sprâncene umple sprâncenele cu culoare, ca o umbră fină: efectul e moale, mat, fără contur precis. Dacă greșești, se corectează ușor, așa că e potrivită și dacă abia începi să-ți umpli sprâncenele.» / «Limita ei: nu poate imita firele individuale în zonele în care nu ai fire.» *(re-hook prin conținut: două produse umplu, dar în feluri diferite, iar ceara nu umple.)*
 4. **Titlu:** «Creionul de sprâncene: ce face și care e limita lui» **Text:** «Creionul de sprâncene umple cu linii fine, asemănătoare firelor, și e mai precis decât pudra.» / «Limita lui: trebuie aplicat ușor; dacă apeși prea tare, linia poate ieși dură și se vede că e desenată.»
 5. **Titlu:** «Cum alegi: în funcție de efectul pe care îl vrei pe sprâncene» **Text (3 rânduri):** «Vrei să ții firele în formă, periate în sus? Ceara de sprâncene.» / «Vrei o umplere moale, cu aspect pudrat? Pudra de sprâncene.» / «Vrei să umpli golurile cu linii fine, ca niște fire? Creionul de sprâncene.»
-
-## Instagram
-
-**Descriere (o frază = întrebarea; răspuns într-un cuvânt; conține «sprâncene», «ceară», «pudră», «creion»; nu repetă coperta, nu rezumă slide-urile):** Dacă ai putea păstra un singur produs de sprâncene, pe care l-ai alege: ceara, pudra sau creionul? 🤎
-**Hashtag-uri (5):** #sprancene #sprancenemachiaj #MakeupRomania #BeautyRomania #MakeupBasics
-Emoji: 1. Fără «salvează», «urmărește», Glow Diary, PR, «partea 2». Întrebarea nu apare pe niciun slide.
-
-## TikTok (photo mode, aceleași 5 imagini)
-
-**Titlu:** Cele trei produse de sprâncene nu fac același lucru 🤎 *(51 de caractere + 1 emoji)*
-**Caption (2 propoziții):** Dacă ai putea păstra un singur produs de sprâncene, pe care l-ai alege: ceara, pudra sau creionul? Trimite postarea unei prietene care nu știe ce să ia pentru sprâncene.
-**Hashtag-uri (4):** #sprancene #sprancenemachiaj #makeupromania #beautytok
-**Sunet:** `[DE VERIFICAT ÎN APLICAȚIE]` propunerea directorului: „La Vie en Rose” – Édith Piaf (căutat cu grep în tot `content_agent/`: zero rezultate; nu e în lista de evitat din brief: Bloom, Sweet Disposition, Three Little Birds, Dandelions, Sofia, Better Together, Sunflower, Dandelions; existența și disponibilitatea o verifică Andreea în aplicație; volum mic). Alternativă: sunet original. Fără comentariu fixat.
 
 ## Prompturi pentru imagini (istoric: imaginile sunt deja generate, 18.11; prompturile nu s-au schimbat)
 
