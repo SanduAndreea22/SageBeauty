@@ -1,0 +1,5 @@
+# Cerere către agent-carusel (Andreea, 19.11.2026)
+
+Cererea ei, cuvânt cu cuvânt: «Nu vreau formatul pentru joi sa fie repet pentru fisierul de vineri» (citită: formatul fișierului de joi, sprâncene, să fie repetat la fișierul de vineri, Kylie)
+
+Sarcina pentru `agent-carusel`: pune `outputs/carusele/2026-11-17-merita-banii-PENTRU-ANDREEA.md` (Kylie, Vi 20.11) în EXACT aceeași structură ca `outputs/carusele/2026-11-19-sprancene-PENTRU-ANDREEA.md` (Jo 19.11): titlu, «Ce ai de făcut» chiar sub titlu, apoi pachetul de postare («Instagram (lipești întreg)» și «TikTok», fiecare element în bloc de cod separat) imediat după, apoi imaginile cu «Încarci: …» și prompturile complete în blocuri de cod, «Litere de confirmat» sub fiecare prompt. Folosește aceleași etichete și aceeași ordine a secțiunilor ca la joi. Nu schimba textele, hook-ul, caption-urile, prompturile sau faptele; doar structura. În fișierul principal `2026-11-17-merita-banii.md` adaugă la secțiunea «Rânduri schimbate la 19.11» ce ai mutat.
