@@ -147,3 +147,6 @@ Doar date și rubrică; textele, hook-ul, caption-urile și prompturile sunt nem
 - Fișa de surse: adăugat rândul `RUBRICA: 02 The Honest Verdict (din plan; directorul o poate corecta)` (după `TIP`).
 - Această secțiune, adăugată la final.
 - Neatinse intenționat: numele fișierului (`2026-11-17-…`, trimiteri din `_verificari/`, `log.md`), calea brief-ului (`…item-ma17…`) și datele altor postări din secțiunea «Nerepetare».
+
+## Rânduri schimbate la 19.11
+Doar formatul fișierului `2026-11-17-merita-banii-PENTRU-ANDREEA.md` (la cererea Andreei, 19.11: «Uite cum vreau sa apara»); în acest fișier nu s-a modificat nimic în afara acestei secțiuni; textele, hook-ul, caption-urile, prompturile și faptele sunt neschimbate.
