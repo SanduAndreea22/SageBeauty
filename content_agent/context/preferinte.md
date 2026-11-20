@@ -1244,3 +1244,6 @@ Andreea: «Rămâne sa facem la următorul plan.» Art direction «Beauty Editor
 
 ## 2026-11-19 — Kylie rămâne cu sedilele
 Andreea: «Kylei ramane asa». Imaginile 1, 3, 4 ale caruselului Kylie (Vi 20.11) rămân cu «ș» cu sedilă (și, și, l-aş), fără retuș, ca la 30.09, 24.10, 31.10. Imaginea 2: rămâne o singură reverificare mărită (ă din «plăcut»; î din «îmi» la imaginea 3).
+
+## 2026-11-20 — Agenții se pornesc doar pentru ce e aprobat în plan
+Andreea (după ce am pornit `director-marketing` pe ideea «Diferența dintre lip oil, lip gloss și lip balm», care nu e în plan): «De ce pornești agentii? Agentii se pornesc doar pentru ce e aprobat in plan». Regulă: orchestratorul nu pornește agenți pentru o idee primită care nu e în planul aprobat; ideea (și titlul ei preferat pentru o postare personală, 20.11) se salvează verbatim în `outputs/idei_in_asteptare.md` și intră la planul următor. Excepțiile sunt cele cerute explicit de ea («plan nou», «raport», «brief» la cerere, auditul de reguli când spune ea, seria Studio la cererea ei, verificările din fluxul unui item deja aprobat). Directorul pornit pe ideea lip oil a fost oprit; nu a ajuns să scrie niciun fișier. Textul regulii în `CLAUDE.md`/`orchestrator.md` («Ideea vine din planul aprobat») e deja în acest sens; de verificat la auditul de reguli dacă formularea acoperă cazul «idee primită în afara planului».

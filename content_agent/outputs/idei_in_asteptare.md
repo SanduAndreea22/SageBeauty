@@ -265,3 +265,11 @@ Mi se pare o direcție foarte bună pentru că transformă postările individual
 
 Eu aș începe cu BERRY WINE. 🍷
 (Statut: idee; fără plan, brief sau cercetare. Rubrica/formatul nu sunt stabilite. De clarificat de Andreea când reia planul.)
+
+## 20.11 (Andreea): «Diferența dintre lip oil, lip gloss și lip balm» — idee de postare (NU în planul aprobat)
+Text verbatim: «Diferenta dintre lip oil, lip gloss și lip balm / Idee de postare».
+(Statut: idee; fără brief și fără cercetare (directorul pornit din greșeală a fost oprit); rubrica/formatul nu sunt stabilite. Intră la planul următor, scris de director sau de ea. Tip probabil EDUCAȚIONAL.)
+
+## 20.11 (Andreea): titlu preferat pentru o postare PERSONALĂ — idee (NU în planul aprobat)
+Text verbatim: «Titlul meu preferat: „Când vorbești despre Dior și chai latte într-o lume care îți oferă cafea de la automat.” 😂 asta e super ca si personala.»
+(Statut: idee pentru o postare personală (rubrica 04 Beauty Diaries, EXPERIENȚĂ, doar sâmbăta/duminica); fără plan, brief sau text; nimic inventat despre ea dincolo de titlul ei. De clarificat când se face planul următor.)
