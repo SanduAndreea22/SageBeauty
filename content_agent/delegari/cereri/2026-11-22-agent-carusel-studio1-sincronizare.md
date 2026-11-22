@@ -1,0 +1,5 @@
+# Cerere către agent-carusel (Andreea, 22.11.2026)
+
+Cererea ei, cuvânt cu cuvânt: «Lasam asa textele. Textele nu trebuie sa aiba sursa mereu. Acest tip de postare e una creativa»
+
+Sarcina pentru `agent-carusel`: decizia ei (22.11): textele Studio 1 rămân exact cum sunt (inclusiv slide 4 al ei: «emolient», «promite o notă subtilă», «nuanță delicată»; corecturile propuse de verificator nu se aplică; BLOCANTUL de fapte e ridicat de ea pentru această postare creativă). Pune la zi `outputs/studio/2026-11-12-singura-culoare-calda.md` (raport verificare `outputs/studio/_verificari/2026-11-12-singura-culoare-calda.fapte.md`, punctul D.1): titlul secțiunii de slide-uri → 5 slide-uri; adaugă slide 5 verbatim din `outputs/studio/2026-11-14-studio1-slide5-textul-andreei.md` (și slide 4 verbatim din `…slide4-textul-andreei.md`), cu eticheta [TEXTUL ANDREEI]; actualizează Fișa de surse (slide 4–5 = textul ei, postare creativă: decizia ei 22.11), «Verificare» și «Reguli verificate» învechite (scoate «se spune că», «o singură direcție de întrebare» etc.). Nu schimba niciun text. Adaugă secțiunea «Rânduri schimbate la 22.11».
