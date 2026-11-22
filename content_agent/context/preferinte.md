@@ -1256,3 +1256,6 @@ Andreea: «Stai...raportul cuprinde recomandari si nu am ce sa apeob. Planul e c
 
 ## 2026-11-22 — Capacitatea de postare: cel mult 6 postări (pe săptămână)
 Andreea (despre planul 23–29.11, cu 3 postări, motivat și prin «nu are mult timp»): «Eu postat cel mult 6 postarea ...». Citit: poate posta cel mult 6 postări pe săptămână (cuvintele ei, nemodificate; «pe săptămână» e interpretarea din context). Planul nu mai e limitat la 3 din motivul «nu are timp»; numărul îl alege directorul din date și strategie, maximum 6 (țintă de ritm 4/săptămână, `content_strategy.md`). Trimis directorului pentru refacerea ciornei (`delegari/cereri/2026-11-22-director-marketing-plan-nou-adaos-6-postari.md`).
+
+## 2026-11-22 — Planul 23–29.11 aprobat
+Andreea: «Aprob.» (la ciorna refăcută a planului 23–29.11: Ma 24 Studio 1, Jo 26 «Fond vs BB/CC», Sa 28 «lip oil/gloss/balm», Du 29 personala «Dior și chai latte»; 4 postări). Aplicat: `outputs/planuri/2026-11-23_11-29-plan.md` status aprobat; `context/plan_continut.md` indicator; `outputs/planuri/INDEX.md`; planul 19–22.11 marcat făcut/încheiat 22.11. Rămân de la ea: ideea pentru personală (A «Dior și chai latte» sau B «Pijamalele mele»), imaginile și orele.
