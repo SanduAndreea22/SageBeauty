@@ -39,6 +39,7 @@ Se aplică oricărei imagini cu fața ei îmbrăcată (poze, carusele, reels); n
 | 06.11 | Concealer–fond | bluză din bumbac culoarea scorțișoarei (maro-roșcat călduț), decolteu rotund, pe perete verde-eucalipt pal (copertă + slide 5) |
 | 09.11 | Blush guide (postat 09.11 14:53) | bluză din bumbac albastru-oțel (albastru-gri închis, mat), decolteu barcă, pe perete bej-nisip (slide final) |
 | 13.11 | Rutina de dimineață | bluză din bumbac alb pur (alb optic, mat), decolteu rotund (copertă + slide final) («alb pur» repetat de la 03.10; înainte de regula din 17.11) |
+| 24.11 (draft Jo 26.11) | Fond de ten vs crema BB/CC | bluză din bumbac gri-perlat (gri deschis, cald, cu reflex sidefat, mat), decolteu rotund, pe perete brun-ciocolată (slide final) |
 
 ## Cum alegi o haină nouă
 La alegere: citești tabelul de mai sus și alegi o haină și o culoare care nu apar.
