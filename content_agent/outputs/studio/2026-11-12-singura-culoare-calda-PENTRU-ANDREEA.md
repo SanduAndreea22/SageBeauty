@@ -102,7 +102,7 @@ Text pe imagine, alb cald (crem), sans-serif curat, aliniat la stânga, litere m
 ```
 Păstrează EXACT tubul din fotografia încărcată: aceeași formă, aceleași proporții, aceeași culoare teracotă-portocalie (nu roz, nu somon), același plastic mat, același capac rotunjit neted în partea de jos și același capăt turtit cu striații fine în partea de sus, același desen de papaya, aceeași bandă neagră, același scris de pe ambalaj. Nu îl îmbunătăți și nu schimba nicio literă sau cifră de pe el. Pe tub nu apare niciun alt cod, număr sau text în afara celor din fotografie. Ignoră fundalul cu triunghiuri verzi, umbra și unghiul culcat din poză.
 
-Creează o fotografie de natură moartă, format vertical 4:5, ultimul slide al unui carusel de Instagram. Atmosferă: limpede, liniștită, rece, ca o plansă de muzeu.
+Creează o fotografie de natură moartă, format vertical 4:5, al patrulea slide al unui carusel de Instagram. Atmosferă: limpede, liniștită, rece, ca o plansă de muzeu.
 
 Compoziție frontală și simetrică, pe un fundal gri perlat deschis, neted, cu grăunte fin. Tubul stă în picioare pe capacul rotunjit, pe un bloc mic de piatră gri, în partea de jos-dreapta a imaginii, văzut din față, la nivelul ochilor, cu eticheta întreagă spre cameră, ascuțită, neacoperită de nimic. Lumină moale de studio, rece, un reflex mic pe plastic. Tubul teracotă este singurul lucru cald din imagine; nicio altă culoare caldă, niciun alt obiect. Jumătatea de sus a imaginii și partea de jos-stânga rămân goale, pentru text.
 
@@ -112,7 +112,7 @@ Text pe imagine, în antracit închis pe fundalul deschis, sans-serif curat, ali
 „Nuanța Peach Pink promite o notă subtilă de culoare, însă rezultatul poate varia în funcție de ten.”
 „Un ambalaj teracotă, o nuanță delicată și un produs pe care îl poți avea mereu la îndemână.”
 Jos-stânga, lângă tub, mai mare și bold, ultimul rând, întrebarea: „Dar cum arată, de fapt, această nuanță pe piele?”
-Textul trebuie să fie exact cel dat, fără cuvinte adăugate sau schimbate; fără alt text în imagine în afara celui de pe tub, fără logo adăugat, fără filigran, fără cifre în plus.
+Textul trebuie să fie exact cel dat, fără cuvinte adăugate sau schimbate; fără alt text în imagine în afara celui de pe tub, fără logo adăugat, fără filigran, fără cifre în plus. Pe tub trebuie să scrie exact „TINTED PEACH PINK BALM”, „Baume teinté rose Pêche”, „with natural PAWPAW”, „multi-use moisturising and smoothing”, „99% NATURAL”, „fragrance free and vegan”, „net wt 0.33 fl.oz / 10ml”. Textul de pe slide trebuie să fie exact cel din prompt: litera „i” din „Pink” are punct; ș și ț sunt cu VIRGULĂ (ș, ț), niciodată cu sedilă (ş, ţ); fără pete sau reflexe pe litere.
 ```
 
 **Alt text (la postare):** Un tub teracotă stă în picioare pe un bloc mic de piatră gri, pe un fundal gri deschis, singura culoare caldă din imagine. Textul spune: „Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm. Un balsam multifuncțional, cu efect hidratant și emolient. Poate fi folosit atât pe buze, cât și pe obraji. Nuanța Peach Pink promite o notă subtilă de culoare, însă rezultatul poate varia în funcție de ten. Un ambalaj teracotă, o nuanță delicată și un produs pe care îl poți avea mereu la îndemână.” Întrebarea de final: „Dar cum arată, de fapt, această nuanță pe piele?”
