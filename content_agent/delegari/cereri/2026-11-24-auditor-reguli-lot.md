@@ -1,0 +1,7 @@
+# Cerere către auditor-reguli (Andreea, 24.11.2026)
+
+Cererea ei, cuvânt cu cuvânt:
+«Da aplica. Si dupa te rog sa pornim auditorul de reguli.»
+(după ce orchestratorul a aplicat modificările de regulă aprobate de ea în ziua de 24.11)
+
+Adăugire tehnică (separat de cerere): domeniul, conform `content_agent/CLAUDE.md`, «Protocolul de gestionare a regulilor», pasul 5 (audit pe lot, cu lista fișierelor atinse): modificările de regulă aplicate azi, 24.11, la cererea/aprobarea ei, documentate în `content_agent/context/preferinte.md` (intrările «2026-11-24 …», cele marcate «Modificări aprobate…», «Scopul lui verificator-fapte», «[RETRAS] decizia calendarul…»). Fișierele atinse: `.claude/agents/verificator-fapte.md` (scop: textul slide-urilor + caption-uri; reverificare; reparație o singură dată); `.claude/agents/auditor-copywriting.md` (acoperire pe textele publicate; reparație o singură dată); `.claude/agents/agent-carusel.md` (fișierul PENTRU-ANDREEA); `content_agent/orchestrator.md` (secțiunea «Fișierul PENTRU-ANDREEA», 3a, 3c «Ordine»); `content_agent/prompts/studio_campanie.md` (rândul de predare către Andreea); `content_agent/CLAUDE.md` (rd. 58 stare plan, rd. 145 citirea orchestratorului, rd. 147 excepția pentru perechea verificatorilor, rd. 166); fișiere noi: `content_agent/sablon-PENTRU-ANDREEA.md`, `content_agent/LIMITE-CE-POT-FACE.md`. Raportul: `content_agent/audit/2026-11-24-lot-reguli-zilei.md`. Cauți contradicții, dubluri, reguli depășite și trimiteri rupte create sau lăsate de aceste modificări; nu modifici nimic.
