@@ -41,6 +41,23 @@ Toate: fără mărci, fără nuanță, fără ordinea aplicării, fără medical
 1 (Identificare) = situația cea mai recunoscută și cea mai clară în 2 secunde; rezervă 3 (Contraintuitiv), pentru că dă un detaliu concret susținut de sursă. 5 e cea mai slabă la curiozitate; 4 are X nedovedit; 6 depinde de decizia ei asupra cuvintelor.
 Tipuri folosite: Identificare, Curiozitate, Contraintuitiv, Oprește-te din X, Detaliu concret, Pattern interrupt (6 tipuri diferite; Mit contrazis exclus: nicio idee răspândită confirmată; «Înainte să faci X, citește asta» exclus de brief; Adresare directă exclus: ultimul din log).
 
+## ALEGEREA HOOK-ULUI (director-marketing, 24.11.2026)
+**Hook ales: varianta 1 (Identificare): «Stai în fața raftului cu ulei de buze, gloss și balsam și nu știi ce face fiecare?»**
+**Rezervă: varianta 3 (Contraintuitiv): «Nu tot ce lucește pe buze e gloss: și uleiul de buze lucește, dar mai discret.»**
+**Varianta 6 NU este aleasă.** Deci decizia limbii (cuvintele englezești «lip oil / lip gloss / lip balm» din ideea ei) nu cade la Andreea acum; coperta folosește cuvântul-fir românesc din brief. Formele englezești rămân doar pe ambalajul din imagine.
+
+Motivul (o frază): 1 e situația pe care publicul o recunoaște în sub 2 secunde, promite diferența fără să o dea («ce face fiecare») și slide 2 o livrează direct (ce face uleiul de buze și unde se oprește), fără fapte care să depindă de surse slabe (tone_of_voice.md, «Hook-uri»: Identificare, permis la EDUCAȚIONAL).
+De ce nu celelalte [R]: 2 e corectă, dar mai vagă decât 1; 3 e bună și susținută de raport [F], dar pune greutatea pe un detaliu (luciu discret la ulei) și lasă copertei un cititor care poate nu știe încă ce e uleiul de buze, deci rămâne rezervă; 4 are X («le pui în aceeași categorie») nedovedit ca obicei real; 5 dă aproape tot răspunsul pe copertă și nu are cuvântul-fir; 6 depinde de decizia ei despre limba cuvintelor din titlu, pe care nu vreau să i-o cer fără nevoie.
+
+Verificări (cerute în fișa mea):
+- **Nerepetare de tip [F]:** ultimele 2 din log sunt Luxury Life 21.11 (Adresare directă, din fișierul postării) și Studio 1 24.11 (coperta «Noiembrie a șters toată culoarea din zi.»: afirmație cu personificare, nu Identificare, nu Adresare directă; tipul nu e scris în log, l-am citit din `outputs/studio/2026-11-12-concepte.md`, «COPERTĂ ALESĂ»). Sprâncene 19.11 = Curiozitate. Identificare nu apare în ultimele 3 → ✓.
+- **Nerepetare de idee [F]:** «Sfaturi/idei spuse» ale ultimelor 7 nu conțin diferența dintre produse de buze (verificat și în brief, secțiunea «Nerepetare») → ✓. Coperta nu reia scena din Studio 1.
+- **Hook și întrebarea din caption [H]:** hook-ul ales e formulat ca întrebare, iar brief-ul pune întrebarea (alegere într-un cuvânt: ulei / gloss / balsam) în prima linie de caption. Două întrebări nu sunt interzise (14.11), dar să nu sune la fel: dacă executantul vede că se ating, scrie coperta afirmativ («Ulei de buze, gloss și balsam: le vezi pe raft și nu știi ce face fiecare.»), cu același sens, fără să schimbe tipul. Rămâne la el; nu schimb eu textul.
+- **Plan și brief:** ideea și structura (Sa 28, rubrica 03 Beauty Face-Off, EDUCAȚIONAL, 7 slide-uri) se potrivesc planului aprobat 22.11 și brief-ului din 24.11; hook-ul ales e dintre cele permise la EDUCAȚIONAL și nu conține «eu», mărci, medical sau cifre → ✓.
+- **Regulile rubricii (content_strategy.md):** NEVERIFICAT în acest pas: nu am recitit `content_strategy.md` integral la această cerere; se aplică la textul slide-urilor, nu la alegerea hook-ului.
+
+Citit la acest pas: fișa mea; GRESELI; `abordare-noua/00`; REGULI-COMUNE; `tone_of_voice.md` («Hook-uri», rândurile 52–79); `prompts/director_marketing.md`; brieful Sa 28 integral; fișierul acesta; `log.md` rândurile 200–207 (ultimele cifre; tipurile de hook din fișierele postărilor și Studio, nu din log); `studio/2026-11-12-concepte.md` rândurile 170–194. **NU am citit la această cerere:** `abordare-noua/01`–`06`, `CLAUDE.md` (a venit în context), profilul strategic, `reguli_imagini.md`, `identitate_vizuala.md`, `content_strategy.md`, `brand.md`, `audience.md`, `plan_continut.md`, rapoartele și `retro/`, `verificare.md` §0/§1/§6 (le citisem în 24.11 pentru brief; pentru alegerea unui hook dintre 6 variante nu au schimbat verdictul). **Verificare incompletă pe aceste puncte; alegerea hook-ului e un aviz de hook, nu verdictul final (avizul final = `auditor-copywriting`).**
+
 ## Reguli verificate la acest pas
 - GRESELI 1–4, 10, 13, 16–17: ✓ (fraze întregi, fără «Urmează», fără experiență inventată, tip EDUCAȚIONAL cu Fișă de surse).
 - Hook 1–2 propoziții, situație reală, fără majuscule strigate, fără clișee: ✓ (variantele 2, 3, 4 și 6 au două segmente, dar o singură propoziție).
