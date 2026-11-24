@@ -273,3 +273,7 @@ Text verbatim: «Diferenta dintre lip oil, lip gloss și lip balm / Idee de post
 ## 20.11 (Andreea): titlu preferat pentru o postare PERSONALĂ — idee (NU în planul aprobat)
 Text verbatim: «Titlul meu preferat: „Când vorbești despre Dior și chai latte într-o lume care îți oferă cafea de la automat.” 😂 asta e super ca si personala.»
 (Statut: idee pentru o postare personală (rubrica 04 Beauty Diaries, EXPERIENȚĂ, doar sâmbăta/duminica); fără plan, brief sau text; nimic inventat despre ea dincolo de titlul ei. De clarificat când se face planul următor.)
+
+## 24.11 (Andreea): idee pentru seria Studio — «POV: de la drugstore la luxury» (NU în planul aprobat)
+Text verbatim: «Dar stai că putem face o variantă și mai amuzantă: „POV: vrei să faci trendul de la makeup drugstore la luxury, dar realizezi că ai început direct de la luxury.” 🤣🤣❤️ Asta ar fi idee tot de studio».
+(Statut: idee pentru seria Studio, ton amuzant; fără plan, brief sau cercetare; produsele, conceptul și rubrica le alege `creative-director` când ideea intră într-un plan; nu pornesc agenți, nu e în planul 23–29.11. De clarificat de Andreea când se face planul următor sau dacă vrea să o adăugi acum în planul activ.)
