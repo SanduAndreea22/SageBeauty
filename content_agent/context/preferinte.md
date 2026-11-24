@@ -1274,3 +1274,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 - Decizia ei: calendarul îl aprobă ea; sarcinile le stabilește ea; **orchestratorul nu pornește agenți și nu creează postări din calendar fără cererea și aprobarea ei explicită, pe postare/etapă**; nu extinde brief-ul, nu anticipează etape următoare. Regulile se aplică ÎNAINTE de execuție, nu se invocă după ce ea atrage atenția.
 - Aplicat: lucrul pe Sa 28 oprit (item în PAUZĂ în planul 23–29.11); nimic nu se șterge (decide ea); STARE actualizat. Joi 26 rămâne cererea ei curentă.
 - Notă: textul din `orchestrator.md`/`CLAUDE.md`/plan care spune «ia următorul item din plan» se aplică doar cu cererea ei explicită pe item; aducerea textului la zi se face prin protocolul regulilor, doar dacă vrea ea.
+
+## 2026-11-24 (seara) — Andreea reia Sa 28: «Acum daca tot te ai apuca reia! Dar sa nu mai greșește!!»
+- Aprobare explicită a ei pentru **continuarea lucrului pe Sa 28** (lip oil/gloss/balm), doar pe lanțul deja început: reverificare fapte → reverificare auditor → fișier `PENTRU-ANDREEA` pentru sâmbătă. Nimic în plus: fără alte postări, fără etape noi (imaginile, `verificator-imagini`, stories etc. doar când cere ea). Pauza din plan se ridică doar pentru acest lanț.
