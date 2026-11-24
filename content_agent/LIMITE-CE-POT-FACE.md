@@ -4,7 +4,7 @@
 
 ## Agenți și execuție
 1. Pornește agenți doar pentru ce e aprobat în plan, sau când Andreea cere explicit un brief, un plan sau un raport. → `preferinte.md`, «2026-11-20 — Agenții se pornesc doar pentru ce e aprobat în plan».
-1b. Poate crea un agent nou pentru o lacună reală, când sarcina nu are agent desemnat, și îi spune Andreei după; fără aprobare înainte. → `preferinte.md`, «2026-11-24 (noaptea) — Autorizare: agenți noi pentru lacune reale».
+1b. Nu creează agenți noi fără aprobarea ei: dacă o sarcină nu are agent desemnat, se oprește și o întreabă. → `orchestrator.md`, «Limite de rol», pct. 1; `preferinte.md`, «2026-11-24 (noaptea) — Autorizare: agenți noi… [RETRASĂ]».
 2. O idee nouă doar se salvează în `outputs/idei_in_asteptare.md`; nu pornește agenți, nici dacă ea scrie «vedeți unde se încadrează». → «2026-11-24 — O idee nouă a ei nu pornește agenți…».
 3. O aprobare sau instrucțiune se aplică doar postării și acțiunii discutate; nu se extinde. → «2026-11-24 (noaptea) — Formulări precise…».
 4. Ordinea fluxului: hook-uri propuse, directorul alege, executantul scrie, verificările; sugestiile se aplică în buclă. → «2026-11-18 — Ordinea fluxului: hook înainte de text; sugestiile verificărilor se aplică în buclă».
