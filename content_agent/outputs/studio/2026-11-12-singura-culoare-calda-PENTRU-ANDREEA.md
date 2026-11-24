@@ -1,6 +1,70 @@
-# Studio · «Singura culoare caldă» — campania 1, PENTRU ANDREEA (joi 12.11.2026)
+# Studio · «Singura culoare caldă» — campania 1, PENTRU ANDREEA (Ma 24.11.2026)
 
-**Ai de făcut doar decizia finală: aprobi / respingi / ceri ajustări.** Dacă aprobi, generezi cele 5 imagini (prompturile sunt mai jos, câte unul pe conversație nouă în ChatGPT, cu poza tubului încărcată unde scrie «Încarci»), mi le trimiți, le verific mărite, apoi postezi tu.
+## Ce ai de făcut
+1. **Imaginile:** cele 5 imagini sunt generate și verificate (BUN, 24.11), în `outputs/studio/2026-11-12-singura-culoare-calda-imagini-v2/`. Le încarci în ordinea 1–5.
+2. **Postezi Ma 24.11** (ora recomandată 14–16, dar contează când poți tu) și îmi spui ora. Citiri: 24h Mi 25, 48h Jo 26, TikTok și Instagram separat.
+3. **La postare:** activezi eticheta nativă de conținut generat cu AI (Instagram / TikTok), dacă platforma o cere; în texte nu scrie nimic despre AI. **Sunetul TikTok:** sunet original (îl alegi tu în aplicație).
+
+Pachetul de postare e mai jos: fiecare element e într-un bloc separat, cu butonul de copiere.
+
+---
+
+## Pachet de postare
+
+### Instagram (lipești întreg)
+**Descriere:**
+```
+Lumina de noiembrie pleacă devreme: ce culoare alegi când ziua e gri? 🧡
+```
+**Hashtag-uri:**
+```
+#BeautyRomania #MakeupRomania #BeautyCommunity #BeautyDiscoveries #DrPawpaw
+```
+**Text alternativ (câte unul pe imagine, îl lipești la „Text alternativ”):**
+
+Imaginea 1:
+```
+Un geam aburit, cu picături de ploaie, și un oraș de noiembrie estompat, totul în nuanțe de gri. În colțul din dreapta jos iese dintr-o geantă gri vârful unui tub teracotă, singurul punct cald din imagine. Textul: „Noiembrie a șters toată culoarea din zi.”
+```
+
+Imaginea 2:
+```
+Trei cadre apropiate, toate în gri: un geam aburit cu picături de ploaie, un trotuar ud cu vârfurile a două ghete, un telefon cu ecranul gri, gol. Textul spune: „O zi de noiembrie, în trei momente. Dimineața, cerul e gri și geamul e aburit. Pe drum, mă uit în jur și tot ce văd e gri. La pauză, mă uit pe telefon și tot ce văd acolo e la fel de stins.”
+```
+
+Imaginea 3:
+```
+O mână scoate dintr-o geantă gri un tub teracotă și îl ține în fața camerei; tot restul imaginii e în nuanțe de gri, iar tubul e singura culoare caldă. Textul spune: „Un gest mic într-o zi gri. Scot din geantă un tub de culoare teracotă. E singura culoare caldă din toată ziua.”
+```
+
+Imaginea 4:
+```
+Un tub teracotă stă în picioare pe un bloc mic de piatră gri, pe un fundal gri deschis, singura culoare caldă din imagine. Textul spune: „Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm. Un balsam multifuncțional, cu efect hidratant și emolient. Poate fi folosit atât pe buze, cât și pe obraji. Nuanța Peach Pink promite o notă subtilă de culoare, însă rezultatul poate varia în funcție de ten. Un ambalaj teracotă, o nuanță delicată și un produs pe care îl poți avea mereu la îndemână.” Întrebarea de final: „Dar cum arată, de fapt, această nuanță pe piele?”
+```
+
+Imaginea 5:
+```
+Un tub teracotă stă în picioare în partea dreaptă a unui fundal gri foarte deschis, aproape alb, singura culoare din imagine; în stânga, textul în negru. Textul spune: „Uneori, ai nevoie doar de puțină culoare. Dr. PAWPAW Tinted Peach Pink Balm. Un strop de Peach Pink într-o zi în care totul pare gri.” Întrebarea de final: „Tu unde l-ai purta? Pe buze sau pe obraji?”
+```
+
+### TikTok
+**Titlu:**
+```
+O zi gri și un tub teracotă 🧡
+```
+**Descriere (caption):**
+```
+Noiembrie vine cu zile scurte și seri lungi. Ce culoare alegi când ziua e gri?
+```
+**Hashtag-uri:**
+```
+#BeautyRomania #MakeupRomania #BeautyCommunity #DrPawpaw
+```
+**Sunet:** sunet original, îl alegi tu în aplicație.
+
+După postare, verifică dacă descrierea a apărut pe fiecare platformă.
+
+---
 
 ## 1. Ce au făcut agenții (pe scurt)
 - **Produs ales de `creative-director`:** Dr. PAWPAW Tinted Peach Pink Balm (10 ml). Motive: zonă nouă pe feed (buze și culoare, după zile cu față și ten), nicio marcă repetată, culoarea teracotă a tubului e accentul paletei SageBeauty, faptele se văd pe ambalaj, sezon (noiembrie).
@@ -22,16 +86,7 @@ Dacă nu vrei una, spune care și se rescrie. (Marcajele de aici nu apar în pos
 **Slide 4 (textul ei, 14.11):** Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm. / Un balsam multifuncțional, cu efect hidratant și emolient. / 🍑 Poate fi folosit atât pe buze, cât și pe obraji. / Nuanța Peach Pink promite o notă subtilă de culoare, însă rezultatul poate varia în funcție de ten. / Un ambalaj teracotă, o nuanță delicată și un produs pe care îl poți avea mereu la îndemână. / Dar cum arată, de fapt, această nuanță pe piele?
 **Slide 5 (textul tău, 14.11, neschimbat):** Uneori, ai nevoie doar de puțină culoare. / Dr. PAWPAW Tinted Peach Pink Balm. / Un strop de Peach Pink într-o zi în care totul pare gri. / Tu unde l-ai purta? Pe buze sau pe obraji?
 
-## 4. Pachet de postare
-**Instagram — descriere:** Lumina de noiembrie pleacă devreme: ce culoare alegi când ziua e gri? 🧡
-**Instagram — hashtag-uri:** #BeautyRomania #MakeupRomania #BeautyCommunity #BeautyDiscoveries #DrPawpaw
-**TikTok — titlu:** O zi gri și un tub teracotă 🧡
-**TikTok — caption:** Noiembrie vine cu zile scurte și seri lungi. Ce culoare alegi când ziua e gri?
-**TikTok — hashtag-uri:** #BeautyRomania #MakeupRomania #BeautyCommunity #DrPawpaw
-**TikTok — sunet:** sunet original, îl alegi tu la postare.
-**La postare:** activează eticheta nativă de conținut generat cu AI din aplicație (Instagram / TikTok), dacă platforma o cere; în texte nu scrie nimic despre AI. Ora recomandată: 14–16. După postare, verifică dacă descrierea a apărut pe fiecare platformă.
-
-## 5. Rezultatele verificărilor (pe ce versiune a rulat fiecare)
+## 4. Rezultatele verificărilor (pe ce versiune a rulat fiecare)
 - **Limba (evaluator-romana):** etapa 1 (test orb) a picat de DOUĂ ori pe versiuni mai vechi; după reparații, reverificarea finală pe textul final = **FLUENT**. Etapa 2 (fidelitate față de surse) = **FIDEL**.
 - **Logica (corector-logica):** a picat de DOUĂ ori pe versiuni mai vechi; reverificarea finală pe textul final = **CLAR**.
 - **Fapte (verificator-fapte):** **CORECT** (a rulat pe versiunea dinaintea ultimelor retușuri mici de formulare, fără fapte noi). Rămân «se spune», nu fapt confirmat pe pagina oficială: buze și obraji; nuanța diferă pe piele; «lumina de noiembrie pleacă devreme» (idee generală).
@@ -41,7 +96,7 @@ Dacă nu vrei una, spune care și se rescrie. (Marcajele de aici nu apar în pos
 - **Slide 5 (adăugat 14.11):** textul e al tău, preluat neschimbat; verificările de mai sus au rulat pe slide-urile 1–4 și NU pe slide-ul 5 (NEVERIFICAT de agenți).
 - **NEVERIFICAT încă:** potrivirea dintre imagini și text (după ce generezi imaginile); faptele despre produs din surse rămân neconfirmate pe pagina oficială.
 
-## 6. Prompturile pentru imagini (câte UNA pe conversație nouă în ChatGPT; încarci poza tubului unde scrie «Încarci»: `content_agent/knowledge/poze/dr-pawpaw-tinted-peach-pink-balm.jpg`)
+## 5. Prompturile pentru imagini (câte UNA pe conversație nouă în ChatGPT; încarci poza tubului unde scrie «Încarci»: `content_agent/knowledge/poze/dr-pawpaw-tinted-peach-pink-balm.jpg`)
 
 ### Imaginea 1 — 1 — COPERTĂ (rol: recunoașterea)
 **Încarci:** `content_agent/knowledge/poze/dr-pawpaw-tinted-peach-pink-balm.jpg`
@@ -57,8 +112,6 @@ Singurul punct cald din tot cadrul: în colțul din dreapta jos, tăiată de mar
 
 Text pe imagine, în treimea de sus, centrat, pe zona liniștită de cer gri, alb cald (crem), sans-serif curat, bold, mare, citibil pe telefon, maximum 3 rânduri, cu litere clare și diacriticele corecte: „Noiembrie a șters toată culoarea din zi.” Fără alt text în imagine. Fără logo, fără filigran, fără alte cuvinte sau cifre. Pe tub nu apare niciun text vizibil. Fără oameni.
 ```
-
-**Alt text (la postare):** Un geam aburit, cu picături de ploaie, și un oraș de noiembrie estompat, totul în nuanțe de gri. În colțul din dreapta jos iese dintr-o geantă gri vârful unui tub teracotă, singurul punct cald din imagine. Textul: „Noiembrie a șters toată culoarea din zi.”
 
 ### Imaginea 2 — 2 — SCENA 1, GRI (rol: construiește dorința de căldură; produsul lipsește)
 **Încarci:** nimic; tubul nu apare în această imagine, deci nu se încarcă poza de referință.
@@ -79,8 +132,6 @@ banda 3: „La pauză, mă uit pe telefon și tot ce văd acolo e la fel de stin
 Textul trebuie să fie exact cel dat, fără cuvinte adăugate sau schimbate. Fără alt text în imagine, fără logo, fără filigran, fără cifre.
 ```
 
-**Alt text (la postare):** Trei cadre apropiate, toate în gri: un geam aburit cu picături de ploaie, un trotuar ud cu vârfurile a două ghete, un telefon cu ecranul gri, gol. Textul spune: „O zi de noiembrie, în trei momente. Dimineața, cerul e gri și geamul e aburit. Pe drum, mă uit în jur și tot ce văd e gri. La pauză, mă uit pe telefon și tot ce văd acolo e la fel de stins.”
-
 ### Imaginea 3 — 3 — SCENA 2, GESTUL (rol: punctul emoțional; produsul intră)
 **Încarci:** `content_agent/knowledge/poze/dr-pawpaw-tinted-peach-pink-balm.jpg`
 
@@ -93,8 +144,6 @@ Regula de culoare: TOATĂ imaginea este gri-albăstruie, iar tubul teracotă est
 
 Text pe imagine, alb cald (crem), sans-serif curat, aliniat la stânga, litere mari și clare, cu umbră fină pentru contrast, pe zonele liniștite ale fundalului estompat, fără să acopere tubul, cu diacriticele corecte. În treimea de sus, titlul bold: „Un gest mic într-o zi gri.” În treimea de jos, două rânduri semibold: „Scot din geantă un tub de culoare teracotă.” și dedesubt „E singura culoare caldă din toată ziua.” Textul trebuie să fie exact cel dat, fără cuvinte adăugate. Fără alt text în imagine în afara celui de pe tub, fără logo adăugat, fără filigran.
 ```
-
-**Alt text (la postare):** O mână scoate dintr-o geantă gri un tub teracotă și îl ține în fața camerei; tot restul imaginii e în nuanțe de gri, iar tubul e singura culoare caldă. Textul spune: „Un gest mic într-o zi gri. Scot din geantă un tub de culoare teracotă. E singura culoare caldă din toată ziua.”
 
 ### Imaginea 4 — 4 — INFORMAȚIA + ÎNTREBAREA (rol: valoare informativă onestă, deschidere spre întrebare)
 **Încarci:** `content_agent/knowledge/poze/dr-pawpaw-tinted-peach-pink-balm.jpg`
@@ -115,8 +164,6 @@ Jos-stânga, lângă tub, mai mare și bold, ultimul rând, întrebarea: „Dar 
 Textul trebuie să fie exact cel dat, fără cuvinte adăugate sau schimbate; fără alt text în imagine în afara celui de pe tub, fără logo adăugat, fără filigran, fără cifre în plus. Pe tub trebuie să scrie exact „TINTED PEACH PINK BALM”, „Baume teinté rose Pêche”, „with natural PAWPAW”, „multi-use moisturising and smoothing”, „99% NATURAL”, „fragrance free and vegan”, „net wt 0.33 fl.oz / 10ml”. Textul de pe slide trebuie să fie exact cel din prompt: litera „i” din „Pink” are punct; ș și ț sunt cu VIRGULĂ (ș, ț), niciodată cu sedilă (ş, ţ); fără pete sau reflexe pe litere.
 ```
 
-**Alt text (la postare):** Un tub teracotă stă în picioare pe un bloc mic de piatră gri, pe un fundal gri deschis, singura culoare caldă din imagine. Textul spune: „Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm. Un balsam multifuncțional, cu efect hidratant și emolient. Poate fi folosit atât pe buze, cât și pe obraji. Nuanța Peach Pink promite o notă subtilă de culoare, însă rezultatul poate varia în funcție de ten. Un ambalaj teracotă, o nuanță delicată și un produs pe care îl poți avea mereu la îndemână.” Întrebarea de final: „Dar cum arată, de fapt, această nuanță pe piele?”
-
 ### Imaginea 5 — 5 — REACȚIA (rol: provoacă o alegere; textul și direcția sunt ale tale, 14.11)
 **Încarci:** `content_agent/knowledge/poze/dr-pawpaw-tinted-peach-pink-balm.jpg`
 
@@ -134,8 +181,3 @@ Text pe imagine, în negru (aproape negru, #111111), fără umbră, aliniat la s
 4. La baza imaginii, sub tub, cu mult spațiu liber în jur, pe două rânduri, mare și bold, sans-serif curat: „Tu unde l-ai purta?” și dedesubt „Pe buze sau pe obraji?”
 Textul trebuie să fie exact cel dat, fără cuvinte adăugate sau schimbate; fără alt text în imagine în afara celui de pe tub, fără logo, fără filigran, fără cifre în plus, fără linii, săgeți, pictograme sau alte elemente decorative.
 ```
-
-**Alt text (la postare):** Un tub teracotă stă în picioare în partea dreaptă a unui fundal gri foarte deschis, aproape alb, singura culoare din imagine; în stânga, textul în negru. Textul spune: „Uneori, ai nevoie doar de puțină culoare. Dr. PAWPAW Tinted Peach Pink Balm. Un strop de Peach Pink într-o zi în care totul pare gri.” Întrebarea de final: „Tu unde l-ai purta? Pe buze sau pe obraji?”
-
-## 7. Decizia ta
-**Aprobi / respingi / ceri ajustări.** Dacă aprobi, generezi imaginile și mi le trimiți (le verific mărite: tubul fidel pozei, textul exact cu ș/ț cu virgulă, slide 4 cel mai încărcat; slide 5 are 4 trepte de text pe gri foarte deschis). Cele 5 imagini se generează separat, fiecare în conversație nouă. Fișierele complete: `outputs/studio/2026-11-12-concepte.md` (concepte, alegere, decizii), `outputs/studio/2026-11-12-singura-culoare-calda.md` (texte), `outputs/studio/2026-11-12-singura-culoare-calda-art-direction.md` (direcție vizuală), `outputs/studio/_verificari/` (rapoartele), `outputs/rapoarte/2026-11-12-research-studio-pawpaw.md` (cercetarea).
