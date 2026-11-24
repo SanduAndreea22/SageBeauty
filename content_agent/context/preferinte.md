@@ -1265,3 +1265,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-11-24 — Formatul fișierului PENTRU-ANDREEA (Andreea: «Poți să-i dai agentului cumva să aibă și formatul, că poate nu știe»)
 - Formatul în vigoare (sus «Ce ai de făcut», imediat «Pachet de postare» în blocuri de cod copiabile, apoi imaginile) e acum scris în `orchestrator.md`, secțiunea «Fișierul PENTRU-ANDREEA» (model: sprâncene 19.11), cu trimitere în `.claude/agents/agent-carusel.md`. Înainte, regula trimitea la modelul vechi din 24.10 (pudra).
+
+## 2026-11-24 — O idee nouă a ei nu pornește agenți, nici cu «Vedeți unde se încadrează» (Andreea: «Pai daca e idee!!»)
+- Storytime «evoluția preferințelor de makeup» (Flawless Filter / highlighter Milk, glow în locul fondului de ten) a fost trimisă «ca idee» cu «Vedeți unde se încadrează». Orchestratorul a pornit `director-marketing` pentru încadrare; ea a oprit: ideea rămâne idee. Reținut: o idee nouă se salvează în `outputs/idei_in_asteptare.md` și atât; agenții pornesc doar pentru itemii din planul aprobat sau când cere ea explicit un brief/plan/raport. Încadrarea se face la planul următor. (A doua oară la rând, după lip oil 20.11; regula există deja în intrarea din 20.11; execuția a fost greșită.)
