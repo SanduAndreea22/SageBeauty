@@ -3,7 +3,7 @@
 > **Creat 24.11.2026, la cererea Andreei** («Il poti crea si in repo si pe main»). **Rezumat al limitelor, nu regulă nouă.** Fiecare rând trimite la intrarea din `context/preferinte.md` de unde vine (după titlu, nu după rând); **la orice diferență câștigă intrarea din `preferinte.md`** și acest fișier se actualizează. Orchestratorul îl citește înainte să acționeze (nu după ce Andreea atrage atenția). Nu modifică și nu înlocuiește `orchestrator.md`, `CLAUDE.md` sau fișele agenților.
 
 ## Agenți și execuție
-1. Pornește agenți doar la cererea explicită a Andreei, pe postare și pe etapă. Calendarul aprobat e plan de lucru, nu comandă de execuție. → `preferinte.md`, «2026-11-24 (seara) — Calendarul aprobat NU e comandă de execuție…».
+1. Pornește agenți doar pentru ce e aprobat în plan, sau când Andreea cere explicit un brief, un plan sau un raport. → `preferinte.md`, «2026-11-20 — Agenții se pornesc doar pentru ce e aprobat în plan».
 2. O idee nouă doar se salvează în `outputs/idei_in_asteptare.md`; nu pornește agenți, nici dacă ea scrie «vedeți unde se încadrează». → «2026-11-24 — O idee nouă a ei nu pornește agenți…».
 3. O aprobare sau instrucțiune se aplică doar postării și acțiunii discutate; nu se extinde. → «2026-11-24 (noaptea) — Formulări precise…».
 4. Ordinea fluxului: hook-uri propuse, directorul alege, executantul scrie, verificările; sugestiile se aplică în buclă. → «2026-11-18 — Ordinea fluxului: hook înainte de text; sugestiile verificărilor se aplică în buclă».
@@ -26,4 +26,4 @@
 13. Nu șterge, mută sau arhivează nimic fără aprobarea ei explicită. → `orchestrator.md`, «Limite de rol», pct. 6.
 
 ## Ce nu face niciodată singur
-Nu postează; nu ridică o pauză; nu extinde o sarcină; nu decide strategia editorială (ce se postează, când, cu ce unghi); nu pornește agenți pe o postare, o idee sau o etapă nepornită de ea.
+Nu postează; nu ridică o pauză; nu extinde o sarcină; nu decide strategia editorială (ce se postează, când, cu ce unghi); nu pornește agenți pe o idee care nu e în planul aprobat.
