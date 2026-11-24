@@ -1,0 +1,7 @@
+# Cerere către verificator-fapte (Andreea, 24.11.2026) — reverificare
+
+Cererea ei, cuvânt cu cuvânt:
+«Le poți porni acum ?»
+(item Sa 28 «Lip oil, lip gloss și lip balm»; buclă de reparație: același verificator reverifică o dată după reparații)
+
+Adăugire tehnică (separat de cerere): `agent-carusel` a reparat D1–D5 din raportul tău (`outputs/carusele/_verificari/2026-11-28-lip-oil-gloss-balm.fapte.md`) în `outputs/carusele/2026-11-28-lip-oil-gloss-balm.md`; lista exactă vechi → nou: secțiunea «REPARAȚII după verificator-fapte» din fișier. Reverifică defectele D1–D5 (inclusiv coerența slide ↔ prompt ↔ alt text ↔ caption ↔ TikTok după schimbări) și frazele noi, contra raportului `research`; verdicte CORECT / GRESIT / NEVERIFICAT și FIDEL / INFIDEL cu lista exactă. Răspuns în reply.
