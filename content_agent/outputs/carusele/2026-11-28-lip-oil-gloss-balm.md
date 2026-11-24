@@ -1,6 +1,6 @@
 # CARUSEL: Diferența dintre ulei de buze, gloss și balsam de buze — MESAJ PRINCIPAL: uleiul de buze, glossul și balsamul de buze nu fac aceeași treabă pe buze (îngrijire / luciu / senzația și finisajul lăsat), fiecare are limita lui, iar alegerea pornește de la ce vrei să obții.
 
-Status: PASUL 2 livrat (24.11): hook ales de director (varianta 1) → livrarea completă e la secțiunea «LIVRARE (Pasul 2)» de la sfârșitul fișierului (argument, concept vizual 07, 7 slide-uri cu prompturi, caption, TikTok, alt text). Pasul 1 (Fișa de surse, hook-uri, alegerea) rămâne mai jos neschimbat. Încă neverificat de `verificator-fapte` și `auditor-copywriting`.
+Status: PASUL 2 livrat (24.11): hook ales de director (varianta 1) → livrarea completă e la secțiunea «LIVRARE (Pasul 2)» de la sfârșitul fișierului (argument, concept vizual 07, 7 slide-uri cu prompturi, caption, TikTok, alt text). Pasul 1 (Fișa de surse, hook-uri, alegerea) rămâne mai jos neschimbat. Reparat (24.11) după `verificator-fapte` (D1–D5) și după `auditor-copywriting` rularea 1 (E1–E7, E9; secțiunea «REPARAȚII după auditor-copywriting» de la sfârșit). De reverificat: `verificator-fapte` pe frazele schimbate (inclusiv punctul E8, nerezolvat) și apoi `auditor-copywriting` doar dacă cere fluxul (regula 12 GRESELI: control mecanic Grep).
 Item: Sa 28 din planul activ `outputs/planuri/2026-11-23_11-29-plan.md` (aprobat 22.11); ideea ei din 20.11. Brief: `outputs/briefuri/2026-11-24-item-sa28-lip-oil-gloss-balm.md` (cu «REZULTAT — Testul perechii»: DA, 7 slide-uri). Raport `research`: `outputs/rapoarte/2026-11-24-research-lip-oil-gloss-balm.md`. Cerere: `delegari/cereri/2026-11-24-agent-carusel-sa28-hook-uri.md`.
 
 ## Fișa de surse (Pasul 0)
@@ -86,7 +86,7 @@ Hook ales: varianta 1. Coperta o scriu cum a ales directorul (cu semnul întreb�
 ## Argumentul (3 propoziții)
 1. Uleiul de buze, glossul și balsamul de buze nu fac aceeași treabă pe buze, deși arată asemănător pe raft.
 2. Sursele (bloguri de mărci și magazine, [O], formulate prudent «de obicei») le deosebesc pe textură, tip de luciu, culoare și scop: uleiul îngrijește ușor și dă un luciu discret, glossul dă un luciu mare și uneori culoare, balsamul hidratează și are un finisaj natural.
-3. De aceea cititoarea alege după ce vrea să obțină pe buze, iar fiecare produs are o limită a lui.
+3. De aceea cititoarea alege după ce vrea să obțină pe buze, iar fiecare produs are dezavantajul lui.
 
 **Test argument:** fiecare verdict are propoziția care îl justifică: «nu sunt același produs» (slide 7) vine după rândurile cu efect și limită din slide 2–5; «balsamul dacă buzele sunt uscate / uleiul pentru îngrijire cu luciu discret / glossul pentru culoare și luciu mare» (slide 6) vine din efectul fiecăruia arătat în slide 2–4. Fără «deci» fără motiv. ✓
 
@@ -94,10 +94,10 @@ Hook ales: varianta 1. Coperta o scriu cum a ales directorul (cu semnul întreb�
 Variante (min. 5): 1 Identificare (ALEASĂ), 2 Curiozitate, 3 Contraintuitiv (rezervă), 4 Oprește-te din X, 5 Detaliu concret, 6 Pattern interrupt: textele sunt în secțiunea «Variante hook» de mai sus.
 
 ## Concept vizual (direcția 07: Beauty Magazine + Macro & Texture Story + The Honest Review)
-- **Concept:** un «număr de revistă de beauty» despre trei produse de buze: același decor în toate cele 7 imagini, dar cadre diferite, ca o secvență foto de revistă. Macro pe sticlă și pe tuburi (uleiul se vede prin sticlă; la gloss și balsam textura nu se vede în poze, deci nu o inventez), structură de «Honest Review»: câte un slide pe produs cu «ce face / care e limita», apoi contrast și alegere.
+- **Concept:** un «număr de revistă de beauty» despre trei produse de buze: același decor în toate cele 7 imagini, dar cadre diferite, ca o secvență foto de revistă. Macro pe sticlă și pe tuburi (uleiul se vede prin sticlă; la gloss și balsam textura nu se vede în poze, deci nu o inventez), structură de «Honest Review»: câte un slide pe produs cu «ce face / care e dezavantajul», apoi contrast și alegere.
 - **Fotografia necesară (poze reale, `knowledge/poze/buze/`):** ulei = `2026-09-30-buze-07-nyx-gisou-nuante.jpg` (doar sticla Gisou); gloss = `2026-09-30-buze-10-alixavien-nuante.jpg` (doar tubul din mijloc, la slide 3) și `2026-09-30-buze-04-alix-nl-gosh.jpg` (tubul de gloss din stânga + tubul roz NL Beauty); balsam = `buze-04` (doar tubul roz). Coperta și slide-urile 5, 6, 7: două poze încărcate în aceeași conversație (`buze-07` + `buze-04`), cu linie explicită pentru fiecare produs.
 - **Suprafața fixă a setului (§2C):** mătase satinată ivory, mată-lucioasă, ușor ondulată, întinsă pe blat, cu un perete blush-peach pal, mat, estompat în spate; lumină de studio moale direcțională din stânga sus, umbre moi. Nu e gri rece (Studio 1) și nici obiecte generice (Fond vs BB/CC). **NEVERIFICAT:** nu am căutat «mătase/satin» ca suprafață în toate fișierele din `outputs/` (am verificat «plută», «travertin», «gips», «ceramică», «tencuială» în carusele/postări din noiembrie: folosite); orchestratorul confirmă înainte de generare.
-- **Elemente grafice comune:** titlu îngroșat mare sans-serif în maro ciocolată (pe fundal deschis); text secundar subțire, același maro; accent terracotta doar la cuvântul «Limita» și la liniile fine; paleta: blush pink, warm peach, ivory, chocolate brown. Fără casete opace, fără iconițe. Textul ocupă ~1/3 din imagine (țintă; pe slide 5–7 mai mult, cu litere mari).
+- **Elemente grafice comune:** titlu îngroșat mare sans-serif în maro ciocolată (pe fundal deschis); text secundar subțire, același maro; accent terracotta doar la cuvântul «Dezavantajul» și la liniile fine; paleta: blush pink, warm peach, ivory, chocolate brown. Fără casete opace, fără iconițe. Textul ocupă ~1/3 din imagine (țintă; pe slide 5–7 mai mult, cu litere mari).
 - **Compoziție pe slide (diferită, titlul pe poziții diferite):**
   1 grup din cele trei, 45° de sus, evantai în jumătatea de jos; titlu sus, stânga.
   2 macro: sticla de ulei în diagonală, apropiată, în dreapta-sus; titlu și text în jumătatea de jos.
@@ -116,25 +116,25 @@ Variante (min. 5): 1 Identificare (ALEASĂ), 2 Curiozitate, 3 Contraintuitiv (re
 Text: «Stai în fața raftului cu ulei de buze, gloss și balsam și nu știi ce face fiecare?»
 
 **Slide 2**
-Titlu: «Uleiul de buze: ce face și care e limita lui»
+Titlu: «Uleiul de buze: ce face și care e dezavantajul lui»
 Text: «De obicei, uleiul de buze are o textură fluidă și îngrijește ușor buzele, cu un luciu discret, natural. Poate fi transparent sau poate avea o nuanță fină.»
-«Limita lui: de obicei dă un luciu mai discret decât glossul.»
+«Dezavantajul lui: de obicei dă un luciu mai discret decât glossul.»
 
 **Slide 3**
-Titlu: «Glossul de buze: ce face și care e limita lui»
-Text: «Glossul de buze dă un luciu mare, ca de sticlă, și poate face buzele să pară mai pline. De obicei are mai multă culoare decât uleiul de buze.»
-«Limita lui: de obicei e mai gros și poate fi lipicios; la unele formule se simte greu când e dat în straturi, iar multe formule noi nu sunt lipicioase.»
+Titlu: «Glossul de buze: ce face și care e dezavantajul lui»
+Text: «Glossul de buze dă un luciu mare, care reflectă lumina, și poate face buzele să pară mai pline. De obicei are mai multă culoare decât uleiul de buze.»
+«Dezavantajul lui: de obicei e mai gros și poate fi lipicios (multe formule noi nu sunt); la unele formule se simte greu când pui mai multe straturi.»
 
 **Slide 4**
-Titlu: «Balsamul de buze: ce face și care e limita lui»
+Titlu: «Balsamul de buze: ce face și care e dezavantajul lui»
 Text: «Balsamul de buze hidratează și lasă pe buze un strat care păstrează umezeala. De obicei are o textură densă, aproape solidă, și un finisaj natural, spre satinat. Balsamul se poate pune și sub gloss.»
-«Limita lui: de obicei dă puțin luciu, iar la balsamul colorat culoarea e modestă.»
+«Dezavantajul lui: de obicei dă puțin luciu, iar la balsamul colorat culoarea se vede puțin.»
 
 **Slide 5 (Face-Off: contrast pe axe)**
 Titlu: «Cum se deosebesc de obicei ulei de buze, gloss și balsam de buze»
 Rânduri: «Textura: uleiul de buze e fluid, glossul e mai gros, balsamul e dens.»
 «Luciul: uleiul de buze are unul discret, glossul unul mare, balsamul unul natural, spre satinat.»
-«Culoarea: uleiul de buze are puțină, glossul mai multă, balsamul e transparent sau are o nuanță fină.»
+«Culoarea: uleiul de buze și balsamul sunt transparente sau cu o nuanță fină, glossul are de obicei mai multă.»
 «Scopul: uleiul de buze îngrijește ușor, glossul dă efect de machiaj, balsamul hidratează.»
 
 **Slide 6 (alegerea; re-hook prin conținut: pornește de la ce vrea cititoarea)**
@@ -144,9 +144,9 @@ Rânduri: «Buzele se simt uscate? Balsamul de buze.»
 «Vrei culoare, luciu mare sau buze care par mai pline? Glossul de buze.»
 
 **Slide 7 (REZUMAT, titlu propriu, încheie cu concluzie)**
-Titlu: «Pe scurt, de obicei: ce face fiecare pe buze»
+Titlu: «Pe scurt: ce face de obicei fiecare pe buze»
 Rânduri: «Uleiul de buze: îngrijește ușor și dă un luciu discret.»
-«Glossul de buze: dă luciu mare, uneori și culoare; poate fi lipicios, iar la unele formule se simte greu în straturi.»
+«Glossul de buze: dă luciu mare și, de obicei, mai multă culoare; poate fi lipicios, iar la unele formule se simte greu când pui mai multe straturi.»
 «Balsamul de buze: hidratează și dă puțin luciu.»
 Concluzie (rând separat, mai mare): «Nu sunt același produs: fiecare face altceva pe buze.»
 
