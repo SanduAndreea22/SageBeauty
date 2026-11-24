@@ -1,15 +1,15 @@
-# Raport verificator-imagini: Studio 1 «Singura culoare caldă» (Dr. PAWPAW), 4 imagini generate de Andreea — 24.11.2026
+# Raport verificator-imagini: Studio 1 «Singura culoare caldă» (Dr. PAWPAW), setul v2, 5 imagini — 24.11.2026 (rularea finală)
 
-> Salvat de orchestrator, 24.11.2026, ca transcriere a raportului predat de agent; rezumat fidel, raportul integral e în mesajul de predare din sesiune. Imaginile: `outputs/studio/2026-11-12-singura-culoare-calda-imagini/` (originale nemodificate; decupaje 3x complete în `decupaje-complete/`).
+> Salvat de orchestrator, 24.11.2026, ca transcriere a raportului predat de agent; suprascrie raportul pe setul vechi de 4 imagini. Rezumat fidel; raportul integral e în mesajul de predare din sesiune. Imaginile: `outputs/studio/2026-11-12-singura-culoare-calda-imagini-v2/` (originale nemodificate; decupaje 3x complete în `decupaje-complete/`).
 
 | Imagine | Verdict |
 |---|---|
-| 1 copertă «Noiembrie a șters toată culoarea din zi.» | **DE REFĂCUT — RETUȘ POSIBIL**: «șters» are ş cu sedilă (o literă); produsul apare doar ca capăt teracotă din buzunarul genții (spre somon-cărămiziu, formă de baton rotunjit; sub 4% din imagine; decide Andreea) |
-| 2 «O zi de noiembrie, în trei momente.» | **DE REFĂCUT — RETUȘ POSIBIL**: «Dimineața» are ţ cu sedilă și cele 3 «și» au ş cu sedilă (4 litere); textul identic cu `PENTRU-ANDREEA.md`; rândul 3 trece peste marginea telefonului, se citește |
-| 3 «Un gest mic într-o zi gri.» | **BUN** la text, tub și mână (un singur tub, o mână, unghii scurte fără ojă); două puncte la scrisul mic |
-| 4 «Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm.» | **DE REFĂCUT, prin regenerare**: textul de pe imagine NU e cel curent (e textul vechi: «Pe tub scrie „multi-use"…», «Se spune că merge și pe buze, și pe obraji.», «Tubul e teracotă, deși numele spune Peach Pink…», întrebarea «Ce culoare alegi când ziua e gri?»; lipsesc textul ei din 14.11, 🍑 și rândul 5); defecte de literă: titlul scrie «Pınk» (ı fără punct = numele produsului greșit), «poți» și «nuanța» cu ţ sedilă, «deși», «ieși», «și» ×2 cu ş sedilă; două pete albe (reflexe) pe imagine; titlul se rupe la «Dr. / PAWPAW» |
-| 5 | **NEVERIFICAT**: nu a fost trimis |
-Pe decupajele 3x, virgula/sedila se vede clar doar la slide 4; la slide 1 și 2 cârligul de sub literă pare atașat (sedilă), diferența e fină: confirmă ochiul ei înainte de retuș.
-Linii gata de lipit în promptul complet al imaginii 4 (promptul din `PENTRU-ANDREEA.md` §6, «Imaginea 4», conversație nouă; conține deja textul curent): «pe tub trebuie sa scrie exact „TINTED PEACH PINK BALM", „Baume teinté rose Pêche", „with natural PAWPAW", „multi-use moisturising and smoothing", „99% NATURAL", „fragrance free and vegan", „net wt 0.33 fl.oz / 10ml"»; «textul de pe slide trebuie sa fie exact cel din prompt: litera „i" din „Pink" are punct; ș și ț sunt cu VIRGULĂ (ș, ț), niciodată cu sedilă (ş, ţ); fără pete sau reflexe pe litere».
-Scris mic (decide Andreea, nu respinge): slide 3 și 4: «moisturizing» (poza reală: «moisturising»); «Baume teinté rose Péche» cu accent ascuțit (poza reală: «Pêche», circumflex); «℮» mai mic.
-Fața ei nu apare (singura parte de corp: mâna de la slide 3). Fără logo, filigran sau mențiuni AI. Continuitate: imaginile 1–3 gri-albăstrui cu grăunte de film și text crem; imaginea 4 pe gri deschis cu bloc de piatră (urmează promptul). BLOCANT: niciunul. Cauza textului vechi pe imaginea 4 nu o poate stabili din imagine; fișierul vechi `…-art-direction.md` rămâne desincronizat (4 slide-uri, text vechi la slide 4).
+| 1 copertă «Noiembrie a șters toată culoarea din zi.» | **BUN** |
+| 2 «O zi de noiembrie, în trei momente.» | **BUN** |
+| 3 «Un gest mic într-o zi gri.» | **BUN** |
+| 4 «Tubul din geantă: Dr. PAWPAW Tinted Peach Pink Balm.» | **BUN** |
+| 5 «Uneori, ai nevoie doar de puțină culoare.» | **BUN** |
+Nicio imagine DE REFĂCUT sau NEVERIFICATĂ; nicio sedilă (ş, ţ) pe nicio imagine, deci niciun retuș; BLOCANT: niciunul; nu e nevoie de runde noi. Pe decupajele 3x semnul de sub ș/ț e o virgulă înclinată, desprinsă de literă, la toate 5; ochiul ei rămâne a doua cheie, în special pe imaginile 1 și 2.
+Text: litera cu litera identic cu `PENTRU-ANDREEA.md` §3 pe toate 5 (imaginea 4 are toate cele 6 rânduri curente, fără textul vechi, «Pink» cu i cu punct, «Dr. PAWPAW» pe același rând, 🍑 prezent, fără pete; imaginea 5: serif negru, «puțină» cu ț cu virgulă). Produs față de poza reală: corect (tub teracotă-portocaliu, desen papaya, bandă neagră, textele de pe tub la 3–5; la imaginea 1 doar capătul tubului, <4% din imagine); un singur tub și o singură mână la imaginea 3 (unghii scurte, fără ojă, etichetă întreagă); fără cod sau text în plus pe ambalaj; fără logo, filigran, mențiuni AI sau prețuri; fața ei nu apare; setul e coerent (tubul = singura culoare caldă; aceeași geantă la 1 și 3).
+Scris mic (decide Andreea, nu respinge): «moisturizing» pe 3, 4, 5 (poza reală: «moisturising»); imaginea 5 are «rosé» cu accent (poza reală: «rose»); accentul din «Pêche» nu poate fi stabilit sigur (pare ascuțit pe 5); «℮» redat ca «e» mic rotunjit; imaginea 1: mică pată rotundă bej (reflex de bokeh) pe geam, neglijabilă.
+Limită declarată: accentul din «Pêche» (nu respinge nicio imagine).
