@@ -115,3 +115,5 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - Dacă n-ai citit tot ce se aplică, scrii „verificare incompletă” și nu dai verdict pozitiv.
 - Pui lista frazelor la persoana I cu sursa fiecăreia (EXPERIENȚĂ/MIXT; la EDUCAȚIONAL lista e goală).
 - La final: memento „verifică dacă descrierea a apărut pe fiecare platformă după postare”.
+
+- **Fișierul «PENTRU-ANDREEA» (formatul):** dacă ți se cere, sau dacă pregătești pachetul pentru ea, formatul e în `content_agent/orchestrator.md`, secțiunea «Fișierul PENTRU-ANDREEA» (model: `outputs/carusele/2026-11-19-sprancene-PENTRU-ANDREEA.md`): «Ce ai de făcut» sus, apoi pachetul de postare în blocuri de cod copiabile, apoi imaginile.
