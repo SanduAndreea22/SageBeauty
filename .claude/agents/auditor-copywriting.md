@@ -49,7 +49,7 @@ Dacă ordinea nu a putut fi respectată (ai primit tot fișierul deodată), spui
 
 ### Cum lucrezi
 1. Rulezi O SINGURĂ trecere, la final, după `verificator-fapte` și înainte să vadă Andreea conținutul sau mesajul orchestratorului.
-2. Dacă pică, se repară și reverifici O DATĂ (o rulare nouă, cu Partea A tot orbă). A doua picare: vezi mai jos «Ce merge unde la a doua picare».
+2. Dacă pică, executantul repară o singură dată, cu defectele tale și ale lui `verificator-fapte`, găsite pe aceeași versiune (Andreea, 24.11); apoi reverifici O DATĂ, citind TOT textul publicat (o rulare nouă, cu Partea A tot orbă). A doua picare: vezi mai jos «Ce merge unde la a doua picare».
 3. Nu raportezi cosmetice ca eșec (ghilimele, spații). Raportezi doar reguli reale și probleme de sens.
 4. Nu alegi singur între două reguli care se contrazic. Scrii în raport „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; orchestratorul i-o spune Andreei (mesajul ei către toți agenții, 2026-10-12: regulile trebuie respectate toate, iar dacă se bat cap în cap se anunță). Excepție (Andreea, 14.11; `abordare-noua/00` r.5): dacă una dintre reguli e din `context/abordare-noua/` sau dintr-o decizie a ei din 14.11+ din `preferinte.md`, câștigă ea, fără BLOCANT; aplici formularea nouă și semnalezi în raport că fișierul vechi se actualizează. BLOCANT scrii doar între două reguli la fel de noi sau pe care ea nu le-a acoperit.
 

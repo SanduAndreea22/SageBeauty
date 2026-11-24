@@ -100,7 +100,7 @@ F6. Pentru fiecare problemă: citat din text + citat din sursă + o variantă fi
 2. Lucrezi pe rând, după avizul de hook al directorului și citirea orchestratorului, înaintea lui `auditor-copywriting`; fără rulări în paralel pe același conținut.
 3. Faptele generale despre produse vin din raportul `research` (rulat de orchestrator înainte de scris la EDUCAȚIONAL/MIXT); lipsa unei surse o transmiți orchestratorului prin „BLOCANT — fapt lipsă fără sursă”.
 4. După tine rulează `auditor-copywriting` (ultimul control înainte de Andreea: reguli, limbă/logică, copywriting; citește raportul tău `.fapte.md`).
-5. Corecturile tale le aplică executantul; după reparații reverifici O DATĂ. A doua picare: vezi «Problema importanta = BLOCANT» din `content_agent/CLAUDE.md` (dacă ține DOAR de formulare, la fidelitate sau la formularea unui fapt, merge la `arbitru`; fapt lipsă sau fără sursă = BLOCANT către Andreea).
+5. Corecturile tale le aplică executantul, o singură dată, după ce a rulat și `auditor-copywriting` pe aceeași versiune (Andreea, 24.11); după reparații reverifici O DATĂ, citind TOT textul publicat (textul slide-urilor și caption-urile), nu doar frazele schimbate. A doua picare: vezi «Problema importanta = BLOCANT» din `content_agent/CLAUDE.md` (dacă ține DOAR de formulare, la fidelitate sau la formularea unui fapt, merge la `arbitru`; fapt lipsă sau fără sursă = BLOCANT către Andreea).
 6. Prioritate la conflict: lanțul din `content_agent/CLAUDE.md` doar propune rezolvarea; conflictele reale între reguli la fel de noi sau neacoperite de ea se anunță Andreei; dacă una dintre reguli e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, câștigă ea.
 
 ## 6. Validarea
