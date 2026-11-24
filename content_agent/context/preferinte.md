@@ -1277,3 +1277,7 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-11-24 (seara) — Andreea reia Sa 28: «Acum daca tot te ai apuca reia! Dar sa nu mai greșește!!»
 - Aprobare explicită a ei pentru **continuarea lucrului pe Sa 28** (lip oil/gloss/balm), doar pe lanțul deja început: reverificare fapte → reverificare auditor → fișier `PENTRU-ANDREEA` pentru sâmbătă. Nimic în plus: fără alte postări, fără etape noi (imaginile, `verificator-imagini`, stories etc. doar când cere ea). Pauza din plan se ridică doar pentru acest lanț.
+
+## 2026-11-24 (seara) — Sugestiile opționale le decide echipa, nu Andreea (Andreea: «Vedeți ca v am mai spus la niște solicitări să decideți dacă le aplicați sau nu»)
+- Orchestratorul i-a prezentat ca «decizi tu» sugestiile opționale ale auditorului (Jo 26 runda 2; Sa 28 S2–S6; «limita lui»). Ea le-a lăsat deja echipei de mai multe ori (18.11: «sugestiile se aplică de la verificările»; «echipa alege detaliile»). Reținut: executantul (cu directorul, la nevoie) decide ce sugestie opțională aplică și ce nu, cu motiv scris în fișier; orchestratorul îi raportează după, scurt, ce s-a aplicat și ce nu, FĂRĂ să-i ceară decizia. Excepții rămân doar ce spune regula (formulare pe care o decide ea: cuvânt ales explicit de ea; experiență propusă).
+- Jo 26: sugestiile opționale rămase (S1–S4, runda 2) = decise: neaplicate (auditorul însuși a recomandat să nu se aplice S1; executantul a respins S4; S2/S3 sunt preferințe de stil fără eroare).
