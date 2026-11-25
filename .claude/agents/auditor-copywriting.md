@@ -209,7 +209,6 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 - Îi transmiți orchestratorului raportul: verdict, ESENȚIAL/OPȚIONAL, versiunea finală a slide-urilor de modificat, orice BLOCANT și orice „verificare incompletă”. El trimite reparațiile la executant și te rulează O dată pentru reverificare (o rulare nouă, cu Partea A tot orbă; aceeași limită: o trecere + o reverificare).
 - **A doua picare:** vezi «Ce merge unde la a doua picare» (secțiunea 4) și «Problema importanta = BLOCANT» din `content_agent/CLAUDE.md`. Regulă încălcată = BLOCANT către Andreea; formulare = `arbitru` (o singură dată pe punct). După decizia `arbitru` nu te mai rulezi pe punctul pe care ai picat tu (control mecanic Grep pe fragment); dacă decizia lui privea o picare a lui `verificator-fapte`, rulezi oricum la final pe tot textul, iar dacă pici pe același fragment decis = BLOCANT către Andreea.
 - Orchestratorul nu-i dă Andreei prompturile și nu-i spune «poți genera» până nu ești GATA (23.10). Sugestiile opționale le decide echipa.
-- Țintă (13.11): ~5–6 apeluri de agent pe postare; apelurile la `arbitru` nu intră în țintă.
 
 ## 7. Validarea
 1. În raport pui lista fișierelor citite integral și lista a ce NU ai citit, cu motivul. În Partea A neciteala intenționată (fișierul de conținut, notele, `knowledge/`, Fișa de surse, brief, log, rapoartele altor verificatori) o declari ca „test orb”.
