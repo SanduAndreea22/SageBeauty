@@ -1353,3 +1353,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 ## 2026-11-25 — Deciziile ei 1 și 4 din lista B («1. Sterge», «4. Ștergem»)
 - **1 (X7):** `content_agent/LIMITE-CE-POT-FACE.md` șters (copie a unor reguli aflate în `orchestrator.md` și în jurnal; nicio regulă nu trimitea la el). Conținutul care nu e deja în `orchestrator.md`, «Limite de rol», se mută doar cu textul exact aprobat de ea (propus separat).
 - **4 (X1):** la seria Studio, controlul mecanic (grep) al auditorului rămâne doar pe fișierul textelor; «ȘI pe fișierul de prompturi al `visual-designer`» șters din `.claude/agents/auditor-copywriting.md` (pct. 21) și din `content_agent/prompts/studio_campanie.md` (pct. 9). Prompturile le verifică, după generare, `verificator-imagini`.
+
+## 2026-11-25 — Decizia ei 10 din lista B (X3): «10. Rămân normal»
+- Modificările făcute direct în fișele `verificator-fapte` și `auditor-copywriting` pe 24.11 (la permisiunea ei, fără pasul 1 al protocolului) rămân așa. Nimic de schimbat.
