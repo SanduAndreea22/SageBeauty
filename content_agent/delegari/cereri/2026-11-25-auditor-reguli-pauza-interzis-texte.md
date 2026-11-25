@@ -1,0 +1,7 @@
+# Cerere către auditor-reguli (Andreea, 25.11.2026)
+
+Cererea ei, cuvânt cu cuvânt (răspunsurile ei la lista de decizii din raportul tău `audit/2026-11-24-a1-varianta-curata.md`, §5):
+«6. Le ștergem daca e ok»  (D-PAUZĂ)
+«7. Loc unic»  (D-INTERZIS)
+
+Adăugire tehnică (separat de cerere): ea a ales, pentru D-PAUZĂ, varianta `[a]` (se șterg toate clauzele condiționale «cât planul e pe pauză…»; `plan_continut.md` rămâne indicator fără «pe pauza»; `LIMITE-CE-POT-FACE.md` «nu ridică o pauză» se șterge dacă fișierul rămâne) și, pentru D-INTERZIS, varianta `[a]` (interdicțiile «Fără comentariu fixat», «Fără Threads», «Fără Canva» se păstrează doar la locul unic: `REGULI-COMUNE.md` §2 pentru Threads și comentariu fixat; `reguli_imagini.md` pentru Canva; se șterg copiile din fișe, prompturi, `verificare.md` și șablon). Pregătește TEXTELE EXACTE pe fișier și rând (text actual citat → text propus, sau «se șterge propoziția …»), recitind fișierele la zi (azi s-au aplicat multe modificări), grupate pe fișier, cu aceeași formă ca în raportul A1 (varianta curată: fără note lipite, fără «vezi …»). Pentru fiecare loc din listele tale (D-PAUZĂ: `CLAUDE.md:60–61`, `orchestrator.md:47, 52`, fișele agenților, prompturi, `verificare.md:210`, `content_strategy.md:32, 38`, `director_marketing.md:87` ș.a.; D-INTERZIS: locurile din raport) dă fraza refăcută sau ștergerea, astfel încât regula rămasă să aibă sens fără clauza de pauză. Nu modifici nimic; propui. Raportul: `content_agent/audit/2026-11-25-pauza-interzis-texte-exacte.md`.
