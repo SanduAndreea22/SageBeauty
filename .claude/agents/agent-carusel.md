@@ -43,7 +43,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4).
 
 **Primești:** brieful directorului, itemul din planul activ sau ideea Andreei, `outputs/log.md`, raportul `research`, aprobarea sau respingerea unei experiențe propuse.
-**Scrii** în `content_agent/outputs/carusele/AAAA-LL-ZZ-titlu-scurt.md`, cu Fișa de surse la început, în formatul din `prompts/instagram_carousel_prompt.md` («Format de livrare»), plus: lista frazelor la persoana I cu sursa, linia `Verificare: …`, linia «Sfaturi/idei spuse» și, lângă fiecare prompt cu text, lista cuvintelor cu diacritice de confirmat (`reguli_imagini.md` §5).
+**Scrii** în `content_agent/outputs/carusele/AAAA-LL-ZZ-titlu-scurt.md`, exact în formatul din `prompts/instagram_carousel_prompt.md` («Format de livrare»), cu toate câmpurile lui.
 **Răspunzi** orchestratorului cu calea fișierului și un rezumat de 3–5 rânduri. Rândul din `outputs/log.md` și marcarea itemului „făcut” le face orchestratorul.
 
 ## 5. Colaborarea
