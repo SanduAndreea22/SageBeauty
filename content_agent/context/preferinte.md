@@ -1322,3 +1322,8 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-11-24 (noaptea) — Planul de îmbunătățire a proiectului salvat; se începe cu A1 (Andreea: «Salvează 5. Planul de îmbunătățire» și «Hai sa începem o luam cu A1 ?»)
 - Tabelul din §5 al raportului `audit/2026-11-24-analiza-proiect-imbunatatiri.md` salvat în `content_agent/PLAN-IMBUNATATIRE-PROIECT.md` (propunere; nimic nu se implementează fără aprobarea ei). Început cu A1: cerere către `auditor-reguli` pentru textele exacte ale lotului (`delegari/cereri/2026-11-24-auditor-reguli-a1-texte-exacte.md`).
+
+## 2026-11-25 — Aprobat de ea: G1 (`content_agent/CLAUDE.md`) din raportul «A1, varianta curată» («La g1 aprob tot»)
+- Aplicat în `content_agent/CLAUDE.md`, textul exact din `audit/2026-11-24-a1-varianta-curata.md`: G1.1 (ordinea hook → director → text, rd. 143; dispare «regula veche… A9»), G1.2 (pașii fluxului simplu), G1.4 (Partea B pe textele publicate), G1.5 (citirea orchestratorului: «notează ce constată»; scos «(24.11)»), G1.6 (`verificator-imagini`: «transmite verdictul lui»), G1.7 (șters «Agentii noi: …»), G1.8 («Prioritate la conflict» rescris, aceeași substanță), G1.9 (rd. 58 și 166: scoase mențiunile «acum: planul 23–29.11» și «pauza s-a încheiat»).
+- G1.3 aplicat DOAR în partea fără variantă: «sugestiile i se arata Andreei integral» → «le decide echipa…»; restul propoziției (excepția 23.10/27.10 despre auditor și Grep) neschimbat până decide ea X5. NEAPLICATE (depind de decizii ale ei): G1.10 (ancora `LIMITE-CE-POT-FACE.md`, X7) și G1.11 (arborele proiectului, X7); ținta «~5–6 apeluri» (X4) neatinsă.
+- Restul grupelor (G2–G18) neaplicate. `auditor-reguli` pe lot: doar la cererea ei.
