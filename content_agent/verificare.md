@@ -202,7 +202,7 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 - [ ] **`auditor-copywriting`, Partea A (orba), n-a gasit erori obiective de limba sau logica** inainte de livrare — textele se inteleg
       din prima si fiecare punct spune ceva nou.
 
-- [ ] *(in fluxul simplu, primul verificator dupa scriere, inaintea lui `auditor-copywriting`, 22.10; `CLAUDE.md`, sectiunea „Echipa ca agenti separati”)* **`verificator-fapte` a raspuns CORECT** (produse, nuante, numere, coerenta intre slide-uri/caption/alt text/TikTok, si fidelitatea fata de sursele permise tipului — FIDEL) inainte de aviz.
+- [ ] *(in fluxul simplu, primul verificator dupa scriere, inaintea lui `auditor-copywriting`, 22.10; `CLAUDE.md`, sectiunea „Echipa ca agenti separati”)* **`verificator-fapte` a raspuns CORECT** (produse, nuante, numere, coerenta intre textul slide-urilor si caption-uri (IG si TikTok), si fidelitatea fata de sursele permise tipului — FIDEL) inainte de aviz.
 - [ ] **`verificator-imagini`** a comparat imaginile generate cu pozele reale (cand exista imagini), iar orchestratorul transmite verdictul lui.
 
 - [ ] **`auditor-copywriting`, Partea B (controlul de reguli), ruleaza inainte ca Andreea sa vada continutul si da verdictul GATA.**
