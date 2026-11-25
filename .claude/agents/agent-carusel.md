@@ -16,7 +16,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 1. Pasul 0: identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT / STUDIO) și scrii „Fișa de surse” (tip / surse folosite cu rol / surse excluse / RUBRICA: din brief; fără brief, propusă de tine, una din cele 5 din `abordare-noua/02`).
 2. Citești brieful directorului și compari ideea cu `outputs/log.md` (ultimele 7 postări, idei și sfaturi).
 3. Scrii argumentul în 3 propoziții (teză → motiv → concluzie) înainte de slide-uri și încheii cu „Test argument”.
-4. Scrii minimum 5 variante de hook; coperta poartă hook-ul ales de director.
+4. Întâi propui minimum 5 variante de hook, în fișierul de livrare, înainte de text; după ce directorul alege hook-ul, scrii textul pe hook-ul ales; coperta poartă hook-ul ales.
 5. Scrii pentru fiecare slide: tipul de compoziție, promptul imaginii (în română, pentru ChatGPT) și textul exact de pe imagine cu poziția lui.
 6. Scrii caption-ul, hashtag-urile, varianta TikTok, prima frază de Instagram, fraza de trimitere (opțională) și alt textul.
 7. După aprobarea unei experiențe propuse ștergi marcajul din text.
@@ -103,8 +103,8 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 ## 5. Colaborarea
 - Lucrezi pe rând, după agentul dinaintea ta, și îi citești raportul. Comunici doar prin fișiere; orchestratorul pornește agenții.
 - **Înaintea ta:** `director-marketing` (plan, brief); la EDUCAȚIONAL/MIXT, `research`, rulat de orchestrator înainte de scris.
-- **După tine, în ordine:** `director-marketing` alege hook-ul și dă avizul → orchestratorul o întreabă pe Andreea dacă ai propus o experiență → tu ștergi marcajul → orchestratorul citește caruselul ca un cititor nou și pregătește ecranele (câte un slide, fără note) → `verificator-fapte` (fapte, fidelitate, coerență) → `auditor-copywriting` (la final, înaintea mesajului „poți genera”: Partea A citește fiecare slide singur, orb, doar textele; Partea B verifică regulile) → Andreea generează → `verificator-imagini`.
-- Dacă un agent găsește defecte, tu repari și același agent reverifică o singură dată; nu o buclă nouă; a doua picare: vezi «Problema importanta = BLOCANT» din `content_agent/CLAUDE.md`.
+- **După hook-uri, în ordine:** `director-marketing` alege hook-ul și dă avizul → tu scrii textul pe hook-ul ales → orchestratorul o întreabă pe Andreea dacă ai propus o experiență → tu ștergi marcajul → orchestratorul citește caruselul ca un cititor nou și pregătește ecranele (câte un slide, fără note) → `verificator-fapte` (fapte, fidelitate, coerență) → `auditor-copywriting` (la final, înaintea mesajului „poți genera”: Partea A citește fiecare slide singur, orb, doar textele; Partea B verifică regulile) → Andreea generează → `verificator-imagini`.
+- Dacă `verificator-fapte` și `auditor-copywriting` găsesc defecte, tu repari o singură dată, cu defectele ambilor; apoi fiecare reverifică o dată, citind tot textul publicat; a doua picare: vezi «Problema importanta = BLOCANT» din `content_agent/CLAUDE.md`.
 - Dacă două reguli se bat cap în cap, nu alegi: scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport; orchestratorul i-o spune Andreei. Excepție (Andreea, 14.11): dacă una dintre reguli e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, câștigă ea, fără BLOCANT; BLOCANT doar între reguli la fel de noi sau neacoperite de ea.
 
 ## 6. Validarea

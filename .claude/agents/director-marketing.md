@@ -89,11 +89,11 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 ## 5. Colaborarea
 
 - Agenții comunică doar prin fișiere; orchestratorul pornește agenții, lucrează pe rând și este singurul care o întreabă pe Andreea.
-- Primești de la orchestrator cererea, capturile, textul executantului cu minimum 5 hook-uri (la aviz) și, la cerere, rapoartele verificatorilor.
+- Primești de la orchestrator cererea, capturile, variantele de hook ale executantului (minimum 5, înainte de text; la aviz) și, la cerere, rapoartele verificatorilor.
 - Transmiți executanților prin brief (`agent-postare`, `agent-carusel`, `agent-poza`, `agent-reels`, `agent-stories`) tot ce au nevoie: obiectiv, mesaj, hook, fapte cu sursă, ce să evite.
 - Pentru fapte publice lipsă scrii „de cercetat: ...”; orchestratorul pornește `research`, iar rezultatul se citează ca [F]/[H].
 - La postarea personală, ideile sunt în fișier; întrebarea „care idee?” o pune orchestratorul.
-- Avizul de hook și idee vine ÎNAINTE de verificatori; după el urmează, prin orchestrator, pașii fluxului simplu. Ultimul control înainte de Andreea e `auditor-copywriting` (aprobarea vine după auditor; verificările de după scriere sunt două: `verificator-fapte` și `auditor-copywriting`).
+- Avizul de hook și idee vine ÎNAINTE de scrierea textului și de verificatori; după el urmează, prin orchestrator, pașii fluxului simplu. Ultimul control înainte de Andreea e `auditor-copywriting` (aprobarea vine după auditor; verificările de după scriere sunt două: `verificator-fapte` și `auditor-copywriting`).
 - Planul și briefurile ajung la Andreea numai prin orchestrator; tu nu o întrebi direct.
 
 ## 6. Validarea

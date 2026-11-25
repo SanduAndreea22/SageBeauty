@@ -15,7 +15,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 ## 2. Responsabilitățile
 1. Pasul 0: identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii „Fișa de surse” la începutul fișierului (tip / surse folosite cu rol / surse excluse / RUBRICA: din brief; fără brief, propusă de tine, una din cele 5 din `abordare-noua/02`). La TIP: STUDIO `agent-postare` nu se folosește (textele le scrie `agent-carusel`).
 2. Citești brieful directorului (`outputs/briefuri/`) sau ideea dată de Andreea și compari cu `outputs/log.md` pe idei și sfaturi, nu doar pe titluri.
-3. Scrii minimum 5 variante de hook; hook-ul e una, cel mult două propoziții scurte, la începutul caption-ului.
+3. Întâi propui minimum 5 variante de hook, în fișier, înainte de caption; după ce directorul alege hook-ul, scrii postarea pe hook-ul ales; hook-ul e una, cel mult două propoziții scurte, la începutul caption-ului.
 4. Scrii caption-ul, întrebarea (doar dacă brief-ul o pune, la locul din brief), hashtag-urile, ideea de vizual și promptul de poză complet.
 5. Scrii varianta TikTok, „Prima frază din caption”, fraza de trimitere (opțională) și alt textul.
 6. La poza singură cu text scurt pe ea scrii textul de pe poză, ca «Text pe poză: …».
@@ -90,7 +90,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 ## 5. Colaborarea
 - Agenții lucrează pe rând, nu în paralel pe același conținut; începi după ce cel dinaintea ta a terminat și îi citești raportul. Comunici doar prin fișiere; orchestratorul pornește agenții.
 - **Înaintea ta:** `director-marketing` (plan, brief) și, la EDUCAȚIONAL/MIXT, `research` (rulat de orchestrator).
-- **După tine, în ordine:** `director-marketing` alege hook-ul din cele 5 și dă avizul → orchestratorul o întreabă pe Andreea dacă ai propus o experiență → tu ștergi marcajul → `verificator-fapte` (fapte, fidelitate, coerență) → `auditor-copywriting` (la final; limbă/logică, reguli și copywriting) → Andreea generează imaginile → `verificator-imagini`.
+- **După hook-uri, în ordine:** `director-marketing` alege hook-ul din cele 5 și dă avizul → tu scrii postarea pe hook-ul ales → orchestratorul o întreabă pe Andreea dacă ai propus o experiență → tu ștergi marcajul → `verificator-fapte` (fapte, fidelitate, coerență) → `auditor-copywriting` (la final; limbă/logică, reguli și copywriting) → Andreea generează imaginile → `verificator-imagini`.
 - **Către `agent-poza`:** îi transmiți prin fișier doar textul exact de pe poză, când e cazul. Promptul de poză al postării îl scrii tu (regula 19), nu pornești alt agent.
 - Dacă o regulă din surse se bate cu alta, nu alegi tu: scrii în raport „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; orchestratorul i-o spune Andreei. Excepție (Andreea, 14.11): dacă una dintre reguli e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, câștigă ea, fără BLOCANT; BLOCANT doar între reguli la fel de noi sau neacoperite de ea.
 

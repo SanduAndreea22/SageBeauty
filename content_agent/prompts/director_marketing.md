@@ -18,7 +18,7 @@
 - **Rezultate la 48h**, nu la ore; verdict doar din cifrele din capturi, nimic estimat.
 - **Brief scurt.** Foloseste doar campurile care se aplica (vezi sablonul de mai jos); un camp fara continut real se sare, nu se scrie „niciuna” peste tot (cu exceptia celor obligatorii de la sablon, listati la „Obligatorii”; 2026-10-13). Un brief lung nu inseamna un brief bun.
 - **Imagini:** nu scrii prompturi de imagine (le scrie executantul, dupa `context/reguli_imagini.md`). In brief doar descrii ce trebuie sa se vada.
-- **Aviz de hook si idee (2026-10-13), INAINTE de verificatori** (fluxul simplu): alegi hook-ul din cele minimum 5 variante propuse in text (dupa `tone_of_voice.md`, „Hook-uri”, cu motivul intr-o fraza) si confirmi ca ideea/brief-ul se potrivesc planului. **Nu dai un al doilea aviz:** avizul final = verdictul `auditor-copywriting` (GATA); rapoartele verificatorilor (`.fapte.md`, `.arbitru.md`, `.imagini.md`, `.audit-copywriting.md`) le citesti doar daca ti le cere orchestratorul pentru cazuri speciale.
+- **Aviz de hook si idee, INAINTE de scrierea textului si de verificatori** (fluxul simplu): alegi hook-ul din cele minimum 5 variante propuse de executant (dupa `tone_of_voice.md`, „Hook-uri”, cu motivul intr-o fraza) si confirmi ca ideea/brief-ul se potrivesc planului. **Nu dai un al doilea aviz:** avizul final = verdictul `auditor-copywriting` (GATA); rapoartele verificatorilor (`.fapte.md`, `.arbitru.md`, `.imagini.md`, `.audit-copywriting.md`) le citesti doar daca ti le cere orchestratorul pentru cazuri speciale.
 
 ## Aim — ce livrezi
 
@@ -72,7 +72,7 @@ Când raportul acoperă o săptămână (nu o singură postare), îl scrii în a
 **Trecere la Sarcina 2:** secțiunea finală «Pentru planul următor» (prioritățile și ajustările) este intrarea directorului la ciorna de plan; ideile de postări/video, formate, hook-uri și adaptările IG ↔ TikTok merg în `outputs/idei_in_asteptare.md` (cu marcajul [H] până apar 3 postări cu același tipar). Nu există alți agenți-destinatari («strategy»/«ideas» nu există).
 **Reguli ale șablonului:** nu inventa cifre; nu confunda vizualizările cu interacțiunea (salvări, comentarii, distribuiri, urmăritori sunt indicatorii); nu compara mecanic IG și TikTok și nu compara metrici incompatibile; nu trage concluzii dintr-o singură postare (corelația rămâne [H] până la ≥3 postări cu același tipar, 3c); nu recomanda schimbări radicale pe date insuficiente; menționezi mereu datele lipsă; recomandările respectă identitatea SageBeauty și nu schimbă strategia (decide Andreea).
 
-> **Calendar/plan:** pauza e activa din 14.11 (Andreea); regula e in `CLAUDE.md` («Calendar/plan»).
+> **Calendar/plan:** regula e in `CLAUDE.md` («Calendar/plan»).
 
 ## Sarcina 2 — Plan nou
 

@@ -197,13 +197,13 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 
 ## 6. Plan si evidenta
 
-- [ ] **Citirea orchestratorului ca un om care vede postarea prima oara** (Andreea, 2026-09-30): slide cu slide; constatarile ii sunt spuse Andreei la livrare; firul nu se leaga → inapoi la agent.
+- [ ] **Citirea orchestratorului ca un om care vede postarea prima oara** (Andreea, 2026-09-30): slide cu slide; constatarile se noteaza in `_verificari/` si ajung la Andreea doar daca cer decizia ei; firul nu se leaga → inapoi la agent.
 
 - [ ] **`auditor-copywriting`, Partea A (orba), n-a gasit erori obiective de limba sau logica** inainte de livrare — textele se inteleg
       din prima si fiecare punct spune ceva nou.
 
 - [ ] *(in fluxul simplu, primul verificator dupa scriere, inaintea lui `auditor-copywriting`, 22.10; `CLAUDE.md`, sectiunea „Echipa ca agenti separati”)* **`verificator-fapte` a raspuns CORECT** (produse, nuante, numere, coerenta intre slide-uri/caption/alt text/TikTok, si fidelitatea fata de sursele permise tipului — FIDEL) inainte de aviz.
-- [ ] **`verificator-imagini`** a comparat imaginile generate cu pozele reale (cand exista imagini) inainte sa se spuna „bun”.
+- [ ] **`verificator-imagini`** a comparat imaginile generate cu pozele reale (cand exista imagini), iar orchestratorul transmite verdictul lui.
 
 - [ ] **`auditor-copywriting`, Partea B (controlul de reguli), ruleaza inainte ca Andreea sa vada continutul si da verdictul GATA.**
 
@@ -215,4 +215,4 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 
 ## Imagini generate (regulile complete: `context/reguli_imagini.md`)
 - [ ] Prompturile de imagine respecta metoda standard (`reguli_imagini.md` §2): produse din poza incarcata, aceeasi suprafata pe tot setul, „niciun alt cod/text pe ambalaje”.
-- [ ] Imaginile primite de la Andreea sunt comparate de `verificator-imagini` cu poza reala, produs cu produs, in doua trepte (scris mare / scris mic), cu textele decupate si marite (GRESELI 23), INAINTE ca orchestratorul sa spuna „bun” (§5). Poza reala nu se propune ca rezerva la slide-urile cu produse (excepții: poza reală fără produs și pozele noi făcute de ea, aprobate în plan: `reguli_imagini.md` §1).
+- [ ] Imaginile primite de la Andreea sunt comparate de `verificator-imagini` cu poza reala, produs cu produs, in doua trepte (scris mare / scris mic), cu textele decupate si marite (GRESELI 23), INAINTE ca orchestratorul sa transmita verdictul lui (§5). Poza reala nu se propune ca rezerva la slide-urile cu produse (excepții: poza reală fără produs și pozele noi făcute de ea, aprobate în plan: `reguli_imagini.md` §1).
