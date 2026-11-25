@@ -51,7 +51,7 @@ Imaginea 2:
 ```
 {{hashtag-uri TikTok}}
 ```
-**Sunet:** {{ca la «Ce ai de făcut», punctul 3}}. Fără comentariu fixat.
+**Sunet:** {{ca la «Ce ai de făcut», punctul 3}}.
 
 ---
 

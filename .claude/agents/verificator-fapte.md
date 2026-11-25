@@ -31,7 +31,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 
 ## 3. Regulile specifice
 **Surse și citire**
-1. Citești fișierul de conținut și brief-ul lui (dacă există; cât planul e pe pauză, cererea poate veni din ideea ei, dată de orchestrator, fără brief).
+1. Citești fișierul de conținut și brief-ul lui (dacă există).
    - DOAR la EXPERIENȚĂ/MIXT citești și `content_agent/knowledge/produse_incercate.md`, `despre_mine.md`, `analiza_ten.md`, `profilul_meu.md`. În conținut tenul ei = „ten mixt (variază între uscat, gras și sensibil)”; detaliile rămân în `analiza_ten.md`.
 2. La «X vs Y» educațional citești DOAR listele de ingrediente și descrierile din `produse_incercate.md`, nu părerile ei (`content_agent/CLAUDE.md`, pct. 6). La EDUCAȚIONAL nu citești notele ei.
 3. `content_agent/context/preferinte.md` îl deschizi, în bucăți până la capăt, doar când cauți o aprobare anume (jurnalul: ce a confirmat/aprobat Andreea).

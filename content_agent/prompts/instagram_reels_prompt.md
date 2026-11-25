@@ -27,7 +27,7 @@ Actioneaza ca un strateg de continut video specializat in reels de beauty, care 
 
 **Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
 din planul ACTIV (fisierul indicat in `content_agent/context/plan_continut.md`; status aprobat; un plan in ciorna nu e sursa de idei), vezi `content_strategy.md` ("Plan de
-continut"). Cat timp planul e pe pauza (`CLAUDE.md`, «Calendar/plan»), nu iei urmatorul item: lucrezi doar pe ideea data de Andreea sau pe brief. Daca nu exista plan aprobat (doar ciorna) sau s-a epuizat, ii propui un plan nou la cererea ei
+continut"). Daca nu exista plan aprobat (doar ciorna) sau s-a epuizat, ii propui un plan nou la cererea ei
 inainte sa continui. Nu presupune ca fiecare item din plan e un reel; reelul vine ca format propus de director sau la cererea ei.
 
 **Brief de la director:** daca itemul din planul activ are un brief (campul „Brief” al itemului, fisier in
@@ -93,11 +93,11 @@ continut). Repari tot ce pica, apoi livrezi cu linia `Verificare: ✅ ...` la fi
 
 ## Dupa livrare
 
-Salveaza prompturile in `content_agent/outputs/reels/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul. In fisierul tau scrii la final linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» (22.10; ideile si sfaturile din acest continut, ca sa se poata compara cu ultimele 7 postari). Dupa aceea **orchestratorul** adauga randul in `content_agent/outputs/log.md` (Status: draft; format: reel, rubrica (din `abordare-noua/02`) si unghiul, ideea centrala, calea fisierului). Daca ideea a venit dintr-un plan activ din `plan_continut.md` (planul e acum pe pauza), orchestratorul marcheaza itemul respectiv "facut" acolo.
+Salveaza prompturile in `content_agent/outputs/reels/AAAA-LL-ZZ-titlu-scurt.md` si livrezi continutul. In fisierul tau scrii la final linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie» (22.10; ideile si sfaturile din acest continut, ca sa se poata compara cu ultimele 7 postari). Dupa aceea **orchestratorul** adauga randul in `content_agent/outputs/log.md` (Status: draft; format: reel, rubrica (din `abordare-noua/02`) si unghiul, ideea centrala, calea fisierului). Daca ideea a venit dintr-un plan activ din `plan_continut.md`, orchestratorul marcheaza itemul respectiv "facut" acolo.
 
 Daca Andreea da feedback de stil/ton despre reel-ul asta, noteaza-l in fisierul tau (nu scrii in `preferinte.md`: jurnalul il tine doar orchestratorul, cu data — 22.10).
 
 **Pasul urmator (Next):** incheie livrarea cu o singura propunere concreta de pas urmator — de
-exemplu un pas concret (nu o intrebare de fapt catre Andreea; un item din plan doar cand planul nu e pe pauza). Nu mai multe optiuni, una.
+exemplu un pas concret (nu o intrebare de fapt catre Andreea; un item din plan). Nu mai multe optiuni, una.
 
-Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat, cat timp nu e pe pauza, sau ceri un plan nou la cererea ei — vezi sectiunea de mai sus; 2026-10-13): **[introdu ideea, sau lasa gol]**
+Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat sau ceri un plan nou la cererea ei — vezi sectiunea de mai sus; 2026-10-13): **[introdu ideea, sau lasa gol]**

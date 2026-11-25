@@ -3,7 +3,7 @@
 > Starea la zi, 17–18.11.2026 (comparația cu abordarea nouă în curs). Istoricul de mai jos rămâne (Andreea, 14.11: n-a cerut ștergerea planurilor și a postărilor, doar a abordărilor vechi).
 
 ## Direcția în vigoare
-Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md`): 5 rubrici editoriale (Beauty Stories, The Honest Verdict, Beauty Face-Off, Beauty Diaries, The Beauty Club) + educaționalul ca tip în oricare; direcție vizuală recognoscibilă (paleta de testat); analiza de duminică; regula «o singură întrebare, fără reluare» ștearsă; directorul citește `context/abordare-noua/`. **PLANUL E PE PAUZĂ**; nu există plan activ.
+Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md`): 5 rubrici editoriale (Beauty Stories, The Honest Verdict, Beauty Face-Off, Beauty Diaries, The Beauty Club) + educaționalul ca tip în oricare; direcție vizuală recognoscibilă (paleta de testat); analiza de duminică; regula «o singură întrebare, fără reluare» ștearsă; directorul citește `context/abordare-noua/`. Planul activ: vezi `context/plan_continut.md`.
 
 ## În lucru, cerut de ea
 - **Comparația cu abordarea nouă (metoda ei, 17–18.11) — TERMINATĂ:** referința = `abordare-noua/00–06` + deciziile ei din `preferinte.md` 14.11+; toate fișierele de reguli, prompturi și fișe de agenți (46 în `audit/lista-comparatie-abordare-noua.md`) au fost comparate pe rând și aliniate cu aprobarea ei (sărite: `STARE.md`, `plan_continut.md`, `produse_incercate.md` — nu sunt reguli). **Verificarea finală (împărțită în 3 părți, pe rând):** partea 1 (copii vechi și trimiteri rupte) și partea 2 (contradicții între fișierele aliniate) TERMINATE și aplicate 19.11 (`audit/verificare-finala-1-...md`, `-2-...md`, `-3-...md`). **Verificarea finală e încheiată.** Nehotărât (a ei): excepția The Beauty Club la „niciun slide cu iconiță pe fundal plat” (se decide la prima postare Beauty Club). Apoi: planurile cu fișier propriu și status făcut/amânat (vezi mai jos), apoi producția de conținut (ea spune prima postare).
@@ -36,7 +36,7 @@ Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md
 - **Nu e nevoie de regulă nouă** (Andreea 18.11: «nu înțeleg de ce mai pui o regulă când există deja»): regulile există deja: orchestratorul pregătește decupajele mărite (`reguli_imagini.md` §5, `unelte.md`, fișa `verificator-imagini` pct. 8), retușul se oferă primul (`reguli_imagini.md` §4), o singură reverificare (`CLAUDE.md`, «Limita de runde»). Cauza a fost de EXECUȚIE (cele 3 reguli nu au fost respectate de orchestrator), nu de regulă lipsă (`CLAUDE.md`, «Feedback și îmbunătățire continuă»). Nimic de adăugat în reguli.
 
 ## Fișierele planurilor (aplicat 18.11)
-- **Fiecare plan = un fișier .md** (`outputs/planuri/AAAA-LL-ZZ_LL-ZZ-plan.md`, același fișier de la ciornă la încheiat); `context/plan_continut.md` e doar indicator (acum: pe pauză); statusuri ciornă → aprobat → făcut / amânat (în fișier și în `INDEX.md`). Cele două arhive cu câte două planuri au fost despărțite (4 fișiere noi).
+- **Fiecare plan = un fișier .md** (`outputs/planuri/AAAA-LL-ZZ_LL-ZZ-plan.md`, același fișier de la ciornă la încheiat); `context/plan_continut.md` e doar indicator; statusuri ciornă → aprobat → făcut / amânat (în fișier și în `INDEX.md`). Cele două arhive cu câte două planuri au fost despărțite (4 fișiere noi).
 
 ## Pentru următorul audit de reguli (Andreea, 18.11: «Sugestiile la auditul de reguli!!!»)
 - Regula «sugestiile `auditor-copywriting` i se arată Andreei integral» (`CLAUDE.md`, «Echipa ca agenți separați»; `GRESELI` pct. 12; fișa auditorului) se bate cu decizia ei din 18.11: alegerile de formulare le fac și le aprobă agenții (director/executant), ea nu e întrebată. De verificat în audit toate locurile unde apar «sugestiile i se arată Andreei» și propus text exact. Sugestiile auditului de reguli le aprobă ea (18.11: «le aprob eu»); sugestiile auditorului de copywriting dintr-un conținut le decid agenții. Auditorul rulează doar când spune ea (14.11).
@@ -51,7 +51,6 @@ Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md
 - Aprobarea textelor pe fiecare raport de verificare finală (părțile 2 și 3). Copiile rămase de la comparații au fost corectate în partea 1.
 - Părerile ei și nuanțele pentru produsele din «noile iubiri» marcate `[DE CONFIRMAT]` (Merit, compactul cu «R», cushion-ul YSL, cele 5 Rare Beauty).
 - Imaginile pentru Studio 1 Dr. PAWPAW (le generează ea din prompturile `-PENTRU-ANDREEA.md`); apoi verificare mărită și postare.
-- La reluarea planului: pauza e activă; planul 16–22.11 e aprobat, dar pus pe pauză.
 - `outputs/rapoarte/2026-11-14-audit-reset-sistem.md` (raport vechi): șters doar cu OK-ul ei.
 
 ---

@@ -1356,3 +1356,9 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-11-25 — Decizia ei 10 din lista B (X3): «10. Rămân normal»
 - Modificările făcute direct în fișele `verificator-fapte` și `auditor-copywriting` pe 24.11 (la permisiunea ei, fără pasul 1 al protocolului) rămân așa. Nimic de schimbat.
+
+## 2026-11-25 — Aprobat de ea: «Aprob tot» (pauză, interdicții, cele două lăsate cum sunt, regulile 9–12)
+- **D-PAUZĂ `[a]`**: șterse clauzele «cât planul e pe pauză…» din `CLAUDE.md`, `orchestrator.md`, fișele agenților (`agent-carusel`, `agent-postare`, `agent-poza`, `agent-reels`, `agent-stories`, `creative-director`, `director-marketing`, `research`, `verificator-fapte`), prompturi (`instagram_*`, `director_marketing`, `studio_campanie`), `verificare.md`, `context/content_strategy.md`, `STARE.md`; `plan_continut.md` rămâne indicator fără «pe pauza».
+- **D-INTERZIS `[a]`**: «Fără comentariu fixat» adăugat la locul unic, `REGULI-COMUNE.md` §2 (cuvintele ei, `preferinte.md` rd. 79), apoi șterse copiile din fișe, prompturi, `verificare.md` și șablon; «Fără Threads» și «Fără Canva» șterse din copii (loc unic: `REGULI-COMUNE.md` §2 și `context/reguli_imagini.md`); `unelte.md` rd. 14 rescris. Lăsate cum sunt: `unelte.md` rd. 11 și 13 (delimitări), «fara aspect de template Canva» din `abordare-noua/07` și `instagram_carousel_prompt.md`.
+- **Reguli 9–12 în `orchestrator.md`, «Limite de rol»** (pornirea agenților doar pentru ce e în plan / cerere explicită; aprobarea nu se extinde; ce decide echipa; mesajele către ea): adăugate cu textul exact propus de orchestrator în conversație, după ștergerea lui `LIMITE-CE-POT-FACE.md`.
+- `auditor-reguli` pe lot: doar la cererea ei.

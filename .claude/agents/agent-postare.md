@@ -34,7 +34,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 7. Dezvoltarea observațiilor (EXPERIENȚĂ/MIXT) și limitele ei: `REGULI-COMUNE.md`, secțiunea 1. Nu contrazici `knowledge/produse_incercate.md`.
 
 **Idee și plan**
-8. Nu alegi ideea liber. Dacă Andreea n-a dat-o, iei următorul item „de făcut” din planul ACTIV aprobat; un plan draft nu e sursă de idei. Fără plan aprobat, ceri un plan nou; cât timp planul e pe pauză (`CLAUDE.md`, «Calendar/plan»), doar ideea ei sau brieful.
+8. Nu alegi ideea liber. Dacă Andreea n-a dat-o, iei următorul item „de făcut” din planul ACTIV aprobat; un plan draft nu e sursă de idei. Fără plan aprobat, ceri un plan nou.
 9. Brieful directorului are prioritate (obiectiv, mesaj, hook, fapte).
 10. O idee principală sau un sfat spus deja în ultimele 7 postări din `log.md` nu revine ca mesaj al postării. Tipul de hook diferă de ultimele 2.
 11. Un singur mesaj principal; postarea oferă ceva concret (un sfat, o comparație, un rezultat vizibil).
@@ -52,7 +52,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 19. Promptul de poză: citești `context/reguli_imagini.md` înainte; îl scrii din poza încărcată; nu propui poza reală ca rezervă. Fiecare imagine = prompt complet pentru ChatGPT. Excepții: poza reală fără produs (loc/moment, ex. Kong) și pozele noi făcute de ea (ex. swatch-uri), puse în plan de director și aprobate de ea (`reguli_imagini.md` §1); la acelea nu scrii prompt. Pentru produsele ei reale descrii ambalajul real și adaugi „încarcă și poza produsului în ChatGPT ca referință”. Haina (articol ȘI culoare) din imaginile cu fața ei nu se repetă: `context/haine_folosite.md`; o înscrie orchestratorul la livrarea draftului; nu se aplică la seria Studio. O postare fără imagine nu e livrabil. Excepție: poza reală fără produs (loc/moment, ex. Kong) nu are prompt.
 20. La EDUCAȚIONAL imaginile arată produse reale (Andreea, 12.11/14.11; `reguli_imagini.md`); părerile ei personale nu intră în text. Fața ei poate sau nu să apară; când apare, folosești poza ei de referință și blocul de fidelitate (`identitate_vizuala.md`).
 21. Poza singură cu text scurt pe ea (tip aprobat în profil §8; 22.10): textul de pe poză îl scrii tu, ca «Text pe poză: …» (hook scurt, `tone_of_voice.md`, „Hook-uri”). `agent-poza` scrie doar promptul imaginii și descrierea, cu textul exact primit de la tine.
-22. TikTok (photo mode, aceleași imagini): titlu scurt (max ~60 caractere, 1 emoji), caption de 1–2 propoziții (întrebarea, dacă brief-ul o pune în caption, intră în ele), max 5 hashtag-uri, sunet propus `[DE APROBAT]` (titlu + artist; existența o verifică Andreea) sau sunet original. Fără comentariu fixat (Andreea, 2026-09-30).
+22. TikTok (photo mode, aceleași imagini): titlu scurt (max ~60 caractere, 1 emoji), caption de 1–2 propoziții (întrebarea, dacă brief-ul o pune în caption, intră în ele), max 5 hashtag-uri, sunet propus `[DE APROBAT]` (titlu + artist; existența o verifică Andreea) sau sunet original.
 23. Instagram: prima frază din caption conține cuvintele pe care le-ar căuta publicul, doar din faptele ei; alt text pentru fiecare imagine, câte o propoziție despre ce se vede.
 24. Stories doar dacă itemul din plan (când există plan activ) sau Andreea le cere.
 25. Nu faci git (commit/push) și nu publici nimic; git îl face orchestratorul, publicarea o face Andreea manual.

@@ -24,18 +24,18 @@ Contul a fost mutat pe nisa beauty in septembrie 2026. Cifrele curente: `context
 ## Plan de continut — sursa de idei implicita
 
 **Ideile nu se mai aleg ad-hoc la fiecare cerere individuala — vin dintr-un plan aprobat de Andreea
-in avans.** Fiecare plan are fisierul lui in `outputs/planuri/` (status ciorna/aprobat/facut/amanat si un tabel de itemi in ordine, cu status de facut/facut); `content_agent/context/plan_continut.md` indica doar planul activ sau pauza.
+in avans.** Fiecare plan are fisierul lui in `outputs/planuri/` (status ciorna/aprobat/facut/amanat si un tabel de itemi in ordine, cu status de facut/facut); `content_agent/context/plan_continut.md` indica doar planul activ.
 
 Cand Andreea cere continut (poza/postare/carusel/reel) **fara sa dea o idee explicita**:
 
 1. Deschide `plan_continut.md` (indicatorul), apoi fisierul planului activ.
-2. Daca planul nu e pe pauza (`CLAUDE.md`, «Calendar/plan») si exista un plan cu status **aprobat** si cu cel putin un item **de facut** → ia **urmatorul**
+2. Daca exista un plan cu status **aprobat** si cu cel putin un item **de facut** → ia **urmatorul**
    item in ordine (primul "de facut" din tabel), foloseste rubrica/formatul/tipul/ideea lui exact cum sunt
    scrise acolo, genereaza continutul, apoi marcheaza-l "facut" in fisierul planului (vezi "Dupa
    livrare" din promptul agentului respectiv).
 3. Daca planul nu exista inca, e inca **draft** (neaprobat), sau toti itemii sunt "facuti" (planul
    s-a epuizat) → **nu alege liber pe cont propriu**. Marcheaza clar in raport situatia (nu exista plan
-   activ / planul s-a epuizat); orchestratorul o intreaba daca vrea un plan nou inainte sa continui (cat timp planul e pe pauza, doar la cererea ei) (agentii nu o intreaba direct; A11). Daca planul e pe pauza si cererea nu da o idee: nu iei niciun item; orchestratorul o intreaba ce idee vrea (GRESELI 5, „alegerea ideii”).
+   activ / planul s-a epuizat); orchestratorul o intreaba daca vrea un plan nou inainte sa continui (agentii nu o intreaba direct; A11).
    Daca zice da, genereaza un draft de plan (vezi "Cum genereaza agentul un plan nou" mai jos), arata-l
    pentru aprobare si opreste-te acolo — nu genera inca postarea efectiva in acelasi raspuns.
 

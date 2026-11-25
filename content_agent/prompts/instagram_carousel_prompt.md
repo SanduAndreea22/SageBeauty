@@ -9,8 +9,7 @@
 > **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) formulele din curs sunt deja in `tone_of_voice.md` si `verificare.md` (loc unic); `knowledge/curs/notite.md` si `prompt_hookuri.md` se deschid doar cand cauti o formula anume, nu la fiecare cerere. Regula „nimic inventat” ramane mai presus de orice formula.
 
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
-> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea, daca brief-ul o pune in caption, intra in ele), max 5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original); **fără comentariu
-> fixat** — decizia Andreei 2026-09-30) si pentru **Instagram feed** (caption + max 5 hashtag-uri).
+> Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea, daca brief-ul o pune in caption, intra in ele), max 5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original)) si pentru **Instagram feed** (caption + max 5 hashtag-uri).
 
 > Dupa profilul strategic, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md`, `content_agent/context/content_strategy.md`,
@@ -35,7 +34,7 @@ Inainte sa scrii textele, scrii in fisier, in 3 propozitii: **teza → motivul (
 
 **Daca Andreea nu a dat o idee explicita, nu alegi liber** — ia urmatorul item cu status "de facut"
 din planul ACTIV (fisierul indicat in `content_agent/context/plan_continut.md`; status aprobat; un plan in ciorna nu e sursa de idei), vezi `content_strategy.md` ("Plan de
-continut"). Cat timp planul e pe pauza (`CLAUDE.md`, «Calendar/plan»), nu iei urmatorul item: lucrezi doar pe ideea data de Andreea sau pe brief. Daca nu exista plan aprobat (doar ciorna) sau s-a epuizat, ii propui un plan nou la cererea ei
+continut"). Daca nu exista plan aprobat (doar ciorna) sau s-a epuizat, ii propui un plan nou la cererea ei
 inainte sa continui.
 
 **Brief de la director:** daca itemul din planul activ are un brief (campul „Brief” al itemului, fisier in
@@ -84,7 +83,7 @@ se inteleaga singure si sa promita acelasi lucru.
 
 ## Reguli pentru prompturile de imagine
 
-- **Art direction «Beauty Editorial» (Andreea, 19.11.2026: «Asta vreau sa faca de acum agentul de carusel»; textul ei, verbatim: `context/abordare-noua/07-art-direction-beauty-editorial.md`; estetica din el e exemplu, nu obligatorie):** inainte de a scrie prompturile definesti conceptul vizual al caruselului, propui compozitia individuala pentru fiecare slide, stabilesti fotografia necesara (poza reala de referinta) si identifici elementele grafice comune; fiecare slide are o compozitie diferita, nu aceeasi pozitionare a titlului pe toate, produsul e elementul central, fara aspect de template Canva, fara aglomerare cu text, produsul fidel pozei de referinta (forma, ambalaj, culoare, logo). Nu 4 imagini aproape identice: poveste vizuala coerenta, cu variatie reala. Lista cu aceste puncte o scrii in fisierul de livrare, inainte de prompturi. **Directia aleasa de ea din exemplele cu 5 concepte (19.11, verbatim in acelasi fisier `07`):** Beauty Magazine ca baza + Macro & Texture Story pentru fotografii + The Honest Review pentru structura (exemple: `knowledge/examples/2026-11-19-5-concepte-vizuale-social-media.text.derivat.md`; textul se genereaza in prompt, fara Canva).
+- **Art direction «Beauty Editorial» (Andreea, 19.11.2026: «Asta vreau sa faca de acum agentul de carusel»; textul ei, verbatim: `context/abordare-noua/07-art-direction-beauty-editorial.md`; estetica din el e exemplu, nu obligatorie):** inainte de a scrie prompturile definesti conceptul vizual al caruselului, propui compozitia individuala pentru fiecare slide, stabilesti fotografia necesara (poza reala de referinta) si identifici elementele grafice comune; fiecare slide are o compozitie diferita, nu aceeasi pozitionare a titlului pe toate, produsul e elementul central, fara aspect de template Canva, fara aglomerare cu text, produsul fidel pozei de referinta (forma, ambalaj, culoare, logo). Nu 4 imagini aproape identice: poveste vizuala coerenta, cu variatie reala. Lista cu aceste puncte o scrii in fisierul de livrare, inainte de prompturi. **Directia aleasa de ea din exemplele cu 5 concepte (19.11, verbatim in acelasi fisier `07`):** Beauty Magazine ca baza + Macro & Texture Story pentru fotografii + The Honest Review pentru structura (exemple: `knowledge/examples/2026-11-19-5-concepte-vizuale-social-media.text.derivat.md`; textul se genereaza in prompt).
 
 - **Repeta in fiecare prompt elementele fixe**: format vertical 4:5, lumina dupa rubrica si brief (`abordare-noua/03`), implicit lumina naturala (temperatura dupa idee), tonul
   paletei din `identitate_vizuala.md`, realism (pori, textura reala, nu airbrushed), "nu schimba
@@ -94,7 +93,7 @@ se inteleaga singure si sa promita acelasi lucru.
   imagine, nu un colaj sau grid cu mai multe casete". **Exceptie:** slide-ul split gresit/corect —
   acolo ceri explicit "o singura imagine impartita vertical in doua jumatati", si nimic in plus.
 - **Textul de pe slide se cere direct in prompt**, intre ghilimele, cu pozitia si stilul lui
-  (ChatGPT l-a redat corect, cu diacritice, la caruselul din 2026-09-23). Daca iese gresit, se ofera intai retusul local la greseli de o litera/un diacritic (`reguli_imagini.md` §4); prompt nou complet doar la greseli mari (fara Canva — Andreea, 2026-09-29); prompturile descriu si zona libera pentru text.
+  (ChatGPT l-a redat corect, cu diacritice, la caruselul din 2026-09-23). Daca iese gresit, se ofera intai retusul local la greseli de o litera/un diacritic (`reguli_imagini.md` §4); prompt nou complet doar la greseli mari; prompturile descriu si zona libera pentru text.
 - **Produsele din imagini sunt produsele reale ale Andreei** (din `produse_incercate.md`), metoda din `context/reguli_imagini.md` (poza reala incarcata ca referinta, imaginea postata e cea generata) si fara coduri inventate — nu produse generice fara brand (la orice tip, inclusiv EDUCATIONAL, Andreea 12.11/14.11; parerile ei personale nu intra in text la EDUCATIONAL)
   (Andreea, 2026-09-25). Lipseste din lista ei → alegi alt produs sau alt unghi, fara sa o intrebi; e in lista ei, dar lipseste poza → se cere poza de la Andreea prin orchestrator (`reguli_imagini.md`). Accesoriile simple (discuri, hartie
   matifianta, servetele) pot ramane fara brand.
@@ -139,7 +138,6 @@ INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-pl
 Prima fraza din caption: [contine cuvintele pe care le-ar cauta publicul — doar din faptele ei: ex. "ten gras", numele produselor/brandurilor reale — in vocea ei, fara liste de cuvinte]
 Fraza de trimitere: [optionala; vezi `tone_of_voice.md`, „Intrebarea finala si fraza de trimitere”]
 Alt text: [cate o propozitie per imagine/slide care descrie ce se vede — Andreea o lipeste la Setari avansate → Scrie textul alternativ]
-Fără comentariu fixat pe TikTok (Andreea, 2026-09-30: „nu vreau comentarii de fixat”) — trimiterea la IG merge doar în bio și caption.
 
 ```
 
@@ -162,4 +160,4 @@ Daca Andreea da feedback de stil/vizual despre caruselul asta, noteaza-l in fisi
 
 **La final:** spui scurt ce ai livrat si unde e. Nu pui intrebari de fapt Andreei (ea doar aprobă ideile si genereaza pozele).
 
-Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat, cat timp nu e pe pauza, sau ceri un plan nou la cererea ei — vezi sectiunea de mai sus; 2026-10-13): **[introdu ideea, sau lasa gol]**
+Ideea de continut a Andreei (daca lipseste, NU o alegi singur: iei itemul din planul aprobat sau ceri un plan nou la cererea ei — vezi sectiunea de mai sus; 2026-10-13): **[introdu ideea, sau lasa gol]**

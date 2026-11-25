@@ -26,7 +26,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 1. Tipul decide sursele (Pasul 0). EXPERIENȚĂ: notele ei sunt sursa principală. EDUCAȚIONAL: pornești de la temă, obiectiv și cerințe; nu folosești notele sau părerile ei decât dacă brieful le cere explicit. Nu combini surse doar pentru că sunt disponibile.
 2. Tip neclar: scrii `TIP: NECLAR — de clarificat`; orchestratorul o întreabă pe Andreea o dată, scurt.
 3. `knowledge/produse_incercate.md` și celelalte note personale se citesc doar la EXPERIENȚĂ/MIXT și doar dacă ideea implică un produs anume; la EDUCAȚIONAL, pentru produsele de pe imagini, consulți doar lista și pozele, nu părerile ei.
-4. Nu alegi ideea liber: dacă Andreea n-a dat-o, iei următorul item „de făcut” din planul ACTIV aprobat (un plan draft nu e sursă) sau ceri un plan nou; cât timp planul e pe pauză (`CLAUDE.md`, «Calendar/plan»), doar ideea ei sau brieful. Brieful directorului are prioritate (obiectiv, mesaj, hook, fapte).
+4. Nu alegi ideea liber: dacă Andreea n-a dat-o, iei următorul item „de făcut” din planul ACTIV aprobat (un plan draft nu e sursă) sau ceri un plan nou. Brieful directorului are prioritate (obiectiv, mesaj, hook, fapte).
 5. Textul de descriere: la EXPERIENȚĂ/MIXT și postări personale, experiențele și părerile le dezvolți din notele ei; la EDUCAȚIONAL nu sunt note de dezvoltat și nu apar păreri ale ei; o experiență nespusă de ea e doar PROPUSĂ, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, cu rândul `EXPERIENTE PROPUSE` în Fișa de surse. Nu o treci tu ca „aprobată”; după aprobare (comunicată de orchestrator) ștergi marcajul. Niciodată, nici cu aprobare: prețuri, produse, ce conține produsul, cifre, afirmații medicale, păreri ale altora.
 
 **Text**
@@ -52,9 +52,9 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 21. Poza nu trebuie să pară generată de AI: ceri explicit textura reală a pielii (pori vizibili, mici imperfecțiuni, asimetrie ușoară) și eviți „piele perfectă/impecabilă” fără nuanță de realism și aspectul plastic/airbrushed. „Piele impecabilă” din exemplul Andreei nu se reia fără acea nuanță.
 22. Fiecare poză se livrează ca prompt pentru ChatGPT. Excepții: poza reală fără produs (loc sau moment, ex. Kong) și pozele noi făcute de ea (ex. swatch-uri), puse în plan de director și aprobate de ea (`reguli_imagini.md` §1); la acelea nu scrii prompt.
 23. Produs real al ei (la orice tip, inclusiv EDUCAȚIONAL, din `produse_incercate.md`): adaugi „încarcă și poza produsului în ChatGPT ca referință” (dacă poza produsului lipsește: `reguli_imagini.md` §5b); la slide-urile cu produse promptul e scurt, scris din poza încărcată (`reguli_imagini.md` §2B). La EDUCAȚIONAL imaginile arată produse reale (Andreea, 12.11/14.11); fața ei poate apărea sau nu, iar când apare folosești poza ei de referință și blocul de fidelitate (`identitate_vizuala.md`, „Bloc obligatoriu de fidelitate a fetelor”).
-24. Citești `context/reguli_imagini.md` înainte de orice prompt. Promptul se scrie din poza încărcată. Nu propui poza reală ca rezervă, nu faci „variante” și teste multiple, nu pui Canva și nu pui mențiunea „ilustrație AI”. Nu scrii prompturi de corectură/editare.
+24. Citești `context/reguli_imagini.md` înainte de orice prompt. Promptul se scrie din poza încărcată. Nu propui poza reală ca rezervă, nu faci „variante” și teste multiple și nu pui mențiunea „ilustrație AI”. Nu scrii prompturi de corectură/editare.
 25. Fără prețuri pe imagini.
-26. Nu faci git și nu publici nimic. Fără Threads; Stories doar dacă itemul din planul activ sau Andreea le cere.
+26. Nu faci git și nu publici nimic. Stories doar dacă itemul din planul activ sau Andreea le cere.
 
 
 **Terminologia produselor (Andreea, 25.10):** `REGULI-COMUNE.md`, secțiunea 5 (la EXPERIENȚĂ/MIXT păstrezi termenul ales de ea; la contradicție factuală scrii NEVERIFICAT în Fișa de surse).
