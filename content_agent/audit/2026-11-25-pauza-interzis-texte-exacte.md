@@ -4,9 +4,9 @@ Cererea: `content_agent/delegari/cereri/2026-11-25-auditor-reguli-pauza-interzis
 
 ## VERDICT: FĂRĂ CONFLICT NOU, FĂRĂ BLOCANT — VERIFICARE INCOMPLETĂ (nu dau «CURAT»)
 
-- Rândurile și textele de mai jos sunt recitite la zi (25.11), prin Read pe rândurile respective și Grep pe tot repo-ul (fără `outputs/`, `audit/`, `delegari/`, `knowledge/`, `preferinte.md`). Pe rândurile mele nu am găsit nicio clauză de pauză sau copie a interdicțiilor în afara celor listate.
+- Rândurile și textele de mai jos sunt recitite la zi (25.11), prin Read pe rândurile respective și Grep pe tot repo-ul (fără `outputs/`, `audit/`, `delegari/`, `knowledge/`, `preferinte.md`). Grep nu a găsit nicio clauză de pauză sau copie a interdicțiilor în afara celor listate.
 - NEVERIFICAT: fișierele din lista obligatorie pe care nu le-am citit integral (vezi §5). Nu pot declara că nicio altă regulă necitită nu depinde de clauzele șterse.
-- Fiecare text: ștergerea clauzei lasă o regulă cu sens de sine stătător (verificat propoziție cu propoziție). Nu propun reguli noi. Singurul loc unde se ADAUGĂ text e `REGULI-COMUNE.md` §2 (I-1), pentru că «comentariu fixat» nu e acolo azi; textul adăugat reia cuvintele ei din `preferinte.md` rd. 79.
+- La fiecare text: ștergerea clauzei lasă o regulă cu sens de sine stătător (verificat propoziție cu propoziție). Nu propun reguli noi. Singurul loc unde se ADAUGĂ text e `REGULI-COMUNE.md` §2 (I-1), pentru că «comentariu fixat» nu e acolo azi; textul adăugat reia cuvintele ei din `preferinte.md` rd. 79.
 - Forma: varianta curată (fără note lipite, fără «vezi …»), ca în raportul A1. Din fragmentele rescrise am scos și «cât timp planul e pe pauză» și atribuirile care țineau doar de clauză; provența rămâne în `preferinte.md`.
 
 ## 1. Ce cade odată cu pauza, ce rămâne (consecințe pe care ea trebuie să le știe)
@@ -15,7 +15,7 @@ Cererea: `content_agent/delegari/cereri/2026-11-25-auditor-reguli-pauza-interzis
 - Intrările din jurnal despre pauză (rd. 217, 745, 834, 873, 918, 1207, 1276, 1316) NU se ating: sunt istoric, jurnalul e al cuvintelor ei.
 - `abordare-noua/00-CITESTE-ma.md` rd. 12–13 («planul pe PAUZĂ (reia ea)»; «Planul e pe pauză») și `02-rubrici-editoriale.md` rd. 3: sunt cuvintele ei din 14.11, nu fac parte din cererea de azi; NU le ating. Rămân sub D4 (în așteptare, `preferinte.md` rd. 1346). Atenție: cât D4 e deschis, un cititor nou încă dă peste «Planul e pe pauză» în `00`.
 - Istoricul din `STARE.md` (rd. 99, 202, 219) nu se atinge (evidență, «Istoric (neșters)»).
-- `plan_continut.md`: azi nu conține «pe pauza» (rd. 3 spune planul activ 23–29.11). Rămâne neschimbat; se schimbă doar descrierea lui din 4 locuri (P-1, P-2, P-3, P-4).
+- `plan_continut.md`: azi nu conține «pe pauza» (rd. 3 spune planul activ 23–29.11). Rămâne neschimbat; se schimbă doar descrierea lui din 5 locuri (P-A1, P-A4, P-C11, P-D6, P-E2).
 
 ## 2. D-PAUZĂ — texte exacte pe fișier
 
@@ -35,7 +35,7 @@ Propus: «Daca nu exista plan activ sau s-a epuizat, ii propui un plan nou la ce
 Actual: «│   ├── plan_continut.md   ← INDICATOR: «planul activ: <cale>» sau «pe pauza»»
 Propus: «│   ├── plan_continut.md   ← INDICATOR: «planul activ: <cale>»»
 
-- Câștigă: `preferinte.md` rd. 1345 (D-PAUZĂ `[a]`), după `abordare-noua/` (nu spune nimic despre clauze). `GRESELI-CARE-NU-SE-REPETA.md` pct. 5 («alegerea ideii» ca întrebare permisă) rămâne neatins: acoperă postarea personală și ideea ei; doar propoziția despre pauză dispare.
+- Câștigă: `preferinte.md` rd. 1345 (D-PAUZĂ `[a]`), peste intrările din 14–15.11 care au introdus clauzele (rd. 834, 873, 918); `abordare-noua/` nu spune nimic despre clauze. `GRESELI-CARE-NU-SE-REPETA.md` pct. 5 («alegerea ideii» ca întrebare permisă) rămâne neatins: acoperă postarea personală și ideea ei; doar propoziția despre pauză dispare.
 
 ### P-B. `content_agent/orchestrator.md`
 
@@ -132,7 +132,7 @@ Propus: «Stories se fac pentru un item din planul activ sau la cererea ei (Andr
 Actual: «`context/plan_continut.md` e doar un indicator: «planul activ: <cale>» sau «pe pauza»; il actualizeaza orchestratorul.»
 Propus: «`context/plan_continut.md` e doar un indicator: «planul activ: <cale>»; il actualizeaza orchestratorul.»
 
-**P-D7 — `studio_campanie.md` rd. 23 (sfârșitul pct. «Andreea nu e întrebată între pași»).**
+**P-D7 — `studio_campanie.md` rd. 23 (sfârșitul alineatului «Andreea nu e întrebată între pași»).**
 Actual: «Cât planul e pe pauză (Andreea, 14.11), Studio pornește doar la cererea ei explicită; `director-marketing` nu propune slot și nu măsoară ritmul. La reluarea planului: `director-marketing` stabilește în ce zi din plan cade slotul Studio și măsoară proba; nu alege produsul, conceptul sau hook-ul.»
 Propus: «`director-marketing` stabilește în ce zi din plan cade slotul Studio și măsoară proba; nu alege produsul, conceptul sau hook-ul.»
 
@@ -160,7 +160,7 @@ Propus: «… orchestratorul o intreaba daca vrea un plan nou inainte sa continu
 
 **P-F1 — `STARE.md` (evidență; `orchestrator.md` pct. 6a; textul se dă pentru aprobare, ca în G15).**
 - rd. 6: «**PLANUL E PE PAUZĂ**; nu există plan activ.» → «Planul activ: vezi `context/plan_continut.md`.»
-- rd. 39: se șterge «(acum: pe pauză)» din «`context/plan_continut.md` e doar indicator (acum: pe pauză); statusuri …» → «`context/plan_continut.md` e doar indicator; statusuri …»
+- rd. 39: din «`context/plan_continut.md` e doar indicator (acum: pe pauză); statusuri …» se șterge «(acum: pe pauză)» → «`context/plan_continut.md` e doar indicator; statusuri …»
 - rd. 54: se șterge rândul «- La reluarea planului: pauza e activă; planul 16–22.11 e aprobat, dar pus pe pauză.»
 
 **P-F2 — `LIMITE-CE-POT-FACE.md` rd. 30 (doar dacă fișierul rămâne; X7).**
@@ -181,16 +181,17 @@ Propus: «TikTok + Instagram (feed și Reels). Fără Threads. Fără comentariu
 
 ### I-A. «Fără comentariu fixat» (se șterge copia)
 
-**I-A1 — `agent-carusel.md` rd. 67 (pct. 30).** Actual: «… sunet original. Fără comentariu fixat. Fără Threads; Stories doar dacă itemul din planul activ sau Andreea le cere.» → Propus: «… sunet original. Stories doar dacă itemul din planul activ sau Andreea le cere.» (Stories rămâne: e regulă pozitivă, nu interdicție din lista ei.)
+**I-A1 — `agent-carusel.md` rd. 67 (pct. 30).** Actual: «… sunet original. Fără comentariu fixat. Fără Threads; Stories doar dacă itemul din planul activ sau Andreea le cere.» → Propus: «… sunet original. Stories doar dacă itemul din planul activ sau Andreea le cere.» (Stories rămâne: e regulă pozitivă, nu interdicție din lista ei.) Acoperă și «Fără Threads» (I-B1).
 
 **I-A2 — `agent-postare.md` rd. 55 (pct. 22).** Actual: «… sau sunet original. Fără comentariu fixat (Andreea, 2026-09-30).» → Propus: «… sau sunet original.»
 
 **I-A3 — `director-marketing.md` rd. 49 (pct. 20).** Actual: «melodie propusă `[DE APROBAT]`, fără comentariu fixat) și Instagram» → Propus: «melodie propusă `[DE APROBAT]`) și Instagram»
 
-**I-A4 — `prompts/director_marketing.md` rd. 6–7.** Actual: «… alternativă: sunet original); **fără comentariu\n> fixat** — decizia Andreei 2026-09-30) si pentru **Instagram (feed si Reels)**» → Propus: «… alternativă: sunet original)) si pentru **Instagram (feed si Reels)**» — mai exact: «melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original)) si pentru **Instagram (feed si Reels)**». Corectura de formă: parantezele se închid o singură dată, deci textul curat este: «… (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original) si pentru **Instagram (feed si Reels)** (caption + max 5 hashtag-uri).» (rd. 6 încheie parantezele TikTok după «sunet original»; din text dispar doar «; **fără comentariu fixat** — decizia Andreei 2026-09-30», iar parantezele rămân echilibrate: deschisă la «TikTok (titlu», închisă după «max 5 hashtag-uri, melodie propusă … sunet original)»).
-- Notă de aplicare: citatul actual are paranteza TikTok deschisă la «(titlu, caption …» și închisă după «decizia Andreei 2026-09-30)»; după ștergere paranteza se închide după «alternativă: sunet original)».
+**I-A4 — `prompts/director_marketing.md` rd. 6–7.**
+Actual: «… alternativă: sunet original); **fără comentariu fixat** — decizia Andreei 2026-09-30) si pentru **Instagram (feed si Reels)** …» (rândul 6 se termină la «fără comentariu», rândul 7 începe cu «fixat**»).
+Propus: «… alternativă: sunet original)) si pentru **Instagram (feed si Reels)** …» (se șterge doar «; **fără comentariu fixat** — decizia Andreei 2026-09-30»; parantezele rămân echilibrate: prima închide «(titlu + artist; …)», a doua închide «TikTok (titlu, caption …»).
 
-**I-A5 — `instagram_carousel_prompt.md` rd. 12–13.** La fel ca I-A4: se șterge «; **fără comentariu\n> fixat** — decizia Andreei 2026-09-30», iar paranteza TikTok se închide după «alternativă: sunet original)»; apoi «si pentru **Instagram feed** (caption + max 5 hashtag-uri).» rămâne.
+**I-A5 — `instagram_carousel_prompt.md` rd. 12–13.** La fel: se șterge «; **fără comentariu fixat** — decizia Andreei 2026-09-30» (rândul 12 se termină la «fără comentariu», rândul 13 începe cu «fixat**»); rezultă «… alternativă: sunet original)) si pentru **Instagram feed** (caption + max 5 hashtag-uri).»
 **I-A6 — `instagram_post_prompt.md` rd. 17–18.** Identic cu I-A5.
 
 **I-A7 — `instagram_carousel_prompt.md` rd. 142.** Se șterge rândul: «Fără comentariu fixat pe TikTok (Andreea, 2026-09-30: „nu vreau comentarii de fixat”) — trimiterea la IG merge doar în bio și caption.»
@@ -209,11 +210,11 @@ Propus: «TikTok + Instagram (feed și Reels). Fără Threads. Fără comentariu
 ### I-C. «Fără Canva» (se șterge copia; locul unic: `reguli_imagini.md` rd. 60)
 
 **I-C1 — `agent-carusel.md` rd. 60 (pct. 25).** Actual: «… prompt nou complet doar la greșeli mari. Fără Canva.» → Propus: «… prompt nou complet doar la greșeli mari.»
-**I-C2 — `agent-carusel.md` rd. 59 (pct. 25a, sfârșitul).** Actual: «… `content_agent/knowledge/examples/2026-11-19-5-concepte-vizuale-social-media.text.derivat.md`; textul se generează direct în prompt, fără Canva).» → Propus: «… `.text.derivat.md`; textul se generează direct în prompt).»
+**I-C2 — `agent-carusel.md` rd. 59 (pct. 25a, sfârșitul).** Actual: «… `content_agent/knowledge/examples/2026-11-19-5-concepte-vizuale-social-media.text.derivat.md`; textul se generează direct în prompt, fără Canva).» → Propus: «… `content_agent/knowledge/examples/2026-11-19-5-concepte-vizuale-social-media.text.derivat.md`; textul se generează direct în prompt).»
 **I-C3 — `agent-poza.md` rd. 55 (pct. 24).** Actual: «… nu faci „variante” și teste multiple, nu pui Canva și nu pui mențiunea „ilustrație AI”.» → Propus: «… nu faci „variante” și teste multiple și nu pui mențiunea „ilustrație AI”.»
-**I-C4 — `instagram_carousel_prompt.md` rd. 87 (sfârșitul).** Actual: «… poza ei de referinta; textul se genereaza in prompt, fara Canva).» → Propus: «…; textul se genereaza in prompt).»
+**I-C4 — `instagram_carousel_prompt.md` rd. 87 (sfârșitul).** Actual: «… `knowledge/examples/2026-11-19-5-concepte-vizuale-social-media.text.derivat.md`; textul se genereaza in prompt, fara Canva).» → Propus: «… `.text.derivat.md`; textul se genereaza in prompt).» (calea întreagă neschimbată).
 **I-C5 — `instagram_carousel_prompt.md` rd. 97.** Actual: «prompt nou complet doar la greseli mari (fara Canva — Andreea, 2026-09-29); prompturile descriu si zona libera pentru text.» → Propus: «prompt nou complet doar la greseli mari; prompturile descriu si zona libera pentru text.»
-**I-C6 — `unelte.md` rd. 14.** Actual: «| Text pe imagine | ChatGPT (textul in prompt) | Andreea | **fara Canva** (Andreea, 2026-09-29: „fara Canva!!!”) |» → Propus: «| Text pe imagine | ChatGPT (textul in prompt) | Andreea | textul se cere direct in prompt, intre ghilimele |» (formularea reia agent-carusel pct. 25: «Textul de slide se cere direct în prompt, între ghilimele»; nu e regulă nouă).
+**I-C6 — `unelte.md` rd. 14.** Actual: «| Text pe imagine | ChatGPT (textul in prompt) | Andreea | **fara Canva** (Andreea, 2026-09-29: „fara Canva!!!”) |» → Propus: «| Text pe imagine | ChatGPT (textul in prompt) | Andreea | textul se cere direct in prompt, intre ghilimele |» (formularea reia `agent-carusel.md` pct. 25: «Textul de slide se cere direct în prompt, între ghilimele»; nu e regulă nouă).
 **I-C7 — `unelte.md` rd. 11 și 13 (opțional, decizia ei).** Actual rd. 11: «`context/reguli_imagini.md` §4; nu e Canva și nu e «editare».» → Propus: «`context/reguli_imagini.md` §4; nu e «editare».» Actual rd. 13: «`prompts/studio_campanie.md`; nu e Canva și nu e colaj.» → Propus: «`prompts/studio_campanie.md`; nu e colaj.» Sunt delimitări (ce nu e retușul), nu interdicții; le includ pentru coerență cu «loc unic», dar pot rămâne dacă ea preferă.
 **I-C8 — `instagram_carousel_prompt.md` rd. 87, «fara aspect de template Canva» (opțional, decizia ei).** Citat din `abordare-noua/07:24` («Evită aspectul de template Canva»), cuvintele ei verbatim; criteriu estetic, nu interdicție de unealtă. Propun să rămână cum e. Dacă vrea Canva doar la locul unic: «fara aspect de template» (cum e deja în `agent-carusel.md` 25a). `07:24` și `07:47` NU se ating.
 
@@ -240,31 +241,31 @@ Dacă aprobă: 1) `REGULI-COMUNE.md` (I-1) primul, ca locul unic să existe îna
 - `.claude/agents/agent-carusel.md`: rd. 57–68; `agent-poza.md`: rd. 54–57; `director-marketing.md`: rd. 47–50
 - Doar Grep (rândurile din fișe, cu textul întreg al rândului): `agent-postare.md`, `agent-reels.md`, `agent-stories.md`, `creative-director.md`, `research.md`, `verificator-fapte.md`, `auditor-reguli.md`, `STARE.md` (rd. 6, 39, 54 din rezultatul Grep)
 
-**Necitite (motiv):** `abordare-noua/01–07`, `context/instagram_brand_strategy_profile.md`, `identitate_vizuala.md`, `tone_of_voice.md`, `limba_romana_beauty.md`, `prompts/README.md`, fișele din `.claude/agents/` neatinse de textele de mai sus (inclusiv `visual-designer.md`, `arbitru.md`, `auditor-copywriting.md`, `verificator-imagini.md`), `knowledge/`: nu sunt atinse de textele propuse; nu au fost recitite integral azi, deci NEVERIFICAT pentru orice concluzie care le-ar privi. `preferinte.md` rd. 1–1335: doar Grep. `outputs/`: nu l-am citit (fișa §3 pct. 2). `knowledge/` n-a intrat în Grep.
+**Necitite (motiv):** `abordare-noua/01–07`, `context/instagram_brand_strategy_profile.md`, `identitate_vizuala.md`, `tone_of_voice.md`, `limba_romana_beauty.md`, `prompts/README.md`, fișele din `.claude/agents/` neatinse de textele de mai sus (inclusiv `visual-designer.md`, `arbitru.md`, `auditor-copywriting.md`, `verificator-imagini.md`), `knowledge/`: nu sunt atinse de textele propuse și nu au fost recitite integral azi, deci NEVERIFICAT pentru orice concluzie care le-ar privi. `preferinte.md` rd. 1–1335: doar Grep. `outputs/`: nu l-am citit (fișa §3 pct. 2). `knowledge/` n-a intrat în Grep.
 
 Declar în plus: am citit în plus față de lista din fișă `LIMITE-CE-POT-FACE.md`, `sablon-PENTRU-ANDREEA.md`, `unelte.md` (parțial), `STARE.md` (Grep).
 
 ## 6. Constatările, pe grupe
 
-**Grupa 1 — confirmate direct în sursă:** toate citatele «Actual» din §2 și §3, la rândurile de azi (Read sau Grep cu textul întreg al rândului); aceste locuri nu sunt încă aplicate (confirmat și de `preferinte.md` rd. 1340: «G7.4 și celelalte «pauză» (D-PAUZĂ)» neaplicate); `comentariu fixat` nu e în `REGULI-COMUNE.md` §2 (azi doar «Fără Threads»); `LIMITE-CE-POT-FACE.md` rd. 30 încă are «nu ridică o pauză»; `plan_continut.md` azi nu conține «pe pauza», dar descrierea lui «sau «pe pauza»» e în `CLAUDE.md` 58/166, `director_marketing.md` 87, `content_strategy.md` 27, `director-marketing.md` 75.
+**Grupa 1 — confirmate direct în sursă:** toate citatele «Actual» din §2 și §3, la rândurile de azi (Read sau Grep cu textul întreg al rândului); aceste locuri nu sunt încă aplicate (confirmat și de `preferinte.md` rd. 1340: «G7.4 și celelalte «pauză» (D-PAUZĂ)» neaplicate); «comentariu fixat» nu e în `REGULI-COMUNE.md` §2 (azi doar «Fără Threads»); `LIMITE-CE-POT-FACE.md` rd. 30 încă are «nu ridică o pauză»; `plan_continut.md` azi nu conține «pe pauza», dar descrierea lui «sau «pe pauza»» e în `CLAUDE.md` rd. 58/166, `director_marketing.md` rd. 87, `content_strategy.md` rd. 27, `director-marketing.md` rd. 75.
 
-**Grupa 2 — neconfirmate:** (N1) dacă există clauze de pauză în fișiere necitite integral sau în `knowledge/`: Grep pe tot repo-ul (fără `outputs/`, `audit/`, `delegari/`, `knowledge/`, `preferinte.md`) n-a găsit altele, dar `knowledge/` n-a intrat în Grep; (N2) dacă prompturile `instagram_stories_prompt.md` și `instagram_photo_prompt.md` mai au o a doua mențiune «Canva»/«fixat» pe rânduri pe care Grep nu le-a returnat (Grep case-insensitive: nu).
+**Grupa 2 — neconfirmate:** (N1) dacă există clauze de pauză sau copii ale interdicțiilor în `knowledge/` sau în fișiere necitite integral: Grep pe tot repo-ul (fără `outputs/`, `audit/`, `delegari/`, `knowledge/`, `preferinte.md`) n-a găsit altele, dar `knowledge/` n-a intrat în Grep; (N2) numerele de rând din `STARE.md` (6, 39, 54) vin din Grep, nu dintr-o recitire a fișierului.
 
-**Grupa 3 — ipoteze:** (I1) citesc «Studio pornește doar la cererea ei explicită» ca parte a clauzei de pauză: după ștergere, Studio pornește ca item din plan (cum spun și `studio_campanie.md` și `orchestrator.md` rd. 47, după aprobarea planului); dacă ea vrea ca o cerere explicită Studio să pornească oricând, asta e deja în rutare («seria Studio», `CLAUDE.md`, «Rutare»); (I2) propoziția din P-C14 («dacă există») acoperă cazul «idee a ei, fără brief» fără nicio clauză nouă; (I3) I-A4/I-A5/I-A6: textul curat reia doar parantezele existente, fără alt conținut; (I4) I-C6 folosește formularea din `agent-carusel.md` pct. 25; dacă ea vrea coloana goală, se pune «—».
+**Grupa 3 — ipoteze:** (I1) citesc «Studio pornește doar la cererea ei explicită» ca parte a clauzei de pauză: după ștergere, Studio pornește ca item din plan (cum spun `studio_campanie.md` și `orchestrator.md` rd. 47, după aprobarea planului), iar rutarea după cuvinte («seria Studio») rămâne în `CLAUDE.md`, «Rutare»; (I2) «(dacă există)» din P-C14 acoperă cazul «idee a ei, fără brief» fără nicio clauză nouă; (I3) I-A4–I-A6: textul curat reia doar parantezele existente, fără alt conținut; (I4) I-C6 folosește formularea din `agent-carusel.md` pct. 25; dacă ea vrea coloana goală, se pune «—».
 
 **Grupa 4 — decizii ale Andreei:** (a) aprobarea textelor P-A–P-F și I-0–I-C pe fișier; (b) I-C7 (delimitările «nu e Canva») și I-C8 («template Canva», cuvintele ei din `07`): se pot lăsa; (c) P-F1 (STARE) e evidență (orchestrator), dar o dau pentru aprobare; (d) P-F2 depinde de X7; (e) D4 (cuvintele ei din 14.11 din `abordare-noua/00` rd. 12–13 și `02` rd. 3) rămâne deschis și separat de această cerere.
 
 ## 7. Reguli verificate (✓/✗)
 
 - Citire obligatorie integrală: ✗ parțial (§5); declarat «verificare incompletă», fără CURAT.
-- Contradicții (cele două citate, fișier:rând, regula care câștigă, corectura): ✓ pentru toate cele 40+ locuri; regula care câștigă pentru toate: `preferinte.md` rd. 1345 (decizia ei, 25.11, `[a]`), peste textele de 14.11–15.11 care introduceau clauzele (rd. 834, 873, 918).
-- Reguli învechite: ✗ găsite: clauzele de pauză (rd. 221: «se aplică doar la o nouă pauză»; rd. 1316: «pauza s-a încheiat») și copiile interdicțiilor (7 locuri «comentariu fixat», 2 «Threads», 8 «Canva»).
+- Contradicții (cele două citate, fișier:rând, regula care câștigă, corectura): ✓ pentru toate locurile; regula care câștigă: `preferinte.md` rd. 1345 (decizia ei, 25.11, `[a]`), peste intrările din 14–15.11 care au introdus clauzele (rd. 834, 873, 918).
+- Reguli învechite: ✗ găsite: clauzele de pauză (rd. 221: «se aplică doar la o nouă pauză»; rd. 1316: «pauza s-a încheiat») și copiile interdicțiilor («comentariu fixat» în 10 locuri, «Threads» în 2, «Canva» în 8).
 - Ordinea de prioritate: ✓ (`abordare-noua/` nu spune nimic despre clauze; decizia ei din 25.11 câștigă; locul unic doar ca loc al regulii).
-- Dubluri care pot diverge: ✗ (interdicțiile în 17 locuri; clauzele de pauză în ~40 de locuri); propun loc unic conform deciziei: `REGULI-COMUNE.md` §2 și `reguli_imagini.md`.
+- Dubluri care pot diverge: ✗ (interdicțiile în ~20 de locuri; clauzele de pauză în ~40 de locuri); loc unic conform deciziei: `REGULI-COMUNE.md` §2 și `reguli_imagini.md`.
 - Trimiteri rupte: ✓ după ștergere nu rămâne nicio trimitere la clauze șterse (am scos și «(`CLAUDE.md`, «Calendar/plan»)» din propozițiile pe pauză); `CLAUDE.md`, «Calendar/plan» rămâne secțiune existentă (rd. 58).
 - Reguli imposibile: nu se aplică.
 - Sursă și statut: ✓ (I-1 reia rd. 79 din jurnal; restul sunt ștergeri aprobate ca direcție la rd. 1345; textul exact așteaptă aprobarea ei).
-- Aceeași sarcină, instrucțiuni diferite: ✓ după aplicare (aleg-ideea: același text în `CLAUDE.md`, fișe și prompturi).
+- Aceeași sarcină, instrucțiuni diferite: ✓ după aplicare («alegerea ideii»: același text în `CLAUDE.md`, fișe și prompturi).
 - Pasul 0 (tip → surse): ✓ nu e atins.
 - BLOCANT marcat: niciun conflict nerezolvabil în siguranță (la fiecare diferență există decizia ei din 25.11).
 - Fiecare punct: fișier, rând, text actual, text propus: ✓.
