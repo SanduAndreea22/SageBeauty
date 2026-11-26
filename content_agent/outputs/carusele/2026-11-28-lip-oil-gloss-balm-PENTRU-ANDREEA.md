@@ -1,7 +1,7 @@
 # Carusel Sa 28.11, «Ulei de buze, gloss și balsam de buze»: PENTRU ANDREEA (de aprobat)
 
 ## Ce ai de făcut
-1. **Imaginile:** generezi cele 7, **fiecare într-o conversație nouă în ChatGPT**, cu promptul copiat din blocul lui (mai jos) și cu pozele încărcate unde scrie «Încarci» (pozele sunt în repo, la calea dată). Mi le trimiți și le verific mărite.
+1. **Imaginile:** sunt deja generate și verificate (în `outputs/carusele/2026-11-28-lip-oil-gloss-balm-imagini/`, raport în `outputs/carusele/_verificari/2026-11-28-lip-oil-gloss-balm.imagini.md`). Ai hotărât să rămână așa (26.11), inclusiv slide 5 și 7 cu ș cu sedilă în câteva cuvinte și slide 7 în 3:4. Slide-urile sunt numerotate după rol: 1 copertă, 2 ulei, 3 gloss, 4 balsam, 5 «Cum se deosebesc», 6 «Cum alegi», 7 «Pe scurt» (ordinea postării; nu e ordinea în care le-ai trimis).
 2. **Postezi Sa 28.11** (ora recomandată 14–16, dar contează când poți tu) și îmi spui ora. Citiri: 24h Du 29, 48h Lu 30, TikTok și Instagram separat.
 3. **Sunetul TikTok:** propus „Sweet Life” – Frank Ocean (căutat în postările anterioare, nu apare folosit): verifici în aplicație că există; dacă nu, sunet original. După postare, verifică dacă descrierea a apărut pe fiecare platformă.
 

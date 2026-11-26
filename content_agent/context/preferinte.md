@@ -1374,3 +1374,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 ## 2026-11-25 — Prompt carusel scurtat aprobat («Da aprob tot», cu recomandările orchestratorului la D1–D6)
 - `prompts/instagram_carousel_prompt.md` înlocuit cu varianta din `audit/2026-11-25-prompt-carusel-scurt.md` (secțiunea A): 163 → 78 de rânduri; titlurile «Structura» și «Format de livrare» păstrate; a doua listă de citit scoasă (lista e doar în fișa `agent-carusel.md`); formatul de livrare completat cu câmpurile din fișă; art direction identic cu pasul 5 din fișă (procedura obligatorie, estetica și direcția cu cele 5 concepte = exemplu).
 - D1 da (cele 5 concepte = exemplu); D2 exemplul «prim-plan cu fața ei» scos; D3 «fără limită de cuvinte» și «nu aglomera cu text» rămân împreună; D4 `agent-carusel.md` rd. 46 → trimitere la formatul din prompt; D5 nota «Curs» rămâne scoasă; D6 rândul de trimitere la Studio rămâne.
+
+## 2026-11-26 — Imaginile Sa 28: «Lasam asa pozele»
+- Verificator-imagini: slide 1–4 BUN, 5 și 7 DE REFACUT (retuș posibil, ș cu sedilă), 6 NEVERIFICAT (ea vede «gisou»). Andreea: «Lasam asa pozele». Nu se retușează, nu se regenerează; slide 7 rămâne 3:4.
