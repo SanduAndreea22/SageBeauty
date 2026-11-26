@@ -223,3 +223,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 215 | 26.11 | director-marketing | plan nou ciornă 30.11–06.12, postări wow | cereri/2026-11-26-director-plan-nou-postari-wow.md |
 | 216 | 26.11 | auditor-reguli | implementare propuneri în fișe/prompturi (texte exacte) | cereri/2026-11-26-auditor-reguli-implementare-propuneri.md |
 | 217 | 26.11 | director-marketing | ciornă Beauty Editorial Strategy v2.0 | cereri/2026-11-26-director-beauty-editorial-strategy-v2.md |
+| 218 | 26.11 | research | 10 întrebări [DE VERIFICAT] pentru Strategy v2.0 | cereri/2026-11-26-research-beauty-editorial-strategy-v2.md |
