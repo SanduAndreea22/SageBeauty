@@ -213,3 +213,10 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 205 | 25.11.2026 | `content_agent/delegari/cereri/2026-11-25-auditor-reguli-prompt-carusel.md` | `auditor-reguli` | `prompts/instagram_carousel_prompt.md` | niciunul | propunere de prompt carusel curățat și scurtat, cerută de ea: «Hai sa facem si prompt bine pentru carusel» |
 | 206 | 26.11.2026 | `content_agent/delegari/cereri/2026-11-26-director-marketing-intrebare-3-tipuri-vizual.md` | `director-marketing` | plan 23–29.11, raport 22.11 | niciunul | întrebare directă a ei către director (3 tipuri de postări; vizual), răspuns în reply |
 | 207 | 26.11 | agent-carusel | întrebare Andreea: de ce același tipar la imagini | cereri/2026-11-26-agent-carusel-intrebare-tipar-imagini.md |
+| 20x | 26.11 | director-marketing | propuneri creații demne de colaborări | cereri/2026-11-26-propuneri-creatii-demne-colaborari.md |
+| 20x | 26.11 | agent-carusel | propuneri creații demne de colaborări | cereri/2026-11-26-propuneri-creatii-demne-colaborari.md |
+| 20x | 26.11 | agent-postare | propuneri creații demne de colaborări | cereri/2026-11-26-propuneri-creatii-demne-colaborari.md |
+| 20x | 26.11 | agent-poza | propuneri creații demne de colaborări | cereri/2026-11-26-propuneri-creatii-demne-colaborari.md |
+| 20x | 26.11 | creative-director | propuneri creații demne de colaborări | cereri/2026-11-26-propuneri-creatii-demne-colaborari.md |
+| 20x | 26.11 | visual-designer | propuneri creații demne de colaborări | cereri/2026-11-26-propuneri-creatii-demne-colaborari.md |
+| 20x | 26.11 | research | propuneri creații demne de colaborări | cereri/2026-11-26-propuneri-creatii-demne-colaborari.md |
