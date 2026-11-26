@@ -1389,3 +1389,7 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 4. Produsele pentru review-uri și experiențele personale sunt confirmate exclusiv de ea.
 5. Quality Control verifică ultimele 30 de postări pentru repetarea subiectelor, unghiurilor și execuției vizuale.
 - Document central: `Beauty Editorial Strategy v2.0`, redactat de `director-marketing`, cu `research` pentru informațiile de verificat. NU se modifică fișele agenților, rubricile din fișierele operaționale și calendarul până nu aprobă ea documentul.
+
+## 2026-11-26 noaptea — Strategy v2.0: «Nu aprob nimic si nu facem nimic. Lasam cum e»
+- Andreea nu aprobă documentul `context/beauty-editorial-strategy-v2.0.md` și nu aprobă nicio schimbare. Totul rămâne cum e: rubricile, fișele agenților, calendarul și regulile curente neatinse. Documentul rămâne CIORNĂ, neaplicat; direcția `abordare-noua/08` rămâne salvată ca text al ei, fără implementare.
+- Raportul `audit/2026-11-26-implementare-propuneri-postari-wow.md` rămâne neaplicat. Nu se pornește niciun agent și nu se reia nimic fără cererea ei.
