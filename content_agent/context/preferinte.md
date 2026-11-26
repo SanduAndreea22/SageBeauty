@@ -1377,3 +1377,7 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-11-26 — Imaginile Sa 28: «Lasam asa pozele»
 - Verificator-imagini: slide 1–4 BUN, 5 și 7 DE REFACUT (retuș posibil, ș cu sedilă), 6 NEVERIFICAT (ea vede «gisou»). Andreea: «Lasam asa pozele». Nu se retușează, nu se regenerează; slide 7 rămâne 3:4.
+
+## 2026-11-26 seara — Direcția «THE BEAUTY EDIT» (Andreea, text lipit în chat)
+- Salvat cuvânt cu cuvânt în `context/abordare-noua/08-the-beauty-edit-directia-26-11.md` (beauty magazine digital; criteriul fiecărei postări: opinii de încredere, descoperiri care stârnesc curiozitatea, informații pentru cumpărare inteligentă; 5 direcții editoriale redenumite: THE VERDICT, THE BEAUTY DEBATE, THE BEAUTY FILES, BEAUTY EXPLAINED, THE BEAUTY RADAR; motor de idei pornind de la observație/întrebare/contradicție/experiență; art direction variată; 4 postări/săptămână; flux de agenți nou; Quality Control cu reguli noi; indicatori; «mai întâi documentul central Beauty Editorial Strategy v2.0, apoi agenții»).
+- Neaplicat încă în fișe, prompturi sau rubrici existente (`02`): se aplică prin protocolul din `CLAUDE.md`, după decizia ei despre pașii următori. Agenți noi (Editorial Director, Creative Strategy, Editorial Calendar) = doar cu aprobarea ei.
