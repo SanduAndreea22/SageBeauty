@@ -1,8 +1,8 @@
 # Beauty Editorial Strategy v2.0 — THE BEAUTY EDIT
 
 > **STATUS: CIORNĂ, de aprobat.** Redactat de `director-marketing` (Editorial Director), 26.11.2026, la cererea Andreei (`delegari/cereri/2026-11-26-director-beauty-editorial-strategy-v2.md`). Sursa direcției: `context/abordare-noua/08-the-beauty-edit-directia-26-11.md` (textul ei, nemodificat).
-> **Nimic din acest document nu se aplică până nu spune ea «aprobat».** Fișele agenților, rubricile din fișierele operaționale, planul activ (`outputs/planuri/2026-11-23_11-29-plan.md`) și calendarul rămân neschimbate; documentul nu modifică niciun alt fișier. Unde două reguli se bat cap în cap, am scris conflictul și opțiunile, fără să aleg (secțiunea 12). Ce depinde doar de ea e în secțiunea 13. Ce cere verificare web e în secțiunea 14, cu întrebarea exactă pentru `research`.
-> Etichete: [F] fapt din fișier citit · [H] ipoteză · [R] recomandare/propunere · [DE APROBAT] text sau regulă propusă · [DE VERIFICAT] întrebare pentru `research` · [DECIDE ANDREEA] conflict sau alegere care îi aparține.
+> **Nimic din acest document nu se aplică până nu spune ea «aprobat».** Fișele agenților, rubricile din fișierele operaționale, planul activ (`outputs/planuri/2026-11-23_11-29-plan.md`) și calendarul rămân neschimbate; documentul nu modifică niciun alt fișier. Unde două reguli se bat cap în cap, am scris conflictul și opțiunile, fără să aleg (secțiunea 12). Ce depinde doar de ea e în secțiunea 13. Rezultatele cercetării web (`research`, 26.11.2026, `outputs/rapoarte/2026-11-26-research-beauty-editorial-v2.md`) sunt integrate în secțiunea 14 și în locurile unde apăreau întrebările; ce nu s-a putut confirma rămâne [LIPSA].
+> Etichete: [F] fapt (din fișier citit sau din pagină deschisă de `research`) · [O] din rezumat de căutare, neconfirmat pe pagină · [H] ipoteză · [R] recomandare/propunere · [LIPSA] date lipsă, limită declarată · [DE APROBAT] text sau regulă propusă · [DECIDE ANDREEA] conflict sau alegere care îi aparține.
 
 ---
 
@@ -182,7 +182,7 @@ Pașii sunt cei existenți, cu rolurile din secțiunea 4. Nu adaug pași noi de 
    - **Comentariu editorial** (vezi conflictul, secțiunea 12, rândul 18: cine are părerea?).
 4. **Experiențe personale**: doar ce a spus ea. O experiență nespusă poate fi PROPUSĂ ca `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` și intră doar cu «da» explicit (mecanismul existent, `REGULI-COMUNE.md` §1). Cum se împacă asta cu «confirmate exclusiv de mine»: secțiunea 12, rândul 19.
 5. **Niciodată inventat, nici cu aprobare:** prețuri, produse (ce există sau ce a folosit ea), ce conține produsul, cifre și rezultate măsurate, afirmații medicale, păreri sau cuvinte ale altora (`REGULI-COMUNE.md` §1).
-6. **Fără reclamă mascată:** postarea nu repetă descrierea producătorului; dacă produsul e primit PR sau cadou, se spune clar; contul nu are colaborări presupuse (profil §3, «nu presupune colaborări sau PR»). Obligațiile legale de marcare: [DE VERIFICAT] (secțiunea 14, întrebarea 4).
+6. **Fără reclamă mascată:** postarea nu repetă descrierea producătorului; dacă produsul e primit PR sau cadou, se spune clar; contul nu are colaborări presupuse (profil §3, «nu presupune colaborări sau PR»). Obligațiile de marcare: platformele tratează produsele primite gratuit ca branded content ([F] politica TikTok; [O] Instagram), iar legea românească și comunicatul ANPC din 02.07.2026 sunt doar în rezumat ([F] comunicat, [O] text legal); [LIPSA] text legal oficial care spune expres «produs primit gratuit = marcare» și cerințe pentru formula «nu e sponsorizat». Decizie juridică: nu se ia din acest document (secțiunea 14, punctul 4).
 7. **Prima săptămână editorială** (ale ei): «5 idei demonstrative, nu review-uri personale inventate». Interpretarea mea: ideile demonstrative nu poartă nimic atribuit ei; Vineri (Verdict) și Duminică (Files) se fac doar cu produse și selecții confirmate de ea (secțiunea 9).
 
 ---
@@ -266,7 +266,7 @@ Potrivirea e o tendință: oricare concept poate apărea în orice rubrică, dac
 **Reguli de varietate (propuse [DE APROBAT], parametri de discutat):**
 1. Ideea de copertă se scrie într-o propoziție la brief (audit B5.a) și se compară cu ultimele 30 pe: concept, decor, lumină, plan, obiect central.
 2. Două postări consecutive nu au același concept vizual.
-3. Într-un set de 9 postări (un ecran de grilă) nu apar două coperte cu aceeași combinație concept + decor + plan. [H] Numărul 9 e propus de mine ca ecran de grilă; dimensiunea grilei: [DE VERIFICAT], întrebarea 2.
+3. Într-un set de 9 postări (un ecran de grilă) nu apar două coperte cu aceeași combinație concept + decor + plan. [H] Numărul 9 e propus de mine ca ecran de grilă; [LIPSA] nicio sursă nu dă numărul de postări pe ecranul de profil, deci rămâne [H] (secțiunea 14, punctul 2). Grila e dreptunghi vertical, 3:4 cu decupare centrală, conform surselor secundare [O]; atunci o copertă 4:5 se taie pe margini în grilă, iar textul coperții trebuie ținut în zona centrală (secțiunea 14, punctul 2).
 4. Fața ei poate apărea sau nu, după idee (regula 14.11); când apare, trăsăturile rămân fidele și constante (`04`). Varietatea vine din compoziție, expresie, scenă, unghi, nu din trăsături. Ce înseamnă «personaje AI repetitive» față de «fața mea rămâne constantă»: [DECIDE ANDREEA] (secțiunea 13, punctul 8).
 5. Cel puțin o treime din posturile unui plan nu au fața ei pe copertă [H, propunere de pornire, nu regulă]; discutabil — nu o scriu ca regulă fără acordul ei.
 
@@ -294,7 +294,7 @@ Potrivirea e o tendință: oricare concept poate apărea în orice rubrică, dac
 **Prima săptămână propusă de ea** (cu «Nu modificăm calendarul încă»; nu e plan, e demonstrație):
 | Zi | Rubrică | Idee (a ei) | Format (al ei) | Observații ale mele |
 |---|---|---|---|---|
-| Luni | THE BEAUTY DEBATE | «Un produs scump nu înseamnă automat un produs mai bun.» | carusel cu argumente și criterii | cere sursă pentru afirmație (secțiunea 14, întrebarea 7) |
+| Luni | THE BEAUTY DEBATE | «Un produs scump nu înseamnă automat un produs mai bun.» | carusel cu argumente și criterii | sursă independentă solidă [LIPSA]; afirmația rămâne [H], opinie a ei dacă o confirmă (secțiunea 14, punctul 7) |
 | Marți | THE BEAUTY RADAR | «Ce promite noua colecție și ce merită verificat înainte să cumperi?» | fotografie editorială de produs și informații verificate | cere `research` cu URL: care colecție, ce sursă |
 | Miercuri | BEAUTY, EXPLAINED | «De ce același blush arată diferit în funcție de formulă?» | comparație vizuală | se suprapune cu 17.10 și 09.11 (secțiunea 11, exemplul 2) |
 | Vineri | THE VERDICT | un review real al unui produs cumpărat și testat | experiență, plusuri, minusuri, verdict | produsul îl alege ea; depinde de ea |
@@ -316,7 +316,7 @@ Potrivirea e o tendință: oricare concept poate apărea în orice rubrică, dac
 | Shares | dacă subiectul merită transmis | Instagram și TikTok (la IG «--» în capturile ei) |
 | Comments | dacă am creat conversație | Instagram și TikTok; separat comentariile reale de ale prietenelor |
 
-**Disponibilitatea metricilor pe platformă:** [DE VERIFICAT], întrebarea 3.
+**Disponibilitatea metricilor pe platformă** (secțiunea 14, punctul 3): [F] API-ul Meta listează per media reach, saved, shares, comments, likes, profile_visits și follows (denumirile din aplicație pot diferi), dar «Album media has no insights data» pentru carusel; [LIPSA] împărțirea reach followers/non-followers per postare în sursă oficială, numele exacte din aplicație, sensul lui «--», pragul TikTok pentru conturi mici și «saves» în TikTok Studio. Până la confirmare, un indicator care nu se vede în captură rămâne [LIPSA], nu 0.
 
 **Reguli de citire (existente, se păstrează):** verdict la 48 de ore; doar cifre din capturi; postările promovate se citesc separat (platit ≠ organic); corelația rămâne [H] până la cel puțin 3 postări cu același tipar; IG și TikTok separat.
 
@@ -337,7 +337,7 @@ Punct de pornire: contradicție/observație (fondul scump vs. rezultat; ce se î
 
 | Unghi (al ei) | Idee (a ei) | Rubrică | Tip posibil | Ce condiționează | Verificarea cu log (rânduri citite) |
 |---|---|---|---|---|---|
-| Opinie | Fondul de ten scump nu garantează un rezultat frumos | DEBATE | EDUCAȚIONAL (criterii cu sursă) sau MIXT dacă ea a testat și confirmă | sursă pentru «scump ≠ mai bun»: întrebarea 7; părerea ei doar confirmată | nu am găsit o postare identică; «Prea scump» 11.10 (obiecția «prea scump», 8 slide-uri) are o promisiune apropiată (prețul nu spune cât face produsul): **REFORMULARE** |
+| Opinie | Fondul de ten scump nu garantează un rezultat frumos | DEBATE | EDUCAȚIONAL (criterii cu sursă) sau MIXT dacă ea a testat și confirmă | «scump ≠ mai bun» rămâne [H]/opinie a ei, doar confirmată (punctul 7); [LIPSA] sursă independentă | nu am găsit o postare identică; «Prea scump» 11.10 (obiecția «prea scump», 8 slide-uri) are o promisiune apropiată (prețul nu spune cât face produsul): **REFORMULARE** |
 | Experiență | Ce se întâmplă după 6 ore de purtare? | VERDICT (sau FILES) | EXPERIENȚĂ | doar dacă observația pe 6 ore e în notele ei sau o spune ea; altfel `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` sau unghiul se mută | 23.09 «Fondul tău dispare până la prânz» și 20.10 «De ce arată fondul altfel după ce îl aplici» ating aceeași zonă: **REFORMULARE obligatorie** (alt produs, alt criteriu, altă promisiune) |
 | Comparație | Finish radiant versus finish natural | DEBATE | EDUCAȚIONAL | `research` (există rapoarte pe finisaje, nu recitite aici) | 30.10 «Dewy, satinat sau mat» explică finisajele: **REPETARE PARȚIALĂ** (aceeași temă; un unghi nou ar trebui să fie despre fondul de ten în sine, nu lista finisajelor) |
 | Educație | De ce dispare fondul de ten de pe anumite zone? | EXPLAINED | EDUCAȚIONAL | `research` cu URL | 23.09 (se topește până la prânz, 5 motive) și 20.10 (cauze: sebum, timp, straturi, subton): **REPETARE de unghi probabilă**, de respins sau reformulat |
@@ -376,7 +376,7 @@ Faptul că log arată deja subiecte apropiate pe fond de ten (23.09, 24.09, 16.1
 | 9 | «Implicit lumină naturală», «nu de reclamă» | `identitate_vizuala.md` pct. 5, `reguli_imagini.md` §2B, `agent-poza.md`, `instagram_photo_prompt.md`; profil §7 și §9: «nu arate ca reclamă» | Product Campaign: «Publicitar, produsul vedetă» (și «Product Campaign» ca direcție) | (a) Product Campaign permis pe toate rubricile; (b) doar la Studio (excepția existentă 12.11); (c) lumina «naturală» rămâne implicită și Product Campaign e doar o referință de compoziție; audit C6 deschis |
 | 10 | Aceeași suprafață; «aceleași poziții» ale produselor | `reguli_imagini.md` §2B (poziții) și §2C («aceeași suprafață/fundal pe tot setul»); audit A1–A3, C3 | «cadre editoriale», fără repetare, «varietate vizuală» | rămâne decizia din audit (B1, C3) |
 | 11 | Etalon vizual; mâna + fața | audit C4 și C5 | nu apar în direcția ei din 26.11 | nu le reiau: rămân deschise în audit |
-| 12 | Regula 4:5 și platformele | carusel/postare = imagine 4:5 pe Instagram; Reels, Stories, TikTok photo mode au alte raporturi folosite în prompturi | «imagini verticale 4:5» | [DE VERIFICAT] întrebarea 1 (dacă 4:5 e acceptat și pe TikTok) înainte să fie regulă pe ambele platforme |
+| 12 | Regula 4:5 și platformele | carusel/postare = imagine 4:5 pe Instagram; Reels, Stories, TikTok photo mode au alte raporturi folosite în prompturi | «imagini verticale 4:5» | TikTok: [O] ghiduri terțe spun că 4:5 e acceptat, dar recomandă 9:16; editorul din aplicație nu listează 4:5; [LIPSA] sursă oficială TikTok (punctul 1); rămâne de decis dacă 4:5 devine regulă și pe TikTok |
 | 13 | Paleta | `identitate_vizuala.md` (nude, roz pudrat, piersică, antracit, ivory, gri rece, accent teracotă; flexibilă); `abordare-noua/03` (antracit, ivory, gri rece, roz pudrat, teracotă); `07` (blush pink, warm peach, ivory, chocolate brown); 26.11 (ivory, blush, chocolate, peach, soft rose) | patru liste care se suprapun parțial, dar nu sunt identice | care listă e paleta activă; sau: paleta e flexibilă (cum e acum) și 26.11 e o direcție; chocolate și soft rose nu apar în `identitate_vizuala.md`, antracit/gri rece nu apar în lista din 26.11 |
 | 14 | Seria Studio și rubrica ei | `REGULI-COMUNE.md` §6: `creative-director` propune rubrica din cele 5; `studio_campanie.md`; `03`: Beauty Stories = «fotografie cinematică, atmosferă» | rubricile noi nu au corespondent pentru povestea/atmosfera Studio (Beauty Stories) | (a) Studio alege din cele 5 noi; (b) Studio devine o serie separată de rubrici (cum e tip: STUDIO); (c) o rubrică nouă pentru poveste; implicații pentru Studio 1 (`Singura culoare caldă`, deja aprobat 12.11) |
 | 15 | Participarea comunității | The Beauty Club (rubrică), prioritatea 5 din 14.11 («comunitate care participă»), Stories cu sondaj propuse de echipă | nicio rubrică nouă pentru participare; comentariile sunt un indicator | participarea trăiește ca format (Stories cu sondaj, întrebare în postări) în orice rubrică; sau altă regulă a ei |
