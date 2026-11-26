@@ -220,3 +220,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 20x | 26.11 | creative-director | propuneri creații demne de colaborări | cereri/2026-11-26-propuneri-creatii-demne-colaborari.md |
 | 20x | 26.11 | visual-designer | propuneri creații demne de colaborări | cereri/2026-11-26-propuneri-creatii-demne-colaborari.md |
 | 20x | 26.11 | research | propuneri creații demne de colaborări | cereri/2026-11-26-propuneri-creatii-demne-colaborari.md |
+| 215 | 26.11 | director-marketing | plan nou ciornă 30.11–06.12, postări wow | cereri/2026-11-26-director-plan-nou-postari-wow.md |
