@@ -100,3 +100,6 @@ NU citit: `abordare-noua/01, 02, 05, 06` (selectiv, imaginile nu le ating), `pre
 
 ## BLOCANT
 Niciun BLOCANT.
+
+## Confirmare Andreea (26.11.2026)
+Slide 6: Andreea vede pe sticlă «gisou» (răspuns: «Gisou»). Verdictul agentului rămâne NEVERIFICAT; confirmarea e a ochiului ei, a doua cheie (reguli_imagini §5). Slide 5, 7 (retuș ș) și formatul slide 7: în așteptarea deciziei ei.
