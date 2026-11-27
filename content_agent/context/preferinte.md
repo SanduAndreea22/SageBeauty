@@ -1411,3 +1411,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-11-27 — Calendar: BB/CC sâmbătă, duminică pauză
 - Andreea: «Probabil o să-l postez sâmbătă și duminică rămâne pe pauză. Oricum, duminica este zi în care se face analiza și decidem planul următor.» BB/CC Sa 28.11; Du 29.11 fără postare, zi de analiză și decizia planului următor.
+
+## 2026-11-27 — Principiu: ce a fost spus înainte de o schimbare de reguli nu se mai aplică (Andreea: «tot ce a fost în trecut nu se mai aplică … Ceva spus pe 13/11 nu se mai aplică pe 26/11 că s-au schimbat regulile»)
+- Aprobările, excepțiile și deciziile anterioare unei schimbări de reguli nu mai au valoare după ea. Excepțiile care contraziceau regula nouă (ex. «Lu 16 rămâne cu obiecte generice») nu se mută pe alte date și nu se invocă ca «aprobat de ea». Ea a cerut ca toți agenții să fie întrebați de ce n-au aplicat asta la caruselul BB/CC (cerere `delegari/cereri/2026-11-27-toti-agentii-de-ce-nu-va-faceti-treaba.md`).
