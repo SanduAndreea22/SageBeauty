@@ -92,7 +92,7 @@ Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md
 ## Reeluri (cerute explicit de ea, 28.10; fluxul ei: ChatGPT grilă 5×3 → video în CapCut/Gemini)
 - Merit Flush Balm: `outputs/reels/2026-10-28-merit-flush-balm.md` (PROMPT A + PROMPT B). Nuanța «Cheeky» nu se scrie.
 - Blush Alix Avien (videoul de referință): `outputs/reels/2026-10-28-alix-avien-blush.md` (doar caption + hashtag-uri; nuanța necunoscută). **Postat 29.10: TikTok + Instagram ca «Reel de probă» (arătat doar non-urmăritorilor; 0 viz. la 23:58); confirmat de Andreea 29.10.**
-- Exemplele ei: `knowledge/examples/` (prompt Tarte, grila, videoul, promptul care a mers). **Când exemplul ei și interpretarea mea se bat, câștigă exemplul ei.**
+- Exemplele ei: `knowledge/examples/` (prompt Tarte, grila, videoul, promptul care a mers).
 
 ## Decizii recente (jurnal complet: `context/preferinte.md`)
 - **Nerepetare = să nu se repete TEMA (nu anumite fraze)**, adică nu facem un ȘIR pe aceeași temă (ex. 3 zile la rând doar bronzer sau doar ordinea produselor); o idee/un sfat poate reveni după o pauză sau într-un alt subiect (Andreea, 30.10; clarificare în `content_agent/CLAUDE.md`). Nuanță, ordine, formule se pot folosi dacă apar în rezumatele `research`.

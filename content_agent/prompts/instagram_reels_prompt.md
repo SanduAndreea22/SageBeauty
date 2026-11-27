@@ -5,7 +5,7 @@
 > **Ordinea citirii:** locul unic, `content_agent/CLAUDE.md`, «Ordinea unică de citire» (GRESELI → `context/abordare-noua/00-CITESTE-ma.md` → `REGULI-COMUNE.md` → fișa ta și lista ei de citit → profilul strategic → `limba_romana_beauty.md`).
 > **PASUL 0 — TIP ȘI SURSE (Andreea, 2026-10-13; regula unică: `content_agent/CLAUDE.md`, „Selecția informațiilor după tipul de conținut”).** Înainte să scrii identifici tipul (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și scrii la începutul fișierului „Fișa de surse” (TIP / SURSE FOLOSITE cu rol / SURSE EXCLUSE / RUBRICA: din brief; fără brief, propusă de tine, una din cele 5 din `context/abordare-noua/02-rubrici-editoriale.md`); tip neclar → `TIP: NECLAR — de clarificat`. Experiența propusă de tine: `REGULI-COMUNE.md`, secțiunea 1.
 
-> **Dupa GRESELI, REGULI-COMUNE si lista de citit din fisa ta (`.claude/agents/`), citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste); ordinea la conflict: `CLAUDE.md`, „Prioritate la conflict”.
+> **Dupa GRESELI, REGULI-COMUNE si lista de citit din fisa ta (`.claude/agents/`), citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste).
 
 > **Reguli din curs (aprobate de Andreea 2026-09-30: „fă reguli din toate”):** hook-urile (tipuri, formula, alegerea finală,
 > poziție nu atac) din `tone_of_voice.md`; structura hook → valoare → re-hook → payoff → încheiere firească (un pas de urmat doar dacă brief-ul îl pune); rubrica și tipul din brief,

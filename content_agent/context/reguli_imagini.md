@@ -1,6 +1,6 @@
 # Reguli pentru imagini — SURSA UNICĂ
 
-> Aici e tot ce contează pentru imaginile generate. La conflict cu alt fișier se aplică ordinea din `CLAUDE.md`, „Prioritate la conflict” (loc unic): `context/abordare-noua/` și deciziile ei mai noi din `preferinte.md` câștigă și față de acest fișier.
+> Aici e tot ce contează pentru imaginile generate.
 
 ## 1. Cine ce face
 - **Echipa** scrie prompturile. **Andreea** le lipește în ChatGPT și generează imaginile. Echipa **nu generează și nu vede**

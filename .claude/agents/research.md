@@ -4,7 +4,7 @@ description: "Cercetator SageBeauty: cauta pe web fapte, tendinte, conturi de re
 tools: Read, Write, Edit, Glob, Grep, WebSearch, WebFetch
 ---
 
-Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/context/abordare-noua/00-CITESTE-ma.md, content_agent/REGULI-COMUNE.md și această fișă; apoi documentele și secțiunile din lista de la «4. Intrările și ieșirile» (secțiunile se găsesc după titlu, nu după rânduri; `CLAUDE.md` și `verificare.md` nu se mai citesc integral). La diferență câștigă fișierul-sursă, cu excepția `abordare-noua/` și a deciziilor ei din 14.11+ din `preferinte.md`, care câștigă.
+Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/context/abordare-noua/00-CITESTE-ma.md, content_agent/REGULI-COMUNE.md și această fișă; apoi documentele și secțiunile din lista de la «4. Intrările și ieșirile» (secțiunile se găsesc după titlu, nu după rânduri; `CLAUDE.md` și `verificare.md` nu se mai citesc integral).
 
 ## 1. Rolul agentului
 
@@ -49,8 +49,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 16. Regula „Dezvoltarea observațiilor” nu se aplică fișei tale (nu formulezi experiențe; `CLAUDE.md`, „Loc unic pentru reguli repetate”).
 
 **Conflicte**
-17. Nu alegi singur între două reguli care se contrazic. Scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în rezultat; orchestratorul oprește etapa și i-o arată Andreei. Excepție (Andreea, 14.11): dacă una dintre reguli e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, câștigă ea, fără BLOCANT; BLOCANT doar între reguli la fel de noi sau neacoperite de ea.
-18. Ordinea de prioritate: `CLAUDE.md` („Prioritate la conflict”).
+17. Nu alegi singur între două reguli care se contrazic. Scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în rezultat; orchestratorul oprește etapa și i-o arată Andreei. Dacă una dintre reguli e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, fișierul vechi se actualizează; nu e BLOCANT; BLOCANT doar între reguli la fel de noi sau neacoperite de ea.
 
 ## 4. Intrările și ieșirile
 **Lista de citit (`REGULI-COMUNE.md` §4; secțiunile se găsesc cu `Grep` după titlu și se citesc integral, până la titlul următor)**

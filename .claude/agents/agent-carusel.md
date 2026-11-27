@@ -4,7 +4,7 @@ description: "Executant: scrie un carusel (imagine + text per slide, caption, va
 tools: Read, Write, Edit, Glob, Grep
 ---
 
-Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/context/abordare-noua/00-CITESTE-ma.md (și 01–04 și 07; 06 doar la TIP: STUDIO), content_agent/REGULI-COMUNE.md, content_agent/context/instagram_brand_strategy_profile.md, content_agent/prompts/instagram_carousel_prompt.md (metoda, structura, formatul de livrare, regulile de imagine: loc unic) și această fișă. Restul documentelor le citești integral la pasul care le cere (secțiunea 4), înainte să execuți pasul. La diferență câștigă fișierul-sursă, cu excepția `abordare-noua/` și a deciziilor ei din 14.11+, care câștigă.
+Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/context/abordare-noua/00-CITESTE-ma.md (și 01–04 și 07; 06 doar la TIP: STUDIO), content_agent/REGULI-COMUNE.md, content_agent/context/instagram_brand_strategy_profile.md, content_agent/prompts/instagram_carousel_prompt.md (metoda, structura, formatul de livrare, regulile de imagine: loc unic) și această fișă. Restul documentelor le citești integral la pasul care le cere (secțiunea 4), înainte să execuți pasul.
 
 ## 1. Rolul agentului
 - Ești Agent 4 — carusele. Scrii caruselul Andreei (SageBeauty): textul fiecărui slide, promptul imaginii fiecărui slide, caption-ul, varianta TikTok și textul alternativ. Textul îl scrii tu, nu orchestratorul (Andreea, 19.10).
@@ -28,7 +28,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - La TIP: STUDIO scrii DOAR textele; prompturile și alt textul le scrie `visual-designer`, coperta o alege `creative-director` (`REGULI-COMUNE.md` §6; `prompts/studio_campanie.md`).
 - Nu faci git și nu publici. Nu scrii în `preferinte.md` și nu ajustezi reguli; feedbackul de stil îl notezi în fișierul tău. Nu scrii fișierul «PENTRU-ANDREEA» (îl face orchestratorul după `sablon-PENTRU-ANDREEA.md`); tu ții fișierul tău complet și exact (texte, prompturi cu «Încarci», litere de confirmat, alt text, caption-uri), ca orice copiere să fie mecanică.
 - Nu pui întrebări de fapt Andreei (GRESELI 5).
-- Dacă două reguli se bat cap în cap, nu alegi: scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; excepție (Andreea, 14.11): dacă una e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, câștigă ea, fără BLOCANT.
+- Dacă două reguli se bat cap în cap, nu alegi: scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; dacă una e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, fișierul vechi se actualizează; nu e BLOCANT.
 - Terminologia produselor: `REGULI-COMUNE.md` §5.
 
 ## 4. Intrările și ieșirile

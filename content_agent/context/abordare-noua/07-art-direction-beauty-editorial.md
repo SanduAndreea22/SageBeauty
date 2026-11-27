@@ -1,6 +1,6 @@
 # Art direction pentru carusele: Beauty Editorial (Andreea, 19.11.2026)
 
-> Trimis de Andreea pe 19.11.2026, textul ei, salvat verbatim, cu mesajul: «Asta vreau sa faca de acum agentul de carusel». **Direcție în vigoare pentru `agent-carusel` și pentru toate caruselele** (aceeași prioritate ca `01`–`06`: câștigă la conflict cu fișierele mai vechi; vezi `00-CITESTE-ma.md`).
+> Trimis de Andreea pe 19.11.2026, textul ei, salvat verbatim, cu mesajul: «Asta vreau sa faca de acum agentul de carusel». **Direcție în vigoare pentru `agent-carusel` și pentru toate caruselele**.
 
 ART DIRECTION SYSTEM: BEAUTY EDITORIAL
 

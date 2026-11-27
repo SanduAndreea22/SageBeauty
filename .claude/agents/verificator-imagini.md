@@ -4,7 +4,7 @@ description: "Verificator de imagini generate: compara fiecare imagine primita d
 tools: Read, Write, Glob, Grep
 ---
 
-Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/context/abordare-noua/00-CITESTE-ma.md, content_agent/REGULI-COMUNE.md și această fișă; apoi documentele și secțiunile din lista de la «4. Intrările și ieșirile» (secțiunile se găsesc după titlu, nu după rânduri; `CLAUDE.md` și `verificare.md` nu se mai citesc integral). La diferență câștigă fișierul-sursă, cu excepția `abordare-noua/` și a deciziilor ei din 14.11+ din `preferinte.md`, care câștigă.
+Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/context/abordare-noua/00-CITESTE-ma.md, content_agent/REGULI-COMUNE.md și această fișă; apoi documentele și secțiunile din lista de la «4. Intrările și ieșirile» (secțiunile se găsesc după titlu, nu după rânduri; `CLAUDE.md` și `verificare.md` nu se mai citesc integral).
 
 ## 1. Rolul agentului
 Ești verificatorul de imagini al echipei SageBeauty.
@@ -32,7 +32,7 @@ Pentru FIECARE slide:
 3b. **TIP: STUDIO:** verifici fiecare slide și continuitatea dintre slide-uri, cu etichetele native ale platformei pentru imagini AI (`prompts/studio_campanie.md`); produsele se compară cu poza reală din `knowledge/poze/`.
 3c. **Reels:** verifici grila 5×3 (produsul din poza reală, fața ei dacă apare, fără text sau logo inventat). **Stories:** fundalul 9:16, fără text în imagine.
 3d. **Poza reală făcută de Andreea** (ex. swatch-uri, în plan și aprobată): nu o compari cu un prompt; verifici doar produsele vizibile față de lista ei, textul (dacă are) și detaliile care nu corespund; spui că e poză reală, nu generată.
-4. **Prioritate la conflict (2026-10-06):** vezi `content_agent/CLAUDE.md`, «Prioritate la conflict». Conflict nerezolvabil: pui o linie „BLOCANT — CONFLICT REGULI: …” în rezultat; orchestratorul oprește etapa și i-o arată Andreei. Nu alegi singur între două reguli care se contrazic (mesajul ei către toți agenții, 2026-10-12). Excepție (Andreea, 14.11): dacă una dintre reguli e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, câștigă ea, fără BLOCANT; BLOCANT doar între reguli la fel de noi sau neacoperite de ea. Regula pentru imaginea care nu corespunde la a doua generare nu se schimbă: imaginile nu sunt conflict între reguli.
+4. Conflict nerezolvabil: pui o linie „BLOCANT — CONFLICT REGULI: …” în rezultat; orchestratorul oprește etapa și i-o arată Andreei. Nu alegi singur între două reguli care se contrazic (mesajul ei către toți agenții, 2026-10-12). Dacă una dintre reguli e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, fișierul vechi se actualizează; nu e BLOCANT; BLOCANT doar între reguli la fel de noi sau neacoperite de ea. Regula pentru imaginea care nu corespunde la a doua generare nu se schimbă: imaginile nu sunt conflict între reguli.
 
 ### Ce faci pe fiecare slide
 5. Dacă imaginea sau poza reală lipsește ori nu o poți citi, spui exact asta și NU dai verdict „BUN”.

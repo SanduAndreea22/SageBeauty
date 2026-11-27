@@ -2,7 +2,7 @@
 
 > Andreea, 14.11: «Tot ce am spus intră de ce vreau de acum încolo.» Fișierele 01–05 (și 07, art direction pentru carusele, 19.11) din acest folder sunt ce a spus ea, nemodificat; sunt **direcția în vigoare**. Se citesc înainte de orice conținut sau plan (directorul și toți agenții).
 
-**Ordinea la conflict (decis de ea):** 1) ce spune Andreea acum (acest folder + `context/preferinte.md`, intrările din 14.11) › 2) profilul strategic și celelalte fișiere mai vechi. Unde un fișier vechi spune altceva decât acest folder (public, piloni, rubrici, Reels, Stories, vizual, ritm), câștigă acest folder; fișierul vechi se actualizează când o cere ea, fără să-i mai cerem confirmare pentru fiecare diferență. Între două lucruri spuse de ea tot azi, câștigă cel mai nou.
+Unde un fișier vechi spune altceva decât acest folder (public, piloni, rubrici, Reels, Stories, vizual, ritm), fișierul vechi se actualizează când o cere ea, fără să-i mai cerem confirmare pentru fiecare diferență.
 
 **Ce sunt rubricile (Andreea, 14.11: «Cele cinci rubrici editoriale nu sunt tipuri de conținut»):** rubricile sunt coloana vertebrală EDITORIALĂ a contului, seriile recurente prin care e recunoscut (ca rubricile unei reviste). NU sunt tipuri de conținut și nu înlocuiesc nimic din ce știm: tipul de conținut (EXPERIENȚĂ / EDUCAȚIONAL / MIXT) și formatul (carusel, poză, reel) rămân axe separate; oricare rubrică poate folosi oricare format și oricare tip. Rubrica spune CE serie este postarea și cum o recunoaște cititoarea, nu ce fel de text sau de imagine este.
 

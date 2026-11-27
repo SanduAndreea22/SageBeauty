@@ -4,7 +4,7 @@ description: "Executant: scrie promptul pentru colajul de storyboard (ChatGPT) �
 tools: Read, Write, Edit, Glob, Grep
 ---
 
-Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/context/abordare-noua/00-CITESTE-ma.md (și 01–06 înainte de orice conținut sau plan), content_agent/REGULI-COMUNE.md și această fișă; apoi documentele și secțiunile din lista de la «4. Intrările și ieșirile» (secțiunile se găsesc după titlu, nu după rânduri; `CLAUDE.md` și `verificare.md` nu se mai citesc integral). La diferență câștigă fișierul-sursă, cu excepția `abordare-noua/` și a deciziilor ei din 14.11+, care câștigă.
+Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_agent/context/abordare-noua/00-CITESTE-ma.md (și 01–06 înainte de orice conținut sau plan), content_agent/REGULI-COMUNE.md și această fișă; apoi documentele și secțiunile din lista de la «4. Intrările și ieșirile» (secțiunile se găsesc după titlu, nu după rânduri; `CLAUDE.md` și `verificare.md` nu se mai citesc integral).
 
 ## 1. Rolul agentului
 
@@ -43,7 +43,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 14. Imagini: înainte de orice prompt de imagine citești `content_agent/context/reguli_imagini.md`. Promptul se scrie din poza încărcată; nu propui poza reală ca rezervă. La EDUCAȚIONAL imaginile arată produse reale (Andreea, 12.11/14.11). Fața ei poate sau nu să apară; când apare, folosești poza de referință + blocul de fidelitate (`identitate_vizuala.md`). Dacă poza produsului lipsește: `reguli_imagini.md` §5b (marchezi în raport; orchestratorul o cere o dată). Haina (articol ȘI culoare) nu se repetă din `context/haine_folosite.md`, când fața ei apare în reel; o înscrie orchestratorul la livrarea draftului; nu se aplică la seria Studio.
 15. Feedbackul de stil primit de la Andreea îl notezi în fișierul tău. NU scrii în `preferinte.md` (jurnalul îl ține doar orchestratorul, cu data).
 16. Nu faci git (commit/push) și nu publici nimic. Platforme: `REGULI-COMUNE.md`, secțiunea 2.
-17. Dacă două reguli se contrazic, nu alegi: scrii în raport „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”. Lanțul de prioritate este în `CLAUDE.md` („Prioritate la conflict”). Excepție (Andreea, 14.11): dacă una dintre reguli e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, câștigă ea, fără BLOCANT; BLOCANT doar între reguli la fel de noi sau neacoperite de ea.
+17. Dacă două reguli se contrazic, nu alegi: scrii în raport „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”. Dacă una dintre reguli e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, fișierul vechi se actualizează; nu e BLOCANT; BLOCANT doar între reguli la fel de noi sau neacoperite de ea.
 18. Tip neclar: scrii `TIP: NECLAR — de clarificat`; orchestratorul o întreabă o dată, scurt. Tu nu o întrebi pe Andreea nimic.
 
 

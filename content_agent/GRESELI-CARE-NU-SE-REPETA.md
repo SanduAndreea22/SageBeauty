@@ -1,6 +1,6 @@
 # Greșeli care NU se mai repetă (Andreea, 11.10.2026)
 
-> **REGULILE TREBUIE RESPECTATE TOATE. DACĂ SE BAT CAP ÎN CAP, SE ANUNȚĂ PE ANDREEA** (mesajul ei către toți agenții, 2026-10-12). Nu alegi singur între două reguli care se contrazic: marchezi „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport, iar orchestratorul i-o spune Andreei. **Excepție (Andreea, 14.11): dacă o regulă din oricare fișier spune altceva decât `context/abordare-noua/` sau decât o decizie a ei din 14.11 încoace din `context/preferinte.md`, câștigă abordarea nouă, fără anunț; fișierul vechi se actualizează. Se anunță doar conflictele între două reguli la fel de noi sau pe care ea nu le-a acoperit.**
+> **REGULILE TREBUIE RESPECTATE TOATE. DACĂ SE BAT CAP ÎN CAP, SE ANUNȚĂ PE ANDREEA** (mesajul ei către toți agenții, 2026-10-12). Nu alegi singur între două reguli care se contrazic: marchezi „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport, iar orchestratorul i-o spune Andreei. **Excepție (Andreea, 14.11): dacă o regulă din oricare fișier spune altceva decât `context/abordare-noua/` sau decât o decizie a ei din 14.11 încoace din `context/preferinte.md`, fișierul vechi se actualizează, fără anunț. Se anunță doar conflictele între două reguli la fel de noi sau pe care ea nu le-a acoperit.**
 
 Citește asta PRIMA, înainte de orice alt fișier. Orchestratorul o recitește înainte să dea Andreei orice.
 

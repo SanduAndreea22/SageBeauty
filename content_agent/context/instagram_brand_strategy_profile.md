@@ -1,6 +1,6 @@
 # Instagram Brand & Strategy Profile — SageBeauty (APROBAT de Andreea, 06.10.2026: „Aprob tot”)
 
-> Se completează **doar din răspunsurile Andreei** (cuvintele ei = sursa). Ce nu a spus rămâne `[DE CONFIRMAT]`. **SURSĂ DE REFERINȚĂ pentru toți agenții (aprobat de Andreea, 06.10.2026). La conflict cu `brand.md`, `audience.md`, `content_strategy.md`, `identitate_vizuala.md`, `tone_of_voice.md` sau șabloanele din `prompts/`, câștigă acest profil; excepție: `context/abordare-noua/` și deciziile ei din 14.11 încoace din `context/preferinte.md` câștigă și peste profil (`CLAUDE.md`, „Prioritate la conflict”).**
+> Se completează **doar din răspunsurile Andreei** (cuvintele ei = sursa). Ce nu a spus rămâne `[DE CONFIRMAT]`. **SURSĂ DE REFERINȚĂ pentru toți agenții (aprobat de Andreea, 06.10.2026).**
 
 ## 1. Nișa și subiectele principale (Andreea, 06.10)
 - **Nișa:** „Makeup pe primul loc, skincare pe locul doi.”
