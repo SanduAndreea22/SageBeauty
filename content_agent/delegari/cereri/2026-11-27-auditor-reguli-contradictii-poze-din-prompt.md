@@ -11,3 +11,9 @@ Sarcină: caută în regulile, fișele agenților și prompturile în vigoare TE
 
 ## Adăugire tehnică (nu e cuvântul ei): înlocuiește «NU propune text de înlocuire acum»
 Pentru fiecare contradicție livrează și TEXTUL EXACT al ștergerii sau rescrierii (fișier, rând, textul vechi de șters, textul nou doar unde textul vechi trebuie înlocuit cu ce spune exemplul ei; textul vechi care se contrazice se șterge efectiv, fără note lipite). Nu inventa reguli noi. Orchestratorul i-l arată ei pe text exact, iar după aprobarea ei îl aplică.
+
+## Completare 27.11 (2), cuvintele ei, cuvânt cu cuvânt
+«Nu există cine câștigă. Punct.»
+
+## Adăugire tehnică (nu e cuvântul ei)
+Fără analiza «ce regulă câștigă». Ce spune ea acum (exemplele din 27.11) rămâne; tot ce se contrazice cu asta se șterge sau se rescrie. Raportul listează doar: textul vechi de șters și, unde e cazul, textul nou. Conflictele între două reguli vechi neatinse de exemplele ei nu fac parte din cerere.
