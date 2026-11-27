@@ -1,0 +1,17 @@
+# Răspunsurile celor 14 agenți la «De ce nu mi-ați spus că postarea cu fondul de ten încalcă regulile?» (27.11.2026; rezumat fidel)
+
+Cerere: `delegari/cereri/2026-11-27-toti-agentii-fond-vs-bb-cc-regulile.md`. Postarea: `outputs/carusele/2026-11-26-fond-vs-bb-cc.md`. Toți au declarat verificare incompletă (au citit parțial fișierul, rd. 1–170 din 253, și puține reguli). `creative-director` și `agent-poza` au răspuns întâi NEVERIFICAT fără să deschidă postarea; au fost retrimiși și au citit-o.
+
+## Încălcare confirmată de agenții care au citit regula
+`context/reguli_imagini.md` §5b rd. 54: «Imaginile arată produsele ei REALE … nu obiecte generice, inclusiv la EDUCAȚIONAL» (12.11/14.11). Postarea: rd. 24, 65, 76 (obiecte generice la imaginile 1–6; «Fără BLOCANT: câștigă decizia ei din 13.11 și planul 22.11»). Citat de: auditor-reguli, agent-carusel, visual-designer, agent-stories, verificator-imagini, agent-reels, agent-poza (a doua rulare). `STARE.md` rd. 189: regula se aplică din planul de după 17.11; «Vi 13 rămâne cu obiecte generice»; `audit/2026-11-26-implementare-propuneri-postari-wow.md`, C7: conflictul planului 23–29.11 cu §5b notat la 26.11 («se corectează planul, nu regula»). NEVERIFICAT de ei: ce a aprobat ea exact la 13.11 și dacă mai e valabil.
+Agent-carusel: și regulile 7, 2, 8 din `abordare-noua/07` (produs fidel, produs central, text mult pe slide 5–6 ~70 cuvinte); a ales singur între reguli contra GRESELI 3.
+
+## Punct la limită (nu încălcare certă)
+Caption TikTok rd. 113 repetă întrebarea de pe slide 7 rd. 99 (GRESELI 22); fișierul și `tone_of_voice.md` rd. 38 o permit dacă brief-ul o cere. Auditor-copywriting a considerat-o permisă la 24.11.
+
+## Pe agent
+- director-marketing, agent-postare, arbitru, agent-stories, verificator-fapte, research, auditor-copywriting: nicio încălcare certă în rolul lor; scopul fișei lor nu acoperă imaginile/prompturile.
+- creative-director: regulile Studio nu se aplică (EDUCAȚIONAL); fișierul de lucru declară riscuri, PENTRU-ANDREEA nu; datele diferă (Jo 26 vs Sa 28).
+- verificator-imagini: rulează doar după imagini generate. auditor-reguli: doar la cererea ei. research: raportul din 13.11 a scris «verificare completă» fără să fi citit tot.
+## De ce nu a ajuns la ea
+Fișierul a declarat «fără BLOCANT» și a ales singur; nimeni nu verifică planul de imagini față de `reguli_imagini.md`; verificările din 24.11 au fost scurte; PENTRU-ANDREEA a spus «obiecte generice» fără să marcheze conflictul; orchestratorul (eu) n-a prezentat C7 din auditul din 26.11.
