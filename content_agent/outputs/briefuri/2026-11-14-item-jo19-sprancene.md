@@ -5,7 +5,7 @@
 
 ## Pasul 0 — Tip și surse
 **TIP DE CONTINUT: EDUCAȚIONAL** («X vs Y»/alegere între trei TIPURI de produs pentru sprâncene; produsele ei apar doar pe imagini, ca ilustrare a tipului). Fără «eu», fără experiența, notele sau părerile ei. **Experiența ei în conținut: NU.** «Termeni ai ei»: nu se pune (EDUCAȚIONAL; REGULI-COMUNE §5).
-**SURSE FOLOSITE (rol):** tema și obiectivul din acest brief; raportul `research` NOU (singura sursă de fapte despre tipurile de produs, cu URL, [F]/[O]); `knowledge/produse_incercate.md` DOAR pentru numele exacte ale produselor (și «ceară, nu gel»: eticheta spune «Brow Styling Wax»); pozele din `knowledge/poze/` (vezi «Imagine»); `outputs/log.md` (coloana «Sfaturi/idei spuse»); `outputs/carusele/2026-11-16-fond-vs-bb-cc.md` (MODEL de format al seriei, doar structura).
+**SURSE FOLOSITE (rol):** tema și obiectivul din acest brief; raportul `research` NOU (singura sursă de fapte despre tipurile de produs, cu URL, [F]/[O]); `knowledge/produse_incercate.md` DOAR pentru numele exacte ale produselor (și «ceară, nu gel»: eticheta spune «Brow Styling Wax»); pozele din `knowledge/poze/` (vezi «Imagine»); `outputs/log.md` (coloana «Sfaturi/idei spuse»); `outputs/carusele/2026-11-26-fond-vs-bb-cc.md` (MODEL de format al seriei, doar structura).
 **SURSE EXCLUSE:** notele, notele numerice, părerile și felul în care folosește ea produsele (inclusiv pensulele ei și rutina de la 27.09); prețurile; mărcile ca temă a textului; gelul de sprâncene Rare Beauty (nu are poză și nu e în titlu); ingredientele (în `knowledge/` NU există liste de ingrediente pentru cele trei produse: [LIPSĂ], deci nu se spune nimic despre formulă); afirmații medicale; cifre.
 
 ## Regula de imagini: decizia ei din 14.11 înlocuiește regula veche (NU e conflict)

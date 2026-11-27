@@ -1,6 +1,6 @@
 # Raport auditor-copywriting: carusel Lu 16.11 «Fond de ten vs crema BB/CC» (EDUCAȚIONAL)
 
-Data: 13.11.2026. Versiunea auditată: `outputs/carusele/2026-11-16-fond-vs-bb-cc.md`, după decizia `arbitru` pe slide 6 (cea din `.fapte.md`). Prima rulare cu fișa nouă.
+Data: 13.11.2026. Versiunea auditată: `outputs/carusele/2026-11-26-fond-vs-bb-cc.md`, după decizia `arbitru` pe slide 6 (cea din `.fapte.md`). Prima rulare cu fișa nouă.
 
 ## VERDICT: DE REPARAT
 - **Partea A NU a fost orbă.** Nu am primit un fișier cu ecrane, ci calea fișierului de conținut întreg. Am citit textele de publicat în el înainte de analiză, dar am văzut deodată și Fișa de surse, analizele, riscurile și parafrazele autorului. Conform fișei (secțiunea 2): Partea A rămâne «neorbă», iar verdictul nu poate fi GATA fără o rulare orbă nouă pe un fișier cu ecrane.
@@ -125,7 +125,7 @@ EDUCAȚIONAL: nu am citit `produse_incercate.md` (regula 17 / RC §5: nu există
 **NEVERIFICAT: mesajul orchestratorului nu a fost primit.** Nu pot confirma «fără întrebări de fapt», «versiunea pe care a rulat fiecare verificator» sau «nu spune gata înainte de toți verificatorii». Orchestratorul trebuie să scrie versiunea (după decizia arbitrului, `.fapte.md`; acest raport pe versiunea de azi).
 
 ### Fișiere vechi/contradictorii
-Un singur fișier de conținut actual (`2026-11-16-fond-vs-bb-cc.md`). Rapoartele din `_verificari/` sunt `.director`, `.evaluator1`, `.evaluator2`, `.corector`, `.parafraza-corector`, `.arbitru`, `.fapte`: istoric de fluxul vechi, nu contradictorii.
+Un singur fișier de conținut actual (`2026-11-26-fond-vs-bb-cc.md`). Rapoartele din `_verificari/` sunt `.director`, `.evaluator1`, `.evaluator2`, `.corector`, `.parafraza-corector`, `.arbitru`, `.fapte`: istoric de fluxul vechi, nu contradictorii.
 
 ### Observații de fapt (Partea B, nu schimbă constatările din A)
 - **«Lemn de nuc» nu e «zero rezultate».** Fișierul afirmă că nuc nu apare în `outputs/`, dar «lemn de nuc» apare în `outputs/carusele/2026-10-02-combinatii-buze.md` (r. 55), `2026-10-05-calendar-sephora.md` (r. 141, 149), `2026-10-06-calendar-goodiebox.md` (r. 133, 138, 186). Nu am găsit o regulă care interzice reluarea unei suprafețe după 6 săptămâni, deci nu raportez ✗. Corecția cerută: să nu se scrie «zero rezultate» în nota de lucru; orchestratorul decide dacă vrea alt blat.

@@ -1,6 +1,6 @@
 # Evaluator-română, ETAPA 2 (fidelitate) — carusel Lu 16.11 «Fond de ten vs crema BB/CC»
 
-Tip: EDUCAȚIONAL. Fișier verificat: `outputs/carusele/2026-11-16-fond-vs-bb-cc.md`. Sursa permisă de fapte: `outputs/rapoarte/2026-11-13-research-fond-vs-bb-cc.md` (+ brief `outputs/briefuri/2026-11-13-item-lu16-fond-vs-bb-cc.md`). Rulare separată de etapa 1; rezultatul etapei 1 nu îl cunosc. Fluența nu a fost scop; nu am văzut nimic evident de semnalat.
+Tip: EDUCAȚIONAL. Fișier verificat: `outputs/carusele/2026-11-26-fond-vs-bb-cc.md`. Sursa permisă de fapte: `outputs/rapoarte/2026-11-13-research-fond-vs-bb-cc.md` (+ brief `outputs/briefuri/2026-11-13-item-lu16-fond-vs-bb-cc.md`). Rulare separată de etapa 1; rezultatul etapei 1 nu îl cunosc. Fluența nu a fost scop; nu am văzut nimic evident de semnalat.
 
 ## VERDICT ETAPA 2: FIDEL CU MODIFICĂRI (minore, 4 puncte; niciun BLOCANT)
 Nu e INFIDEL: niciun sens schimbat, nicio experiență/motiv adăugat, nimic din [LIPSĂ], nimic despre SPF/mărci/ingrediente/medical/cifre. Cele 4 puncte de mai jos sunt pierderi sau adaosuri de prudență. Punctele 1–2 sunt de reparat (dispare «de obicei» exact unde sursa e [O] cu dezacord). Punctele 3–4 sunt recomandate.
@@ -75,7 +75,7 @@ Parafraza coincide cu mesajul intenționat (alt efect + dezavantaj propriu, aleg
 - Fișierul caruselului nu a fost modificat. ✓ Fără git, fără publicare. ✓
 
 ## Citit / necitit
-**Citit integral:** fișa evaluatorului (în mesajul de sarcină), `GRESELI-CARE-NU-SE-REPETA.md`, `REGULI-COMUNE.md`, `context/limba_romana_beauty.md`, `content_agent/CLAUDE.md` (secțiunile «Reguli de conținut» și «Echipa ca agenți separați», primite în context), fișierul caruselului `2026-11-16-fond-vs-bb-cc.md`, raportul research 13.11, brief-ul #Lu16.
+**Citit integral:** fișa evaluatorului (în mesajul de sarcină), `GRESELI-CARE-NU-SE-REPETA.md`, `REGULI-COMUNE.md`, `context/limba_romana_beauty.md`, `content_agent/CLAUDE.md` (secțiunile «Reguli de conținut» și «Echipa ca agenți separați», primite în context), fișierul caruselului `2026-11-26-fond-vs-bb-cc.md`, raportul research 13.11, brief-ul #Lu16.
 **NU am citit (neesențial pentru etapa 2 de fidelitate, EDUCAȚIONAL):** `knowledge/`, `preferinte.md`, `produse_incercate.md` (EDUCAȚIONAL: notele ei nu intră), `instagram_brand_strategy_profile.md`, `tone_of_voice.md`, `orchestrator.md`, `verificare.md` §0 (fișa de surse a fost judecată după CLAUDE.md, «Selecția informațiilor», și REGULI-COMUNE). Din acest motiv NU dau verdictul final combinat al evaluatorului (FLUENT/DE REPARAT): doar verdictul etapei 2, iar profilul strategic și `tone_of_voice.md` rămân necitite în această rulare.
 **NEVERIFICAT:** paginile-sursă ale research-ului (nu am web; mă bazez pe citatele din raport, care la 1a/1b/1e/pct. 2/pct. 7 sunt marcate de el cu pagini deschise, iar Today/Glam/Who What Wear sunt din rezumate); literele de pe imagini (negenerate).
 

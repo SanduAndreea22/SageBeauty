@@ -1,6 +1,6 @@
 # Corector de logică și claritate — carusel «fond de ten vs crema BB/CC» (Lu 16.11)
 
-Fișier verificat: `content_agent/outputs/carusele/2026-11-16-fond-vs-bb-cc.md` (nemodificat). TIP: EDUCAȚIONAL (Fișa de surse corectă: fără «eu», fără note, fără experiențe; ✓ Pasul 0).
+Fișier verificat: `content_agent/outputs/carusele/2026-11-26-fond-vs-bb-cc.md` (nemodificat). TIP: EDUCAȚIONAL (Fișa de surse corectă: fără «eu», fără note, fără experiențe; ✓ Pasul 0).
 
 ## VERDICT: NECLAR (= DE REPARAT; imaginile NU se generează încă)
 
@@ -65,7 +65,7 @@ Propoziții-motiv: BB (slide 3 «acoperire ușoară și aspect natural», parți
 Evaluatorul (etapa 1) a marcat și el nesiguranța din «nici… nici» (P3) și, opțional, hedge-ul ×5 (P6). Nu a prins P1, P2, P4, P5 (etapa 2 a acceptat «cu puțină hidratare» pe fidelitate, fără a o compara cu «puțină culoare» de la slide 3). Parafraza mea nu s-a schimbat.
 
 ## Fișiere citite
-Integral: `.claude/agents/corector-logica.md`, `GRESELI-CARE-NU-SE-REPETA.md`, `REGULI-COMUNE.md`, `context/instagram_brand_strategy_profile.md`, `context/limba_romana_beauty.md`, `2026-11-16-fond-vs-bb-cc.md`, `CLAUDE.md` (secțiunile cerute, primite în context), `verificare.md` §0, §1, §2, §3, §3b (rândurile 14–163), `orchestrator.md` rândurile 46–50, `…evaluator1.md`, `…evaluator2.md` (după salvarea parafrazei).
+Integral: `.claude/agents/corector-logica.md`, `GRESELI-CARE-NU-SE-REPETA.md`, `REGULI-COMUNE.md`, `context/instagram_brand_strategy_profile.md`, `context/limba_romana_beauty.md`, `2026-11-26-fond-vs-bb-cc.md`, `CLAUDE.md` (secțiunile cerute, primite în context), `verificare.md` §0, §1, §2, §3, §3b (rândurile 14–163), `orchestrator.md` rândurile 46–50, `…evaluator1.md`, `…evaluator2.md` (după salvarea parafrazei).
 Necitite: `…director.md` (nu e pe listă), raportul research și brieful (nu pe lista mea; fapte = `verificator-fapte`), `knowledge/` (EDUCAȚIONAL), `outputs/log.md` (nu a fost nevoie), `verificare.md` §4–§6. Nu există fișier `*.ecrane.md` pentru acest carusel în `_verificari/`: am lucrat pe titlul + textul fiecărui slide din secțiunea «Texte pe imagini», citite pe ecrane izolate (de aceea P2). Dacă orchestratorul vrea fișier ecrane separat, parafraza rămâne valabilă.
 
 ## Reguli verificate
