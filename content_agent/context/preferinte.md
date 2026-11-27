@@ -1405,3 +1405,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-11-27 — Carusel buze postat; Jo 26 nu se mai cere
 - Andreea: «De ce ceri iar imaginile pentru joi ??? Am postat azi 27 noiembrie ora 21:20 carusel buze diferențe». Caruselul buze = publicat Vi 27.11 21:20. Imaginile pentru Jo 26 nu se mai cer; nu le mai pomenește orchestratorul decât dacă le aduce ea.
+
+## 2026-11-27 — Corectură: Jo 26 (BB/CC) nu e abandonat
+- Andreea: «Am încurcat sâmbătă cu joi. Joi trebuia să postez BB Cream, CC Cream, fond de ten … Am uitat de postarea asta.» Caruselul buze a fost postat vineri 27.11 21:20 (era pentru sâmbătă). BB/CC rămâne de postat; anulează intrarea de mai sus «Jo 26 nu se mai cere».
