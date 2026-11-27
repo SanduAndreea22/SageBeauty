@@ -17,3 +17,9 @@ Pentru fiecare contradicție livrează și TEXTUL EXACT al ștergerii sau rescri
 
 ## Adăugire tehnică (nu e cuvântul ei)
 Fără analiza «ce regulă câștigă». Ce spune ea acum (exemplele din 27.11) rămâne; tot ce se contrazice cu asta se șterge sau se rescrie. Raportul listează doar: textul vechi de șters și, unde e cazul, textul nou. Conflictele între două reguli vechi neatinse de exemplele ei nu fac parte din cerere.
+
+## Completare 27.11 (3), cuvintele ei, cuvânt cu cuvânt
+«Da, se ține cont de prioritate în caz de conflicte, ca să știți după ce trebuie să vă luați. Dar nu se scrie în fișiere că cine are prioritate, că nu există așa ceva. Umplem fișierele degeaba.»
+
+## Adăugire tehnică (nu e cuvântul ei)
+În același raport, secțiune separată: toate textele din fișiere care spun CINE/CE ARE PRIORITATE sau «câștigă» (de ex. «Prioritate la conflict» din `content_agent/CLAUDE.md`, «la diferență câștigă locul unic», «câștigă la conflict», «abordarea nouă câștigă» din `00`, `REGULI-COMUNE.md`, fișele din `.claude/agents/`, prompturi, `GRESELI`, `orchestrator.md`, `verificare.md`): fișier, rând, textul exact de șters (sau de reformulat fără să mai spună cine câștigă, păstrând restul regulii). Nu inventa reguli noi. Dacă prin ștergere o instrucțiune de flux rămâne incompletă (de ex. «anunță conflictul»), semnalează-o fără să propui text nou.
