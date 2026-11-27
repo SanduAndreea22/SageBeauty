@@ -15,3 +15,8 @@ Caption TikTok rd. 113 repetă întrebarea de pe slide 7 rd. 99 (GRESELI 22); fi
 - verificator-imagini: rulează doar după imagini generate. auditor-reguli: doar la cererea ei. research: raportul din 13.11 a scris «verificare completă» fără să fi citit tot.
 ## De ce nu a ajuns la ea
 Fișierul a declarat «fără BLOCANT» și a ales singur; nimeni nu verifică planul de imagini față de `reguli_imagini.md`; verificările din 24.11 au fost scurte; PENTRU-ANDREEA a spus «obiecte generice» fără să marcheze conflictul; orchestratorul (eu) n-a prezentat C7 din auditul din 26.11.
+
+## Verificat de orchestrator, 27.11, în `context/preferinte.md` și fișierele itemului (după întrebarea ei «Unde am spus eu că vreau obiecte generice?»)
+- Singura aprobare a ei pentru acest carusel din 13.11 înregistrată în `preferinte.md` (rd. 704–705): «da, aprob textul și fraza A»; «Imagini negenerate». Nu există un cuvânt de-al ei care să aprobe imagini generice la BB/CC.
+- «Aprobat de ea 13.11» pentru obiecte generice apare doar în brief-ul directorului (`outputs/briefuri/2026-11-24-item-jo26-fond-vs-bb-cc.md` rd. 23: «schimbarea Experimentului 1b»), în plan (`planuri/2026-11-23_11-29-plan.md` rd. 41 și 91: «cum a aprobat ea la text (13.11)») și în fișierul caruselului (rd. 24, 65, 76). Imaginile generice sunt variabila Experimentului 1b, scrisă de director; din ce am găsit, aprobarea ei a fost pe text, nu pe imagini.
+- Alegerea «Fără BLOCANT» a fost scrisă în plan și brief («rămân generice conform aprobării ei; orchestratorul îi spune la aprobare că imaginile sunt generice»), apoi preluată de executant.
