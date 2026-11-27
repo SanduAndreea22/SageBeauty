@@ -225,3 +225,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 217 | 26.11 | director-marketing | ciornă Beauty Editorial Strategy v2.0 | cereri/2026-11-26-director-beauty-editorial-strategy-v2.md |
 | 218 | 26.11 | research | 10 întrebări [DE VERIFICAT] pentru Strategy v2.0 | cereri/2026-11-26-research-beauty-editorial-strategy-v2.md |
 | 219 | 27.11 | auditor-reguli | contradicții: poze create din prompt (selfie cu produs) vs reguli | cereri/2026-11-27-auditor-reguli-contradictii-poze-din-prompt.md |
+| 220 | 27.11 | toți agenții (14) | de ce nu s-a spus că postarea fond vs BB/CC încalcă regulile | cereri/2026-11-27-toti-agentii-fond-vs-bb-cc-regulile.md |
