@@ -1408,3 +1408,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-11-27 — Corectură: Jo 26 (BB/CC) nu e abandonat
 - Andreea: «Am încurcat sâmbătă cu joi. Joi trebuia să postez BB Cream, CC Cream, fond de ten … Am uitat de postarea asta.» Caruselul buze a fost postat vineri 27.11 21:20 (era pentru sâmbătă). BB/CC rămâne de postat; anulează intrarea de mai sus «Jo 26 nu se mai cere».
+
+## 2026-11-27 — Calendar: BB/CC sâmbătă, duminică pauză
+- Andreea: «Probabil o să-l postez sâmbătă și duminică rămâne pe pauză. Oricum, duminica este zi în care se face analiza și decidem planul următor.» BB/CC Sa 28.11; Du 29.11 fără postare, zi de analiză și decizia planului următor.

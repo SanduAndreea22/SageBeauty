@@ -1,8 +1,8 @@
-# Carusel Jo 26.11, «Fond de ten vs crema BB/CC»: PENTRU ANDREEA (de aprobat)
+# Carusel Sa 28.11, «Fond de ten vs crema BB/CC»: PENTRU ANDREEA (de aprobat)
 
 ## Ce ai de făcut
 1. **Imaginile:** generezi cele 7, **fiecare într-o conversație nouă în ChatGPT**, cu promptul copiat din blocul lui (mai jos). La imaginile 1–6 nu încarci nimic (obiecte generice); la imaginea 7 încarci poza ta de referință (calea e în bloc). Mi le trimiți și le verific mărite.
-2. **Postezi Jo 26.11** (ora recomandată 14–16, dar contează când poți tu) și îmi spui ora. Citiri: 24h Vi 27, 48h Sa 28, TikTok și Instagram separat.
+2. **Postezi Sa 28.11** (ora recomandată 14–16, dar contează când poți tu) și îmi spui ora. Citiri: 24h Du 29, 48h Lu 30, TikTok și Instagram separat.
 3. **Sunetul TikTok:** sunet original (îl alegi tu în aplicație). După postare, verifică dacă descrierea a apărut pe fiecare platformă.
 
 Pachetul de postare (descrieri, hashtag-uri, alt text, titlu TikTok) e chiar mai jos: fiecare element e într-un bloc separat, cu butonul de copiere.

@@ -222,3 +222,5 @@ Evidenta a ce s-a generat deja, ca regula de nerepetare din `context/content_str
 > - **Studio 1:** 219 vizualizări · 129 spectatori · 3 aprecieri · 0 comentarii · 0 repostări · distribuiri «--» · 0 salvări · 4 vizite în profil · 0 urmăritori noi · audiență: 66,7% urmăritori / **33,3% non-urmăritori** · vârstă (vizibil în captură): 13–17 0,0%, 18–24 24,3% (restul nu se vede).
 > - **Deea: Luxury Life:** 116 vizualizări (111 la citirea din 24.11) · 32 spectatori · 4 aprecieri · 0 comentarii · 0 repostări · distribuiri «--» · 0 salvări · 5 vizite în profil · 0 urmăritori noi · audiență: 99,1% urmăritori / 0,9% non-urmăritori · datele demografice nu sunt disponibile (mai puțin de 100 de conturi au interacționat).
 > [F] față de reperul >13,3% non-urmăritori din rapoartele anterioare: Studio 1 are 33,3% pe Instagram; Luxury Life 0,9%. Fără alte concluzii (citirea nu e la 24h/48h).
+
+> **Andreea, 27.11:** BB/CC se postează probabil Sa 28.11; Du 29.11 rămâne pauză de postări (zi de analiză și plan următor). Citiri BB/CC: 24h Du 29, 48h Lu 30.
