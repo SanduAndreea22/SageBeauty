@@ -1,5 +1,13 @@
 # STARE — ce e deschis ACUM (citește-mă după `context/abordare-noua/00-CITESTE-ma.md` și `GRESELI-CARE-NU-SE-REPETA.md`)
 
+> **STAREA LA ZI, 27.11.2026 (seara) — citește asta întâi; ce urmează după e istoric.**
+> - **Postat:** Studio 1 (Ma 24.11, 22:29), «Deea: Luxury Life» (Sa 21.11), caruselul «Ulei de buze, gloss și balsam de buze» (Vi 27.11, 21:20; citiri 24h Sa 28 ~21:20, 48h Du 29 ~21:20, TikTok și Instagram separat).
+> - **Nepostat:** «Fond de ten vs crema BB/CC» (planificat Jo 26, uitat de ea). Imaginile lui 1–6 sunt obiecte generice și încalcă `context/reguli_imagini.md` §5b; imaginile nu sunt generate; în repo nu există poze BB/CC. NU se postează cu imagini generice.
+> - **Mâine, Sa 28.11:** nimic gata conform regulilor (12 din 14 agenți, 27.11). Ea alege: A) nu postează, B) personala «Dior și chai latte» cu lanțul pornit azi, C) BB/CC cu poza unui BB/CC al ei. **Du 29.11: pauză de postări** (analiza și planul următor).
+> - **Principii ale ei (27.11):** doar regulile în vigoare în ziua planului și a postării; aprobarea unui plan nu aprobă imaginile sau excepțiile; ce era înainte de o schimbare de reguli nu se mai aplică.
+> - **Așteaptă de la ea:** alegerea pentru mâine; «aprob» pe ștergerea textelor «obiecte generice» din documentele BB/CC și «brieful are prioritate» din fișe și prompturi.
+> - Istoricul de mai jos nu e starea de acum.
+
 > Starea la zi, 17–18.11.2026 (comparația cu abordarea nouă în curs). Istoricul de mai jos rămâne (Andreea, 14.11: n-a cerut ștergerea planurilor și a postărilor, doar a abordărilor vechi).
 
 ## Direcția în vigoare
