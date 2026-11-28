@@ -1422,3 +1422,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 ## 2026-11-28 — Direcție: și carusele cu fața ei și aplicarea produselor (Andreea: «Eu aș vrea să facem și așa», după capturile cu caruselele din septembrie făcute «cu voi»)
 - Exemplele: `knowledge/poze/statistici/2026-11-28-tiktok-septembrie-*.jpg` (cel mai bun: «5 greșeli care îți topesc fondul de ten», 2.821 viz., 160 aprecieri, 7 salvări). Stil: fața ei + mâna cu produsul/aplicarea în cadru, titlu pe problemă recunoscută, imagini generate din prompt cu poza ei de referință și pozele reale ale produselor.
 - «Și așa» = pe lângă ce se face acum, nu în loc. Neaplicat încă în fișe sau plan; nu s-a pornit niciun item. Rămâne valabil: produse reale cu poză de referință (§5b), experiențele nespuse de ea doar propuse și aprobate de ea.
+
+## 2026-11-28 — Fără plan nu se postează (Andreea: «Dacă nu avem plan nu avem cum să postăm nimic»)
+- Se postează doar itemuri din planul activ. Planul 23–29.11 nu mai are item postabil (BB/CC nu respectă §5b; buzele s-au postat vineri; personala Du 29 în pauză). Sa 28.11 fără postare. Următorul plan se hotărăște duminică, la analiză.
