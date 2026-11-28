@@ -1425,3 +1425,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-11-28 — Fără plan nu se postează (Andreea: «Dacă nu avem plan nu avem cum să postăm nimic»)
 - Se postează doar itemuri din planul activ. Planul 23–29.11 nu mai are item postabil (BB/CC nu respectă §5b; buzele s-au postat vineri; personala Du 29 în pauză). Sa 28.11 fără postare. Următorul plan se hotărăște duminică, la analiză.
+
+## 2026-11-28 — Pauză până luni (Andreea: «Vreau să luăm o mică pauză moment. Revin luni.»)
+- Nu se pornește niciun agent și nu se schimbă nimic până revine, luni 30.11. Rămân deschise la întoarcere: alegerea planului următor/analiza, «aprob» pe ștergerea textelor «obiecte generice» (documente BB/CC) și «brieful are prioritate» (fișe, prompturi), scurtarea fișelor celorlalți agenți (doar dacă cere ea), direcția «și așa» (carusele cu fața ei și aplicarea produselor).
