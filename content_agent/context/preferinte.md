@@ -1418,3 +1418,7 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-11-27 — Ce înseamnă aprobarea unui plan (Andreea: «Eu nu am aprobat imaginile. Când aprob un plan, aprob lucru despre care vom face postările.»)
 - Aprobarea unui plan = aprobarea itemurilor (despre ce facem postările). NU aprobă imaginile, metoda de imagini, excepții de la reguli sau alte detalii scrise în plan sau în brief. Detaliile urmează regulile în vigoare în ziua planului și a postării. Un detaliu din plan care contrazice o regulă nu devine «aprobat de ea» prin «Aprob.» la plan. «Aprob.» din 22.11 la planul 23–29.11 nu a aprobat imaginile generice la Jo 26.
+
+## 2026-11-28 — Direcție: și carusele cu fața ei și aplicarea produselor (Andreea: «Eu aș vrea să facem și așa», după capturile cu caruselele din septembrie făcute «cu voi»)
+- Exemplele: `knowledge/poze/statistici/2026-11-28-tiktok-septembrie-*.jpg` (cel mai bun: «5 greșeli care îți topesc fondul de ten», 2.821 viz., 160 aprecieri, 7 salvări). Stil: fața ei + mâna cu produsul/aplicarea în cadru, titlu pe problemă recunoscută, imagini generate din prompt cu poza ei de referință și pozele reale ale produselor.
+- «Și așa» = pe lângă ce se face acum, nu în loc. Neaplicat încă în fișe sau plan; nu s-a pornit niciun item. Rămâne valabil: produse reale cu poză de referință (§5b), experiențele nespuse de ea doar propuse și aprobate de ea.
