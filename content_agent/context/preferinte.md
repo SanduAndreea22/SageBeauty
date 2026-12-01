@@ -1466,3 +1466,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-12-01 noaptea — Aceeași nuanță, același produs (Andreea)
 - «Dacă eu ți-am zis că este aceeași nuanță, tu ce nu înțelegi?…» Cuvânt cu cuvânt în `…-textul-ei.md`. Nu mai întreb de nuanță: era răspunsul ei deja dat («tot nuanța 2 fair era»). Reparație unică v4→v5 trimisă la `agent-carusel`.
+
+## 2026-12-01 noaptea — «De ce nu avem postare» (Andreea)
+- Întrebare către toți agenții implicați, cuvânt cu cuvânt: `delegari/cereri/2026-12-01-intrebare-ei-de-ce-nu-avem-postare.md`. Trimisă la director-marketing, agent-carusel, verificator-fapte, auditor-copywriting.
