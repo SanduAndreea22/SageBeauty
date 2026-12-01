@@ -242,3 +242,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 234 | 01.12 | auditor-copywriting | reverificare Jo 3 după reparație (Partea A orbă + B) | cereri/2026-12-01-auditor-copywriting-jo3-reverificare.md |
 | 235 | 01.12 | agent-carusel | revizie Jo 3 după corectura ei (logica: același mod de folosire, diferența = skincare compatibil) | cereri/2026-12-01-agent-carusel-corectura-ei-jo3.md |
 | 236 | 01.12 | agent-carusel | revizia 2 Jo 3: încheierea ei verbatim, slide 4 înapoi la formularea ei | cereri/2026-12-01-agent-carusel-incheierea-ei-jo3.md |
+| 237 | 01.12 | verificator-fapte | Jo 3 versiunea finală (verificare completă, coerența poveștii) | cereri/2026-12-01-verificator-fapte-jo3-versiunea-finala.md |

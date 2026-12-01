@@ -1,0 +1,6 @@
+# Cerere Andreea, 01.12.2026 (către verificator-fapte), cuvânt cu cuvânt
+
+«Avem o contradicție în poveste, nu o problemă de exprimare minoră. … Nu vrem o poveste frumoasă, dar incorectă. Vrem povestea ta, spusă frumos.»
+
+## Adăugire tehnică (nu e cuvântul ei)
+Verificare completă (nu reparație punctuală) pe versiunea finală a caruselului Jo 3, `outputs/carusele/2026-12-03-storytime-flawless-filter.md`, după revizia a doua (slide 6 = încheierea ei, cuvânt cu cuvânt; slide 4 = formularea ei originală; slide 3 cu «compatibile cu tenul meu»; caption-uri noi). Doar textul slide-urilor și caption-urile IG și TikTok. Surse: `outputs/carusele/2026-12-03-storytime-flawless-filter-textul-ei.md` (textul ei original, corectura și încheierea nouă, toate cuvânt cu cuvânt). Verifică fidelitatea față de ce a spus ea și COERENȚA POVEȘTII: dacă o cauză a schimbării e spusă diferit în două locuri (slide 3, slide 6, caption), marc-o ca defect (asta e contradicția pe care n-a prins-o nimeni). Dacă observi o a doua interpretare posibilă a experienței ei, NU o alege: marc-o «ÎNTREBARE PENTRU ANDREEA». Verdict CORECT/GRESIT/NEVERIFICAT și FIDEL/INFIDEL. Raport în `outputs/carusele/_verificari/2026-12-03-storytime-flawless-filter.fapte.md` (suprascrie). Nu modifica fișierul de conținut. Răspuns în reply, scurt.
