@@ -1438,3 +1438,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-12-01 — Planul 2–8.12 aprobat (Andreea: «Aprob tot»)
 - Itemuri aprobate: Jo 3 Storytime Flawless Filter (01, carusel, EXPERIENȚĂ), Du 6 Moș Nicolae (04, poză, EXPERIENȚĂ personală), Lu 7 Fond vs BB/CC (03, carusel, EDUCAȚIONAL, cu produse reale; altfel se mută), Ma 8 Produsele pe care le-aș cumpăra din nou (02, carusel, EXPERIENȚĂ). Aprobarea planului nu aprobă imaginile sau excepții. Planul 23–29.11 încheiat. Indicatorul `plan_continut.md` actualizat.
+
+## 2026-12-01 — Textul ei pentru Jo 3: «Storytime: De la dezamăgită de Flawless Filter la glow în locul fondului» (Andreea: «Poti dezvolta asta ? Pentru poetarea de joi ? Poți porni agentii la treaba ?»)
+- Textul scris de ea, salvat cuvânt cu cuvânt în `outputs/carusele/2026-12-03-storytime-flawless-filter-textul-ei.md` (sursa principală a postării, EXPERIENȚĂ). Faptele ei: Charlotte Tilbury Hollywood Flawless Filter, nuanța 2 Fair, nu a fost «dragoste la prima utilizare»; acum îl folosește fără fond de ten, pe frunte, obraji și bărbie; atenția pentru pregătirea tenului (skincare, piele hidratată). Agenții îl dezvoltă fără experiențe noi; orice în plus = experiență propusă, aprobată de ea. Pornit lanțul pentru Jo 3 (brief → hook-uri → text → verificări).
