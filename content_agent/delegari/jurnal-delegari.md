@@ -250,3 +250,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 242 | 01.12 | verificator-fapte + auditor-copywriting | întrebarea ei: de ce nu văd logica / contradicția (Flawless Filter nu înlocuiește fondul) | cereri/2026-12-01-intrebare-ei-de-ce-nu-vad-logica.md |
 | 243 | 01.12 | agent-carusel | reparație unică v4→v5 Jo 3 (copertă, nuanță, gramatică slide 4, caption) | cereri/2026-12-01-agent-carusel-reparatie-unica-v4-jo3.md |
 | 244 | 01.12 | director-marketing, agent-carusel, verificator-fapte, auditor-copywriting | întrebarea ei: de ce nu avem postare | cereri/2026-12-01-intrebare-ei-de-ce-nu-avem-postare.md |
+| 245 | 01.12 | verificator-fapte | Jo 3 versiunea 5 (reverificare pe perechi, tot textul) | cereri/2026-12-01-verificator-fapte-jo3-versiunea-5.md |

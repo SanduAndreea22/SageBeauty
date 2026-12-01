@@ -4,3 +4,8 @@
 
 ## Adăugire tehnică (nu e cuvântul ei)
 Item: Jo 3.12 «Storytime: Flawless Filter» (carusel, EXPERIENȚĂ). Citiți fișa voastră, `outputs/carusele/2026-12-03-storytime-flawless-filter.md`, `…-textul-ei.md` (integral, în ordinea cronologică a secțiunilor), `_verificari/` (rapoartele), `delegari/jurnal-delegari.md` rândurile 225–243. Răspundeți în reply, scurt, cu fapte: ce a făcut fiecare dintre voi pe acest item, unde ați ratat ce, ce regulă din fișa voastră trebuia aplicată și nu a fost, ce din ce a mers greșit ține de voi. Fără scuze, fără reguli noi propuse, fără a da vina pe alt agent.
+
+## Răspuns agent-carusel (01.12, rezumat)
+Unde a ratat: faptele ei au fost puse pe bucăți, după fiecare mesaj, nu ca ansamblu; coperta «în locul fondului» a văzut-o discordantă cu slide 4 și a lăsat-o auditorului (GRESELI 1, 16 limita 3); «Acum … 2 Fair» scris fără să știe că nuanța e aceeași (GRESELI 4, 13); «încât» fără corelativ, «acel» fără referent copiate din răspunsul ei (GRESELI 13, 16); caption care repetă «te-a convins» și rezumă slide-urile (GRESELI 22); «Verificare ✅» pus fără verificare completă (GRESELI 24, 4). Pasul 8 din fișă (verificare.md, slide cu slide, coperta + ultimul slide, Test argument pe tot textul) făcut doar pe jumătate.
+## Răspuns director-marketing (01.12, rezumat)
+Brieful a pus contradicția ei ca mesaj principal (skincare vs «felul în care înveți să-l folosești») fără să o marcheze; «în locul fondului» luat din titlul ei fără comparare cu «fără fond de ten»; avizul de hook dat peste riscul văzut, lăsat auditorului; nuanța trecută în brief fără clarificare; lista de citit neparcursă integral («VERIFICARE INCOMPLETĂ»).
