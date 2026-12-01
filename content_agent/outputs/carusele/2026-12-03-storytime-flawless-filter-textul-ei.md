@@ -22,3 +22,10 @@ Uneori nu produsul se schimbă, ci felul în care înveți să-l folosești. �
 «Nu are logica. Ca eu foloseam si atunci si acum in aceeasi mod produsul. Diferența e ca atunci nu foloseam produse compatibile cu tenul meu la skincare»
 
 (Înseamnă: povestea din textul ei de mai sus, «nu produsul se schimbă, ci felul în care înveți să-l folosești», nu e corectă. Ea folosea produsul în același mod atunci și acum. Diferența: atunci nu folosea produse de skincare compatibile cu tenul ei. Se aplică în tot caruselul: argument, slide 3–6, caption.)
+
+---
+
+## Încheierea nouă, scrisă de ea, 01.12.2026 (seara), cuvânt cu cuvânt (înlocuiește ultima frază din textul ei original)
+«Am înțeles că uneori un produs își arată cu adevărat potențialul abia atunci când tenul este pregătit pentru el. Iar pentru mine, diferența a făcut-o rutina de skincare, nu o altă tehnică de aplicare.»
+
+Cuvintele ei despre cum trebuie lucrat: «Avem o contradicție în poveste, nu o problemă de exprimare minoră. … ultima frază trebuie schimbată. … când există două interpretări posibile ale experienței tale, agentul trebuie să te întrebe, nu să aleagă singur una. Nu vrem o poveste frumoasă, dar incorectă. Vrem povestea ta, spusă frumos.»
