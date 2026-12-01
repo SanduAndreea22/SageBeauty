@@ -1,0 +1,7 @@
+# Cerere Andreea, 01.12.2026 (către arbitru), cuvânt cu cuvânt
+
+«Dacă eu ți-am zis că este aceeași nuanță, tu ce nu înțelegi? Este același produs, același nuanță, cumpărat, este același produs, cumpărat atunci, am făcut comparație, acum și atunci, ce dracu nu înțelegi? Cum adică altă nuanță atunci și altă nuanță acum dacă produsul e același? Nu s-a terminat produsul, nu l-am recumpărat, e același produs.»
+
+## Adăugire tehnică (nu e cuvântul ei)
+A doua picare pe același punct (nuanța de la slide 4), doar FORMULARE. Prima: `auditor-copywriting` v4 E2 + `verificator-fapte` v4 (slide 4 «Acum … în nuanța 2 Fair» se citea ca schimbare). Reparat în v5 în «Tot în nuanța 2 Fair.»; a doua: `auditor-copywriting` v5 E1 (raport: `outputs/carusele/_verificari/2026-12-03-storytime-flawless-filter.auditor.md`): «Tot» pe ecran izolat poate însemna «și o a doua nuanță»; slide 2 nu spune nimic despre nuanță. `verificator-fapte` v5 (raport: `…fapte.md`, Partea 4): «Tot» = aceeași nuanță, CORECT/FIDEL, observația 3: «Tot» nu are un «înainte» scris pe slide 2.
+Fapte ale ei, nu se mai întreabă: același produs, aceeași nuanță 2 Fair, cumpărat o dată, folosit atunci și acum (`…-textul-ei.md`, secțiunile din 01.12). Alege formularea (de la slide 4 sau mutată la slide 2), doar din cuvintele ei și din sursă, fără sens nou. Decizia în reply și în `outputs/carusele/_verificari/2026-12-03-storytime-flawless-filter.arbitru.md`; nu modifica fișierul de conținut. Dacă alegerea nu se reduce la «sursa și faptele decid», spune-o.
