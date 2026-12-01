@@ -1,124 +1,67 @@
-# Audit `auditor-copywriting`: Storytime Flawless Filter (carusel Jo 3.12.2026), 01.12.2026
-
-Scop: doar textele publicate (slide-uri + caption IG + caption TikTok), conform cererii. Nu am auditat hook-urile nealese, prompturile, notele, titlul TikTok și alt textul (hashtag-urile și titlul TikTok doar numărate, vezi Partea B).
+# Audit auditor-copywriting: Storytime Flawless Filter, versiunea 4 (01.12.2026)
 
 ## VERDICT: DE REPARAT
-- **Erori obiective: 1** (formularea întrebării din caption IG și TikTok, «Ce produs ai înțeles»).
-- **Regulă încălcată (Partea B): 0.** Un singur ✗ pe GRESELI 13 (limbă), clasificat FORMULARE (aceeași problemă ca eroarea de mai sus).
-- Mesajul orchestratorului către Andreea: **NEVERIFICAT**, nu mi-a fost dat în pachet. Dacă există, se verifică separat înainte de «gata».
-- **Preferințe editoriale: 4** (nu blochează). Mai multe sunt cuvintele ei verbatim (nu se schimbă fără ea).
-- Ordinea Părții A a fost respectată: ecranele citite întâi, fără fișierul de conținut. Linia `TIP:` lipsea din fișierul de ecrane; nu a schimbat nimic la verdict (tipul l-am aflat în Partea B: EXPERIENȚĂ, carusel, nu recenzie de produs).
+Erori obiective: 5 (E1–E5). Reguli încălcate (Partea B): GRESELI 1, 13, 22 (vezi lista). Mesajul orchestratorului către Andreea: NEVERIFICAT (nu l-am primit). Nerepetarea pe idei din log: NEVERIFICAT de mine pe rânduri (rândurile din log.md sunt prea lungi pentru grep); mă bazez pe câmpul «Sfaturi/idei spuse» din fișier și pe raportul meu anterior (aceeași idee, fără repetare). Preferințe editoriale: separat, mai jos.
+Ordinea respectată: Partea A scrisă doar din ecrane; fișierul de conținut deschis după. Linia `TIP:` lipsește din fișierul de ecrane (tipul l-am aflat în Partea B: EXPERIENȚĂ, nu recenzie de produs).
 
-## Textele care apar pe poze (exact, cum vor apărea)
-- **Slide 1 (copertă):** Flawless Filter m-a dezamăgit. Acum îl port în locul fondului de ten.
-- **Slide 2:** titlu «Charlotte Tilbury Hollywood Flawless Filter nu a fost dragoste la prima utilizare.» + rând mic «Aveam așteptări, dar nu am înțeles exact ce ar trebui să-mi ofere.»
-- **Slide 3:** titlu «Între timp, am început să acord mai multă atenție pregătirii tenului.» + rând mic «Am descoperit cât de mult contează produsele de skincare și felul în care se așază machiajul peste o piele bine hidratată.»
-- **Slide 4:** titlu «Acum folosesc Flawless Filter, în nuanța 2 Fair, fără fond de ten.» + rând mic «Îl aplic pe frunte, obraji și bărbie, exact acolo unde vreau puțină luminozitate.»
-- **Slide 5:** titlu «Nu mai caut neapărat acoperire.» + rând mic «Îmi place aspectul acela luminos, proaspăt, în care pielea încă arată ca pielea.»
-- **Slide 6:** «Uneori nu produsul se schimbă, ci felul în care înveți să-l folosești. 💗»
-- **Caption IG:** «Ce produs ai înțeles abia mai târziu, cum mi s-a întâmplat mie cu Charlotte Tilbury Hollywood Flawless Filter? 💗»
-- **Caption TikTok:** «Ce produs ai înțeles abia mai târziu, cum mi s-a întâmplat mie cu Flawless Filter?»
+## Textele care apar pe poze (versiunea 4, exact)
+- Slide 1: Flawless Filter m-a dezamăgit. Acum îl port în locul fondului de ten.
+- Slide 2: Charlotte Tilbury Hollywood Flawless Filter nu a fost dragoste la prima utilizare. / Aveam așteptări, dar la început nu am înțeles exact ce ar trebui să-mi ofere. Atunci nu se vedea niciun glow.
+- Slide 3: Între timp, am început să acord mai multă atenție pregătirii tenului. / Am descoperit cât de mult contează produsele de skincare compatibile cu tenul meu și felul în care se așază machiajul peste o piele bine hidratată.
+- Slide 4: Acum folosesc Flawless Filter, în nuanța 2 Fair. / Îmi oferă acel glow, încât îl pot purta și fără fond de ten. Îl aplic pe frunte, obraji și bărbie, exact acolo unde vreau puțină luminozitate.
+- Slide 5: Nu mai caut neapărat acoperire. / Îmi place aspectul acela luminos, proaspăt, în care pielea încă arată ca pielea.
+- Slide 6: Am înțeles că uneori un produs își arată cu adevărat potențialul abia atunci când tenul este pregătit pentru el. Iar pentru mine, diferența a făcut-o rutina de skincare, nu o altă tehnică de aplicare. 💗
+- Caption IG: Ce produs de machiaj nu te-a convins la început, dar te-a convins după ce ți-ai potrivit skincare-ul cu tenul, cum mi s-a întâmplat mie cu Charlotte Tilbury Hollywood Flawless Filter? 💗
+- Caption TikTok: Ce produs de machiaj nu te-a convins la început, dar te-a convins după ce ți-ai potrivit skincare-ul cu tenul, cum mi s-a întâmplat mie cu Flawless Filter?
 
----
+# PARTEA A (orbă)
 
-# PARTEA A (orbă: doar ecranele)
+## Parafraze (fiecare ecran singur)
+- S1: Un produs numit Flawless Filter a dezamăgit-o; acum îl poartă în loc de fond de ten (adică nu mai poartă fond, îl înlocuiește). Ce tip de produs e: nu spune.
+- S2: Produsul e de la Charlotte Tilbury; nu a cucerit-o din prima; nu a priceput ce trebuie să-i dea; nu se vedea glow.
+- S3: A început să-și pregătească mai atent pielea; contează skincare-ul potrivit și pielea hidratată pentru cum stă machiajul.
+- S4: Acum îl folosește în nuanța 2 Fair (pare o nuanță nouă față de înainte); are glow suficient cât să-l poarte și fără fond de ten (opțional: «pot … și fără»); îl pune pe frunte, obraji, bărbie.
+- S5: Nu mai caută acoperire; îi place luminos, proaspăt, piele care arată ca piele.
+- S6: Un produs se vede bine abia pe ten pregătit; la ea a contat skincare-ul, nu tehnica.
+- Caption: întrebare lungă: ce produs de machiaj te-a convins doar după ce ți-ai potrivit skincare-ul. Se înțelege, dar e greoaie.
 
-## Parafraza fiecărui ecran (ce am înțeles, fără să ghicesc)
-- **Slide 1:** Cineva a fost dezamăgită de ceva numit «Flawless Filter» și acum îl poartă în loc de fond de ten. La o primă citire, «Flawless Filter» sună și ca un filtru de aplicație; a doua propoziție (îl port, fond de ten) lămurește că e un produs de machiaj. Marca nu apare.
-- **Slide 2:** Produsul e Charlotte Tilbury Hollywood Flawless Filter. Nu a cucerit-o din prima. Se aștepta la ceva, dar nu a priceput ce trebuie să-i dea produsul.
-- **Slide 3:** Între timp și-a pregătit mai atent pielea și a văzut că skincare-ul și o piele hidratată contează pentru cum arată machiajul. Nu spune nimic despre produs în acest slide.
-- **Slide 4:** Acum folosește produsul (nuanța 2 Fair), fără fond de ten, doar pe frunte, obraji și bărbie, unde vrea puțin luminos.
-- **Slide 5:** Nu mai caută acoperire, ci aspectul luminos și proaspăt, în care pielea rămâne piele.
-- **Slide 6:** Uneori se schimbă felul în care folosești produsul, nu produsul.
-- **Caption IG / TikTok:** Întreabă ce produs a ajuns cititoarea să-l înțeleagă abia târziu, ca autoarea cu produsul numit. Parafraza e **imposibilă fără să ghicesc**: «a înțelege un produs» poate însemna a-l aprecia, a-l folosi corect sau a afla ce face. DUBIOASĂ.
+## Testul rezumatului
+Teză: Flawless Filter a dezamăgit-o, iar acum îl poartă în locul fondului de ten (S1). Motiv: și-a pregătit tenul cu skincare potrivit (S3, S6) și nu mai caută acoperire (S5). Concluzie: produsul își arată potențialul pe ten pregătit (S6). PROBLEMĂ: verdictul «în locul fondului» (S1) NU rezultă din propoziția-motiv: S4 spune «pot purta și fără fond» (posibilitate), S5 spune «nu mai caut NEAPĂRAT acoperire» (preferință atenuată). Niciun ecran nu spune «nu mai port fond». Rezumatul nu se poate scrie fără să aleg eu între «înlocuiește» și «poate fi purtat și fără».
 
-## Testul rezumatului (3 propoziții)
-1. Teză: Flawless Filter de la Charlotte Tilbury a dezamăgit-o la început, iar acum îl poartă în locul fondului de ten.
-2. Motiv: și-a pregătit mai bine pielea și nu mai caută acoperire, ci un aspect luminos, proaspăt (justifică «în locul fondului»: slide 4 + slide 5, «Îmi place aspectul acela luminos»). «M-a dezamăgit» e justificat de slide 2 («nu am înțeles exact ce ar trebui să-mi ofere»).
-3. Concluzie: produsul a rămas la fel, s-a schimbat felul în care îl folosește (slide 6, susținut de slide 4: fără fond, trei zone).
-Rezumatul se poate scrie, fiecare verdict are propoziție-motiv. Legătura dintre slide 3 și slide 4 e doar cronologică (vezi sugestia 2).
+## Contradicțiile de sens între ecrane (cerut explicit)
+- Fondul de ten: S1 = înlocuire («port în locul»); S4 = posibilitate («pot purta și fără»); S5 = «nu mai caut neapărat acoperire». Trei grade diferite pe același subiect. Plus faptul ei de 01.12 («Flawless Filter nu înlocuiește fondul de ten»): coperta e FALSĂ față de el, iar S4 e compatibil cu el.
+- Ce s-a schimbat: S3 = pregătirea pielii; S4 «Acum folosesc … în nuanța 2 Fair» = pare nuanță nouă (faptul ei: «tot nuanța 2 Fair era»); S5 = preferința (nu mai caută acoperire); S4 mai spune pe ce zone îl pune, iar S6 spune «nu o altă tehnică de aplicare». Un cititor care vede doar ecranele are patru schimbări posibile (piele, nuanță, preferință, zone de aplicare), iar S6 le elimină pe unele fără să le fi anunțat.
+- Cauza dezamăgirii: S2 = «nu am înțeles ce ar trebui să-mi ofere» (cauză: neînțelegerea produsului); S3/S6 = tenul nepregătit (cauză: pielea). Sunt două cauze, nelegate între ele pe ecran.
 
-## Probleme de limbă, logică și copywriting
+## Erori obiective
+**E1 (S1 copertă vs S4, S5; faptul ei).** Citat: «Acum îl port în locul fondului de ten.» Motiv: afirmă înlocuirea; S4 spune doar «pot purta și fără fond»; S5 «neapărat»; faptul ei confirmă că produsul nu înlocuiește fondul. Varianta mea (din cuvintele ei, slide 4): «Flawless Filter m-a dezamăgit. Acum îl pot purta și fără fond de ten.» Hook-ul fusese ales de director; faptul e al ei, deci schimbarea o hotărăște echipa/ea prin orchestrator, nu o aplic eu.
+**E2 (S4 titlu).** Citat: «Acum folosesc Flawless Filter, în nuanța 2 Fair.» Motiv: se citește ca schimbare de nuanță; ea a spus «tot nuanța 2 fair era». Variantă: titlu «Acum folosesc Flawless Filter.» + «Tot în nuanța 2 Fair.» pe rândul mic.
+**E3 (S4 rând mic, gramatică).** Citat: «Îmi oferă acel glow, încât îl pot purta și fără fond de ten.» Motiv: «încât» cere un corelativ («atât de…»); «acel» nu are referent (S2 spune doar «niciun glow»). Variantă: «Îmi oferă un glow atât de vizibil, încât îl pot purta și fără fond de ten.» (în sursă ea a scris «acel glow incat»; o greșeală de scriere, nu o alegere).
+**E4 (cauza, S2 vs S3/S6, S5, S4).** Citate: «nu am înțeles exact ce ar trebui să-mi ofere» / «diferența a făcut-o rutina de skincare, nu o altă tehnică de aplicare». Cititorul nu știe dacă dezamăgirea a venit din neînțelegerea produsului sau din ten. Nu repar singur: sunt două interpretări posibile ale experienței ei; întrebarea către ea o pune orchestratorul (nu o inventez eu).
+**E5 (caption IG/TikTok, regula 22 și limbă).** Citat: «nu te-a convins la început, dar te-a convins după ce ți-ai potrivit skincare-ul cu tenul». Motiv: repetă «te-a convins» de două ori; clauza «ți-ai potrivit skincare-ul cu tenul» e rezumatul S3/S6 (concluzia caruselului), deci cine a văzut caruselul nu primește altceva; formulare greoaie. Variantă IG: «Ce produs de machiaj nu te-a convins la început, dar te-a cucerit mai târziu, cum mi s-a întâmplat mie cu Charlotte Tilbury Hollywood Flawless Filter? 💗» (TikTok la fel, fără marcă și fără emoji).
 
-### EROARE OBIECTIVĂ (1)
-**E1. Caption IG și caption TikTok, întrebarea.**
-- Citat: «Ce produs ai înțeles abia mai târziu».
-- Motiv: «a înțelege un produs» e o formulare calchiată/figurată; are mai multe sensuri posibile (a-l aprecia, a-l folosi bine, a afla la ce folosește), iar întrebarea trebuie să fie ușor de răspuns. Nu o pot parafraza fără să ghicesc. Slide-urile spun două lucruri distincte (n-a înțeles ce să-i ofere; a învățat să-l folosească), deci întrebarea nu spune care dintre ele.
-- Variantă (IG): «Ce produs ți-a plăcut abia după ce ai învățat să-l folosești, cum mi s-a întâmplat mie cu Charlotte Tilbury Hollywood Flawless Filter? 💗»
-- Variantă (TikTok): «Ce produs ți-a plăcut abia după ce ai învățat să-l folosești, cum mi s-a întâmplat mie cu Flawless Filter?»
-- Notă de sens: «ți-a plăcut abia după ce ai învățat să-l folosești» e strict ce spun slide-urile 4–6 (acum îi place aspectul, schimbarea e în felul de folosire). Dacă echipa o găsește prea departe de «am înțeles mai târziu», alternativa fără «ți-a plăcut»: «Ce produs ai învățat să folosești abia mai târziu, cum mi s-a întâmplat mie cu …?». Rămâne o singură propoziție; întrebarea e la locul din brief (prima linie de caption).
+## Sugestii editoriale (preferințe; nu blochează)
+- Nimeni nu spune ce tip de produs e Flawless Filter (nu are termen în notele ei; nu adaug). Cititoarea o deduce abia din S4.
+- S3 «pregătirii tenului»: vag (ce a schimbat). Fără produse numite, e decizia ei.
+- Cuvinte DUBIOASE, dar verbatim ale ei (nu se schimbă fără ea): «dragoste la prima utilizare» (calc), «își arată cu adevărat potențialul» (calc), «se așază machiajul», «ce ar trebui să-mi ofere».
 
-### SUGESTII EDITORIALE (preferințe; nu blochează)
-1. **Slide 1:** «Flawless Filter m-a dezamăgit.» fără marcă și fără categorie. Sună și ca un filtru de aplicație până la a doua propoziție. Variantă: «Flawless Filter de la Charlotte Tilbury m-a dezamăgit. Acum îl port în locul fondului de ten.» (marca vine din textul ei; nu adaug cuvânt de categorie). Contextul din Partea B: directorul a hotărât explicit numele întreg doar pe slide 2.
-2. **Slide 3 → slide 4:** legătura dintre «mi-am pregătit pielea» și «acum îl port fără fond» nu e spusă, doar sugerată cronologic («Între timp» → «Acum»). O legătură cauzală («așa că») ar adăuga un motiv nespus de ea: **nu o propun**; dacă o vrea, o decide ea.
-3. **Slide 2:** «dragoste la prima utilizare» = calc după «love at first sight» (în română, «dragoste la prima vedere»). DUBIOASĂ. Alternativă: «nu m-a cucerit de la prima utilizare.» Cuvintele sunt ale ei, verbatim: **nu se schimbă fără ea.**
-4. **Slide 3:** «felul în care se așază machiajul» («se așază» pentru machiaj e figurat). DUBIOASĂ. Alternativă: «cum arată machiajul pe o piele bine hidratată.» Tot verbatim al ei.
+## Reguli verificate, cele 11 puncte
+1 ✗ (E3, E5) · 2 ✓ · 3 ✓ · 4 ✗ (E1, E2, E4) · 5 ✗ pe coerență (E1; faptul ei) · 6 ✓ · 7 ✗ (coperta promite «în locul fondului», ultimul slide nu o susține: E1) · 8 ✓ · 9 ✓ · 10 ✓ (o întrebare, loc din brief; formularea: E5) · 11 făcut.
 
-Nu raportez: «se blenduiește» și «makeup artiști» (nu apar), diacritice (corecte: ș/ț cu virgulă, ă/â/î verificate pe tot textul), «fond de ten» (curent). Fără repetiții între slide-uri (4 spune ce face, 5 de ce); «luminozitate»/«luminos» apare în 4 și 5, dar cu rol diferit.
-Terminologie (partea orbă): niciun cuvânt de categorie pentru Flawless Filter; «fond de ten» doar pentru produsul de care s-a despărțit; nu am găsit un cuvânt de categorie care acoperă două produse. Pentru cititoare, tipul exact al produsului rămâne nespus (se deduce din «îl aplic… luminozitate»). Nu e eroare de text: vezi Partea B (ea nu i-a dat termen).
+# PARTEA B
 
-## Reguli verificate: cele 11 puncte (pe ecrane izolate)
-1. Corectitudine și exprimare: ✗ doar E1 (caption/TikTok); slide-urile ✓ (cu sugestiile 3–4 ca DUBIOASE verbatim).
-2. Ton și stil: ✓ prietenos, fără reclamă; fără superlative.
-3. Consistență cu identitatea: ✓ (cont personal, poveste, nu magazin).
-4. Claritate și utilitate: ✓ cu sugestia 1 (slide 1) și 2 (legătura 3→4).
-5. Corectitudinea informațiilor: ✓ pe ce văd orb (nicio afirmație medicală, nicio cifră în afară de «2 Fair»); fapte: vezi Partea B și `.fapte.md`.
-6. Specificitate: ✓ (zone, nuanță, aspect); adjectivele sunt ale ei.
-7. Fir narativ: ✓ copertă promite («dezamăgit → în locul fondului»), slide 2–6 livrează; ultimul slide încheie firesc.
-8. Lizibilitate: ✓ texte scurte, o idee pe slide.
-9. Persuasiune: ✓ curiozitate («ce s-a schimbat?»), fără superlative, fără îndemn de cumpărare.
-10. CTA: ✓ o singură întrebare în caption (loc din brief); formularea = E1.
-11. Verdict și corectări: de mai sus; versiuni finale mai jos.
+Fișa de surse ✓ (EXPERIENȚĂ; 01 Beauty Stories; surse cu rol; fără experiențe propuse). Marcaj `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`: 0 ✓.
+GRESELI 1 ✗ FORMULARE (coperta nu decurge din ce urmează: E1) · 2 ✓ · 3 ✓ · 4 ✓ (recitit frază cu frază) · 5 ✓ în fișier; mesajul către Andreea NEVERIFICAT · 6 ✓ · 7 ✓ · 8, 9 nu se aplică · 10 ✓ · 11 nu se aplică · 12 ✓ (rulez la final) · 13 ✗ FORMULARE (E3, E5) · 14, 15 ✓ · 16 ✗ REGULĂ ÎNCĂLCATĂ: coperta transformă într-o afirmație despre produs/mod de purtare ceva ce ea a infirmat («nu înlocuiește fondul de ten») · 17 ✓ · 18–21 nu se aplică / ✓ · 22 ✗ REGULĂ ÎNCĂLCATĂ (E5, rezumă concluzia slide-urilor); titlul TikTok «Povestea mea cu Flawless Filter ✨» diferit de copertă ✓ · 23 nu se aplică · 24 ✓ (nu declar «bun» ce n-am verificat).
+Grep «Cuvinte de evitat» (slide 1–6, caption IG, caption TikTok): «hidratantă» substantiv singur: 0 («bine hidratată» adjectiv); titluri-notiță / adjective substantivate: 0; elemente necontrolate: niciunul.
+Format: hashtag-uri IG 5, TikTok 5 ✓; emoji: caption IG 1, TikTok caption 0, slide 6 1, titlu TikTok 1 ✓; caption IG 1 propoziție ✓, TikTok 1 propoziție ✓.
+Terminologie (`produse_incercate.md`, rd. 130, 136, 261–262, 460): nume ✓; «2 Fair» doar de la ea; niciun cuvânt de categorie pentru produs ✓; «produs de machiaj» (caption) = categorie largă, nu acoperă două produse ✓.
+Conflict de reguli: niciun BLOCANT.
 
----
+## Răspuns la întrebarea ei (de ce nu s-a marcat contradicția)
+Raportul meu din rularea dinainte (pe versiunea cu «fără fond de ten» în titlul S4) a scris la testul rezumatului că S4 și S5 «justifică în locul fondului» și a trecut la ✓ GRESELI 1. Am citit «în locul fondului» și «fără fond» ca același lucru și nu am comparat gradul: înlocuire (S1) față de posibilitate (S4 «pot … și fără») și «neapărat» (S5). Regula din fișă pe care trebuia s-o aplic e logica 5(a) și 5(h) (verdictul decurge din propoziția dinainte; contradicții de sens între ecrane): am verificat că există propoziție-motiv, nu că motivul spune la fel de mult ca verdictul. Raportul lui `verificator-fapte` pe aceeași versiune a clasat același decalaj ca «întrebare minoră, nu defect»; eu nu aveam aceeași limită: la logică nu există «minor» (fișă, pct. 10). Faptul că produsul nu înlocuiește fondul era necunoscut orb, dar S1 vs S4 era vizibil din ecrane. În această rulare l-am marcat ca E1.
 
-# PARTEA B (reguli; acces la fișierul de conținut)
-
-Ce am adăugat după ce am deschis fișierul: nimic nu schimbă constatările din Partea A. Observații de context: (a) sugestia 1 (marcă pe copertă) contrazice o decizie a directorului, nu o regulă; (b) E1 nu are dublură în sursă (nu e cuvânt al ei: «am înțeles» apare la ea doar în «la început nu am înțeles»); (c) sugestiile 3–4 sunt cuvinte ale ei din textul din 01.12, verbatim.
-
-## Fișa de surse / Pasul 0
-- TIP: EXPERIENȚĂ ✓ (povestea ei, persoana I). RUBRICA: «01 Beauty Stories» (nume exact) ✓.
-- SURSE FOLOSITE: textul ei din 01.12 (sursa principală), brief, `produse_incercate.md` doar pentru nume, pozele de referință ✓. SURSE EXCLUSE: Milk, preț, produse de skincare numite, `research` ✓.
-- Experiențe propuse: «nu». Niciun marcaj `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` în textul publicat (grep: 0) ✓.
-
-## Reguli GRESELI-CARE-NU-SE-REPETA (1–24)
-1 ✓ (logică: vezi sugestia 2; verdictele au propoziție-motiv) · 2 ✓ · 3 ✓ · 4 ✓ (recitit frază cu frază) · 5 ✓ în fișier (nicio întrebare de fapt către ea; «decide Andreea» la scris mic = excepție permisă); **mesajul către Andreea: NEVERIFICAT** · 6 ✓ (frazele la persoana I au sursa în textul ei; nimic inventat) · 7 ✓ (fără preț, fără limită de cuvinte) · 8 nu se aplică (flux; o trecere) · 9 nu se aplică · 10 ✓ (fără «Urmează») · 11 nu se aplică (flux; `verificator-fapte` a dat CORECT/FIDEL pe aceeași versiune, fără reparații între noi) · 12 ✓ (rulez la final) · **13 ✗ FORMULARE:** caption IG/TikTok «Ce produs ai înțeles abia mai târziu» (E1); slide-urile ✓ · 14 nu se aplică · 15 ✓ (sens păstrat) · 16 ✓ (cele 3 limite; `verificator-fapte` FIDEL; caption «am înțeles mai târziu» rezultă din «la început nu am înțeles»/«între timp») · 17 ✓ (EXPERIENȚĂ: notele ei sursă principală; fără surse combinate fără rol) · 18 nu se aplică · 19 ✓ · 20 nu se aplică · 21 ✓ · 22 ✓ (caption o propoziție care aduce o întrebare, nu repetă coperta și nu rezumă slide-urile; titlul TikTok «Povestea mea cu Flawless Filter ✨» diferit de copertă) · 23 nu se aplică (imagini, ulterior) · 24 ✓ (nimic declarat «bun» fără verificare; ce rămâne declarat de autor: litere pe imagini, melodia).
-
-## Rezultatul grep-ului «Cuvinte de evitat» (per element publicat)
-Slide 1–6, caption IG, caption TikTok: «hidratantă» ca substantiv singur: 0 (apare doar «piele bine hidratată», adjectiv pe substantiv, slide 3); titluri-notiță / adjective substantivate («Baza.», «De la fluid la gros.»): 0 (toate titlurile sunt fraze complete). Marcaj `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`: 0. Etichete Studio: nu se aplică. Elemente necontrolate din categoria «texte publicate»: niciunul (hashtag-urile și titlul TikTok au fost doar numărate).
-
-## Limite de format (numărate)
-- Hashtag-uri IG: **5** (#CharlotteTilbury #FlawlessFilter #MakeupRomania #BeautyRomania #GlowSkin) ✓. TikTok: **5** (…#Storytime) ✓.
-- Emoji: caption IG **1** (💗), caption TikTok **0**, slide 6 **1** (💗, al ei), titlu TikTok **1** (✨) ✓ (≤3 pe caption).
-- Caption IG: **1 propoziție** (regula caruselului cu text pe imagini; nu e recenzie de produs) ✓. Caption TikTok: **1 propoziție** (1–2) ✓.
-- Titlu TikTok diferit de copertă ✓.
-- Întrebarea la locul din brief (prima și singura propoziție din caption) ✓; fără fraza de trimitere ✓.
-
-## Terminologie față de notele ei (`produse_incercate.md`)
-Deschis cu grep pe «Flawless Filter» (rd. 130, 136, 261–262, 460), plus raportul `.fapte.md` care citise fișierul integral. «Charlotte Tilbury Hollywood Flawless Filter» ✓ (rd. 130, 261). «2 Fair»: doar din textul ei (limită declarată de `verificator-fapte`, nu e contradicție). Nu apare cuvânt de categorie pentru produs (în note nu are unul; «tub» de la rd. 460 nu e folosit) ✓. «Fond de ten» doar pentru ce nu mai folosește ✓. Două produse sub același cuvânt de categorie: nu.
-
-## Nerepetare pe idei/sfaturi (ultimele 7 din `log.md`, câmpul «Sfaturi/idei spuse»)
-Ultimele rânduri: lip oil/gloss/balm (27.11), Studio 1, Luxury Life, Kylie (glow prea subtil, verdict 2/10), sprâncene, rutina de dimineață, setting vs fixing. Ideea de aici (produs neînțeles la început, pregătirea tenului, glow în locul fondului, felul de folosire) nu apare în niciunul; Kylie e adiacent (alt produs, alt mesaj) ✓. Linia «Sfaturi/idei spuse» din fișier: prezentă (5 cuvinte-cheie) ✓.
-
-## Regula 22 și ton
-Caption-ul nu copiază coperta și nu rezumă slide-urile; sună ca o prietenă care întreabă. Problema lui e doar formularea (E1).
-
-## Conflicte de reguli
-Niciun BLOCANT — CONFLICT REGULI.
-
-## Răspuns scurt și versiuni finale
-
-**Verdict: DE REPARAT** (1 eroare obiectivă, pe formulare; nicio regulă încălcată în afara GRESELI 13).
-
-**ESENȚIAL (1):** reformularea întrebării din caption IG și TikTok:
-- IG: «Ce produs ți-a plăcut abia după ce ai învățat să-l folosești, cum mi s-a întâmplat mie cu Charlotte Tilbury Hollywood Flawless Filter? 💗»
-- TikTok: «Ce produs ți-a plăcut abia după ce ai învățat să-l folosești, cum mi s-a întâmplat mie cu Flawless Filter?»
-(Alternativă fără «ți-a plăcut»: «Ce produs ai învățat să folosești abia mai târziu, cum mi s-a întâmplat mie cu …?»)
-
-**OPȚIONAL (decide echipa; 1 și 2 din Partea A):** marca pe copertă («Flawless Filter de la Charlotte Tilbury m-a dezamăgit. …»); slide 2 și 3: «dragoste la prima utilizare» și «se așază» sunt DUBIOASE, dar sunt cuvintele ei, deci se schimbă doar dacă vrea ea. Slide-urile 1–6 rămân neschimbate altfel.
-
-**Reverificare:** după reparație, o rulare nouă cu Partea A orbă pe tot textul publicat. Dacă E1 pică a doua oară, e FORMULARE: merge la `arbitru`, nu BLOCANT către Andreea (ținând cont de GRESELI 13 ca formulare).
+## Răspuns scurt
+**DE REPARAT.** ESENȚIAL: E1 (coperta), E2 (nuanța S4), E3 (S4 «încât»), E5 (caption IG/TikTok); E4 (cauza) se rezolvă cu ea, prin orchestrator. OPȚIONAL: sugestiile de mai sus. Reverificare: rulare nouă, Partea A orbă pe tot textul. Dacă E1/E3/E5 (formulare, GRESELI 13) mai pică, merg la `arbitru`; GRESELI 16 și 22 (reguli încălcate) la a doua picare merg la Andreea.
 
 ## Citit / necitit
-Integral: fișa; `GRESELI-CARE-NU-SE-REPETA.md`; `abordare-noua/00`; `REGULI-COMUNE.md`; `CLAUDE.md` (secțiunile din context); profilul strategic; `limba_romana_beauty.md`; `tone_of_voice.md`; `brand.md`; `verificare.md` §0–§3 (rd. 13–88) și §5–§6 (rd. 176–215); `orchestrator.md` rd. 63–66. Partea A: doar `...ecrane.md`. Partea B: fișierul de conținut, textul ei, brief-ul, `.fapte.md`, rânduri din `log.md` (câmpul «Sfaturi/idei spuse», prin grep), `produse_incercate.md` prin grep pe «Flawless Filter» (nu integral; `.fapte.md` declară lectura lui integrală).
-NU citit: `verificare.md` §3b rd. 89–160 (cele 11 puncte; le-am luat din fișă, copiate integral), `abordare-noua/01–06`, `preferinte.md`, `.citire-orchestrator.md` (nu cerut), `.arbitru.md` (nu există), mesajul orchestratorului către Andreea (nu primit: NEVERIFICAT). Citit în plus față de listă: nimic.
+Integral: fișa; GRESELI; abordare-noua/00; REGULI-COMUNE; CLAUDE.md (secțiunile din context); profilul strategic; limba_romana_beauty; tone_of_voice; brand; verificare.md §0–§2, §3 (rd. 13–76), §5b–§6; orchestrator.md rd. 63–70; cererile din delegari; Partea A: doar `.ecrane.md`; Partea B: fișierul de conținut, textul-ei.md, `.fapte.md`, raportul meu anterior, grep pe produse_incercate.md. NU citit: verificare.md §3b (cele 11 puncte, luate din fișă), abordare-noua/01–06, preferinte.md, log.md pe rânduri, brief, `.arbitru.md` (nu există). Verificare incompletă pe nerepetare (log) și mesajul către Andreea: de aceea nu GATA.
