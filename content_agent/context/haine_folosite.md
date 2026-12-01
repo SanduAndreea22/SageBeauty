@@ -40,6 +40,7 @@ Se aplică oricărei imagini cu fața ei îmbrăcată (poze, carusele, reels); n
 | 09.11 | Blush guide (postat 09.11 14:53) | bluză din bumbac albastru-oțel (albastru-gri închis, mat), decolteu barcă, pe perete bej-nisip (slide final) |
 | 13.11 | Rutina de dimineață | bluză din bumbac alb pur (alb optic, mat), decolteu rotund (copertă + slide final) («alb pur» repetat de la 03.10; înainte de regula din 17.11) |
 | 24.11 (draft Jo 26.11) | Fond de ten vs crema BB/CC | bluză din bumbac gri-perlat (gri deschis, cald, cu reflex sidefat, mat), decolteu rotund, pe perete brun-ciocolată (slide final) |
+| 01.12 (draft Jo 03.12) | Storytime: Flawless Filter | bluză subțire din tricot cu guler înalt, culoarea orhideei pale (mov-roz pastel, mat), pe perete ivory-nisip (toate cele 6 slide-uri) |
 
 ## Cum alegi o haină nouă
 La alegere: citești tabelul de mai sus și alegi o haină și o culoare care nu apar.

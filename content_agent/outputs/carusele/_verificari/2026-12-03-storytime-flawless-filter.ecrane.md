@@ -9,7 +9,7 @@ Aveam așteptări, dar la început nu am înțeles exact ce ar trebui să-mi ofe
 Am descoperit cât de mult contează produsele de skincare compatibile cu tenul meu și felul în care se așază machiajul peste o piele bine hidratată.
 
 **Slide 4:** Acum folosesc Flawless Filter.
-Tot în nuanța 2 Fair. Îmi oferă un glow atât de vizibil, încât îl pot purta și fără fond de ten. Îl aplic pe frunte, obraji și bărbie, exact acolo unde vreau puțină luminozitate.
+Nuanța e aceeași ca la început: 2 Fair. Îmi oferă un glow atât de vizibil, încât îl pot purta și fără fond de ten. Îl aplic pe frunte, obraji și bărbie, exact acolo unde vreau puțină luminozitate.
 
 **Slide 5:** Nu mai caut neapărat acoperire.
 Îmi place aspectul acela luminos, proaspăt, în care pielea încă arată ca pielea.
