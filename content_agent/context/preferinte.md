@@ -1457,3 +1457,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-12-01 noaptea — Clarificarea ei: comparația nu e cu/fără fond de ten (Andreea: «Eu compar ce mă oferea flawless filter. Nu contează că îmi dădeam cu fond de ten sau fără.»)
 - Salvată în `outputs/carusele/2026-12-03-storytime-flawless-filter-textul-ei.md`. Comparația ei: ce îi oferea Flawless Filter la început (niciun glow) față de ce îi oferă acum (glow, încât îl poate purta și fără fond de ten). Fondul de ten nu intră în comparație; mențiunea «sub fond de ten» de la slide 2 se scoate.
+
+## 2026-12-01 noaptea — Nuanța n-a fost schimbată (Andreea: «Păi și atunci tot nuanța 2 fair era»)
+- Salvat în `outputs/carusele/2026-12-03-storytime-flawless-filter-textul-ei.md`. Și la început era 2 Fair. Slide 4 («Acum folosesc … în nuanța 2 Fair») se poate citi ca schimbare de nuanță; întrebare către ea: se precizează explicit că nuanța e aceeași?

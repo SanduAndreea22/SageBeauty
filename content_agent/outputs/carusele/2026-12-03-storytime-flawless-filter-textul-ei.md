@@ -44,3 +44,10 @@ Cuvintele ei despre cum trebuie lucrat: «Avem o contradicție în poveste, nu o
 «Da, eu nu compar glow-ul cu flawless filter cu fond de ten versus glow-ul cu flawless filter fără fond de ten. Eu compar ce mă oferea flawless filter. Nu contează că îmi dădeam cu fond de ten sau fără. Eu compar flawless filter aplicat inițial, că îmi dădeam eu după cu fond de ten, asta n-are legătură.»
 
 (Înseamnă: comparația ei e între ce îi oferea Flawless Filter la început (nu îi dădea glow) și ce îi oferă acum (glow). Dacă purta sau nu fond de ten nu are legătură cu comparația.)
+
+---
+
+## Încă un fapt de la ea, 01.12.2026 (noaptea), cuvânt cu cuvânt
+«Păi și atunci tot nuanța 2 fair era»
+
+(Înseamnă: nuanța nu s-a schimbat; și la început folosea 2 Fair. Slide 4 spune «Acum folosesc Flawless Filter, în nuanța 2 Fair.», ceea ce poate fi citit și ca o schimbare de nuanță.)
