@@ -15,3 +15,10 @@ Iar acum? Am ajuns să folosesc Flawless Filter în nuanța 2 Fair fără fond d
 Nu mai caut neapărat acoperire. Îmi place aspectul acela luminos, proaspăt, în care pielea încă arată ca pielea.
 
 Uneori nu produsul se schimbă, ci felul în care înveți să-l folosești. 💗
+
+---
+
+## Corectura ei, 01.12.2026 (seara), cuvânt cu cuvânt, după ce a văzut textul dezvoltat
+«Nu are logica. Ca eu foloseam si atunci si acum in aceeasi mod produsul. Diferența e ca atunci nu foloseam produse compatibile cu tenul meu la skincare»
+
+(Înseamnă: povestea din textul ei de mai sus, «nu produsul se schimbă, ci felul în care înveți să-l folosești», nu e corectă. Ea folosea produsul în același mod atunci și acum. Diferența: atunci nu folosea produse de skincare compatibile cu tenul ei. Se aplică în tot caruselul: argument, slide 3–6, caption.)

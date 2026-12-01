@@ -1444,3 +1444,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-12-01 — Poza produsului Flawless Filter pentru Jo 3 (Andreea: «Asta e buna ?»)
 - Trimisă de ea: poza clară a produsului Charlotte Tilbury Hollywood Flawless Filter (flacon cu eticheta «Hollywood FLAWLESS FILTER», aplicator, capac auriu), salvată în `knowledge/poze/charlotte-tilbury-hollywood-flawless-filter-pagina-produs.jpg`. Referință de produs pentru imaginile caruselului Jo 3 (în loc de poza de grup `noile-iubiri-02`). Nuanța «2 Fair» nu se vede în poză și nu se scrie pe flacon.
+
+## 2026-12-01 seara — Corectura ei la Storytime Jo 3 (Andreea: «Nu are logica. Ca eu foloseam si atunci si acum in aceeasi mod produsul. Diferența e ca atunci nu foloseam produse compatibile cu tenul meu la skincare»)
+- Salvată în `outputs/carusele/2026-12-03-storytime-flawless-filter-textul-ei.md` (secțiunea «Corectura ei»). Faptul corect: produsul îl folosea în același mod și atunci și acum; diferența = atunci nu folosea produse de skincare compatibile cu tenul ei. Închiderea «felul în care înveți să-l folosești», întrebarea din caption («ai învățat să folosești») și argumentul 3 din versiunea dezvoltată contrazic faptul; se rescriu. Auditul în curs oprit; ambii verificatori refac verificarea pe versiunea nouă.
