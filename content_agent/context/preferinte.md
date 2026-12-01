@@ -1441,3 +1441,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-12-01 — Textul ei pentru Jo 3: «Storytime: De la dezamăgită de Flawless Filter la glow în locul fondului» (Andreea: «Poti dezvolta asta ? Pentru poetarea de joi ? Poți porni agentii la treaba ?»)
 - Textul scris de ea, salvat cuvânt cu cuvânt în `outputs/carusele/2026-12-03-storytime-flawless-filter-textul-ei.md` (sursa principală a postării, EXPERIENȚĂ). Faptele ei: Charlotte Tilbury Hollywood Flawless Filter, nuanța 2 Fair, nu a fost «dragoste la prima utilizare»; acum îl folosește fără fond de ten, pe frunte, obraji și bărbie; atenția pentru pregătirea tenului (skincare, piele hidratată). Agenții îl dezvoltă fără experiențe noi; orice în plus = experiență propusă, aprobată de ea. Pornit lanțul pentru Jo 3 (brief → hook-uri → text → verificări).
+
+## 2026-12-01 — Poza produsului Flawless Filter pentru Jo 3 (Andreea: «Asta e buna ?»)
+- Trimisă de ea: poza clară a produsului Charlotte Tilbury Hollywood Flawless Filter (flacon cu eticheta «Hollywood FLAWLESS FILTER», aplicator, capac auriu), salvată în `knowledge/poze/charlotte-tilbury-hollywood-flawless-filter-pagina-produs.jpg`. Referință de produs pentru imaginile caruselului Jo 3 (în loc de poza de grup `noile-iubiri-02`). Nuanța «2 Fair» nu se vede în poză și nu se scrie pe flacon.
