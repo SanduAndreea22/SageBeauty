@@ -1463,3 +1463,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-12-01 noaptea — Flawless Filter nu înlocuiește fondul de ten + întrebarea ei către agenți
 - Andreea: «Și Flawless Filter nu înlocuiește fondul de ten.» + «De ce agenții care trebuie nu văd logica… Vreau să știu de ce agenții nu-mi dau greșelile și trebuie să le văd eu… Pentru ce v-am făcut? Să corecteze textele.» Salvat în `delegari/cereri/2026-12-01-intrebare-ei-de-ce-nu-vad-logica.md`, trimis cuvânt cu cuvânt la `verificator-fapte` și `auditor-copywriting`.
+
+## 2026-12-01 noaptea — Aceeași nuanță, același produs (Andreea)
+- «Dacă eu ți-am zis că este aceeași nuanță, tu ce nu înțelegi?…» Cuvânt cu cuvânt în `…-textul-ei.md`. Nu mai întreb de nuanță: era răspunsul ei deja dat («tot nuanța 2 fair era»). Reparație unică v4→v5 trimisă la `agent-carusel`.

@@ -57,3 +57,9 @@ Cuvintele ei despre cum trebuie lucrat: «Avem o contradicție în poveste, nu o
 ## Încă un fapt de la ea, 01.12.2026, cuvânt cu cuvânt
 «Și Flawless Filter nu înlocuiește fondul de ten.»
 (Coperta spune «Acum îl port în locul fondului de ten»; slide 4 «îl pot purta și fără fond de ten». Întrebarea ei către agenți: `delegari/cereri/2026-12-01-intrebare-ei-de-ce-nu-vad-logica.md`.)
+
+---
+
+## Încă un fapt de la ea, 01.12.2026, cuvânt cu cuvânt
+«Dacă eu ți-am zis că este aceeași nuanță, tu ce nu înțelegi? Este același produs, același nuanță, cumpărat, este același produs, cumpărat atunci, am făcut comparație, acum și atunci, ce dracu nu înțelegi? Cum adică altă nuanță atunci și altă nuanță acum dacă produsul e același? Nu s-a terminat produsul, nu l-am recumpărat, e același produs.»
+(Același produs, aceeași nuanță 2 Fair, cumpărat o dată, folosit atunci și acum. Întrebarea mea despre nuanță era de prisos.)
