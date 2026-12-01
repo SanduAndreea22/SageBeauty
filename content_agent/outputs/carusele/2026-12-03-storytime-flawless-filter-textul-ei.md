@@ -29,3 +29,10 @@ Uneori nu produsul se schimbă, ci felul în care înveți să-l folosești. �
 «Am înțeles că uneori un produs își arată cu adevărat potențialul abia atunci când tenul este pregătit pentru el. Iar pentru mine, diferența a făcut-o rutina de skincare, nu o altă tehnică de aplicare.»
 
 Cuvintele ei despre cum trebuie lucrat: «Avem o contradicție în poveste, nu o problemă de exprimare minoră. … ultima frază trebuie schimbată. … când există două interpretări posibile ale experienței tale, agentul trebuie să te întrebe, nu să aleagă singur una. Nu vrem o poveste frumoasă, dar incorectă. Vrem povestea ta, spusă frumos.»
+
+---
+
+## Răspunsul ei la întrebarea A/B, 01.12.2026 (noaptea), cuvânt cu cuvânt
+«La inceput nu. Dar il foloseam sun fond de ten si atunci nu vedea niciun glow. Acum imi ofera acel glow incat il pot purta si fara fond de ten.»
+
+(Înseamnă: la început NU îl purta fără fond de ten; îl folosea sub fond de ten și nu se vedea niciun glow. Acum glow-ul se vede, încât îl poate purta și fără fond de ten. Rămâne: produsul l-a folosit în același mod; diferența a venit din skincare-ul compatibil cu tenul.)
