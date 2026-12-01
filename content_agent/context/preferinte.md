@@ -1469,3 +1469,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-12-01 noaptea — «De ce nu avem postare» (Andreea)
 - Întrebare către toți agenții implicați, cuvânt cu cuvânt: `delegari/cereri/2026-12-01-intrebare-ei-de-ce-nu-avem-postare.md`. Trimisă la director-marketing, agent-carusel, verificator-fapte, auditor-copywriting.
+
+## 2026-12-01 noaptea — «Aprob» la propunerile de execuție
+- Andreea a răspuns «Aprob» după mesajul cu propunerile 1, 2, 4 și «aprob» pentru GRESELI 5/15. Citit ca: auditor-reguli scrie textul exact; nimic nu se aplică până nu vede textul exact și aprobă (protocolul din CLAUDE.md).
