@@ -1460,3 +1460,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-12-01 noaptea — Nuanța n-a fost schimbată (Andreea: «Păi și atunci tot nuanța 2 fair era»)
 - Salvat în `outputs/carusele/2026-12-03-storytime-flawless-filter-textul-ei.md`. Și la început era 2 Fair. Slide 4 («Acum folosesc … în nuanța 2 Fair») se poate citi ca schimbare de nuanță; întrebare către ea: se precizează explicit că nuanța e aceeași?
+
+## 2026-12-01 noaptea — Flawless Filter nu înlocuiește fondul de ten + întrebarea ei către agenți
+- Andreea: «Și Flawless Filter nu înlocuiește fondul de ten.» + «De ce agenții care trebuie nu văd logica… Vreau să știu de ce agenții nu-mi dau greșelile și trebuie să le văd eu… Pentru ce v-am făcut? Să corecteze textele.» Salvat în `delegari/cereri/2026-12-01-intrebare-ei-de-ce-nu-vad-logica.md`, trimis cuvânt cu cuvânt la `verificator-fapte` și `auditor-copywriting`.

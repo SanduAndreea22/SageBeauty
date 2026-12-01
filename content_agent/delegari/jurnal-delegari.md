@@ -247,3 +247,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 239 | 01.12 | agent-carusel | revizia 4 Jo 3: fondul de ten nu intră în comparație (scos «sub fond de ten» de la slide 2) | cereri/2026-12-01-agent-carusel-revizia-4-jo3.md |
 | 240 | 01.12 | verificator-fapte | Jo 3 versiunea 4 (verificare completă, coerența poveștii) | cereri/2026-12-01-verificator-fapte-jo3-versiunea-4.md |
 | 241 | 01.12 | auditor-copywriting | Jo 3 versiunea 4 (Partea A orbă + B; contradicții de sens) | cereri/2026-12-01-auditor-copywriting-jo3-versiunea-4.md |
+| 242 | 01.12 | verificator-fapte + auditor-copywriting | întrebarea ei: de ce nu văd logica / contradicția (Flawless Filter nu înlocuiește fondul) | cereri/2026-12-01-intrebare-ei-de-ce-nu-vad-logica.md |

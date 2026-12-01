@@ -51,3 +51,9 @@ Cuvintele ei despre cum trebuie lucrat: «Avem o contradicție în poveste, nu o
 «Păi și atunci tot nuanța 2 fair era»
 
 (Înseamnă: nuanța nu s-a schimbat; și la început folosea 2 Fair. Slide 4 spune «Acum folosesc Flawless Filter, în nuanța 2 Fair.», ceea ce poate fi citit și ca o schimbare de nuanță.)
+
+---
+
+## Încă un fapt de la ea, 01.12.2026, cuvânt cu cuvânt
+«Și Flawless Filter nu înlocuiește fondul de ten.»
+(Coperta spune «Acum îl port în locul fondului de ten»; slide 4 «îl pot purta și fără fond de ten». Întrebarea ei către agenți: `delegari/cereri/2026-12-01-intrebare-ei-de-ce-nu-vad-logica.md`.)
