@@ -1,9 +1,9 @@
-# Ecranele pentru Partea A (orbă): doar textele de publicat, fără note, brief sau fișă de surse
+# [versiunea după reparația unică, 01.12] Ecranele pentru Partea A (orbă): doar textele de publicat, fără note, brief sau fișă de surse
 
 **Slide 1 (copertă):** Flawless Filter m-a dezamăgit. Acum îl port în locul fondului de ten.
 
 **Slide 2:** Charlotte Tilbury Hollywood Flawless Filter nu a fost dragoste la prima utilizare.
-Aveam așteptări, dar nu am înțeles exact ce ar trebui să-mi ofere.
+Aveam așteptări, dar la început nu am înțeles exact ce ar trebui să-mi ofere.
 
 **Slide 3:** Între timp, am început să acord mai multă atenție pregătirii tenului.
 Am descoperit cât de mult contează produsele de skincare și felul în care se așază machiajul peste o piele bine hidratată.
@@ -16,6 +16,6 @@ Am descoperit cât de mult contează produsele de skincare și felul în care se
 
 **Slide 6:** Uneori nu produsul se schimbă, ci felul în care înveți să-l folosești. 💗
 
-**Caption Instagram:** Ce produs ai înțeles abia mai târziu, cum mi s-a întâmplat mie cu Charlotte Tilbury Hollywood Flawless Filter? 💗
+**Caption Instagram:** Ce produs ai învățat să folosești abia mai târziu, cum mi s-a întâmplat mie cu Charlotte Tilbury Hollywood Flawless Filter? 💗
 
-**Caption TikTok:** Ce produs ai înțeles abia mai târziu, cum mi s-a întâmplat mie cu Flawless Filter?
+**Caption TikTok:** Ce produs ai învățat să folosești abia mai târziu, cum mi s-a întâmplat mie cu Flawless Filter?
