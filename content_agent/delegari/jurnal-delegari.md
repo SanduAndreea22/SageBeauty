@@ -237,3 +237,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 229 | 01.12 | agent-carusel | text și livrare Jo 3 pe H3 | cereri/2026-12-01-agent-carusel-text-jo3-storytime.md |
 | 230 | 01.12 | verificator-fapte | Jo 3 Storytime: fapte și fidelitate (text slide-uri + caption-uri) | cereri/2026-12-01-verificator-fapte-jo3-storytime.md |
 | 231 | 01.12 | auditor-copywriting | Jo 3 Storytime: Partea A (orbă) + B | cereri/2026-12-01-auditor-copywriting-jo3-storytime.md |
+| 232 | 01.12 | agent-carusel | reparația unică Jo 3 (după fapte CORECT + auditor DE REPARAT) | cereri/2026-12-01-agent-carusel-reparatie-jo3-storytime.md |
