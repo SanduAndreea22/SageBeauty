@@ -1454,3 +1454,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-12-01 noaptea — Răspunsul ei la întrebarea A/B (prima întrebare după regula «întreabă, nu alege»; Andreea: «La inceput nu. Dar il foloseam sun fond de ten si atunci nu vedea niciun glow. Acum imi ofera acel glow incat il pot purta si fara fond de ten.»)
 - Salvat în `outputs/carusele/2026-12-03-storytime-flawless-filter-textul-ei.md`. Faptul: la început îl purta sub fond de ten și nu vedea glow; acum se vede și îl poate purta fără fond de ten. Se integrează în carusel cu cuvintele ei; textul trece din nou prin ambii verificatori.
+
+## 2026-12-01 noaptea — Clarificarea ei: comparația nu e cu/fără fond de ten (Andreea: «Eu compar ce mă oferea flawless filter. Nu contează că îmi dădeam cu fond de ten sau fără.»)
+- Salvată în `outputs/carusele/2026-12-03-storytime-flawless-filter-textul-ei.md`. Comparația ei: ce îi oferea Flawless Filter la început (niciun glow) față de ce îi oferă acum (glow, încât îl poate purta și fără fond de ten). Fondul de ten nu intră în comparație; mențiunea «sub fond de ten» de la slide 2 se scoate.

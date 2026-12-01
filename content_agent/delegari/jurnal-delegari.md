@@ -244,3 +244,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 236 | 01.12 | agent-carusel | revizia 2 Jo 3: încheierea ei verbatim, slide 4 înapoi la formularea ei | cereri/2026-12-01-agent-carusel-incheierea-ei-jo3.md |
 | 237 | 01.12 | verificator-fapte | Jo 3 versiunea finală (verificare completă, coerența poveștii) | cereri/2026-12-01-verificator-fapte-jo3-versiunea-finala.md |
 | 238 | 01.12 | agent-carusel | revizia 3 Jo 3: faptul ei din răspunsul A/B | cereri/2026-12-01-agent-carusel-raspunsul-ei-ab-jo3.md |
+| 239 | 01.12 | agent-carusel | revizia 4 Jo 3: fondul de ten nu intră în comparație (scos «sub fond de ten» de la slide 2) | cereri/2026-12-01-agent-carusel-revizia-4-jo3.md |

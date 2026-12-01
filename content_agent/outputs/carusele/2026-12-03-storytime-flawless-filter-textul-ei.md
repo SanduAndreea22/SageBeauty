@@ -36,3 +36,11 @@ Cuvintele ei despre cum trebuie lucrat: «Avem o contradicție în poveste, nu o
 «La inceput nu. Dar il foloseam sun fond de ten si atunci nu vedea niciun glow. Acum imi ofera acel glow incat il pot purta si fara fond de ten.»
 
 (Înseamnă: la început NU îl purta fără fond de ten; îl folosea sub fond de ten și nu se vedea niciun glow. Acum glow-ul se vede, încât îl poate purta și fără fond de ten. Rămâne: produsul l-a folosit în același mod; diferența a venit din skincare-ul compatibil cu tenul.)
+
+---
+
+## Clarificările ei, 01.12.2026 (noaptea), cuvânt cu cuvânt
+«Nu acoperea atunci niciun glow ca nu se vedea niciun Glow»
+«Da, eu nu compar glow-ul cu flawless filter cu fond de ten versus glow-ul cu flawless filter fără fond de ten. Eu compar ce mă oferea flawless filter. Nu contează că îmi dădeam cu fond de ten sau fără. Eu compar flawless filter aplicat inițial, că îmi dădeam eu după cu fond de ten, asta n-are legătură.»
+
+(Înseamnă: comparația ei e între ce îi oferea Flawless Filter la început (nu îi dădea glow) și ce îi oferă acum (glow). Dacă purta sau nu fond de ten nu are legătură cu comparația.)
