@@ -41,21 +41,18 @@ Din 24.11 (sursă secundară): ironia schimbării (de la nemulțumire la glow î
 ### Material vechi (24.11), păstrat doar pentru istoric
 «Vreau un Storytime amuzant despre evoluția preferințelor mele de makeup. La început eram dezamăgită de Charlotte Tilbury Hollywood Flawless Filter, pentru că simțeam că nu-mi oferă glow-ul pe care îl așteptam. Între timp, am ajuns să prefer efectul luminos al produselor precum Flawless Filter sau highlighterul Milk chiar și în locul fondului de ten. Vreau să surprind ironia acestei schimbări: de la nemulțumirea față de un produs până la momentul în care ajung să prefer glow-ul în locul acoperirii.»
 Trei elemente, atât: (1) dezamăgire inițială: nu-i dădea glow-ul așteptat; (2) acum preferă efectul luminos (Flawless Filter sau highlighterul Milk) chiar și în locul fondului de ten; (3) ironia: de la nemulțumire la a prefera glow-ul în locul acoperirii. Tonul cerut de ea: amuzant.
-**Nu intră:** cât timp a durat schimbarea, când a început să-l poarte, cum îl aplică, în ce zile, ce nuanță, dacă a renunțat la fond cu totul, ce a simțit exact, ce au zis alții, prețul (nu apare nicăieri). Fondul de ten nu e criticat, nu e «mai prost»: ea preferă efectul luminos în locul lui.
+**Nu intră:** cât timp a durat schimbarea, când a început să-l poarte, ce nuanță în afară de cea spusă de ea, ce au zis alții, prețul (nu apare nicăieri). Fondul de ten nu e criticat, nu e «mai prost»: ea preferă efectul luminos în locul lui.
 
-### Experiențe propuse (opțional; fără ele povestea merge)
-Dacă executantul are nevoie de umor sau de un moment concret, poate PROPUNE maximum aceste două, marcate `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`; orchestratorul o întreabă înainte de verificatori; fără «da» nu intră:
-- `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` «Fondul de ten a ajuns să stea mai des pe raft.»
-- `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` «Dacă mi-ar fi spus cineva atunci că o să-l port în locul fondului, nu l-aș fi crezut.»
-Fără cifre, perioade sau zile; fără alte experiențe noi. Executantul poate propune altele, în aceleași limite (RC §1).
+### Experiențe propuse (opțional; textul ei are deja material suficient)
+Nu e nevoie de nicio experiență propusă. Dacă executantul totuși simte nevoia (umor, un moment), poate PROPUNE maximum 2, marcate `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`; orchestratorul o întreabă înainte de verificatori; fără «da» nu intră. Fără cifre, perioade, zile, produse sau afirmații despre produs (RC §1). Exemplu de nivel acceptabil: `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]` «Dacă mi-ar fi spus cineva atunci că o să-l port în locul fondului, nu l-aș fi crezut.»
 
 ## Termeni ai ei
-«Charlotte Tilbury Hollywood Flawless Filter» (prima dată), apoi «Flawless Filter»; «highlighterul Milk» (exact așa, fără marcă sau nume completat de noi); «fond de ten»; «glow»; «efectul luminos»; «acoperire».
-**Fără cuvânt de categorie pentru Flawless Filter** (nu «fond», «primer», «iluminator», «booster» etc.): ea nu i-a dat unul în aceste note; un cuvânt pus de agent e defect (`REGULI-COMUNE.md` §5). Se numește produsul, nu categoria.
-Nuanța nu se citește în poză: nu apare.
+«Charlotte Tilbury Hollywood Flawless Filter» (prima dată), apoi «Flawless Filter»; «nuanța 2 Fair» (din textul ei, 01.12); «fond de ten»; «glow»; «skincare»; «piele bine hidratată»; «pregătirea tenului»; «acoperire»; «luminozitate»; «aspect luminos, proaspăt»; «pielea încă arată ca pielea»; «dragoste la prima utilizare».
+**Fără cuvânt de categorie pentru Flawless Filter** (nu «fond», «primer», «iluminator», «booster» etc.): ea nu i-a dat unul; un cuvânt pus de agent e defect (`REGULI-COMUNE.md` §5). Se numește produsul, nu categoria. «Fond de ten» rămâne doar pentru ce NU mai folosește.
+Nuanța «2 Fair» apare în text (spusă de ea), dar **nu se citește pe flaconul din poză** și nu se scrie pe imagine ca etichetă: promptul cere «pe flacon nu apare niciun alt cod, număr sau text în afara celor din fotografie».
 
 ## Mesaj principal
-Un produs care m-a dezamăgit la început a ajuns să-mi placă mai mult decât fondul de ten, pentru glow.
+Un produs care nu a fost dragoste la prima utilizare ajunge să-l port în locul fondului de ten, când am învățat să-l folosesc (și să-mi pregătesc tenul), pentru că nu mai caut neapărat acoperire. (Mesajul ei final: «nu produsul se schimbă, ci felul în care înveți să-l folosești».)
 
 ## Ce produce
 Rol: poveste în care cititoarea se recunoaște (părerea despre un produs se poate schimba). Un singur pas de urmat, doar prin întrebarea de final: să răspundă (alegere simplă). Fără «salvează», «urmărește» sau link peste ea.
@@ -74,27 +71,29 @@ Ultimele 7 din plan/log: lip oil/gloss/balm 27.11; Studio 1 Dr. PAWPAW 24.11; Lu
 **Confesiv** (recunoaște ceva neașteptat din experiența ei, `tone_of_voice.md`) sau **Pattern interrupt** legat direct de mesaj. Diferit de ultimele 2 din log: lip oil 27.11 = Identificare; pentru Studio 1 (24.11) tipul nu apare în rezumatul din log pe care l-am citit [LIPSĂ, nu am verificat coperta lui]. **Nu Transformare** (cere înainte/după real vizual; aici e o schimbare de preferință, nu un rezultat). Hook-ul e adevărat și livrat în conținut: nu promite un secret pe care povestea nu-l dă. Executantul propune minimum 5 variante (nu toate cu «Cum să»), eu aleg una și dau avizul înainte de scris. Una, cel mult două propoziții scurte; titlu pe situație recunoscută («direcția și așa», 28.11).
 
 ## Întrebarea de final
-**Locul: ultimul slide.** Motiv: povestea are un punch (ironia) și întrebarea pusă după el invită la răspuns fără să strice hook-ul de pe copertă; 0 comentarii la 11 din 12 postări (raport 22.11), deci întrebarea trebuie să fie ușor de răspuns: alegere simplă, specifică situației (ex. glow sau acoperire), nu «ce părere aveți?». Nu pe copertă (acolo e povestea), nu în caption (caption-ul nu repetă ce e pe imagini). Formularea o scrie executantul.
+**Locul: prima linie (singura propoziție) a caption-ului, NU pe ultimul slide** (schimbat față de prima ciornă, după textul ei din 01.12). Motiv: încheierea ei («Uneori nu produsul se schimbă, ci felul în care înveți să-l folosești») e payoff-ul poveștii și rămâne ultimul slide, fără întrebare peste ea; caption-ul de o singură propoziție nu poate repeta slide-urile, deci e locul firesc pentru întrebare (TikTok: intră în cele 1–2 propoziții). 0 comentarii la 11 din 12 postări (raport 22.11) → întrebare ușor de răspuns, specifică, legată de poveste (ex. un produs la care ai renunțat prea repede sau pe care l-ai înțeles mai târziu); nu «ce părere aveți?». Formularea o scrie executantul.
 
 ## Număr de slide-uri
-**5.** Un slide există doar dacă spune ceva, iar materialul ei are trei elemente: 1 copertă (hook; ea + produsul în mână) · 2 dezamăgirea (ce așteptam și ce n-am primit; doar din cuvintele ei) · 3 re-hook prin contrast: schimbarea («acum îl port în locul fondului») · 4 «efectul luminos în locul acoperirii», ironia, cu highlighterul Milk doar dacă vine poza (altfel vezi mai jos) · 5 încheiere + întrebarea. Dacă executantul constată că 4 și 3 spun același lucru, scade la 4 (și spune de ce în fișier); nu umple cu informație inventată.
-Retenție: slide 2 dă deja o dezamăgire clară și amuzantă, înțeleasă singură; motivul de swipe e ironia (ce s-a întâmplat între 2 și 3), livrată în conținut, nu anunțată pe imagine (GRESELI 10).
+**6** (textul ei are 5 elemente + copertă; un slide există doar dacă spune ceva): 1 copertă (hook; ea + produsul în mână) · 2 «nu a fost dragoste la prima utilizare» + așteptările, n-am înțeles ce să-mi ofere · 3 pregătirea tenului: atenția la skincare, piele hidratată, cum se așază machiajul (re-hook prin contrast: schimbarea vine din altă parte decât produsul) · 4 acum: Flawless Filter 2 Fair fără fond de ten, pe frunte, obraji și bărbie · 5 «nu mai caut neapărat acoperire», aspect luminos, proaspăt, pielea arată ca pielea · 6 încheierea ei. Dacă 4 și 5 se contopesc natural, scade la 5 (cu motiv în fișier); nu umple cu informație inventată.
+Retenție: slide 2 se înțelege singur (o dezamăgire clară, recunoscută de cine a cumpărat ceva care n-a mers); motivul de swipe e ironia și răspunsul «ce s-a schimbat?» (slide 3), livrat în conținut, nu anunțat pe imagine (GRESELI 10).
 
 ## Imagine — ce trebuie să se vadă (prompturile le scrie executantul, după `reguli_imagini.md`; ea le generează)
 Direcție: rubrica 01 = «fotografie cinematică, atmosferă, storytelling» (`abordare-noua/03`); paletă flexibilă, accent teracotă/cald; același fundal/aceeași suprafață pe tot setul (§2C); compoziție diferită pe fiecare slide; format 4:5; textul pe treimea liniștită, litere mari; fără prețuri pe imagine. Realism (pori, textură), nu aspect airbrushed.
 Cerut de ea («și așa», 28.11): **fața ei și produsul în cadru**, imagini generate din prompt cu poza ei de referință; produse REALE cu poza reală ca referință; **fără obiecte generice**.
 - Slide 1: ea, expresie amuzată/ironică, ține Flawless Filter în mână (eticheta «Hollywood Flawless Filter» lizibilă).
-- Slide 2: ea, expresie ușor dezamăgită, cu Flawless Filter (în mână sau la aplicare).
-- Slide 3: aplicare: prim-plan pe obraz/pomet, mâna cu produsul (cinci degete bine formate pe fiecare mână).
-- Slide 4: față cu efect luminos, fără alt produs în cadru care n-are poză (nu apare fond de ten generic și nici flacon de highlighter inventat).
-- Slide 5: ea, expresie de «ce să-i faci», produsul în cadru, spațiu liber pentru întrebare.
+- Slide 2: ea, expresie ușor nedumerită/dezamăgită, cu Flawless Filter în mână.
+- Slide 3 (pregătirea tenului): prim-plan pe piele hidratată, luminoasă, mână care atinge obrazul; **fără niciun produs de skincare în cadru** (vezi mai jos de ce) și fără obiecte generice.
+- Slide 4: aplicare cu Flawless Filter pe frunte/obraz/bărbie (prim-plan, mâna cu produsul; cinci degete bine formate pe fiecare mână); fără fond de ten în cadru.
+- Slide 5: față cu aspect luminos, proaspăt, pielea cu textură reală; produsul în cadru sau doar fața, după compoziție.
+- Slide 6: ea, expresie liniștită, produsul în cadru, spațiu liber pentru frază.
 Imaginile cu glow sunt stil/atmosferă, nu dovadă, nu «rezultat măsurat» și nu înainte/după (`reguli_imagini.md` §1; textul nu le prezintă ca rezultat real). Blocul de fidelitate a feței (`identitate_vizuala.md`, o singură femeie): trăsături fidele, machiajul/expresia/unghiul pot varia. Haine: verificate în `haine_folosite.md` de executant.
 
 ### Ce poze există și ce lipsește
 - **Flawless Filter:** EXISTĂ, dar ca poză de grup: `2026-11-15-noile-iubiri-02.jpg` (am văzut-o): flaconul cu capac auriu, dreapta-sus în grup, eticheta «Hollywood Flawless Filter» se citește; nuanța nu. `-01` și `-03` nu le-am deschis. Poza are mult în jur (rhode, Rare Beauty, Dior, YSL, Merit): promptul trebuie să ceară clar DOAR acest produs, fără celelalte (risc de fidelitate; `verificator-imagini` verifică mărit numele de pe flacon). Notă: `produse_incercate.md` rd. 460 îl numește «tub cu capac auriu»; în poză se vede un flacon: nu folosim niciun cuvânt de ambalaj în text, doar numele.
 - **Fața ei:** `andreea-referinta-fata.jpg` există.
-- **Highlighterul Milk: NU există poză și nici nume exact al produsului/nuanței în repo** [LIPSĂ; am căutat în `knowledge/`, log, preferinte, STARE]. Decizia de la ea (opțional): poza + numele exact. **Fără poză: Milk apare doar în text, pe slide-ul 4 (imagine cu fața, fără flacon), sau se scoate; nu se generează niciun highlighter.** Fără poză, povestea stă întreagă pe Flawless Filter (ea a scris «sau»).
-- Poză solo a Flawless Filter (opțional, de la ea): ar reduce riscul de fidelitate din poza de grup; nu e condiție.
+- **Nuanța «2 Fair»: NU există poză care să o arate** [LIPSĂ; căutat în `knowledge/poze/` (lista completă), `produse_incercate.md` (rd. 130, 136, 261–262, 460: «nuanța nu se citește») și log; singurele «2 Fair» din repo sunt la fondul Rare Beauty, «2 Fair Warm», alt produs]. Nuanța vine doar din textul ei. Flaconul din `-02` e referința; nu se scrie nicio nuanță pe flacon în imagine. Opțional, de la ea: o poză a flaconului (solo) cu eticheta nuanței lizibilă, ca să putem verifica ce apare.
+- **Produse de skincare pentru imagini: NU folosim.** Ea nu a numit niciun produs de skincare în text («produsele de skincare» în general). Singura poză de skincare cu mai multe produse e `skincare-yenges-skincyclopedia-skinsorbet.jpg` (Yenges, Skincyclopedia, Skin Sorbet), la care părerea ei e «nu e ceva, nu simt vreo diferență» (`produse_incercate.md`): ar contrazice povestea și ar atribui produselor un rol de «pregătire a tenului» pe care ea nu l-a spus. Alte poze de skincare (Avant eye cream, Avant SPF50, Supergoop Glowscreen) sunt pagini de produs/alt rol, fără legătură spusă de ea cu «pregătirea tenului». Slide 3 se face cu piele/față, fără produs. Dacă vrea ea să apară un produs anume, îl numește (decizie a ei; nu îl propunem noi: produsele nu se inventează).
+- **Highlighterul Milk:** scos din carusel (nu e în textul din 01.12).
 
 ## Platforme
 Instagram (carusel, caption o singură propoziție care NU repetă coperta sau slide-urile; max 5 hashtag-uri; 2–3 emoji) + TikTok photo mode (titlu scurt, DIFERIT de copertă; caption 1–2 propoziții; max 5 hashtag-uri; melodie propusă `[DE APROBAT]`: titlu + artist, o verifică ea în aplicație). Fără mențiune AI; fără prețuri; fără invitație PR.
@@ -103,18 +102,19 @@ Instagram (carusel, caption o singură propoziție care NU repetă coperta sau s
 Ton de reclamă; «glow up», «self-care» fără conținut; «cel mai bun», laude vagi; concluzii despre fond de ten ca produs; sfaturi; trăiri neexprimate; ton de lecție. Sunet de prietenă care povestește, cu umor natural (nu glume forțate).
 
 ## Realist: ce poate fi gata până Jo 3
-Azi e Ma 01.12 seara: «mâine» = Mi 2, iar Jo 3 e poimâine.
-- **Fezabil până Mi 2 seara (doar text):** hook-uri (min. 5) → aviz → text → întrebarea de aprobare pentru cele 2 experiențe propuse (dacă se folosesc) → `verificator-fapte` → `auditor-copywriting` → prompturile de imagine. Fiecare pas pe rând, o trecere + o reverificare; dacă un verificator pică de două ori = BLOCANT/arbitru, deci data e riscată de lanț, nu de scris.
-- **Jo 3 (ziua postării): ea generează 5 imagini (conversație nouă pe imagine, cu poza feței și a produsului), apoi `verificator-imagini` mărit pe text și pe flacon.** Dacă toate iau verdictul din prima, postarea Jo 3 seara e posibilă; o singură refacere (litere cu diacritice, flacon greșit) o împinge după Jo 3.
-- **Concluzie:** textul poate fi gata Jo 3 (cu rezervă: nicio picare dublă); **lanțul COMPLET (cu imaginile ei generate și verificate) nu îl pot garanta pentru Jo 3 dimineața; postarea Jo 3 seara e posibilă doar fără refaceri. Data sigură propusă: Vi 4** (în plan e liberă; o mutare cere aprobarea ei, nu o fac eu). Dacă Jo 3 seara nu iese, Vi 4 = aceeași postare, citiri 24h Sa 5, 48h Du 6.
+Azi e Ma 01.12 seara; mâine = Mi 2; Jo 3 e poimâine (corectat de orchestrator: cererea scria «mâine»). Ai deci seara de azi și toată ziua de Mi 2 pentru lanț.
+- **Mi 2 (toată ziua):** hook-uri (min. 5, `agent-carusel`) → aviz de hook (eu) → text → întrebarea de aprobare, doar dacă se propune vreo experiență → `verificator-fapte` → `auditor-copywriting` → prompturile de imagine și lista de litere. Pași pe rând, o trecere + o reverificare pe agent; un verificator care pică de două ori = arbitru/BLOCANT (singurul risc real de timp al textului, nu scrisul).
+- **Mi 2 seara sau Jo 3 dimineața:** ea generează cele 6 imagini (conversație nouă pe imagine, cu poza feței și a flaconului), apoi `verificator-imagini` mărit pe text și pe flacon, iar la nevoie retuș de literă.
+- **Jo 3 seara: postarea.**
+- **Evaluare:** lanțul COMPLET încape până Jo 3 seara dacă (a) textul trece verificatorii fără a doua picare pe Mi 2, (b) ea generează imaginile Mi 2 seara sau Jo 3 dimineața și (c) imaginile trec la `verificator-imagini` fără refacere mare (flacon greșit, cuvinte lipsă; o literă se retușează). Fezabil, dar fără rezervă mare: fiecare picare dublă sau refacere de imagine mută postarea. **Fallback: Vi 4** (liber în plan; mutarea cere aprobarea ei, nu o fac eu); citiri atunci 24h Sa 5, 48h Du 6. Nu pot garanta Jo 3, pot spune că e realist.
 
 ## Ce depinde de Andreea (listat separat, prin orchestrator, o singură dată)
 1. Pragurile experimentului (≥3 salvări ȘI ≥2 distribuiri ȘI ≥7 s/viz.): aprobă sau schimbă.
-2. «Da/nu» la cele 2 experiențe propuse (sau la altele propuse de executant), înainte de verificatori.
-3. Highlighterul Milk: poza + numele exact (opțional; altfel doar Flawless Filter și Milk, la nevoie, doar în text).
-4. Poză solo a Flawless Filter (opțional).
-5. Generarea celor 5 imagini + decizia la scrisul mic și, la nevoie, la retuș/refacere.
-6. Ziua și ora postării (Jo 3 seara sau Vi 4) și sunetul TikTok.
+2. «Da/nu» la experiențele propuse, DOAR dacă executantul propune vreuna (nu e nevoie de ele).
+3. Confirmare scurtă: textul ei din 01.12 înlocuiește ideea din 24.11, deci Milk iese (e deja scos din brief).
+4. Opțional: poză solo a flaconului Flawless Filter cu nuanța lizibilă; dacă vrea un produs de skincare în slide 3, îl numește ea.
+5. Generarea celor 6 imagini + decizia la scrisul mic și, la nevoie, la retuș/refacere.
+6. Imaginile: generate Mi 2 seara sau Jo 3 dimineața (altfel Jo 3 seara nu se ține). Ziua și ora postării (Jo 3 seara sau Vi 4) și sunetul TikTok.
 7. Citirile 24h/48h (TikTok + Instagram) de la ora postării.
 
 ## Reguli verificate (director)
@@ -125,5 +125,7 @@ Citit integral: fișa; GRESELI; `abordare-noua/00`–`06`; REGULI-COMUNE; `direc
 Parțial: `outputs/log.md` (rd. 195–237 + căutări țintite, nu rd. 23–194); `idei_in_asteptare.md` (rd. 270–284); `produse_incercate.md`, `preferinte.md`, `STARE.md` (doar rezultate de căutare pentru «Flawless»/«Milk»); `instagram_carousel_prompt.md` (rd. 1–40); poze: doar `noile-iubiri-02` deschisă.
 Necitit: `abordare-noua/07`, `08`; `plan_continut.md`; `outputs/rapoarte/` și ultimul `retro/` (nu cer pentru brief); `unelte.md`, `orchestrator.md`; `-01`, `-03` ale pozei de grup; `haine_folosite.md`.
 NEVERIFICAT: tipul de hook al lui Studio 1; dacă Flawless Filter e cumpărat sau primit; marca și numele exact al «highlighterului Milk»; ora reală a postării.
+
+**Actualizare 01.12 (completare a orchestratorului: textul ei):** brief-ul include acum textul ei ca sursă principală (EXPERIENȚĂ); schimbate: povestea, termenii (+ «2 Fair», − Milk), 6 slide-uri, locul întrebării (caption), imaginile, lista «de la ea». Citit în plus: `outputs/carusele/2026-12-03-storytime-flawless-filter-textul-ei.md` (integral) și lista `knowledge/poze/` (nume; deschisă doar `noile-iubiri-02`).
 
 **Pasul următor (propunere unică):** dau brief-ul lui `agent-carusel`, ca să propună cele 5+ variante de hook pentru avizul meu?

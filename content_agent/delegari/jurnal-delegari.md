@@ -232,3 +232,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 224 | 01.12 | director-marketing | plan nou ciornă 2–8.12 | cereri/2026-12-01-director-plan-nou-2-8-decembrie.md |
 | 225 | 01.12 | director-marketing | postare Moș Nicolae pe 6.12 în loc de Sa 5 | cereri/2026-12-01-director-postare-mos-nicolae-6-decembrie.md |
 | 226 | 01.12 | director-marketing | brief Jo 3 Storytime Flawless Filter (plan 2–8.12 aprobat) | cereri/2026-12-01-director-brief-jo3-storytime.md |
+| 227 | 01.12 | agent-carusel | hook-uri Jo 3 Storytime Flawless Filter (Pasul 1) | cereri/2026-12-01-agent-carusel-hook-uri-jo3-storytime.md |
