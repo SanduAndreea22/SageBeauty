@@ -53,6 +53,30 @@ Varianta cea mai apropiată de vocea ei vorbită («Recunosc,»). Neutră ca H2,
 ## Recomandarea mea
 **H3**, apoi **H4** ca alternativă. Motiv: H3 e două propoziții scurte, se înțelege în sub 2 secunde, are ironia care e punctul poveștii (de la dezamăgire la «în locul fondului»), iese din cuvintele ei și nu strică încheierea ei; tip Confesiv, diferit de Identificare (27.11). Notă de execuție, fără să afecteze alegerea: numele întreg «Charlotte Tilbury Hollywood Flawless Filter» apare prima dată pe slide 2 (și eticheta lizibilă pe flacon, pe copertă), iar pe copertă rămâne «Flawless Filter».
 
+## ALEGEREA HOOK-ULUI (director-marketing, 01.12.2026)
+
+**Ales: H3 — «Flawless Filter m-a dezamăgit. Acum îl port în locul fondului de ten.»** Aviz DA pentru hook și idee (ideea se potrivește itemului Jo 3 din planul 2–8.12 și brieful: rubrica 01, EXPERIENȚĂ, scop brand).
+
+**De ce H3**
+1. **Tip: Confesiv** (recunoaște ceva neașteptat din experiența ei; permis la EXPERIENȚĂ). Diferit de ultimele 2 din log: lip oil 27.11 = Identificare; Studio 1 24.11 are titlul «Noiembrie a șters toată culoarea din zi» (afirmație poetică, nu confesiune). [LIPSA] tipul notat al lui Studio 1 nu e în log; compar doar pe titlu.
+2. **Două propoziții scurte, se înțelege fără context și numește produsul.** Cititoarea din brief (a cumpărat ceva care n-a mers) se recunoaște în prima propoziție; a doua dă ironia cerută de ea (24.11, «ironia schimbării»). Întrebarea care ține swipe-ul rămâne deschisă: «ce s-a schimbat?» (răspunsul vine la slide 3, nu e anunțat pe imagine, GRESELI 10).
+3. **Iese din cuvintele ei:** «dezamăgită» și «glow în locul fondului» sunt din titlul ei; «nu a fost dragoste la prima utilizare» rămâne pentru slide 2 (acolo nu se repetă «m-a dezamăgit», ca slide-ul să aducă ceva).
+4. **Nu strică payoff-ul:** încheierea ei («nu produsul se schimbă, ci felul în care înveți să-l folosești») rămâne neatinsă pe ultimul slide.
+
+**De ce nu celelalte**
+- **H4** («Nu s-a schimbat. Eu da.»): spune concluzia ei înainte de poveste, deci slide 6 devine redundant, și pierde ironia dezamăgire → «în locul fondului», care e ideea ei. Fără contextul poveștii, cititoarea nu știe ce produs sau ce schimbare.
+- **H6** («Nu mai caut neapărat acoperire. Caut glow.»): fără produs și fără poveste, mai mult opinie; «Caut glow» e rezumatul agentului, nu al ei; nu se leagă de «storytime».
+- **H1** e arcul întreg (nu lasă nimic de aflat); **H2/H7** sunt corecte, dar fără ironie, curiozitate mică; **H5** e Identificare (tip folosit pe 27.11), mai puțin neașteptat.
+
+**Ce spune și ce NU spune peste textul ei (condiții pentru execuție)**
+- «m-a dezamăgit» = titlul ei («dezamăgită»); nu se adaugă motiv, perioadă sau intensitate.
+- «Acum îl port în locul fondului de ten» e formularea din titlul ei; **nu spune «nu mai port deloc fond»** și nu critică fondul de ten. Slide 4 rămâne la ce a spus ea: fără fond de ten, pe frunte, obraji și bărbie. Dacă auditorul găsește «în locul fondului» prea larg față de slide 4, se reformulează hook-ul (nu se adaugă sens pe slide).
+- Numele întreg «Charlotte Tilbury Hollywood Flawless Filter» apare prima dată pe slide 2; pe copertă rămâne «Flawless Filter» (cum propune executantul). Fără cuvânt de categorie pentru produs.
+- Titlul TikTok: formulare diferită de copertă (GRESELI 22); întrebarea rămâne în caption, conform brieful.
+- Nerepetare: ideea (preferința care se schimbă) nu apare în «Sfaturi/idei spuse» din ultimele 7; Kylie 20.11 e adiacent, nu repetare (declarat de executant, verificat de mine pe câmpul din log).
+
+Reguli verificate (director, doar pe acest pas): tip hook ≠ ultimele 2 ✓ · fără cuvânt de categorie ✓ · fără cifre/perioade/trăiri adăugate ✓ · nerepetare ✓ · permis la EXPERIENȚĂ ✓ · nu am scris text pentru slide-uri ✓. Citit: cererea, acest fișier, brieful, `tone_of_voice.md` («Hook-uri»), GRESELI integral, `log.md` (rd. 1–60 și 206–221; rândul Studio 1 doar prin titlu). NU citit în acest pas: restul listei fișei (profil, abordare-noua, rapoarte, retro etc.), deja citite la brief. NEVERIFICAT: tipul hook-ului pe Studio 1; verificarea finală aparține lui `auditor-copywriting`.
+
 ## Pasul următor
 Aștept alegerea hook-ului și avizul directorului. După aviz: argumentul în 3 propoziții + «Test argument», textul pe 6 slide-uri, art direction, prompturile cu «Încarci», literele de confirmat, caption (o propoziție cu întrebarea, prima linie), TikTok, alt text.
 
