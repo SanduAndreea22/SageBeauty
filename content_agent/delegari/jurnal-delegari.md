@@ -253,3 +253,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 245 | 01.12 | verificator-fapte | Jo 3 versiunea 5 (reverificare pe perechi, tot textul) | cereri/2026-12-01-verificator-fapte-jo3-versiunea-5.md |
 | 246 | 01.12 | auditor-copywriting | Jo 3 versiunea 5 (tot textul, test pe perechi) | cereri/2026-12-01-auditor-copywriting-jo3-versiunea-5.md |
 | 247 | 01.12 | arbitru | Jo 3: a doua picare pe nuanța slide 4 (formulare) | cereri/2026-12-01-arbitru-jo3-nuanta-slide4.md |
+| 248 | 01.12 | agent-carusel | aplică decizia arbitru: nuanța slide 4 | cereri/2026-12-01-agent-carusel-decizia-arbitru-jo3.md |
