@@ -231,3 +231,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 223 | 27.11 | toți agenții (14) | ce postează Andreea mâine (Sa 28.11) | cereri/2026-11-27-toti-agentii-ce-postez-maine.md |
 | 224 | 01.12 | director-marketing | plan nou ciornă 2–8.12 | cereri/2026-12-01-director-plan-nou-2-8-decembrie.md |
 | 225 | 01.12 | director-marketing | postare Moș Nicolae pe 6.12 în loc de Sa 5 | cereri/2026-12-01-director-postare-mos-nicolae-6-decembrie.md |
+| 226 | 01.12 | director-marketing | brief Jo 3 Storytime Flawless Filter (plan 2–8.12 aprobat) | cereri/2026-12-01-director-brief-jo3-storytime.md |
