@@ -23,3 +23,10 @@
 - Ce a verificat: slide 1–6, caption IG, caption TikTok față de textul ei; cauza (skincare) și comparația (început față de acum) coerente. Testul copertă față de slide 4 ca pereche nu l-a făcut.
 - De ce a ieșit ca întrebare minoră: (1) a verificat sursa frazei (titlul ei «glow în locul fondului»), nu adevărul ei; (2) a văzut discordanța în două rapoarte și a clasat-o ca observație; argumentul «nu e greșit pe niciuna dintre variante» era greșit, varianta «îl poartă efectiv în locul fondului» nu era posibilă; (3) a aplicat «fidelitate = ideea, nu cuvintele» doar tolerant: înlocuire ≠ posibilitate.
 - Reguli aplicate pe jumătate sau omise: 2.4 (coerența între texte, verificată pe cauză și comparație, nu pe «fond de ten» copertă/slide 4), F2(1) și F2(3) (nu aplicate la copertă), 2.3 (coperta nu a fost pusă lângă răspunsul A/B), regula 8 și GRESELI 24 (la două citiri posibile trebuia NEVERIFICAT, a pus «întrebare minoră» fără efect pe verdict).
+
+## Partea 4 — reverificare v5 (01.12, după reparația unică; salvat de orchestrator din răspunsul agentului)
+- Fapte: CORECT. Fidelitate: FIDEL. Defecte: niciunul. BLOCANT: niciunul. Întrebări noi pentru Andreea: niciuna. Limită: «2 Fair» doar de la ea.
+- Test pe perechi ✓: copertă↔slide 4 (fond de ten, «pot», fără «în locul»), copertă↔slide 6, slide 2↔slide 4 (comparația fără fond), nuanța («Tot în nuanța 2 Fair» = aceeași), cauza (o singură: skincare), slide 4↔slide 6 (tehnica).
+- Fidelitate FIDEL pe toate slide-urile și caption-urile; sursele pe rânduri din `…-textul-ei.md`.
+- Observații (nu defecte): «un glow atât de vizibil» adăugat pentru corelativul lui «încât» (intensificare subiectivă legată de «niciun glow»); «te-a cucerit mai târziu» mai tare decât «îmi place aspectul…» (alternativă mai apropiată: «ți-a plăcut mai târziu»); «Tot» la slide 4 nu are un «înainte» scris pe slide 2 (pentru auditor); «produs de machiaj» termen larg sprijinit pe «Machiaj 1» rd. 130; #GlowSkin generic; sunetul Golden Hour [DE APROBAT].
+- În afara scopului: notele istorice din fișierul de conținut (hook H3, alegerea directorului, «Test argument» rd. 167) încă citează «în locul fondului»; pot induce în eroare.
