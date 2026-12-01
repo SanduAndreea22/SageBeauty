@@ -166,37 +166,38 @@ Notă pentru emoji: dacă 💗 de la slide 6 nu se randează curat, decide Andre
 - «Îmi oferă un glow atât de vizibil» (slide 4) ← slide 2 («Atunci nu se vedea niciun glow»): același produs și aceeași nuanță («Tot în nuanța 2 Fair»), glow-ul lipsea la început și se vede acum; fondul de ten nu e în comparație.
 - «Nu mai caut neapărat acoperire» (slide 5) ← slide 4: îl port acolo unde vreau luminozitate, nu peste tot.
 - «Un produs își arată potențialul abia când tenul e pregătit; diferența a făcut-o rutina de skincare, nu o altă tehnică de aplicare» (slide 6) ← slide 3 (atenție pregătirii tenului, produse de skincare compatibile cu tenul meu) + slide 2 (dezamăgirea de la început). Concluzia e a ei, cuvânt cu cuvânt. Slide 2 nu descrie cum îl aplica; slide 6 spune că diferența nu a fost tehnica de aplicare, iar cele două nu se contrazic (nicio schimbare de aplicare nu e spusă în slide-urile 2–4).
-Test coperta + ultimul slide: coperta promite «dezamăgit → acum îl port în locul fondului»; slide 6 dă explicația (tenul pregătit, rutina de skincare, nu altă tehnică); se înțeleg singure și promit același lucru. Răspunsul la întrebarea de pe copertă («ce s-a schimbat?») vine în conținut (slide 3), nu e anunțat pe imagine (GRESELI 10).
+Cauza (E4): un singur răspuns pe tot textul; produsul e același și nuanța e aceeași (slide 4, «Tot în nuanța 2 Fair»), tehnica e exclusă (slide 6), rămâne skincare-ul compatibil cu tenul (slide 3, 6). «Nu am înțeles exact ce ar trebui să-mi ofere» (slide 2, cuvintele ei) spune ce simțea atunci, nu o cauză a lipsei glow-ului; nu se adaugă nimic.
+Test coperta + ultimul slide: coperta promite «dezamăgit → acum îl pot purta și fără fond de ten»; slide 6 dă explicația (tenul pregătit, rutina de skincare, nu altă tehnică); se înțeleg singure și promit același lucru. Răspunsul la întrebarea de pe copertă («ce s-a schimbat?») vine în conținut (slide 3), nu e anunțat pe imagine (GRESELI 10).
 Re-hook la mijloc: slide 3, prin contrast (schimbarea vine din altă parte decât produsul).
 
 ## CAPTION IG (o singură frază; întrebarea = prima și singura frază, conform brief)
-Ce produs de machiaj nu te-a convins la început, dar te-a convins după ce ți-ai potrivit skincare-ul cu tenul, cum mi s-a întâmplat mie cu Charlotte Tilbury Hollywood Flawless Filter? 💗
+Ce produs de machiaj nu te-a convins la început, dar te-a cucerit mai târziu, cum mi s-a întâmplat mie cu Charlotte Tilbury Hollywood Flawless Filter? 💗
 HASHTAG-URI IG (5): #CharlotteTilbury #FlawlessFilter #MakeupRomania #BeautyRomania #GlowSkin
 Prima frază din caption: conține numele produsului și al mărcii («Charlotte Tilbury Hollywood Flawless Filter»), din faptele ei; întrebarea e specifică poveștii, ușor de răspuns (alegere de experiență, nu «ce părere aveți?»).
 Fraza de trimitere: nu (o singură acțiune: răspunsul la întrebare).
-Caption-ul nu repetă coperta și nu rezumă slide-urile (numele produsului e singura legătură; el nu e fraza copertei).
+Caption-ul nu repetă coperta și nu rezumă slide-urile (numele produsului e singura legătură; el nu e fraza copertei; revizia 5: scoasă clauza cu skincare-ul, care rezuma concluzia slide-urilor 3 și 6, și dublarea «te-a convins»).
 Alt text (câte unul pe imagine; fără mențiune AI, fără preț):
-1. Andreea, de la piept în sus, cu o sprânceană ridicată și un zâmbet amuzat, ține lângă bărbie flaconul Charlotte Tilbury Hollywood Flawless Filter pe un perete ivory, cu textul «Flawless Filter m-a dezamăgit. Acum îl port în locul fondului de ten.»
+1. Andreea, de la piept în sus, cu o sprânceană ridicată și un zâmbet amuzat, ține lângă bărbie flaconul Charlotte Tilbury Hollywood Flawless Filter pe un perete ivory, cu textul «Flawless Filter m-a dezamăgit. Acum îl pot purta și fără fond de ten.»
 2. Un flacon Charlotte Tilbury Hollywood Flawless Filter ținut în prim-plan, iar în fundal Andreea îl privește nedumerită; textul spune că nu a fost dragoste la prima utilizare, că nu a înțeles ce ar trebui să-i ofere și că atunci nu se vedea niciun glow.
 3. Prim-plan pe jumătate din fața Andreei, de profil, cu mâna la obraz și piele hidratată, fără produs în cadru; textul spune că a început să acorde mai multă atenție pregătirii tenului și produselor de skincare compatibile cu tenul ei.
-4. Andreea aplică cu aplicatorul cu burete o dâră bej-piersică pe pometele fără fond de ten, ținând flaconul Flawless Filter în cealaltă mână; textul spune că acum îl folosește în nuanța 2 Fair, că îi oferă acel glow, încât îl poate purta și fără fond de ten, și că îl aplică pe frunte, obraji și bărbie.
+4. Andreea aplică cu aplicatorul cu burete o dâră bej-piersică pe pometele fără fond de ten, ținând flaconul Flawless Filter în cealaltă mână; textul spune că acum folosește Flawless Filter, tot în nuanța 2 Fair, că îi oferă un glow atât de vizibil, încât îl poate purta și fără fond de ten, și că îl aplică pe frunte, obraji și bărbie.
 5. Portret luminos al Andreei, în trei sferturi, cu flaconul Flawless Filter în mână, în colțul de jos; textul spune că nu mai caută neapărat acoperire și că îi place aspectul luminos, proaspăt, în care pielea arată ca pielea.
 6. Andreea relaxată, la un blat de marmură crem, cu flaconul Flawless Filter în prim-plan; textul încheie: un produs își arată potențialul abia când tenul e pregătit pentru el, iar pentru ea diferența a făcut-o rutina de skincare, nu o altă tehnică de aplicare.
 
 ## VARIANTA TIKTOK (aceleași imagini, photo mode)
 Titlu: Povestea mea cu Flawless Filter ✨ (formulare diferită de copertă; GRESELI 22)
-Caption: Ce produs de machiaj nu te-a convins la început, dar te-a convins după ce ți-ai potrivit skincare-ul cu tenul, cum mi s-a întâmplat mie cu Flawless Filter?
+Caption: Ce produs de machiaj nu te-a convins la început, dar te-a cucerit mai târziu, cum mi s-a întâmplat mie cu Flawless Filter?
 Hashtag-uri: #CharlotteTilbury #FlawlessFilter #MakeupRomania #BeautyRomania #Storytime
 Sunet: `[DE APROBAT]` "Golden Hour" – JVKE (existența o verifică Andreea în aplicație); volum mic; alternativă: sunet original
 
 ## LISTA FRAZELOR LA PERSOANA I, CU SURSA
 Sursa tuturor: `outputs/carusele/2026-12-03-storytime-flawless-filter-textul-ei.md` (01.12), titlul ei și elementele 1–5 din Fișa de surse.
-- «Flawless Filter m-a dezamăgit. Acum îl port în locul fondului de ten.» ← titlul ei («dezamăgită de Flawless Filter», «glow în locul fondului»).
+- «Flawless Filter m-a dezamăgit. Acum îl pot purta și fără fond de ten.» ← titlul ei («dezamăgită de Flawless Filter») + răspunsul ei A/B, 01.12 («Acum imi ofera acel glow incat il pot purta si fara fond de ten»); «Flawless Filter nu înlocuiește fondul de ten» (01.12) exclude «în locul fondului».
 - «Aveam așteptări, dar la început nu am înțeles exact ce ar trebui să-mi ofere.» ← el. 1 (verbatim).
 - «Atunci nu se vedea niciun glow.» ← clarificarea ei, 01.12 («nu se vedea niciun Glow»; «atunci» e și la ea; fondul de ten nu intră în comparație).
 - «Între timp, am început să acord mai multă atenție pregătirii tenului. Am descoperit cât de mult contează produsele de skincare compatibile cu tenul meu și felul în care se așază machiajul peste o piele bine hidratată.» ← el. 2 (verbatim) + «compatibile cu tenul meu» din corectura ei.
-- «Acum folosesc Flawless Filter, în nuanța 2 Fair.» ← el. 3 («Am ajuns să folosesc …» → «Acum folosesc …»).
-- «Îmi oferă acel glow, încât îl pot purta și fără fond de ten.» ← răspunsul ei A/B, 01.12 («Acum imi ofera acel glow incat il pot purta si fara fond de ten»; «Acum» e în titlul slide-ului).
+- «Acum folosesc Flawless Filter.» ← el. 3 («Am ajuns să folosesc …» → «Acum folosesc …»). «Tot în nuanța 2 Fair.» ← «Păi și atunci tot nuanța 2 fair era» și «e același produs, același nuanță» (01.12).
+- «Îmi oferă un glow atât de vizibil, încât îl pot purta și fără fond de ten.» ← răspunsul ei A/B, 01.12 («Acum imi ofera acel glow incat il pot purta si fara fond de ten»; «atât de vizibil» = «nu se vedea niciun glow» → acum se vede; fără sens nou; «Acum» e în titlul slide-ului).
 - «Îl aplic pe frunte, obraji și bărbie, exact acolo unde vreau puțină luminozitate.» ← el. 3 (verbatim).
 - «Nu mai caut neapărat acoperire. Îmi place aspectul acela luminos, proaspăt, în care pielea încă arată ca pielea.» ← el. 4 (verbatim).
 - «Am înțeles că uneori un produs își arată cu adevărat potențialul abia atunci când tenul este pregătit pentru el. Iar pentru mine, diferența a făcut-o rutina de skincare, nu o altă tehnică de aplicare.» ← încheierea ei, 01.12 seara (verbatim).
