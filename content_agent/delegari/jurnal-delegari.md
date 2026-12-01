@@ -235,3 +235,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 227 | 01.12 | agent-carusel | hook-uri Jo 3 Storytime Flawless Filter (Pasul 1) | cereri/2026-12-01-agent-carusel-hook-uri-jo3-storytime.md |
 | 228 | 01.12 | director-marketing | alege hook Jo 3 (aviz) | cereri/2026-12-01-director-alege-hook-jo3.md |
 | 229 | 01.12 | agent-carusel | text și livrare Jo 3 pe H3 | cereri/2026-12-01-agent-carusel-text-jo3-storytime.md |
+| 230 | 01.12 | verificator-fapte | Jo 3 Storytime: fapte și fidelitate (text slide-uri + caption-uri) | cereri/2026-12-01-verificator-fapte-jo3-storytime.md |
