@@ -1435,3 +1435,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-12-01 — Moș Nicolae pe Du 6.12 în locul lui Sa 5 (Andreea: «Da aprob lasam asa momentan aia cu mos Nicolae. Poate primesc eu ceva drăguț si facem poza in direct.»)
 - Aprobat doar acest item/schimbare în ciorna planului 2–8.12: Du 6 = postare Moș Nicolae (04 Beauty Diaries, poză, EXPERIENȚĂ personală), Sa 5 liber; «Dior și chai latte» se mută în planul următor. Poza o poate face ea în direct, dacă primește ceva (poză reală făcută de ea, pusă în plan și aprobată de ea, `reguli_imagini.md` §1). Restul planului (Jo 3, Lu 7, Ma 8) rămâne ciornă, neaprobat.
+
+## 2026-12-01 — Planul 2–8.12 aprobat (Andreea: «Aprob tot»)
+- Itemuri aprobate: Jo 3 Storytime Flawless Filter (01, carusel, EXPERIENȚĂ), Du 6 Moș Nicolae (04, poză, EXPERIENȚĂ personală), Lu 7 Fond vs BB/CC (03, carusel, EDUCAȚIONAL, cu produse reale; altfel se mută), Ma 8 Produsele pe care le-aș cumpăra din nou (02, carusel, EXPERIENȚĂ). Aprobarea planului nu aprobă imaginile sau excepții. Planul 23–29.11 încheiat. Indicatorul `plan_continut.md` actualizat.

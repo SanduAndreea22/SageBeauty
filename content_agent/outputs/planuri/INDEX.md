@@ -4,7 +4,8 @@ Fiecare plan are fișierul lui, `AAAA-LL-ZZ_LL-ZZ-plan.md` (perioada planului), 
 
 | Fișier | Perioadă | Status | Ce conține |
 |---|---|---|---|
-| `2026-11-23_11-29-plan.md` | 23–29.11.2026 | **APROBAT 22.11 (activ)** | 4 postări: Studio 1 (Ma 24), «Fond vs BB/CC» (Jo 26), «lip oil/gloss/balm» (Sa 28), personala «Dior și chai latte» (Du 29) |
+| `2026-12-02_12-08-plan.md` | 2–8.12.2026 | **APROBAT 01.12 (activ)** | 4 postări: «Storytime: Flawless Filter» (Jo 3), Moș Nicolae (Du 6), «Fond vs BB/CC» (Lu 7, cu produse reale, altfel se mută), «Produsele pe care le-aș cumpăra din nou» (Ma 8) |
+| `2026-11-23_11-29-plan.md` | 23–29.11.2026 | **ÎNCHEIAT 28.11** (postate: Studio 1 Ma 24, buze Vi 27; nepostate: BB/CC, personala Du 29) | 4 postări: Studio 1 (Ma 24), «Fond vs BB/CC» (Jo 26), «lip oil/gloss/balm» (Sa 28), personala «Dior și chai latte» (Du 29) |
 | `2026-11-19_11-22-plan.md` | 19–22.11.2026 | **făcut/ÎNCHEIAT 22.11** (aprobat 18.11; postate 3 din 3); înlocuiește pentru 19–22 ciorna 16–22 | 3 postări: sprâncene (Jo 19), Kylie (Vi 20), «Deea: Luxury Life» (Sa 21), Du 22 liber |
 | `2026-11-16_11-22-ciorna-plan.md` | 16–22.11.2026 | ciornă APROBATĂ 14.11, apoi pusă pe PAUZĂ (14.11; nepostat); ÎNLOCUITĂ pentru 19–22 de `2026-11-19_11-22-plan.md` (18.11) | ciorna planului 16–22.11 (director) |
 | `2026-11-11_11-17-ciorna-plan.md` | 11–17.11.2026 | ciornă APROBATĂ 09.11 (planul făcut: `2026-11-11_11-17-plan-aprobat-incheiat.md`) | ciorna planului 11–17.11, justificări și date complete |
