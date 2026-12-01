@@ -229,3 +229,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 221 | 27.11 | toți agenții (14) | de ce nu vă faceți treaba (carusel BB/CC, principiul ei) | cereri/2026-11-27-toti-agentii-de-ce-nu-va-faceti-treaba.md |
 | 222 | 27.11 | director-marketing | cine i-a spus să facă imagini generice; de ce nu și-a citit regulile | cereri/2026-11-27-director-cine-ti-a-spus-imagini-generice.md |
 | 223 | 27.11 | toți agenții (14) | ce postează Andreea mâine (Sa 28.11) | cereri/2026-11-27-toti-agentii-ce-postez-maine.md |
+| 224 | 01.12 | director-marketing | plan nou ciornă 2–8.12 | cereri/2026-12-01-director-plan-nou-2-8-decembrie.md |
