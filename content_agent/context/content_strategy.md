@@ -8,23 +8,22 @@ Contul a fost mutat pe nisa beauty in septembrie 2026. Cifrele curente: `context
 
 ## Ritm si mix de continut
 
-- **Ritm (LOC UNIC pentru ritm; celelalte fisiere trimit aici):** 4 postari principale pe saptamana, tinta, nu obligatie (Andreea, 14.11.2026, `abordare-noua/01-strategie-de-crestere.md`: «mai multe postari ≠ mai multa crestere»; inlocuieste «7 pe saptamana» din 13.10). Sambata e o zi ca oricare (A2, decis 2026-10-13; inlocuieste «doar sambata e liber» din 2026-09-30); Andreea spune cand vrea o zi fara postare. Stories se pot propune în plan (Andreea, 14.11).
+- **Ritm (LOC UNIC pentru ritm; celelalte fisiere trimit aici):** 4 postari principale pe saptamana, tinta, nu obligatie; la un plan mai scurt de o saptamana ramane tinta, nu obligatie, proportionala cu zilele de postare ramase (Andreea 02.12.2026; Andreea, 14.11.2026, `abordare-noua/01-strategie-de-crestere.md`: «mai multe postari ≠ mai multa crestere»; inlocuieste «7 pe saptamana» din 13.10). Sambata e o zi ca oricare (A2, decis 2026-10-13; inlocuieste «doar sambata e liber» din 2026-09-30); Andreea spune cand vrea o zi fara postare. Stories se pot propune în plan (Andreea, 14.11).
 - **Postarea personală = conținut de conexiune**: are un sens, nu doar „cafea și laptop” — o frază de context
   (de ce contează locul/momentul pentru ea), **doar din ce spune ea**; dacă nu are ce spune, rămâne simplă, nu se inventează (excepție permanentă 21–22.10: experiență propusă și aprobată de ea, `content_agent/REGULI-COMUNE.md`, sectiunea 1).
 - **Postare cu O POZA + câteva fraze (format; Andreea, 2026-10-01; fără cotă fixă din 15.11.2026, decide directorul).** Format: o singură imagine (fotografie reală sau AI de atmosferă, fără mențiune „ilustrație AI”), caption **2-4 propoziții** în vocea ei, ca postarea din 22.09 („Pentru mine, cel mai frumos machiaj e cel care abia se vede…”, 486 vizualizări la 01.10). **Excepție de la regula „caption = o singură frază”** (care rămâne pentru carusele). Directorul alege ziua și ideea; nimic inventat, doar ce a spus ea; fără liste de produse în caption.
-- **Postari personale (Andreea, 14.11.2026; inlocuieste mixul 80/20 din 29.09):** ocazional, fara procent fix, in rubrica Beauty Diaries (momente personale si ritualuri), inclusiv cand nu sunt despre beauty (drumuri, ganduri); directorul decide per saptamana daca pune una; postarile personale fara beauty (drumuri, ganduri) se pun doar sambata sau duminica (Andreea, 03.11 si 15.11.2026); niciodata doua personale la rand. Motiv: `context/abordare-noua/01-strategie-de-crestere.md`, sectiunea 4. Si postarile personale le face echipa (actualizat
+- **Postari personale (Andreea, 14.11.2026; inlocuieste mixul 80/20 din 29.09):** ocazional, fara procent fix, in rubrica Beauty Diaries (momente personale si ritualuri), inclusiv cand nu sunt despre beauty (drumuri, ganduri); directorul decide per saptamana daca pune una; postarile personale fara beauty (drumuri, ganduri) se pun doar sambata (Andreea, 03.11 si 15.11.2026; duminica e doar zi de analiza, 02.12.2026); niciodata doua personale la rand. Motiv: `context/abordare-noua/01-strategie-de-crestere.md`, sectiunea 4. Si postarile personale le face echipa (actualizat
   2026-09-29, la cererea ei): directorul le pune in plan, `agent-postare` le scrie (fluxul simplu; orchestratorul nu scrie textele, `orchestrator.md`, «Limite de rol»), pe baza
   materialului ei (locul, momentul, gandul, pozele reale) — nimic inventat (excepție permanentă 21–22.10: un moment/gând nespus poate fi doar PROPUS și aprobat de ea; `content_agent/REGULI-COMUNE.md`, sectiunea 1). **Se decide impreuna:**
   directorul vine cu 2-3 idei, iar orchestratorul o intreaba doar „care idee?”; **nu doua personale la rand**. Beauty-ul poate avea sau nu fata ei, dupa idee
-  (format hibrid, ex. "baby pink vs rosu", 2026-09-29, cand ideea o cere). Punct de control: se compara postarea
-  personala cu cele beauty la aceeasi varsta (~48h); daca merge bine, directorul poate pune mai multe (frecventa nu e fixa, 14.11.2026).
+  (format hibrid, ex. "baby pink vs rosu", 2026-09-29, cand ideea o cere). Postările personale nu intră deloc în statistici: fără capturi, fără citiri 24h/48h, fără raport pe ele; nu intră în comparațiile directorului și nu sunt reper de rubrici (Andreea, 02.12.2026: «astea personale nu prea au de ce sa fie analizate»; «B»). Rămân în plan și în `outputs/log.md`. Frecventa nu e fixa, o decide directorul (14.11.2026).
 - **Mix de formate:** formatul se alege per item, fara procente fixe (Andreea, 14.11.2026). Subiectele din profil (review-uri/note, makeup nou, comparatii, calendare/box-uri, skincare secundar, personal ocazional) raman subiecte posibile; structura o dau rubricile. La o cerere de «pachet complet» fara reel numit explicit nu se adauga automat un reel.
 - Cand Andreea cere explicit un reel sau directorul il propune in plan, se scrie dupa `instagram_reels_prompt.md`: reel generat cu AI din colajul de storyboard (~10 secunde, 9:16), fara filmare reala (Andreea nu filmeaza nimic, 14.11; instrumentele: `unelte.md`).
 
 ## Plan de continut — sursa de idei implicita
 
 **Ideile nu se mai aleg ad-hoc la fiecare cerere individuala — vin dintr-un plan aprobat de Andreea
-in avans.** Fiecare plan are fisierul lui in `outputs/planuri/` (status ciorna/aprobat/facut/amanat si un tabel de itemi in ordine, cu status de facut/facut); `content_agent/context/plan_continut.md` indica doar planul activ.
+in avans.** Fiecare plan are fisierul lui in `outputs/planuri/` (perioada: doar pana duminica, duminica doar zi de analiza, `CLAUDE.md`, „Calendar/plan”; status ciorna/aprobat/facut/amanat si un tabel de itemi in ordine, cu status de facut/facut); `content_agent/context/plan_continut.md` indica doar planul activ.
 
 Cand Andreea cere continut (poza/postare/carusel/reel) **fara sa dea o idee explicita**:
 
@@ -39,7 +38,7 @@ Cand Andreea cere continut (poza/postare/carusel/reel) **fara sa dea o idee expl
    Daca zice da, genereaza un draft de plan (vezi "Cum genereaza agentul un plan nou" mai jos), arata-l
    pentru aprobare si opreste-te acolo — nu genera inca postarea efectiva in acelasi raspuns.
 
-Cand Andreea cere explicit un plan ("fa-mi un plan de postari", "plan pe luna asta") — genereaza-l
+Cand Andreea cere explicit un plan ("fa-mi un plan de postari", "plan pentru saptamana asta") — genereaza-l
 direct dupa mecanismul de mai jos, salveaza-l ca **ciorna** in fisierul lui din `outputs/planuri/` si arata-l pentru
 aprobare. Planul devine sursa de idei abia dupa ce Andreea confirma explicit ("aprob", "merge asa",
 etc.) — atunci ii schimbi statusul in **aprobat**.
@@ -52,7 +51,7 @@ folosesti direct, fara sa consumi un item din el (vezi "Cand Andreea da o tema e
 
 - **Fond de ten (carusel 23.09, TikTok):** cea mai buna postare organica (2.612 vizualizari la 13.10 [PLATIT: include promovare; organic 1.545 inainte de promovarea din 02.10, preferinte 02.10]; la ~21h: 541 vizualizari, 3 salvari, 4 comentarii, 99% non-urmaritori). Problema reala bate lista de produse.
 - **Retentie:** in medie se vad doar ~2 din 8 slide-uri la caruselele lungi (23.09: 2,1/8; „Prea scump” 13.10: 2,5/8, ≈31%); slide-ul 2 trebuie sa fie util singur (regula aplicata).
-- **Rezultatele se judeca la ~48h**, nu la cateva ore.
+- **Rezultatele se judeca la ~48h**, nu la cateva ore (nu la postarile personale: „Postari personale”).
 - **PLATIT ≠ organic:** „Dau note BelleBox” (9,3% like) si fondul promovat NU se folosesc ca dovada; „Dau note” nu are inca o cifra organica buna.
 - **X vs Y generic, pudră 28.10 (TikTok, ~50h, organic):** 570 viz., 3 salvări, 0 distribuiri, 1 comentariu real [F]; un singur prag din două atins; un punct de date, nu tipar [H]. Detalii: `outputs/rapoarte/2026-10-30-masuratori-si-decizie-lu02.md`.
 - **Seria 27.10–12.11 (9 postări TikTok, organic, raport 13.11):** postările cu O poză (MAC, postarea-întrebare, Avant, setting vs fixing) au 244–285 viz., 0 salvări, 1,0–2,5 s per vizualizare; caruselele educaționale de alegere cu rezumat (bronzer 12 salvări, ordinea 4, pudră 3, blush 2 salvări + 2 distribuiri) au 7–12 s per vizualizare; ora nu separă rezultatele; 1 comentariu real la 4.212 viz. Tipar din 4 postări, cauza [H]. Detalii: `outputs/rapoarte/2026-11-13-raport-saptamanal.md`.
@@ -121,7 +120,7 @@ cerere individuala de continut — vezi sectiunea de mai sus):
 2. Alege rubrica itemului, apoi unghiul; categoriile *(au nevoie de fapte)* se folosesc cand exista fapte reale (in `produse_incercate.md` sau date de ea), celelalte pot fi generate liber. Nu se prefera o categorie anume.
 3. Pentru fiecare item, alege rubrica, un unghi concret in acea categorie (nu genericul categoriei — un tips anume, un mit anume), formatul (poza/postare/carusel/reel/Stories) respectand "Ritm si mix de continut" (formatul dupa idee, fara procente fixe) si tipul (EXPERIENTA/EDUCATIONAL/MIXT/STUDIO).
 4. Categoriile *(au nevoie de fapte)* se folosesc doar cand exista date reale disponibile (in `produse_incercate.md`) — altfel se sar la generarea planului.
-5. Un plan tipic acopera aproximativ o saptamana-doua din ritmul stabilit (vezi «Ritm») — nu genera zeci de itemi deodata, ca sa ramana usor de revizuit si aprobat.
+5. Planul acopera doar pana duminica (`CLAUDE.md`, „Calendar/plan”), din ritmul stabilit (vezi «Ritm») — nu genera zeci de itemi deodata, ca sa ramana usor de revizuit si aprobat.
 
 ## Regula de nerepetare
 

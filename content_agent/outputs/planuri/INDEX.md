@@ -1,6 +1,6 @@
 # Index planuri (arhivă) — SageBeauty
 
-Fiecare plan are fișierul lui, `AAAA-LL-ZZ_LL-ZZ-plan.md` (perioada planului), de la ciornă la încheiat: același fișier, fără copiere sau mutare. Statusuri: **ciornă** → **aprobat** (doar când spune Andreea) → **făcut** sau **amânat** (scris în fișier și în tabelul de mai jos). `content_agent/context/plan_continut.md` e doar indicator («planul activ: <cale>» sau «pe pauză»); acum: pe pauză (14.11.2026). Rândurile vechi de mai jos păstrează denumirile de dinainte de 18.11. Agenții NU citesc arhiva la fiecare cerere; o consultă doar când caută un unghi respins sau un reper. Nerepetarea = `outputs/log.md` + `outputs/idei_in_asteptare.md`.
+Fiecare plan are fișierul lui, `AAAA-LL-ZZ_LL-ZZ-plan.md` (perioada planului: `CLAUDE.md`, „Calendar/plan”), de la ciornă la încheiat: același fișier, fără copiere sau mutare. Statusuri: **ciornă** → **aprobat** (doar când spune Andreea) → **făcut** sau **amânat** (scris în fișier și în tabelul de mai jos). `content_agent/context/plan_continut.md` e doar indicator («planul activ: <cale>» sau «pe pauză»); acum: vezi `context/plan_continut.md`. Rândurile vechi de mai jos păstrează denumirile de dinainte de 18.11. Agenții NU citesc arhiva la fiecare cerere; o consultă doar când caută un unghi respins sau un reper. Nerepetarea = `outputs/log.md` + `outputs/idei_in_asteptare.md`.
 
 | Fișier | Perioadă | Status | Ce conține |
 |---|---|---|---|

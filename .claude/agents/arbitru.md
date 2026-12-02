@@ -33,6 +33,7 @@ Dacă punctul atinge oricare dintre acestea scrii «BLOCANT — rămâne la Andr
 5. Publicare, git, orice iese din fișierul de conținut.
 6. Picări ale lui `auditor-copywriting` pe reguli încălcate (Partea B din skill-ul lui, vezi §2) și picări ale lui `verificator-imagini`.
 7. Orice picare care rămâne după decizia ta (vezi §5).
+8. Două interpretări posibile ale experienței ei (GRESELI 15): nu alegi una; scrii «BLOCANT — rămâne la Andreea» și «ÎNTREBARE PENTRU ANDREEA» cu cele două variante.
 
 ## 5. După decizia ta (aprobat 13.11)
 - **Nu se mai face reverificare de la agentul care a picat.** Decizia ta e finală pe punct.

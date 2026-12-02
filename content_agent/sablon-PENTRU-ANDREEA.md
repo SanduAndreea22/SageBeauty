@@ -10,7 +10,7 @@ Textul de mai jos: {{...}} = de completat.
 
 ## Ce ai de făcut
 1. **Imaginile:** generezi cele {{N}}, **fiecare într-o conversație nouă în ChatGPT**, cu promptul copiat din blocul lui (mai jos) și cu pozele încărcate unde scrie «Încarci» (calea e în bloc). Mi le trimiți și le trimit la `verificator-imagini`. {{Dacă imaginile sunt deja generate: «Sunt deja generate și verificate (în `…`).»}}
-2. **Postezi {{Zi}} {{DD.LL}}** ({{ora recomandată din plan}}, dar contează când poți tu) și îmi spui ora. Citiri: 24h {{zi}}, 48h {{zi}}, TikTok și Instagram separat.
+2. **Postezi {{Zi}} {{DD.LL}}** ({{ora recomandată din plan}}, dar contează când poți tu) și îmi spui ora. Citiri: 24h {{zi}}, 48h {{zi}}, TikTok și Instagram separat (se scoate la postarea personală).
 3. **Sunetul TikTok:** {{sunet propus, dacă există: «verifici în aplicație că există; dacă nu, sunet original»}} / {{sau: sunet original, îl alegi tu în aplicație}}. După postare, verifică dacă descrierea a apărut pe fiecare platformă.
 
 Pachetul de postare (descrieri, hashtag-uri, alt text, titlu TikTok) e chiar mai jos: fiecare element e într-un bloc separat, cu butonul de copiere.

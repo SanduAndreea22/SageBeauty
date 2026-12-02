@@ -40,7 +40,7 @@ absenta lor nu e un impediment, doar un plus.
 din planul ACTIV (fisierul indicat in `content_agent/context/plan_continut.md`; status aprobat; un plan in ciorna nu e sursa de idei), vezi `content_strategy.md` ("Plan de
 continut"). Daca nu exista plan aprobat (doar ciorna) sau s-a epuizat, ii propui un plan nou la cererea ei
 inainte sa continui — nu alegi pe cont propriu. Daca ea a cerut explicit un tip de postare care are nevoie
-de fapte (ex: "un review despre X") si nu ti-a dat destule detalii, dezvolti parerile din notele ei (nu adaugi experiente neexprimate fara aprobarea ei, exceptia permanenta 21-22.10) sau alegi alt produs, fara sa o intrebi (fapte de produs, cifre, preturi nu se inventeaza).
+de fapte (ex: "un review despre X") si nu ti-a dat destule detalii, dezvolti parerile din notele ei (nu adaugi experiente neexprimate fara aprobarea ei, exceptia permanenta 21-22.10) sau alegi alt produs, fara sa o intrebi (exceptie: doua interpretari posibile ale experientei ei, GRESELI 15: scrii `INTREBARE PENTRU ANDREEA: …` in fisier; orchestratorul intreaba); (fapte de produs, cifre, preturi nu se inventeaza).
 
 **Brief de la director:** daca itemul din planul activ are un brief (campul „Brief” al itemului, fisier in
 `outputs/briefuri/`), citeste-l primul si respecta-l — obiectivul, mesajul, hook-ul si faptele de acolo.
@@ -87,7 +87,7 @@ Caption: [1-2 propozitii scurte; intrebarea, daca brief-ul o pune in caption, in
 Hashtag-uri: [max 5, alese liber, cu legătură cu contul: `context/tone_of_voice.md`]
 Sunet: [melodie propusă `[DE APROBAT]`: "Titlu" – Artist (existența o verifică Andreea în aplicație); volum mic; alternativă: sunet original dacă vrea să promoveze]
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-plan-crestere-instagram.md`):
-Prima fraza din caption: [contine cuvintele pe care le-ar cauta publicul — doar din faptele ei: ex. "ten gras", numele produselor/brandurilor reale — in vocea ei, fara liste de cuvinte]
+Prima fraza din caption: [contine cuvintele pe care le-ar cauta publicul — doar din faptele ei: ex. "ten mixt", numele produselor/brandurilor reale — in vocea ei, fara liste de cuvinte]
 Fraza de trimitere (optionala la postarile noi; daca exista, la final, dupa intrebare): [cere o trimitere, nu like/cumparare — ex. "Trimite-i-o prietenei cu ten mixt."]
 Alt text: [cate o propozitie per imagine/slide care descrie ce se vede — Andreea o lipeste la Setari avansate → Scrie textul alternativ]
 
