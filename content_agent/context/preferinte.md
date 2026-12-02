@@ -1504,3 +1504,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 - Cele 11 puncte din skill-ul auditorului: comparate mecanic cu `verificare.md` (66 de rânduri, 0 diferențe).
 - Trimiteri actualizate: `CLAUDE.md` (rd. 7, 114, 122, 129, 140, 146, 182), `REGULI-COMUNE.md` (rd. 3, 24), `orchestrator.md` rd. 10, `arbitru.md` rd. 13 și 34. Scoasă din `GRESELI` rd. 18 propoziția «El verifica si mesajul tau catre ea».
 - Regulile din GRESELI NU se copiază în skill-uri (Andreea, 02.12: «lasam asa momentan»). Nerulat: `auditor-reguli` pe lot după aceste modificări.
+
+## 2026-12-02 — Planul doar până duminică (Andreea: «de acum in colo planul sa fie facut doar pana duminica»)
+- Cuvânt cu cuvânt, în `delegari/cereri/2026-12-02-auditor-reguli-plan-pana-duminica.md`. Textul exact pentru reguli: prin `auditor-reguli`, aprobare. Planul curent 2–8.12 (Lu 7, Ma 8 depășesc duminica 6): întrebare către ea.

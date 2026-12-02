@@ -262,3 +262,5 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 254 | 02.12 | auditor-reguli | curățenie: inventar reguli învechite cu text exact de șters | cereri/2026-12-02-auditor-reguli-curatenie.md |
 | 255 | 02.12 | auditor-reguli | skill complet (regulile în skill, fișa doar identitate) pentru verificator-fapte | cereri/2026-12-02-auditor-reguli-skill-complet-verificator-fapte.md |
 | 256 | 02.12 | auditor-reguli | skill complet pentru auditor-copywriting | cereri/2026-12-02-auditor-reguli-skill-complet-auditor-copywriting.md |
+| 257 | 02.12 | auditor-reguli | audit pe lot după skill-urile complete | cereri/2026-12-02-auditor-reguli-pe-lot-v3.md |
+| 258 | 02.12 | auditor-reguli | text exact: planul se face doar până duminică | cereri/2026-12-02-auditor-reguli-plan-pana-duminica.md |
