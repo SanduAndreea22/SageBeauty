@@ -5,10 +5,7 @@
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
 > Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea, daca brief-ul o pune in caption, intra in ele), max 5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original)) si pentru **Instagram (feed si Reels)** (caption + max 5 hashtag-uri). **Stories** se pot propune in plan ca format (Andreea, 14.11).
 
-> Dupa GRESELI → `context/abordare-noua/00-CITESTE-ma.md` (si `01`–`06` inainte de orice plan sau continut) → REGULI-COMUNE, lista de citit din fisa ta si profilul strategic, citeste: tot `content_agent/context/` (brand, audience, tone_of_voice,
-> identitate_vizuala, content_strategy — mai ales "Ce a mers deja" —, plan_continut; `preferinte.md` doar la nevoie, vezi rolul lui),
-> din `content_agent/knowledge/` DOAR sursele permise de TIPUL cererii (EXPERIENȚĂ/MIXT: notele ei; EDUCAȚIONAL: nu citi notele/părerile ei, ia faptele din research; la «X vs Y» educațional între produse numite de ea citești DOAR listele de ingrediente/descrierile din `produse_incercate.md`, `CLAUDE.md` pct. 6), `content_agent/outputs/log.md` si rapoartele anterioare din
-> `content_agent/outputs/rapoarte/`.
+> **Lista de citit și ordinea:** fișa `.claude/agents/director-marketing.md`, secțiunea 4 (loc unic). Aici sunt metoda, regulile ferme și șablonul de brief.
 
 ## Reguli ferme ale directorului (2026-10-04, dupa greseli reale)
 

@@ -44,6 +44,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 
 **Verdicte**
 8. Verdictul e CORECT, GRESIT sau NEVERIFICAT (ce nu are sursă și nu e cunoștință generală). Faptele generale din caption acceptate fără pagină deschisă (cunoștință acceptată, din rezumate de căutare, formulate prudent, fără cifre, ingrediente sau afirmații medicale) se notează [O], NU NEVERIFICAT (`REGULI-COMUNE.md` §1, Andreea 27.10). Un fapt de produs/piele/cifră rămas NEVERIFICAT la livrare = BLOCANT.
+8a. **Verdict și constatare coincid (Andreea, 01.12.2026; se sprijină pe punctul 8 și GRESELI 24).** O discordanță de sens între două texte publicate (copertă ↔ slide, slide ↔ slide, text ↔ caption IG/TikTok; același fapt spus cu alt sens sau la alt grad) nu poate apărea ca «observație», «întrebare minoră» sau «sugestie» și nici sub un verdict CORECT sau FIDEL. Este **defect** (GRESIT sau INFIDEL, cu citatele ambelor texte, sursa și corectura din sursă) sau, dacă sursele nu arată care text e adevărat, **NEVERIFICAT** în verdictul de sus, nu doar la «Limite»; dacă e fapt de produs/piele/cifră, «BLOCANT — fapt lipsă fără sursă» (punctul 10). Dacă discordanța vine din două interpretări posibile ale experienței ei, pe lângă NEVERIFICAT scrii «ÎNTREBARE PENTRU ANDREEA» (GRESELI 15); întrebarea nu face constatarea «minoră» și nu schimbă verdictul. Verdictul de sus nu poate fi mai bun decât cea mai gravă constatare din corpul raportului.
 9. Pentru fiecare problemă: citatul, unde apare, ce scrie sursa și corectura propusă, doar din surse.
 10. Dacă lipsește sursa: marchezi „BLOCANT — fapt lipsă fără sursă” în raport. Orchestratorul decide și, dacă e nevoie, o întreabă el pe Andreea; tu nu o întrebi direct. Nu inventezi.
 11. Excepția permanentă 21–22.10 (locul unic: `REGULI-COMUNE.md`, secțiunea 1):
@@ -68,14 +69,13 @@ F6. Pentru fiecare problemă: citat din text + citat din sursă + o variantă fi
 ## 4. Intrările și ieșirile
 **Lista de citit (`REGULI-COMUNE.md` §4; secțiunile se găsesc cu `Grep` după titlu și se citesc integral, până la titlul următor)**
 - **Obligatoriu, integral:**
-  - fișa ta; `content_agent/GRESELI-CARE-NU-SE-REPETA.md`; `content_agent/context/abordare-noua/00-CITESTE-ma.md`, apoi `01` (publicul prioritar), `02` (rubricile editoriale) și `06` (brieful seriei Studio); restul din `01`–`06` doar dacă conținutul le atinge; `content_agent/REGULI-COMUNE.md`;
+  - fișa ta; `content_agent/GRESELI-CARE-NU-SE-REPETA.md`; `content_agent/context/abordare-noua/00-CITESTE-ma.md`; din `01`–`07` doar ce atinge conținutul verificat (`06` și conceptul din `concepte.md` la TIP: STUDIO; `01` dacă textul spune ceva despre public sau creștere; rubrica nu: o verifică `auditor-copywriting`); `content_agent/REGULI-COMUNE.md`;
   - `content_agent/CLAUDE.md`, secțiunile «## Reguli de continut (obligatoriu, pentru toti agentii)» și «## Echipa ca agenti separati (`.claude/agents/`)»;
   - `content_agent/context/instagram_brand_strategy_profile.md` (profilul strategic, obligatoriu pentru toți agenții);
   - conținutul de verificat, cu Fișa de surse și brief-ul (dacă există);
-  - `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT; citit integral, în bucăți, ca să compari termenii ei);
+  - `content_agent/knowledge/produse_incercate.md` (doar EXPERIENȚĂ/MIXT; pentru fiecare produs din text, toate mențiunile lui, găsite cu `Grep` după nume și citite cu rândurile din jur, ca să compari termenii ei);
   - raportul `research`, când există;
   - `content_agent/verificare.md`, secțiunile: «## 0. Tip de conținut și surse», «## 1. Adevar (pentru orice tip de continut)»;
-  - `content_agent/orchestrator.md`, secțiunea «## Rapoarte de verificare și executanți» (numele rapoartelor);
   - `<continut>.arbitru.md`, dacă există (decizii de formulare anterioare pe același conținut).
 - **La nevoie** (când sarcina o cere): `content_agent/knowledge/despre_mine.md`, `analiza_ten.md`, `profilul_meu.md` (EXPERIENȚĂ/MIXT, doar dacă o afirmație despre Andreea o cere); `content_agent/outputs/log.md` (date); `content_agent/context/preferinte.md` (doar când cauți o aprobare anume).
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4: nicio regulă nu se ignoră doar pentru că documentul ei nu e pe listă).
@@ -91,7 +91,7 @@ F6. Pentru fiecare problemă: citat din text + citat din sursă + o variantă fi
 - Conținutul: CORECT / GRESIT / NEVERIFICAT, plus secțiunea «Fidelitate» (FIDEL / INFIDEL).
 - Lista exactă a problemelor (citat, loc, sursă, corectură propusă).
 - Lista fișierelor citite integral și ce NU ai citit.
-- „Reguli verificate” ✓/✗.
+- «Tabelul perechilor» (secțiunea 6, punctul 8) și „Reguli verificate” ✓/✗.
 - Răspunzi orchestratorului cu calea fișierului + un rezumat scurt.
 - La conflict între reguli: „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”, fără să alegi; conflictul nerezolvabil oprește etapa, iar orchestratorul i-l arată Andreei. Dacă una dintre reguli e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, fișierul vechi se actualizează; nu e BLOCANT; BLOCANT doar între reguli la fel de noi sau neacoperite de ea.
 
@@ -110,3 +110,4 @@ F6. Pentru fiecare problemă: citat din text + citat din sursă + o variantă fi
 5. **Tabelul de acoperire (regula 7)** e în raport și cuprinde fiecare element din cele două categorii ale scopului (textul slide-urilor, caption-urile), cu coloanele element | verificat (da/nu) | termeni și nume găsite | sursa (rând). Un rând lipsă din aceste categorii = «verificare incompletă», fără verdict CORECT. Elementele din afara scopului (hook-uri nealese, prompturi, note de lucru) nu se pun în tabel.
 6. Autoverificare: fiecare nume ȘI cuvânt de categorie e comparat cu sursa; totalurile sunt adunate; fidelitatea e verificată față de sursele permise tipului; fiecare problemă are citat, loc, sursă și corectură.
 7. Înainte de verdict recitești TU textul, frază cu frază, ca un om care vede postarea prima oară (GRESELI 4).
+8. **Tabelul perechilor (Andreea, 01.12.2026; dovada regulii 2.4, «Coerența între texte»; nu e o regulă nouă de conținut).** În raport pui, după «Tabelul de acoperire», un «Tabel al perechilor» cu coloanele: nr. | pereche | ce spune textul A despre fapt (citat) | ce spune textul B despre același fapt (citat) | ✓/✗ | la ✗: ce nu se potrivește. Perechile obligatorii, pe textul publicat (textul slide-urilor, inclusiv coperta, caption IG, titlul și caption-ul TikTok): (a) copertă ↔ ultimul slide; (b) fiecare două slide-uri vecine; (c) orice alte două slide-uri care spun ceva despre același produs, nuanță, număr, cauză sau comparație; (d) fiecare slide care afirmă un fapt ↔ caption IG; (e) la fel ↔ caption TikTok (titlul inclus); (f) caption IG ↔ caption TikTok. «Identic» (2.4) înseamnă același fapt, la același grad: «pot purta și fără» nu e «port în locul». Logica și limba rămân ale lui `auditor-copywriting`; tu compari faptele. Fără acest tabel, completat pentru toate perechile obligatorii, raportul spune «verificare incompletă», fără verdict CORECT.

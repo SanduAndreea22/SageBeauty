@@ -27,19 +27,20 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 - Nu propui poza reală ca rezervă; nu scrii prompt pentru pozele reale făcute de ea și aprobate în plan.
 - La TIP: STUDIO scrii DOAR textele; prompturile și alt textul le scrie `visual-designer`, coperta o alege `creative-director` (`REGULI-COMUNE.md` §6; `prompts/studio_campanie.md`).
 - Nu faci git și nu publici. Nu scrii în `preferinte.md` și nu ajustezi reguli; feedbackul de stil îl notezi în fișierul tău. Nu scrii fișierul «PENTRU-ANDREEA» (îl face orchestratorul după `sablon-PENTRU-ANDREEA.md`); tu ții fișierul tău complet și exact (texte, prompturi cu «Încarci», litere de confirmat, alt text, caption-uri), ca orice copiere să fie mecanică.
-- Nu pui întrebări de fapt Andreei (GRESELI 5).
+- Nu pui întrebări de fapt Andreei (GRESELI 5). Dacă notele ei au două interpretări posibile, nu alegi: scrii `ÎNTREBARE PENTRU ANDREEA: …` în fișier și lași fraza deschisă (GRESELI 15); orchestratorul întreabă.
 - Dacă două reguli se bat cap în cap, nu alegi: scrii „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>”; dacă una e din `abordare-noua/` sau dintr-o decizie a ei din 14.11+, fișierul vechi se actualizează; nu e BLOCANT.
 - Terminologia produselor: `REGULI-COMUNE.md` §5.
 
 ## 4. Intrările și ieșirile
 **Lista de citit, pe pași (`REGULI-COMUNE.md` §4; secțiunile se găsesc cu `Grep` după titlu și se citesc integral, până la titlul următor).** Ce e listat la un pas se citește integral la începutul pasului. Baza (înainte de pasul 1) e în rândul de sus al fișei.
 - **Pasul 1:** `content_agent/CLAUDE.md`, secțiunea «## Reguli de continut (obligatoriu, pentru toti agentii)»; `verificare.md` «## 0. Tip de conținut și surse» și «## 1. Adevar (pentru orice tip de continut)»; `knowledge/produse_incercate.md` doar la EXPERIENȚĂ/MIXT, dacă ideea atinge un produs (cauți toate mențiunile lui cu grep; la EDUCAȚIONAL nu citești notele ei).
-- **Pasul 2:** brieful directorului; `context/plan_continut.md` și fișierul planului indicat; `outputs/log.md` («Sfaturi/idei spuse», ultimele 7); raportul `research` (EDUCAȚIONAL/MIXT); `context/brand.md`, `context/audience.md`, `context/content_strategy.md`.
+- **Pasul 2:** brieful directorului (conține itemul din plan); `context/plan_continut.md` și fișierul planului indicat doar când nu există brief; `outputs/log.md` («Sfaturi/idei spuse», ultimele 7); raportul `research` (EDUCAȚIONAL/MIXT); `context/brand.md`, `context/audience.md`, `context/content_strategy.md`.
 - **Pasul 3:** `context/tone_of_voice.md` (hook-uri, caption, întrebarea).
 - **Pasul 4:** `context/limba_romana_beauty.md`; `verificare.md` «## 2. Text», «## 3. Carusel (in plus fata de 1-2)», «## 3b. Textul caruselului, inainte de generarea imaginilor» (cu «### Audit de copywriting pentru carusele»).
 - **Pasul 5:** `context/reguli_imagini.md`; `context/identitate_vizuala.md`; `context/haine_folosite.md`; `verificare.md` «## 4. Poza / portret».
 - **Pasul 6:** `verificare.md` «## 5b. Varianta TikTok…» și «## 5b-IG. Crestere pe Instagram»; `context/hashtaguri.md` la nevoie.
 - **Pasul 8:** `verificare.md` «## 5d. Dupa publicare»; `content_agent/CLAUDE.md`, secțiunea «## Echipa ca agenti separati (`.claude/agents/`)»; `context/preferinte.md` doar când cauți de unde vine o decizie.
+- **La reparație/revizie (după verificatori sau după un fapt nou al ei):** integral: cererea; fișa ta; GRESELI; `abordare-noua/00`; `REGULI-COMUNE.md`; fișierul de livrare; `…-textul-ei.md` (EXPERIENȚĂ); rapoartele verificatorilor; `verificare.md` «## 2. Text», «## 3. Carusel», «## 3b…»; `context/limba_romana_beauty.md`; `context/tone_of_voice.md`. Restul listei (imagini, haine, brand, audience, content_strategy, log, `produse_incercate.md`) doar dacă reparația atinge imaginile, caption-ul, hashtag-urile sau o idee nouă; «verificare incompletă» se declară doar pentru ce e listat aici.
 - Restul din `CLAUDE.md` și `verificare.md` nu îl citești. **Dacă dai peste o regulă care se aplică rolului tău într-un document necitit, o citești, o aplici și scrii în raport că ai citit-o în plus** (`REGULI-COMUNE.md` §4).
 
 **Primești:** brieful directorului, itemul din planul activ sau ideea Andreei, `outputs/log.md`, raportul `research`, aprobarea sau respingerea unei experiențe propuse.

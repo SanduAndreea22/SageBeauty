@@ -238,4 +238,4 @@ Text final, verificat prin tot lanțul (fișier: `outputs/carusele/2026-11-02-br
 ## 01.12 noaptea — Jo 3 «Storytime: Flawless Filter»
 - Text v5 + decizia arbitru (slide 4: «Nuanța e aceeași ca la început: 2 Fair.»). `verificator-fapte` v5: CORECT/FIDEL. `auditor-copywriting` v5: DE REPARAT doar pe nuanța slide 4 → `arbitru` → aplicat de `agent-carusel`; control grep făcut. Andreea generează imaginile (prompturi în `outputs/carusele/2026-12-03-storytime-flawless-filter.md`), apoi `verificator-imagini`.
 - Haina nouă înscrisă în `context/haine_folosite.md`. Sunet TikTok «Golden Hour» [DE APROBAT]. Ora postării: de la ea.
-- Așteaptă de la ea: «aprob» pentru GRESELI 5 și 15 («două interpretări → întreabă»); alegerea dintre propunerile 1, 2, 4 de execuție a agenților (la cererea ei, auditor-reguli scrie textul exact).
+- Textul exact al propunerilor 1–4 (GRESELI 5/15, tabelul perechilor, listele de citit) aplicat 02.12 după «Aprob»; rămân D4, D5(d), `00-CITESTE-ma.md` rd. 3; verificarea pe lot a `auditor-reguli` doar la cererea ei.

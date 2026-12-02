@@ -1472,3 +1472,8 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-12-01 noaptea — «Aprob» la propunerile de execuție
 - Andreea a răspuns «Aprob» după mesajul cu propunerile 1, 2, 4 și «aprob» pentru GRESELI 5/15. Citit ca: auditor-reguli scrie textul exact; nimic nu se aplică până nu vede textul exact și aprobă (protocolul din CLAUDE.md).
+
+## 2026-12-02 — Aplicat textul exact din `audit/2026-12-01-propuneri-agenti-respecta-regulile.md` (Andreea: «Aprob»)
+- Aplicat: 1A/1B (Tabelul perechilor în `verificator-fapte.md` §6 pct. 8 și `auditor-copywriting.md` pct. 9a, rând «Loc unic» în `CLAUDE.md`, D2), 2A/2B (verdict și constatare coincid), 3A–3C (GRESELI 5, 6, 15; `REGULI-COMUNE.md` rd. 6; `orchestrator.md` rd. 28; `agent-carusel.md`, `agent-postare.md`, `auditor-copywriting.md` pct. 10; `CLAUDE.md` limita de runde), 4.1–4.5 (listele de citit pe rol: director, agent-carusel, agent-postare, verificator-fapte, auditor-copywriting; `prompts/director_marketing.md` trimite la fișă).
+- Neaplicat (fără text propus sau fără decizia ei): D4 (`limba_romana_beauty.md` rd. 59), D5(d) (mesajul către Andreea la auditor înainte de GATA), `00-CITESTE-ma.md` rd. 3 («toți agenții»). D3 (definiția «două interpretări» și garda «nu întrebi ce a răspuns deja») aplicată așa cum a scris-o auditorul: ale lui, nu cuvintele ei.
+- Pasul 5 din protocol (`auditor-reguli` verifică aplicarea pe lot) NU rulat: doar la cererea ei.
