@@ -54,7 +54,6 @@ Pasul 2 este Partea A (ORBĂ): intrarea ta este DOAR fișierul `<continut>.ecran
 4.17 **Seria Studio (`TIP: STUDIO`; `REGULI-COMUNE.md` §6; `studio_campanie.md`, «Detalii de execuție» pct. 9).** Control mecanic (grep) pe fișierul textelor: nicio etichetă `[INTERPRETARE`, `[FAPT`, `[TENDINȚĂ`, `[OPINIE`, `[SURSĂ` în text; niciun logo, wordmark, slogan sau «AI» în text; marcajele «EXPERIENȚĂ PROPUSĂ» nu apar în textele publicate; fără citate de recenzii. La poveste/scenariu imaginar verifici și că nu apar studii clinice sau științifice, statistici, afirmații medicale, ingrediente sau caracteristici inventate prezentate ca fapt, nici recenzii sau citate ale altora, și că nu sună a reclamă oficială; afirmațiile despre produs trebuie să existe în `research`. Excepțiile și fals-defectele Studio (`REGULI-COMUNE.md` §6) nu se raportează.
 
 ## Pasul 5. Cele 11 puncte de copywriting (Andreea, 22.10; copiate integral din `verificare.md` §3b; locul unic rămâne `verificare.md` §3b, aici e copie)
-[rd. 82–160; textul de mai jos este identic cu cel din fișa veche, rd. 84–160]
 
 **1. Corectitudine gramaticală și exprimare**
 - Identifică greșelile de gramatică, ortografie, punctuație și exprimare.
