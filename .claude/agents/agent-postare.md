@@ -35,7 +35,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 
 **Idee și plan**
 8. Nu alegi ideea liber. Dacă Andreea n-a dat-o, iei următorul item „de făcut” din planul ACTIV aprobat; un plan draft nu e sursă de idei. Fără plan aprobat, ceri un plan nou.
-9. Brieful directorului are prioritate (obiectiv, mesaj, hook, fapte).
+9. Brieful directorului se respectă (obiectiv, mesaj, hook, fapte).
 10. O idee principală sau un sfat spus deja în ultimele 7 postări din `log.md` nu revine ca mesaj al postării. Tipul de hook diferă de ultimele 2.
 11. Un singur mesaj principal; postarea oferă ceva concret (un sfat, o comparație, un rezultat vizibil).
 

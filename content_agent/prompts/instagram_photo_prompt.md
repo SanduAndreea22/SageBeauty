@@ -6,7 +6,7 @@
 
 > **Dupa GRESELI, REGULI-COMUNE si lista de citit din fisa ta (`.claude/agents/`), citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste).
 
-> **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) formulele din curs sunt deja in `tone_of_voice.md` si `verificare.md` (loc unic); `knowledge/curs/notite.md` si `prompt_hookuri.md` se deschid doar cand cauti o formula anume, nu la fiecare cerere. Regula „nimic inventat” ramane mai presus de orice formula.
+> **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) formulele din curs sunt deja in `tone_of_voice.md` si `verificare.md` (loc unic); `knowledge/curs/notite.md` si `prompt_hookuri.md` se deschid doar cand cauti o formula anume, nu la fiecare cerere. Regula „nimic inventat” se aplică oricărei formule.
 
 > **Reguli din curs pentru POZĂ (aprobate de Andreea 2026-09-30: „fă reguli din toate”):**
 > - **Pattern interrupt vizual:** poza arată altceva decât feed-ul obișnuit de beauty (nu „produse pe masă” generic) — fața ei,
@@ -31,8 +31,7 @@ continut"). Daca nu exista plan aprobat (doar ciorna) sau s-a epuizat, ii propui
 inainte sa continui — nu genera pe cont propriu.
 
 **Brief de la director:** daca itemul din planul activ are un brief (campul „Brief” al itemului, fisier in
-`outputs/briefuri/`), citeste-l primul si respecta-l — obiectivul, mesajul, hook-ul si faptele de acolo
-au prioritate fata de alegerile tale.
+`outputs/briefuri/`), citeste-l primul si respecta-l — obiectivul, mesajul, hook-ul si faptele de acolo.
 
 **Nu ai un sablon fix pe care il repeti.** Exemplul Andreei de mai jos nu e o poza pe care o
 regenerezi la fiecare cerere (acelasi fundal alb, acelasi blitz, acelasi sacou roz, acelasi machiaj

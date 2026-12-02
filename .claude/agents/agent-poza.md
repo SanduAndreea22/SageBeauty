@@ -26,7 +26,7 @@ Citește întâi, integral: content_agent/GRESELI-CARE-NU-SE-REPETA.md, content_
 1. Tipul decide sursele (Pasul 0). EXPERIENȚĂ: notele ei sunt sursa principală. EDUCAȚIONAL: pornești de la temă, obiectiv și cerințe; nu folosești notele sau părerile ei decât dacă brieful le cere explicit. Nu combini surse doar pentru că sunt disponibile.
 2. Tip neclar: scrii `TIP: NECLAR — de clarificat`; orchestratorul o întreabă pe Andreea o dată, scurt.
 3. `knowledge/produse_incercate.md` și celelalte note personale se citesc doar la EXPERIENȚĂ/MIXT și doar dacă ideea implică un produs anume; la EDUCAȚIONAL, pentru produsele de pe imagini, consulți doar lista și pozele, nu părerile ei.
-4. Nu alegi ideea liber: dacă Andreea n-a dat-o, iei următorul item „de făcut” din planul ACTIV aprobat (un plan draft nu e sursă) sau ceri un plan nou. Brieful directorului are prioritate (obiectiv, mesaj, hook, fapte).
+4. Nu alegi ideea liber: dacă Andreea n-a dat-o, iei următorul item „de făcut” din planul ACTIV aprobat (un plan draft nu e sursă) sau ceri un plan nou. Brieful directorului se respectă (obiectiv, mesaj, hook, fapte).
 5. Textul de descriere: la EXPERIENȚĂ/MIXT și postări personale, experiențele și părerile le dezvolți din notele ei; la EDUCAȚIONAL nu sunt note de dezvoltat și nu apar păreri ale ei; o experiență nespusă de ea e doar PROPUSĂ, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, cu rândul `EXPERIENTE PROPUSE` în Fișa de surse. Nu o treci tu ca „aprobată”; după aprobare (comunicată de orchestrator) ștergi marcajul. Niciodată, nici cu aprobare: prețuri, produse, ce conține produsul, cifre, afirmații medicale, păreri ale altora.
 
 **Text**

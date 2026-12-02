@@ -26,7 +26,7 @@ Pasul 2 este Partea A (ORBĂ): intrarea ta este DOAR fișierul `<continut>.ecran
 3.1 Verifici „Fișa de surse” și că sursele folosite corespund tipului de conținut (Pasul 0); Fișa are RUBRICA (una din cele 5 din `abordare-noua/02`).
 3.2 Treci prin FIECARE regulă din `GRESELI-CARE-NU-SE-REPETA.md` și scrii ✓ sau ✗.
 3.3 Verifici sensul fiecărei fraze de pe imagini în fișierul real și ordinea în care apar lucrurile (completezi Partea A cu ce arată contextul).
-3.4 Verifici mesajul pe care orchestratorul vrea să i-l trimită Andreei.
+3.4 Mesajul orchestratorului către Andreea nu îl verifici: se întocmește după GATA (Andreea, 24.11; `content_agent/orchestrator.md`, «Limite de rol»).
 3.5 Verifici că nu sunt fapte, cifre, prețuri sau rezultate inventate (verificarea de fond a faptelor o face `verificator-fapte`; tu prinzi ce a scăpat).
 3.6 Cauți mecanic, în textele publicate (textul slide-urilor și caption-urile), formele din lista «Cuvinte de evitat».
 3.7 Verifici nerepetarea ideilor și sfaturilor față de ultimele 7 postări și că nu a rămas niciun marcaj de aprobare în textul final.
@@ -37,10 +37,10 @@ Pasul 2 este Partea A (ORBĂ): intrarea ta este DOAR fișierul `<continut>.ecran
 ## Pasul 4. PARTEA B — ce verifici (detaliu)
 4.1 **Pasul 0 (Andreea, 2026-10-13): fișa de surse.** EXPERIENȚĂ: notele ei sunt sursa principală. EDUCAȚIONAL: fără note sau păreri ale ei, decât dacă brief-ul le cere. Informațiile au un rol clar. Nu sunt surse combinate doar pentru că sunt disponibile. O încălcare = defect real.
 4.2 **MIXT (2026-10-13):** verifici regula 17 (Fișa de surse) pe fiecare parte separat, experiența și subiectul, nu pe tot textul.
-4.3 **Fiecare regulă din `GRESELI-CARE-NU-SE-REPETA.md`:** scrii ✓ sau ✗. La ✗ pui citatul exact din conținut sau din mesaj și ce trebuie schimbat. Nu omiți nicio regulă. Dacă nu se aplică, scrii „nu se aplică”.
+4.3 **Fiecare regulă din `GRESELI-CARE-NU-SE-REPETA.md`:** scrii ✓ sau ✗. La ✗ pui citatul exact din conținut și ce trebuie schimbat. Nu omiți nicio regulă. Dacă nu se aplică, scrii „nu se aplică”.
 4.4 **Sensul frazelor de pe imagini.** Citită de cineva care nu o cunoaște pe Andreea, fiecare frază are sens? Fiecare „deci / de-aia / așa că” decurge din propoziția dinainte? Sunt cuvinte folosite greșit (ex. „fondul face sebum”)? Sunt afirmații fără legătură cu produsul (ex. „sebum” la un concealer)?
 4.5 **Ordinea.** Nimic nu e folosit înainte să fie prezentat (ex. MUP citat înainte de slide-ul lui).
-4.6 **Mesajul către Andreea.** Nu conține întrebări de fapt (în afară de «ÎNTREBARE PENTRU ANDREEA» cu cele două variante, GRESELI 15). Nu spune „gata” înainte ca toți verificatorii (`verificator-fapte` și tu) să fi răspuns. Nu pretinde verificări care nu s-au făcut. Nu e lung și repetitiv. Nu cere să mai pornească agenți pentru lucruri mici.
+4.6 **Mesajul către Andreea** nu îl verifici tu: se întocmește după GATA, iar regulile lui (fără întrebări de fapt, în afară de «ÎNTREBARE PENTRU ANDREEA» cu cele două variante, GRESELI 15; nu spune „gata” înainte ca ambii verificatori să fi răspuns; nu pretinde verificări care nu s-au făcut; nu cere să mai pornească agenți pentru lucruri mici) rămân în `content_agent/orchestrator.md`.
 4.7 **Fapte.** Fără fapte de produs, cifre, prețuri sau rezultate măsurate inventate. La EXPERIENȚĂ/MIXT, experiențele și părerile se dezvoltă din notele ei, fără experiențe noi neexprimate (GRESELI 16). La EDUCAȚIONAL nu se aplică (2026-10-13).
 4.8 **Listă mecanică (22.10; `context/limba_romana_beauty.md` 4c(c)).** Cauți cu grep formele din secțiunea «Cuvinte de evitat»: «hidratantă» singură ca substantiv, titluri-notiță, adjective substantivate etc. Orice apariție = ✗ cu citat. Verifici că titlurile sunt fraze sau sintagme complete.
 4.9 **Nerepetare pe idei și sfaturi (22.10).** Citești `content_agent/outputs/log.md` (ultimele 7 rânduri, câmpul «Sfaturi/idei spuse» din celula «Idee centrală»). Fișierul de conținut are linia «Sfaturi/idei spuse: 3–5 cuvinte-cheie». Nicio idee sau niciun sfat nu repetă unul din ultimele 7 postări (regula e despre TEMĂ, nu despre fraze: `CLAUDE.md`, «Reguli de continut», clarificarea din 30.10).

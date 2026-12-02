@@ -1,6 +1,6 @@
 # Abordarea nouă (Andreea, 14.11.2026): tot ce a spus ea de azi încolo, în vigoare
 
-> Andreea, 14.11: «Tot ce am spus intră de ce vreau de acum încolo.» Fișierele 01–05 (și 07, art direction pentru carusele, 19.11) din acest folder sunt ce a spus ea, nemodificat; sunt **direcția în vigoare**. Se citesc înainte de orice conținut sau plan (directorul și toți agenții).
+> Andreea, 14.11: «Tot ce am spus intră de ce vreau de acum încolo.» Fișierele 01–05 (și 07, art direction pentru carusele, 19.11) din acest folder sunt ce a spus ea, nemodificat; sunt **direcția în vigoare**. Se citesc înainte de orice conținut sau plan: directorul, iar ceilalți agenți citesc din folder ce spune lista din fișa lor.
 
 Unde un fișier vechi spune altceva decât acest folder (public, piloni, rubrici, Reels, Stories, vizual, ritm), fișierul vechi se actualizează când o cere ea, fără să-i mai cerem confirmare pentru fiecare diferență.
 

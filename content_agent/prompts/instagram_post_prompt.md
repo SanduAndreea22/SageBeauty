@@ -6,7 +6,7 @@
 
 > **Dupa GRESELI, REGULI-COMUNE si lista de citit din fisa ta (`.claude/agents/`), citeste `context/instagram_brand_strategy_profile.md`** (nisa, public, ton, ce nu se foloseste).
 
-> **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) formulele din curs sunt deja in `tone_of_voice.md` si `verificare.md` (loc unic); `knowledge/curs/notite.md` si `prompt_hookuri.md` se deschid doar cand cauti o formula anume, nu la fiecare cerere. Regula „nimic inventat” ramane mai presus de orice formula.
+> **Curs (aprobat de Andreea 2026-09-29, „de asta ți le trimit”):** pentru hook, coperta si structura (hook → valoare → re-hook → incheiere) formulele din curs sunt deja in `tone_of_voice.md` si `verificare.md` (loc unic); `knowledge/curs/notite.md` si `prompt_hookuri.md` se deschid doar cand cauti o formula anume, nu la fiecare cerere. Regula „nimic inventat” se aplică oricărei formule.
 
 > **Reguli din curs pentru POSTARE (aprobate de Andreea 2026-09-30):** caption-ul urmează hook → valoare → re-hook (o frază care
 > redeschide curiozitatea) → payoff (răspunsul promis) → **încheiere firească**; un pas de urmat apare doar dacă brief-ul îl pune („Ce produce”), iar atunci e o singură acțiune (vezi `tone_of_voice.md`, „Caption IG” pentru întrebare și fraza de trimitere). La conținut educațional: Problemă → Cauză → Pas → Limită (la comparații structura o dă comparația, `content_strategy.md`), o singură problemă precisă, forma din brief
@@ -43,8 +43,7 @@ inainte sa continui — nu alegi pe cont propriu. Daca ea a cerut explicit un ti
 de fapte (ex: "un review despre X") si nu ti-a dat destule detalii, dezvolti parerile din notele ei (nu adaugi experiente neexprimate fara aprobarea ei, exceptia permanenta 21-22.10) sau alegi alt produs, fara sa o intrebi (fapte de produs, cifre, preturi nu se inventeaza).
 
 **Brief de la director:** daca itemul din planul activ are un brief (campul „Brief” al itemului, fisier in
-`outputs/briefuri/`), citeste-l primul si respecta-l — obiectivul, mesajul, hook-ul si faptele de acolo
-au prioritate fata de alegerile tale.
+`outputs/briefuri/`), citeste-l primul si respecta-l — obiectivul, mesajul, hook-ul si faptele de acolo.
 
 Pe baza ideii (data de Andreea sau aleasa de tine), scrie:
 

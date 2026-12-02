@@ -21,7 +21,7 @@ Nu explici cum poate fi interpretată o propoziție. Dacă nu sună natural citi
 1. **Sens înainte de frază.** Pentru fiecare propoziție scrii mai întâi, într-o linie simplă, **ce trebuie să înțeleagă cititoarea** („concealer-ul se amestecă ușor peste fondul Rare Beauty, greu peste MUP”). Abia apoi scrii fraza **din acest sens**, nu din cuvintele notei sursă. Notele Andreei sunt prescurtări și argou; nu se copiază în slide.
 2. **Referințe explicite.** Prima dată când apare un produs: categoria + numele („fondul de ten Rare Beauty”, „concealer-ul Estée Lauder”). Niciodată „peste X”, „cu el”, „pe ăsta” fără să se știe la ce se referă.
 3. **Cum vorbești:** ca unei prietene, propoziții scurte, verbe românești obișnuite. Dacă o expresie nu o spui cu voce tare unei prietene, nu o scrii.
-4. **Nu ghici sensul.** Dacă o formulare din notă are două sensuri posibile, nu alegi tu: o reformulezi fără acea informație sau semnalezi în raport „sens neclar” și orchestratorul o întreabă pe Andreea (o singură dată, grupat; GRESELI 5, 15).
+4. **Nu ghici sensul.** Dacă o formulare din notă are două sensuri posibile, nu alegi tu: scrii `ÎNTREBARE PENTRU ANDREEA` în fișier, iar orchestratorul o întreabă (GRESELI 15).
 5. **Test orb.** `auditor-copywriting` (Partea A) citește textul fără note, cu voce tare; ce nu sună firesc se rescrie, păstrând sensul.
 
 ## Calcuri și formulări observate de agenți (exemple, nu reguli confirmate de Andreea; sensurile confirmate de ea sunt în secțiunea de mai jos)
@@ -56,7 +56,7 @@ Exemplu: din „în rest e super” poți construi o opinie mai fluentă. Nu po�
 **Criteriul final:** sună natural în română, e ușor de înțeles, păstrează fidel ce a vrut să transmită.
 
 ## Exemple concrete de raționament (Andreea, 2026-10-12)
-Sunt **modele de raționament, nu șabloane de copiat**. Pentru fiecare produs: (1) identifici sensul notei originale; (2) formulezi o opinie naturală; (3) verifici că textul păstrează exact experiența ei. Dacă o reformulare introduce o informație nouă, nu o folosești fără confirmare — păstrezi formularea neutră.
+Sunt **modele de raționament, nu șabloane de copiat**. Pentru fiecare produs: (1) identifici sensul notei originale; (2) formulezi o opinie naturală; (3) verifici că textul păstrează exact experiența ei. Dacă o reformulare introduce o informație nouă, nu o folosești fără confirmare.
 
 **1. Fondul de ten (observații separate, clare)**
 - Problematic: „Pe tenul meu gras nu se crapă, nu-mi apare sebum și e hidratant.” (comportament, sebum și hidratare amestecate într-o construcție ambiguă)
@@ -66,7 +66,7 @@ Sunt **modele de raționament, nu șabloane de copiat**. Pentru fiecare produs: 
 **2. Pielea după duș (senzație exprimată complet)**
 - Problematic: „După duș pielea e ok: nu trage și nu e nici prea hidratată.” („nu trage” e incomplet)
 - Mai natural: „După duș, pielea nu mă strânge și nici nu rămâne cu o senzație exagerată de hidratare.” (se păstrează „ok, nu extraordinar”)
-- Nu adaugi senzații pe care nu le-a menționat. Dacă nota e ambiguă, păstrezi sensul confirmat.
+- Nu adaugi senzații pe care nu le-a menționat. Dacă nota e ambiguă, nu alegi: `ÎNTREBARE PENTRU ANDREEA` (GRESELI 15).
 
 **3. Concealerul (comportament la aplicare, termeni firești)**
 - Problematic: „Peste Rare Beauty se unește imediat cu pielea.” (metaforă; ce se unește? peste ce?)

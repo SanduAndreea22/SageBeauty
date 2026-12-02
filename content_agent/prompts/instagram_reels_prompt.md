@@ -10,7 +10,7 @@
 > **Reguli din curs (aprobate de Andreea 2026-09-30: „fă reguli din toate”):** hook-urile (tipuri, formula, alegerea finală,
 > poziție nu atac) din `tone_of_voice.md`; structura hook → valoare → re-hook → payoff → încheiere firească (un pas de urmat doar dacă brief-ul îl pune); rubrica și tipul din brief,
 > cu regulile de conținut din `content_strategy.md`; verificarea din `verificare.md` §1–§2.
-> Sursa: `knowledge/curs/notite.md`. Regula „nimic inventat” rămâne mai presus de orice formulă.
+> Sursa: `knowledge/curs/notite.md`. Regula „nimic inventat” se aplică oricărei formule.
 
 > Dupa profilul strategic, citeste `content_agent/context/brand.md`, `content_agent/context/audience.md`,
 > `content_agent/context/tone_of_voice.md`, `content_agent/context/content_strategy.md`,
@@ -31,8 +31,7 @@ continut"). Daca nu exista plan aprobat (doar ciorna) sau s-a epuizat, ii propui
 inainte sa continui. Nu presupune ca fiecare item din plan e un reel; reelul vine ca format propus de director sau la cererea ei.
 
 **Brief de la director:** daca itemul din planul activ are un brief (campul „Brief” al itemului, fisier in
-`outputs/briefuri/`), citeste-l primul si respecta-l — obiectivul, mesajul, hook-ul si faptele de acolo
-au prioritate fata de alegerile tale.
+`outputs/briefuri/`), citeste-l primul si respecta-l — obiectivul, mesajul, hook-ul si faptele de acolo.
 
 Pe baza ideii (data de Andreea sau aleasa din plan), genereaza:
 
@@ -44,7 +43,7 @@ Pe baza ideii (data de Andreea sau aleasa din plan), genereaza:
 
 - **Hook-ul trebuie sa opreasca scroll-ul in primele 2 secunde** — scena 1 arata rezultatul final sau concluzia, nu introduceri lungi.
 - **Reel generat cu AI din colajul de storyboard** (decizia Andreei, 14.11.2026): fara filmare reala, fara avatar si fara voce generata. Andreea genereaza colajul si videoul; tu scrii doar prompturile.
-- **PROMPT A (colaj):** o singura imagine, 5 coloane × 3 randuri, 15 cadre in ordinea scenelor, fara text pe cadre. Prioritate: aspectul produsului din poza reala de referinta. Fata (cand apare in reel): poza ei de referinta + blocul de fidelitate din `identitate_vizuala.md`. Negative stricte: fara alt produs, fara logo inventat, fara mainile sau fata deformate.
+- **PROMPT A (colaj):** o singura imagine, 5 coloane × 3 randuri, 15 cadre in ordinea scenelor, fara text pe cadre. Aspectul produsului din poza reala de referinta. Fata (cand apare in reel): poza ei de referinta + blocul de fidelitate din `identitate_vizuala.md`. Negative stricte: fara alt produs, fara logo inventat, fara mainile sau fata deformate.
 - **PROMPT B (video):** scurt si pe scene — FORMAT (9:16, ~10 secunde), SCENE SI MISCARE (~6 scene), STIL VIZUAL, CONSISTENTA (acelasi produs, aceeasi fata), IMPORTANT (colajul nu se afiseaza ca grila statica, ci e ghid de scene), AUDIO.
 - Durata tinta: ~10 secunde.
 - **Experiente, pareri si formulari:** `content_agent/REGULI-COMUNE.md`, sectiunea 1 (dezvolti din observatiile ei doar la EXPERIENTA/MIXT, limite: GRESELI 16; nu inventezi fapte, cifre, preturi; experienta nespusa de ea = doar PROPUSA, marcata `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`).

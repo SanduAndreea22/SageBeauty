@@ -12,7 +12,7 @@
 > **Story „picant”, nu banal** (curs 30.09): problemă recognoscibilă, opinie clară, dovadă cu context, interacțiune
 > relevantă — niciodată „bună dimineața”/cafea fără context sau înainte/după fără poveste. **CTA = un pas simplu:** „Scrie-mi…”,
 > o alegere („natural sau definit?”). Stories se fac pentru un item din planul activ sau la cererea ei (Andreea, 14.11.2026).
-> Sursa: `knowledge/curs/notite.md`. Regula „nimic inventat” rămâne mai presus de orice formulă.
+> Sursa: `knowledge/curs/notite.md`. Regula „nimic inventat” se aplică oricărei formule.
 
 > Agentul lucreaza DOAR pentru un item Stories din plan sau la cererea explicita a Andreei (14.11.2026). Titlul/caption-ul de TikTok si caption-ul de Instagram le scrie `agent-postare` / `agent-carusel`; tu nu livrezi varianta TikTok.
 
