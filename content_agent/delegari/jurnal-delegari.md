@@ -258,3 +258,5 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 250 | 02.12 | auditor-reguli | audit pe lot după aplicarea textului aprobat (10 fișiere) | cereri/2026-12-02-auditor-reguli-pe-lot-dupa-aplicare.md |
 | 251 | 02.12 | auditor-reguli | text exact: fișa scurtată + skill pentru verificator-fapte | cereri/2026-12-02-auditor-reguli-skill-verificator-fapte.md |
 | 252 | 02.12 | auditor-reguli | text exact: fișa scurtată + skill pentru auditor-copywriting | cereri/2026-12-02-auditor-reguli-skill-auditor-copywriting.md |
+| 253 | 02.12 | auditor-reguli | audit pe lot după regulile aplicate azi (v2, 16 fișiere) | cereri/2026-12-02-auditor-reguli-pe-lot-v2.md |
+| 254 | 02.12 | auditor-reguli | curățenie: inventar reguli învechite cu text exact de șters | cereri/2026-12-02-auditor-reguli-curatenie.md |

@@ -1,0 +1,6 @@
+# Cerere Andreea, 02.12.2026 (către auditor-reguli), cuvânt cu cuvânt
+
+«da porneste, dar as vrea sa facem putin si curatenie . sa stergem ce nu mai e de actualitate din reguli»
+
+## Adăugire tehnică (nu e cuvântul ei)
+Partea 1 din cererea ei («da porneste»): audit PE LOT după regulile aplicate azi (02.12). Fișierele atinse: `.claude/agents/verificator-fapte.md`, `.claude/agents/auditor-copywriting.md`, `.claude/agents/agent-carusel.md`, `.claude/agents/agent-postare.md`, `.claude/agents/director-marketing.md`, `.claude/agents/auditor-reguli.md`, `.claude/agents/arbitru.md`, `.claude/skills/verificator-fapte/SKILL.md`, `.claude/skills/auditor-copywriting/SKILL.md`, `content_agent/GRESELI-CARE-NU-SE-REPETA.md`, `content_agent/REGULI-COMUNE.md`, `content_agent/orchestrator.md`, `content_agent/CLAUDE.md`, `content_agent/prompts/director_marketing.md`, `content_agent/prompts/studio_campanie.md`, `content_agent/context/abordare-noua/00-CITESTE-ma.md`. Caută contradicții, dubluri, trimiteri rupte create de modificări (numerotări, «pasul 9.2», «punctul 9a», liste de citit, skill-uri citite cu `Read`). Raport în `audit/2026-12-02-pe-lot-dupa-aplicare.md`. Nu modifica nimic în afara raportului.
