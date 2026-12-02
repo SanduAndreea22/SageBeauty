@@ -255,3 +255,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 247 | 01.12 | arbitru | Jo 3: a doua picare pe nuanța slide 4 (formulare) | cereri/2026-12-01-arbitru-jo3-nuanta-slide4.md |
 | 248 | 01.12 | agent-carusel | aplică decizia arbitru: nuanța slide 4 | cereri/2026-12-01-agent-carusel-decizia-arbitru-jo3.md |
 | 249 | 01.12 | auditor-reguli | text exact pentru propunerile 1, 2, 3 (GRESELI 5/15), 4 (după «Aprob») | cereri/2026-12-01-auditor-reguli-propuneri-text-exact.md |
+| 250 | 02.12 | auditor-reguli | audit pe lot după aplicarea textului aprobat (10 fișiere) | cereri/2026-12-02-auditor-reguli-pe-lot-dupa-aplicare.md |
