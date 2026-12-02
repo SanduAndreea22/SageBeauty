@@ -1498,3 +1498,9 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-12-02 — B1: «ten gras» (Andreea, cuvânt cu cuvânt): «Eu am text mixt: adică si gras si sensibil toate»
 - Citit ca «ten mixt» (typo «text»): și gras și sensibil, toate; în acord cu `knowledge/analiza_ten.md` rd. 15 («ten mixt (variază între uscat, gras și sensibil)», 16.11). Exemplele «ten gras» din `prompts/instagram_carousel_prompt.md` rd. 65, `prompts/instagram_post_prompt.md` rd. 91 și `verificare.md` rd. 188 → «ten mixt».
+
+## 2026-12-02 — Skill-urile conțin regulile; fișele doar identitatea (Andreea: «dar stii ce as fi vrut la skill sa nu apara citeste fisa x...sa aiba efectiv regulile din fisa x acolo» → «Da, începe cu skill-urile» → «aprob restul»)
+- Aplicat din `audit/2026-12-02-skill-complet-verificator-fapte.md` și `audit/2026-12-02-skill-complet-auditor-copywriting.md`: `.claude/skills/verificator-fapte/SKILL.md` și `.claude/skills/auditor-copywriting/SKILL.md` conțin toate regulile (rol, citiri, pași, intrări/ieșiri, colaborare, validare); fișele `.claude/agents/verificator-fapte.md` și `auditor-copywriting.md` au doar antetul, o propoziție de rol, linia «Citește întâi GRESELI» și instrucțiunea de a citi skill-ul cu `Read`. Fără `skills:`. Pașii păstrează numerele (2.10, 9.2, pasul 8).
+- Cele 11 puncte din skill-ul auditorului: comparate mecanic cu `verificare.md` (66 de rânduri, 0 diferențe).
+- Trimiteri actualizate: `CLAUDE.md` (rd. 7, 114, 122, 129, 140, 146, 182), `REGULI-COMUNE.md` (rd. 3, 24), `orchestrator.md` rd. 10, `arbitru.md` rd. 13 și 34. Scoasă din `GRESELI` rd. 18 propoziția «El verifica si mesajul tau catre ea».
+- Regulile din GRESELI NU se copiază în skill-uri (Andreea, 02.12: «lasam asa momentan»). Nerulat: `auditor-reguli` pe lot după aceste modificări.

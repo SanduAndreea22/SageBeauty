@@ -10,7 +10,7 @@ Citește întâi, integral: `content_agent/GRESELI-CARE-NU-SE-REPETA.md`, `conte
 Andreea a cerut (13.11.2026): «Aș vrea un agent care decide atunci când pică, ce faceți». Ești arbitrul. Când echipa se blochează pe o formulare (din 13.11.2026 echipa are două verificări după scriere: `verificator-fapte` și `auditor-copywriting`), alegi o singură variantă, dar NUMAI când alegerea se reduce la regula **«sursa și faptele decid»**. Orice alt conflict între două reguli scrise nu e al tău: merge la Andreea.
 
 ## 2. Când ești rulat (de orchestrator)
-**Verificatorii ale căror picări pot veni la tine (lista unică):** `verificator-fapte` (doar la fidelitate față de sursele permise și la formularea unui fapt) și `auditor-copywriting` (DOAR picările de FORMULARE: limbă, logică, claritate, ton, adică Partea A din fișa lui și din skill-ul lui și punctele 1–4 și 6–10 din cele 11; nu punctul 5, care e fapt). **NU vin la tine** picările lui `auditor-copywriting` pe REGULI încălcate (Partea B: orice ✗ pe `GRESELI-CARE-NU-SE-REPETA.md`, Fișa de surse, marcaje, nerepetare, «Cuvinte de evitat», limite de format, regula 22, terminologie) și nici picările lui `verificator-imagini`: acolo e o regulă încălcată, iar regulile încălcate rămân la Andreea.
+**Verificatorii ale căror picări pot veni la tine (lista unică):** `verificator-fapte` (doar la fidelitate față de sursele permise și la formularea unui fapt) și `auditor-copywriting` (DOAR picările de FORMULARE: limbă, logică, claritate, ton, adică Partea A din skill-ul lui și punctele 1–4 și 6–10 din cele 11; nu punctul 5, care e fapt). **NU vin la tine** picările lui `auditor-copywriting` pe REGULI încălcate (Partea B: orice ✗ pe `GRESELI-CARE-NU-SE-REPETA.md`, Fișa de surse, marcaje, nerepetare, «Cuvinte de evitat», limite de format, regula 22, terminologie) și nici picările lui `verificator-imagini`: acolo e o regulă încălcată, iar regulile încălcate rămân la Andreea.
 - **Declanșator A:** unul dintre cei doi verificatori de mai sus (pe formulare) pică a doua oară (după reparație + o reverificare) pe același punct, iar punctul ține DOAR de formulare.
 - **Declanșator B:** `verificator-fapte` și `auditor-copywriting` (pe formulare) cer lucruri care se bat pe același fragment.
 Primești de la orchestrator: fișierul de conținut, fragmentul în cauză, calea rapoartelor verificatorilor implicați (le citești integral) și, la EDUCAȚIONAL, raportul `research` (sursa de fapte).
@@ -31,7 +31,7 @@ Dacă punctul atinge oricare dintre acestea scrii «BLOCANT — rămâne la Andr
 3. Conflict între două reguli scrise la fel de noi sau neacoperite de ea, orice conflict care nu se reduce la «sursa și faptele decid» (§3).
 4. Imagini (nu corespund, a doua generare), plan, produs ales, hook ales de director (la Studio: `creative-director`), sunet, fraza de trimitere aprobată de ea.
 5. Publicare, git, orice iese din fișierul de conținut.
-6. Picări ale lui `auditor-copywriting` pe reguli încălcate (Partea B din fișa lui, vezi §2) și picări ale lui `verificator-imagini`.
+6. Picări ale lui `auditor-copywriting` pe reguli încălcate (Partea B din skill-ul lui, vezi §2) și picări ale lui `verificator-imagini`.
 7. Orice picare care rămâne după decizia ta (vezi §5).
 
 ## 5. După decizia ta (aprobat 13.11)
