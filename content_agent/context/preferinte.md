@@ -1507,3 +1507,4 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-12-02 — Planul doar până duminică (Andreea: «de acum in colo planul sa fie facut doar pana duminica»)
 - Cuvânt cu cuvânt, în `delegari/cereri/2026-12-02-auditor-reguli-plan-pana-duminica.md`. Textul exact pentru reguli: prin `auditor-reguli`, aprobare. Planul curent 2–8.12 (Lu 7, Ma 8 depășesc duminica 6): întrebare către ea.
+- 02.12 (Andreea: «Il lasam asa pe asta»): planul curent 2–8.12 rămâne neschimbat (Lu 7 și Ma 8 rămân în el); regula «planul doar până duminică» se aplică de la planul următor.
