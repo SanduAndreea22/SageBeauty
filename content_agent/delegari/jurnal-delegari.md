@@ -264,3 +264,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 256 | 02.12 | auditor-reguli | skill complet pentru auditor-copywriting | cereri/2026-12-02-auditor-reguli-skill-complet-auditor-copywriting.md |
 | 257 | 02.12 | auditor-reguli | audit pe lot după skill-urile complete | cereri/2026-12-02-auditor-reguli-pe-lot-v3.md |
 | 258 | 02.12 | auditor-reguli | text exact: planul se face doar până duminică | cereri/2026-12-02-auditor-reguli-plan-pana-duminica.md |
+| 259 | 02.12 | auditor-reguli | planul până duminică: text refăcut după D3 (duminica doar analiză) | cereri/2026-12-02-auditor-reguli-plan-pana-duminica-d3.md |
