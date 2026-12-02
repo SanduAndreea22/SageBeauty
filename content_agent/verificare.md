@@ -185,7 +185,7 @@ La final, oferă un verdict general asupra caruselului și versiunea finală a t
 
 ## 5b-IG. Crestere pe Instagram (plan aprobat 2026-09-29)
 
-- [ ] Prima fraza din caption-ul IG are cuvinte-cheie reale (ten gras; la EXPERIENTA/MIXT si produsele ei), in vocea ei, nu lista de cuvinte.
+- [ ] Prima fraza din caption-ul IG are cuvinte-cheie reale (ten mixt; la EXPERIENTA/MIXT si produsele ei), in vocea ei, nu lista de cuvinte.
 - [ ] Fraza de trimitere: optionala (`tone_of_voice.md`, „Intrebarea finala si fraza de trimitere”); la caption-urile deja aprobate ramane la final.
 - [ ] Exista alt text pentru fiecare imagine/slide.
 

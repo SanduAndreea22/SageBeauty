@@ -6,7 +6,7 @@
 > - **Sa 28.11:** nimic de postat. Nimic gata conform regulilor (12 din 14 agenți, 27.11), iar Andreea (28.11): «Dacă nu avem plan nu avem cum să postăm nimic». **Du 29.11: pauză de postări**, zi de analiză și de decizie pentru planul următor. Planul 23–29.11 nu mai are niciun item de postat.
 > - **Principii ale ei (27.11):** doar regulile în vigoare în ziua planului și a postării; aprobarea unui plan nu aprobă imaginile sau excepțiile; ce era înainte de o schimbare de reguli nu se mai aplică.
 > - **PAUZĂ (Andreea, 28.11): «Vreau să luăm o mică pauză. Revin luni.»** Nu se pornește nimic până revine (Lu 30.11). Analiza și planul următor, pe care ea le legase de duminică, se discută la întoarcere, la cererea ei. Citirile caruselului cu buze (24h/48h) le trimite ea când poate.
-> - **Așteaptă de la ea:** răspuns la B1 («ten gras»: fapt al ei sau exemplu?) și deciziile B2–B7 din `audit/2026-12-02-curatenie-reguli-invechite.md`. A1, A3, D4, D5 și corecturile din auditul pe lot au fost aplicate 02.12.
+> - **Așteaptă de la ea:** deciziile B2–B7 (B1 rezolvat 02.12: «ten mixt») din `audit/2026-12-02-curatenie-reguli-invechite.md`. A1, A3, D4, D5 și corecturile din auditul pe lot au fost aplicate 02.12.
 > - Istoricul de mai jos nu e starea de acum.
 
 > Starea la zi, 17–18.11.2026 (comparația cu abordarea nouă în curs). Istoricul de mai jos rămâne (Andreea, 14.11: n-a cerut ștergerea planurilor și a postărilor, doar a abordărilor vechi).

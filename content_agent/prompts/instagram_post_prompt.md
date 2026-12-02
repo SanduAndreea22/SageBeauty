@@ -88,7 +88,7 @@ Hashtag-uri: [max 5, alese liber, cu legătură cu contul: `context/tone_of_voic
 Sunet: [melodie propusă `[DE APROBAT]`: "Titlu" – Artist (existența o verifică Andreea în aplicație); volum mic; alternativă: sunet original dacă vrea să promoveze]
 INSTAGRAM — CRESTERE (plan aprobat 2026-09-29, `outputs/rapoarte/2026-09-29-plan-crestere-instagram.md`):
 Prima fraza din caption: [contine cuvintele pe care le-ar cauta publicul — doar din faptele ei: ex. "ten gras", numele produselor/brandurilor reale — in vocea ei, fara liste de cuvinte]
-Fraza de trimitere (optionala la postarile noi; daca exista, la final, dupa intrebare): [cere o trimitere, nu like/cumparare — ex. "Trimite-i-o prietenei cu ten gras."]
+Fraza de trimitere (optionala la postarile noi; daca exista, la final, dupa intrebare): [cere o trimitere, nu like/cumparare — ex. "Trimite-i-o prietenei cu ten mixt."]
 Alt text: [cate o propozitie per imagine/slide care descrie ce se vede — Andreea o lipeste la Setari avansate → Scrie textul alternativ]
 
 ```

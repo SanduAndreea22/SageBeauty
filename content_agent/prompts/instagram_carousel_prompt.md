@@ -62,7 +62,7 @@ TEST ARGUMENT: [pentru fiecare verdict, propoziția care îl justifică]
 
 CAPTION IG: [O SINGURĂ FRAZĂ; excepție: carusel de recenzie a unui produs = 2 propoziții. Lungimea, emoji și ce nu repetă din imagini: `context/tone_of_voice.md`, „Caption IG” (loc unic); fără liste de produse/nuanțe (rămân în alt text)]
 HASHTAG-URI IG: [max 5, alese liber, cu legătură cu contul: `context/tone_of_voice.md`]
-Prima frază din caption: [conține cuvintele pe care le-ar căuta publicul — doar din faptele ei, ex. „ten gras”, numele produselor/brandurilor reale — în vocea ei, fără liste de cuvinte]
+Prima frază din caption: [conține cuvintele pe care le-ar căuta publicul — doar din faptele ei, ex. „ten mixt”, numele produselor/brandurilor reale — în vocea ei, fără liste de cuvinte]
 Fraza de trimitere: [opțională; `tone_of_voice.md`, „Intrebarea finala si fraza de trimitere”]
 Alt text: [câte o propoziție pe imagine/slide, despre ce se vede]
 
