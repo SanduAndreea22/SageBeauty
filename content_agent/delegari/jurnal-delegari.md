@@ -266,3 +266,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 258 | 02.12 | auditor-reguli | text exact: planul se face doar până duminică | cereri/2026-12-02-auditor-reguli-plan-pana-duminica.md |
 | 259 | 02.12 | auditor-reguli | planul până duminică: text refăcut după D3 (duminica doar analiză) | cereri/2026-12-02-auditor-reguli-plan-pana-duminica-d3.md |
 | 260 | 02.12 | auditor-reguli | personalele nu se analizează (varianta A): text exact | cereri/2026-12-02-auditor-reguli-personale-fara-analiza.md |
+| 261 | 03.12 | agent-carusel | prompt prost: fața ei deformată pe slide 1 (rescriere prompturi cu fața) | cereri/2026-12-03-agent-carusel-prompt-fata-deformata-jo3.md |
