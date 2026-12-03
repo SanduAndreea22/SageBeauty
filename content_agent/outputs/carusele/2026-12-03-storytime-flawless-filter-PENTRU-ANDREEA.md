@@ -53,7 +53,7 @@ Andreea relaxată, la un blat de marmură crem, cu flaconul Flawless Filter în 
 ## TikTok (photo mode, aceleași 6 imagini)
 **Titlu:**
 ```
-Povestea mea cu Flawless Filter ✨ (formulare diferită de copertă; GRESELI 22)
+Povestea mea cu Flawless Filter ✨
 ```
 **Descriere:**
 ```
