@@ -284,3 +284,6 @@ Text verbatim: «Vreau un Storytime amuzant despre evoluția preferințelor mele
 
 ## 03.12 (Andreea, prin analiza unui alt asistent, pe care a lipit-o în chat): întrebare de interacțiune pentru un brief viitor
 Idee, nu cerere: la o postare viitoare despre un produs folosit în mai multe feluri, întrebarea din caption poate fi o alegere simplă, ex. «Voi îl folosiți singur, sub fond de ten sau amestecat cu acesta?» (alegere de experiență, ușor de răspuns). NU se aplică retroactiv la Jo 3 (caption-ul verificat rămâne cum e; decizia ei, 03.12). Locul întrebării îl alege directorul la brief (`context/tone_of_voice.md`, «Intrebarea finala»). Fără plan, brief sau agenți porniți.
+
+## 03.12 (Andreea: «C»): interacțiuni zilnice scurte pe TikTok, în nișa beauty (adaptat dintr-un pas de curs lipit de ea)
+Origine: un text de curs («Pasul 2: creează un cont nou de TikTok, două zile fără postări, interacționează în nișă; nișa recomandată: politică»). Andreea a ales varianta C: nu cont nou și nu altă nișă, ci adaptarea ideii la beauty (like-uri, comentarii sincere și urmăriri de conturi relevante din nișa ei, câteva minute pe zi). Statut: idee pentru directorul de marketing, de propus la planul următor (Lu 7–Du 13); fără plan, brief sau agenți porniți acum. Contul SageBeauty rămâne cel actual; fără strategie de politică.
