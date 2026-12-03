@@ -1,0 +1,6 @@
+# Cerere Andreea, 03.12.2026 (către verificator-imagini), cuvânt cu cuvânt
+
+(Andreea a trimis cele 6 imagini generate din promptul rescris, fără mesaj; mai devreme: «Promptul e prost. Uita te si tu ce deformata e fata mea», despre prima versiune a slide-ului 1.)
+
+## Adăugire tehnică (nu e cuvântul ei)
+Verifici cele 6 imagini ale caruselului Jo 3 «Storytime: Flawless Filter» (TIP: EXPERIENȚĂ). Imaginile (v2): `outputs/carusele/imagini-generate/2026-12-03-storytime-slide1-v2.png` … `slide6-v2.png`. Decupaje mărite (3x pe text și flacon, 2x pe față): `outputs/carusele/imagini-generate/decupaje/`. Poza reală a produsului: `knowledge/poze/charlotte-tilbury-hollywood-flawless-filter-pagina-produs.jpg`; poza de referință a feței: `knowledge/poze/andreea-referinta-fata.jpg`. Textul exact de pe fiecare imagine și «Litere de confirmat»: `outputs/carusele/2026-12-03-storytime-flawless-filter-PENTRU-ANDREEA.md`, secțiunea «Prompturi pentru imagini». Versiunea v1 a slide-ului 1 (respinsă de ea pentru fața deformată): `…slide1-v1-fata-deformata.png`. Verdict per slide (BUN / DE REFACUT / NEVERIFICAT), scrisul mic separat, ce vezi comparabil la față. Raport în `outputs/carusele/_verificari/2026-12-03-storytime-flawless-filter.imagini.md` (sau în reply, dacă nu poți scrie).

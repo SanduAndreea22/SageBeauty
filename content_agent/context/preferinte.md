@@ -1521,3 +1521,4 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 
 ## 2026-12-03 — Fața deformată pe slide 1 (Andreea, cuvânt cu cuvânt): «Promptul e prost. Uita te si tu ce deformata e fata mea»
 - Imagine salvată: `outputs/carusele/imagini-generate/2026-12-03-storytime-slide1-v1-fata-deformata.png`. Cerere către `agent-carusel`: `delegari/cereri/2026-12-03-agent-carusel-prompt-fata-deformata-jo3.md`.
+- 03.12 (Andreea): a trimis cele 6 imagini generate din promptul rescris (v2). Salvate în `outputs/carusele/imagini-generate/` (+ decupaje 3x/2x). Cerere către `verificator-imagini`: `delegari/cereri/2026-12-03-verificator-imagini-jo3.md`.
