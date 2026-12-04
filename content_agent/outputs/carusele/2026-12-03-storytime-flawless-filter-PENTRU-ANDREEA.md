@@ -2,7 +2,7 @@
 
 ## Ce ai de făcut
 1. **Imaginile:** generezi cele 6, **fiecare într-o conversație nouă în ChatGPT**, cu promptul copiat din blocul lui (mai jos) și cu pozele încărcate unde scrie «Încarci» (calea e în bloc). Mi le trimiți și le trimit la `verificator-imagini`.
-2. **Postezi joi 03.12** (ora o alegi tu, contează când poți) și îmi spui ora. Citiri: 24h vineri 04.12, 48h sâmbătă 05.12, TikTok și Instagram separat.
+2. **Postat vineri 04.12, ora 10:03.** Citiri: 24h sâmbătă 05.12 (10:03), 48h duminică 06.12 (10:03), TikTok și Instagram separat.
 3. **Sunetul TikTok:** «Golden Hour» – JVKE: verifici în aplicație că există; dacă nu, sunet original. După postare, verifică dacă descrierea a apărut pe fiecare platformă.
 
 Pachetul de postare (descrieri, hashtag-uri, alt text, titlu TikTok) e chiar mai jos: fiecare element e într-un bloc separat, cu butonul de copiere.
