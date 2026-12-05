@@ -1,0 +1,9 @@
+# Raport verificator-imagini, Du 06.12 «Ghetuța mea de Moș Nicolae», imaginea v1 (salvat de orchestrator din răspunsul agentului, 06.12.2026)
+Imagine: `outputs/postari/imagini-generate/2026-12-06-mos-nicolae-v1.png` (4:5 ✓). Andreea: «Pare cam fake» / «Toată poza pare fake.»
+- **Verdict: DE REFACUT**, pe numele mare de pe paletă: pe imagine «NATA SHA DENO» (ultimele litere «NA» ascunse de manșeta ghetuței), pe produs «NATASHA DENONA». «SHA» posibil «SHIA»: NEVERIFICAT (decide Andreea pe zoom). Rodial BUN (nume mari exacte; «Rodial» alb; 2 produse; nimic în plus).
+- Linie de lipit în prompt (din poza reală): «pe paletă trebuie să scrie exact „NATASHA DENONA”, pe o singură linie verticală, cu toate cele 13 litere vizibile deasupra manșetei ghetuței; paleta iese din ghetuță cu cel puțin patru nuanțe la vedere».
+- Scris mic (decide Andreea): «lit from within» corect; «complexion enhancer» deformat («compleuen enhencer»); textul mărunt de pe clema paletei, ilizibil (ca pe poza reală).
+- De ce pare «fake»: (1) lumină care se contrazice: geam gri de iarnă, dar petic de soare pe pervaz și lumină aurie caldă pe produse; (2) sclipiciul din paletă e un model spiralat repetitiv, fără praf de fard și urme de utilizare; (3) culori «îmbunătățite» (carcasă albă → roz-gri; Rodial mai peachy); (4) Rodial nu pare așezat în ghetuță (baza se oprește deasupra manșetei; bloc bej neexplicat dedesubt); (5) paleta e prea mare față de ghetuță (e un mini); (6) prea curat, prea aranjat, ca un catalog.
+- Linii opționale de lipit dacă vrea să corecteze aspectul «fake»: carcasa albă, nu roz; pudră presată cu granulație fină, cu urme fine de praf; flaconul cu baza în ghetuță; o singură sursă de lumină, rece și difuză; paleta mini în proporție reală.
+- Fundal: fără urme din țesătura pozei reale; fără text, preț sau cod inventat; fără față și mâini.
+- Necitit declarat: abordare-noua 01, 02, 05, 06; preferinte.md.
