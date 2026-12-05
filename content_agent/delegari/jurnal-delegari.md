@@ -274,3 +274,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 266 | 05.12 | agent-postare | text complet Du 6 pe H1 (caption, TikTok, prompt poză, alt text) | cereri/2026-12-05-agent-postare-text-du6.md |
 | 267 | 05.12 | verificator-fapte | Du 6 Moș Nicolae, text final (prima trecere) | cereri/2026-12-05-verificator-fapte-du6.md |
 | 268 | 05.12 | auditor-copywriting | Du 6 Moș Nicolae, text final (aceeași versiune ca verificator-fapte) | cereri/2026-12-05-auditor-copywriting-du6.md |
+| 269 | 05.12 | agent-postare | reparație unică Du 6 (E1, E2, punctul de urmat, accent Moș Nicolae fără concept nou) | cereri/2026-12-05-agent-postare-reparatie-unica-du6.md |
