@@ -77,12 +77,12 @@ HOOK: Curiozitate (H1, cu «care două produse» în loc de «ce două produse»
 
 ## Caption Instagram (poză fără text pe imagine; 4 propoziții)
 Ghetuța de Moș Nicolae e mică. Eu știu deja care două produse ar încăpea în a mea.
-Sunt Natasha Denona Mini Eyeshadow Palette, care se blenduiește foarte ușor și dă și look-uri naturale, și mai intense, și Rodial Banana Lowlighter, care luminează sub ochi și face tenul să arate mai fresh și odihnit 🎁
-Tu ce ai pune în ghetuța ta de beauty?
+E vorba de Natasha Denona Mini Eyeshadow Palette, care se blenduiește foarte ușor și oferă atât look-uri naturale, cât și mai intense, și de Rodial Banana Lowlighter, care luminează sub ochi și face tenul să arate mai fresh și odihnit 🎁
+Tu ce produs de beauty ai pune în ghetuța ta de Moș Nicolae?
 
 Hashtag-uri: #MosNicolae #BeautyDiaries #NatashaDenona #RodialBanana #BeautyRomania
 
-(2 emoji în caption: 🎁 aici; fără al doilea. Hashtag-uri: clusterul diferă de postările recente din log; #nataschadenona/#rodial/#makeupromania au fost într-o postare mai veche din octombrie, aici combinația e alta.)
+(1 emoji în caption: 🎁 aici. Hashtag-uri: clusterul diferă de postările recente din log; #nataschadenona/#rodial/#makeupromania au fost într-o postare mai veche din octombrie, aici combinația e alta.)
 
 ## Idee de vizual
 O ghetuță simplă de Moș Nicolae pe un pervaz, cu cele două produse ale ei strecurate în ea: paleta cu cele 5 nuanțe la vedere și flaconul cu capac argintiu ieșind din ghetuță. Lumină de dimineață, ivory/crem cu un accent teracotă. Fără text, fără mâini, fără față.
@@ -96,7 +96,7 @@ Lista cuvintelor cu diacritice care trebuie confirmate pe imagine: niciuna (pe i
 Haine: nu se aplică (fără persoană în imagine; nu se înscrie în `haine_folosite.md`).
 
 ## VARIANTA TIKTOK (aceeași imagine, photo mode)
-Titlu: Două produse pentru ghetuța mea 🎁
+Titlu: Ghetuța mea de Moș Nicolae, cu două produse 🎁
 Caption: Paleta Natasha Denona și Rodial Banana Lowlighter ar sta în ghetuța mea de Moș Nicolae. Tu ce ai pune în a ta?
 Hashtag-uri: #MosNicolae #BeautyDiaries #NatashaDenona #RodialBanana #BeautyRomania
 Sunet: `[DE APROBAT]` "Santa Tell Me" – Ariana Grande (existența o verifică Andreea în aplicație); volum mic; alternativă: sunet original.
@@ -108,9 +108,10 @@ Alt text: Pe un pervaz, într-o lumină de dimineață, o ghetuță teracotă de
 
 ## Frazele la persoana I, cu sursa
 1. «Eu știu deja care două produse ar încăpea în a mea.» — scenariul «ce ar sta în ghetuța mea», idee aprobată de ea în plan (01.12) și varianta B cerută de ea (05.12); alegerea celor două produse: `produse_incercate.md` (ambele «unul dintre produsele/paletele mele preferate»). Nu spune că a primit sau a cumpărat ceva.
-2. «Natasha Denona Mini Eyeshadow Palette, care se blenduiește foarte ușor și dă și look-uri naturale, și mai intense» — nota ei (10/10): «se blenduieste foarte usor», «atat look-uri naturale, cat si mai intense».
+2. «Natasha Denona Mini Eyeshadow Palette, care se blenduiește foarte ușor și oferă atât look-uri naturale, cât și mai intense» — nota ei (10/10): «se blenduieste foarte usor», «ofera atat look-uri naturale, cat si mai intense» (acum aproape literal).
 3. «Rodial Banana Lowlighter, care luminează sub ochi și face tenul să arate mai fresh și odihnit» — nota ei (9,5/10): «Lumineaza sub ochi», «face tenul sa arate mai fresh si odihnit».
-4. TikTok: «ar sta în ghetuța mea de Moș Nicolae» — același scenariu (fraza 1).
+4. TikTok: «ar sta în ghetuța mea de Moș Nicolae» și titlul «Ghetuța mea de Moș Nicolae, cu două produse» — același scenariu (fraza 1).
+5. IG, ultima linie: «Tu ce produs de beauty ai pune în ghetuța ta de Moș Nicolae?» — întrebare către cititoare, nu fraza ei despre sine; nu cere sursă.
 Fără experiențe propuse; fără marcaje.
 
 ## Condițiile directorului (verificate)
@@ -123,5 +124,14 @@ Verificare: ✅ pe text (tip/surse, adevăr față de notele ei și de pozele de
 Reguli verificate: tip + Fișă de surse ✓ · hook (min. 5 propus, ales de director) ✓ · caption 4 propoziții ✓ · întrebare la locul din brief ✓ · max 5 hashtag-uri ✓ · 2 emoji max ✓ · fără prețuri / ce conține produsul ✓ · termeni ei (Banana Lowlighter, «se blenduiește», «fresh și odihnit») ✓ · nerepetare vs ultimele 7 ✓ · tip hook ≠ ultimele 2 ✓ · prompt complet, din pozele deschise, cu referință ✓ · fără text pe imagine ✓ · registru haine: nu se aplică · citire 24h/48h: nu se aplică.
 
 Verifică dacă descrierea a apărut pe fiecare platformă după postare (memento pentru Andreea).
+
+## REPARAȚIE UNICĂ (agent-postare, 05.12.2026), după `.fapte.md` și `.auditor.md` și după cuvintele Andreei («Ce ciudat e fraza "sunt natasha...." am crezut ca zice eu sunt natasha...» / «Eu voiam ceva legat de mos Nicolae..accent pe asta..» / «Dar e ok»)
+- **E1 (fixat):** «Sunt Natasha Denona…» → «E vorba de Natasha Denona… și de Rodial Banana Lowlighter…» (referentul «două produse» e preluat; nu se mai citește «eu sunt»). Caption-ul rămâne la 4 propoziții.
+- **E2 (fixat):** «dă și look-uri naturale, și mai intense» → «oferă atât look-uri naturale, cât și mai intense» (cuvintele din nota ei).
+- **Accent Moș Nicolae (fără concept nou, fără experiență propusă, în limitele de format):** (a) ultima linie IG: «Tu ce ai pune în ghetuța ta de beauty?» → «Tu ce produs de beauty ai pune în ghetuța ta de Moș Nicolae?» (Moș Nicolae apare acum în hook, în întrebare și în hashtag; întrebarea promite același lucru ca hook-ul); (b) titlul TikTok «Două produse pentru ghetuța mea 🎁» → «Ghetuța mea de Moș Nicolae, cu două produse 🎁» (45 caractere, 1 emoji, ≠ hook). Hook-ul, poza, promptul, hashtag-urile, caption-ul TikTok rămân neschimbate. Nu am scris «azi e Moș Nicolae»: data publicării o hotărăște ea, iar o frază de dată ar deveni falsă dacă postează altă zi.
+- **Punct de urmat al lui `verificator-fapte` (alegerea celor două produse): rămâne ca acum.** Motiv: hook-ul e cel ales de director și rămâne (ea: «Dar e ok»); scenariul «ce ar sta în ghetuța mea» e aprobat de ea (plan 01.12 și varianta B, 05.12); în note ambele sunt «unul dintre preferatele mele», iar textul nu spune că sunt singurele sau primele două, deci nu contrazice nicio notă. Varianta «care două dintre preferatele mele» ar schimba hook-ul sau ar îngreuna propoziția 3 și ar risca un defect nou de limbă.
+- **Sugestii auditor 1–4:** neluate. «fresh» rămâne (cuvântul ei din notă); propoziția 3 nu se desparte (limita de 4 propoziții); nu adaug cuvânt de categorie la Rodial (nu e al ei în text).
+- Notă: numărul de emoji din caption IG corectat în fișier la 1 (era scris 2).
+- Reverificare: de rulat de `verificator-fapte` și `auditor-copywriting` pe tot textul publicat (versiunea nouă din `…ecrane.md`).
 
 **Pasul următor (propunere unică):** `verificator-fapte`, apoi `auditor-copywriting` pe textul de mai sus.
