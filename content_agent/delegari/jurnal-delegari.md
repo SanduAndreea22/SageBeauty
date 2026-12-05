@@ -272,3 +272,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 264 | 05.12 | agent-postare | hook-uri Du 6 Moș Nicolae (min. 5) | cereri/2026-12-05-agent-postare-hook-uri-du6.md |
 | 265 | 05.12 | director-marketing | alege hook Du 6 + aviz | cereri/2026-12-05-director-alege-hook-du6.md |
 | 266 | 05.12 | agent-postare | text complet Du 6 pe H1 (caption, TikTok, prompt poză, alt text) | cereri/2026-12-05-agent-postare-text-du6.md |
+| 267 | 05.12 | verificator-fapte | Du 6 Moș Nicolae, text final (prima trecere) | cereri/2026-12-05-verificator-fapte-du6.md |

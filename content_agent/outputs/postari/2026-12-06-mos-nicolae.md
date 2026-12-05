@@ -68,3 +68,60 @@ Verificare: incompletă (doar pasul cu hook-urile; caption, TikTok, poză și al
 **Reguli verificate (director):** tip + surse + rubrică ✓ · hook ≠ tipul ultimelor 2 din log ✓ · hook adevărat și livrat în caption ✓ · fără experiență nouă în hook ✓ · fără prețuri ✓ · nerepetare pe idei vs ultimele 7 ✓ · fără prompt de imagine scris de mine ✓ · platit ≠ organic: nu se aplică (fără cifre de postări) · NEVERIFICAT: nimic factual nou; pozele produselor nu le-am deschis (rămân pentru pasul cu promptul de poză).
 
 **Pasul următor (propunere unică):** `agent-postare` scrie caption-ul, TikTok-ul, alt textul și promptul de poză pe H1, după condițiile de mai sus?
+
+---
+
+# TEXT FINAL (agent-postare, 05.12.2026) — pe H1, cu condițiile directorului
+
+HOOK: Curiozitate (H1, cu «care două produse» în loc de «ce două produse», condiția 4).
+
+## Caption Instagram (poză fără text pe imagine; 4 propoziții)
+Ghetuța de Moș Nicolae e mică. Eu știu deja care două produse ar încăpea în a mea.
+Sunt Natasha Denona Mini Eyeshadow Palette, care se blenduiește foarte ușor și dă și look-uri naturale, și mai intense, și Rodial Banana Lowlighter, care luminează sub ochi și face tenul să arate mai fresh și odihnit 🎁
+Tu ce ai pune în ghetuța ta de beauty?
+
+Hashtag-uri: #MosNicolae #BeautyDiaries #NatashaDenona #RodialBanana #BeautyRomania
+
+(2 emoji în caption: 🎁 aici; fără al doilea. Hashtag-uri: clusterul diferă de postările recente din log; #nataschadenona/#rodial/#makeupromania au fost într-o postare mai veche din octombrie, aici combinația e alta.)
+
+## Idee de vizual
+O ghetuță simplă de Moș Nicolae pe un pervaz, cu cele două produse ale ei strecurate în ea: paleta cu cele 5 nuanțe la vedere și flaconul cu capac argintiu ieșind din ghetuță. Lumină de dimineață, ivory/crem cu un accent teracotă. Fără text, fără mâini, fără față.
+
+## PROMPT DE POZĂ (gata de copy-paste în ChatGPT; conversație nouă; încarcă ambele fotografii de referință: paleta Natasha Denona și flaconul Rodial Banana Lowlighter)
+Încarcă și poza produsului în ChatGPT ca referință (două fotografii: `knowledge/poze/natasha-denona-mini-eyeshadow-palette.jpg` și `knowledge/poze/rodial-banana-lowlighter.jpg`).
+
+Păstrează EXACT cele 2 produse din cele două fotografii, cu aceleași forme, culori, proporții și același scris pe ambalaj, fără să adaugi, să scoți sau să schimbi nimic la ele: (1) paleta Natasha Denona Mini Eyeshadow Palette, o carcasă albă, subțire, dreptunghiulară, cu capac transparent, cu 5 nuanțe de fard pe un singur rând vertical (de sus în jos: auriu sidefat, muștar mat, șampanie sidefat, bronz-auriu sidefat, taupe-maro mat) și cu textul vertical alb «NATASHA DENONA» pe carcasă; (2) flaconul mic Rodial Banana Lowlighter, din sticlă mată crem-bej, cu capac argintiu lucios, cu textul vertical negru «BANANA LOWLIGHTER», cu «Rodial» scris în alb și cu textul mic «lit from within / complexion enhancer», exact ca în fotografie. Schimbă DOAR fundalul: scoate țesătura cu triunghiuri verzi. Fotografie ultrarealistă, 4K, format 4:5, de viață reală, nu de reclamă: pe un pervaz de fereastră curat, din lemn deschis, stă o ghetuță mică de Moș Nicolae, din fetru neted de culoare teracotă, simplă, fără logo, fără nicio inscripție, cu manșetă albă din fetru; din ghetuță ies cele două produse: paleta stă înclinată, ușor sprijinită de marginea ghetuței, cu cele 5 nuanțe și cu textul «NATASHA DENONA» vizibile, iar flaconul Rodial iese vertical lângă ea, cu capacul argintiu în sus și cu textul «BANANA LOWLIGHTER» lizibil. Produsele păstrează dimensiunea lor reală față de ghetuță. Lumină naturală de fereastră, de dimineață, moale, rece-neutră, dinspre stânga, cu umbre fine și lungi; în fundal, geam ușor estompat, cu o lumină difuză de iarnă, în nuanțe ivory și crem. Un singur accent discret: o crenguță mică de brad pe pervaz, în afara ghetuței, care nu acoperă produsele. Minim de elemente în cadru, fără mâini, fără persoane, fără față. Nu adăuga NICIUN text pe imagine și nu adăuga alte produse; pe ambalaje nu apare niciun alt cod, număr sau text în afara celor din fotografii. Nu desena niciun preț.
+
+Lista cuvintelor cu diacritice care trebuie confirmate pe imagine: niciuna (pe imagine apar doar «NATASHA DENONA», «BANANA LOWLIGHTER», «Rodial», «lit from within», «complexion enhancer», fără diacritice). La verificare: numele mari și numărul produselor (2); scrisul mic de pe flacon se listează separat (`reguli_imagini.md` §3).
+Haine: nu se aplică (fără persoană în imagine; nu se înscrie în `haine_folosite.md`).
+
+## VARIANTA TIKTOK (aceeași imagine, photo mode)
+Titlu: Două produse pentru ghetuța mea 🎁
+Caption: Paleta Natasha Denona și Rodial Banana Lowlighter ar sta în ghetuța mea de Moș Nicolae. Tu ce ai pune în a ta?
+Hashtag-uri: #MosNicolae #BeautyDiaries #NatashaDenona #RodialBanana #BeautyRomania
+Sunet: `[DE APROBAT]` "Santa Tell Me" – Ariana Grande (existența o verifică Andreea în aplicație); volum mic; alternativă: sunet original.
+
+## INSTAGRAM — CREȘTERE
+Prima frază din caption: «Ghetuța de Moș Nicolae e mică.» (cuvinte căutate: Moș Nicolae, ghetuță; numele exacte ale produselor, Natasha Denona și Rodial Banana Lowlighter, apar în propoziția următoare, a treia din caption).
+Fraza de trimitere: nu se folosește (brief: doar întrebarea).
+Alt text: Pe un pervaz, într-o lumină de dimineață, o ghetuță teracotă de Moș Nicolae din care ies o paletă de farduri cu cinci nuanțe, Natasha Denona, și un flacon mic Rodial Banana Lowlighter, cu capac argintiu.
+
+## Frazele la persoana I, cu sursa
+1. «Eu știu deja care două produse ar încăpea în a mea.» — scenariul «ce ar sta în ghetuța mea», idee aprobată de ea în plan (01.12) și varianta B cerută de ea (05.12); alegerea celor două produse: `produse_incercate.md` (ambele «unul dintre produsele/paletele mele preferate»). Nu spune că a primit sau a cumpărat ceva.
+2. «Natasha Denona Mini Eyeshadow Palette, care se blenduiește foarte ușor și dă și look-uri naturale, și mai intense» — nota ei (10/10): «se blenduieste foarte usor», «atat look-uri naturale, cat si mai intense».
+3. «Rodial Banana Lowlighter, care luminează sub ochi și face tenul să arate mai fresh și odihnit» — nota ei (9,5/10): «Lumineaza sub ochi», «face tenul sa arate mai fresh si odihnit».
+4. TikTok: «ar sta în ghetuța mea de Moș Nicolae» — același scenariu (fraza 1).
+Fără experiențe propuse; fără marcaje.
+
+## Condițiile directorului (verificate)
+1 ultima linie = întrebarea, pe aceeași promisiune ca hook-ul ✓ · 2 răspunsul «care două» imediat, nume exacte + detaliu din note, fără «concealer», fără prețuri, fără conținut de produs ✓ · 3 fără «a primit»/«mi-a adus»/«mi-am dorit», fără starea ei de azi ✓ · 4 «care două produse» ✓ · 5 TikTok: titlu diferit de hook, caption 2 propoziții cu întrebarea, melodie `[DE APROBAT]` ✓ · 6 fără citire 24h/48h ✓.
+
+Sfaturi/idei spuse: ghetuță de Moș Nicolae; paletă Natasha Denona + Rodial Banana Lowlighter; întrebare «ce pui în ghetuța ta de beauty»; postare de conexiune, fără sfat.
+
+Verificare: ✅ pe text (tip/surse, adevăr față de notele ei și de pozele deschise, text, TikTok, IG creștere); la imagine rămâne `verificator-imagini` după generare (NEVERIFICAT până atunci: nume pe ambalaj, număr produse, scris mic). Notă: «Prima frază» conține «Moș Nicolae», nu numele produselor (hook-ul e fixat de director).
+
+Reguli verificate: tip + Fișă de surse ✓ · hook (min. 5 propus, ales de director) ✓ · caption 4 propoziții ✓ · întrebare la locul din brief ✓ · max 5 hashtag-uri ✓ · 2 emoji max ✓ · fără prețuri / ce conține produsul ✓ · termeni ei (Banana Lowlighter, «se blenduiește», «fresh și odihnit») ✓ · nerepetare vs ultimele 7 ✓ · tip hook ≠ ultimele 2 ✓ · prompt complet, din pozele deschise, cu referință ✓ · fără text pe imagine ✓ · registru haine: nu se aplică · citire 24h/48h: nu se aplică.
+
+Verifică dacă descrierea a apărut pe fiecare platformă după postare (memento pentru Andreea).
+
+**Pasul următor (propunere unică):** `verificator-fapte`, apoi `auditor-copywriting` pe textul de mai sus.
