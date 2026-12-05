@@ -277,3 +277,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 269 | 05.12 | agent-postare | reparație unică Du 6 (E1, E2, punctul de urmat, accent Moș Nicolae fără concept nou) | cereri/2026-12-05-agent-postare-reparatie-unica-du6.md |
 | 270 | 05.12 | verificator-fapte | Du 6 reverificare după reparația unică | cereri/2026-12-05-verificator-fapte-du6-reverificare.md |
 | 271 | 05.12 | auditor-copywriting | Du 6 reverificare după reparația unică | cereri/2026-12-05-auditor-copywriting-du6-reverificare.md |
+| 272 | 06.12 | verificator-imagini | Du 6 Moș Nicolae, imaginea v1 («Pare cam fake») | cereri/2026-12-06-verificator-imagini-du6.md |
