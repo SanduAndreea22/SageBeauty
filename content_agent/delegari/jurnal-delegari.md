@@ -270,3 +270,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 262 | 03.12 | verificator-imagini | Jo 3: cele 6 imagini v2 (text, flacon, față, fundal) | cereri/2026-12-03-verificator-imagini-jo3.md |
 | 263 | 05.12 | director-marketing | brief Du 6 Moș Nicolae (varianta B: produse din repo) | cereri/2026-12-05-director-brief-du6-mos-nicolae.md |
 | 264 | 05.12 | agent-postare | hook-uri Du 6 Moș Nicolae (min. 5) | cereri/2026-12-05-agent-postare-hook-uri-du6.md |
+| 265 | 05.12 | director-marketing | alege hook Du 6 + aviz | cereri/2026-12-05-director-alege-hook-du6.md |
