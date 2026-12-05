@@ -7,6 +7,7 @@
 > - **Principii ale ei (27.11):** doar regulile în vigoare în ziua planului și a postării; aprobarea unui plan nu aprobă imaginile sau excepțiile; ce era înainte de o schimbare de reguli nu se mai aplică.
 > - **PAUZĂ (Andreea, 28.11): «Vreau să luăm o mică pauză. Revin luni.»** Nu se pornește nimic până revine (Lu 30.11). Analiza și planul următor, pe care ea le legase de duminică, se discută la întoarcere, la cererea ei. Citirile caruselului cu buze (24h/48h) le trimite ea când poate.
 > - **Jo 3 postat Vi 04.12 ora 10:03; citiri 24h Sa 05.12, 48h Du 06.12 (capturi de la ea).**
+> - **Du 6 Moș Nicolae: text GATA (fapte CORECT, auditor GATA), imaginea v1 DE REFACUT (pare «fake»); așteaptă alegerea ei A/B/C, mâine (06.12).**
 > - **Așteaptă de la ea:** deciziile B2–B7 din `audit/2026-12-02-curatenie-reguli-invechite.md`; dacă regula «personale fără statistici» se aplică și lui Du 6 (citirile din plan); punctele 5 și 6 din `audit/2026-12-02-pe-lot-dupa-skill-complet.md`; «fata cu ten gras» din `tone_of_voice.md` rd. 94.
 > - Istoricul de mai jos nu e starea de acum.
 
