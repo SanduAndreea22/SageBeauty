@@ -46,3 +46,25 @@ Poza nu are text pe ea, deci caption-ul poate începe cu hook-ul (`tone_of_voice
 Sfaturi/idei spuse (provizoriu, se confirmă la textul final): ghetuță de Moș Nicolae, două produse preferate (paletă de farduri + produs de iluminat sub ochi), postare de conexiune fără sfat.
 
 Verificare: incompletă (doar pasul cu hook-urile; caption, TikTok, poză și alt text nu sunt scrise încă).
+
+## ALEGEREA HOOK-ULUI (director-marketing, 05.12.2026)
+
+**Hook ales: H1** — «Ghetuța de Moș Nicolae e mică. Eu știu deja ce două produse ar încăpea în a mea.» (Curiozitate)
+
+**Motivul (o frază):** se înțelege în sub 2 secunde, fără context, promite un răspuns pe care caption-ul chiar îl dă (cele două produse cu numele exact) și sună ca o prietenă, nu ca un clasament, fără să spună că a primit sau a cumpărat ceva; tipul Curiozitate e diferit de ultimele 2 din log (Confesiv 04.12, Identificare 27.11). [R]
+
+**De ce nu celelalte (scurt):** H3 e rezerva bună, dar «a mea are două locuri deja ocupate» sună mai construit; H2 descrie poza; H4 e prea lung; H5 sună a clasament; H7 se apropie de întrebarea finală și o golește; H6 are nevoie de aprobarea ei pentru o dorință nespusă și nu o aleg.
+
+**Aviz de hook și idee: DA.** Ideea («ce ar sta în ghetuța mea», Du 6.12, 04 Beauty Diaries, poză, EXPERIENȚĂ personală, scop brand) corespunde itemului aprobat de ea (planul 2–8.12, 01.12) și variantei B cerute de ea (05.12: «Incerc un B ?»). Nerepetarea față de ultimele 7 din log: [C] nicio idee comună (Moș Nicolae, ghetuță, Natasha Denona, Banana Lowlighter nu au fost subiect).
+
+**Condiții pentru scriere (executantul):**
+1. Ultima linie din caption = întrebarea, pe aceeași promisiune ca hook-ul (ex. «Tu ce ai pune în ghetuța ta de beauty?»); formularea o decide `agent-postare`.
+2. Caption-ul dă imediat răspunsul la «care două»: Natasha Denona Mini Eyeshadow Palette și Rodial Banana Lowlighter, cu numele exact și câte un detaliu din notele ei (paleta: «se blenduiește foarte ușor», 10/10; Banana Lowlighter: «luminează sub ochi», 9,5/10 pentru că «se blenduiește mai greu»); fără «concealer», fără prețuri, fără ce conține produsul.
+3. Fără «a primit», «mi-a adus Moș Nicolae», «mi-am dorit» și fără starea ei de azi. O dorință sau amintire nespusă = doar `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`, nu intră.
+4. Formularea hook-ului: «ce două produse» e puțin rigid; o variantă mai firească («care două produse») o poate alege executantul fără să schimbe sensul. `auditor-copywriting` decide limba.
+5. TikTok: titlu scurt, diferit de hook; caption de 1–2 propoziții, cu întrebarea în ele; melodie `[DE APROBAT]`.
+6. Fără citire la 24h/48h (postare personală, varianta B).
+
+**Reguli verificate (director):** tip + surse + rubrică ✓ · hook ≠ tipul ultimelor 2 din log ✓ · hook adevărat și livrat în caption ✓ · fără experiență nouă în hook ✓ · fără prețuri ✓ · nerepetare pe idei vs ultimele 7 ✓ · fără prompt de imagine scris de mine ✓ · platit ≠ organic: nu se aplică (fără cifre de postări) · NEVERIFICAT: nimic factual nou; pozele produselor nu le-am deschis (rămân pentru pasul cu promptul de poză).
+
+**Pasul următor (propunere unică):** `agent-postare` scrie caption-ul, TikTok-ul, alt textul și promptul de poză pe H1, după condițiile de mai sus?
