@@ -269,3 +269,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 261 | 03.12 | agent-carusel | prompt prost: fața ei deformată pe slide 1 (rescriere prompturi cu fața) | cereri/2026-12-03-agent-carusel-prompt-fata-deformata-jo3.md |
 | 262 | 03.12 | verificator-imagini | Jo 3: cele 6 imagini v2 (text, flacon, față, fundal) | cereri/2026-12-03-verificator-imagini-jo3.md |
 | 263 | 05.12 | director-marketing | brief Du 6 Moș Nicolae (varianta B: produse din repo) | cereri/2026-12-05-director-brief-du6-mos-nicolae.md |
+| 264 | 05.12 | agent-postare | hook-uri Du 6 Moș Nicolae (min. 5) | cereri/2026-12-05-agent-postare-hook-uri-du6.md |
