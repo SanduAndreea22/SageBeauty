@@ -1,6 +1,6 @@
 # Postare Du 06.12.2026 — «Ghetuța mea de Moș Nicolae» (item Du 6, varianta B) — PAS 1: variante de hook
 
-**Stadiu: doar hook-urile (minimum 5). Caption, TikTok, prompt de poză și alt text se scriu după ce directorul alege hook-ul.**
+**Stadiu (05.12): hook ales de director (H1); caption, TikTok, prompt de poză, alt text scrise mai jos, în secțiunea «TEXT FINAL» (după «ALEGEREA HOOK-ULUI»).**
 
 ## Fișa de surse
 - **TIP:** EXPERIENȚĂ (postare personală).
@@ -8,11 +8,11 @@
 - **SURSE FOLOSITE (rolul):**
   - `outputs/briefuri/2026-12-06-item-du6-mos-nicolae.md`: obiectiv, mesaj, tip de hook recomandat, fapte, limite.
   - `knowledge/produse_incercate.md`: notele ei despre Natasha Denona Mini Eyeshadow Palette (10/10) și Rodial Banana Lowlighter (9,5/10, «se blenduiește mai greu»); sursa părerilor și a numelor exacte.
-  - `knowledge/poze/natasha-denona-mini-eyeshadow-palette.jpg` și `knowledge/poze/rodial-banana-lowlighter.jpg`: referință de imagine (fapte vizibile: 5 nuanțe; flacon mic cu capac argintiu și text vertical «BANANA LOWLIGHTER»). Pozele nu au fost deschise la acest pas; descrierea e luată din brief și din nota din `produse_incercate.md`; le deschid la pasul cu promptul de poză.
+  - `knowledge/poze/natasha-denona-mini-eyeshadow-palette.jpg` și `knowledge/poze/rodial-banana-lowlighter.jpg`: referință de imagine (fapte vizibile: 5 nuanțe; flacon mic cu capac argintiu și text vertical «BANANA LOWLIGHTER»). Pozele au fost deschise la pasul cu promptul de poză (05.12): paleta = carcasă albă, subțire, cu capac transparent, 5 nuanțe în rând vertical (auriu sidefat, muștar mat, șampanie sidefat, bronz-auriu sidefat, taupe-maro mat), text vertical alb «NATASHA DENONA» pe carcasă; Rodial = flacon mic din sticlă mată crem-bej, capac argintiu lucios, text vertical negru «BANANA LOWLIGHTER», «Rodial» alb, text mic «lit from within / complexion enhancer»; ambele pe țesătura cu triunghiuri verzi (se scoate).
   - `delegari/cereri/2026-12-05-agent-postare-hook-uri-du6.md` (cererea ei: «Incerc un B ?»).
   - `outputs/log.md`, ultimele postări (nerepetare pe idei și pe tip de hook).
 - **SURSE EXCLUSE:** `research` (nu e educațional); fapte despre ingrediente/formulă; prețurile; statisticile (personalele nu se analizează); `despre_mine.md`; starea ei de azi (nu intră în text).
-- **EXPERIENTE PROPUSE:** doar în varianta H6 (marcată mai jos); restul variantelor nu cer aprobare / H6 nu e recomandată.
+- **EXPERIENTE PROPUSE:** nu (H6 nealeasă; textul final nu conține nicio experiență nespusă de ea, nu rămâne niciun marcaj).
 - **ÎNTREBARE PENTRU ANDREEA:** niciuna (sensul e clar).
 
 ## Nerepetare (comparat pe idei, nu pe titluri)
