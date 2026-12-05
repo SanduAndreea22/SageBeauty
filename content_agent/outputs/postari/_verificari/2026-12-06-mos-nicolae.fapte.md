@@ -4,3 +4,10 @@
 - Afirmații: «se blenduiește foarte ușor… look-uri naturale, și mai intense» (rd. 39) și «luminează sub ochi… fresh și odihnit» (rd. 40) corespund notelor ei; nu apar «se blenduiește mai greu» și cifrele notelor (omisiune, nu schimbare de sens). «Ghetuța e mică»: cunoștință generală [O].
 - Punct de urmat (nu defect): hook-ul spune «Eu știu deja care două produse ar încăpea în a mea»; ea a numit ambele «unul dintre preferatele mele», dar nu a spus că sunt «cele două» pentru ghetuță; alegerea vine din brief. Variantă fidelă din cuvintele ei, dacă o vrea strict: «…care două dintre preferatele mele ar încăpea în a mea». Decide echipa; ea aprobă oricum.
 - Limite: alt textul descrie o imagine negenerată (o verifică `verificator-imagini`); sunetul «Santa Tell Me» (Ariana Grande) e [DE APROBAT]. Necitit declarat: abordare-noua 01, 02, 06, profil strategic, preferinte.md, despre_mine.md, analiza_ten.md, profilul_meu.md.
+
+## Partea 2 — reverificare după reparația unică (05.12; salvat de orchestrator din răspunsul agentului)
+- Verdict: fapte CORECT, fidelitate FIDEL, defecte: niciunul, BLOCANT: niciunul. Skill citit integral, pașii 1–12; tabel al perechilor (12 perechi, toate ✓), tabel de acoperire, «Reguli verificate» ✓. Textul din `…ecrane.md` coincide cuvânt cu cuvânt cu «TEXT FINAL» și «REPARAȚIE UNICĂ».
+- Schimbări verificate: E1 «E vorba de Natasha Denona… și de Rodial Banana Lowlighter…»; E2 «oferă atât look-uri naturale, cât și mai intense» (aproape literal din rd. 39); întrebarea IG «Tu ce produs de beauty ai pune în ghetuța ta de Moș Nicolae?»; titlu TikTok «Ghetuța mea de Moș Nicolae, cu două produse 🎁».
+- Observație (nu defect): titlul TikTok e o sintagmă fără verb și nu afirmă primirea; o variantă mai strictă din aceleași cuvinte, doar dacă preferă echipa: «Ce ar sta în ghetuța mea de Moș Nicolae 🎁».
+- Punctul de urmat din prima trecere rămâne: alegerea celor două produse vine din brief, ambele sunt «unul dintre preferatele mele» (rd. 39–40); nu e defect.
+- Limite: alt textul descrie o imagine negenerată (o verifică `verificator-imagini`); sunetul «Santa Tell Me» (Ariana Grande) e [DE APROBAT].
