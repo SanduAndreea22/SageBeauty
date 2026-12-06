@@ -1,5 +1,13 @@
 # STARE — ce e deschis ACUM (citește-mă după `context/abordare-noua/00-CITESTE-ma.md` și `GRESELI-CARE-NU-SE-REPETA.md`)
 
+> **STAREA LA ZI, 06.12.2026 (seara, după analiză) — citește asta întâi; ce urmează după e istoric.**
+> - **Planul 2–8.12: ÎNCHEIAT 06.12.** Făcute: Jo 3 Storytime (postat 04.12), Du 6 Moș Nicolae (personală). Lu 7 BB/CC și Ma 8 Honest Verdict → `outputs/idei_in_asteptare.md`.
+> - **Analiza de duminică: GATA** — `outputs/rapoarte/2026-12-06.md` (director; verificare declarată incompletă pe puncte menționate în raport). Pe scurt: Storytime 256 viz., 0 salvări/distribuiri, prag experiment neatins; pudra veche (28.10) aduce 503 spectatori noi pe cont.
+> - **Urmează (la cererea ei):** planul Lu 7–Du 13, doar până duminică, duminica = analiză. Nu e început.
+> - **Capturi lipsă (opțional):** TikTok pudră 28.10 (Prezentare + Spectatori + Surse trafic), TikTok cont: Urmăritori + Comentarii, Instagram cont 7 zile, Storytime TikTok Locații.
+> - Reguli în vigoare din 02.12 neschimbate (vezi mai jos).
+
+> _Istoric (versiunea dinainte de analiză):_
 > **STAREA LA ZI, 06.12.2026 (seara) — citește asta întâi; ce urmează după e istoric.**
 > - **Postat în planul 2–8.12:** Jo 3 «Storytime: Flawless Filter» (postat Vi 04.12, 10:03; citiri ~36h și ~54h primite, TikTok și Instagram, în `outputs/log.md`); Du 6 «Moș Nicolae, cadourile primite» (postat Du 06.12, ora neprecizată; postare personală, fără citiri; varianta cu ghetuța generată, respinsă de ea, înlocuită cu cadouri reale).
 > - **Rămân în planul 2–8.12:** Lu 7 «Fond de ten vs crema BB/CC» (nevoie: pozele reale ale produselor de la ea, altfel se mută) și Ma 8 «Produsele pe care le-aș cumpăra din nou» (02 Verdict; produse reale ale ei, fără ABH Brow Freeze și Supergoop Glowscreen reluate fără acordul ei, vezi brief).
