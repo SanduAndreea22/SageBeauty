@@ -7,11 +7,15 @@
 - RUBRICA: 04 Beauty Diaries (din brief)
 - EXPERIENTE PROPUSE: nu (textul e al ei, nimic adăugat)
 - Hook-uri: pasul «minimum 5 variante» nu se aplică (brief, Completare 06.12: textul e al ei, prima propoziție e hook-ul; tip Confesiv/umor, situație reală). Poza nu are text, deci caption-ul poate începe cu hook-ul.
-- Întrebare de final: NU (nu e în textul ei și nu o adaug).
+- Întrebare de final: DA, una singură, după textul ei, pe rând separat (permisiune ea, 06.12: «Poate adăuga la textul meu»). Alegere ușor de răspuns, pe aceeași poveste, fără produse sau păreri. Textul ei rămâne neschimbat.
 
 ## Caption Instagram (textul ei, neschimbat)
 
 Eu am cerut o pensulă, dar se pare că Moș Nicolae a avut alte planuri. 🤣 Am primit și câteva surprize Rhode. Un cadou tare frumos, care mi-a făcut ziua mai dulce! 💕
+
+Tu ce surpriză ai primit de Moș Nicolae anul ăsta?
+
+[ADĂUGIRE LA TEXTUL EI, permisă de ea 06.12: «Poate adăuga la textul meu». Doar întrebarea de mai sus, pe rând separat, după textul ei; ea o poate respinge. Nu atinge produsele, fără păreri.]
 
 #MosNicolae #rhodebeauty #SephoraRomania #BeautyDiaries #CadouriDeMosNicolae
 
@@ -34,8 +38,8 @@ Haina (haine_folosite): nu se aplică, nu apare fața ei.
 
 ## Varianta TikTok (photo mode, aceeași imagine)
 Titlu: Surpriza de Moș Nicolae 🎁
-Caption: Eu am cerut o pensulă, dar se pare că Moș Nicolae a avut alte planuri. 🤣
-→ [DE APROBAT DE ANDREEA: caption-ul TikTok e limitat la 1–2 propoziții, iar textul ei are 3; aici e scurtat la prima ei propoziție, neschimbată, cu emoji-ul ei. Dacă preferă altă combinație sau tot textul, decide ea.]
+Caption: Eu am cerut o pensulă, dar se pare că Moș Nicolae a avut alte planuri. 🤣 Tu ce surpriză ai primit anul ăsta?
+→ [DE APROBAT DE ANDREEA: caption-ul TikTok e limitat la 1–2 propoziții (întrebarea intră în ele), iar textul ei are 3; aici e scurtat la prima ei propoziție, neschimbată, cu emoji-ul ei, plus întrebarea. Dacă preferă altă combinație, decide ea.]
 Hashtag-uri: #MosNicolae #rhodebeauty #SephoraRomania #BeautyDiaries
 Sunet: "Santa Tell Me" – Ariana Grande [DE APROBAT] (existența o verifică Andreea în aplicație); volum mic; alternativă: sunet original.
 
