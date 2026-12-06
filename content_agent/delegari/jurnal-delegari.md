@@ -281,3 +281,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 273 | 06.12 | director-marketing | completare brief Du 6: cadouri reale, textul ei, fundal Moș Nicolae | cereri/2026-12-06-director-brief-du6-cadouri-reale.md |
 | 274 | 06.12 | agent-postare | pachet Du 6 cadouri reale (textul ei verbatim, hashtag-uri, TikTok, prompt fundal, alt text) | cereri/2026-12-06-agent-postare-pachet-du6-cadouri.md |
 | 275 | 06.12 | verificator-fapte | Du 6 cadouri reale (prima trecere) | cereri/2026-12-06-verificator-fapte-du6-cadouri.md |
+| 276 | 06.12 | auditor-copywriting | Du 6 cadouri reale (aceeași versiune ca verificator-fapte) | cereri/2026-12-06-auditor-copywriting-du6-cadouri.md |
