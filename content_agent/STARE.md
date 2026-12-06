@@ -3,7 +3,7 @@
 > **STAREA LA ZI, 06.12.2026 (seara, după analiză) — citește asta întâi; ce urmează după e istoric.**
 > - **Planul 2–8.12: ÎNCHEIAT 06.12.** Făcute: Jo 3 Storytime (postat 04.12), Du 6 Moș Nicolae (personală). Lu 7 BB/CC și Ma 8 Honest Verdict → `outputs/idei_in_asteptare.md`.
 > - **Analiza de duminică: GATA** — `outputs/rapoarte/2026-12-06.md` (director; verificare declarată incompletă pe puncte menționate în raport). Pe scurt: Storytime 256 viz., 0 salvări/distribuiri, prag experiment neatins; pudra veche (28.10) aduce 503 spectatori noi pe cont.
-> - **Plan 7–13.12: APROBAT 06.12** (`outputs/planuri/2026-12-07_12-13-plan.md`). Jo 10 = rhode Highlight Milk; Vi 11 BB/CC = IT CC+ vs NUO BB, doar produse; Sâ 12 nedecis; praguri experimente neaprobate încă. Brief Mi 9 se pornește marți 08.12 (decizia ei, 06.12); până atunci niciun agent pe brief-uri.
+> - **Plan 7–13.12: APROBAT 06.12** (`outputs/planuri/2026-12-07_12-13-plan.md`). Jo 10 = rhode Highlight Milk; Vi 11 BB/CC = IT CC+ vs NUO BB, doar produse; Sâ 12 nedecis; praguri experimente aprobate 06.12. Brief Mi 9 se pornește marți 08.12 (decizia ei, 06.12); până atunci niciun agent pe brief-uri.
 > - **Capturi lipsă (opțional):** TikTok pudră 28.10 (Prezentare + Spectatori + Surse trafic), TikTok cont: Urmăritori + Comentarii, Instagram cont 7 zile, Storytime TikTok Locații.
 > - Reguli în vigoare din 02.12 neschimbate (vezi mai jos).
 
