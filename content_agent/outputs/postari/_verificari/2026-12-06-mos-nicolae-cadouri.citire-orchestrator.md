@@ -4,3 +4,6 @@
 - «Rhode» apare cu majusculă în text, «rhodebeauty» în hashtag: brandul se scrie «rhode» (cutie); de verificat de verificator-fapte.
 - Întrebarea adăugată («Tu ce surpriză ai primit de Moș Nicolae anul ăsta?») răspunde la ce s-a văzut, e simplă, nu repetă textul. Caption-ul IG are 4 propoziții cu întrebarea (regula pentru postare cu o poză: 2–4, `tone_of_voice.md` rd. 36): în limită; corectat după observația ei.
 - TikTok: prima ei propoziție + întrebarea; scurtare a textului ei, în așteptarea aprobării ei.
+
+## Control mecanic al fișierului PENTRU-ANDREEA (06.12, după GATA pe versiunea finală)
+Fișier: `outputs/postari/2026-12-06-mos-nicolae-cadouri-PENTRU-ANDREEA.md`. 14 blocuri de cod (7 perechi). Grep pe «GRESELI», «⟲», «EXPERIENȚĂ PROPUSĂ», «[DE APROBAT]», «Atenție»: 0 apariții. Textele copiate exact din fișierul verificat. Fișierul vechi (ghetuța, varianta B) redenumit `…-ghetuta-DEPASIT-PENTRU-ANDREEA.md`.
