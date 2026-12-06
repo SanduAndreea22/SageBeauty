@@ -1554,3 +1554,6 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 - 06.12 (Andreea, cuvânt cu cuvânt): «Postat». Du 6 «Moș Nicolae, cadourile primite» marcat „publicat 06.12.2026” (ora neprecizată) în `outputs/log.md` și FĂCUT în plan. Fără citiri (postare personală).
 - 06.12 (Andreea a trimis 3 capturi TikTok Studio actualizate pentru Storytime Flawless Filter, ora 15:53, ~54h de la postare; a scris doar «Scuz4»): salvate în `knowledge/poze/statistici/`, cifrele în `outputs/log.md`. Instagram la 48h: neprimit.
 - 06.12 (Andreea a trimis 2 capturi Instagram actualizate pentru Storytime Flawless Filter, ora 15:55, ~54h; fără mesaj): salvate în `knowledge/poze/statistici/`, cifrele în `outputs/log.md`. Citirile de 48h pentru Storytime sunt acum complete (TikTok + Instagram, ~54h).
+
+## 2026-12-06 — Postările rămase în planul 2–8.12 la idei; analiza de duminică, apoi planul (Andreea, cuvânt cu cuvânt): «Eu zic sa las deoparte postările pentru săptămâna viitoare. Le punem la idei..pornim analiza de duminică si dupa facem planul pentru săptămâna viitoare»
+- Planul 2–8.12 închis: FĂCUT Jo 3 și Du 6; AMÂNAT Lu 7 (BB/CC) și Ma 8 (Honest Verdict), mutate în `outputs/idei_in_asteptare.md`. `plan_continut.md`: niciun plan activ. Pași: (1) analiza de duminică (director), (2) planul Lu 7–Du 13 (director), la cererea ei, pe rând.

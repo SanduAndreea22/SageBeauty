@@ -286,3 +286,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 278 | 06.12 | verificator-fapte | Du 6 cadouri reverificare după reparația TikTok | cereri/2026-12-06-verificator-fapte-du6-cadouri-reverificare.md |
 | 279 | 06.12 | auditor-copywriting | Du 6 cadouri reverificare după reparația TikTok | cereri/2026-12-06-auditor-copywriting-du6-cadouri-reverificare.md |
 | 280 | 06.12 | verificator-imagini | Du 6 cadouri, imaginea v1 (cele 3 cutii pe fundal de Moș Nicolae) | cereri/2026-12-06-verificator-imagini-du6-cadouri.md |
+| 281 | 06.12 | director-marketing | analiza de duminică 06.12 (capturi TikTok cont 7 zile + Storytime) | cereri/2026-12-06-director-analiza-duminica.md |
