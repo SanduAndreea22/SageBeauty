@@ -4,3 +4,9 @@
 - Caption IG: verbatim față de textul ei, plus întrebarea adăugată cu permisiunea ei («Poate adăuga la textul meu») ✓.
 - Punct de urmat (nu defect): în caption-ul TikTok scurtat dispare propoziția «Am primit și câteva surprize Rhode», deci prima propoziție rămâne singură și se poate citi mai ușor «pensula nu a venit» (lectura B, respinsă de ea prin «A»). La IG «și» păstrează «în plus»; imaginea și alt textul arată pensula. Variantă fidelă, din cuvintele ei, dacă ea vrea: «Eu am cerut o pensulă, dar se pare că Moș Nicolae a avut alte planuri. 🤣 Am primit și câteva surprize Rhode. Tu ce surpriză ai primit anul ăsta?» (3 propoziții; depășește limita TikTok de 1–2; decizia e a ei).
 - Limite: alt textul descrie o imagine negenerată; sunetul TikTok [DE APROBAT]; caption TikTok scurtat și hashtag-urile [DE APROBAT] de executant, pentru ea. Necitit declarat: profilul strategic, abordare-noua 01, 02, 06, log.md, preferinte.md, despre_mine.md, analiza_ten.md, profilul_meu.md.
+
+## Partea 2 — reverificare după reparația TikTok (06.12; salvat de orchestrator din răspunsul agentului)
+- Verdict: fapte CORECT, fidelitate FIDEL, defecte: niciunul, BLOCANT: niciunul. Skill citit integral, pașii 1–12; tabel al perechilor (10 perechi, toate ✓); tabel de acoperire; «Reguli verificate» ✓.
+- Schimbare verificată: caption TikTok = textul ei întreg (cuvânt cu cuvânt, cu 🤣 💕) + aceeași întrebare ca pe IG. Punctul de urmat din prima trecere dispare («Am primit și câteva surprize Rhode» revine; lectura «pensula nu a venit» nu mai e mai probabilă pe TikTok).
+- Alte constatări neschimbate: «rhode»/«Rhode»; «Sephora Pro Brush 86 Highlight» exact ca pe cutie; fără păreri, efecte, prețuri; 3 cutii = 3 în poză.
+- Limite: alt textul descrie o imagine negenerată; sunetul și hashtag-urile [DE APROBAT]; limita de propoziții nu o verifică (decizia ei 06.12).
