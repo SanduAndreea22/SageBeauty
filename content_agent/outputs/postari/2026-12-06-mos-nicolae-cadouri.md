@@ -38,8 +38,8 @@ Haina (haine_folosite): nu se aplică, nu apare fața ei.
 
 ## Varianta TikTok (photo mode, aceeași imagine)
 Titlu: Surpriza de Moș Nicolae 🎁
-Caption: Eu am cerut o pensulă, dar se pare că Moș Nicolae a avut alte planuri. 🤣 Tu ce surpriză ai primit anul ăsta?
-→ [DE APROBAT DE ANDREEA: caption-ul TikTok e limitat la 1–2 propoziții (întrebarea intră în ele), iar textul ei are 3; aici e scurtat la prima ei propoziție, neschimbată, cu emoji-ul ei, plus întrebarea. Dacă preferă altă combinație, decide ea.]
+Caption: Eu am cerut o pensulă, dar se pare că Moș Nicolae a avut alte planuri. 🤣 Am primit și câteva surprize Rhode. Un cadou tare frumos, care mi-a făcut ziua mai dulce! 💕 Tu ce surpriză ai primit de Moș Nicolae anul ăsta?
+(Textul ei întreg, cuvânt cu cuvânt, plus întrebarea de la IG, aceeași formulare. Decizia ei, 06.12: «Poate sa aiba si 10 propozitii ...aici nu ar trebui limita ca nu scrie nimic pe poza» → pe acest item nu se aplică limita de 1–2 propoziții; nu mai e nimic scurtat, deci marcajul de aprobare a scurtării a dispărut.)
 Hashtag-uri: #MosNicolae #rhodebeauty #SephoraRomania #BeautyDiaries
 Sunet: "Santa Tell Me" – Ariana Grande [DE APROBAT] (existența o verifică Andreea în aplicație); volum mic; alternativă: sunet original.
 
@@ -58,17 +58,17 @@ Nicio frază adăugată de mine.
 ## Marcaje cerute pentru aprobarea ei
 - Nicio experiență propusă (nu există `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`).
 - Întrebarea adăugată după textul ei («Tu ce surpriză ai primit de Moș Nicolae anul ăsta?»): permisă de ea; o vede și o poate respinge în forma finală.
-- [DE APROBAT] caption TikTok scurtat (prima ei propoziție), pentru că atinge textul ei.
+- Caption TikTok: textul ei întreg + întrebarea; nimic scurtat, fără marcaj (decizia ei 06.12: fără limită de propoziții pe acest item).
 - [DE APROBAT] melodia TikTok (existență).
 - Hashtag-urile: brieful le lasă «dacă ea vrea».
 
 ## Reguli verificate
-Pasul 0 / Fișa de surse ✓ · textul ei neschimbat ✓ · fără păreri, efecte, prețuri, categorii («gloss», «ruj») ✓ · fără întrebare adăugată ✓ · 2 emoji, 5 hashtag-uri ✓ · caption 3 propoziții, ale ei (limita de 2–4) ✓ · fără repetare cu 27.11 (buze: aici doar cadou, fără sfat) ✓ · titlul TikTok diferit de prima propoziție ✓ · melodie [DE APROBAT] ✓ · prompt complet, produse reale din poza ei, fără alt text pe ambalaj ✓ · fără text, mâini, față pe imagine ✓ · alt text ✓ · hashtag-uri diferite de clusterele din log ✓ · haine: nu se aplică · tip hook/regula ultimelor 2: nu se aplică (text al ei).
+Pasul 0 / Fișa de surse ✓ · textul ei neschimbat ✓ · fără păreri, efecte, prețuri, categorii («gloss», «ruj») ✓ · o singură întrebare adăugată, permisă de ea ✓ · 2 emoji, 5 hashtag-uri ✓ · caption IG și TikTok = textul ei întreg + întrebarea; fără limită de propoziții pe item (decizia ei 06.12) ✓ · fără repetare cu 27.11 (buze: aici doar cadou, fără sfat) ✓ · titlul TikTok diferit de prima propoziție ✓ · melodie [DE APROBAT] ✓ · prompt complet, produse reale din poza ei, fără alt text pe ambalaj ✓ · fără text, mâini, față pe imagine ✓ · alt text ✓ · hashtag-uri diferite de clusterele din log ✓ · haine: nu se aplică · tip hook/regula ultimelor 2: nu se aplică (text al ei).
 Citit în plus (regulă aplicabilă): `verificare.md` §4, §5b, §5b-IG, §5d (citite); `hashtaguri.md`.
 
 Sfaturi/idei spuse: cadou de Moș Nicolae primit; a cerut pensulă (Sephora 86 Highlight), a primit și surprize rhode (lip tint, lip shape); fără sfat.
 
-Verificare: ✅ pe regulile de mai sus; rămân doar marcajele [DE APROBAT] (TikTok scurtat, melodie, hashtag-uri); literele de pe ambalaje de verificat mărit de `verificator-imagini` după generare.
+Verificare: ✅ pe regulile de mai sus; rămân doar marcajele [DE APROBAT] (melodie, hashtag-uri) și întrebarea adăugată, pe care ea o poate respinge; literele de pe ambalaje de verificat mărit de `verificator-imagini` după generare.
 
 Pasul următor (unul): `verificator-fapte` → `auditor-copywriting` pe acest fișier, apoi ea generează imaginea.
 

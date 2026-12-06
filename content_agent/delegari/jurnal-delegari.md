@@ -283,3 +283,5 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 275 | 06.12 | verificator-fapte | Du 6 cadouri reale (prima trecere) | cereri/2026-12-06-verificator-fapte-du6-cadouri.md |
 | 276 | 06.12 | auditor-copywriting | Du 6 cadouri reale (aceeași versiune ca verificator-fapte) | cereri/2026-12-06-auditor-copywriting-du6-cadouri.md |
 | 277 | 06.12 | agent-postare | reparație unică Du 6 cadouri: caption TikTok = textul ei întreg + întrebarea | cereri/2026-12-06-agent-postare-reparatie-tiktok-du6.md |
+| 278 | 06.12 | verificator-fapte | Du 6 cadouri reverificare după reparația TikTok | cereri/2026-12-06-verificator-fapte-du6-cadouri-reverificare.md |
+| 279 | 06.12 | auditor-copywriting | Du 6 cadouri reverificare după reparația TikTok | cereri/2026-12-06-auditor-copywriting-du6-cadouri-reverificare.md |

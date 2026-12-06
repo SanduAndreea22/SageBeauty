@@ -9,6 +9,6 @@ Tu ce surpriză ai primit de Moș Nicolae anul ăsta?
 
 **Titlu TikTok:** Surpriza de Moș Nicolae 🎁
 
-**Caption TikTok:** Eu am cerut o pensulă, dar se pare că Moș Nicolae a avut alte planuri. 🤣 Tu ce surpriză ai primit anul ăsta?
+**Caption TikTok:** Eu am cerut o pensulă, dar se pare că Moș Nicolae a avut alte planuri. 🤣 Am primit și câteva surprize Rhode. Un cadou tare frumos, care mi-a făcut ziua mai dulce! 💕 Tu ce surpriză ai primit de Moș Nicolae anul ăsta?
 
 **Hashtag-uri TikTok:** #MosNicolae #rhodebeauty #SephoraRomania #BeautyDiaries
