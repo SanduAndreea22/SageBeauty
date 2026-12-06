@@ -57,6 +57,7 @@ Nicio frază adăugată de mine.
 
 ## Marcaje cerute pentru aprobarea ei
 - Nicio experiență propusă (nu există `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`).
+- Întrebarea adăugată după textul ei («Tu ce surpriză ai primit de Moș Nicolae anul ăsta?»): permisă de ea; o vede și o poate respinge în forma finală.
 - [DE APROBAT] caption TikTok scurtat (prima ei propoziție), pentru că atinge textul ei.
 - [DE APROBAT] melodia TikTok (existență).
 - Hashtag-urile: brieful le lasă «dacă ea vrea».
