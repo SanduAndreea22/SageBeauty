@@ -1563,3 +1563,4 @@ Andreea (la raportul `verificator-fapte` pe Studio 1, slide 4: A «emolient», B
 - [2026-12-06] [plan 7–13.12] — Andreea: «Da aprob planul. Pentru sambata vedem». Plan aprobat (itemi, nu texte/imagini); Sâ 12 nedecis; pragurile experimentelor rămân [PROPUS] (nu le-a aprobat separat).
 - [2026-12-06] [Vi 11 BB/CC] — Andreea: «Le am pe ambele» (IT CC+ și NUO BB). Condiția de proprietate a itemului e îndeplinită; rămâne doar compararea produselor, fără nuanță. Părerea ei despre ele (cum se comportă, ce preferă) NU e spusă: textul nu poate pretinde experiență, doar ce permite sursa EDUCAȚIONAL.
 - [2026-12-06] [Vi 11 BB/CC] — Andreea: «E ok ca carusel educational». Confirmat: Vi 11 rămâne EDUCAȚIONAL (comparație de produse, fără experiență și fără părerea ei).
+- [2026-12-06] [plan 7–13.12] — Andreea: «Il pornim marti. E ok ?» (brief Mi 9, cu directorul). Decizie: niciun agent nu pornește pe brief-uri până marți 08.12; Mi 9 se pornește marți.
