@@ -236,3 +236,4 @@ Evidenta a ce s-a generat deja, ca regula de nerepetare din `context/content_str
 > - **Rutina de sprâncene Anastasia Beverly Hills (09-27):** 600 vizualizări · 10 aprecieri · 1 comentariu · 1 salvare.
 > Un punct de date pe postare, nu tipar. Cifrele s-au actualizat față de citirile din 09–10.
 
+| 2026-12-06 | [poze primite] | Andreea a trimis 3 poze de produs, fără text (pagini de produs, nu poze ale ei): rhode Highlight Milk (65 mL, multipurpose luminizer) → `knowledge/poze/2026-12-06-rhode-highlight-milk-pagina-produs.jpg`; IT Cosmetics Your Skin But Better CC+ SPF 50 (nuanță deschisă) → `…-it-cosmetics-cc-cream-spf50-pagina-produs.webp`; NUO BB Cream SPF 30 → `…-nuo-bb-cream-spf30-pagina-produs.png`. Rolul fiecăreia (BB/CC Vi 11? Highlight Milk = «Milk» pentru Jo 10?) neconfirmat; nuanța BB/CC și dacă le deține nu sunt spuse. |
