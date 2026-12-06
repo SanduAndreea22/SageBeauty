@@ -51,4 +51,35 @@
 ## Reguli verificate (director)
 Tip + surse + «Termeni ai ei» ✓ · Rubrica/format/tip completate ✓ · Ce produce (un rol) ✓ · întrebarea: loc ales cu motiv ✓ · fapte cu sursă ✓ · nicio experiență nouă fără aprobare (marcaj cerut) ✓ · fără prețuri ✓ · nerepetare vs ultimele 7 ✓ · fără prompt de imagine scris de mine ✓ · fără statistici/citiri la personale ✓ · platit≠organic: nu se aplică (fără cifre de postări) · nu am citit nimic nou din capturi.
 
-**Pasul următor (propunere unică):** dau brief-ul lui `agent-postare` pentru cele minimum 5 variante de hook și textul, pe ideea «ghetuța mea de Moș Nicolae»?
+**Pasul următor (propunere unică, înainte de completare):** dau brief-ul lui `agent-postare` pentru cele minimum 5 variante de hook și textul, pe ideea «ghetuța mea de Moș Nicolae»?
+
+---
+
+## Completare 06.12 (director, Du 06.12.2026; înlocuiește varianta B de mai sus unde se contrazic)
+
+**Status:** CIORNĂ. Varianta B (ghetuță generată cu Natasha Denona + Rodial) e ÎNLOCUITĂ: imaginea a fost respinsă («Pare cam fake»), iar ea a primit cadouri reale. Din brief de mai sus rămân valabile doar: rubrica, formatul poză, scopul (brand/conexiune), regula fără citiri/statistici la personale (02.12), platformele și limitele de format ale caption-ului. Natasha Denona și Rodial NU mai intră în postare.
+
+### Ce se schimbă
+- **Concept:** de la «ce ar sta în ghetuța mea» (scenariu) la **experiență reală**: cadourile primite de Moș Nicolae. TIP rămâne EXPERIENȚĂ (postare personală), rubrica 04 Beauty Diaries, scop brand.
+- **Text: al ei, neschimbat, cuvânt cu cuvânt** (`outputs/postari/2026-12-06-mos-nicolae-textul-ei.md`): «Eu am cerut o pensulă, dar se pare că Moș Nicolae a avut alte planuri. 🤣 Am primit și câteva surprize Rhode. Un cadou tare frumos, care mi-a făcut ziua mai dulce! 💕». Nu se rescrie, nu se adaugă păreri, nu se completează cu efecte sau caracteristici ale produselor. Pasul «hook din minimum 5 variante» nu se aplică: textul e al ei și prima propoziție e hook-ul (situație reală, Confesiv/umor, ca «Am cerut baby pink» 29.09). Dacă orchestratorul vrea totuși o întrebare de final, ea nu e în textul ei: nu se adaugă fără aprobarea ei (obiectivul comentarii rămâne, dar fără cerere în plus).
+- **Surse folosite:** textul ei, poza ei (`outputs/postari/poze-reale/2026-12-06-mos-nicolae-cadouri-primite.jpg`), cererile ei din 06.12. **Excluse:** `produse_incercate.md` (nu are note despre aceste produse; rhode apare acolo doar ca cutii Pocket Blush/Bronze, alt produs), `research`, orice fapt despre peptide/formulă, prețuri.
+- **Termeni ai ei și denumiri (după ambalaj, fapt vizibil în poză):** «rhode peptide lip tint» (cutie roz, 10 mL), «rhode peptide lip shape» (cutie maro, 0,75 g), «Sephora Collection Pro Brush 86 Highlight» (pensula). Ea scrie doar «pensulă» și «surprize Rhode»; în caption nu se adaugă nume de produs în plus, iar dacă se pun, exact ca mai sus. Fără «gloss», «ruj» sau alt cuvânt de categorie neales de ea; fără descrierea efectului.
+- **Imagine:** produsele din poza ei se păstrează (cele trei cutii, fidele: roz rhode, maro rhode, cutia neagră Sephora 86), se schimbă doar **fundalul**: un fundal simplu de Moș Nicolae, la cererea ei («pe un fundal de mos Nicolae..nu in gheata neapărat»; «Da la fundal»). **Ghetuța NU mai e obligatorie** (dacă apare, doar discret). Țesătura cu triunghiuri verzi din poză se înlocuiește; fără mâini, fără față (nu se cere). Scenă simplă, caldă, de sezon (ex. fundal textil sau lemn cu o creangă de brad, beteală sau o linguriță de nuiele discretă, roșu/crem), fără să acopere produsele. Fără text pe imagine. Cele trei produse rămân citibile: «rhode», «peptide lip tint», «peptide lip shape», «SEPHORA», «PRO BRUSH 86 HIGHLIGHT» (de verificat de `verificator-imagini`; imaginea AI poate strica literele și ordinea; dacă iese greșit după a doua generare, decide ea; poza reală nu se propune ca rezervă, `reguli_imagini.md` §4). Promptul îl scrie executantul după `reguli_imagini.md`, nu eu.
+- **Caption IG/TikTok:** textul ei este caption-ul (2 propoziții + emoji ale ei; 3 emoji; max 5 hashtag-uri, dacă ea vrea). TikTok: titlu scurt diferit de prima propoziție; melodie `[DE APROBAT]` sau sunet original; ora o spune ea.
+
+### Nerepetarea (ultimele 7 din log, câmpul «Sfaturi/idei spuse»)
+- Buzele au fost subiect pe **27.11** (carusel ulei/gloss/balsam, cu produsele ei Gisou, Alix Avien, NL Beauty): **declar**: și acum apar două produse de buze (rhode peptide lip tint și lip shape). Diferența de idee: 27.11 a fost sfat educațional («ce face fiecare, alegi după ce vrei»); azi e doar o poveste de cadou, fără sfat, fără explicație de produs și fără comparație. Nu e un șir pe aceeași temă (între 27.11 și azi a fost Flawless Filter, nu buze) și produsele sunt altele. [C] Verdict: **trece**, cu condiția ca textul să nu intre în «ce face un lip tint/lip shape» (nici nu intră).
+- Flawless Filter 04.12 (glow fără fond, skincare, tehnică) și Studio/Kylie/sprâncene/Luxury Life: nicio idee comună; pensula de highlight e doar obiect cerut, fără sfat de glow. Moș Nicolae a mai apărut în planul 2–8.12 doar ca idee, nu publicat. **Sfaturi/idei spuse (pentru log):** cadou de Moș Nicolae primit; a cerut pensulă (Sephora 86 Highlight) și a primit și surprize rhode (lip tint, lip shape); fără sfat.
+
+### Întrebarea deschisă: ÎNCHISĂ
+Pensula: ea a răspuns **«A»** (`…-textul-ei.md`, secțiunea de la final): pensula Sephora Pro Brush 86 Highlight din poză e pensula pe care a cerut-o; surprizele sunt cele două produse rhode. Deci «alte planuri» = a primit și altceva în plus, nu că pensula cerută nu ar fi venit. Nu se mai întreabă (GRESELI 20). Textul ei rămâne neschimbat, iar echipa nu are voie să spună că pensula «nu a venit».
+
+### Ce rămâne deschis (nu pentru ea acum)
+- Nu avem nicio părere a ei despre rhode sau pensulă: postarea nu dă păreri, doar bucurie; orice «îmi place», «recomand» sau efect nu intră.
+- «Cadou de la cine» nu se spune în afară de «Moș Nicolae» (cum a scris ea); nu se spune cine a oferit și nu se pun prețuri.
+- Postare personală: nu intră în statistici (02.12); fără citire 24h/48h.
+
+### Reguli verificate (completare)
+Tip + surse incl./excluse ✓ · Termeni din poză/textul ei ✓ · nicio experiență nouă (textul e al ei) ✓ · fără prețuri/ingrediente/efecte ✓ · nerepetare vs ultimele 7, buze declarat ✓ · fără prompt de imagine ✓ · fără statistici la personală ✓ · GRESELI 15 închis cu răspunsul ei ✓ · GRESELI 20 (nu o mai întrebăm) ✓ · «Rezultate/cifre» nu se aplică.
+
+**Pasul următor (propunere unică):** dau completarea lui `agent-postare` pentru promptul de imagine (fundal Moș Nicolae, produsele din poza ei) și pentru titlul TikTok?

@@ -279,3 +279,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 271 | 05.12 | auditor-copywriting | Du 6 reverificare după reparația unică | cereri/2026-12-05-auditor-copywriting-du6-reverificare.md |
 | 272 | 06.12 | verificator-imagini | Du 6 Moș Nicolae, imaginea v1 («Pare cam fake») | cereri/2026-12-06-verificator-imagini-du6.md |
 | 273 | 06.12 | director-marketing | completare brief Du 6: cadouri reale, textul ei, fundal Moș Nicolae | cereri/2026-12-06-director-brief-du6-cadouri-reale.md |
+| 274 | 06.12 | agent-postare | pachet Du 6 cadouri reale (textul ei verbatim, hashtag-uri, TikTok, prompt fundal, alt text) | cereri/2026-12-06-agent-postare-pachet-du6-cadouri.md |
