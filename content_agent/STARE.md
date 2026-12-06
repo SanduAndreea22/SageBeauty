@@ -1,14 +1,13 @@
 # STARE — ce e deschis ACUM (citește-mă după `context/abordare-noua/00-CITESTE-ma.md` și `GRESELI-CARE-NU-SE-REPETA.md`)
 
-> **STAREA LA ZI, 27.11.2026 (seara) — citește asta întâi; ce urmează după e istoric.**
-> - **Postat:** Studio 1 (Ma 24.11, 22:29), «Deea: Luxury Life» (Sa 21.11), caruselul «Ulei de buze, gloss și balsam de buze» (Vi 27.11, 21:20; citiri 24h Sa 28 ~21:20, 48h Du 29 ~21:20, TikTok și Instagram separat).
-> - **Nepostat:** «Fond de ten vs crema BB/CC» (planificat Jo 26, uitat de ea). Imaginile lui 1–6 sunt obiecte generice și încalcă `context/reguli_imagini.md` §5b; imaginile nu sunt generate; în repo nu există poze BB/CC. NU se postează cu imagini generice.
-> - **Sa 28.11:** nimic de postat. Nimic gata conform regulilor (12 din 14 agenți, 27.11), iar Andreea (28.11): «Dacă nu avem plan nu avem cum să postăm nimic». **Du 29.11: pauză de postări**, zi de analiză și de decizie pentru planul următor. Planul 23–29.11 nu mai are niciun item de postat.
-> - **Principii ale ei (27.11):** doar regulile în vigoare în ziua planului și a postării; aprobarea unui plan nu aprobă imaginile sau excepțiile; ce era înainte de o schimbare de reguli nu se mai aplică.
-> - **PAUZĂ (Andreea, 28.11): «Vreau să luăm o mică pauză. Revin luni.»** Nu se pornește nimic până revine (Lu 30.11). Analiza și planul următor, pe care ea le legase de duminică, se discută la întoarcere, la cererea ei. Citirile caruselului cu buze (24h/48h) le trimite ea când poate.
-> - **Jo 3 postat Vi 04.12 ora 10:03; citiri 24h Sa 05.12, 48h Du 06.12 (capturi de la ea).**
-> - **Du 6 Moș Nicolae: text GATA (fapte CORECT, auditor GATA), imaginea v1 DE REFACUT (pare «fake»); așteaptă alegerea ei A/B/C, mâine (06.12).**
-> - **Așteaptă de la ea:** deciziile B2–B7 din `audit/2026-12-02-curatenie-reguli-invechite.md`; dacă regula «personale fără statistici» se aplică și lui Du 6 (citirile din plan); punctele 5 și 6 din `audit/2026-12-02-pe-lot-dupa-skill-complet.md`; «fata cu ten gras» din `tone_of_voice.md` rd. 94.
+> **STAREA LA ZI, 06.12.2026 (seara) — citește asta întâi; ce urmează după e istoric.**
+> - **Postat în planul 2–8.12:** Jo 3 «Storytime: Flawless Filter» (postat Vi 04.12, 10:03; citiri ~36h și ~54h primite, TikTok și Instagram, în `outputs/log.md`); Du 6 «Moș Nicolae, cadourile primite» (postat Du 06.12, ora neprecizată; postare personală, fără citiri; varianta cu ghetuța generată, respinsă de ea, înlocuită cu cadouri reale).
+> - **Rămân în planul 2–8.12:** Lu 7 «Fond de ten vs crema BB/CC» (nevoie: pozele reale ale produselor de la ea, altfel se mută) și Ma 8 «Produsele pe care le-aș cumpăra din nou» (02 Verdict; produse reale ale ei, fără ABH Brow Freeze și Supergoop Glowscreen reluate fără acordul ei, vezi brief).
+> - **Reguli noi, 02.12:** planul se face doar până duminică, duminica = doar zi de analiză (de la planul următor); postările personale nu intră în statistici; skill-urile `verificator-fapte` și `auditor-copywriting` au regulile în ele (`.claude/skills/`), fișele doar identitatea; «două interpretări posibile ale experienței ei → ÎNTREBARE PENTRU ANDREEA» (GRESELI 15). Fără limită de propoziții la caption pe Du 6 (decizia ei, doar pe acel item).
+> - **Capturi primite pentru analiza de duminică:** TikTok cont 7 zile (28 noi–4 dec, transcriere în `knowledge/poze/statistici/2026-12-05-tiktok-cont-7zile-transcriere.md`); Storytime TikTok + Instagram ~36h și ~54h. Lipsește: Instagram cont 7 zile.
+> - **Idei în așteptare (`outputs/idei_in_asteptare.md`):** întrebare de interacțiune «singur, sub fond sau amestecat?» pentru un brief viitor; interacțiuni zilnice scurte pe TikTok în nișa beauty (propunere de la director la planul următor).
+> - **Așteaptă de la ea:** deciziile B2–B7 din `audit/2026-12-02-curatenie-reguli-invechite.md`; punctele 5 și 6 din `audit/2026-12-02-pe-lot-dupa-skill-complet.md`; «fata cu ten gras» din `tone_of_voice.md` rd. 94; dacă regula «poză fără text pe imagine = fără limită de propoziții» devine generală (Du 6 a fost doar pe item).
+> - **Nu rulează niciun agent; analiza de duminică și planul următor (Lu 7–Du 13) la cererea ei.**
 > - Istoricul de mai jos nu e starea de acum.
 
 > Starea la zi, 17–18.11.2026 (comparația cu abordarea nouă în curs). Istoricul de mai jos rămâne (Andreea, 14.11: n-a cerut ștergerea planurilor și a postărilor, doar a abordărilor vechi).
