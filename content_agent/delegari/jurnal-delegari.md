@@ -285,3 +285,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 277 | 06.12 | agent-postare | reparație unică Du 6 cadouri: caption TikTok = textul ei întreg + întrebarea | cereri/2026-12-06-agent-postare-reparatie-tiktok-du6.md |
 | 278 | 06.12 | verificator-fapte | Du 6 cadouri reverificare după reparația TikTok | cereri/2026-12-06-verificator-fapte-du6-cadouri-reverificare.md |
 | 279 | 06.12 | auditor-copywriting | Du 6 cadouri reverificare după reparația TikTok | cereri/2026-12-06-auditor-copywriting-du6-cadouri-reverificare.md |
+| 280 | 06.12 | verificator-imagini | Du 6 cadouri, imaginea v1 (cele 3 cutii pe fundal de Moș Nicolae) | cereri/2026-12-06-verificator-imagini-du6-cadouri.md |
