@@ -294,3 +294,4 @@ Origine: un text de curs («Pasul 2: creează un cont nou de TikTok, două zile 
 
 ## 07.12 (Andreea: «eu as vrea sa mai simplificam dar vedem cand»): simplificarea listelor de citit ale agenților
 - Idee: lista de citit a agenților (de ex. `agent-carusel`: 5 fișiere de context + 6 secțiuni din `verificare.md` + `hashtaguri.md`) e lungă pentru un carusel de 4 slide-uri. De văzut ce se poate scurta fără să pierdem regulile. Nu pornește niciun agent acum; când o cere ea, se face prin protocolul din `CLAUDE.md` («Protocolul de gestionare a regulilor»: `auditor-reguli`, text exact, aprobarea ei).
+- **Precizare (Andreea, 07.12, cuvânt cu cuvânt): «ca fiecare sa citeasca ce are nevoie»**. Principiul simplificării: fiecare agent citește doar ce are nevoie pentru sarcina lui. Încă neaplicat; se face la cererea ei, prin protocolul din `CLAUDE.md`.
