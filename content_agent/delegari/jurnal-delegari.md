@@ -306,3 +306,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 298 | 07.12 | verificator-fapte | închidere 297: CORECT/FIDEL | cereri/2026-12-07-verificator-fapte-mi9-reverificare.md | niciuna | outputs/carusele/_verificari/2026-12-09-produse-recumparate.fapte.md | respectat | — | — |
 | 299 | 07.12 | auditor-copywriting | reverificare Mi 9 (rulare nouă) | cereri/2026-12-07-auditor-copywriting-mi9-reverificare.md | calea raportului | — (în curs) | — | — | — |
 | 300 | 07.12 | auditor-copywriting | închidere 299: GATA (reverificare) | cereri/2026-12-07-auditor-copywriting-mi9-reverificare.md | niciuna | outputs/carusele/_verificari/2026-12-09-produse-recumparate.audit-copywriting.md | respectat | — | — |
+| 301 | 07.12 | agent-carusel | reviziune Mi 9 pe baza părerilor ei (textul-ei.md) | cereri/2026-12-07-agent-carusel-textul-ei-mi9.md | fișierul `…-textul-ei.md` (transcriere cuvânt cu cuvânt) | — (în curs) | — | — | — |
