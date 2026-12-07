@@ -1,5 +1,5 @@
 # Carusel Mi 9 — 02 The Honest Verdict — «Produsele pe care le-aș cumpăra din nou fără să stau pe gânduri»
-Scris Lu 07.12.2026 de agent-carusel. STATUS: PASUL 1 din flux (doar hook-uri). Fără text final și fără prompturi; directorul alege hook-ul și dă avizul, apoi scriu argumentul, textul, imaginile, caption-ul.
+Scris Lu 07.12.2026 de agent-carusel. STATUS: PASUL 1 (hook-uri) și alegerea directorului neschimbate; PASUL 2 (text, imagini, caption) adăugat mai jos, sub «TEXT FINAL», același Lu 07.12.2026, pentru `verificator-fapte` → `auditor-copywriting`. Liniile «Sfaturi/idei spuse» și «Verificare» din secțiunea hook-urilor sunt înlocuite de cele de la finalul fișierului.
 Brief: `outputs/briefuri/2026-12-09-item-mi9-honest-verdict.md`. Cerere: `delegari/cereri/2026-12-07-agent-carusel-hooks-mi9.md`.
 
 ## FIȘA DE SURSE
