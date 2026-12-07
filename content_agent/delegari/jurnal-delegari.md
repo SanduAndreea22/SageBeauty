@@ -291,3 +291,5 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 283 | 07.12 | director-marketing | brief item Mi 9 Honest Verdict (carusel, EXPERIENȚĂ) | cereri/2026-12-07-director-brief-mi9.md | calea fișierului de ieșire | — (în curs) | — | — | — |
 | 284 | 07.12 | director-marketing | închidere rând 283: brief Mi 9 livrat | cereri/2026-12-07-director-brief-mi9.md | niciuna | outputs/briefuri/2026-12-09-item-mi9-honest-verdict.md | respectat (fișier la calea cerută; declarat «verificare incompletă», cu lista citit/necitit) | — | — |
 | 285 | 07.12 | agent-carusel | hook-uri (min. 5) Mi 9 Honest Verdict | cereri/2026-12-07-agent-carusel-hooks-mi9.md | calea fișierului de ieșire | — (în curs) | — | — | — |
+| 286 | 07.12 | agent-carusel | închidere 285: 6 hook-uri livrate (verificare incompletă declarată) | cereri/2026-12-07-agent-carusel-hooks-mi9.md | niciuna | outputs/carusele/2026-12-09-produse-recumparate.md | respectat (min. 5 hook-uri, fără text final) | — | — |
+| 287 | 07.12 | director-marketing | alege hook + aviz Mi 9 | cereri/2026-12-07-director-hook-mi9.md | calea fișierului | — (în curs) | — | — | — |
