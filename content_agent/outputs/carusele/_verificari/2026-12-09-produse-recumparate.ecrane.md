@@ -21,10 +21,10 @@ Rând mic: Ador Estée. La mine nu crapă și e hidratant.
 Verdict: Îl recumpăr, dar nu e cel pe care îl folosesc cel mai des.
 
 ## Instagram, caption (o propoziție)
-Tu ce produs de makeup sau de skincare ai recumpăra oricând, fără să te mai gândești? 💄
+Tu ce produs de makeup sau de skincare ai recumpăra oricând? 💄
 Hashtag-uri: #beautyromania #recenziebeauty #makeup #skincare #cushion
 
 ## TikTok
-Titlu: Trei favorite pe care le iau din nou 💄
-Caption: Cushion, apă micelară și concealer, verdictele mele pe scurt. Tu ce produs ai recumpăra oricând?
+Titlu: Ce aș cumpăra din nou, în 3 verdicte 💄
+Caption: Tu ce produs ai recumpăra oricând?
 Hashtag-uri: #beautyromania #recenziebeauty #makeup #skincare #cushion

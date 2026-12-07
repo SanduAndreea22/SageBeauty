@@ -1,5 +1,5 @@
 # Carusel Mi 9 — 02 The Honest Verdict — «Produsele pe care le-aș cumpăra din nou fără să stau pe gânduri»
-Scris Lu 07.12.2026 de agent-carusel. STATUS: PASUL 1 (hook-uri) și alegerea directorului neschimbate; PASUL 2 (text, imagini, caption) adăugat mai jos, sub «TEXT FINAL», același Lu 07.12.2026, pentru `verificator-fapte` → `auditor-copywriting`. Liniile «Sfaturi/idei spuse» și «Verificare» din secțiunea hook-urilor sunt înlocuite de cele de la finalul fișierului.
+Scris Lu 07.12.2026 de agent-carusel. STATUS: PASUL 1 (hook-uri) și alegerea directorului neschimbate; PASUL 2 (text, imagini, caption) adăugat mai jos, sub «TEXT FINAL», același Lu 07.12.2026, pentru `verificator-fapte` → `auditor-copywriting`. Liniile «Sfaturi/idei spuse» și «Verificare» din secțiunea hook-urilor sunt înlocuite de cele de la finalul fișierului. REPARAȚIE UNICĂ aplicată Lu 07.12.2026 (titlu TikTok, caption TikTok, caption IG): lista exactă la finalul fișierului, «MODIFICĂRI DIN REPARAȚIA UNICĂ».
 Brief: `outputs/briefuri/2026-12-09-item-mi9-honest-verdict.md`. Cerere: `delegari/cereri/2026-12-07-agent-carusel-hooks-mi9.md`.
 
 ## FIȘA DE SURSE
@@ -128,8 +128,8 @@ Hook-ul ales și hook-urile 1–6 neschimbate (nu am modificat secțiunile direc
 
 ---
 
-CAPTION IG: Tu ce produs de makeup sau de skincare ai recumpăra oricând, fără să te mai gândești? 💄
-(O singură frază, o singură întrebare, locul întrebării cum a cerut directorul: prima și singura linie din caption; nu repetă coperta, ci o răstoarnă către cititoare; fără listă de produse.)
+CAPTION IG: Tu ce produs de makeup sau de skincare ai recumpăra oricând? 💄
+(O singură frază, o singură întrebare, locul întrebării cum a cerut directorul: prima și singura linie din caption; nu repetă coperta; fără listă de produse.)
 HASHTAG-URI IG: #beautyromania #recenziebeauty #makeup #skincare #cushion (5; alese liber, cu legătură cu contul; `hashtaguri.md` nu l-am citit, vezi raportul)
 Prima frază din caption: conține «makeup» și «skincare», cuvintele pe care le caută publicul, în vocea ei; numele produselor sunt pe imagini și în alt text.
 Fraza de trimitere: nu (opțională; nu se adaugă altă cerere peste întrebare).
@@ -140,11 +140,11 @@ Alt text (câte unul pe imagine):
 4. Tubul de concealer Estée Lauder Double Wear Stay-in-Place, nuanța 1N, așezat în diagonală pe un blat de piatră ivory, cu titlul «Concealer-ul Estée Lauder.» în partea de jos.
 
 VARIANTA TIKTOK (aceleași imagini, photo mode):
-Titlu: Trei favorite pe care le iau din nou 💄
-Caption: Cushion, apă micelară și concealer, verdictele mele pe scurt. Tu ce produs ai recumpăra oricând?
+Titlu: Ce aș cumpăra din nou, în 3 verdicte 💄
+Caption: Tu ce produs ai recumpăra oricând?
 Hashtag-uri: #beautyromania #recenziebeauty #makeup #skincare #cushion
 Sunet: `[DE APROBAT]` "Espresso" – Sabrina Carpenter (existența și disponibilitatea în photo mode le verifică Andreea în aplicație; volum mic; alternativă: sunet original)
-(Titlul TikTok e o formulare diferită de coperta; întrebarea intră în cele 2 propoziții ale caption-ului, cum cere brieful.)
+(Titlul TikTok e o formulare diferită de coperta, la condițional ca ea, fără «favorite»; caption-ul TikTok = o singură propoziție, întrebarea, cum cere brieful: nu enumeră produsele de pe slide-uri.)
 
 LISTA FRAZELOR LA PERSOANA I, CU SURSA:
 - «3 produse pe care le-aș cumpăra din nou fără să stau pe gânduri.» → titlul ei din 14.10 (`idei_in_asteptare.md` rd. 293) + «Da/NORMAL» la recumpărare (YSL, Estée, 02.10) și «Da, aș recumpăra-o» (GOSH, 04.11); condițional păstrat.
@@ -158,14 +158,25 @@ LISTA FRAZELOR LA PERSOANA I, CU SURSA:
 - «Ador Estée.» → 02.10 («ador Estée»).
 - «La mine nu crapă și e hidratant.» → 02.10 («nu crapă, nu am sebum, sunt hidratante», spus împreună despre Rare Beauty și Estée; «sebum» omis intenționat, e ambiguu: nu s-a ales o interpretare; Rare Beauty nu apare).
 - «Îl recumpăr, dar nu e cel pe care îl folosesc cel mai des.» → 02.10 (recumpără = da; «nu îl folosește mereu, mai des folosește un alt produs»; produsul concurent nu e numit).
-- Caption IG și TikTok: nicio frază despre experiența ei; doar întrebare către public. TikTok: «verdictele mele pe scurt» = verdictele din slide-uri.
+- Caption IG și TikTok: nicio frază despre experiența ei; doar întrebare către public. Titlul TikTok «Ce aș cumpăra din nou, în 3 verdicte» = condițional ca la copertă și slide 3 («aș»), 3 = cele 3 produse cu verdict (aceeași sursă ca lista de sus).
 
 Sfaturi/idei spuse: verdict de recumpărare, 3 produse (YSL cushion 9/10, apa micelară GOSH, concealer Estée), Estée recumpărat dar nu folosit mereu, finish luminos dar nu gras (YSL)
 
-Verificare: PARȚIALĂ (nu ✅): rămân NEVERIFICATE (1) atribuirea «nu crapă / hidratant» la Estée, fiindcă nota din 02.10 acoperă și Rare Beauty (textul spune «la mine», `verificator-fapte` compară cu nota); (2) dacă Estée are notă numerică (nicio notă nu apare); (3) literele de pe imagini (negenerate: lista de mai sus, `verificator-imagini` mărit); (4) scrisul mic de pe ambalaje (treapta b, decide ea). Verificatorii (`verificator-fapte`, `auditor-copywriting`) nu au rulat încă pe acest text.
+Verificare (după reparația unică, 07.12.2026): ✅ pentru text. Defectele trecerii 1 sunt reparate (titlul TikTok, caption TikTok, caption IG); `verificator-fapte` a rezolvat atribuirea «nu crapă / hidratant» (rd. 381, Estée numit în nota ei) și lipsa notei la Estée. Rămân de făcut, nu sunt NEVERIFICAT în text: literele de pe imagini (negenerate: lista de mai sus, `verificator-imagini` mărit) și scrisul mic de pe ambalaje (treapta b, decide ea); sunetul TikTok `[DE APROBAT]` îl decide ea în aplicație. Reverificarea de către `verificator-fapte` și `auditor-copywriting` (o dată, pe tot textul publicat) urmează.
+
+## MODIFICĂRI DIN REPARAȚIA UNICĂ (07.12.2026, agent-carusel; defectele ambilor verificatori)
+Lista exactă (nimic altceva nu s-a schimbat; slide-urile 1–4, prompturile, literele de confirmat, alt textul, hashtag-urile, sunetul: neatinse, deoarece nu s-a schimbat niciun text care apare pe imagini):
+1. **Titlu TikTok** (P1 `.fapte.md` + ESENȚIAL 1 `.audit-copywriting.md`; același defect): «Trei favorite pe care le iau din nou 💄» → **«Ce aș cumpăra din nou, în 3 verdicte 💄»**. Motiv: «le iau din nou» spunea la prezent ce ea a spus doar la condițional (GOSH: «aș recumpăra-o»), iar «favorite» contrazicea slide-ul 4 (Estée nu e cel mai folosit) și era adjectiv substantivat. Am ales varianta propusă de `verificator-fapte` (acceptată și de auditor) fiindcă sună mai firesc vorbit decât «verdicte de recumpărare»; rămâne diferită de copertă (alt cadru: «în 3 verdicte», fără «fără să stau pe gânduri»).
+2. **Caption TikTok** (ESENȚIAL 2 audit; GRESELI 2 și 22): «Cushion, apă micelară și concealer, verdictele mele pe scurt. Tu ce produs ai recumpăra oricând?» → **«Tu ce produs ai recumpăra oricând?»** (o propoziție, în limita 1–2). Motiv: prima propoziție enumera titlurile slide-urilor (rezumat al imaginilor) și suna a etichetă.
+3. **Caption IG** (sugestie opțională a auditorului, decisă de mine: ADOPTAT): «Tu ce produs de makeup sau de skincare ai recumpăra oricând, fără să te mai gândești? 💄» → **«Tu ce produs de makeup sau de skincare ai recumpăra oricând? 💄»**. Motiv: «fără să te mai gândești» relua aproape cuvânt cu cuvânt «fără să stau pe gânduri» de pe copertă (GRESELI 22); fraza rămâne întrebarea din brief, iar prima frază conține tot «makeup» și «skincare». Acum caption IG și TikTok pun aceeași întrebare, cu același sens.
+4. **Slide 2, «dar nu pare gras» și «dar încă natural»** (sugestii opționale ale auditorului, decise de mine: NEADOPTATE): sunt cuvintele ei din nota din 29.09 (`produse_incercate.md` rd. 229–231; brief, «Termeni ai ei»); cuvintele alese de ea nu se schimbă fără ea (cererea Andreei, GRESELI 13/16). Auditorul le-a clasificat SUGESTIE, nu eroare obiectivă. Rămân ca atare.
+5. **Slide 3, «E super bună.»** (observație a auditorului: general): NEADOPTAT, nu se schimbă nimic; «e super bună» e cuvântul ei (rd. 170), iar notele ei nu dau alt motiv, deci nu inventez unul.
+6. **Actualizat și**: parantezele explicative de sub TikTok și din lista frazelor la persoana I (să corespundă titlului nou) și linia `Verificare`. Prompturile și alt textul nu s-au schimbat (textele de pe imagini nu s-au schimbat).
+
+Pentru generarea de mâine (Mi 9, 09.12): prompturile slide-urilor 1–4 de mai sus sunt gata de copiat, cu «Încarci» la fiecare; copiezi și caption-ul IG, titlul + caption-ul TikTok și hashtag-urile de mai sus.
 
 ## Reguli verificate (agent-carusel, 07.12.2026)
-✓ Fișa de surse completă (TIP/SURSE/EXCLUSE/RUBRICA/EXPERIENTE PROPUSE) · ✓ hook-ul = varianta 1 aleasă de director, neschimbat; hook-urile și alegerea neatinse · ✓ tip EXPERIENȚĂ, rubrica 02, sursele doar din rândurile indicate · ✓ nicio experiență propusă, nicio frază în afara notelor · ✓ GOSH la condițional, fără «am recumpărat-o», fără efecte/ingrediente · ✓ Estée = «concealer» (termenul ei), nu «anticearcăn»; cushion cu cuvântul ei; un cuvânt de categorie pe produs · ✓ fără prețuri, fără nuanțe pe imagini, fără MAC/Rodial/Rare Beauty/MUP în text · ✓ fără afirmații medicale, fără certitudini absolute («la mine») · ✓ 4 slide-uri, fiecare spune ceva nou; verdict pe fiecare slide de produs · ✓ întrebarea în caption (locul din brief), nu pe ultimul slide; caption o singură frază, nu repetă coperta/slide-urile; fără listă de produse · ✓ fără «Urmează…» pe imagini · ✓ compoziții diferite pe fiecare slide, titlu în poziții diferite, produsul element central, fără aglomerare cu text, poze reale de referință, «o singură imagine, nu colaj», 4:5, realism, aceeași suprafață pe 2–4 (§2C), «niciun alt cod/text pe ambalaje» · ✓ coperta fără poză de grup (față, fidelitate; fără haine în cadru, deci registrul de haine neatins) · ✓ cinci degete: nu se aplică (fără mâini) · ✓ TikTok: titlu diferit de copertă, 1 emoji, caption 2 propoziții cu întrebarea, 5 hashtag-uri, sunet `[DE APROBAT]` · ✓ alt text pe fiecare imagine · ✓ max 5 hashtag-uri, 2–3 emoji (1 în caption) · ✓ nerepetare vs ultimele 7 (log), adiacențe declarate · ✓ «Sfaturi/idei spuse» scrise · ✗/neverificat: vezi linia «Verificare».
+✓ Fișa de surse completă (TIP/SURSE/EXCLUSE/RUBRICA/EXPERIENTE PROPUSE) · ✓ hook-ul = varianta 1 aleasă de director, neschimbat; hook-urile și alegerea neatinse · ✓ tip EXPERIENȚĂ, rubrica 02, sursele doar din rândurile indicate · ✓ nicio experiență propusă, nicio frază în afara notelor · ✓ GOSH la condițional, fără «am recumpărat-o», fără efecte/ingrediente · ✓ Estée = «concealer» (termenul ei), nu «anticearcăn»; cushion cu cuvântul ei; un cuvânt de categorie pe produs · ✓ fără prețuri, fără nuanțe pe imagini, fără MAC/Rodial/Rare Beauty/MUP în text · ✓ fără afirmații medicale, fără certitudini absolute («la mine») · ✓ 4 slide-uri, fiecare spune ceva nou; verdict pe fiecare slide de produs · ✓ întrebarea în caption (locul din brief), nu pe ultimul slide; caption o singură frază, nu repetă coperta/slide-urile; fără listă de produse · ✓ fără «Urmează…» pe imagini · ✓ compoziții diferite pe fiecare slide, titlu în poziții diferite, produsul element central, fără aglomerare cu text, poze reale de referință, «o singură imagine, nu colaj», 4:5, realism, aceeași suprafață pe 2–4 (§2C), «niciun alt cod/text pe ambalaje» · ✓ coperta fără poză de grup (față, fidelitate; fără haine în cadru, deci registrul de haine neatins) · ✓ cinci degete: nu se aplică (fără mâini) · ✓ TikTok: titlu diferit de copertă, 1 emoji, caption 1 propoziție = întrebarea (după reparația din 07.12), 5 hashtag-uri, sunet `[DE APROBAT]` · ✓ alt text pe fiecare imagine · ✓ max 5 hashtag-uri, 2–3 emoji (1 în caption) · ✓ nerepetare vs ultimele 7 (log), adiacențe declarate · ✓ «Sfaturi/idei spuse» scrise · ✗/neverificat: vezi linia «Verificare».
 Citire ca om nou: coperta se înțelege singură; slide 2 = cushion cu 9/10 și motiv; slide 3 trece clar la demachiere; slide 4 încheie cu verdictul și limita. Un cititor ar putea întreba «care e produsul pe care îl folosești mai des?» — nespus de ea, rămâne necunoscut intenționat.
 
 Memento: verifică dacă descrierea a apărut pe fiecare platformă după postare (TikTok și Instagram).

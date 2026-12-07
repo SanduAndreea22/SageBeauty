@@ -301,3 +301,5 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 293 | 07.12 | auditor-copywriting | Mi 9, aceeași versiune | cereri/2026-12-07-auditor-copywriting-mi9.md | calea raportului | — (în curs) | — | — | — |
 | 294 | 07.12 | auditor-copywriting | închidere 293: DE REPARAT (titlu și caption TikTok; opțional caption IG) | cereri/2026-12-07-auditor-copywriting-mi9.md | niciuna | outputs/carusele/_verificari/2026-12-09-produse-recumparate.audit-copywriting.md | respectat | reparație unică | — |
 | 295 | 07.12 | agent-carusel | reparație unică Mi 9 (defectele ambilor) | cereri/2026-12-07-agent-carusel-reparatie-mi9.md | calea fișierului | — (în curs) | — | — | — |
+| 296 | 07.12 | agent-carusel | închidere 295: reparație unică făcută (titlu TikTok, caption TikTok, caption IG) | cereri/2026-12-07-agent-carusel-reparatie-mi9.md | fișier ecrane actualizat mecanic (3 texte copiate exact) | outputs/carusele/2026-12-09-produse-recumparate.md | respectat | — | — |
+| 297 | 07.12 | verificator-fapte | reverificare Mi 9 | cereri/2026-12-07-verificator-fapte-mi9-reverificare.md | calea raportului | — (în curs) | — | — | — |
