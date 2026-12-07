@@ -15,6 +15,7 @@
 > - **Ghiduri (07.12):** 8 PDF-uri salvate în `knowledge/curs/2026-12-07-ghiduri-dana-digitalmom/`; «ideile le putem folosi pe oricare cont». Citite doar începuturile; sursă pentru analiza de după 13.12; cifrele/poveștile lor nu se citează (`preferinte.md` 07.12).
 > - **Sfaturi carusele TikTok (07.12):** text trimis de ea, salvat în `abordare-noua/10-…`; neaplicat, sursă pentru analiza de după 13.12.
 > - **Editor carusel (07.12):** prompt + skill «verificare-carusel-beauty» salvate în `abordare-noua/11-…`; rulat o dată pe Mi 9 (APROAPE: slide 1 fără curiozitate, lipsește pasul final, slide 3/4 lungi); așteaptă decizia ei dacă schimbă Mi 9 (slide 1, slide 5, text mai scurt) sau îl lasă cum e.
+> - **Canva (07.12):** test făcut pe Mi 9 din pozele reale (design `DAHdE0iR9OI`, 4 pagini); variantă paralelă, nealeasă încă. Dacă o alege: text de verificat litera cu litera (Canva a pus ş/ţ cu sedilă în câteva cuvinte) și imaginile mărite; regulile de imagini prin protocol. Ea vrea Canva măcar la educațional, din pozele ei cu fundal alb (`preferinte.md` 07.12).
 > - **Mi 9 (07.12):** lanțul Honest Verdict e în lucru (brief → hook ales → text → verificări → PENTRU-ANDREEA); ea generează imaginile 08.12. **De văzut când spune ea:** simplificarea listelor de citit ale agenților («ca fiecare să citească ce are nevoie»; `preferinte.md` 07.12).
 
 > _Istoric (versiunea dinainte de analiză):_
