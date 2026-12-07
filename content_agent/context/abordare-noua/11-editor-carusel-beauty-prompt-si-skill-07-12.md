@@ -1,6 +1,6 @@
 # Editor de carusel beauty: prompt și skill «verificare-carusel-beauty», trimise de Andreea 07.12.2026, salvate cuvânt cu cuvânt
 
-> **Nu e încă în lanțul agenților.** Salvat neschimbat. NU a trecut prin protocolul de reguli (`CLAUDE.md`, «Protocolul de gestionare a regulilor»: raport `auditor-reguli`, text exact, aprobarea ei). Până atunci se poate rula doar la cererea ei, ca părere în plus; nu înlocuiește `verificator-fapte` și `auditor-copywriting`. Intrarea datată: `context/preferinte.md`, 07.12.
+> **Starea (07.12.2026):** agentul `editor-carusel` (`.claude/agents/editor-carusel.md`) și skill-ul lui (`.claude/skills/editor-carusel/SKILL.md`) au trecut prin protocolul de reguli (raport `auditor-reguli`: `content_agent/audit/2026-12-07-propunere-editor-carusel.md`) și au fost aprobate de Andreea pe 07.12 (ea a citit fișa și skill-ul: «am citit agend si skill si e misto...aprob agentul»). Locul lui în lanț NU e decis: se rulează doar la cererea ei. Textul ei de mai jos e salvat neschimbat. Intrarea datată: `context/preferinte.md`, 07.12.
 
 ## 1. Promptul (mesajul ei)
 
