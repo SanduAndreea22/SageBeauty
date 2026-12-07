@@ -2,7 +2,7 @@
 
 > **REGULILE TREBUIE RESPECTATE TOATE. DACĂ SE BAT CAP ÎN CAP, SE ANUNȚĂ PE ANDREEA** (mesajul ei către toți agenții, 2026-10-12). Nu alegi singur între două reguli care se contrazic: marchezi „BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>” în raport, iar orchestratorul i-o spune Andreei. **Excepție (Andreea, 14.11): dacă o regulă din oricare fișier spune altceva decât `context/abordare-noua/` sau decât o decizie a ei din 14.11 încoace din `context/preferinte.md`, fișierul vechi se actualizează, fără anunț. Se anunță doar conflictele între două reguli la fel de noi sau pe care ea nu le-a acoperit.**
 
-Citește asta PRIMA, înainte de orice alt fișier. Orchestratorul o recitește înainte să dea Andreei orice.
+Citește asta PRIMA, înainte de orice alt fișier. (Excepție: `editor-carusel`, ale cărui reguli din acest fișier sunt copiate în skill-ul lui; `REGULI-COMUNE.md` §4.) Orchestratorul o recitește înainte să dea Andreei orice.
 
 1. **Textul trebuie să aibă logică pentru un om.** Fiecare verdict decurge din propoziția dinainte. Fără fragmente de șablon, fără întrebări fără complement, fără „deci” fără motiv.
 2. **Scrii ca o prietenă care povestește**, nu ca un formular completat din notele ei (CLAUDE.md: „nu ești copywriter corporatist”).

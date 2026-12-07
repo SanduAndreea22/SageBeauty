@@ -57,7 +57,7 @@ Când Andreea trimite imaginile generate:
 - Fața ei poate apărea sau nu: decide echipa după idee; când apare, poza ei de referință și blocul de fidelitate din `identitate_vizuala.md`.
 
 ## 6. Ce NU se mai face
-- Canva (nicăieri). Imagini AI cu mențiunea „ilustrație AI". (Notă 12.11: nici la seria «Studio» nu se scrie mențiune AI în conținut; marcarea se face doar prin funcțiile native ale platformei; `prompts/studio_campanie.md`, „Limite”, pct. 3.) Prompturi scrise pentru altă poză decât cea încărcată.
+- Canva (nicăieri), cu excepția testului aprobat de Andreea la 07.12.2026: imaginile unui carusel făcute în Canva din pozele ei reale (`preferinte.md`, 07.12); exportul PNG, câte unul pe pagină, se verifică la fel (§5). Imagini AI cu mențiunea „ilustrație AI". (Notă 12.11: nici la seria «Studio» nu se scrie mențiune AI în conținut; marcarea se face doar prin funcțiile native ale platformei; `prompts/studio_campanie.md`, „Limite”, pct. 3.) Prompturi scrise pentru altă poză decât cea încărcată.
 - Prompturi lungi de 600 de cuvinte cu liste de produse, când ea folosește metoda B (nu au funcționat mai bine decât cele scurte).
 - „Variante" și teste multiple ale aceleiași imagini. Se decide și se livrează varianta cea mai sigură.
 
