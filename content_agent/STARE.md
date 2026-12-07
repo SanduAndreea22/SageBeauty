@@ -11,6 +11,7 @@
 > - **Platforme (07.12):** «să ne bazăm doar pe TikTok, să lăsăm puțin Instagramul» (`preferinte.md`); sensul exact și aplicarea în reguli/plan, de stabilit cu ea.
 > - **KPI (07.12):** aprecierile (like-uri) pe primul loc; neaplicat încă în fișierele de strategie (doar prin protocol, cu textul exact aprobat de ea; `preferinte.md` 07.12).
 > - **Direcție nouă (07.12):** «fiecare postare să ajute la creșterea contului; nu mai vreau postări care nu fac nimic» (`preferinte.md`); de stabilit cu ea cum se aplică la postările personale și la itemii «brand» (Jo 10, Sa 12).
+> - **Ghiduri (07.12):** 8 PDF-uri salvate în `knowledge/curs/2026-12-07-ghiduri-dana-digitalmom/`; «ideile le putem folosi pe oricare cont». Citite doar începuturile; sursă pentru analiza de după 13.12; cifrele/poveștile lor nu se citează (`preferinte.md` 07.12).
 > - **Mi 9 (07.12):** lanțul Honest Verdict e în lucru (brief → hook ales → text → verificări → PENTRU-ANDREEA); ea generează imaginile 08.12. **De văzut când spune ea:** simplificarea listelor de citit ale agenților («ca fiecare să citească ce are nevoie»; `preferinte.md` 07.12).
 
 > _Istoric (versiunea dinainte de analiză):_
