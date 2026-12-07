@@ -6,6 +6,7 @@
 > - **Plan 7–13.12: APROBAT 06.12** (`outputs/planuri/2026-12-07_12-13-plan.md`). Jo 10 = rhode Highlight Milk; Vi 11 BB/CC = IT CC+ vs NUO BB, doar produse; Sâ 12 nedecis; praguri experimente aprobate 06.12. Brief Mi 9 se pornește marți 08.12 (decizia ei, 06.12); până atunci niciun agent pe brief-uri.
 > - **Capturi lipsă (opțional):** TikTok pudră 28.10 (Prezentare + Spectatori + Surse trafic), TikTok cont: Urmăritori + Comentarii, Instagram cont 7 zile, Storytime TikTok Locații.
 > - Reguli în vigoare din 02.12 neschimbate (vezi mai jos).
+> - **Direcție nouă (07.12):** «fiecare postare să ajute la creșterea contului; nu mai vreau postări care nu fac nimic» (`preferinte.md`); de stabilit cu ea cum se aplică la postările personale și la itemii «brand» (Jo 10, Sa 12).
 > - **Mi 9 (07.12):** lanțul Honest Verdict e în lucru (brief → hook ales → text → verificări → PENTRU-ANDREEA); ea generează imaginile 08.12. **De văzut când spune ea:** simplificarea listelor de citit ale agenților («ca fiecare să citească ce are nevoie»; `preferinte.md` 07.12).
 
 > _Istoric (versiunea dinainte de analiză):_
