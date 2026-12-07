@@ -288,3 +288,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 280 | 06.12 | verificator-imagini | Du 6 cadouri, imaginea v1 (cele 3 cutii pe fundal de Moș Nicolae) | cereri/2026-12-06-verificator-imagini-du6-cadouri.md |
 | 281 | 06.12 | director-marketing | analiza de duminică 06.12 (capturi TikTok cont 7 zile + Storytime) | cereri/2026-12-06-director-analiza-duminica.md |
 | 282 | 06.12 | director-marketing | ciorna planului 7–13.12 (după analiza de duminică) | cereri/2026-12-06-director-plan-7-13.md |
+| 283 | 07.12 | director-marketing | brief item Mi 9 Honest Verdict (carusel, EXPERIENȚĂ) | cereri/2026-12-07-director-brief-mi9.md | calea fișierului de ieșire | — (în curs) | — | — | — |
