@@ -6,6 +6,7 @@
 > - **Plan 7–13.12: APROBAT 06.12** (`outputs/planuri/2026-12-07_12-13-plan.md`). Jo 10 = rhode Highlight Milk; Vi 11 BB/CC = IT CC+ vs NUO BB, doar produse; Sâ 12 nedecis; praguri experimente aprobate 06.12. Brief Mi 9 se pornește marți 08.12 (decizia ei, 06.12); până atunci niciun agent pe brief-uri.
 > - **Capturi lipsă (opțional):** TikTok pudră 28.10 (Prezentare + Spectatori + Surse trafic), TikTok cont: Urmăritori + Comentarii, Instagram cont 7 zile, Storytime TikTok Locații.
 > - Reguli în vigoare din 02.12 neschimbate (vezi mai jos).
+> - **După ultima postare a săptămânii (13.12):** analiză serioasă (Andreea 07.12), iar planul următor trebuie să țină cont de ea: directorul compară planul cu recomandările raportului înainte de a-l da. Pe tot parcursul săptămânii rămân regulile existente; blocul `abordare-noua/09` neaplicat, de trecut prin protocol după analiză, la cererea ei.
 > - **Ritm (07.12):** «postări pentru fiecare zi» (`preferinte.md`); duminica rămâne analiză; ciorna nouă de plan 7–13.12 în lucru la director (`outputs/planuri/2026-12-07_12-13-plan-revizie-ciorna.md`).
 > - **Platforme (07.12):** «să ne bazăm doar pe TikTok, să lăsăm puțin Instagramul» (`preferinte.md`); sensul exact și aplicarea în reguli/plan, de stabilit cu ea.
 > - **KPI (07.12):** aprecierile (like-uri) pe primul loc; neaplicat încă în fișierele de strategie (doar prin protocol, cu textul exact aprobat de ea; `preferinte.md` 07.12).
