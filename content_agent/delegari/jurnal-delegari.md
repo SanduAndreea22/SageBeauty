@@ -293,3 +293,5 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 285 | 07.12 | agent-carusel | hook-uri (min. 5) Mi 9 Honest Verdict | cereri/2026-12-07-agent-carusel-hooks-mi9.md | calea fișierului de ieșire | — (în curs) | — | — | — |
 | 286 | 07.12 | agent-carusel | închidere 285: 6 hook-uri livrate (verificare incompletă declarată) | cereri/2026-12-07-agent-carusel-hooks-mi9.md | niciuna | outputs/carusele/2026-12-09-produse-recumparate.md | respectat (min. 5 hook-uri, fără text final) | — | — |
 | 287 | 07.12 | director-marketing | alege hook + aviz Mi 9 | cereri/2026-12-07-director-hook-mi9.md | calea fișierului | — (în curs) | — | — | — |
+| 288 | 07.12 | director-marketing | închidere 287: hook 1 ales (verificare incompletă declarată: log neciti direct) | cereri/2026-12-07-director-hook-mi9.md | niciuna | outputs/carusele/2026-12-09-produse-recumparate.md | respectat | — | — |
+| 289 | 07.12 | agent-carusel | text + caption + prompturi Mi 9 | cereri/2026-12-07-agent-carusel-text-mi9.md | calea fișierului | — (în curs) | — | — | — |

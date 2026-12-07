@@ -47,3 +47,20 @@ Argument în 3 propoziții + Test argument; textul celor 4 slide-uri (copertă =
 Sfaturi/idei spuse: verdict de recumpărare, 3 produse (YSL cushion, apă micelară GOSH, concealer Estée), Estée nu e folosit mereu, nota 9/10 la YSL
 
 Verificare: INCOMPLETĂ — doar pasul 1 (hook-uri); textul, imaginile și caption-ul nu sunt scrise, deci nu e dat niciun verdict final.
+
+## Alegerea directorului (Lu 07.12.2026, director-marketing)
+
+**Hook ales: varianta 1 (Specific): «3 produse pe care le-aș cumpăra din nou fără să stau pe gânduri.»** Hook-urile 1–6 rămân nemodificate mai sus.
+
+**Motivul (o frază):** se înțelege în sub 2 secunde, fără context, spune numărul și promisiunea exactă (trei verdicte de recumpărare), e formularea ei din 14.10 (sună ca ea, nu ca un șablon) și se potrivește cu ultimul slide (Estée: îl recumpără, cu limita lui), deci coperta și finalul promit același lucru.
+
+**De ce nu celelalte:** 2 e concretă, dar «9/10» lângă «apă micelară» și «concealer» se poate citi ca nota întregii liste, iar GOSH și Estée nu au notă; 3 e bună ca rezervă (a doua propoziție e adevărată, are răspuns la slide-ul 4), dar prima alegere trebuie să fie cea mai clară, nu cea cu tensiune; 4 e mai lungă și mai explicativă; 5 sună a lecție (cum scrie și agentul) și nu e despre produse; 6 e varianta 1 fără formularea ei. **Rezervă dacă 1 pică la verificatori: 3.**
+
+**Criterii din `tone_of_voice.md`, «Hook-uri»:** se înțelege fără context ✓ · relevant pentru publicul prioritar (femei 24–35, cumpărături inteligente) ✓ · detaliu concret (numărul 3) ✓ · nu ascunde sensul ✓ · sună ca ea ✓ · una singură propoziție, fără introducere ✓ · fără «Cum să» ✓.
+**Tip:** Specific, diferit de lip oil 27.11 (Identificare); tipul Storytime 4.12 nu e notat în log [LIPSĂ], dar nu e Confesiv/Identificare/Pattern interrupt, deci nu intră în interdicțiile brief-ului. Specific = numărul de produse din postare + formularea ei; nu cifră inventată.
+
+**Avizul de idee:** ideea și brief-ul `outputs/briefuri/2026-12-09-item-mi9-honest-verdict.md` se potrivesc itemului Mi 9 din planul 7–13.12 (rubrica 02 The Honest Verdict, carusel, EXPERIENȚĂ, scop creștere). Nerepetarea: compararea din fișier (idei și sfaturi, ultimele 7) o confirm; adiacențele Kylie 20.11 și Storytime 4.12 sunt declarate corect. Fără experiențe propuse, deci nu e nevoie de întrebare către Andreea înainte de verificatori.
+
+**De urmărit la text (pentru `verificator-fapte` și `auditor-copywriting`):** «fără să stau pe gânduri» promite siguranță pe toate cele trei; notele ei dau «da, recumpăr» la YSL și Estée și «Da, aș recumpăra-o» la GOSH, deci textul nu spune «am recumpărat» nicăieri și arată limita lui Estée (nu îl folosește mereu), ca hook-ul să rămână adevărat. Titlul TikTok trebuie să fie diferit de copertă. Numai coperta e fixată de această alegere; textul slide-urilor, imaginile (fără poză de grup; fața ei sau titlu pe fundal curat) și întrebarea în prima linie de caption rămân cum cere brief-ul.
+
+**Pasul următor (propunere unică):** trec la scrierea textului pe hook-ul ales, adică `agent-carusel` scrie argumentul în 3 propoziții și cele 4 slide-uri?
