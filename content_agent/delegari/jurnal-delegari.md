@@ -299,3 +299,5 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 291 | 07.12 | verificator-fapte | Mi 9 text final | cereri/2026-12-07-verificator-fapte-mi9.md | calea raportului | — (în curs) | — | — | — |
 | 292 | 07.12 | verificator-fapte | închidere 291: GRESIT/INFIDEL pe un singur defect (titlul TikTok) | cereri/2026-12-07-verificator-fapte-mi9.md | niciuna | outputs/carusele/_verificari/2026-12-09-produse-recumparate.fapte.md | respectat | reparație unică după auditor | — |
 | 293 | 07.12 | auditor-copywriting | Mi 9, aceeași versiune | cereri/2026-12-07-auditor-copywriting-mi9.md | calea raportului | — (în curs) | — | — | — |
+| 294 | 07.12 | auditor-copywriting | închidere 293: DE REPARAT (titlu și caption TikTok; opțional caption IG) | cereri/2026-12-07-auditor-copywriting-mi9.md | niciuna | outputs/carusele/_verificari/2026-12-09-produse-recumparate.audit-copywriting.md | respectat | reparație unică | — |
+| 295 | 07.12 | agent-carusel | reparație unică Mi 9 (defectele ambilor) | cereri/2026-12-07-agent-carusel-reparatie-mi9.md | calea fișierului | — (în curs) | — | — | — |
