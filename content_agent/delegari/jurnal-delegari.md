@@ -344,4 +344,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 336 | 08.12 | auditor-copywriting | Jo 10: audit final | cereri/2026-12-08-auditor-copywriting-jo10.md | închis: DE REPARAT (1 eroare: «doar cifra») |
 | 337 | 08.12 | agent-postare | Jo 10: reparația unică (caption IG, fără «doar») | cereri/2026-12-08-agent-postare-reparatie-jo10.md | închis: reparat |
 | 338 | 08.12 | verificator-fapte | Jo 10: reverificare după reparația unică | cereri/2026-12-08-verificator-fapte-jo10-reverificare.md | închis: CORECT + FIDEL |
-| 339 | 08.12 | auditor-copywriting | Jo 10: reverificare unică | cereri/2026-12-08-auditor-copywriting-jo10-reverificare.md | în curs |
+| 339 | 08.12 | auditor-copywriting | Jo 10: reverificare unică | cereri/2026-12-08-auditor-copywriting-jo10-reverificare.md | închis: GATA |
