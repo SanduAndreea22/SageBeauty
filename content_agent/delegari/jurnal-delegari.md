@@ -341,4 +341,5 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 333 | 08.12 | director-marketing | Jo 10: alegerea hook-ului + aviz | cereri/2026-12-08-director-aviz-hook-jo10.md | închis: hook 2 ales, aviz DA |
 | 334 | 08.12 | agent-postare | Jo 10: textul final (poză, caption IG, TikTok, prompt de poză) | cereri/2026-12-08-agent-postare-text-jo10.md | închis: text livrat |
 | 335 | 08.12 | verificator-fapte | Jo 10: verificarea faptelor și fidelității | cereri/2026-12-08-verificator-fapte-jo10.md | închis: CORECT + FIDEL |
-| 336 | 08.12 | auditor-copywriting | Jo 10: audit final | cereri/2026-12-08-auditor-copywriting-jo10.md | în curs |
+| 336 | 08.12 | auditor-copywriting | Jo 10: audit final | cereri/2026-12-08-auditor-copywriting-jo10.md | închis: DE REPARAT (1 eroare: «doar cifra») |
+| 337 | 08.12 | agent-postare | Jo 10: reparația unică (caption IG, fără «doar») | cereri/2026-12-08-agent-postare-reparatie-jo10.md | în curs |
