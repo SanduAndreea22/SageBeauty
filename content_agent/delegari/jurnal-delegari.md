@@ -335,4 +335,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 327 | 08.12 | verificator-fapte | Mi 9 reverificare după schimbările de azi (slide 4, caption IG, caption TikTok) | cereri/2026-12-08-verificator-fapte-mi9-revizie.md | închis: CORECT + FIDEL (raport .fapte.md) |
 | 328 | 08.12 | auditor-copywriting | Mi 9 reaudit după schimbările de azi | cereri/2026-12-08-auditor-copywriting-mi9-revizie.md | închis: DE REPARAT (E1, N1); răspunsurile ei notate |
 | 329 | 08.12 | agent-carusel | Mi 9: curățarea locurilor cu limita veche a Estée (reparația unică), fără atingerea textelor de publicat | cereri/2026-12-08-agent-carusel-mi9-curatare-limita-estee.md | închis: curățare făcută |
-| 330 | 08.12 | auditor-copywriting | Mi 9 reverificarea unică după răspunsurile ei (ordine caption IG, excepție TikTok) | cereri/2026-12-08-auditor-copywriting-mi9-reverificare.md | în curs |
+| 330 | 08.12 | auditor-copywriting | Mi 9 reverificarea unică după răspunsurile ei (ordine caption IG, excepție TikTok) | cereri/2026-12-08-auditor-copywriting-mi9-reverificare.md | închis: GATA (E1 sugestie, N1 închis) |
