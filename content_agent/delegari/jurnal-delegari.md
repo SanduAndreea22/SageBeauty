@@ -337,4 +337,5 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 329 | 08.12 | agent-carusel | Mi 9: curățarea locurilor cu limita veche a Estée (reparația unică), fără atingerea textelor de publicat | cereri/2026-12-08-agent-carusel-mi9-curatare-limita-estee.md | închis: curățare făcută |
 | 330 | 08.12 | auditor-copywriting | Mi 9 reverificarea unică după răspunsurile ei (ordine caption IG, excepție TikTok) | cereri/2026-12-08-auditor-copywriting-mi9-reverificare.md | închis: GATA (E1 sugestie, N1 închis) |
 | 331 | 08.12 | director-marketing | brief Jo 10 (rhode Highlight Milk, Beauty Club) — «Porneste pentru joi» | cereri/2026-12-08-director-brief-jo10.md | închis: brief livrat (outputs/briefuri/2026-12-10-item-jo10-beauty-club-rhode.md) |
-| 332 | 08.12 | agent-postare | Jo 10, pasul 1: minimum 5 variante de hook | cereri/2026-12-08-agent-postare-hooks-jo10.md | în curs |
+| 332 | 08.12 | agent-postare | Jo 10, pasul 1: minimum 5 variante de hook | cereri/2026-12-08-agent-postare-hooks-jo10.md | închis: 6 variante livrate |
+| 333 | 08.12 | director-marketing | Jo 10: alegerea hook-ului + aviz | cereri/2026-12-08-director-aviz-hook-jo10.md | în curs |
