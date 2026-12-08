@@ -339,4 +339,5 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 331 | 08.12 | director-marketing | brief Jo 10 (rhode Highlight Milk, Beauty Club) — «Porneste pentru joi» | cereri/2026-12-08-director-brief-jo10.md | închis: brief livrat (outputs/briefuri/2026-12-10-item-jo10-beauty-club-rhode.md) |
 | 332 | 08.12 | agent-postare | Jo 10, pasul 1: minimum 5 variante de hook | cereri/2026-12-08-agent-postare-hooks-jo10.md | închis: 6 variante livrate |
 | 333 | 08.12 | director-marketing | Jo 10: alegerea hook-ului + aviz | cereri/2026-12-08-director-aviz-hook-jo10.md | închis: hook 2 ales, aviz DA |
-| 334 | 08.12 | agent-postare | Jo 10: textul final (poză, caption IG, TikTok, prompt de poză) | cereri/2026-12-08-agent-postare-text-jo10.md | în curs |
+| 334 | 08.12 | agent-postare | Jo 10: textul final (poză, caption IG, TikTok, prompt de poză) | cereri/2026-12-08-agent-postare-text-jo10.md | închis: text livrat |
+| 335 | 08.12 | verificator-fapte | Jo 10: verificarea faptelor și fidelității | cereri/2026-12-08-verificator-fapte-jo10.md | în curs |
