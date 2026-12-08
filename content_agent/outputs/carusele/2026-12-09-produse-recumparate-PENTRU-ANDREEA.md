@@ -34,7 +34,7 @@ Sticla de apă micelară GOSH Skin Care Micellar Cleansing Water de 125 ml, lân
 ```
 Imaginea 4:
 ```
-Tubul de concealer Estée Lauder Double Wear Stay-in-Place, nuanța 1N, așezat în diagonală pe un blat de piatră ivory, cu titlul «Concealer-ul Estée Lauder.» în partea de jos.
+Tubul de concealer Estée Lauder Double Wear Stay-in-Place, așezat în diagonală pe un blat de piatră ivory, cu titlul «Concealer-ul Estée Lauder.» în partea de jos.
 ```
 
 ## TikTok (photo mode, aceleași 4 imagini)
