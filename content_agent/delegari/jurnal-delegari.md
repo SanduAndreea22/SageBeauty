@@ -332,4 +332,5 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 324 | 07.12 | auditor-reguli | închidere 320: raport pas final v2 livrat (CONFLICTE K1–K11, fără BLOCANT; verificare incompletă declarată; 46 de locuri, T1–T38, decizii D1–D8), text NEAPLICAT, de arătat Andreei | audit/2026-12-07-pas-final-carusele-v2.md | închis |
 | 325 | 08.12 | orchestrator | idee «Machiaj de iarnă când se întunecă devreme» trecută la idei în așteptare (cererea ei: «Da pune o la idei te rog») | outputs/idei_in_asteptare.md | închis |
 | 326 | 08.12 | agent-carusel | Mi 9: verdict slide 4, descriere IG (excepție datată de la GRESELI 22), caption TikTok; cererea ei + răspunsurile la întrebări | cereri/2026-12-08-agent-carusel-mi9-verdict-slide4-descriere.md | în curs |
-| 327 | 08.12 | verificator-fapte | Mi 9 reverificare după schimbările de azi (slide 4, caption IG, caption TikTok) | cereri/2026-12-08-verificator-fapte-mi9-revizie.md | în curs |
+| 327 | 08.12 | verificator-fapte | Mi 9 reverificare după schimbările de azi (slide 4, caption IG, caption TikTok) | cereri/2026-12-08-verificator-fapte-mi9-revizie.md | închis: CORECT + FIDEL (raport .fapte.md) |
+| 328 | 08.12 | auditor-copywriting | Mi 9 reaudit după schimbările de azi | cereri/2026-12-08-auditor-copywriting-mi9-revizie.md | în curs |

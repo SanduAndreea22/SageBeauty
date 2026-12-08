@@ -1,0 +1,5 @@
+# Cerere către auditor-copywriting (08.12.2026): Mi 9, reaudit după cele trei schimbări
+
+Cuvintele ei (08.12): «Eu ti am zis parere ca sa repari sa faci ce spune acolo»; motivul de la slide 4 «Îl recumpăr pentru zilele lungi, când am nevoie să țină.» = «Da, e motivul meu»; descrierea Instagram cu cele 3 verdicte = excepție datată de la GRESELI 22, doar pentru Mi 9 (răspunsul ei lipit: «Eu aș apăsa 1 — Da, excepție la Mi 9»).
+
+Ce faci: rulare NOUĂ, completă (Partea A orbă pe `outputs/carusele/_verificari/2026-12-09-produse-recumparate.ecrane.md`, apoi Partea B), pe versiunea de azi. Schimbări de azi: slide 4 verdictul, caption IG, caption TikTok. Raportul `verificator-fapte` (CORECT/FIDEL) e în `…fapte.md`, de citit doar la Partea B. Raportul vechi `…audit-copywriting.md` îl suprascrii. Semnalările lui pentru tine: (S3) excepția ei numește «descrierea Instagram», iar caption-ul TikTok nou enumeră și el produsele; (S4) «pentru zilele lungi» din caption-ul IG poate fi citit ca acoperind toate trei produsele (la Partea A orbă judecă singur dacă se înțelege).
