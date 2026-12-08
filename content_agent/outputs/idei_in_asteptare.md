@@ -291,3 +291,9 @@ Origine: un text de curs («Pasul 2: creează un cont nou de TikTok, două zile 
 ## 06.12 (Andreea: «Eu zic sa las deoparte postările pentru săptămâna viitoare. Le punem la idei»): itemuri amânate din planul 2–8.12
 - **«Fond de ten vs crema BB/CC»** (03 Beauty Face-Off, EDUCAȚIONAL, carusel 7 slide-uri + TikTok photo mode; experimentul 1b, runda 3). Condiție: pozele reale ale produselor (fond de ten și crema BB/CC) de la ea; fără imagini generice. Briefurile și documentele BB/CC vechi au fost șterse (27–28.11); se reia de la director la planul următor, dacă ea alege.
 - **«Produsele pe care le-aș cumpăra din nou fără să stau pe gânduri»** (02 The Honest Verdict, EXPERIENȚĂ, carusel + TikTok photo mode; titlul ei, 14.10). Produse reale ale ei, cu părerile ei din notele din `knowledge/`; fără ABH Brow Freeze și Supergoop Glowscreen reluate fără acordul ei. De propus de director la planul următor.
+
+## 08.12 (Andreea: «Da pune o la idei te rog»): «Machiaj de iarnă când se întunecă devreme» — idee de carusel (NU în planul aprobat)
+Origine: un mesaj primit de ea de la un alt asistent (nu de la echipa noastră), pe care l-a lipit în chat; nu e scris de agenții noștri și nu a trecut prin verificări.
+Ce se păstrează: doar tema și hook-ul propus: «Se întunecă la 16:30. Machiajul tău mai se vede?»; unghiul: lumină slabă și frig iarna, machiaj care «dispare» în poze și în realitate.
+Ce NU se păstrează: pașii 3–6 din mesaj (locuri goale pentru părerile ei), îndemnul «spune-mi în comentarii», afirmațiile despre fusul orar America/Chicago și despre «top 5 postări» (neverificate; nicio sursă în repo).
+(Statut: idee; fără plan, brief, cercetare sau text. Tip probabil MIXT sau EDUCAȚIONAL, de stabilit la brief; «16:30» de verificat de `verificator-fapte` înainte de orice text. Intră la un plan viitor, scris de director sau de ea; dacă iese carusel, produsele și părerile vin doar de la ea.)
