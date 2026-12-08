@@ -1,0 +1,5 @@
+# Cerere către verificator-fapte (08.12.2026): Mi 9, reverificare după cele trei schimbări
+
+Cuvintele ei (08.12): «Eu ti am zis parere ca sa repari sa faci ce spune acolo»; motivul de la slide 4 «Îl recumpăr pentru zilele lungi, când am nevoie să țină.» = «Da, e motivul meu»; descrierea Instagram cu cele 3 verdicte = excepție datată de la GRESELI 22, doar pentru Mi 9 (răspunsul ei lipit: «Eu aș apăsa 1 — Da, excepție la Mi 9»).
+
+Ce verifici: o rulare NOUĂ, completă, pe versiunea de azi a `outputs/carusele/2026-12-09-produse-recumparate.md`, cu schimbările de azi: slide 4 verdictul, caption IG, caption TikTok (cererea executantului: `delegari/cereri/2026-12-08-agent-carusel-mi9-verdict-slide4-descriere.md`). Textul exact de publicat: `outputs/carusele/_verificari/2026-12-09-produse-recumparate.ecrane.md`. Raportul vechi `…fapte.md` îl suprascrii. Notă: executantul a spus că în fișierul lui au rămas două locuri cu limita veche a Estée (secțiunile «ARGUMENT» și «MESAJ PRINCIPAL»); le raportezi dacă te contrazic cu textul de publicat.

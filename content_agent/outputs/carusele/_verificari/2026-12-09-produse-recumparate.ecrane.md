@@ -19,13 +19,16 @@ Verdict: Aș recumpăra-o.
 ## Slide 4 (poza unui tub de concealer)
 Titlu: Concealer-ul Estée Lauder.
 Rând mic: Acoperire medie spre mare, deci nu trebuie să aplici mult produs. Rezistă foarte bine pe parcursul zilei și ține sebumul sub control, un avantaj pentru tenul mixt.
-Verdict: Îl recumpăr, dar nu e cel pe care îl folosesc cel mai des.
+Verdict: Îl recumpăr pentru zilele lungi, când am nevoie să țină.
 
-## Instagram, caption (o propoziție)
-Tu ce produs de makeup sau de skincare ai recumpăra oricând? 💄
+## Instagram, caption (excepție datată de la GRESELI 22, doar Mi 9, Andreea 08.12)
+3 produse pe care le-aș cumpăra din nou fără să stau pe gânduri 💄
+YSL cushion 9/10, apa micelară GOSH și concealer-ul Estée Lauder pentru zilele lungi.
+
+Tu ce produs de makeup sau de skincare ai recumpăra oricând?
 Hashtag-uri: #beautyromania #recenziebeauty #makeup #skincare #cushion
 
 ## TikTok
 Titlu: Ce aș cumpăra din nou, în 3 verdicte 💄
-Caption: Tu ce produs ai recumpăra oricând?
+Caption: YSL 9/10, GOSH și Estée Lauder. Tu ce ai recumpăra oricând?
 Hashtag-uri: #beautyromania #recenziebeauty #makeup #skincare #cushion

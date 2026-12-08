@@ -12,7 +12,10 @@ Pachetul de postare (descriere, hashtag-uri, alt text, titlu TikTok) e chiar mai
 ## Instagram (lipești întreg)
 **Descriere:**
 ```
-Tu ce produs de makeup sau de skincare ai recumpăra oricând? 💄
+3 produse pe care le-aș cumpăra din nou fără să stau pe gânduri 💄
+YSL cushion 9/10, apa micelară GOSH și concealer-ul Estée Lauder pentru zilele lungi.
+
+Tu ce produs de makeup sau de skincare ai recumpăra oricând?
 ```
 **Hashtag-uri:**
 ```
@@ -44,7 +47,7 @@ Ce aș cumpăra din nou, în 3 verdicte 💄
 ```
 **Descriere:**
 ```
-Tu ce produs ai recumpăra oricând?
+YSL 9/10, GOSH și Estée Lauder. Tu ce ai recumpăra oricând?
 ```
 **Hashtag-uri:**
 ```
@@ -81,6 +84,6 @@ Păstrează EXACT produsul din fotografie: sticla transparentă GOSH SKIN CARE M
 ### Imaginea 4 (Estée concealer; compoziție: produs în diagonală, aproape)
 **Încarci:** `knowledge/poze/2026-10-02-estee-double-wear-concealer.jpg`
 ```
-Păstrează EXACT produsul din fotografie: tubul dreptunghiular transparent de concealer, cu capacul plat auriu-șampanie lucios și cu produsul crem foarte deschis vizibil prin corp, cu textul vertical de pe corp „ESTĒE LAUDER”, „Double Wear”, „Stay-in-Place Concealer”, „Correcteur anti-cernes”, cu aceleași forme, culori, poziții și același scris, fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate prosopul gri texturat și colțurile roșiatice din poză și așază tubul pe un blat mat de piatră ivory-gri cald, cu vene foarte fine, în lumină naturală de fereastră din stânga, cu umbre moi. Tubul stă întreg în cadru, în diagonală, din stânga-mijloc spre sus-dreapta, fotografiat aproape, astfel încât capacul auriu prinde lumina; partea de jos a cadrului, pe aproximativ 40% din înălțime, rămâne liberă, pentru text. Format vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Realism fotografic, textură reală, nu aspect airbrushed. Adaugă în partea de jos, pe aproximativ 40% din înălțimea cadrului, în română, cu litere sans-serif curate, negru antracit: titlul bold mare „Concealer-ul Estée Lauder.”; dedesubt, cu litere mai mici și mai subțiri: „Acoperire medie spre mare, deci nu trebuie să aplici mult produs. Rezistă foarte bine pe parcursul zilei și ține sebumul sub control, un avantaj pentru tenul mixt.”; și dedesubt, cu litere bold în teracotă caldă: „Îl recumpăr, dar nu e cel pe care îl folosesc cel mai des.” Fără alt text. Nu scrie nicio nuanță. Pe ambalaj nu apare niciun alt cod, număr sau text în afara celor din fotografie. Fără preț.
+Păstrează EXACT produsul din fotografie: tubul dreptunghiular transparent de concealer, cu capacul plat auriu-șampanie lucios și cu produsul crem foarte deschis vizibil prin corp, cu textul vertical de pe corp „ESTĒE LAUDER”, „Double Wear”, „Stay-in-Place Concealer”, „Correcteur anti-cernes”, cu aceleași forme, culori, poziții și același scris, fără să adaugi, să scoți sau să schimbi nimic la el. Schimbă DOAR fundalul: scoate prosopul gri texturat și colțurile roșiatice din poză și așază tubul pe un blat mat de piatră ivory-gri cald, cu vene foarte fine, în lumină naturală de fereastră din stânga, cu umbre moi. Tubul stă întreg în cadru, în diagonală, din stânga-mijloc spre sus-dreapta, fotografiat aproape, astfel încât capacul auriu prinde lumina; partea de jos a cadrului, pe aproximativ 40% din înălțime, rămâne liberă, pentru text. Format vertical 4:5, o singură imagine, nu un colaj sau grid cu mai multe casete. Realism fotografic, textură reală, nu aspect airbrushed. Adaugă în partea de jos, pe aproximativ 40% din înălțimea cadrului, în română, cu litere sans-serif curate, negru antracit: titlul bold mare „Concealer-ul Estée Lauder.”; dedesubt, cu litere mai mici și mai subțiri: „Acoperire medie spre mare, deci nu trebuie să aplici mult produs. Rezistă foarte bine pe parcursul zilei și ține sebumul sub control, un avantaj pentru tenul mixt.”; și dedesubt, cu litere bold în teracotă caldă: „Îl recumpăr pentru zilele lungi, când am nevoie să țină.” Fără alt text. Nu scrie nicio nuanță. Pe ambalaj nu apare niciun alt cod, număr sau text în afara celor din fotografie. Fără preț.
 ```
-**Litere de confirmat:** «Estée» (é cu accent ascuțit în titlu, pe tub apare «ESTĒE» cu macron: nu e greșeală de generare), «să» (ă), «Rezistă» (ă), «și» (ș), «ține» (ț), «Îl» (Î), «îl» (î), «recumpăr» (ă)
+**Litere de confirmat:** «Estée» (é cu accent ascuțit în titlu, pe tub apare «ESTĒE» cu macron: nu e greșeală de generare), «să» (ă), «Rezistă» (ă), «și» (ș), «ține» (ț), «Îl» (Î), «recumpăr» (ă), «când» (â), «să» (ă), «țină» (ț, ă)
