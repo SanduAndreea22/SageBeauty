@@ -88,7 +88,7 @@ Rândurile 2–4 (alegerile, mici dar clare, fiecare pe rând separat, sub hook)
 Nimic altceva scris pe imagine (fără preț, fără «votează», fără logo SageBeauty, fără alt rând). «rhode» cu litere mici, «Highlight Milk» cu majuscule la H și M, exact ca în hook.
 
 ## CAPTION IG (regula 27.10: completează, nu repetă, nu descrie poza)
-Scrie-mi în comentarii doar cifra variantei tale pentru rhode Highlight Milk. Dacă îl folosești într-un alt fel, spune-mi și cum.
+Scrie-mi în comentarii cifra variantei tale pentru rhode Highlight Milk. Dacă îl folosești într-un alt fel, spune-mi și cum.
 
 **Notă pentru echipă:** «caption fără material suficient» pentru 2–4 propoziții cu valoare: nu există nicio notă a ei despre produs, iar brief-ul interzice efect, ingredient, preț, nuanță, rezultat și orice recomandare a mărcii. Am livrat varianta cea mai scurtă corectă (2 propoziții: arată cum se răspunde și deschide uși pentru un al patrulea mod, fără să repete cele 3 variante și fără să cheme la like/salvare/urmărire). Dacă vrea mai mult, are nevoie de o notă de la ea despre cum îl folosește (apoi intră la persoana I) sau de `research` despre cum recomandă marca să fie folosit.
 
@@ -117,13 +117,15 @@ Hashtag-uri: #rhodehighlightmilk #thebeautyclub #beautycommunity #makeupromania 
 Sunet: [DE APROBAT] «Espresso» – Sabrina Carpenter, volum mic (existența și disponibilitatea o verifică Andreea în aplicație); alternativă: sunet original.
 
 ## INSTAGRAM — CREȘTERE
-Prima frază din caption: «Scrie-mi în comentarii doar cifra variantei tale pentru rhode Highlight Milk.» (conține numele exact al produsului, singurul cuvânt-cheie real; fără categorie neaprobată)
+Prima frază din caption: «Scrie-mi în comentarii cifra variantei tale pentru rhode Highlight Milk.» (conține numele exact al produsului, singurul cuvânt-cheie real; fără categorie neaprobată)
 Fraza de trimitere: nu (brief: fără).
 Alt text (o imagine):
 - Flaconul roz pudrat perlat rhode Highlight Milk, cu capac rotunjit, pe un fundal ivory, cu întrebarea «Voi cum folosiți rhode Highlight Milk?» și trei variante de răspuns numerotate 1, 2 și 3.
 
 ## Fraze la persoana I cu sursa
 Nicio frază la persoana I despre produs sau despre ea. «Scrie-mi…» / «spune-mi…» sunt adresări către public, nu experiență.
+
+MODIFICĂRI 08.12.2026: caption IG (rândul din «CAPTION IG» și «Prima frază din caption» de la Instagram — Creștere) schimbat în exact: «Scrie-mi în comentarii cifra variantei tale pentru rhode Highlight Milk. Dacă îl folosești într-un alt fel, spune-mi și cum.» (scos «doar», care contrazicea «spune-mi și cum»). Alt textul nu conținea textul caption-ului, deci neschimbat; la «Reguli verificate» nu a apărut formularea veche, doar «cifra variantei tale», rămasă valabilă. Nimic altceva nu s-a schimbat.
 
 ## Reguli verificate
 - GRESELI 1–4 (logică, ton de prietenă, nu mecanic, recitit frază cu frază): ✓ (am citit caption-ul ca prima dată; «cifra variantei tale» se leagă de cele 3 numere de pe poză).

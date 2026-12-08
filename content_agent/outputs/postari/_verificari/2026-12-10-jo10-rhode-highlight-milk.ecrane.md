@@ -7,7 +7,7 @@ Voi cum folosiți rhode Highlight Milk?
 2 · sub fond de ten
 3 · amestecat cu fondul de ten
 
-**Caption Instagram:** Scrie-mi în comentarii doar cifra variantei tale pentru rhode Highlight Milk. Dacă îl folosești într-un alt fel, spune-mi și cum.
+**Caption Instagram:** Scrie-mi în comentarii cifra variantei tale pentru rhode Highlight Milk. Dacă îl folosești într-un alt fel, spune-mi și cum.
 
 **Hashtag-uri Instagram:** #rhodehighlightmilk #thebeautyclub #beautycommunity #makeupromania #beautyromania
 
