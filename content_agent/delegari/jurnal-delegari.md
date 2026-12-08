@@ -333,4 +333,5 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 325 | 08.12 | orchestrator | idee «Machiaj de iarnă când se întunecă devreme» trecută la idei în așteptare (cererea ei: «Da pune o la idei te rog») | outputs/idei_in_asteptare.md | închis |
 | 326 | 08.12 | agent-carusel | Mi 9: verdict slide 4, descriere IG (excepție datată de la GRESELI 22), caption TikTok; cererea ei + răspunsurile la întrebări | cereri/2026-12-08-agent-carusel-mi9-verdict-slide4-descriere.md | în curs |
 | 327 | 08.12 | verificator-fapte | Mi 9 reverificare după schimbările de azi (slide 4, caption IG, caption TikTok) | cereri/2026-12-08-verificator-fapte-mi9-revizie.md | închis: CORECT + FIDEL (raport .fapte.md) |
-| 328 | 08.12 | auditor-copywriting | Mi 9 reaudit după schimbările de azi | cereri/2026-12-08-auditor-copywriting-mi9-revizie.md | în curs |
+| 328 | 08.12 | auditor-copywriting | Mi 9 reaudit după schimbările de azi | cereri/2026-12-08-auditor-copywriting-mi9-revizie.md | închis: DE REPARAT (E1, N1); răspunsurile ei notate |
+| 329 | 08.12 | agent-carusel | Mi 9: curățarea locurilor cu limita veche a Estée (reparația unică), fără atingerea textelor de publicat | cereri/2026-12-08-agent-carusel-mi9-curatare-limita-estee.md | în curs |
