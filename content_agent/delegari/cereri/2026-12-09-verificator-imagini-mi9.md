@@ -1,0 +1,5 @@
+# Cerere către verificator-imagini (09.12.2026): Mi 9, cele 4 imagini trimise de Andreea
+
+Mesajul ei (09.12): cele 4 imagini ale caruselului, fără text. Salvate lângă conținut: `outputs/carusele/imagini/2026-12-09-produse-recumparate/slide1.png … slide4.png` (copiate neschimbate din ce a trimis). Decupaje mărite 2x (făcute mecanic de orchestrator, doar de ajutor; imaginile întregi rămân sursa): `…/decupaje/`.
+
+Ce faci: verifici fiecare imagine după `context/reguli_imagini.md` §5, față de pozele reale ale produselor din `knowledge/poze/` (referințele sunt în `outputs/carusele/2026-12-09-produse-recumparate-PENTRU-ANDREEA.md`) și față de textul exact din `outputs/carusele/_verificari/2026-12-09-produse-recumparate.ecrane.md`: produs cu produs, litere și diacritice (ă, â, î, ș, ț cu virgulă, nu cu sedilă; verifică în special «le-aș» pe slide 1, «Aș» pe slide 3, «Îl», «când», «să», «țină», «ține»), fața ei la slide 1 față de poza de referință, textul de pe ambalaje. BUN / DE REFĂCUT / NEVERIFICAT per slide, cu linia exactă de adăugat în prompt. Raport: `outputs/carusele/_verificari/2026-12-09-produse-recumparate.imagini.md`.
