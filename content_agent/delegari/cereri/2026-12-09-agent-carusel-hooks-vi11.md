@@ -1,0 +1,4 @@
+# Cerere către agent-carusel (09.12.2026): pasul 1 pentru Vi 11 (hook-uri)
+
+Cuvintele ei (09.12): «Cea de vineri?» → «Da» (la «Pornesc pentru vineri?»).
+Ce faci: brief-ul directorului: `outputs/briefuri/2026-12-11-item-vi11-bb-cc-it-cosmetics-nuo.md`; faptele de la `research`: `outputs/rapoarte/2026-12-09-research-vi11-bb-cc.md` (citește și «Descoperirea importantă»: blogul NUO folosește BB și CC cu aceeași acoperire medie spre mare, deci o diferență «BB ușor / CC mai mult» nu se afirmă; fapte despre IT Cosmetics doar [O] de la retaileri; SPF doar «scrie pe ambalaj»/«conform mărcii»). Faci DOAR pasul 1 din fluxul simplu: minimum 5 variante de hook, în fișierul tău `outputs/carusele/2026-12-11-bb-cc-it-cosmetics-nuo.md` (Fișa de surse, «Sfaturi/idei spuse», comparația cu `outputs/log.md`), după `prompts/instagram_carousel_prompt.md`. Nu scrii încă textul slide-urilor, caption-urile sau prompturile: aștepți avizul directorului pe hook.

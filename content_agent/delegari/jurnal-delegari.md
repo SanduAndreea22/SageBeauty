@@ -347,4 +347,5 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 339 | 08.12 | auditor-copywriting | Jo 10: reverificare unică | cereri/2026-12-08-auditor-copywriting-jo10-reverificare.md | închis: GATA |
 | 340 | 09.12 | verificator-imagini | Mi 9: cele 4 imagini trimise de ea | cereri/2026-12-09-verificator-imagini-mi9.md | închis: slide 1 DE REFĂCUT (ş sedilă) lăsat de ea; slide 2–4 BUN |
 | 341 | 09.12 | director-marketing | brief Vi 11 (IT Cosmetics CC+ vs NUO BB) — «Da» la «Pornesc pentru vineri?» | cereri/2026-12-09-director-brief-vi11.md | închis: brief livrat, research necesar |
-| 342 | 09.12 | research | fapte pentru Vi 11 (5 puncte din brief) | cereri/2026-12-09-research-vi11.md | în curs |
+| 342 | 09.12 | research | fapte pentru Vi 11 (5 puncte din brief) | cereri/2026-12-09-research-vi11.md | închis: raport livrat (outputs/rapoarte/2026-12-09-research-vi11-bb-cc.md) |
+| 343 | 09.12 | agent-carusel | Vi 11, pasul 1: minimum 5 variante de hook | cereri/2026-12-09-agent-carusel-hooks-vi11.md | în curs |
