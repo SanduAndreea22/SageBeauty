@@ -16,7 +16,7 @@ titlu «NUO BB Cream SPF 30»; corp: «Pe tub scrie doar numele și SPF 30. Desp
 titlu «Unde găsești promisiunea fiecăruia»; corp: «IT Cosmetics: o spune chiar tubul.» / «NUO: o spune marca, în descrierea produsului, nu tubul.» / «SPF, cum scrie pe tuburi: 50 la IT, 30 la NUO.»
 
 ## SLIDE 5
-titlu «Alege promisiunea care ți se potrivește»; corp: «IT Cosmetics CC+ SPF 50: „Full Coverage”, pe tub.» / «NUO BB Cream SPF 30: „acoperire medie spre mare” și „aspect natural și luminos”, în descrierea mărcii.» / «Sunt promisiuni de pe ambalaj și de la mărci, nu rezultate testate.»
+titlu «Alege promisiunea care ți se potrivește»; corp: «Sunt promisiuni de pe ambalaj și de la mărci, nu rezultate testate.»
 
 ## SLIDE 6
 titlu «Pe scurt, ce promite fiecare cremă»; corp: «IT Cosmetics CC+ SPF 50: Color Correcting, Full Coverage, Hydrating (pe tub).» / «NUO BB Cream SPF 30: acoperire medie spre mare, aspect natural și luminos (conform mărcii).»
