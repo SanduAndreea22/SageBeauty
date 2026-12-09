@@ -192,8 +192,8 @@ content_agent/
 │   ├── instagram_stories_prompt.md
 │   ├── studio_campanie.md   ← seria «Studio» (TIP: STUDIO; loc unic al regulilor ei, 12.11)
 │   └── README.md
-├── audit/                 ← rapoartele `auditor-reguli` (audituri de reguli), 14.11
-├── delegari/              ← `cereri/` (cererile Andreei, cuvânt cu cuvânt, trimise agenților) + `jurnal-delegari.md`, 14.11
+├── audit/                 ← rapoartele `auditor-reguli` în curs; cele încheiate sunt în `audit/arhiva/` (Andreea, 09.12.2026); nu fac parte din nicio listă de citit
+├── delegari/              ← `cereri/` (cererile în curs, cuvânt cu cuvânt) + `jurnal-delegari.md`; cele încheiate sunt în `delegari/arhiva/` (Andreea, 09.12.2026); nu fac parte din nicio listă de citit
 └── outputs/                ← continutul final, salvat aici
     ├── log.md              ← evidenta cross-sesiune (nu repeta unghiul; rubrica poate reveni)
     ├── idei_in_asteptare.md ← idei amânate

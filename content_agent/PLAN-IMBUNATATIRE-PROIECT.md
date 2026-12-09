@@ -1,8 +1,8 @@
 # Planul de îmbunătățire a proiectului SageBeauty (ordine de execuție propusă)
 
-> **Salvat 24.11.2026, la cererea Andreei** («Salvează 5. Planul de îmbunătățire»). Sursa: `audit/2026-11-24-analiza-proiect-imbunatatiri.md`, §5 (`auditor-reguli`). **E o propunere, nu o comandă de execuție:** nimic din el nu se implementează fără aprobarea ei, iar fiecare modificare de regulă trece prin protocolul din `CLAUDE.md` (text exact, aprobare, aplicare). Deciziile D1–D8 sunt în raportul sursă, §6.
+> **Salvat 24.11.2026, la cererea Andreei** («Salvează 5. Planul de îmbunătățire»). Sursa: `audit/arhiva/2026-11-24-analiza-proiect-imbunatatiri.md`, §5 (`auditor-reguli`). **E o propunere, nu o comandă de execuție:** nimic din el nu se implementează fără aprobarea ei, iar fiecare modificare de regulă trece prin protocolul din `CLAUDE.md` (text exact, aprobare, aplicare). Deciziile D1–D8 sunt în raportul sursă, §6.
 >
-> **Stare:** Faza 1, punctul A1 pornit la cererea ei (24.11: «Hai sa începem o luam cu A1 ?»): `auditor-reguli` pregătește textele exacte (`audit/2026-11-24-a1-texte-exacte-lot.md`). Restul fazelor: neîncepute.
+> **Stare:** Faza 1, punctul A1 pornit la cererea ei (24.11: «Hai sa începem o luam cu A1 ?»): `auditor-reguli` pregătește textele exacte (`audit/arhiva/2026-11-24-a1-texte-exacte-lot.md`). Restul fazelor: neîncepute.
 
 | Faza | Ce intră | De la ea | Se aplică prin |
 |---|---|---|---|

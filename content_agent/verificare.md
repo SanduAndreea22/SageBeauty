@@ -54,7 +54,7 @@ poate respecta, ce anume si de ce (ex: „am dezvoltat parerea ta despre X din n
 - [ ] **Caption IG = regula unica din `tone_of_voice.md` („Caption IG”)**: lungimea, intrebarea (locul il alege brief-ul), fraza de trimitere, hashtag-urile si emoji: doar acolo, fara cifre repetate aici; hook-ul este pe imagini; fără liste de produse/nuanțe în caption (rămân în alt text și pe slide-uri). Caption-urile deja aprobate pentru 02.10, 03.10 și 05.10 rămân neschimbate.
 - [ ] **Hashtag-uri și emoji:** limitele din `tone_of_voice.md` („Caption IG”).
 - [ ] Fara clisee goale ("glow up", "self-care", "in lumea de azi"), fara ton de reclama.
-- [ ] Diacritice corecte in tot textul care apare pe imagini.
+- [ ] Diacritice corecte in tot textul care apare pe imagini. Exceptie (Andreea, 09.12.2026): textele de pe video TikTok se scriu fara diacritice.
 - [ ] **Suna ca o prietena care povesteste** si are sens citit de un om care nu o cunoaste (Andreea, 2026-10-11; `GRESELI-CARE-NU-SE-REPETA.md`).
 
 - [ ] **Nu doar pentru algoritm (profil sec.9, 2026-10-06):** postarea are un motiv pentru public sau pentru obiectivul din profil; nu urmareste doar o tendinta.

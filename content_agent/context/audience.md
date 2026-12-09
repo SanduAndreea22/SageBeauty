@@ -4,7 +4,7 @@
 
 > **Nota:** statisticile de urmaritori arata cine urmareste deja contul, nu cine se cauta sa fie atras (publicul actual nu este publicul ideal: `REGULI-COMUNE.md`, sectiunea 3). Nu recalibra profilul de mai jos dupa ele.
 >
-> **Cifre masurate (doar ca date, nu ca tinta):** Instagram, 15 oct – 13 nov 2026: `context/abordare-noua/01-strategie-de-crestere.md`, sectiunile 2–3, si `knowledge/poze/statistici/2026-11-14-instagram-insights.md`. Cifrele din septembrie 2026 (Instagram si TikTok): `outputs/rapoarte/2026-09-29-instagram-30zile.md`, `outputs/rapoarte/2026-09-29-tiktok-28zile.md`.
+> **Cifre masurate (doar ca date, nu ca tinta):** Instagram, 15 oct – 13 nov 2026: `context/abordare-noua/01-strategie-de-crestere.md`, sectiunile 2–3, si `knowledge/poze/statistici/2026-11-14-instagram-insights.md`. Cifrele din septembrie 2026 (Instagram si TikTok): `outputs/rapoarte/2026-09-29-instagram-30zile.md`, `outputs/rapoarte/2026-09-29-tiktok-28zile.md`. Instagram @andreea.sandu22, 9 dec. 2026: 766 urmaritori (Andreea, 09.12.2026; spus de ea, fara captura; cifra e o data, nu o tinta).
 
 ## Public principal
 
