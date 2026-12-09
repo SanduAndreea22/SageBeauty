@@ -5,7 +5,7 @@
 ## Idee, brief, argument
 - **Brief de la director:** dacă itemul din planul activ are un brief (câmpul „Brief”, fișier în `outputs/briefuri/`), îl citești primul și îl respecți: obiectivul, mesajul, hook-ul și faptele din el.
 - **Un singur mesaj principal pe carusel.** Dacă ideea are două mesaje, alegi unul și îl propui pe celălalt ca idee separată.
-- **Argumentul înainte de slide-uri (Andreea, 11.10):** înainte să scrii textele, scrii în fișier, în 3 propoziții: teză → motivul (EXPERIENȚĂ/MIXT: dovada din `knowledge/`; EDUCAȚIONAL: cunoștință general acceptată sau [F] din raportul `research`, dacă există) → concluzia. Textele de pe slide-uri sunt propoziții întregi, în română vorbită, nu fragmente completate într-un șablon; fiecare verdict sau concluzie e precedat de propoziția care îl justifică (un „deci” / „de-aia” trebuie să fie adevărat logic); fără întrebări fără complement („Ce observ?”), fără sensuri duble (GRESELI 1). Nu scrii „sursa nu spune mai mult” fără căutarea din pasul 1 al fișei (toate mențiunile produsului, nu doar blocul principal; ex.: motivul „nu rezonează cu fondul MUP” pentru Estée e în clarificarea din 02.10). Închei cu un „Test argument”: pentru fiecare verdict, propoziția care îl justifică.
+- **Argumentul înainte de slide-uri (Andreea, 11.10):** înainte să scrii textele, scrii în fișier, în 3 propoziții: teză → motivul (EXPERIENȚĂ/MIXT: dovada din `knowledge/`; EDUCAȚIONAL: cunoștință general acceptată sau [F] din raportul `research`, dacă există) → concluzia. Textele de pe slide-uri sunt propoziții întregi, în română vorbită, nu fragmente completate într-un șablon; fiecare verdict sau concluzie e precedat de propoziția care îl justifică (un „deci” / „de-aia” trebuie să fie adevărat logic); fără întrebări fără complement („Ce observ?”), fără sensuri duble (GRESELI 1). Nu scrii „sursa nu spune mai mult” fără căutarea din 3b, punctul 14, și din secțiunea 4 a fișei (toate mențiunile produsului, nu doar blocul principal; ex.: motivul „nu rezonează cu fondul MUP” pentru Estée e în clarificarea din 02.10). Închei cu un „Test argument”: pentru fiecare verdict, propoziția care îl justifică.
 - Fiecare slide se înțelege singur: `context/limba_romana_beauty.md`, 4c.
 
 ## Structura (doar la carusel CU TEXT PE IMAGINI; mai multe poze fără text pe imagini = postare, 17.10)
@@ -63,7 +63,7 @@ TEST ARGUMENT: [pentru fiecare verdict, propoziția care îl justifică]
 CAPTION IG: [O SINGURĂ FRAZĂ; excepție: carusel de recenzie a unui produs = 2 propoziții. Lungimea, emoji și ce nu repetă din imagini: `context/tone_of_voice.md`, „Caption IG” (loc unic); fără liste de produse/nuanțe (rămân în alt text)]
 HASHTAG-URI IG: [max 5, alese liber, cu legătură cu contul: `context/tone_of_voice.md`]
 Prima frază din caption: [conține cuvintele pe care le-ar căuta publicul — doar din faptele ei, ex. „ten mixt”, numele produselor/brandurilor reale — în vocea ei, fără liste de cuvinte]
-Fraza de trimitere: [opțională; `tone_of_voice.md`, „Intrebarea finala si fraza de trimitere”]
+Fraza de trimitere: [opțională; `tone_of_voice.md`, „Intrebarea finala si fraza de trimitere”; dacă există, face parte din fraza caption-ului de la rândul de mai sus, nu e a doua frază; la caruselul de recenzie intră în a doua propoziție, nu e a treia frază (Andreea, 09.12.2026)]
 Alt text: [câte o propoziție pe imagine/slide, despre ce se vede]
 
 VARIANTA TIKTOK (aceleași imagini, photo mode):
