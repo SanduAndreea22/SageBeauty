@@ -1,0 +1,4 @@
+# Cerere către auditor-copywriting (09.12.2026): reverificare Vi 11 după reparația unică
+
+Cuvintele ei (09.12): «Tubul NUO e același, spatele nu scrie nimic».
+Reverifici O SINGURĂ DATĂ, pe TOT textul publicat (textul slide-urilor și caption-urile IG și TikTok), nu doar pe frazele schimbate: Partea A orbă (doar `outputs/carusele/_verificari/2026-12-11-bb-cc-it-cosmetics-nuo.ecrane.md`, rescris după reparație), apoi Partea B pe `outputs/carusele/2026-12-11-bb-cc-it-cosmetics-nuo.md` (secțiunea «CE AM SCHIMBAT ÎN REPARAȚIA DIN 09.12.2026»). verificator-fapte a dat CORECT / FIDEL la reverificare. Nerepetarea față de caruselul din 16.11: acela NU s-a postat (`context/preferinte.md`, 09.12, și `outputs/log.md` 27.11: «Jo 26 NU s-a postat»); verifică pe ultimele 7 postări postate. Raport nou, același loc: `outputs/carusele/_verificari/2026-12-11-bb-cc-it-cosmetics-nuo.audit-copywriting.md` (păstrează istoricul primei rulări într-o secțiune separată).
