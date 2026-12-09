@@ -1,0 +1,33 @@
+# Corecție la schimbarea 1 (Andreea, 09.12.2026): înlocuiește secțiunea «1» din `2026-12-09-cinci-schimbari-analiza-exterioara.md`
+
+Cuvintele ei (cerere, secțiunea «CORECȚIE»): «sursa de adevăr e abordarea nouă, din `context/abordare-noua/`. Aia rămâne direcția în vigoare, nu REGULI-COMUNE / GRESELI / tone_of_voice ca sursă unică. Restul celor 5 schimbări rămân la fel.»
+
+Statut: în raportul principal, secțiunea 1 (în special 1c-1, 1c-2, 1c-3, 1d-Varianta B și 1e) pornea de la «doar 4 surse» și este **depășită** de corecție. Rămân valabile din ea: 1a (surse), 1b (audit/delegari nu sunt la citit obligatoriu), 1c-4…1c-7, 1d (textele pentru arhivă). Schimbările 2–5 și evidența fișierelor rămân neschimbate. Nu am modificat nicio regulă.
+
+## 1. Ce spune deja regulile despre ordinea de citire și sursa de adevăr (confirmat în sursă)
+- `00-CITESTE-ma.md` rd. 3: fișierele 01–05 și 07 sunt «direcția în vigoare»; rd. 5: «Unde un fișier vechi spune altceva decât acest folder … fișierul vechi se actualizează». Rd. 12: `08` nu e în vigoare. `09`, `10`, `11` nu sunt menționate în `00` ca direcție (`09` rd. 3 și `10` rd. 3 se declară «nu e direcția în vigoare»; `11`: starea editorului).
+- `GRESELI-CARE-NU-SE-REPETA.md` rd. 3 (excepția 14.11): ce spune altceva decât `abordare-noua/` sau o decizie din 14.11+ se actualizează fără anunț; conflictele între reguli la fel de noi se anunță.
+- `REGULI-COMUNE.md` rd. 3 (ordinea de citire) și §4 rd. 24: GRESELI → `00` → REGULI-COMUNE → fișa agentului; rd. 5 titlul: «Loc unic pentru ce se repetă în toate fișele».
+- `CLAUDE.md` rd. 7: aceeași ordine; «direcția în vigoare» = `00`. Rd. 105–137: tabelul «Loc unic» (REGULI-COMUNE, `tone_of_voice.md`, GRESELI sunt locuri unice pentru subiecte numite).
+
+**Concluzie:** corecția ei e deja ce scriu `00` rd. 3–5, GRESELI rd. 3 și `CLAUDE.md` rd. 7. Nu cere schimbare de text pentru principiu. Cererea inițială («doar REGULI-COMUNE, GRESELI, tone_of_voice») era cea care contrazicea regulile; corecția o retrage. **Nu propun niciun text nou pentru «sursă de adevăr».**
+
+## 2. Unde se atinge corecția de reguli existente
+1. **`00-CITESTE-ma.md` rd. 3 și 11:** listează 01–05 și 07 ca direcție în vigoare. Dacă ea vrea ca `09` (regulile din 07.12, schimbarea 2) să fie parte din direcția în vigoare, lista de la rd. 3 și rd. 11 trebuie completată cu `09` (text exact după răspunsul la Întrebarea 2.1 din raportul principal). Altfel `09` rămâne în afara folderului citit de agenți (`09` rd. 3: «Agenții nu îl citesc până nu e aprobat»; `CLAUDE.md` rd. 7 citesc din folder ce spune lista din fișă). **`10` și `11`** (sfaturi TikTok, prompt editor): nu sunt în vigoare; «Folderul abordare-noua» le conține totuși, iar ea spune «direcția în vigoare = abordare-noua/». Întrebarea S1.1: tot folderul (inclusiv `08`, `09`, `10`, `11`) sau doar 01–05, 07 (+ 09 aprobat)? `00` rd. 12 exclude `08` explicit; `10` și `11` nu au o linie în `00`.
+2. **Fișele agenților:** `director-marketing.md` rd. 7, 63 citesc `abordare-noua/` `00–07`; `agent-carusel.md` rd. 7: `00` și 01–04, 07; `editor-carusel` nu citește folderul (rd. 7 al fișei; `REGULI-COMUNE.md` rd. 24 excepția 07.12). Dacă «direcția în vigoare» include `09`, listele fișelor (director, executanți) nu includ `09`. Nu schimb nimic; semnalez.
+3. **Ordinea de precădere la conflict:** deja scrisă (GRESELI rd. 3). Nu apare nicăieri «REGULI-COMUNE/GRESELI/tone_of_voice câștigă în fața abordării noi», deci nu există nimic de eliminat.
+
+## 3. Ce se pierde sau se contrazice dacă REGULI-COMUNE / GRESELI nu mai sunt «sursă unică» (întrebări pentru ea, nu decizii ale mele)
+Ele nu sunt azi «sursă unică de adevăr» în general, ci **locuri unice pentru subiecte** (CLAUDE.md rd. 105–137; REGULI-COMUNE rd. 5). Dacă ea le coboară, rolul lor trebuie spus; altfel nu se știe unde stau:
+- **REGULI-COMUNE.md:** ce se inventează (§1, excepția permanentă 21–22.10; lista «niciodată»), platforme (§2), public (§3), citire integrală + dovadă (§4, excepția `editor-carusel`), terminologia produselor (§5), seria Studio (§6). `abordare-noua/` nu conține aceste reguli (nu există în 01–07 «ce nu se inventează», «citire integrală», «terminologie»): dacă REGULI-COMUNE nu mai e sursă, aceste subiecte rămân fără loc unic. Întrebarea S1.2: rămâne REGULI-COMUNE locul unic al acestor 6 subiecte, subordonat `abordare-noua/`?
+- **GRESELI-CARE-NU-SE-REPETA.md** (24 de reguli ale ei, citite primele de toți agenții, copiate în skill-ul editorului): logică, nu întrebări de fapt (5), flux simplu (11), caption nu repetă imaginile (22), imagini mărite (23), NEVERIFICAT (24). Nu sunt în `abordare-noua/`. Întrebarea S1.3: rămâne GRESELI «citește prima» și obligatoriu, subordonat `abordare-noua/` (cum scrie rd. 3)?
+- **tone_of_voice.md:** loc unic pentru caption, hashtag-uri, emoji, hook-uri, întrebare (`CLAUDE.md` rd. 107, 125+). `abordare-noua/` nu are reguli de caption/hook. Întrebarea S1.4: rămâne loc unic?
+- **Skill-ul `editor-carusel`:** în cererea inițială era «sursă»; după corecție nu se mai pomenește. E copie a altor fișiere (SKILL.md rd. 18). Întrebarea S1.5: rămâne copie a regulilor (cu sursa în fișierul citat), nu sursă?
+- **Ce spune `abordare-noua/` fără ele:** rubrici, strategie, direcție vizuală, recunoaștere, analiză de duminică, brief Studio, art direction (`00` rd. 11). Ce NU acoperă și are loc unic doar în fișiere vechi: ritm (`content_strategy.md` rd. 11), imagini (`reguli_imagini.md`), Pasul 0 (`CLAUDE.md`), fluxul (GRESELI 11), verificările (`verificare.md`). Dacă «sursă de adevăr = doar abordare-noua», aceste subiecte n-au sursă. Întrebarea S1.6: confirmă că «direcția în vigoare» (abordare-noua) are prioritate la conflict, iar fișierele de mai sus rămân reguli de execuție unde `abordare-noua/` tace (cum e deja în `00` rd. 5)?
+
+## 4. Ce rămâne din schimbarea 1 (neschimbat, din raportul principal)
+- Arhiva: mutarea `audit/` încheiate și `delegari/cereri/` încheiate în arhivă; nu sunt la citit obligatoriu (deja adevărat, 1b). Text exact: 1d, pct. 1–4 din raportul principal (cu `[DE DECIS: data-limită]`, excepția rapoartelor cu decizii deschise 1c-6, cererea curentă rămâne în `delegari/cereri/`, 1c-7). Mutarea cere aprobarea ei pe lot (`orchestrator.md` rd. 12).
+- Întrebările 1.1 și 1.2 din raportul principal sunt înlocuite de S1.1–S1.6 de mai sus; 1.3 («vechi» = anterior cărei date?) rămâne.
+
+## 5. Stare
+Conflicte noi create de corecție: **niciunul** (corecția coincide cu `00` și GRESELI rd. 3). Fără BLOCANT nou. Raportul principal rămâne «CONFLICTE; verificare incompletă» (evidența fișierelor, secțiunea C, neschimbată; în plus nu am citit `abordare-noua/03, 04, 06, 07`, relevante pentru Întrebarea S1.1).
