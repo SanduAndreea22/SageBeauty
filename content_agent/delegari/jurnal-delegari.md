@@ -350,4 +350,5 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 342 | 09.12 | research | fapte pentru Vi 11 (5 puncte din brief) | cereri/2026-12-09-research-vi11.md | închis: raport livrat (outputs/rapoarte/2026-12-09-research-vi11-bb-cc.md) |
 | 343 | 09.12 | agent-carusel | Vi 11, pasul 1: minimum 5 variante de hook | cereri/2026-12-09-agent-carusel-hooks-vi11.md | închis: 7 variante livrate |
 | 344 | 09.12 | director-marketing | Vi 11: alegerea hook-ului + aviz + decizie pe mesajul rescris | cereri/2026-12-09-director-aviz-hook-vi11.md | închis: hook 2 ales, aviz DA |
-| 345 | 09.12 | agent-carusel | Vi 11: textul final (slide-uri, caption-uri, TikTok, prompturi) | cereri/2026-12-09-agent-carusel-text-vi11.md | în curs |
+| 345 | 09.12 | agent-carusel | Vi 11: textul final (slide-uri, caption-uri, TikTok, prompturi) | cereri/2026-12-09-agent-carusel-text-vi11.md | închis: text livrat |
+| 346 | 09.12 | verificator-fapte | Vi 11: verificarea faptelor și fidelității | cereri/2026-12-09-verificator-fapte-vi11.md | în curs |
