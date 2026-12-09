@@ -360,5 +360,5 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 352 | 09.12 | arbitru | Vi 11: slide 5 repetă S2/S3/S6 (a doua picare de formulare) | cereri/2026-12-09-arbitru-vi11-s5.md | închis: varianta A (nu BLOCANT) |
 | 353 | 09.12 | agent-carusel | Vi 11: aplică decizia arbitrului pe slide 5 (varianta A) | cereri/2026-12-09-agent-carusel-aplica-arbitru-vi11.md | închis: aplicat, Grep curat |
 | 354 | 09.12 | auditor-reguli | 5 schimbări: textele exacte finale după răspunsurile ei | cereri/2026-12-09-auditor-reguli-texte-exacte-dupa-raspunsuri.md | închis: raport livrat, întrebări rămase Î1–Î10 |
-| 355 | 09.12 | auditor-reguli | verificarea aplicării celor 5 schimbări + texte exacte rămase (Î3, Î5, Î7d, Î10) | cereri/2026-12-09-auditor-reguli-verificare-aplicare-si-texte-ramase.md | în curs |
-| 356 | 09.12 | auditor-reguli | scurtarea repo-ului: punctele 3, 4, 5 (surse, un singur raport pe schimbare, preferinte.md) | cereri/2026-12-09-auditor-reguli-scurtare-repo.md | în curs |
+| 355 | 09.12 | auditor-reguli | verificarea aplicării celor 5 schimbări + texte exacte rămase (Î3, Î5, Î7d, Î10) | cereri/2026-12-09-auditor-reguli-verificare-aplicare-si-texte-ramase.md | oprit la cererea ei (09.12), fără raport |
+| 356 | 09.12 | auditor-reguli | scurtarea repo-ului: punctele 3, 4, 5 (surse, un singur raport pe schimbare, preferinte.md) | cereri/2026-12-09-auditor-reguli-scurtare-repo.md | oprit la cererea ei (09.12), fără raport |
