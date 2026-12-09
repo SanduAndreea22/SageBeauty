@@ -345,4 +345,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 337 | 08.12 | agent-postare | Jo 10: reparația unică (caption IG, fără «doar») | cereri/2026-12-08-agent-postare-reparatie-jo10.md | închis: reparat |
 | 338 | 08.12 | verificator-fapte | Jo 10: reverificare după reparația unică | cereri/2026-12-08-verificator-fapte-jo10-reverificare.md | închis: CORECT + FIDEL |
 | 339 | 08.12 | auditor-copywriting | Jo 10: reverificare unică | cereri/2026-12-08-auditor-copywriting-jo10-reverificare.md | închis: GATA |
-| 340 | 09.12 | verificator-imagini | Mi 9: cele 4 imagini trimise de ea | cereri/2026-12-09-verificator-imagini-mi9.md | în curs |
+| 340 | 09.12 | verificator-imagini | Mi 9: cele 4 imagini trimise de ea | cereri/2026-12-09-verificator-imagini-mi9.md | închis: slide 1 DE REFĂCUT (ş sedilă) lăsat de ea; slide 2–4 BUN |
