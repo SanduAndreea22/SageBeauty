@@ -1,0 +1,4 @@
+# Cerere către verificator-fapte (09.12.2026): reverificare Vi 11 după reparația unică
+
+Cuvintele ei (09.12): «Tubul NUO e același, spatele nu scrie nimic».
+Reverifici O SINGURĂ DATĂ, pe TOT textul publicat (textul slide-urilor și caption-urile IG și TikTok), nu doar pe frazele schimbate. Textul nou: `outputs/carusele/2026-12-11-bb-cc-it-cosmetics-nuo.md` (secțiunea «CE AM SCHIMBAT ÎN REPARAȚIA DIN 09.12.2026») și `outputs/carusele/_verificari/2026-12-11-bb-cc-it-cosmetics-nuo.ecrane.md`. Defectele tale anterioare: D1, D2, D3 (N1 și N2 confirmate de ea, notate în preferinte.md 09.12 și în Fișa de surse). Tabelul de acoperire și Tabelul perechilor, completate din nou. Raport nou, același loc: `outputs/carusele/_verificari/2026-12-11-bb-cc-it-cosmetics-nuo.fapte.md` (păstrează istoricul primei verificări într-o secțiune separată).
