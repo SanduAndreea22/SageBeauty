@@ -362,3 +362,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 354 | 09.12 | auditor-reguli | 5 schimbări: textele exacte finale după răspunsurile ei | cereri/2026-12-09-auditor-reguli-texte-exacte-dupa-raspunsuri.md | închis: raport livrat, întrebări rămase Î1–Î10 |
 | 355 | 09.12 | auditor-reguli | verificarea aplicării celor 5 schimbări + texte exacte rămase (Î3, Î5, Î7d, Î10) | cereri/2026-12-09-auditor-reguli-verificare-aplicare-si-texte-ramase.md | oprit la cererea ei (09.12), fără raport |
 | 356 | 09.12 | auditor-reguli | scurtarea repo-ului: punctele 3, 4, 5 (surse, un singur raport pe schimbare, preferinte.md) | cereri/2026-12-09-auditor-reguli-scurtare-repo.md | oprit la cererea ei (09.12), fără raport |
+| 357 | 09.12 | auditor-reguli | toți agenții citesc doar fișa, skill-ul și pachetul; regulile copiate în fișă, cu sursa și data | cereri/2026-12-09-auditor-reguli-agenti-fisa-skill-pachet.md | în curs |
