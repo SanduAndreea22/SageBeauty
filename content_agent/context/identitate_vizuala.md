@@ -5,6 +5,7 @@
 > Reguli vizuale pentru **tot** continutul de feed (carusele, postari cu poza) — din brief-ul de
 > director de creatie dat de Andreea pe 2026-09-23. Agentul respecta ce e scris aici (regulile 1–8 sunt
 > obligatorii; paleta e directie, vezi nota de la Paleta).
+> Reels (Andreea, 09.12.2026): regulile 5 (lumină naturală, nu de reclamă; fără produse plutind în aer) privesc feedul (carusele, postări cu poza); stilul reelului urmează exemplele ei din `knowledge/examples/` și direcția rubricii.
 
 ## Regula de baza
 
