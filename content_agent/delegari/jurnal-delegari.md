@@ -356,4 +356,5 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 348 | 09.12 | auditor-reguli | 5 schimbări după analiza din exterior: surse, conflicte, texte exacte propuse | cereri/2026-12-09-auditor-reguli-5-schimbari-analiza-exterioara.md | închis: raport livrat (conflicte, de decis de ea) + adaos corecție schimbarea 1 |
 | 349 | 09.12 | agent-carusel | Vi 11: o singură reparație (D1–D3 fapte + S5, S6, S7, TikTok copywriting) | cereri/2026-12-09-agent-carusel-reparatie-vi11.md | închis: reparație făcută |
 | 350 | 09.12 | verificator-fapte | Vi 11: reverificare după reparația unică | cereri/2026-12-09-verificator-fapte-vi11-reverificare.md | închis: CORECT / FIDEL |
-| 351 | 09.12 | auditor-copywriting | Vi 11: reverificare după reparația unică | cereri/2026-12-09-auditor-copywriting-vi11-reverificare.md | în curs |
+| 351 | 09.12 | auditor-copywriting | Vi 11: reverificare după reparația unică | cereri/2026-12-09-auditor-copywriting-vi11-reverificare.md | închis: DE REPARAT, o singură eroare de formulare (S5 repetă S2/S3/S6), a doua picare → arbitru |
+| 352 | 09.12 | arbitru | Vi 11: slide 5 repetă S2/S3/S6 (a doua picare de formulare) | cereri/2026-12-09-arbitru-vi11-s5.md | în curs |
