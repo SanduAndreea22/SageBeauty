@@ -79,6 +79,10 @@ Tot ce a spus Andreea pe 14.11 (`context/abordare-noua/`, `context/preferinte.md
 ## Rapoarte de verificare scrise de agenți (observat 18.11)
 - `verificator-fapte` și `auditor-copywriting` au spus că instrucțiunile cu care rulează le interzic scrierea rapoartelor în fișier, deși fișele lor și `orchestrator.md` cer `_verificari/<conținut>.<verificator>.md`. `verificator-fapte` a scris la a doua cerere; `auditor-copywriting` a refuzat, iar orchestratorul a salvat o transcriere. Andreea, 18.11: «Asa au toți agenții» — deci nu e o abatere a unui agent: agenții își dau raportul în răspuns, iar orchestratorul îl salvează în `_verificari/` ca transcriere (fără să-l modifice). Fișele și `orchestrator.md` care spun «agentul scrie raportul» se aliniază la auditul de reguli, cu text exact aprobat de ea.
 
+## Ce așteaptă acum (Andreea, 09.12.2026)
+- La fiecare conținut cu text GATA: PENTRU-ANDREEA făcut? (da/nu)
+- Jo 10 rhode Highlight Milk: da (`outputs/postari/2026-12-10-jo10-rhode-highlight-milk-PENTRU-ANDREEA.md`). Vi 11 BB/CC IT Cosmetics–NUO: da (`outputs/carusele/2026-12-11-bb-cc-it-cosmetics-nuo-PENTRU-ANDREEA.md`).
+
 ## Așteaptă de la Andreea
 - Aprobarea textelor pe fiecare raport de verificare finală (părțile 2 și 3). Copiile rămase de la comparații au fost corectate în partea 1.
 - Părerile ei și nuanțele pentru produsele din «noile iubiri» marcate `[DE CONFIRMAT]` (Merit, compactul cu «R», cushion-ul YSL, cele 5 Rare Beauty).
