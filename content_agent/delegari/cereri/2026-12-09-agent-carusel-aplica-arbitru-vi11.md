@@ -1,0 +1,4 @@
+# Cerere către agent-carusel (09.12.2026): aplici decizia arbitrului pe slide 5, Vi 11
+
+Cuvintele ei (09.12): «Tubul NUO e același, spatele nu scrie nimic».
+Decizia: `outputs/carusele/_verificari/2026-12-11-bb-cc-it-cosmetics-nuo.arbitru.md` (varianta A). Slide 5: titlul «Alege promisiunea care ți se potrivește»; corpul devine doar «Sunt promisiuni de pe ambalaj și de la mărci, nu rezultate testate.»; liniile cu citatele IT și NUO se scot din slide 5. Actualizezi doar: promptul slide 5 (linia nouă), rândul «Text pe imagine» de la slide 5, literele de confirmat la slide 5 (ți, potrivește, «și» o singură dată, mărci; dispar «în» și «mărcii»), ecranele din `…ecrane.md` și rândul din TEST ARGUMENT despre slide 5. Nu atingi alt text. Notează schimbarea în secțiunea «CE AM SCHIMBAT…». După decizie nu se reverifică; controlul e mecanic (Grep: Cuvinte de evitat, marcaje, «Urmează»).
