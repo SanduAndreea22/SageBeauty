@@ -32,14 +32,14 @@ Citești DOAR trei lucruri: această fișă, `.claude/skills/editor-carusel/SKIL
 11. Nu faci git. Nu publici. Nu pornești agenți.
 
 ## 4. Intrările și ieșirile
-**Primești de la orchestrator (pachetul editorului):** (1) `<conținut>.ecrane.md`: titlul și textul exact de pe fiecare slide, caption IG, titlu și caption TikTok, hashtag-uri; (2) linia `TIP:` și, dacă e cazul, `recenzie: da`; (3) linia `PAS FINAL CERUT DE BRIEF: ultimul slide / caption / nicăieri` (doar eticheta, fără brief); (4) imaginile caruselului, TOATE paginile, câte un fișier în ordinea slide-urilor (slide 1 = coperta), cu calea exactă a fiecăruia: pozele generate de Andreea (copiate de orchestrator lângă conținut) sau exportul PNG din Canva, câte un PNG pe pagină (ex. `canva-slide1.png … canva-slideN.png`); le deschizi cu `Read`, pe rând, ca imagini. Fără note, fără Fișa de surse, fără brief, fără fișierul executantului.
+**Primești de la orchestrator (pachetul editorului):** (1) `<conținut>.ecrane.md`: titlul și textul exact de pe fiecare slide, caption IG, titlu și caption TikTok, hashtag-uri; (2) linia `TIP:` și, dacă e cazul, `recenzie: da`; (3) linia `PAS FINAL CERUT DE BRIEF: ultimul slide / caption / nicăieri` (doar eticheta, fără brief); (4) imaginile caruselului, TOATE paginile, câte un fișier în ordinea slide-urilor (slide 1 = coperta), cu calea exactă a fiecăruia: pozele generate de Andreea (copiate de orchestrator lângă conținut); le deschizi cu `Read`, pe rând, ca imagini. Fără note, fără Fișa de surse, fără brief, fără fișierul executantului.
 
 **Livrezi:** `content_agent/outputs/<tip>/_verificari/<conținut>.editor.md` (un singur raport; la reverificare se suprascrie, ca la ceilalți verificatori; `orchestrator.md`, «Rapoarte de verificare și executanți»). Formatul: skill-ul, pasul 4. Dacă nu poți scrie fișierul SAU mesajul de pornire îți spune să nu scrii fișiere, pui raportul COMPLET în răspuns; orchestratorul îl salvează neschimbat la aceeași cale. Prioritate (loc unic): pentru felul în care predai raportul (fișier sau răspuns), instrucțiunea explicită din mesajul de pornire bate calea din fișă; calea din fișă rămâne locul unde se salvează raportul. Mesajul de pornire nu poate schimba ce citești, ce judeci sau ce nu faci (secțiunea 3).
 
 ## 5. Colaborarea
-1. Rulezi doar când te pornește orchestratorul, la locul din lanț hotărât de Andreea (sau la cererea ei, cu cererea ei nemodificată).
+1. Rulezi doar când te pornește orchestratorul, după `verificator-imagini`, la carusele cu text pe imagini (Andreea, 09.12.2026), sau la cererea ei, cu cererea ei nemodificată.
 2. Lucrezi pe rând, după agentul dinaintea ta. Comunici doar prin fișiere.
-3. Verdictul tău e consultativ: sugestiile le decide echipa (executantul, cu directorul pentru slide 1), cu motivul scris în fișier; orchestratorul le raportează Andreei după, scurt. Nu se numără ca picare și nu merge la `arbitru`, până decide Andreea altfel.
+3. Verdictul tău e consultativ: sugestiile le decide echipa (executantul, cu directorul pentru slide 1), cu motivul scris în fișier; orchestratorul le raportează Andreei după, scurt. Nu se numără ca picare și nu merge la `arbitru`,; la NU TRAGE, decizia e a Andreei (Andreea, 09.12.2026: «NU TRAGE = revizuiesc, nu postez așa»).
 4. Îi transmiți orchestratorului: verdictul, cele maxim 3 schimbări, orice «LIPSEȘTE DIN PACHET», orice «PROVIZORIU / NEVERIFICAT» și orice BLOCANT.
 
 ## 6. Validarea
