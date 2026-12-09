@@ -368,4 +368,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 360 | 09.12 | auditor-reguli | agent-postare (2 din 14): fișa, promptul și pachetul; regulile copiate cu sursa și data | cereri/2026-12-09-auditor-reguli-agent-postare-fisa-skill-pachet.md | închis: raport livrat (10 conflicte, 10 întrebări) |
 | 361 | 09.12 | auditor-reguli | verifică aplicarea textelor aprobate la agent-postare (2 din 14) | cereri/2026-12-09-auditor-reguli-verificare-agent-postare.md | închis: raport livrat (corecturi propuse, de aprobat) |
 | 362 | 09.12 | auditor-reguli | agent-poza (3 din 14): fișa, promptul și pachetul; regulile copiate cu sursa și data | cereri/2026-12-09-auditor-reguli-agent-poza-fisa-skill-pachet.md | închis: raport livrat după reluare (11 tensiuni, 8 întrebări) |
-| 363 | 09.12 | auditor-reguli | verifică aplicarea textelor aprobate la agent-poza (3 din 14) | cereri/2026-12-09-auditor-reguli-verificare-agent-poza.md | în curs |
+| 363 | 09.12 | auditor-reguli | verifică aplicarea textelor aprobate la agent-poza (3 din 14) | cereri/2026-12-09-auditor-reguli-verificare-agent-poza.md | închis: raport livrat (corecturi propuse, de aprobat) |
