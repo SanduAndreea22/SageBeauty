@@ -359,4 +359,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 351 | 09.12 | auditor-copywriting | Vi 11: reverificare după reparația unică | cereri/2026-12-09-auditor-copywriting-vi11-reverificare.md | închis: DE REPARAT, o singură eroare de formulare (S5 repetă S2/S3/S6), a doua picare → arbitru |
 | 352 | 09.12 | arbitru | Vi 11: slide 5 repetă S2/S3/S6 (a doua picare de formulare) | cereri/2026-12-09-arbitru-vi11-s5.md | închis: varianta A (nu BLOCANT) |
 | 353 | 09.12 | agent-carusel | Vi 11: aplică decizia arbitrului pe slide 5 (varianta A) | cereri/2026-12-09-agent-carusel-aplica-arbitru-vi11.md | închis: aplicat, Grep curat |
-| 354 | 09.12 | auditor-reguli | 5 schimbări: textele exacte finale după răspunsurile ei | cereri/2026-12-09-auditor-reguli-texte-exacte-dupa-raspunsuri.md | în curs |
+| 354 | 09.12 | auditor-reguli | 5 schimbări: textele exacte finale după răspunsurile ei | cereri/2026-12-09-auditor-reguli-texte-exacte-dupa-raspunsuri.md | închis: raport livrat, întrebări rămase Î1–Î10 |
