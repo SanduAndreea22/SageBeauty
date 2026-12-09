@@ -353,3 +353,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 345 | 09.12 | agent-carusel | Vi 11: textul final (slide-uri, caption-uri, TikTok, prompturi) | cereri/2026-12-09-agent-carusel-text-vi11.md | închis: text livrat |
 | 346 | 09.12 | verificator-fapte | Vi 11: verificarea faptelor și fidelității | cereri/2026-12-09-verificator-fapte-vi11.md | închis: GRESIT (D1–D3) + N1 blocant de fapt |
 | 347 | 09.12 | auditor-copywriting | Vi 11: Partea A (orbă) + Partea B (reguli) | cereri/2026-12-09-auditor-copywriting-vi11.md | închis: DE REPARAT (S5, S6, S7, TikTok) + N1/N2 + nerepetare neconfirmată |
+| 348 | 09.12 | auditor-reguli | 5 schimbări după analiza din exterior: surse, conflicte, texte exacte propuse | cereri/2026-12-09-auditor-reguli-5-schimbari-analiza-exterioara.md | în curs |
