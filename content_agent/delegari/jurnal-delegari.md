@@ -364,3 +364,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 356 | 09.12 | auditor-reguli | scurtarea repo-ului: punctele 3, 4, 5 (surse, un singur raport pe schimbare, preferinte.md) | cereri/2026-12-09-auditor-reguli-scurtare-repo.md | oprit la cererea ei (09.12), fără raport |
 | 357 | 09.12 | auditor-reguli | toți agenții citesc doar fișa, skill-ul și pachetul; regulile copiate în fișă, cu sursa și data | cereri/2026-12-09-auditor-reguli-agenti-fisa-skill-pachet.md | oprit (09.12): ea cere agenții pe rând, nu toți odată |
 | 358 | 09.12 | auditor-reguli | agent-carusel (1 din 14): fișa, skill-ul și pachetul; regulile copiate cu sursa și data | cereri/2026-12-09-auditor-reguli-agent-carusel-fisa-skill-pachet.md | închis: raport livrat (conflicte, 9 întrebări) |
+| 359 | 09.12 | auditor-reguli | verifică aplicarea textelor aprobate la agent-carusel (1 din 14) | cereri/2026-12-09-auditor-reguli-verificare-agent-carusel.md | în curs |

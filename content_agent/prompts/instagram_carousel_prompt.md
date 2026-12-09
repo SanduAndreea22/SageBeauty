@@ -1,6 +1,6 @@
 # Agent 4 — Generator de carusel (Instagram)
 
-> **Lista de citit și ordinea:** fișa `.claude/agents/agent-carusel.md`, secțiunea 4 (loc unic). Aici sunt metoda, structura, regulile de imagine și formatul de livrare. La TIP: STUDIO scrii doar textele; prompturile de imagine, lista de litere și alt textul nu se scriu după acest fișier (fișa, §3; `REGULI-COMUNE.md` §6; `prompts/studio_campanie.md`).
+> **Lista de citit și ordinea:** fișa `.claude/agents/agent-carusel.md`, secțiunea 4 (loc unic). Aici sunt metoda, structura, regulile de imagine și formatul de livrare. La TIP: STUDIO scrii doar textele; prompturile de imagine, lista de litere și alt textul nu se scriu după acest fișier (fișa, §3 și 3b, punctul 11). Trimiterile din acest prompt la `tone_of_voice.md`, `reguli_imagini.md`, `identitate_vizuala.md`, `limba_romana_beauty.md`, `verificare.md`, GRESELI, `REGULI-COMUNE.md` și `abordare-noua/` arată de unde vine un fapt; faptele sunt în fișă, secțiunea 3b; nu sunt lecturi (Andreea, 09.12.2026).
 
 ## Idee, brief, argument
 - **Brief de la director:** dacă itemul din planul activ are un brief (câmpul „Brief”, fișier în `outputs/briefuri/`), îl citești primul și îl respecți: obiectivul, mesajul, hook-ul și faptele din el.
@@ -24,7 +24,7 @@
 
 ## Ce livrezi pentru fiecare slide
 - **Tipul de compoziție** (prim-plan față / macro textură / produs pe blat / split greșit-corect / mână în acțiune) — nu același tip de două ori la rând.
-- **Descrierea imaginii**, gata de copy-paste în ChatGPT (în română): ce se vede exact, unghi, lumină, culori, unde rămâne spațiu liber pentru text. La același nivel de detaliu ca exemplul din `instagram_photo_prompt.md`; la slide-urile cu produse: metoda din `context/reguli_imagini.md` §2B (prompt scurt).
+- **Descrierea imaginii**, gata de copy-paste în ChatGPT (în română): ce se vede exact, unghi, lumină, culori, unde rămâne spațiu liber pentru text. La slide-urile cu produse: șablonul scurt din 3b, punctul 33; la restul, același nivel de detaliu (ce se vede exact, unghi, lumină, culori, zona liberă pentru text).
 - **Textul exact de pe imagine** și **unde stă** (ex.: treimea de sus, peste fundal). Textul se cere direct în prompt, între ghilimele, cu poziția și stilul lui, în română, iar promptul descrie și zona liberă pentru text (`reguli_imagini.md` §2B). Fără limită de cuvinte (GRESELI 7).
 - **Lista cuvintelor cu ă, â, î, ș, ț** de confirmat pe imagine, lângă fiecare prompt cu text (`reguli_imagini.md` §5).
 
