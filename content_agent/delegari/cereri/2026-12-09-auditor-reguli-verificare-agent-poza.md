@@ -1,0 +1,7 @@
+# Cerere 363 — auditor-reguli: verifică aplicarea textelor aprobate la agent-poza (09.12.2026)
+
+Cererea Andreei (cuvânt cu cuvânt): «Ok pe recomandări, la toate Î1–Î8. Î1: da, pachetul cu ultimele 2–3 livrări cu fața mea, pentru machiaj. Î2: da, descrierea doar când postez poza singură, fără postare completă. Î3: da, GRESELI 15 în fișă. Î4: da, cele 11 puncte și la descriere. Î5: da, „Format 4:5.” la promptul scurt cu produse. Î6: da, fața și mâna în cadru rămâne deschisă. Î7: da, fără skill separat. Î8: da, se păstrează marcate până le confirm. Aplică textele exacte.»
+
+Lot (pas 5 din protocol): `.claude/agents/agent-poza.md`, `content_agent/prompts/instagram_photo_prompt.md`, `content_agent/orchestrator.md` (bulletul «Pachetul agent-poza»).
+Referință: `content_agent/audit/2026-12-09-agent-poza-fisa-skill-pachet.md` (§2.A, 2.A-bis, 2.B, 2.C). Abatere cunoscută, aprobată: «Format 4:5.» adăugat la șablonul scurt, 3b punctul 29 (Î5). Numerele de rând din raport pot diferi cu 1–2 de cele reale; am căutat textul, nu rândul.
+Verifică: (1) textele aplicate = textele din raport; (2) trimiterile «3b, punctul N» din fișă și prompt duc la punctul potrivit; (3) rămășițe de lectură în afara fișă/prompt/pachet (fișă și prompt), inclusiv text vechi în prompt (ex. rd. 22–24, 69–70, 77–81); (4) contradicții cu sursele citate și cu fișele agent-carusel și agent-postare. Raportează; nu modifici nimic. Raport: `audit/2026-12-09-verificare-aplicare-agent-poza.md`.
