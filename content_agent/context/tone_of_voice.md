@@ -28,7 +28,7 @@ Regulile de ton pentru toate formatele (poza, postare, reel, carusel, stories).
 
 - **Poza (prompt AI):** tonul se traduce in alegerea de stil, dupa rubrica (`context/abordare-noua/03-directie-vizuala-pe-rubrici.md`) — vezi `prompts/instagram_photo_prompt.md`.
 - **Postare:** intrebarea (daca brief-ul o cere) trebuie sa fie specifica situatiei, nu genericul "ce parere aveti?".
-- **Reels:** caption-ul și varianta TikTok sunt scrise natural, în română, cum ai vorbi; prompturile A și B sunt în engleză, fără vorbit (Andreea, 09.12.2026).
+- **Reels:** textele din prompturi (scene, caption) sunt scrise natural, cum ai vorbi.
 
 ## Caption IG — regula unica (Andreea, 2026-10-01; reunita 2026-10-06)
 Singurul loc unde e scrisa lungimea caption-ului; celelalte fisiere trimit aici.

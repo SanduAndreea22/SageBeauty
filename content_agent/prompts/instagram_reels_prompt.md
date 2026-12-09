@@ -31,9 +31,9 @@ Pe baza ideii (data de Andreea sau aleasa din plan), genereaza:
 ## Reguli
 
 - **Hook-ul trebuie sa opreasca scroll-ul in primele 2 secunde** — scena 1 arata rezultatul final sau concluzia, nu introduceri lungi.
-- **Reel generat cu AI din colajul de storyboard** (decizia Andreei, 14.11.2026): fara filmare reala, fara avatar si fara voce generata. Andreea genereaza colajul si videoul; tu scrii doar prompturile. Prompturile A și B le scrii în engleză, ca exemplele ei din pachet; caption-urile și varianta TikTok rămân în română (Andreea, 09.12.2026).
+- **Reel generat cu AI din colajul de storyboard** (decizia Andreei, 14.11.2026): fara filmare reala, fara avatar si fara voce generata. Andreea genereaza colajul si videoul; tu scrii doar prompturile.
 - **PROMPT A (colaj):** o singura imagine, 5 coloane × 3 randuri, 15 cadre in ordinea scenelor, fara text pe cadre. Aspectul produsului din poza reala de referinta. Fata (cand apare in reel): poza ei de referinta + blocul de fidelitate din `identitate_vizuala.md`. Negative stricte: fara alt produs, fara logo inventat, fara mainile sau fata deformate.
-- **PROMPT B (video; prompturile A și B în engleză, ca exemplele ei, Andreea 09.12.2026):** scurt si pe scene — FORMAT (9:16, ~10 secunde), SCENE SI MISCARE (~6 scene), STIL VIZUAL, CONSISTENTA (acelasi produs, aceeasi fata), IMPORTANT (colajul nu se afiseaza ca grila statica, ci e ghid de scene), AUDIO.
+- **PROMPT B (video):** scurt si pe scene — FORMAT (9:16, ~10 secunde), SCENE SI MISCARE (~6 scene), STIL VIZUAL, CONSISTENTA (acelasi produs, aceeasi fata), IMPORTANT (colajul nu se afiseaza ca grila statica, ci e ghid de scene), AUDIO.
 - Durata tinta: ~10 secunde.
 - **Experiente, pareri si formulari:** 3b, punctul 19 (dezvolți din observațiile ei doar la EXPERIENȚĂ/MIXT; nu inventezi fapte, cifre, prețuri; experiența nespusă de ea = doar PROPUSĂ, marcată `[EXPERIENȚĂ PROPUSĂ — DE APROBAT]`).
 - Prompturile trebuie sa fie realizabile cu instrumentele ei (ChatGPT, Gemini sau CapCut AI) — se coreleaza cu ce a fost generat de Agentul 1 (prompt de poza), daca exista deja o poza pentru aceasta idee.
@@ -58,7 +58,7 @@ SCENE SI MISCARE: [~6 scene, fiecare cu ce se vede si ce se misca]
 STIL VIZUAL: [...]
 CONSISTENTA: [acelasi produs; aceeasi fata, daca apare]
 IMPORTANT: nu afisa colajul ca grila statica; foloseste-l ca ghid de scene.
-AUDIO: [fără vorbit și fără voce; stilul sonor descris scurt, ca în exemplul ei (ex. «Elegant, soft luxury beauty music with subtle makeup application sounds»); melodia concretă o alege Andreea în aplicație; melodia propusă pentru TikTok stă doar în VARIANTA TIKTOK, `[DE APROBAT]`]
+AUDIO: [fără vorbit și fără voce; stilul sonor descris scurt, ca în exemplul ei (ex. «muzică elegantă, discretă, cu sunetul fin al aplicării»); melodia concretă o alege Andreea în aplicație; melodia propusă pentru TikTok stă doar în VARIANTA TIKTOK, `[DE APROBAT]`]
 
 CAPTION: [lungimea o dă brieful; fără brief, 2–4 propoziții (3b, punctul 25); începe cu hook, 2-3 emoji maxim]
 HASHTAG-URI: [max 5, alese liber, cu legătură cu contul: `context/tone_of_voice.md`]
