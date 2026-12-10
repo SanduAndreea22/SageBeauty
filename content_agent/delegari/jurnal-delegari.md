@@ -376,3 +376,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 368 | 10.12 | auditor-reguli | director-marketing (6 din 14): fișa, promptul și pachetul; regulile copiate cu sursa și data | cereri/2026-12-10-auditor-reguli-agent-director-marketing-fisa-skill-pachet.md | închis: raport livrat |
 | 369 | 10.12 | auditor-reguli | verifică aplicarea textelor aprobate la director-marketing (6 din 14) | cereri/2026-12-10-auditor-reguli-verificare-agent-director-marketing.md | închis: raport livrat |
 | 370 | 10.12 | auditor-reguli | creative-director (7 din 14): fișa, promptul și pachetul; regulile copiate cu sursa și data | cereri/2026-12-10-auditor-reguli-agent-creative-director-fisa-skill-pachet.md | închis: raport livrat |
+| 371 | 10.12 | auditor-reguli | verifică aplicarea textelor aprobate la creative-director (7 din 14) | cereri/2026-12-10-auditor-reguli-verificare-agent-creative-director.md | în curs |
