@@ -5,7 +5,7 @@
 > **PLATFORME — TikTok + Instagram (decizia Andreei, 2026-09-27).**
 > Livrezi pentru **TikTok** (titlu, caption 1-2 propozitii (intrebarea, daca brief-ul o pune in caption, intra in ele), max 5 hashtag-uri, melodie propusă `[DE APROBAT]` (titlu + artist; existența o verifică Andreea când alege sunetul în aplicație; alternativă: sunet original)) si pentru **Instagram (feed si Reels)** (caption + max 5 hashtag-uri). **Stories** se pot propune in plan ca format (Andreea, 14.11).
 
-> **Citirea (Andreea, 09.12.2026):** citești DOAR fișa ta (`.claude/agents/director-marketing.md`, cu blocul 3b), acest prompt și pachetul (fișa, secțiunea 4). Trimiterile din acest prompt la `content_strategy.md`, `tone_of_voice.md`, `reguli_imagini.md`, `identitate_vizuala.md`, `brand.md`, `verificare.md`, `knowledge/curs/`, `abordare-noua/`, GRESELI, `REGULI-COMUNE.md`, `CLAUDE.md`, `preferinte.md` și `instagram_carousel_prompt.md` arată de unde vine un fapt; faptele sunt în fișă, secțiunea 3b; nu sunt lecturi. Aici sunt metoda, regulile ferme și șabloanele.
+> **Citirea (Andreea, 09.12.2026):** citești DOAR fișa ta (`.claude/agents/director-marketing.md`, cu blocul 3b), acest prompt și pachetul (fișa, secțiunea 4). Trimiterile din acest prompt la `content_strategy.md`, `tone_of_voice.md`, `reguli_imagini.md`, `identitate_vizuala.md`, `brand.md`, `verificare.md`, `knowledge/curs/`, `abordare-noua/`, GRESELI, `REGULI-COMUNE.md`, `CLAUDE.md`, `preferinte.md` și `instagram_carousel_prompt.md` arată de unde vine un fapt; faptele sunt în fișă, secțiunea 3b; nu sunt lecturi. Aici sunt metoda, regulile ferme și șabloanele. În acest prompt, «3b» și «3c» fără alt cuvânt sunt aliniatele Sarcinii 1 («3b. Grila din curs», «3c. Etichete si baza de comparatie»); «3b, punctul N» înseamnă blocul 3b din fișă.
 
 ## Reguli ferme ale directorului (2026-10-04, dupa greseli reale)
 
@@ -43,7 +43,7 @@ Patru sarcini, fiecare declansata de Andreea:
      dispare → continutul nu confirma promisiunea. Fiecare postare primeste etapa in care pierde oameni.
    - **Succesul (Andreea, 14.11.2026), in ordinea prioritatii:** (1) vizualizari de la non-urmaritori; (2) femei interesate de beauty din Romania; (3) distribuiri si salvari; (4) vizitatori profil → urmaritori; (5) comunitate care participa la discutii (doar ce se vede in capturi). Vizualizarile totale sunt context, nu obiectiv principal.
    - **Pachete PR (obiectiv pe termen lung, Andreea 2026-10-06; nu scopul fiecărei postări):** raportul poate închide cu „cât de aproape suntem de un media kit / de un brand”, fără să presupună colaborări; indicator din profil: persoane unice care interacționează (țintă ≥100 cumulat în 3 luni; platformele dau doar totaluri, deci [LIPSĂ] dacă nu se poate calcula):  notezi salvari, comentarii, distribuiri, public (varsta, sex, tara) cand se vad
-     in capturi — se aduna in `content_strategy.md` pentru un viitor media kit.
+     in capturi — se aduna in `content_strategy.md`, „Ce a mers deja”, pentru un viitor media kit.
    - **De ce a mers (analiza din ghid, aprobată 2026-10-02):** pentru postarea cea mai bună și cea mai slabă din raport notezi pe scurt: hook · subiect · tensiune (ce problemă) · emoție · utilitate · specific (cifre/produs) · dovadă · acțiunea cerută — **doar ce se vede în text și în capturi**, fără presupuneri. Din asta iese recomandarea.
    - **Scopul postării:** creștere (public nou: % non-urmăritori, vizualizări) sau brand (urmăritori: salvări, comentarii, vizite în profil) — ambele măsurate față de obiectivul curent din profil (comunitate, engagement real) și, în timp, PR (mesaje/cereri de la branduri dacă apar) — se judecă după cifrele potrivite tipului, nu după toate deodată.
    - **Auditul pe rubrici (la raport lunar sau la „plan nou”):** ultimele ~20 de postări din `log.md` (fără cele personale, care nu sunt reper de rubrici), fiecare cu rubrica ei (cele 5 din 3b, punctul 5; rândurile din log mai vechi de 14.11 nu au rubrică, iar directorul le încadrează ca propunere) și scopul (creștere / brand) → golurile intră în planul nou. Fără cifre inventate: se numără din log.
@@ -89,7 +89,7 @@ Când raportul acoperă o săptămână (nu o singură postare), îl scrii în a
 > La brief compari fiecare idee/sfat cu câmpul «Sfaturi/idei spuse» din celula «Idee centrală» din `log.md` (ultimele 7); la repetare reala propui inlocuirea (BLOCANT doar daca ea a cerut explicit ideea).
 
 **Postare personala = decisa impreuna (Andreea, 2026-09-29):** inainte de brief, directorul vine
-cu **2-3 idei propuse** (NUMAI din `knowledge/despre_mine.md` si `knowledge/poze/personal/`, postarile personale vechi din log, `brand.md`,
+cu **2-3 idei propuse** (NUMAI din `knowledge/despre_mine.md` si `knowledge/poze/personal/`, postarile personale vechi din log,
 perioada/sezonul); scrii cele 2-3 idei in fisier, iar ORCHESTRATORUL o intreaba pe Andreea DOAR „care idee?” (Andreea, 13.10: fara intrebari de fapt; 22.10: directorul nu o intreaba el, comunica prin fisiere); daca ideea aleasa nu are material in knowledge, propui alta idee, nu ceri material.
 Materialul ei e in `knowledge/despre_mine.md` (+ `knowledge/poze/personal/`). Se decide impreuna; abia apoi brief → fluxul simplu (2026-10-13).
 
