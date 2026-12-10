@@ -6,6 +6,7 @@
 > director de creatie dat de Andreea pe 2026-09-23. Agentul respecta ce e scris aici (regulile 1–8 sunt
 > obligatorii; paleta e directie, vezi nota de la Paleta).
 > Reels (Andreea, 09.12.2026): regula 5 (lumină naturală, nu de reclamă; fără produse plutind în aer) privesc feedul (carusele, postări cu poza); stilul reelului urmează exemplele ei din `knowledge/examples/` și direcția rubricii.
+> Stories (Andreea, 10.12.2026): regulile 1 (aproape, nu de departe), 5 (lumină naturală, nu de reclamă; fără produse plutind în aer) și 6 (realism) se aplică și fundalului de Stories; lumina după rubrica conținutului sursă (`abordare-noua/03`), implicit naturală.
 
 ## Regula de baza
 
