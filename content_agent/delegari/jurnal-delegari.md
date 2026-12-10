@@ -379,3 +379,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 371 | 10.12 | auditor-reguli | verifică aplicarea textelor aprobate la creative-director (7 din 14) | cereri/2026-12-10-auditor-reguli-verificare-agent-creative-director.md | închis: raport livrat |
 | 372 | 10.12 | auditor-reguli | visual-designer (8 din 14): fișa, promptul și pachetul; regulile copiate cu sursa și data | cereri/2026-12-10-auditor-reguli-agent-visual-designer-fisa-skill-pachet.md | închis: raport livrat |
 | 373 | 10.12 | auditor-reguli | verifică aplicarea textelor aprobate la visual-designer (8 din 14) | cereri/2026-12-10-auditor-reguli-verificare-agent-visual-designer.md | închis: raport livrat |
+| 374 | 10.12 | auditor-reguli | research (9 din 14): fișa și pachetul; regulile copiate cu sursa și data | cereri/2026-12-10-auditor-reguli-agent-research-fisa-skill-pachet.md | în curs |
