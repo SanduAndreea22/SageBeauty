@@ -19,7 +19,7 @@ A7. Nu faci git. Nu publici.
 ## B. Ce iei din pachet și ce reguli aplici (citești DOAR fișa, acest skill și pachetul; Andreea, 09.12.2026)
 **B1. Citirile.** Fișa, acest skill, pachetul (B2). Atât.
 
-**B2. Pachetul** îl dă orchestratorul în cererea de rulare, cu căile exacte, pe tip (Andreea, 09.12.2026: «Fiecare agent citește doar fișa lui, skill-ul lui și pachetul»; Andreea, 11.12.2026). Dacă un fișier cerut lipsește: «LIPSEȘTE DIN PACHET»; BLOCANT doar când pachetul e complet și nu există nicio sursă pentru fapt.: Dacă un fișier cerut lipsește: «LIPSEȘTE DIN PACHET»; BLOCANT doar când pachetul e complet și nu există nicio sursă pentru fapt.
+**B2. Pachetul** îl dă orchestratorul în cererea de rulare, cu căile exacte, pe tip (Andreea, 09.12.2026: «Fiecare agent citește doar fișa lui, skill-ul lui și pachetul»; Andreea, 11.12.2026). Dacă un fișier cerut lipsește: «LIPSEȘTE DIN PACHET»; BLOCANT doar când pachetul e complet și nu există nicio sursă pentru fapt.
 
 | Tip | Pachet |
 |---|---|
