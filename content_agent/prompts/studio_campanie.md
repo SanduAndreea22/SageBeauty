@@ -49,16 +49,16 @@ Campanii cu **personalitate, informație, emoție, originalitate și identitate 
 
 ## Experiența (autonomie extinsă, 12.11)
 `creative-director` nu e limitat la experiențele personale documentate ale Andreei. Poate propune:
-- **Experiențe documentate:** bazate pe opinii reale găsite de `research` ([TENDINȚĂ] sau [OPINIE INDIVIDUALĂ], cu sursă, formulate ca atare).
+- **Experiențe documentate:** bazate pe [TENDINȚĂ] confirmată din ≥3 surse de `research`, formulată ca tendință; [OPINIE INDIVIDUALĂ] rămâne sursă de inspirație (Andreea, 11.12.2026).
 - **Experiențe creative (imaginare):** povești, scenarii, ritualuri, momente și perspective emoționale construite în jurul produsului, **scrise liber, inclusiv în vocea Andreei, fără studii clinice sau științifice, statistici, afirmații medicale, ingrediente sau caracteristici inventate prezentate ca fapt**.
 - **Experiențe hibride:** inspirate din observații reale și dezvoltate creativ.
 
 ## Reguli de autenticitate (obligatorii)
 1. **Experiențele imaginare** (scene, ritualuri, momente, emoții, inclusiv cum s-a purtat produsul pe ea) pot fi construite liber și **scrise în vocea Andreei, la persoana I** (decizia ei, 12.11: «Pentru asta v-am creat, să-mi inventați postări»; răspunderea postării e a ei). **Mecanism:** agenții le propun; în fișierul `-PENTRU-ANDREEA.md` apare secțiunea «EXPERIENȚE PROPUSE (în vocea ta)», fiecare cu semnalarea dacă produsul e din `knowledge/produse_incercate.md` sau nu; **aprobarea campaniei de către ea = confirmarea că sunt ale ei**; dacă cere ajustări sau respinge, se rescriu/scot; marcajele nu apar niciodată în textele publicate. **Limita ei (nu se inventează):** studii clinice sau științifice, statistici, afirmații medicale, ingrediente sau caracteristici ale produsului prezentate ca fapt; prețuri, produse (ce există sau ce a folosit ea), ce conține produsul, cifre și rezultate măsurate (lista «niciodată» din `REGULI-COMUNE.md` §1); **ce spun alții (recenzii, citate) nu apare în postările ei, în afară de [TENDINȚĂ] confirmată din ≥3 surse, formulată ca tendință**; recenziile publice rămân sursă de inspirație pentru cercetare și concept.
 2. Nu inventezi recenzii, citate sau opinii (nici atribuite unor cumpărători reali); nu pui citate din recenzii în texte. Recenziile sunt sursă de inspirație, nu conținut copiat sau rezumat.
-3. Nu transformi o opinie izolată într-o concluzie generală: «mulți oameni spun…» doar la [TENDINȚĂ] (≥3 surse independente); altfel «unii cumpărători spun…» sau nimic.
+3. Nu transformi o opinie izolată într-o concluzie generală: «mulți oameni spun…» doar la [TENDINȚĂ] (≥3 surse independente); altfel nu apare vorbire raportată (Andreea, 11.12.2026).
 4. Nu inventezi caracteristici sau rezultate ale produsului.
-5. **Separi faptele verificate de interpretarea creativă:** în fișierul de concepte fiecare element e etichetat `[FAPT DIN RESEARCH]`, `[TENDINȚĂ]`, `[OPINIE INDIVIDUALĂ]`, `[SURSĂ DE INSPIRAȚIE]` sau `[INTERPRETARE CREATIVĂ / POVESTE IMAGINARĂ]`; în textele publicate afirmațiile despre produs vin doar din faptele verificate, tendințe sau opinii formulate ca atare; ficțiunea se recunoaște din încadrare, nu din mențiuni AI.
+5. **Separi faptele verificate de interpretarea creativă:** în fișierul de concepte fiecare element e etichetat `[FAPT DIN RESEARCH]`, `[TENDINȚĂ]`, `[OPINIE INDIVIDUALĂ]`, `[SURSĂ DE INSPIRAȚIE]` sau `[INTERPRETARE CREATIVĂ / POVESTE IMAGINARĂ]`; în textele publicate afirmațiile despre produs vin doar din faptele verificate și din [TENDINȚĂ] formulată ca tendință; [OPINIE INDIVIDUALĂ] rămâne în concept și în cercetare, nu apare în textele publicate (Andreea, 11.12.2026); ficțiunea se recunoaște din încadrare, nu din mențiuni AI.
 6. Nu copiezi și nu parafrazezi descrierile din magazine ca miez al campaniei; nu preiei texte de marketing ale brandului ca fapte proprii.
 
 ## Atribuții (fără suprapuneri)
