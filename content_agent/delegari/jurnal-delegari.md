@@ -384,3 +384,4 @@ Tabel numai de adăugat; rândurile nu se editează (o închidere sau o remedier
 | 376 | 11.12 | auditor-reguli | verificator-fapte (10 din 14): fișa, skill-ul și pachetul; regulile copiate cu sursa și data | cereri/2026-12-11-auditor-reguli-agent-verificator-fapte-fisa-skill-pachet.md | închis: raport livrat |
 | 377 | 11.12 | auditor-reguli | verifică aplicarea textelor aprobate la verificator-fapte (10 din 14) | cereri/2026-12-11-auditor-reguli-verificare-agent-verificator-fapte.md | închis: raport livrat |
 | 378 | 11.12 | auditor-reguli | auditor-copywriting (11 din 14): fișa, skill-ul și pachetul; regulile copiate cu sursa și data | cereri/2026-12-11-auditor-reguli-agent-auditor-copywriting-fisa-skill-pachet.md | închis: raport livrat |
+| 379 | 11.12 | auditor-reguli | verifică aplicarea textelor aprobate la auditor-copywriting (11 din 14) | cereri/2026-12-11-auditor-reguli-verificare-agent-auditor-copywriting.md | în curs |
