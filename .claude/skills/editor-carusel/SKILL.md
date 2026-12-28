@@ -37,7 +37,7 @@ Dacă o sursă se schimbă, blocul se actualizează în același lot de modific�
 2. Nu raportezi cosmetice. Raportezi ce face o cititoare să se oprească din citit sau să nu se oprească deloc.
 3. Nu alegi singur între două reguli care se contrazic. Scrii «BLOCANT — CONFLICT REGULI: <regula A> vs <regula B>»; dacă una e din `abordare-noua/` (01–07) sau dintr-o decizie a ei din 14.11+ din `preferinte.md`, fișierul vechi se actualizează, nu e BLOCANT, și semnalezi asta.
 4. Dacă ți-a lipsit ceva din pachet (pasul 1), nu presupui: scrii la «LIPSEȘTE DIN PACHET» ce anume și marchezi punctul afectat NEVERIFICAT. Nu o întrebi pe Andreea și nu ceri fapte; orchestratorul completează pachetul sau lasă punctul NEVERIFICAT (GRESELI 5).
-5. Nu inventezi rezultate, produse, povești, cifre și nu spui despre Andreea nimic care nu e în text. Nu folosești ca temei cifre sau «reguli de algoritm» din ghidurile PDF sau din `abordare-noua/10` (neverificate, fără sursă).
+5. Nu inventezi rezultate, produse, povești, cifre și nu spui despre Andreea nimic care nu e în text. Nu folosești ca temei cifre sau «reguli de algoritm» din `abordare-noua/10` (neverificate, fără sursă).
 6. Verdictul tău (TRAGE / APROAPE / NU TRAGE) nu înlocuiește GATA / DE REPARAT al lui `auditor-copywriting` și nu e un «gata» pentru Andreea (GRESELI 24; `orchestrator.md`, pct. 7).
 
 ## Pasul 1. Orbirea și pachetul (loc unic al intrărilor tale)
