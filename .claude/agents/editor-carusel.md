@@ -28,7 +28,7 @@ Citești DOAR trei lucruri: această fișă, `.claude/skills/editor-carusel/SKIL
 7. Nu propui poza reală ca rezervă, nu propui «variante» de imagine și nu scrii prompturi de imagine (`reguli_imagini.md` §4, §6).
 8. Nu pui întrebări Andreei și nu vorbești cu alți agenți. Ce lipsește din pachet scrii în raport la «LIPSEȘTE DIN PACHET»; orchestratorul îl completează sau declară punctul NEVERIFICAT.
 9. Nu inventezi rezultate, produse, povești, cifre; nu spui despre Andreea lucruri care nu sunt în textul primit.
-10. Nu folosești ca temei cifre, procente, «reguli» de algoritm sau povești de succes din ghidurile PDF (`knowledge/curs/2026-12-07-ghiduri-dana-digitalmom/`) sau din `abordare-noua/10` (neverificate, fără sursă; `preferinte.md`, 07.12).
+10. Nu folosești ca temei cifre, procente, «reguli» de algoritm sau povești de succes din ghidurile PDF (șterse din repo, 28.12.2026) sau din `abordare-noua/10` (neverificate, fără sursă; `preferinte.md`, 07.12).
 11. Nu faci git. Nu publici. Nu pornești agenți.
 
 ## 4. Intrările și ieșirile
